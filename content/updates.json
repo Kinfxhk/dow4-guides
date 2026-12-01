@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-02T00:55:00+08:00",
+      "category": "play",
+      "slug": "competitive",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "將左側目錄獨立升級為「PVP 與競技」大區（整合新手入門、操作熱鍵、開局對位、1v1/2v2/3v3 差異），並把互動 PVP 簡報拆解原生融入競技頁（含派系篩選、官方建築圖示、3D 單位頭像、互動 12 組對位選取器與動態造價對比條）。",
+        "zh-Hans": "将左侧目录独立升级为「PVP 与竞技」大区（整合新手入门、操作热键、开局对位、1v1/2v2/3v3 差异），并把互动 PVP 简报拆解原生融入竞技页（含阵营筛选、官方建筑图标、3D 单位头像、互动 12 组对位选取器与动态造价对比条）。",
+        "en": "Created a dedicated PVP & Competitive sidebar hub (basics, hotkeys, openings/matchups, 1v1/2v2/3v3 guide) and natively integrated the interactive PVP deck components (faction tabs, building icons, 3D portraits, interactive 12-matchup picker, and visual cost delta bars) directly into Competitive.",
+        "ja": "左サイドバーに「PVP・対戦」専用カテゴリを新設し、インタラクティブ PVP スライドの各要素（勢力タブ、建物アイコン、3D ポートレート、12 対面ピッカー、コスト比較バー）を対戦ページへネイティブ統合しました。",
+        "ko": "좌측 사이드바에 'PVP 및 경쟁' 전용 카테고리를 신설하고, 인터랙티브 PVP 덱의 모든 구성 요소(진영 탭, 건물 아이콘, 3D 초상화, 12 매치업 피커, 비용 비교 바)를 경쟁 페이지에 네이티브 통합했습니다."
+      }
+    },
+    {
       "at": "2026-12-02T00:04:00+08:00",
       "category": "reference",
       "slug": "official-updates",

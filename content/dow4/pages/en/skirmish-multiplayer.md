@@ -59,6 +59,16 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-da
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
+## 1v1 / 2v2 / 3v3 Mode Differences & Team Roles
+
+**Official & Tested** Match pacing and population caps shift across team sizes; see [Competitive: openings & 12 matchups](competitive.md) for full faction plans.
+
+| Format | Pop Cap | Pacing & Strategic Focus |
+|---|---|---|
+| **1v1 Duel** | 200 (default) | Closed beta matches typically finished in 10–15 min; emphasizes solo map control in the first 5 min, early Commander deployment, and cutting enemy Power. |
+| **2v2 Team** | 200 (default) | Enables early/late faction pairing (e.g., Orks/Necrons applying early pressure while Space Marines/AdMech secure Power and scale tech). |
+| **3v3 Team** | **180** (6-player cap) | Lower per-player cap on wider maps; elevates flanking Power raids, clear frontline/support role splits, and high-impact AoE Stratagems. |
+
 ## Not yet confirmed
 
 **[Unconfirmed]**
