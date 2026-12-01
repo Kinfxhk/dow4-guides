@@ -6,7 +6,7 @@
 
 ## 與 DoW1 最重要的分別
 
-- **無起基地。** 你有指揮官 + 4 個步兵小隊 + 1 輛載具，每關在 6 個裡面選 4 個出發。
+- **沒有建造基地。** 玩家有指揮官 + 4 個步兵小隊 + 1 輛載具，每關在 6 個裡面選 4 個出發。
 - 半線性：主線腳本事件順序固定，可選任務與完成順序有自由度同一定隨機。
 - 目標多數是殺指定 BOSS 或拆指定建築。
 - 減員可在特定地點補充；倒地小隊可由未倒地單位救回。**單位不會永久死亡。**
@@ -33,7 +33,7 @@
 - 多 1 次：12 星（若控制**全部 6 個** Foundry：11 星）
 - 多 2 次：15 星（全 Foundry：14 星）
 - 若第一次額外已拿到，再在額外那關打到 14–15 星可以再多一次
-- 你在**該星球**控制的 Automated Foundry 會計入（一個 Foundry ＝ 一顆星）
+- 玩家在**該星球**控制的 Automated Foundry 會計入（一個 Foundry ＝ 一顆星）
 
 Fandom 建議的循環（為求額外部署）：佔領 Calderis 全部 Foundry（三個星球之中 Calderis 最多），每第三個任務（最好是防禦關）返回 Calderis 打，用 11–12 星（例如 5 Fury + 5 Resilience + 1–2 Speed）加 3 個 Foundry 星星拿兩次額外，然後去其他星球做兩關，第二日再返回 Calderis。
 
@@ -42,7 +42,7 @@ Fandom 建議的循環（為求額外部署）：佔領 Calderis 全部 Foundry�
 ## 三種戰略資產
 
 - **Automated Foundry**：Locator Beacon，可叫 Tarantula；該星 Foundry 愈多，每轉可用次數愈多；並幫忙達額外部署。
-- **Communication Array**：Signum，可叫破壞性砲擊；該星 Array 愈多次數愈多。該星若你控制 Array，briefing 會有敵弱點情報。全扇區 Array 愈多，防禦關額外火力愈多。
+- **Communication Array**：Signum，可叫破壞性砲擊；該星 Array 愈多次數愈多。該星若玩家控制 Array，briefing 會有敵弱點情報。全扇區 Array 愈多，防禦關額外火力愈多。
 - **Imperial Shrine**：Rosarius，令所有小隊短暫無敵；該星 Shrine 愈多次數愈多。減慢該星異形感染。若全扇區 Shrine 夠多，完成任務有額外 XP。
 
 ## 任務類型

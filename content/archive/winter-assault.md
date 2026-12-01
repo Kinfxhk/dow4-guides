@@ -4,9 +4,9 @@
 
 ## 模式特別之處
 
-- 第一個資料片，**需要原版**先玩到。新增可玩種族 Imperial Guard；戰役分 Order（「好」）與 Disorder（「壞」）兩條短線。
+- 第一個資料片，**需要先擁有原版**才能遊玩。新增可玩種族 Imperial Guard；戰役分 Order（「善」）與 Disorder（「惡」）兩條短線。
 - 舞台與目標（DE 商店／Fandom DE）：行星 **Lorn V**，兩陣營搶一架巨型 **Titan**。
-- 每條線 5 關；第 4 關之後結局關視你用哪一方勢力「佔優」而定（名單如下）。Necrons 在 portal 標明 **campaign only**（不是當時完整多人種族——以 Wiki 這句為準）。
+- 每條線 5 關；第 4 關之後的結局關，視玩家使用哪一方勢力「佔優」而定（名單如下）。Necrons 在 portal 標明 **campaign only**（不是當時完整多人種族——以 Wiki 這句為準）。
 
 來源：https://dow.fandom.com/wiki/Winter_Assault — 修訂 2021-06-10
 

@@ -34,4 +34,4 @@
 
 **官方陳述、第三方轉寫（S50–S51，2025 年末 Discord AMA）：** 兩場官方 Discord AMA，由 `--Karma` 轉寫到 r/dawnofwar，本包從 PullPush 投稿正文讀取（不用帖下留言；官方 reddit.com API 從此電腦為 403／429）。含 Lion／Guilliman、約 50／70 關、合作同一軍隊、經濟／護甲／潛行／獸性、2–4 名 MP 指揮官等。發言屬官方，載體屬第三方。較後官方頁若用字不同，必須並列。
 
-**重要衝突（並列，不擅自選定）：** 見 `SOURCES.md`——官方「約 200 年」vs 官方「數十年」；Crusade 較早專文 vs 較新 Year One 免費更新表述；Last Stand 官方「最多 4 companion」vs 第三方所指預告片 3 欄；官方 Maelstrom「收集並摧毀」vs 評測「先佔」；官方 Potentia Delta-9（空格）vs 第三方 Potentia-Delta-9（連字號）；官方 FAQ 無土耳其文 vs Steam 列出 Turkish。
+**重要衝突（並列，不要擅自選定）：** 見 `SOURCES.md`——官方「約 200 年」vs 官方「數十年」；Crusade 較早專文 vs 較新 Year One 免費更新表述；Last Stand 官方「最多 4 companion」vs 第三方所指預告片 3 欄；官方 Maelstrom「收集並摧毀」vs 評測「先佔」；官方 Potentia Delta-9（空格）vs 第三方 Potentia-Delta-9（連字號）；官方 FAQ 無土耳其文 vs Steam 列出 Turkish。

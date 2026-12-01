@@ -4,7 +4,7 @@
 
 ## 這是什麼、有沒有這個版本？
 
-有。Relic Entertainment 開發與發行。Steam 商店頁：**Release Date: Aug 14, 2025**。內容是原版 Dawn of War **合計全部資料片**，並有畫面、鏡頭、路徑尋找、64-bit 平台與整合 Mod Manager。
+有。Relic Entertainment 開發與發行。Steam 商店頁：**Release Date: Aug 14, 2025**。內容是原版 Dawn of War **包含全部資料片**，並有畫面、鏡頭、路徑尋找、64-bit 平台與整合 Mod Manager。
 
 Fandom 專頁 infobox 亦寫 **14th August, 2025**，並寫 2025-05-22 在 Warhammer Skulls 2025 宣布。但同一頁正文仍留住「The game will release in late 2025」的舊句，明顯過時。
 
@@ -59,7 +59,7 @@ Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collect
 這條補上第一輪「未打開官方 patch 原文」的缺口，並與 Relic Help（Updated Aug 28, 2025）一致。解說／操作有關要點：
 
 - 鏡頭第二組平移在所有鍵位套裝設為 Shift+WASD（AZERTY grid 則為對應的 Shift+ZQSD）；方向鍵仍然可用。
-- 鍵位 lua 會複製到使用者 Profile/Profile 目錄，方便不必解包就改。
+- 鍵位 lua 會複製到使用者 Profile/Profile 目錄，無需解包即可修改。
 - 新增 AZERTY 與 QWERTZ 版 Gridkeys，任何地區玩家都可選。
 - 修重疊熱鍵（例如 Ecclesiarchal Chapel、Haemonculus’ Laboratory、Techpriests）。
 - Gridkeys：近戰姿態改去 F、戰鬥姿態去 F1；Dark Eldar 全局技能改去 Alt+鍵，讓出 Shift+WASD；選項選單改去 Escape。

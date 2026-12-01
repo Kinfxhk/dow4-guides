@@ -5,9 +5,9 @@
 ## 模式特點
 
 - 完全線性，**11 關**，只可扮演 Space Marines（為遊戲創造的 Blood Ravens 戰團）。
-- 舞台：帝國殖民地行星 **Tartarus**。開場是 Imperial Guard 抵擋一場當時「未解釋到」的 Ork 入侵。
-- 打完先解鎖下一關。**無抉擇、收獲或損失會帶去下一關。** Briefing 只有循環戰場影片 + Captain **Gabriel Angelos** 旁白。
-- 機制大致與多人，但通常你由細基地或無基地開始，敵人已經部署好；前幾關鎖高級單位，有腳本事件。
+- 舞台：帝國殖民地行星 **Tartarus**。開場是 Imperial Guard 抵擋一場當時「尚未解釋」的 Ork 入侵。
+- 通關後才解鎖下一關。**沒有抉擇；收穫或損失不會帶到下一關。** Briefing 只有循環戰場影片 + Captain **Gabriel Angelos** 旁白。
+- 機制大致與多人相同，但通常玩家從小基地或沒有基地開始，敵人已經部署完成；前幾關鎖高級單位，有腳本事件。
 
 ## 難度（實際效果）
 
@@ -17,7 +17,7 @@
 | Hard | 100% |
 | Insane | 150% |
 
-Fandom 寫：Normal 以一般 RTS 標準偏易；真正難是 Insane。
+Fandom 寫：Normal 以一般 RTS 標準偏易；真正困難的是 Insane。
 
 來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31 — 打開 2026-12-01 香港時間
 

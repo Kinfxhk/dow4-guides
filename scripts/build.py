@@ -26,13 +26,16 @@ LOCALES = ["zh-Hant", "zh-Hans", "en", "ja", "ko"]
 DEFAULT = "zh-Hant"
 
 FONTS = (
-    "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700"
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700"
+    "&family=Barlow:wght@400;600;700"
+    "&family=Libre+Baskerville:wght@400;700"
     "&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700"
     "&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+TC:wght@400;700"
     "&family=Noto+Serif+JP:wght@600;700&family=Noto+Serif+KR:wght@600;700"
     "&family=Noto+Serif+SC:wght@600;700&family=Noto+Serif+TC:wght@600;700"
     "&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
 )
+YOUTUBE = "https://www.youtube.com/@sc2nohope"
 
 LANG_SHORT = {
     "zh-Hant": "繁",
@@ -171,6 +174,7 @@ UI = {
         "sources_label": "來源表",
         "site_notes_label": "建站說明",
         "chip": "非官方",
+        "credit": "本站由 KinGor RTS 製作。YouTube 頻道：",
         "groups": {
             "start": "從這裡開始",
             "play": "玩法",
@@ -208,6 +212,7 @@ UI = {
         "sources_label": "来源表",
         "site_notes_label": "建站说明",
         "chip": "非官方",
+        "credit": "本站由 KinGor RTS 制作。YouTube 频道：",
         "groups": {
             "start": "从这里开始",
             "play": "玩法",
@@ -245,6 +250,7 @@ UI = {
         "sources_label": "Source table",
         "site_notes_label": "Site notes",
         "chip": "Unofficial",
+        "credit": "Made by KinGor RTS. YouTube:",
         "groups": {
             "start": "Start here",
             "play": "How to play",
@@ -282,6 +288,7 @@ UI = {
         "sources_label": "出典表",
         "site_notes_label": "サイト構成",
         "chip": "非公式",
+        "credit": "制作：KinGor RTS。YouTube：",
         "groups": {
             "start": "ここから始める",
             "play": "遊び方",
@@ -319,6 +326,7 @@ UI = {
         "sources_label": "출처표",
         "site_notes_label": "사이트 구성",
         "chip": "비공식",
+        "credit": "제작: KinGor RTS. YouTube:",
         "groups": {
             "start": "여기서 시작",
             "play": "플레이",
@@ -987,6 +995,7 @@ def shell(
     <span class="brand-text"><span class="wordmark">{esc(ui["wordmark"])}</span><span class="brand-sub">Dawn of War IV</span></span>
   </a>
   <a class="unofficial-chip" href="{chip}">{esc(ui["chip"])}</a>
+  <a class="credit-mini" href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">KinGor RTS</a>
   {langs(locale, current, kind)}
   {menu_btn}
   <div class="search">
@@ -1012,6 +1021,8 @@ def footer(locale: str, disclaimer_html: str) -> str:
         f'<p class="foot-links"><a href="{page_url(locale, "disclaimer")}">{esc(ui["more"])}</a>'
         f'<a href="{page_url(locale, "badge-legend")}">{esc(UI[locale]["groups"]["reference"])}</a>'
         f'<a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a></p>'
+        f'<p class="credit">{esc(ui["credit"])}'
+        f'<a href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">@sc2nohope</a></p>'
         f'<p class="foot-small">{esc(ui["footer_note"])}</p></footer>'
     )
 
@@ -1402,6 +1413,20 @@ def self_check(pages: dict, archive: dict) -> None:
             if re.search(r"(?<![關])係", visible):
                 hits.append(f"{path.relative_to(DIST)}:{i}:係")
     assert not hits, hits[:12]
+    banned = ("不必用", "不必解包", "打完先解鎖", "由細基地", "未解釋到", "打完一關先")
+    for path in list((DIST / "zh-Hant").rglob("*.html")) + list((DIST / "zh-Hans").rglob("*.html")):
+        visible = re.sub(r"<[^>]+>", "", path.read_text(encoding="utf-8"))
+        for phrase in banned:
+            assert phrase not in visible, (path, phrase)
+    disc = (DIST / "zh-Hant" / "disclaimer" / "index.html").read_text(encoding="utf-8")
+    assert "本站不使用官方標誌" in disc
+    assert "則不必" in (DIST / "zh-Hant" / "commanders-equipment" / "index.html").read_text(encoding="utf-8")
+    for locale in LOCALES:
+        page = (DIST / locale / "index.html").read_text(encoding="utf-8")
+        assert "KinGor RTS" in page
+        assert 'href="https://www.youtube.com/@sc2nohope"' in page
+        assert "mailto:" not in page
+        assert "donate" not in page.lower()
     assert "raw/" not in home
     idx = json.loads((DIST / "assets" / "search-index.json").read_text(encoding="utf-8"))
     assert len(idx) > 80

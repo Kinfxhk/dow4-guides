@@ -6,15 +6,15 @@
 
 ## 總覽：三代戰役「完全不同種遊戲」
 
-解說時最值得一講的，是系列雖然都叫 Dawn of War，單人模式結構差好遠：
+解說時最值得一提的，是系列雖然都叫 Dawn of War，單人模式結構差很遠：
 
-| 作品 | 戰役類型 | 進度會不會帶去下一場 | 你控制什麼 |
+| 作品 | 戰役類型 | 進度會不會帶到下一場 | 玩家控制什麼 |
 |---|---|---|---|
 | Dawn of War（Tartarus） | 完全線性 11 關 | 不會。無抉擇、無得失繼承 | 傳統 RTS 基地＋軍隊；只可玩 Blood Ravens | 
 | Winter Assault | 兩條短線（Order／Disorder），各 5 關；第 4 關表現決定第 5 關用哪一族 | 關與關之間仍是獨立戰場，但結局分支看第 4 關哪一方佔優 | 經常在同一關切換／同時指揮兩族 |
-| Dark Crusade | 非線性行星戰略地圖（metamap），25 個領地 | 有。Honour Guard、指揮官 wargear、領地加成會累積 | 多數仗是對 AI 的自由 Skirmish；只有部分特別領地先有腳本關 |
+| Dark Crusade | 非線性行星戰略地圖（metamap），25 個領地 | 有。Honour Guard、指揮官 wargear、領地加成會累積 | 多數戰鬥是對 AI 的自由 Skirmish；只有部分特別領地才有腳本關 |
 | Soulstorm | 同樣非線性，但換成 Kaurava 星系多個星球 | 有。另加 Ancient Gates 做跨星移動 | 九族可玩；商店頁強調比 DC 再多兩族（Dark Eldar、Sisters of Battle） |
-| Dawn of War II | 半線性：主線腳本關固定，可選任務與順序有自由度 | 有。等級、wargear、戰略資產、感染會帶著走 | **無起基地**；每關從 6 個單位（指揮官＋四個步兵小隊＋一輛載具）選 4 個出發 |
+| Dawn of War II | 半線性：主線腳本關固定，可選任務與順序有自由度 | 有。等級、wargear、戰略資產、感染會帶著走 | **沒有建造基地**；每關從 6 個單位（指揮官＋四個步兵小隊＋一輛載具）選 4 個出發 |
 | Chaos Rising | 新戰役，保留 DoW2 結構，加腐化 | 可繼承 DoW2 進度（等級 20、部分裝備） | 與上，另有腐化／救贖選擇 |
 | Retribution | 六族各有一條戰役，講述 Exterminatus 前夕 | 各族獨立視角 | 仍然是 DoW2 式小隊戰；另有新多人種族與 Last Stand 新內容 |
 | The Last Stand | 3 人合作生存，不是戰役 | 英雄升級與 wargear 永久解鎖 | 每人只控制 **一個** 超強化英雄，打 20 波 |
@@ -24,10 +24,10 @@
 
 ## Dawn of War（2004）戰役
 
-- 完全線性、11 關，只可玩 Space Marines（遊戲為這個系列創造的 Blood Ravens）。舞台是帝國殖民地 Tartarus，開場是禁衛軍（Imperial Guard）抵擋一場「一時解釋不到」的 Ork 入侵。
-- 打完一關先解鎖下一關。**任何決定、收獲或損失都不會帶去下一關。** 關與關之間只有 briefing：戰場循環影片＋Captain Gabriel Angelos 旁白。
-- 戰場機制大致與多人一樣，但開場條件不同：玩家通常由好細的基地甚至無基地開始，敵人往往已經起好。前幾關會鎖高級單位，並有腳本事件。
-- 單人難度三檔，Fandom 寫明實際效果是敵人生命：Normal 50%、Hard 100%、Insane 150%。Wiki 評論 Normal 以一般 RTS 標準其實偏易，真正難是 Insane。
+- 完全線性、11 關，只可玩 Space Marines（遊戲為這個系列創造的 Blood Ravens）。舞台是帝國殖民地 Tartarus，開場是禁衛軍（Imperial Guard）抵擋一場「一時尚未解釋」的 Ork 入侵。
+- 通關後才解鎖下一關。**任何決定、收穫或損失都不會帶到下一關。** 關與關之間只有 briefing：戰場循環影片＋Captain Gabriel Angelos 旁白。
+- 戰場機制大致與多人一樣，但開場條件不同：玩家通常從小基地甚至沒有基地開始，敵人往往已經建好。前幾關會鎖高級單位，並有腳本事件。
+- 單人難度三檔，Fandom 寫明實際效果是敵人生命：Normal 50%、Hard 100%、Insane 150%。Wiki 評論 Normal 以一般 RTS 標準其實偏易，真正困難的是 Insane。
 
 來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31 — 打開 2026-12-01 香港時間
 
@@ -37,7 +37,7 @@
 
 ## Winter Assault：Order 對 Disorder，同一場 Titan 爭奪
 
-- 需要原版先可以玩（Fandom portal）。新增可玩種族 Imperial Guard；有兩條短戰役：「好」同「壞」軍隊。
+- 需要先擁有原版才能遊玩（Fandom portal）。新增可玩種族 Imperial Guard；有兩條短戰役：「善」與「惡」軍隊。
 - **Order**：No Retreat! → Hold the Line! → Between a Stone and an Axe → Final Journey → 結局二選一：Titan of the Emperor（禁衛軍）或 Ancestral Powers（Eldar）。
 - **Disorder**：Gather the Clans → Hunter! → Blood for the Blood God! → Keep Your Enemies Closer → 結局二選一：Titan of Khorne（Chaos）或 Trophies（Orks）。
 - StrategyWiki 與 Fandom 名單一致。戰役只 Necrons 出現在戰役（portal 標 campaign only）。
@@ -56,9 +56,9 @@
 
 ## Dark Crusade：行星戰略地圖 + Stronghold
 
-與前作最大分別：不再是一條腳本關卡線，而是 **metamap 戰略地圖**。地圖分成 **25 個領地**，每個對應一張戰術地圖。你自己決定先打哪裡、如何擴張，所以是非線性。
+與前作最大分別：不再是一條腳本關卡線，而是 **metamap 戰略地圖**。地圖分成 **25 個領地**，每個對應一張戰術地圖。玩家自行決定先打哪裡、如何擴張，所以是非線性。
 
-- 多數戰鬥是對 AI 的自由 Skirmish，只有部分特別領地先有腳本關。
+- 多數戰鬥是對 AI 的自由 Skirmish，只有部分特別領地才有腳本關。
 - 開局：玩家只控制自己的家鄉（homebase）；每個 AI 領袖已有 3–4 塊地。Wiki 建議各faction 家鄉最好留到最後，因為每一個都極難而且地圖獨特——這些就是 Stronghold。
 - 每個領地征服後提供不同加成或 Honour Guard。
 - **難度數值（重要，遊戲內說明被指誤導）**：
@@ -66,7 +66,7 @@
   - Normal：玩家 200%，敵人 100%，開局 400
   - Hard：玩家 100%，敵人 150%，開局 200
 - Province strength 1–9+ 決定敵人科技層、基地數量與兵種層次（詳見 `dark-crusade/campaign-overview.md`）。
-- 另：Fandom 指出實際打仗時，敵人常常以兩個基地、兩個電腦玩家對你較細的先遣隊，所以玩家生命加成會被開場劣勢抵銷一部分。
+- 另：Fandom 指出實際打仗時，敵人常常以兩個基地、兩個電腦玩家對玩家較小的先遣隊，所以玩家生命加成會被開場劣勢抵銷一部分。
 
 可玩種族（Steam／Fandom DE）：Space Marines、Imperial Guard、Eldar、Orks、Chaos、Tau、Necrons。
 
@@ -111,12 +111,12 @@ Fandom Campaign overview：單人關卡用的機制大致與多人一樣（單�
 
 與 DoW1 最明顯分別（Fandom Campaign）：
 
-- **無基地建設**。你有指揮官、四個步兵小隊、一輛載具，每關在這 6 個裡面選 4 個出發。
+- **沒有基地建設**。玩家有指揮官、四個步兵小隊、一輛載具，每關在這 6 個裡面選 4 個出發。
 - 減員可以在特定地點補充；完全失去行動能力的小隊可以由未倒地單位救回。單位不會永久死亡。
 - 單位可升到 20 級；每級 2 點屬性，分配在 Stamina、Ranged、Strength、Will。點不夠全滿，要規劃。
 - Wargear 來自任務獎勵與敵人掉落，屬性頗隨機；不需要的可以獻給 Librarium 換少量全體 XP。
 - **時間**：每次出任務不論成敗都過 **1 日**。新一日會有全球事件（例如某星球蟲族感染上升、新任務出現）。表現好可以在**同一日**再出 1–2 次。
-- 額外出任務門檻：12 星多 1 次（若控制全部 6 個 Foundry 則 11 星）；15 星多 2 次（全 Foundry 則 14）。你控制的該星球 Automated Foundry 會計入（一個 Foundry 等同一顆星）。
+- 額外出任務門檻：12 星多 1 次（若控制全部 6 個 Foundry 則 11 星）；15 星多 2 次（全 Foundry 則 14）。玩家控制的該星球 Automated Foundry 會計入（一個 Foundry 等同一顆星）。
 - 部分防禦任務有時限，過期會失去戰略資產。感染高會令 Tyranid 任務更難。
 - 三種戰略資產：Automated Foundry（Locator Beacon／Tarantula、幫手達額外部署）、Communication Array（Signum 砲擊、情報、防禦任務額外火力）、Imperial Shrine（Rosarius 短暫無敵、減慢該星感染、夠多還有任務完成 XP 獎勵）。
 - 任務類型：Scripted（主線、紫色 special）、Assassinate（殺 BOSS）、Defend（守資產）。
