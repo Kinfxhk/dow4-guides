@@ -1021,7 +1021,7 @@ def footer(locale: str, disclaimer_html: str) -> str:
         f'<p class="foot-links"><a href="{page_url(locale, "disclaimer")}">{esc(ui["more"])}</a>'
         f'<a href="{page_url(locale, "badge-legend")}">{esc(UI[locale]["groups"]["reference"])}</a>'
         f'<a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a></p>'
-        f'<p class="credit">{esc(ui["credit"])}'
+        f'<p class="credit">{esc(ui["credit"])} '
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">@sc2nohope</a></p>'
         f'<p class="foot-small">{esc(ui["footer_note"])}</p></footer>'
     )
