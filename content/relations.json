@@ -1,0 +1,654 @@
+{
+  "dow4": {
+    "overview": [
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "release-editions"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow1"
+      }
+    ],
+    "release-editions": [
+      {
+        "kind": "dow4",
+        "slug": "overview"
+      },
+      {
+        "kind": "dow4",
+        "slug": "system-reqs"
+      },
+      {
+        "kind": "dow4",
+        "slug": "official-updates"
+      },
+      {
+        "kind": "dow4",
+        "slug": "campaign"
+      }
+    ],
+    "system-reqs": [
+      {
+        "kind": "dow4",
+        "slug": "overview"
+      },
+      {
+        "kind": "dow4",
+        "slug": "release-editions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "official-updates"
+      },
+      {
+        "kind": "dow4",
+        "slug": "controls"
+      }
+    ],
+    "gameplay-basics": [
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "controls"
+      },
+      {
+        "kind": "dow4",
+        "slug": "skirmish-multiplayer"
+      },
+      {
+        "kind": "dow4",
+        "slug": "developer-ama"
+      }
+    ],
+    "controls": [
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "dow4",
+        "slug": "skirmish-multiplayer"
+      },
+      {
+        "kind": "dow4",
+        "slug": "army-painter"
+      },
+      {
+        "kind": "archive",
+        "slug": "controls-hotkeys"
+      }
+    ],
+    "characters-story": [
+      {
+        "kind": "dow4",
+        "slug": "campaign"
+      },
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      }
+    ],
+    "campaign": [
+      {
+        "kind": "dow4",
+        "slug": "characters-story"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "dev-diaries"
+      },
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      }
+    ],
+    "dev-diaries": [
+      {
+        "kind": "dow4",
+        "slug": "developer-ama"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "campaign"
+      },
+      {
+        "kind": "dow4",
+        "slug": "official-updates"
+      }
+    ],
+    "developer-ama": [
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "dow4",
+        "slug": "dev-diaries"
+      }
+    ],
+    "factions": [
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "dow4",
+        "slug": "units-codex"
+      },
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      }
+    ],
+    "commanders-equipment": [
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "units-codex"
+      },
+      {
+        "kind": "dow4",
+        "slug": "last-stand"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      }
+    ],
+    "units-codex": [
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      }
+    ],
+    "last-stand": [
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "dow4",
+        "slug": "skirmish-multiplayer"
+      },
+      {
+        "kind": "dow4",
+        "slug": "not-yet-confirmed"
+      },
+      {
+        "kind": "archive",
+        "slug": "last-stand-classic"
+      }
+    ],
+    "skirmish-multiplayer": [
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "last-stand"
+      },
+      {
+        "kind": "dow4",
+        "slug": "competitive"
+      }
+    ],
+    "army-painter": [
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "controls"
+      },
+      {
+        "kind": "dow4",
+        "slug": "developer-ama"
+      },
+      {
+        "kind": "dow4",
+        "slug": "official-updates"
+      }
+    ],
+    "reviews": [
+      {
+        "kind": "dow4",
+        "slug": "overview"
+      },
+      {
+        "kind": "dow4",
+        "slug": "campaign"
+      },
+      {
+        "kind": "dow4",
+        "slug": "official-updates"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-reviews"
+      }
+    ],
+    "not-yet-confirmed": [
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "dow4",
+        "slug": "last-stand"
+      },
+      {
+        "kind": "dow4",
+        "slug": "competitive"
+      },
+      {
+        "kind": "dow4",
+        "slug": "developer-ama"
+      }
+    ],
+    "official-updates": [
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "release-editions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "reviews"
+      },
+      {
+        "kind": "dow4",
+        "slug": "competitive"
+      }
+    ],
+    "competitive": [
+      {
+        "kind": "dow4",
+        "slug": "skirmish-multiplayer"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "official-updates"
+      },
+      {
+        "kind": "dow4",
+        "slug": "units-codex"
+      }
+    ],
+    "badge-legend": [
+      {
+        "kind": "dow4",
+        "slug": "disclaimer"
+      },
+      {
+        "kind": "dow4",
+        "slug": "not-yet-confirmed"
+      },
+      {
+        "kind": "dow4",
+        "slug": "dev-diaries"
+      },
+      {
+        "kind": "dow4",
+        "slug": "developer-ama"
+      }
+    ],
+    "disclaimer": [
+      {
+        "kind": "dow4",
+        "slug": "badge-legend"
+      },
+      {
+        "kind": "dow4",
+        "slug": "overview"
+      },
+      {
+        "kind": "dow4",
+        "slug": "reviews"
+      },
+      {
+        "kind": "dow4",
+        "slug": "not-yet-confirmed"
+      }
+    ]
+  },
+  "archive": {
+    "dow1": [
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-modes"
+      },
+      {
+        "kind": "archive",
+        "slug": "definitive-edition"
+      },
+      {
+        "kind": "dow4",
+        "slug": "characters-story"
+      }
+    ],
+    "winter-assault": [
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      },
+      {
+        "kind": "dow4",
+        "slug": "characters-story"
+      },
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      }
+    ],
+    "dark-crusade": [
+      {
+        "kind": "dow4",
+        "slug": "factions"
+      },
+      {
+        "kind": "dow4",
+        "slug": "characters-story"
+      },
+      {
+        "kind": "archive",
+        "slug": "winter-assault"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      }
+    ],
+    "soulstorm": [
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-modes"
+      },
+      {
+        "kind": "archive",
+        "slug": "definitive-edition"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      }
+    ],
+    "definitive-edition": [
+      {
+        "kind": "archive",
+        "slug": "dow1"
+      },
+      {
+        "kind": "archive",
+        "slug": "winter-assault"
+      },
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      },
+      {
+        "kind": "archive",
+        "slug": "soulstorm"
+      }
+    ],
+    "dow2": [
+      {
+        "kind": "archive",
+        "slug": "chaos-rising"
+      },
+      {
+        "kind": "archive",
+        "slug": "retribution"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      },
+      {
+        "kind": "dow4",
+        "slug": "characters-story"
+      }
+    ],
+    "chaos-rising": [
+      {
+        "kind": "archive",
+        "slug": "dow2"
+      },
+      {
+        "kind": "archive",
+        "slug": "retribution"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      },
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      }
+    ],
+    "retribution": [
+      {
+        "kind": "archive",
+        "slug": "dow2"
+      },
+      {
+        "kind": "archive",
+        "slug": "chaos-rising"
+      },
+      {
+        "kind": "archive",
+        "slug": "last-stand-classic"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      }
+    ],
+    "last-stand-classic": [
+      {
+        "kind": "dow4",
+        "slug": "last-stand"
+      },
+      {
+        "kind": "archive",
+        "slug": "retribution"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-modes"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow2"
+      }
+    ],
+    "dow3": [
+      {
+        "kind": "archive",
+        "slug": "series-reviews"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-modes"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-characters"
+      },
+      {
+        "kind": "dow4",
+        "slug": "reviews"
+      }
+    ],
+    "series-modes": [
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "dow4",
+        "slug": "skirmish-multiplayer"
+      },
+      {
+        "kind": "dow4",
+        "slug": "last-stand"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow2"
+      }
+    ],
+    "series-characters": [
+      {
+        "kind": "dow4",
+        "slug": "characters-story"
+      },
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow2"
+      },
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      }
+    ],
+    "series-reviews": [
+      {
+        "kind": "dow4",
+        "slug": "reviews"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow1"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow3"
+      },
+      {
+        "kind": "archive",
+        "slug": "soulstorm"
+      }
+    ],
+    "controls-hotkeys": [
+      {
+        "kind": "dow4",
+        "slug": "controls"
+      },
+      {
+        "kind": "dow4",
+        "slug": "gameplay-basics"
+      },
+      {
+        "kind": "archive",
+        "slug": "equipment"
+      },
+      {
+        "kind": "archive",
+        "slug": "series-modes"
+      }
+    ],
+    "equipment": [
+      {
+        "kind": "dow4",
+        "slug": "commanders-equipment"
+      },
+      {
+        "kind": "archive",
+        "slug": "controls-hotkeys"
+      },
+      {
+        "kind": "archive",
+        "slug": "dark-crusade"
+      },
+      {
+        "kind": "archive",
+        "slug": "dow2"
+      }
+    ]
+  }
+}

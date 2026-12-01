@@ -1,0 +1,2061 @@
+{
+  "entries": [
+    {
+      "id": "cyrus",
+      "name": {
+        "zh-Hant": "Captain Cyrus",
+        "zh-Hans": "Captain Cyrus",
+        "en": "Captain Cyrus",
+        "ja": "Captain Cyrus",
+        "ko": "Captain Cyrus"
+      },
+      "kind": "commander",
+      "faction": "space-marines",
+      "subfaction": "Blood Ravens",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "Blood Ravens 的潛行／遠程指揮官。與 Jonah Orion 前往 Kronus。",
+        "zh-Hans": "Blood Ravens 的潜行／远程指挥官。与 Jonah Orion 前往 Kronus。",
+        "en": "Blood Ravens stealth and ranged commander. He goes to Kronus with Jonah Orion.",
+        "ja": "Blood Ravens の潜伏／遠隔指揮官。Jonah Orion と Kronus へ向かう。",
+        "ko": "Blood Ravens의 잠행／원거리 커맨더. Jonah Orion과 함께 Kronus로 간다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "潛行／遠程。",
+          "Blood Ravens 人手不足，任務偏小衝突、敵後偵察、精確打擊。"
+        ],
+        "zh-Hans": [
+          "潜行／远程。",
+          "Blood Ravens 人手不足，任务偏小冲突、敌后侦察、精确打击。"
+        ],
+        "en": [
+          "Stealth and ranged.",
+          "The Blood Ravens are under-strength. Their missions lean toward smaller fights, reconnaissance behind the lines, and precision strikes."
+        ],
+        "ja": [
+          "潜伏／遠隔。",
+          "Blood Ravens は人手不足。任務は小規模な交戦、敵後方の偵察、精密打撃に寄る。"
+        ],
+        "ko": [
+          "잠행／원거리.",
+          "Blood Ravens는 인력이 부족하다. 임무는 작은 교전, 적후 정찰, 정밀 타격 쪽이다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：分散戰鬥、打消耗、切斷資源點，尤其是 Power。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：分散战斗、打消耗、切断资源点，尤其是 Power。公开页没有单独的对敌表。",
+        "en": "Official counterplay: force multiple fights, trade efficiently, and deny resource points, especially Power. No separate counterplay table is published.",
+        "ja": "公式の対処方：複数の交戦に分散させ、消耗させ、資源点、特に Power を断つ。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 교전을 분산하고, 소모전으로 끌고, 자원 지점 특히 Power를 끊는다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "派系：Blood Ravens",
+            "zh-Hans": "阵营：Blood Ravens",
+            "en": "Factions: Blood Ravens",
+            "ja": "勢力：Blood Ravens",
+            "ko": "진영: Blood Ravens"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "與 Jonah 前往 Kronus",
+            "zh-Hans": "与 Jonah 前往 Kronus",
+            "en": "Goes to Kronus with Jonah",
+            "ja": "Jonah と Kronus へ",
+            "ko": "Jonah와 Kronus로"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        },
+        {
+          "label": {
+            "zh-Hant": "系列人物檔：DoW2 小隊",
+            "zh-Hans": "系列人物档：DoW2 小队",
+            "en": "Series characters: DoW2 squad",
+            "ja": "シリーズ人物：DoW2 分隊",
+            "ko": "시리즈 인물: DoW2 분대"
+          },
+          "kind": "archive",
+          "slug": "series-characters"
+        },
+        {
+          "label": {
+            "zh-Hant": "Dawn of War II 戰役",
+            "zh-Hans": "Dawn of War II 战役",
+            "en": "Dawn of War II campaign",
+            "ja": "Dawn of War II キャンペーン",
+            "ko": "Dawn of War II 캠페인"
+          },
+          "kind": "archive",
+          "slug": "dow2"
+        },
+        {
+          "label": {
+            "zh-Hant": "Chaos Rising：原班小隊可受腐化影響",
+            "zh-Hans": "Chaos Rising：原班小队可受腐化影响",
+            "en": "Chaos Rising: the returning squad can be corrupted",
+            "ja": "Chaos Rising：元の分隊が腐化し得る",
+            "ko": "Chaos Rising: 원래 분대가 타락할 수 있음"
+          },
+          "kind": "archive",
+          "slug": "chaos-rising"
+        },
+        {
+          "label": {
+            "zh-Hant": "Retribution Space Marine 線有 Scout Sergeant Cyrus",
+            "zh-Hans": "Retribution Space Marine 线有 Scout Sergeant Cyrus",
+            "en": "Retribution Space Marine line includes Scout Sergeant Cyrus",
+            "ja": "Retribution のスペースマリーン編に Scout Sergeant Cyrus",
+            "ko": "Retribution Space Marine 선에 Scout Sergeant Cyrus"
+          },
+          "kind": "archive",
+          "slug": "retribution"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "characters-story",
+        "dow2",
+        "chaos-rising",
+        "retribution",
+        "series-characters"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
+      ]
+    },
+    {
+      "id": "jonah-orion",
+      "name": {
+        "zh-Hant": "Chief Librarian Jonah Orion",
+        "zh-Hans": "Chief Librarian Jonah Orion",
+        "en": "Chief Librarian Jonah Orion",
+        "ja": "Chief Librarian Jonah Orion",
+        "ko": "Chief Librarian Jonah Orion"
+      },
+      "kind": "commander",
+      "faction": "space-marines",
+      "subfaction": "Blood Ravens",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "Blood Ravens 的靈能指揮官。與 Cyrus 前往 Kronus。",
+        "zh-Hans": "Blood Ravens 的灵能指挥官。与 Cyrus 前往 Kronus。",
+        "en": "Blood Ravens psychic commander. He goes to Kronus with Cyrus.",
+        "ja": "Blood Ravens のサイキック指揮官。Cyrus と Kronus へ向かう。",
+        "ko": "Blood Ravens의 사이킥 커맨더. Cyrus와 함께 Kronus로 간다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "靈能。公開頁沒有列出具名靈能。"
+        ],
+        "zh-Hans": [
+          "灵能。公开页没有列出具名灵能。"
+        ],
+        "en": [
+          "Psychic. Published pages do not name individual powers."
+        ],
+        "ja": [
+          "サイキック。公開ページは個々の能力名を出していない。"
+        ],
+        "ko": [
+          "사이킥. 공개 페이지는 개별 능력 이름을 적지 않았다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：分散戰鬥、打消耗、切斷資源點，尤其是 Power。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：分散战斗、打消耗、切断资源点，尤其是 Power。公开页没有单独的对敌表。",
+        "en": "Official counterplay: force multiple fights, trade efficiently, and deny resource points, especially Power. No separate counterplay table is published.",
+        "ja": "公式の対処方：複数の交戦に分散させ、消耗させ、資源点、特に Power を断つ。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 교전을 분산하고, 소모전으로 끌고, 자원 지점 특히 Power를 끊는다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "派系：Blood Ravens",
+            "zh-Hans": "阵营：Blood Ravens",
+            "en": "Factions: Blood Ravens",
+            "ja": "勢力：Blood Ravens",
+            "ko": "진영: Blood Ravens"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "與 Cyrus 前往 Kronus",
+            "zh-Hans": "与 Cyrus 前往 Kronus",
+            "en": "Goes to Kronus with Cyrus",
+            "ja": "Cyrus と Kronus へ",
+            "ko": "Cyrus와 Kronus로"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        },
+        {
+          "label": {
+            "zh-Hant": "系列人物檔：DoW2 小隊，後加入",
+            "zh-Hans": "系列人物档：DoW2 小队，后加入",
+            "en": "Series characters: joins the DoW2 squad",
+            "ja": "シリーズ人物：DoW2 分隊に後から加入",
+            "ko": "시리즈 인물: DoW2 분대에 나중에 합류"
+          },
+          "kind": "archive",
+          "slug": "series-characters"
+        },
+        {
+          "label": {
+            "zh-Hant": "Dawn of War II 戰役",
+            "zh-Hans": "Dawn of War II 战役",
+            "en": "Dawn of War II campaign",
+            "ja": "Dawn of War II キャンペーン",
+            "ko": "Dawn of War II 캠페인"
+          },
+          "kind": "archive",
+          "slug": "dow2"
+        },
+        {
+          "label": {
+            "zh-Hant": "Chaos Rising：原班小隊可受腐化影響",
+            "zh-Hans": "Chaos Rising：原班小队可受腐化影响",
+            "en": "Chaos Rising: the returning squad can be corrupted",
+            "ja": "Chaos Rising：元の分隊が腐化し得る",
+            "ko": "Chaos Rising: 원래 분대가 타락할 수 있음"
+          },
+          "kind": "archive",
+          "slug": "chaos-rising"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "characters-story",
+        "dow2",
+        "chaos-rising",
+        "series-characters"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
+      ]
+    },
+    {
+      "id": "astoran",
+      "name": {
+        "zh-Hant": "Company Master Astoran",
+        "zh-Hans": "Company Master Astoran",
+        "en": "Company Master Astoran",
+        "ja": "Company Master Astoran",
+        "ko": "Company Master Astoran"
+      },
+      "kind": "commander",
+      "faction": "space-marines",
+      "subfaction": "Dark Angels",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "著 Terminator 甲帶領 Deathwing。較慢，像一支單人軍隊。",
+        "zh-Hans": "穿 Terminator 甲带领 Deathwing。较慢，像一支单人军队。",
+        "en": "Leads the Deathwing in Terminator armour. Slower, and closer to a one-man army.",
+        "ja": "ターミネーター装甲で Deathwing を率いる。遅く、一人軍隊に近い。",
+        "ko": "터미네이터 갑주로 Deathwing을 이끈다. 느리고, 일인 군대에 가깝다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "Terminator 甲。",
+          "Deathwing 慢，懲罰性高，Power Fist 打重單位。",
+          "Dark Angels 仍有完整的末日級火力，任務也照這個來寫。"
+        ],
+        "zh-Hans": [
+          "Terminator 甲。",
+          "Deathwing 慢，惩罚性高，Power Fist 打重单位。",
+          "Dark Angels 仍有完整的末日级火力，任务也照这个来写。"
+        ],
+        "en": [
+          "Terminator armour.",
+          "Deathwing is slow and punishing. Power fists hit heavy units.",
+          "The Dark Angels still have full apocalyptic firepower, and their missions reflect that."
+        ],
+        "ja": [
+          "ターミネーター装甲。",
+          "Deathwing は遅く、懲罰的で、Power Fist は重ユニットに向く。",
+          "Dark Angels は完全な終末級の火力を残し、任務もそれに沿う。"
+        ],
+        "ko": [
+          "터미네이터 갑주.",
+          "Deathwing은 느리고 징벌적이며, Power Fist는 중유닛을 친다.",
+          "Dark Angels는 완전한 종말급 화력을 유지하고, 임무도 그에 맞춘다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：分散戰鬥、打消耗、切斷資源點，尤其是 Power。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：分散战斗、打消耗、切断资源点，尤其是 Power。公开页没有单独的对敌表。",
+        "en": "Official counterplay: force multiple fights, trade efficiently, and deny resource points, especially Power. No separate counterplay table is published.",
+        "ja": "公式の対処方：複数の交戦に分散させ、消耗させ、資源点、特に Power を断つ。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 교전을 분산하고, 소모전으로 끌고, 자원 지점 특히 Power를 끊는다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "派系：Dark Angels／Deathwing",
+            "zh-Hans": "阵营：Dark Angels／Deathwing",
+            "en": "Factions: Dark Angels / Deathwing",
+            "ja": "勢力：Dark Angels／Deathwing",
+            "ko": "진영: Dark Angels／Deathwing"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "characters-story",
+        "last-stand"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines"
+      ]
+    },
+    {
+      "id": "ezrael",
+      "name": {
+        "zh-Hant": "Chaplain Ezrael",
+        "zh-Hans": "Chaplain Ezrael",
+        "en": "Chaplain Ezrael",
+        "ja": "Chaplain Ezrael",
+        "ko": "Chaplain Ezrael"
+      },
+      "kind": "commander",
+      "faction": "space-marines",
+      "subfaction": "Dark Angels",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "Ravenwing。騎 Raider-pattern bike，與電單車一起突擊。",
+        "zh-Hans": "Ravenwing。骑 Raider-pattern bike，与摩托车一起突击。",
+        "en": "Ravenwing. Strikes on a Raider-pattern bike with the bikes.",
+        "ja": "Ravenwing。Raider-pattern bike に乗り、バイクと共に突撃する。",
+        "ko": "Ravenwing. Raider-pattern bike를 타고 바이크와 함께 돌격한다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "騎 Raider-pattern bike。",
+          "Ravenwing 打了就走。"
+        ],
+        "zh-Hans": [
+          "骑 Raider-pattern bike。",
+          "Ravenwing 打了就走。"
+        ],
+        "en": [
+          "Rides a Raider-pattern bike.",
+          "Ravenwing hits and leaves."
+        ],
+        "ja": [
+          "Raider-pattern bike に乗る。",
+          "Ravenwing は打って離れる。"
+        ],
+        "ko": [
+          "Raider-pattern bike를 탄다.",
+          "Ravenwing은 치고 빠진다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：分散戰鬥、打消耗、切斷資源點，尤其是 Power。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：分散战斗、打消耗、切断资源点，尤其是 Power。公开页没有单独的对敌表。",
+        "en": "Official counterplay: force multiple fights, trade efficiently, and deny resource points, especially Power. No separate counterplay table is published.",
+        "ja": "公式の対処方：複数の交戦に分散させ、消耗させ、資源点、特に Power を断つ。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 교전을 분산하고, 소모전으로 끌고, 자원 지점 특히 Power를 끊는다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "派系：Ravenwing",
+            "zh-Hans": "阵营：Ravenwing",
+            "en": "Factions: Ravenwing",
+            "ja": "勢力：Ravenwing",
+            "ko": "진영: Ravenwing"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "characters-story",
+        "last-stand"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines"
+      ]
+    },
+    {
+      "id": "lion-el-jonson",
+      "name": {
+        "zh-Hant": "Lion El'Jonson",
+        "zh-Hans": "Lion El'Jonson",
+        "en": "Lion El'Jonson",
+        "ja": "Lion El'Jonson",
+        "ko": "Lion El'Jonson"
+      },
+      "kind": "commander",
+      "faction": "space-marines",
+      "subfaction": "Dark Angels",
+      "badge": "mixed",
+      "role": {
+        "zh-Hant": "小而關鍵的可玩角色，不是每關都上場。AMA 稱他不是 Commander，不能在多人使用，只是戰役裡的特別嘉賓。",
+        "zh-Hans": "小而关键的可玩角色，不是每关都上场。AMA 称他不是 Commander，不能在多人使用，只是战役里的特别嘉宾。",
+        "en": "A small but pivotal playable role, not in every mission. The AMA says he is not a Commander, is not playable in multiplayer, and is a campaign special guest.",
+        "ja": "小さく重要な操作可能役。全ミッションではない。AMA では Commander ではなく、マルチでは使えず、キャンペーンの特別ゲストとされる。",
+        "ko": "작지만 중요한 조작 가능 역할. 모든 임무는 아니다. AMA는 그가 Commander가 아니고, 멀티에서 쓸 수 없으며, 캠페인의 특별 손님이라고 한다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "官方深訪：不是每關都上場。",
+          "AMA 2，Elliott：只以有限、稀有的方式出現。",
+          "AMA 2，Jan：超出普通 Commander 的強度曲線。"
+        ],
+        "zh-Hans": [
+          "官方深访：不是每关都上场。",
+          "AMA 2，Elliott：只以有限、稀有的方式出现。",
+          "AMA 2，Jan：超出普通 Commander 的强度曲线。"
+        ],
+        "en": [
+          "Official deep dive: not in every mission.",
+          "AMA 2, Elliott: he appears only in a limited, rare way.",
+          "AMA 2, Jan: he sits off the normal Commander power curve."
+        ],
+        "ja": [
+          "公式深掘り：すべてのミッションではない。",
+          "AMA 2、Elliott：限られ、稀な形でしか出ない。",
+          "AMA 2、Jan：通常の Commander の強度曲線を外れる。"
+        ],
+        "ko": [
+          "공식 심층: 모든 임무는 아니다.",
+          "AMA 2, Elliott: 제한적이고 드문 방식으로만 나온다.",
+          "AMA 2, Jan: 일반 Commander의 강도 곡선을 벗어난다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "公開頁沒有對他的對敵表。AMA 寫明不能在多人使用，所以沒有多人對戰定位。",
+        "zh-Hans": "公开页没有对他的对敌表。AMA 写明不能在多人使用，所以没有多人对战定位。",
+        "en": "No counterplay table is published. The AMA says he cannot be used in multiplayer, so he has no multiplayer matchup role.",
+        "ja": "公開ページに対敵表はない。AMA はマルチで使えないとしており、対人の立ち位置はない。",
+        "ko": "공개 페이지에 상대표는 없다. AMA는 멀티에서 쓸 수 없다고 하므로, 대전 포지션은 없다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "開發者 AMA：特別嘉賓",
+            "zh-Hans": "开发者 AMA：特别嘉宾",
+            "en": "Developer AMA: special guest",
+            "ja": "開発者 AMA：特別ゲスト",
+            "ko": "개발자 AMA: 특별 손님"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        },
+        {
+          "label": {
+            "zh-Hant": "開發者 AMA 全文",
+            "zh-Hans": "开发者 AMA 全文",
+            "en": "Developer AMA notes",
+            "ja": "開発者 AMA 全文",
+            "ko": "개발자 AMA 전문"
+          },
+          "kind": "dow4",
+          "slug": "developer-ama"
+        }
+      ],
+      "related_slugs": [
+        "commanders-equipment",
+        "characters-story",
+        "developer-ama",
+        "factions"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/"
+      ]
+    },
+    {
+      "id": "gorgutz",
+      "name": {
+        "zh-Hant": "Warboss Gorgutz",
+        "zh-Hans": "Warboss Gorgutz",
+        "en": "Warboss Gorgutz",
+        "ja": "Warboss Gorgutz",
+        "ko": "Warboss Gorgutz"
+      },
+      "kind": "commander",
+      "faction": "orks",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "著 Mega Armour。軌道上伏擊 Blood Ravens。與 Guzcutta 在 Ork 線一開始就爭誰是最大的 Boss。",
+        "zh-Hans": "穿 Mega Armour。轨道上伏击 Blood Ravens。与 Guzcutta 在 Ork 线一开始就争谁是最大的 Boss。",
+        "en": "Wears Mega Armour. Ambushes the Blood Ravens in orbit. He and Guzcutta contest who is the biggest boss from the start of the Ork line.",
+        "ja": "Mega Armour を着る。軌道上で Blood Ravens を伏撃する。Guzcutta と、Ork 編の最初から最大のボスを争う。",
+        "ko": "Mega Armour를 입는다. 궤도에서 Blood Ravens를 매복한다. Guzcutta와 Ork 선 시작부터 누가 가장 큰 보스인지를 다툰다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "較慢但強。",
+          "I'm Out of Here：自己傳送走，Gretchin 留下炸彈。"
+        ],
+        "zh-Hans": [
+          "较慢但强。",
+          "I'm Out of Here：自己传送走，Gretchin 留下炸弹。"
+        ],
+        "en": [
+          "Slower, and strong.",
+          "I'm Out of Here: he teleports away, and a Gretchin leaves a bomb."
+        ],
+        "ja": [
+          "遅いが強い。",
+          "I'm Out of Here：自身がテレポートし、Gretchin が爆弾を残す。"
+        ],
+        "ko": [
+          "느리지만 강하다.",
+          "I'm Out of Here: 자신이 순간이동하고, Gretchin이 폭탄을 남긴다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：單個單位，尤其遠程，不是強項。建築有武裝，但是比較容易拆。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：单个单位，尤其远程，不是强项。建筑有武装，但是比较容易拆。公开页没有单独的对敌表。",
+        "en": "Official counterplay: individual units, especially ranged ones, are not the strength. Buildings are armed but relatively easy to destroy. No separate counterplay table is published.",
+        "ja": "公式の対処方：単体、特に遠隔は強みではない。建物は武装しているが、比較的壊しやすい。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 개별 유닛, 특히 원거리는 강점이 아니다. 건물은 무장이 있으나 비교적 부수기 쉽다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "派系：Orks",
+            "zh-Hans": "阵营：Orks",
+            "en": "Factions: Orks",
+            "ja": "勢力：Orks",
+            "ko": "진영: Orks"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "軌道伏擊 Blood Ravens",
+            "zh-Hans": "轨道伏击 Blood Ravens",
+            "en": "Orbital ambush on the Blood Ravens",
+            "ja": "軌道上で Blood Ravens を伏撃",
+            "ko": "궤도에서 Blood Ravens 매복"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        },
+        {
+          "label": {
+            "zh-Hant": "系列人物檔：Winter Assault／Dark Crusade，打贏 Green Coast 後逃離 Kronus",
+            "zh-Hans": "系列人物档：Winter Assault／Dark Crusade，打赢 Green Coast 后逃离 Kronus",
+            "en": "Series characters: Winter Assault / Dark Crusade; flees Kronus after Green Coast",
+            "ja": "シリーズ人物：Winter Assault／Dark Crusade。Green Coast 後に Kronus を脱出",
+            "ko": "시리즈 인물: Winter Assault／Dark Crusade. Green Coast 후 Kronus를 탈출"
+          },
+          "kind": "archive",
+          "slug": "series-characters"
+        },
+        {
+          "label": {
+            "zh-Hant": "Winter Assault：後續再出現於 Dark Crusade",
+            "zh-Hans": "Winter Assault：后续再出现于 Dark Crusade",
+            "en": "Winter Assault: appears again in Dark Crusade",
+            "ja": "Winter Assault：その後 Dark Crusade に再登場",
+            "ko": "Winter Assault: 이후 Dark Crusade에 다시 등장"
+          },
+          "kind": "archive",
+          "slug": "winter-assault"
+        },
+        {
+          "label": {
+            "zh-Hant": "Dark Crusade：Kronus",
+            "zh-Hans": "Dark Crusade：Kronus",
+            "en": "Dark Crusade: Kronus",
+            "ja": "Dark Crusade：Kronus",
+            "ko": "Dark Crusade: Kronus"
+          },
+          "kind": "archive",
+          "slug": "dark-crusade"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "characters-story",
+        "winter-assault",
+        "dark-crusade",
+        "series-characters"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe",
+        "https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/"
+      ]
+    },
+    {
+      "id": "guzcutta",
+      "name": {
+        "zh-Hant": "Beastboss Guzcutta",
+        "zh-Hans": "Beastboss Guzcutta",
+        "en": "Beastboss Guzcutta",
+        "ja": "Beastboss Guzcutta",
+        "ko": "Beastboss Guzcutta"
+      },
+      "kind": "commander",
+      "faction": "orks",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "官方稱本質上是兩單位合一。已在地面獵殺人類部隊。與 Gorgutz 在 Ork 線一開始就對立。",
+        "zh-Hans": "官方称本质上是两单位合一。已在地面猎杀人类部队。与 Gorgutz 在 Ork 线一开始就对立。",
+        "en": "Officially, essentially two units in one. Already hunting human forces on the ground. Opposed to Gorgutz from the start of the Ork line.",
+        "ja": "公式は実質2ユニット一体とする。すでに地上で人類部隊を狩っている。Ork 編の最初から Gorgutz と対立する。",
+        "ko": "공식은 본질적으로 두 유닛이 하나라고 한다. 이미 지상에서 인간 부대를 사냥한다. Ork 선 시작부터 Gorgutz와 맞선다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "本質上是兩單位合一。",
+          "戰役後段解鎖，可騎 Squigosaur。"
+        ],
+        "zh-Hans": [
+          "本质上是两单位合一。",
+          "战役后段解锁，可骑 Squigosaur。"
+        ],
+        "en": [
+          "Essentially two units in one.",
+          "A rideable Squigosaur unlocks later in the campaign."
+        ],
+        "ja": [
+          "実質2ユニット一体。",
+          "キャンペーン後半に、乗れる Squigosaur が解除される。"
+        ],
+        "ko": [
+          "본질적으로 두 유닛이 하나.",
+          "캠페인 후반에 탈 수 있는 Squigosaur가 해금된다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：單個單位，尤其遠程，不是強項。建築有武裝，但是比較容易拆。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：单个单位，尤其远程，不是强项。建筑有武装，但是比较容易拆。公开页没有单独的对敌表。",
+        "en": "Official counterplay: individual units, especially ranged ones, are not the strength. Buildings are armed but relatively easy to destroy. No separate counterplay table is published.",
+        "ja": "公式の対処方：単体、特に遠隔は強みではない。建物は武装しているが、比較的壊しやすい。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 개별 유닛, 특히 원거리는 강점이 아니다. 건물은 무장이 있으나 비교적 부수기 쉽다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "派系：Orks",
+            "zh-Hans": "阵营：Orks",
+            "en": "Factions: Orks",
+            "ja": "勢力：Orks",
+            "ko": "진영: Orks"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "地面獵殺人類部隊",
+            "zh-Hans": "地面猎杀人类部队",
+            "en": "Hunting human forces on the ground",
+            "ja": "地上で人類部隊を狩る",
+            "ko": "지상에서 인간 부대를 사냥"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "characters-story",
+        "last-stand"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
+      ]
+    },
+    {
+      "id": "potentia-delta-9",
+      "name": {
+        "zh-Hant": "Potentia Delta-9",
+        "zh-Hans": "Potentia Delta-9",
+        "en": "Potentia Delta-9",
+        "ja": "Potentia Delta-9",
+        "ko": "Potentia Delta-9"
+      },
+      "kind": "commander",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "",
+      "badge": "mixed",
+      "role": {
+        "zh-Hant": "Technoarcheologist。官方拼法中間是空格。GamesRadar+ 寫成 Potentia-Delta-9，那不是官方名稱。",
+        "zh-Hans": "Technoarcheologist。官方拼法中间是空格。GamesRadar+ 写成 Potentia-Delta-9，那不是官方名称。",
+        "en": "Technoarcheologist. The official spelling uses a space. GamesRadar+ writes Potentia-Delta-9, which is not the official name.",
+        "ja": "Technoarcheologist。公式表記は間にスペース。GamesRadar+ は Potentia-Delta-9 と書くが、公式名ではない。",
+        "ko": "Technoarcheologist. 공식 표기는 가운데 공백이다. GamesRadar+는 Potentia-Delta-9로 쓰지만, 공식 이름이 아니다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可派伺服頭骨偵查。",
+          "配裝可走近戰或遠程。",
+          "第三方評測提到 Rad-Bombardment。這不是官方深訪用字。",
+          "戰役要選擇站在 Magos Dominus 一邊，還是跟 Potentia 決裂。公開正文沒有點出這位 Magos 的真名。"
+        ],
+        "zh-Hans": [
+          "可派伺服头骨侦查。",
+          "配装可走近战或远程。",
+          "第三方评测提到 Rad-Bombardment。这不是官方深访用字。",
+          "战役要选择站在 Magos Dominus 一边，还是跟 Potentia 决裂。公开正文没有点出这位 Magos 的真名。"
+        ],
+        "en": [
+          "Servo-skulls can scout.",
+          "The loadout can lean melee or ranged.",
+          "A third-party review mentions Rad-Bombardment. That wording is not in the official deep dive.",
+          "The campaign asks you to side with a Magos Dominus or break with Potentia. The published prose does not name that Magos."
+        ],
+        "ja": [
+          "サーボスカルで偵察できる。",
+          "編成は近接にも遠隔にも振れる。",
+          "第三者レビューは Rad-Bombardment に触れる。公式深掘りの用字ではない。",
+          "キャンペーンでは Magos Dominus 側に付くか、Potentia と決裂するかを選ぶ。公開本文はその Magos の個人名を出していない。"
+        ],
+        "ko": [
+          "서보 스컬로 정찰할 수 있다.",
+          "편성은 근접 또는 원거리로 갈 수 있다.",
+          "제3자 리뷰가 Rad-Bombardment를 언급한다. 공식 심층 용자가 아니다.",
+          "캠페인에서는 Magos Dominus 편에 설지, Potentia와 결렬할지를 고른다. 공개 본문은 그 Magos의 개인 이름을 밝히지 않았다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：不要企圖在產能上壓過他們。拆 Cogitator Relays 可削弱 Noosphere。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：不要企图在产能上压过他们。拆 Cogitator Relays 可削弱 Noosphere。公开页没有单独的对敌表。",
+        "en": "Official counterplay: do not try to outproduce them. Destroying Cogitator Relays weakens the Noosphere. No separate counterplay table is published.",
+        "ja": "公式の対処方：生産量で上回ろうとしない。Cogitator Relays を壊すと Noosphere を弱められる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 생산량으로 누르려 하지 말 것. Cogitator Relays를 부수면 Noosphere가 약해진다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "人物與劇情：已點名",
+            "zh-Hans": "人物与剧情：已点名",
+            "en": "Characters and story: named",
+            "ja": "人物と物語：名前あり",
+            "ko": "인물과 이야기: 이름 공개"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        },
+        {
+          "label": {
+            "zh-Hant": "評測拼法對照",
+            "zh-Hans": "评测拼法对照",
+            "en": "Review spelling note",
+            "ja": "レビュー表記の対照",
+            "ko": "리뷰 표기 대조"
+          },
+          "kind": "dow4",
+          "slug": "reviews"
+        }
+      ],
+      "related_slugs": [
+        "commanders-equipment",
+        "characters-story",
+        "factions",
+        "reviews",
+        "not-yet-confirmed"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
+        "https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/"
+      ]
+    },
+    {
+      "id": "sek-ix-23",
+      "name": {
+        "zh-Hant": "Sek-Ix-23",
+        "zh-Hans": "Sek-Ix-23",
+        "en": "Sek-Ix-23",
+        "ja": "Sek-Ix-23",
+        "ko": "Sek-Ix-23"
+      },
+      "kind": "commander",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "Skitarii Marshal。官方稱他是唯一由多個模型組成的 Commander。",
+        "zh-Hans": "Skitarii Marshal。官方称他是唯一由多个模型组成的 Commander。",
+        "en": "Skitarii Marshal. Officially the only Commander made of multiple models.",
+        "ja": "Skitarii Marshal。公式は、複数モデルで構成される唯一の Commander とする。",
+        "ko": "Skitarii Marshal. 공식은 여러 모델로 구성된 유일한 Commander라고 한다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "增益依附的單位，以及範圍內的單位。"
+        ],
+        "zh-Hans": [
+          "增益依附的单位，以及范围内的单位。"
+        ],
+        "en": [
+          "Buffs the attached unit and units in range."
+        ],
+        "ja": [
+          "付随するユニットと、範囲内のユニットを強化する。"
+        ],
+        "ko": [
+          "부착된 유닛과 범위 안 유닛을 강화한다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：不要企圖在產能上壓過他們。拆 Cogitator Relays 可削弱 Noosphere。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：不要企图在产能上压过他们。拆 Cogitator Relays 可削弱 Noosphere。公开页没有单独的对敌表。",
+        "en": "Official counterplay: do not try to outproduce them. Destroying Cogitator Relays weakens the Noosphere. No separate counterplay table is published.",
+        "ja": "公式の対処方：生産量で上回ろうとしない。Cogitator Relays を壊すと Noosphere を弱められる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 생산량으로 누르려 하지 말 것. Cogitator Relays를 부수면 Noosphere가 약해진다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "人物與劇情：已點名",
+            "zh-Hans": "人物与剧情：已点名",
+            "en": "Characters and story: named",
+            "ja": "人物と物語：名前あり",
+            "ko": "인물과 이야기: 이름 공개"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        }
+      ],
+      "related_slugs": [
+        "commanders-equipment",
+        "characters-story",
+        "factions",
+        "units-codex"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer"
+      ]
+    },
+    {
+      "id": "thothmek",
+      "name": {
+        "zh-Hant": "Chronomancer Thothmek",
+        "zh-Hans": "Chronomancer Thothmek",
+        "en": "Chronomancer Thothmek",
+        "ja": "Chronomancer Thothmek",
+        "ko": "Chronomancer Thothmek"
+      },
+      "kind": "commander",
+      "faction": "necrons",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "時間能力。想為王朝奪權。公開頁沒有列出具名時間技能。",
+        "zh-Hans": "时间能力。想为王朝夺权。公开页没有列出具名时间技能。",
+        "en": "Temporal abilities. Seeks power for the dynasty. Published pages do not name individual time powers.",
+        "ja": "時間の能力。王朝のために権力を求める。公開ページは個々の時間能力名を出していない。",
+        "ko": "시간 능력. 왕조를 위해 권력을 노린다. 공개 페이지는 개별 시간 기술 이름을 적지 않았다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "時間能力。",
+          "想為王朝奪權。"
+        ],
+        "zh-Hans": [
+          "时间能力。",
+          "想为王朝夺权。"
+        ],
+        "en": [
+          "Temporal abilities.",
+          "Seeks power for the dynasty."
+        ],
+        "ja": [
+          "時間の能力。",
+          "王朝のために権力を求める。"
+        ],
+        "ko": [
+          "시간 능력.",
+          "왕조를 위해 권력을 노린다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：集火擊殺，不要只打傷。半血仍能靠脫戰治療和 Resurrection Galleries 回來。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：集火击杀，不要只打伤。半血仍能靠脱战治疗和 Resurrection Galleries 回来。公开页没有单独的对敌表。",
+        "en": "Official counterplay: focus fire and kill. A wounded unit can still return through out-of-combat healing and Resurrection Galleries. No separate counterplay table is published.",
+        "ja": "公式の対処方：集中砲火で撃破し、傷つけるだけでは済ませない。半壊でも戦闘離脱の治療と Resurrection Galleries で戻れる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 집중 사격으로 죽일 것. 상처만 입히지 말 것. 반피여도 교전 이탈 치료와 Resurrection Galleries로 돌아온다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "人物與劇情：已點名",
+            "zh-Hans": "人物与剧情：已点名",
+            "en": "Characters and story: named",
+            "ja": "人物と物語：名前あり",
+            "ko": "인물과 이야기: 이름 공개"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        }
+      ],
+      "related_slugs": [
+        "commanders-equipment",
+        "characters-story",
+        "factions",
+        "dark-crusade"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer"
+      ]
+    },
+    {
+      "id": "ahmnok",
+      "name": {
+        "zh-Hant": "Ahmnok",
+        "zh-Hans": "Ahmnok",
+        "en": "Ahmnok",
+        "ja": "Ahmnok",
+        "ko": "Ahmnok"
+      },
+      "kind": "commander",
+      "faction": "necrons",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "近戰利爪，少做遠距離操縱。",
+        "zh-Hans": "近战利爪，少做远距离操纵。",
+        "en": "Melee claws, and little long-range manipulation.",
+        "ja": "近接の鉤爪。遠距離の操作は少ない。",
+        "ko": "근접 발톱. 원거리 조작은 적다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "近戰利爪。",
+          "少做遠距離操縱。"
+        ],
+        "zh-Hans": [
+          "近战利爪。",
+          "少做远距离操纵。"
+        ],
+        "en": [
+          "Melee claws.",
+          "Little long-range manipulation."
+        ],
+        "ja": [
+          "近接の鉤爪。",
+          "遠距離の操作は少ない。"
+        ],
+        "ko": [
+          "근접 발톱.",
+          "원거리 조작은 적다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：集火擊殺，不要只打傷。半血仍能靠脫戰治療和 Resurrection Galleries 回來。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：集火击杀，不要只打伤。半血仍能靠脱战治疗和 Resurrection Galleries 回来。公开页没有单独的对敌表。",
+        "en": "Official counterplay: focus fire and kill. A wounded unit can still return through out-of-combat healing and Resurrection Galleries. No separate counterplay table is published.",
+        "ja": "公式の対処方：集中砲火で撃破し、傷つけるだけでは済ませない。半壊でも戦闘離脱の治療と Resurrection Galleries で戻れる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 집중 사격으로 죽일 것. 상처만 입히지 말 것. 반피여도 교전 이탈 치료와 Resurrection Galleries로 돌아온다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "指揮官與裝備",
+            "zh-Hans": "指挥官与装备",
+            "en": "Commanders and equipment",
+            "ja": "指揮官と装備",
+            "ko": "커맨더와 장비"
+          },
+          "kind": "dow4",
+          "slug": "commanders-equipment"
+        },
+        {
+          "label": {
+            "zh-Hant": "人物與劇情：已點名",
+            "zh-Hans": "人物与剧情：已点名",
+            "en": "Characters and story: named",
+            "ja": "人物と物語：名前あり",
+            "ko": "인물과 이야기: 이름 공개"
+          },
+          "kind": "dow4",
+          "slug": "characters-story"
+        }
+      ],
+      "related_slugs": [
+        "commanders-equipment",
+        "characters-story",
+        "factions",
+        "dark-crusade"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer"
+      ]
+    },
+    {
+      "id": "infiltrators-eliminators",
+      "name": {
+        "zh-Hant": "Infiltrators 與 Eliminators",
+        "zh-Hans": "Infiltrators 与 Eliminators",
+        "en": "Infiltrators and Eliminators",
+        "ja": "Infiltrators と Eliminators",
+        "ko": "Infiltrators와 Eliminators"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "",
+      "badge": "mixed",
+      "role": {
+        "zh-Hant": "兩個 Chapter 共用的遠程單位。保持距離時可隱形。",
+        "zh-Hans": "两个 Chapter 共用的远程单位。保持距离时可隐形。",
+        "en": "Ranged units shared by the two Chapters. They can stay stealthed at range.",
+        "ja": "二つの Chapter が共有する遠隔ユニット。距離を保てばステルスになれる。",
+        "ko": "두 Chapter가 공유하는 원거리 유닛. 거리를 유지하면 은폐할 수 있다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "一個佔點，一個狙擊。",
+          "保持距離時可隱形。"
+        ],
+        "zh-Hans": [
+          "一个占点，一个狙击。",
+          "保持距离时可隐形。"
+        ],
+        "en": [
+          "One captures, one snipes.",
+          "They can stay stealthed at range."
+        ],
+        "ja": [
+          "一方は確保、一方は狙撃。",
+          "距離を保てばステルスになれる。"
+        ],
+        "ko": [
+          "하나는 점령, 하나는 저격.",
+          "거리를 유지하면 은폐할 수 있다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對 Space Marines 的提示仍是分散、打消耗、切斷 Power。AMA 1：潛行單位在攻擊或進入偵測範圍之前不顯形；顯形後遠程傷害減少。當時沒有專職偵測單位，任何單位都能偵測。",
+        "zh-Hans": "官方对 Space Marines 的提示仍是分散、打消耗、切断 Power。AMA 1：潜行单位在攻击或进入侦测范围之前不显形；显形后远程伤害减少。当时没有专职侦测单位，任何单位都能侦测。",
+        "en": "The official Space Marine note is still to force multiple fights, trade, and deny Power. AMA 1: a stealthed unit stays hidden until it attacks or enters detection range; once revealed, its ranged damage is reduced. At that time there was no dedicated detector. Any unit could detect.",
+        "ja": "公式の Space Marines 向け対処方は、分散、消耗、Power の切断のまま。AMA 1：ステルスは攻撃するか検知範囲に入るまで姿を現さない。露見後は遠隔ダメージが減る。当時、専任の検知ユニットはなく、どのユニットも検知できた。",
+        "ko": "공식의 Space Marines 상대법은 여전히 분산, 소모, Power 차단이다. AMA 1: 잠행 유닛은 공격하거나 탐지 범위에 들어가기 전에는 드러나지 않는다. 드러난 뒤 원거리 피해가 줄어든다. 당시 전담 탐지 유닛은 없었고, 어떤 유닛이든 탐지할 수 있었다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Space Marines",
+            "zh-Hans": "阵营：Space Marines",
+            "en": "Factions: Space Marines",
+            "ja": "勢力：Space Marines",
+            "ko": "진영: Space Marines"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "核心規則：潛行偵測",
+            "zh-Hans": "核心规则：潜行侦测",
+            "en": "Core rules: stealth detection",
+            "ja": "基本ルール：ステルス検知",
+            "ko": "핵심 규칙: 잠행 탐지"
+          },
+          "kind": "dow4",
+          "slug": "gameplay-basics"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "developer-ama",
+        "commanders-equipment"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
+        "https://www.deepsilver.com/games/dawn-of-war-iv",
+        "https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/"
+      ]
+    },
+    {
+      "id": "knight-castellan",
+      "name": {
+        "zh-Hant": "Knight Castellan",
+        "zh-Hans": "Knight Castellan",
+        "en": "Knight Castellan",
+        "ja": "Knight Castellan",
+        "ko": "Knight Castellan"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "House Raven",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "經 House Raven，以 Drop Keeps 進場。",
+        "zh-Hans": "经 House Raven，以 Drop Keeps 进场。",
+        "en": "Arrives through Drop Keeps, via House Raven.",
+        "ja": "House Raven 経由で、Drop Keeps から入場する。",
+        "ko": "House Raven을 거쳐 Drop Keeps로 등장한다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "經 House Raven。",
+          "以 Drop Keeps 進場。"
+        ],
+        "zh-Hans": [
+          "经 House Raven。",
+          "以 Drop Keeps 进场。"
+        ],
+        "en": [
+          "Via House Raven.",
+          "Arrives through Drop Keeps."
+        ],
+        "ja": [
+          "House Raven 経由。",
+          "Drop Keeps から入場する。"
+        ],
+        "ko": [
+          "House Raven을 거친다.",
+          "Drop Keeps로 등장한다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：不要企圖在產能上壓過他們。拆 Cogitator Relays 可削弱 Noosphere。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：不要企图在产能上压过他们。拆 Cogitator Relays 可削弱 Noosphere。公开页没有单独的对敌表。",
+        "en": "Official counterplay: do not try to outproduce them. Destroying Cogitator Relays weakens the Noosphere. No separate counterplay table is published.",
+        "ja": "公式の対処方：生産量で上回ろうとしない。Cogitator Relays を壊すと Noosphere を弱められる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 생산량으로 누르려 하지 말 것. Cogitator Relays를 부수면 Noosphere가 약해진다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Adeptus Mechanicus",
+            "zh-Hans": "阵营：Adeptus Mechanicus",
+            "en": "Factions: Adeptus Mechanicus",
+            "ja": "勢力：Adeptus Mechanicus",
+            "ko": "진영: Adeptus Mechanicus"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "gameplay-basics"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "skitarii-rangers-ruststalkers",
+      "name": {
+        "zh-Hant": "Skitarii Rangers 與 Ruststalkers",
+        "zh-Hans": "Skitarii Rangers 与 Ruststalkers",
+        "en": "Skitarii Rangers and Ruststalkers",
+        "ja": "Skitarii Rangers と Ruststalkers",
+        "ko": "Skitarii Rangers와 Ruststalkers"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "官方深訪的搭配：Ruststalkers 誘敵近戰，Skitarii Rangers 在遠處輸出。公開頁寫 Ruststalkers，沒有再加姓氏。",
+        "zh-Hans": "官方深访的搭配：Ruststalkers 诱敌近战，Skitarii Rangers 在远处输出。公开页写 Ruststalkers，没有再加姓氏。",
+        "en": "The official pairing: Ruststalkers pull enemies into melee, and Skitarii Rangers deal damage at distance. The published page says Ruststalkers, with no further surname.",
+        "ja": "公式深掘りの組み合わせ：Ruststalkers が近接へ誘い、Skitarii Rangers が遠距離で出す。公開ページは Ruststalkers と書き、姓は足していない。",
+        "ko": "공식 심층의 조합: Ruststalkers가 근접으로 끌어들이고, Skitarii Rangers가 원거리에서 피해를 낸다. 공개 페이지는 Ruststalkers라고만 쓰고, 성을 붙이지 않았다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "Ruststalkers 把敵人誘進近戰。",
+          "Skitarii Rangers 在遠處輸出。"
+        ],
+        "zh-Hans": [
+          "Ruststalkers 把敌人诱进近战。",
+          "Skitarii Rangers 在远处输出。"
+        ],
+        "en": [
+          "Ruststalkers pull enemies into melee.",
+          "Skitarii Rangers deal damage at distance."
+        ],
+        "ja": [
+          "Ruststalkers は敵を近接へ誘う。",
+          "Skitarii Rangers は遠距離でダメージを出す。"
+        ],
+        "ko": [
+          "Ruststalkers는 적을 근접으로 끌어들인다.",
+          "Skitarii Rangers는 원거리에서 피해를 낸다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：不要企圖在產能上壓過他們。拆 Cogitator Relays 可削弱 Noosphere。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：不要企图在产能上压过他们。拆 Cogitator Relays 可削弱 Noosphere。公开页没有单独的对敌表。",
+        "en": "Official counterplay: do not try to outproduce them. Destroying Cogitator Relays weakens the Noosphere. No separate counterplay table is published.",
+        "ja": "公式の対処方：生産量で上回ろうとしない。Cogitator Relays を壊すと Noosphere を弱められる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 생산량으로 누르려 하지 말 것. Cogitator Relays를 부수면 Noosphere가 약해진다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Adeptus Mechanicus",
+            "zh-Hans": "阵营：Adeptus Mechanicus",
+            "en": "Factions: Adeptus Mechanicus",
+            "ja": "勢力：Adeptus Mechanicus",
+            "ko": "진영: Adeptus Mechanicus"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "gameplay-basics"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "scarabs",
+      "name": {
+        "zh-Hant": "Scarabs",
+        "zh-Hans": "Scarabs",
+        "en": "Scarabs",
+        "ja": "Scarabs",
+        "ko": "Scarabs"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "便宜、較快，可近戰纏住遠程。",
+        "zh-Hans": "便宜、较快，可近战缠住远程。",
+        "en": "Cheap and fairly fast. They can tie up ranged units in melee.",
+        "ja": "安く、比較的速い。遠隔を近接で縛れる。",
+        "ko": "싸고 비교적 빠르다. 원거리 유닛을 근접으로 묶을 수 있다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "便宜、較快。",
+          "可近戰纏住遠程。"
+        ],
+        "zh-Hans": [
+          "便宜、较快。",
+          "可近战缠住远程。"
+        ],
+        "en": [
+          "Cheap and fairly fast.",
+          "Can tie up ranged units."
+        ],
+        "ja": [
+          "安く、比較的速い。",
+          "遠隔を近接で縛れる。"
+        ],
+        "ko": [
+          "싸고 비교적 빠르다.",
+          "원거리 유닛을 근접으로 묶을 수 있다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：集火擊殺，不要只打傷。半血仍能靠脫戰治療和 Resurrection Galleries 回來。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：集火击杀，不要只打伤。半血仍能靠脱战治疗和 Resurrection Galleries 回来。公开页没有单独的对敌表。",
+        "en": "Official counterplay: focus fire and kill. A wounded unit can still return through out-of-combat healing and Resurrection Galleries. No separate counterplay table is published.",
+        "ja": "公式の対処方：集中砲火で撃破し、傷つけるだけでは済ませない。半壊でも戦闘離脱の治療と Resurrection Galleries で戻れる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 집중 사격으로 죽일 것. 상처만 입히지 말 것. 반피여도 교전 이탈 치료와 Resurrection Galleries로 돌아온다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Necrons",
+            "zh-Hans": "阵营：Necrons",
+            "en": "Factions: Necrons",
+            "ja": "勢力：Necrons",
+            "ko": "진영: Necrons"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "dark-crusade"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "deathmarks",
+      "name": {
+        "zh-Hant": "Deathmarks",
+        "zh-Hans": "Deathmarks",
+        "en": "Deathmarks",
+        "ja": "Deathmarks",
+        "ko": "Deathmarks"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "狙擊指揮官與精英。",
+        "zh-Hans": "狙击指挥官与精英。",
+        "en": "Snipe commanders and elites.",
+        "ja": "指揮官と精鋭を狙撃する。",
+        "ko": "커맨더와 정예를 저격한다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "狙擊指揮官與精英。"
+        ],
+        "zh-Hans": [
+          "狙击指挥官与精英。"
+        ],
+        "en": [
+          "Snipe commanders and elites."
+        ],
+        "ja": [
+          "指揮官と精鋭を狙撃する。"
+        ],
+        "ko": [
+          "커맨더와 정예를 저격한다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：集火擊殺，不要只打傷。半血仍能靠脫戰治療和 Resurrection Galleries 回來。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：集火击杀，不要只打伤。半血仍能靠脱战治疗和 Resurrection Galleries 回来。公开页没有单独的对敌表。",
+        "en": "Official counterplay: focus fire and kill. A wounded unit can still return through out-of-combat healing and Resurrection Galleries. No separate counterplay table is published.",
+        "ja": "公式の対処方：集中砲火で撃破し、傷つけるだけでは済ませない。半壊でも戦闘離脱の治療と Resurrection Galleries で戻れる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 집중 사격으로 죽일 것. 상처만 입히지 말 것. 반피여도 교전 이탈 치료와 Resurrection Galleries로 돌아온다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Necrons",
+            "zh-Hans": "阵营：Necrons",
+            "en": "Factions: Necrons",
+            "ja": "勢力：Necrons",
+            "ko": "진영: Necrons"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "commanders-equipment",
+        "dark-crusade"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "canoptek-spyders",
+      "name": {
+        "zh-Hant": "Canoptek Spyders",
+        "zh-Hans": "Canoptek Spyders",
+        "en": "Canoptek Spyders",
+        "ja": "Canoptek Spyders",
+        "ko": "Canoptek Spyders"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "可在地圖任何位置建 Tomb Pylons，用位移補 Necrons 的慢。",
+        "zh-Hans": "可在地图任何位置建 Tomb Pylons，用位移补 Necrons 的慢。",
+        "en": "Can place Tomb Pylons anywhere, offsetting Necron slowness with translocation.",
+        "ja": "地図のどこにでも Tomb Pylons を置け、転位で Necrons の遅さを補う。",
+        "ko": "맵 어디에나 Tomb Pylons를 놓을 수 있어, 전위로 Necrons의 느린 이동을 보완한다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可在地圖任何位置建 Tomb Pylons。",
+          "新的一片 Power Matrix。",
+          "也是從 Tomb Citadel 進場的單位的傳送目標。"
+        ],
+        "zh-Hans": [
+          "可在地图任何位置建 Tomb Pylons。",
+          "新的一片 Power Matrix。",
+          "也是从 Tomb Citadel 进场的单位的传送目标。"
+        ],
+        "en": [
+          "Can place Tomb Pylons anywhere on the map.",
+          "Each is a new patch of Power Matrix.",
+          "Also a teleport destination for units arriving from the Tomb Citadel."
+        ],
+        "ja": [
+          "地図のどこにでも Tomb Pylons を置ける。",
+          "新しい Power Matrix の一片。",
+          "Tomb Citadel から来るユニットの転送先でもある。"
+        ],
+        "ko": [
+          "맵 어디에나 Tomb Pylons를 놓을 수 있다.",
+          "새로운 Power Matrix 조각이다.",
+          "Tomb Citadel에서 들어오는 유닛의 전송 지점이기도 하다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：集火擊殺，不要只打傷。半血仍能靠脫戰治療和 Resurrection Galleries 回來。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：集火击杀，不要只打伤。半血仍能靠脱战治疗和 Resurrection Galleries 回来。公开页没有单独的对敌表。",
+        "en": "Official counterplay: focus fire and kill. A wounded unit can still return through out-of-combat healing and Resurrection Galleries. No separate counterplay table is published.",
+        "ja": "公式の対処方：集中砲火で撃破し、傷つけるだけでは済ませない。半壊でも戦闘離脱の治療と Resurrection Galleries で戻れる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 집중 사격으로 죽일 것. 상처만 입히지 말 것. 반피여도 교전 이탈 치료와 Resurrection Galleries로 돌아온다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Necrons",
+            "zh-Hans": "阵营：Necrons",
+            "en": "Factions: Necrons",
+            "ja": "勢力：Necrons",
+            "ko": "진영: Necrons"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "dark-crusade"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "armor-of-contempt",
+      "name": {
+        "zh-Hant": "Armor of Contempt",
+        "zh-Hans": "Armor of Contempt",
+        "en": "Armor of Contempt",
+        "ja": "Armor of Contempt",
+        "ko": "Armor of Contempt"
+      },
+      "kind": "mechanic",
+      "faction": "space-marines",
+      "subfaction": "",
+      "badge": "third",
+      "role": {
+        "zh-Hant": "TechRadar 對創意總監的專訪。不是官方深訪的對敵提示。",
+        "zh-Hans": "TechRadar 对创意总监的专访。不是官方深访的对敌提示。",
+        "en": "TechRadar interview with the creative director. Not an official deep-dive counterplay note.",
+        "ja": "TechRadar によるクリエイティブディレクターへのインタビュー。公式深掘りの対処方ではない。",
+        "ko": "TechRadar의 크리에이티브 디렉터 인터뷰. 공식 심층의 상대법이 아니다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "Space Marines 擊殺敵人，或失去一名隊員，會累積 Contempt。",
+          "受到的傷害先消耗 Contempt，再扣生命值。"
+        ],
+        "zh-Hans": [
+          "Space Marines 击杀敌人，或失去一名队员，会累积 Contempt。",
+          "受到的伤害先消耗 Contempt，再扣生命值。"
+        ],
+        "en": [
+          "Contempt builds when Space Marines kill enemies or lose a squad member.",
+          "Incoming damage drains Contempt before hit points."
+        ],
+        "ja": [
+          "Space Marines が敵を倒すか、分隊員を失うと Contempt が溜まる。",
+          "受けるダメージは、HP の前に Contempt を削る。"
+        ],
+        "ko": [
+          "Space Marines가 적을 처치하거나 분대원을 잃으면 Contempt가 쌓인다.",
+          "받는 피해는 생명력보다 먼저 Contempt를 깎는다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "不要把它當成官方深訪的對敵欄。專訪只說明傷害先消耗 Contempt。",
+        "zh-Hans": "不要把它当成官方深访的对敌栏。专访只说明伤害先消耗 Contempt。",
+        "en": "Do not treat this as the official deep-dive counterplay column. The interview only says damage drains Contempt first.",
+        "ja": "公式深掘りの対敵欄として扱わない。インタビューは、ダメージが先に Contempt を削るとしか書いていない。",
+        "ko": "공식 심층의 상대 칸으로 다루지 말 것. 인터뷰는 피해가 먼저 Contempt를 깎는다고만 말한다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：專訪，不是官方對敵欄",
+            "zh-Hans": "阵营：专访，不是官方对敌栏",
+            "en": "Factions: interview, not the official counterplay column",
+            "ja": "勢力：インタビューであり公式の対敵欄ではない",
+            "ko": "진영: 인터뷰이며 공식 상대 칸이 아님"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "開發者日誌與專訪",
+            "zh-Hans": "开发者日志与专访",
+            "en": "Dev diaries and interviews",
+            "ja": "開発者日誌とインタビュー",
+            "ko": "개발자 일지와 인터뷰"
+          },
+          "kind": "dow4",
+          "slug": "dev-diaries"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "dev-diaries",
+        "gameplay-basics"
+      ],
+      "sources": [
+        "https://www.techradar.com/gaming/warhammer-40-000-dawn-of-war-4-creative-director-explains-how-core-40k-tabletop-features-like-armor-of-contempt-were-adapted-to-the-rts-its-not-the-same-mechanic-but-it-does-kind-of-the-same-thing"
+      ]
+    },
+    {
+      "id": "drop-pod-thunderhawk",
+      "name": {
+        "zh-Hant": "Drop Pod 與 Thunderhawk Relay",
+        "zh-Hans": "Drop Pod 与 Thunderhawk Relay",
+        "en": "Drop Pod and Thunderhawk Relay",
+        "ja": "Drop Pod と Thunderhawk Relay",
+        "ko": "Drop Pod와 Thunderhawk Relay"
+      },
+      "kind": "mechanic",
+      "faction": "space-marines",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "單位先在軌道預備，用 Drop Pod 部署。Thunderhawk Relay 可再調動。這不是可建造的運輸單位。",
+        "zh-Hans": "单位先在轨道预备，用 Drop Pod 部署。Thunderhawk Relay 可再调动。这不是可建造的运输单位。",
+        "en": "Units start in orbital reserve and deploy by Drop Pod. A Thunderhawk Relay can move them again. This is not a buildable transport.",
+        "ja": "ユニットは軌道上の予備から Drop Pod で展開する。Thunderhawk Relay で再び動かせる。建造できる輸送ユニットではない。",
+        "ko": "유닛은 궤도 예비에서 Drop Pod로 전개한다. Thunderhawk Relay로 다시 옮길 수 있다. 건설 가능한 수송 유닛이 아니다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "Drop Pod 部署。大圖上 Thunderhawk Relay 再調動尤其有用。",
+          "打不贏就撤退。",
+          "深訪稱 Orbital Strike 可能是全遊戲最強之一，另有 Thunderhawk Bombing Run。"
+        ],
+        "zh-Hans": [
+          "Drop Pod 部署。大图上 Thunderhawk Relay 再调动尤其有用。",
+          "打不赢就撤退。",
+          "深访称 Orbital Strike 可能是全游戏最强之一，另有 Thunderhawk Bombing Run。"
+        ],
+        "en": [
+          "Drop Pod deployment. Thunderhawk Relay repositioning matters on large maps.",
+          "Retreat when a fight is lost.",
+          "The deep dive calls Orbital Strike possibly one of the strongest in the game, and also mentions a Thunderhawk Bombing Run."
+        ],
+        "ja": [
+          "Drop Pod で展開する。大きな地図では Thunderhawk Relay の再配置が特に効く。",
+          "勝てない戦闘からは撤退する。",
+          "深掘りは Orbital Strike をゲーム中でも屈指かもしれないとし、Thunderhawk Bombing Run にも触れる。"
+        ],
+        "ko": [
+          "Drop Pod로 전개한다. 큰 맵에서는 Thunderhawk Relay 재배치가 특히 쓸모 있다.",
+          "이기지 못하는 전투에서는 후퇴한다.",
+          "심층은 Orbital Strike를 게임에서 가장 강한 축일 수 있다고 하고, Thunderhawk Bombing Run도 언급한다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "分散他們，打消耗，切斷資源點，尤其是 Power。調動靠 Drop Pod 與 Thunderhawk Relay，不是可建造運輸。",
+        "zh-Hans": "分散他们，打消耗，切断资源点，尤其是 Power。调动靠 Drop Pod 与 Thunderhawk Relay，不是可建造运输。",
+        "en": "Force multiple fights, trade efficiently, and deny resource points, especially Power. Repositioning is Drop Pod and Thunderhawk Relay, not a buildable transport.",
+        "ja": "複数の交戦に分散させ、消耗させ、資源点、特に Power を断つ。再配置は Drop Pod と Thunderhawk Relay であり、建造できる輸送ではない。",
+        "ko": "교전을 분산하고, 소모전으로 끌고, 자원 지점 특히 Power를 끊는다. 재배치는 Drop Pod와 Thunderhawk Relay이며, 건설 가능한 수송이 아니다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Space Marines",
+            "zh-Hans": "阵营：Space Marines",
+            "en": "Factions: Space Marines",
+            "ja": "勢力：Space Marines",
+            "ko": "진영: Space Marines"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "核心規則",
+            "zh-Hans": "核心规则",
+            "en": "Core rules",
+            "ja": "基本ルール",
+            "ko": "핵심 규칙"
+          },
+          "kind": "dow4",
+          "slug": "gameplay-basics"
+        },
+        {
+          "label": {
+            "zh-Hant": "開發者 AMA：當時沒有可建造運輸",
+            "zh-Hans": "开发者 AMA：当时没有可建造运输",
+            "en": "Developer AMA: no buildable transport at that time",
+            "ja": "開発者 AMA：当時、建造できる輸送はなかった",
+            "ko": "개발자 AMA: 당시 건설 가능한 수송은 없었다"
+          },
+          "kind": "dow4",
+          "slug": "developer-ama"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "developer-ama",
+        "commanders-equipment"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "waaagh-stratagems",
+      "name": {
+        "zh-Hant": "Waaagh! 與免費 Stratagems",
+        "zh-Hans": "Waaagh! 与免费 Stratagems",
+        "en": "Waaagh! and free Stratagems",
+        "ja": "Waaagh! と無料 Stratagems",
+        "ko": "Waaagh!와 무료 Stratagems"
+      },
+      "kind": "mechanic",
+      "faction": "orks",
+      "subfaction": "",
+      "badge": "mixed",
+      "role": {
+        "zh-Hant": "較後官方深訪：Stratagems 免費。Waaagh! 像能量槽，可主動觸發。2025 年 10 月 AMA 則寫特定閾值與較長冷卻。兩種官方用字並列。",
+        "zh-Hans": "较后官方深访：Stratagems 免费。Waaagh! 像能量槽，可主动触发。2025 年 10 月 AMA 则写特定阈值与较长冷却。两种官方用字并列。",
+        "en": "The later official deep dive: Stratagems are free. Waaagh! is a meter you trigger. The October 2025 AMA instead describes a threshold and a long cooldown. Both official wordings stand.",
+        "ja": "後の公式深掘り：Stratagems は無料。Waaagh! は自分で発動するメーター。2025年10月の AMA は特定の閾値と長いクールダウンと書いた。二つの公式の言い方を並べる。",
+        "ko": "이후 공식 심층: Stratagems는 무료. Waaagh!는 직접 발동하는 게이지. 2025년 10월 AMA는 특정 임계와 긴 재사용 대기라고 썼다. 두 공식 문장을 나란히 둔다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "按場上 Ork 數量與擊殺填充。可主動觸發，戰鬥單位進入更強狀態。時機重要。",
+          "多建 Waaagh! Banners。分散基地。",
+          "單位與建築都偏便宜。Veterancy 相對快。"
+        ],
+        "zh-Hans": [
+          "按场上 Ork 数量与击杀填充。可主动触发，战斗单位进入更强状态。时机重要。",
+          "多建 Waaagh! Banners。分散基地。",
+          "单位与建筑都偏便宜。Veterancy 相对快。"
+        ],
+        "en": [
+          "Filled by Orks on the field and by kills. You trigger it. Combat units enter a stronger state. Timing matters.",
+          "Build many Waaagh! Banners. Spread bases.",
+          "Units and buildings are among the cheapest. Veterancy comes relatively quickly."
+        ],
+        "ja": [
+          "場上の Ork 数と撃破で溜まる。自分で発動する。戦闘ユニットはより強い状態に入る。タイミングが重要。",
+          "Waaagh! Banners を多く建て、基地を分散する。",
+          "ユニットと建物は最も安い部類。Veterancy は比較的速い。"
+        ],
+        "ko": [
+          "필드의 Ork 수와 처치로 찬다. 직접 발동한다. 전투 유닛은 더 강한 상태가 된다. 타이밍이 중요하다.",
+          "Waaagh! Banners를 많이 짓고 기지를 분산한다.",
+          "유닛과 건물은 가장 싼 쪽에 가깝다. Veterancy는 비교적 빠르다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "單個單位，尤其遠程，不是強項。建築有武裝，但是比較容易拆。不要把戰役裡的 Waaagh! 手感直接當成多人強度。",
+        "zh-Hans": "单个单位，尤其远程，不是强项。建筑有武装，但是比较容易拆。不要把战役里的 Waaagh! 手感直接当成多人强度。",
+        "en": "Individual units, especially ranged ones, are not the strength. Buildings are armed but relatively easy to destroy. Do not treat campaign Waaagh! feel as multiplayer strength.",
+        "ja": "単体、特に遠隔は強みではない。建物は武装しているが、比較的壊しやすい。キャンペーンの Waaagh! の手応えを、そのままマルチの強さにしない。",
+        "ko": "개별 유닛, 특히 원거리는 강점이 아니다. 건물은 무장이 있으나 비교적 부수기 쉽다. 캠페인 Waaagh! 손맛을 멀티 전력으로 그대로 보지 말 것."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Orks",
+            "zh-Hans": "阵营：Orks",
+            "en": "Factions: Orks",
+            "ja": "勢力：Orks",
+            "ko": "진영: Orks"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "核心規則",
+            "zh-Hans": "核心规则",
+            "en": "Core rules",
+            "ja": "基本ルール",
+            "ko": "핵심 규칙"
+          },
+          "kind": "dow4",
+          "slug": "gameplay-basics"
+        },
+        {
+          "label": {
+            "zh-Hant": "開發者 AMA：閾值與冷卻",
+            "zh-Hans": "开发者 AMA：阈值与冷却",
+            "en": "Developer AMA: threshold and cooldown",
+            "ja": "開発者 AMA：閾値とクールダウン",
+            "ko": "개발자 AMA: 임계와 재사용 대기"
+          },
+          "kind": "dow4",
+          "slug": "developer-ama"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "developer-ama",
+        "commanders-equipment"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks",
+        "https://www.deepsilver.com/games/dawn-of-war-iv",
+        "https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/"
+      ]
+    },
+    {
+      "id": "noosphere-network",
+      "name": {
+        "zh-Hant": "Noosphere Network",
+        "zh-Hans": "Noosphere Network",
+        "en": "Noosphere Network",
+        "ja": "Noosphere Network",
+        "ko": "Noosphere Network"
+      },
+      "kind": "mechanic",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "系列首次可玩的機械修會核心。早建並延伸到關鍵資源點。等級愈高，範圍內單位更強，也更便宜。",
+        "zh-Hans": "系列首次可玩的机械修会核心。早建并延伸到关键资源点。等级愈高，范围内单位更强，也更便宜。",
+        "en": "Core of the faction's series debut. Build it early and extend it to key resource points. A higher level makes units in range stronger and cheaper.",
+        "ja": "シリーズ初のプレイ可能勢力の中核。早く建て、重要な資源点まで伸ばす。レベルが高いほど、範囲内のユニットは強く、安くなる。",
+        "ko": "시리즈 첫 플레이 가능 진영의 핵심. 일찍 짓고 핵심 자원 지점까지 늘린다. 등급이 높을수록 범위 안 유닛은 더 강하고 더 싸다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "Noosphere Level 解鎖研究與升級。",
+          "保護 Cogitator Relays。拆掉可削弱網絡。",
+          "Void Shield：敵人可以走入，但不能從外面射進來。己方可以走出去。",
+          "Auger Vision：霧戰下的活動熱力圖，不完美。"
+        ],
+        "zh-Hans": [
+          "Noosphere Level 解锁研究与升级。",
+          "保护 Cogitator Relays。拆掉可削弱网络。",
+          "Void Shield：敌人可以走入，但不能从外面射进来。己方可以走出去。",
+          "Auger Vision：雾战下的活动热力图，不完美。"
+        ],
+        "en": [
+          "Noosphere Level unlocks research and upgrades.",
+          "Protect Cogitator Relays. Destroying them weakens the network.",
+          "Void Shield: enemies can walk in, but cannot shoot in from outside. You can walk out.",
+          "Auger Vision is an imperfect activity heatmap under the fog of war."
+        ],
+        "ja": [
+          "Noosphere Level は研究と強化を解除する。",
+          "Cogitator Relays を守る。壊すとネットワークを弱められる。",
+          "Void Shield：敵は歩いて入れるが、外から撃ち込めない。味方は出ていける。",
+          "Auger Vision：霧の下の、不完全な活動ヒートマップ。"
+        ],
+        "ko": [
+          "Noosphere Level은 연구와 업그레이드를 연다.",
+          "Cogitator Relays를 지킨다. 부수면 네트워크가 약해진다.",
+          "Void Shield: 적은 걸어 들어올 수 있지만, 밖에서 쏠 수는 없다. 아군은 걸어 나갈 수 있다.",
+          "Auger Vision: 안개 아래의 불완전한 활동 열지도."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：不要企圖在產能上壓過他們。拆 Cogitator Relays 可削弱 Noosphere。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：不要企图在产能上压过他们。拆 Cogitator Relays 可削弱 Noosphere。公开页没有单独的对敌表。",
+        "en": "Official counterplay: do not try to outproduce them. Destroying Cogitator Relays weakens the Noosphere. No separate counterplay table is published.",
+        "ja": "公式の対処方：生産量で上回ろうとしない。Cogitator Relays を壊すと Noosphere を弱められる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 생산량으로 누르려 하지 말 것. Cogitator Relays를 부수면 Noosphere가 약해진다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Adeptus Mechanicus",
+            "zh-Hans": "阵营：Adeptus Mechanicus",
+            "en": "Factions: Adeptus Mechanicus",
+            "ja": "勢力：Adeptus Mechanicus",
+            "ko": "진영: Adeptus Mechanicus"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "核心規則",
+            "zh-Hans": "核心规则",
+            "en": "Core rules",
+            "ja": "基本ルール",
+            "ko": "핵심 규칙"
+          },
+          "kind": "dow4",
+          "slug": "gameplay-basics"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "commanders-equipment"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
+        "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ]
+    },
+    {
+      "id": "power-matrix",
+      "name": {
+        "zh-Hant": "Power Matrix",
+        "zh-Hans": "Power Matrix",
+        "en": "Power Matrix",
+        "ja": "Power Matrix",
+        "ko": "Power Matrix"
+      },
+      "kind": "mechanic",
+      "faction": "necrons",
+      "subfaction": "",
+      "badge": "official",
+      "role": {
+        "zh-Hant": "Necrons 的核心。自 Dark Crusade 以來再次可玩。脫戰會治療；站在 Matrix 上更快，也更耐打。",
+        "zh-Hans": "Necrons 的核心。自 Dark Crusade 以来再次可玩。脱战会治疗；站在 Matrix 上更快，也更耐打。",
+        "en": "The Necron core. Playable in the series again since Dark Crusade. They heal out of combat; on the Matrix they heal faster and take more punishment.",
+        "ja": "Necrons の中核。Dark Crusade 以来、シリーズで再び操作できる。戦闘を離れると治療する。Matrix 上ではより速く、より耐える。",
+        "ko": "Necrons의 핵심. Dark Crusade 이후 시리즈에서 다시 조작할 수 있다. 교전을 벗어나면 치료한다. Matrix 위에서는 더 빨리 낫고, 더 잘 버틴다."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "多數建築只能建在 Power Matrix 上。建築也會擴張 Matrix。愈大，Dominion 愈多。",
+          "Resurrection Galleries 可按選定類型免費召回陣亡單位。",
+          "Tomb Citadel 是可升級的指揮／生產核心。",
+          "Stratagem Translocation Science：把最多五個單位傳到可見位置。",
+          "Monolith 的 Eternity Gate 可作預備隊出口。"
+        ],
+        "zh-Hans": [
+          "多数建筑只能建在 Power Matrix 上。建筑也会扩张 Matrix。愈大，Dominion 愈多。",
+          "Resurrection Galleries 可按选定类型免费召回阵亡单位。",
+          "Tomb Citadel 是可升级的指挥／生产核心。",
+          "Stratagem Translocation Science：把最多五个单位传到可见位置。",
+          "Monolith 的 Eternity Gate 可作预备队出口。"
+        ],
+        "en": [
+          "Most buildings can be placed only on the Power Matrix, and buildings also expand it. A larger Matrix means more Dominion.",
+          "Resurrection Galleries recall fallen units of a chosen type for free.",
+          "The Tomb Citadel is an upgradable command and production core.",
+          "The stratagem Translocation Science sends up to five units to a visible location.",
+          "The Monolith's Eternity Gate can serve as a reserves exit."
+        ],
+        "ja": [
+          "ほとんどの建物は Power Matrix 上にしか建てられない。建物も Matrix を広げる。大きいほど Dominion が増える。",
+          "Resurrection Galleries は選んだ種類の撃破ユニットを無料で召還できる。",
+          "Tomb Citadel は強化できる指揮／生産の中核。",
+          "Stratagem Translocation Science：最大5ユニットを可視位置へ転送する。",
+          "Monolith の Eternity Gate は予備隊の出口になれる。"
+        ],
+        "ko": [
+          "대부분 건물은 Power Matrix 위에만 지을 수 있다. 건물도 Matrix를 넓힌다. 클수록 Dominion이 늘어난다.",
+          "Resurrection Galleries는 고른 종류의 전사 유닛을 무료로 소환할 수 있다.",
+          "Tomb Citadel은 업그레이드할 수 있는 지휘／생산 핵심이다.",
+          "Stratagem Translocation Science: 최대 다섯 유닛을 보이는 위치로 보낸다.",
+          "Monolith의 Eternity Gate는 예비대 출구가 될 수 있다."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "官方對敵：集火擊殺，不要只打傷。半血仍能靠脫戰治療和 Resurrection Galleries 回來。公開頁沒有單獨的對敵表。",
+        "zh-Hans": "官方对敌：集火击杀，不要只打伤。半血仍能靠脱战治疗和 Resurrection Galleries 回来。公开页没有单独的对敌表。",
+        "en": "Official counterplay: focus fire and kill. A wounded unit can still return through out-of-combat healing and Resurrection Galleries. No separate counterplay table is published.",
+        "ja": "公式の対処方：集中砲火で撃破し、傷つけるだけでは済ませない。半壊でも戦闘離脱の治療と Resurrection Galleries で戻れる。個別の対敵表は公開されていない。",
+        "ko": "공식 상대법: 집중 사격으로 죽일 것. 상처만 입히지 말 것. 반피여도 교전 이탈 치료와 Resurrection Galleries로 돌아온다. 별도 상대표는 공개되지 않았다."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "派系：Necrons",
+            "zh-Hans": "阵营：Necrons",
+            "en": "Factions: Necrons",
+            "ja": "勢力：Necrons",
+            "ko": "진영: Necrons"
+          },
+          "kind": "dow4",
+          "slug": "factions"
+        },
+        {
+          "label": {
+            "zh-Hant": "核心規則",
+            "zh-Hans": "核心规则",
+            "en": "Core rules",
+            "ja": "基本ルール",
+            "ko": "핵심 규칙"
+          },
+          "kind": "dow4",
+          "slug": "gameplay-basics"
+        },
+        {
+          "label": {
+            "zh-Hant": "Dark Crusade：Kronus 上上次可玩的 Necrons",
+            "zh-Hans": "Dark Crusade：Kronus 上上次可玩的 Necrons",
+            "en": "Dark Crusade: previous playable Necrons on Kronus",
+            "ja": "Dark Crusade：Kronus で前回操作できた Necrons",
+            "ko": "Dark Crusade: Kronus에서 이전에 조작할 수 있던 Necrons"
+          },
+          "kind": "archive",
+          "slug": "dark-crusade"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "gameplay-basics",
+        "characters-story",
+        "dark-crusade"
+      ],
+      "sources": [
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
+      ]
+    }
+  ]
+}
