@@ -141,7 +141,18 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
-      ]
+      ],
+      "image": "assets/icons/units/cyrus.jpg",
+      "modes": [
+        "skirmish",
+        "campaign",
+        "last-stand"
+      ],
+      "stats": {
+        "building": "Chapter Keep",
+        "hp": "1 / 800 HP",
+        "cost": "350 Req, 30 Power (30s)"
+      }
     },
     {
       "id": "jonah-orion",
@@ -267,7 +278,17 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
-      ]
+      ],
+      "image": "assets/icons/units/jonah-orion.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Chapter Keep",
+        "hp": "1 / 2000 HP",
+        "cost": "350 Req, 50 Power (30s)"
+      }
     },
     {
       "id": "astoran",
@@ -356,7 +377,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines"
-      ]
+      ],
+      "image": "assets/icons/units/astoran.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Chapter Keep",
+        "hp": "1 / 3000 HP",
+        "cost": "450 Req, 50 Power (40s)"
+      }
     },
     {
       "id": "ezrael",
@@ -440,7 +471,18 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines"
-      ]
+      ],
+      "image": "assets/icons/units/ezrael.jpg",
+      "modes": [
+        "skirmish",
+        "campaign",
+        "last-stand"
+      ],
+      "stats": {
+        "building": "Chapter Keep",
+        "hp": "1 / 1600 HP",
+        "cost": "550 Req, 40 Power (40s)"
+      }
     },
     {
       "id": "lion-el-jonson",
@@ -541,7 +583,16 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/"
-      ]
+      ],
+      "image": "assets/icons/units/lion-el-jonson.jpg",
+      "modes": [
+        "campaign-only"
+      ],
+      "stats": {
+        "building": "Campaign Finale",
+        "hp": "Primarch",
+        "cost": "Campaign Only"
+      }
     },
     {
       "id": "gorgutz",
@@ -673,7 +724,18 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe",
         "https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/"
-      ]
+      ],
+      "image": "assets/icons/units/gorgutz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign",
+        "last-stand"
+      ],
+      "stats": {
+        "building": "Mega Bossbunka",
+        "hp": "1 / 3500 HP",
+        "cost": "400 Req, 30 Power, 18 Waaagh!"
+      }
     },
     {
       "id": "guzcutta",
@@ -769,7 +831,17 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
-      ]
+      ],
+      "image": "assets/icons/units/guzcutta.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Mega Bossbunka",
+        "hp": "1 / 2800 HP",
+        "cost": "375 Req, 20 Power, 10 Waaagh!"
+      }
     },
     {
       "id": "potentia-delta-9",
@@ -876,7 +948,18 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer",
         "https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/"
-      ]
+      ],
+      "image": "assets/icons/units/potentia-delta-9.jpg",
+      "modes": [
+        "skirmish",
+        "campaign",
+        "last-stand"
+      ],
+      "stats": {
+        "building": "Dominus Forgeshrine",
+        "hp": "1 / 2200 HP",
+        "cost": "400 Req, 35 Power"
+      }
     },
     {
       "id": "sek-ix-23",
@@ -955,7 +1038,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer"
-      ]
+      ],
+      "image": "assets/icons/units/sek-ix-23.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Dominus Forgeshrine",
+        "hp": "3 / 1970 HP",
+        "cost": "370 Req, 30 Power"
+      }
     },
     {
       "id": "thothmek",
@@ -1039,7 +1132,18 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer"
-      ]
+      ],
+      "image": "assets/icons/units/thothmek.jpg",
+      "modes": [
+        "skirmish",
+        "campaign",
+        "last-stand"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "1 / 2000 HP",
+        "cost": "45 Dominion"
+      }
     },
     {
       "id": "ahmnok",
@@ -1123,7 +1227,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer"
-      ]
+      ],
+      "image": "assets/icons/units/ahmnok.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "1 / 2200 HP",
+        "cost": "60 Dominion"
+      }
     },
     {
       "id": "infiltrators-eliminators",
@@ -1208,7 +1322,17 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
         "https://www.deepsilver.com/games/dawn-of-war-iv",
         "https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/"
-      ]
+      ],
+      "image": "assets/icons/units/infiltrators-eliminators.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Chapel Barracks",
+        "hp": "5 / 1100 & 3 / 900 HP",
+        "cost": "350 / 450 Req"
+      }
     },
     {
       "id": "knight-castellan",
@@ -1280,7 +1404,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
-      ]
+      ],
+      "image": "assets/icons/units/knight-castellan.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Dominus Forgeshrine",
+        "hp": "1 / 7000 HP",
+        "cost": "1000 Req, 380 Power"
+      }
     },
     {
       "id": "skitarii-rangers-ruststalkers",
@@ -1352,7 +1486,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
-      ]
+      ],
+      "image": "assets/icons/units/skitarii-rangers-ruststalkers.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Altar",
+        "hp": "10 / 1100 & 5 / 1000 HP",
+        "cost": "100 Req / 240 Req, 18 Power"
+      }
     },
     {
       "id": "scarabs",
@@ -1424,7 +1568,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
-      ]
+      ],
+      "image": "assets/icons/units/scarabs.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "3 / 1050 HP",
+        "cost": "6 Dominion"
+      }
     },
     {
       "id": "deathmarks",
@@ -1491,7 +1645,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
-      ]
+      ],
+      "image": "assets/icons/units/deathmarks.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "5 / 1000 HP",
+        "cost": "30 Dominion"
+      }
     },
     {
       "id": "canoptek-spyders",
@@ -1568,7 +1732,17 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
-      ]
+      ],
+      "image": "assets/icons/units/canoptek-spyders.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Canoptek Foundry",
+        "hp": "1 / 1500 HP",
+        "cost": "25 Dominion"
+      }
     },
     {
       "id": "armor-of-contempt",
@@ -1650,6 +1824,10 @@
       ],
       "sources": [
         "https://www.techradar.com/gaming/warhammer-40-000-dawn-of-war-4-creative-director-explains-how-core-40k-tabletop-features-like-armor-of-contempt-were-adapted-to-the-rts-its-not-the-same-mechanic-but-it-does-kind-of-the-same-thing"
+      ],
+      "modes": [
+        "skirmish",
+        "campaign"
       ]
     },
     {
@@ -1750,6 +1928,11 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ],
+      "image": "assets/icons/units/drop-pod-thunderhawk.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
       ]
     },
     {
@@ -1851,6 +2034,10 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks",
         "https://www.deepsilver.com/games/dawn-of-war-iv",
         "https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/"
+      ],
+      "modes": [
+        "skirmish",
+        "campaign"
       ]
     },
     {
@@ -1944,6 +2131,10 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus",
         "https://www.deepsilver.com/games/dawn-of-war-iv"
+      ],
+      "modes": [
+        "skirmish",
+        "campaign"
       ]
     },
     {
@@ -2055,6 +2246,4298 @@
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv",
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
+      ],
+      "modes": [
+        "skirmish",
+        "campaign"
+      ]
+    },
+    {
+      "id": "spm-intercessor",
+      "name": {
+        "zh-Hant": "Intercessor Squad（仲裁者小隊）",
+        "zh-Hans": "Intercessor Squad（仲裁者小队）",
+        "en": "Intercessor Squad",
+        "ja": "Intercessor Squad",
+        "ko": "Intercessor Squad"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Chapel Barracks",
+      "badge": "third",
+      "image": "assets/icons/units/spm-intercessor.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Chapel Barracks",
+        "hp": "5 / 1400 HP",
+        "cost": "400 Req"
+      },
+      "role": {
+        "zh-Hant": "星際戰士核心萬用步兵，可升級爆彈武器與手榴彈。",
+        "zh-Hans": "星際战士核心万用步兵，可升級爆彈武器与手榴彈。",
+        "en": "Core all-purpose line infantry with bolter upgrades and grenades.",
+        "ja": "Core all-purpose line infantry with bolter upgrades and grenades.",
+        "ko": "Core all-purpose line infantry with bolter upgrades and grenades."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "標準前線火力，可投擲手榴彈。",
+          "可依戰況升級輔助榴彈發射器或多種爆彈槍。"
+        ],
+        "zh-Hans": [
+          "標準前線火力，可投擲手榴彈。",
+          "可依战況升級輔助榴彈發射器或多種爆彈槍。"
+        ],
+        "en": [
+          "Core ranged line infantry with frag grenades.",
+          "Upgradable bolter variants and auxiliary grenade launcher."
+        ],
+        "ja": [
+          "Core ranged line infantry with frag grenades.",
+          "Upgradable bolter variants and auxiliary grenade launcher."
+        ],
+        "ko": [
+          "Core ranged line infantry with frag grenades.",
+          "Upgradable bolter variants and auxiliary grenade launcher."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "單價高，適合用重武器或群體火力消耗其人數。",
+        "zh-Hans": "單價高，適合用重武器或群体火力消耗其人數。",
+        "en": "Expensive per squad; punish with heavy anti-infantry fire or force retreats.",
+        "ja": "Expensive per squad; punish with heavy anti-infantry fire or force retreats.",
+        "ko": "Expensive per squad; punish with heavy anti-infantry fire or force retreats."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-assault-intercessor",
+      "name": {
+        "zh-Hant": "Assault Intercessor Squad（突擊仲裁者）",
+        "zh-Hans": "Assault Intercessor Squad（突击仲裁者）",
+        "en": "Assault Intercessor Squad",
+        "ja": "Assault Intercessor Squad",
+        "ko": "Assault Intercessor Squad"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Chapel Barracks",
+      "badge": "third",
+      "image": "assets/icons/units/spm-assault-intercessor.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Chapel Barracks",
+        "hp": "5 / 1700 HP",
+        "cost": "400 Req"
+      },
+      "role": {
+        "zh-Hant": "高血量近戰步兵，可裝備跳躍背包切入後排。",
+        "zh-Hans": "高血量近战步兵，可装备跳躍背包切入後排。",
+        "en": "Durable melee infantry able to equip Jump Packs for backline dives.",
+        "ja": "Durable melee infantry able to equip Jump Packs for backline dives.",
+        "ko": "Durable melee infantry able to equip Jump Packs for backline dives."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "配備鏈鋸劍與重型爆彈手槍，擅長鎖死敵方遠程。",
+          "可升級跳躍背包與士官動力武器／電漿手槍。"
+        ],
+        "zh-Hans": [
+          "配备鏈鋸劍与重型爆彈手槍，擅長鎖死敵方远程。",
+          "可升級跳躍背包与士官動力武器／电漿手槍。"
+        ],
+        "en": [
+          "Chainsword melee specialists that tie down ranged squads.",
+          "Can upgrade to Jump Packs and Sergeant power weapons or plasma pistols."
+        ],
+        "ja": [
+          "Chainsword melee specialists that tie down ranged squads.",
+          "Can upgrade to Jump Packs and Sergeant power weapons or plasma pistols."
+        ],
+        "ko": [
+          "Chainsword melee specialists that tie down ranged squads.",
+          "Can upgrade to Jump Packs and Sergeant power weapons or plasma pistols."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "利用反步兵火力風箏或用近戰菁英正面反打。",
+        "zh-Hans": "利用反步兵火力風箏或用近战菁英正面反打。",
+        "en": "Kite before Jump Packs or counter with heavy melee elites.",
+        "ja": "Kite before Jump Packs or counter with heavy melee elites.",
+        "ko": "Kite before Jump Packs or counter with heavy melee elites."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-invictor",
+      "name": {
+        "zh-Hant": "Invictor Tactical Warsuit（戰術機甲）",
+        "zh-Hans": "Invictor Tactical Warsuit（战術机甲）",
+        "en": "Invictor Tactical Warsuit",
+        "ja": "Invictor Tactical Warsuit",
+        "ko": "Invictor Tactical Warsuit"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Chapel Barracks",
+      "badge": "third",
+      "image": "assets/icons/units/spm-invictor.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Chapel Barracks",
+        "hp": "1 / 3800 HP",
+        "cost": "470 Req, 40 Power"
+      },
+      "role": {
+        "zh-Hant": "兵營唯一需要電力的前中期反步兵重型機甲。",
+        "zh-Hans": "兵營唯一需要电力的前中期反步兵重型机甲。",
+        "en": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power.",
+        "ja": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power.",
+        "ko": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "強大反步兵掃蕩火力，具高機動壓迫力。",
+          "可搭配前線推進拆毀輕甲與防禦工事。"
+        ],
+        "zh-Hans": [
+          "强大反步兵掃蕩火力，具高机動压迫力。",
+          "可搭配前線推进拆毀輕甲与防禦工事。"
+        ],
+        "en": [
+          "High anti-infantry firepower for early pressure.",
+          "Strong skirmisher against light squads and forward outposts."
+        ],
+        "ja": [
+          "High anti-infantry firepower for early pressure.",
+          "Strong skirmisher against light squads and forward outposts."
+        ],
+        "ko": [
+          "High anti-infantry firepower for early pressure.",
+          "Strong skirmisher against light squads and forward outposts."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "使用反裝甲步兵或破甲武器集中擊毀。",
+        "zh-Hans": "使用反装甲步兵或破甲武器集中击毀。",
+        "en": "Focus down with dedicated anti-armour infantry or walkers.",
+        "ja": "Focus down with dedicated anti-armour infantry or walkers.",
+        "ko": "Focus down with dedicated anti-armour infantry or walkers."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-bladeguard",
+      "name": {
+        "zh-Hant": "Bladeguard Veteran Squad（劍衛老兵）",
+        "zh-Hans": "Bladeguard Veteran Squad（劍卫老兵）",
+        "en": "Bladeguard Veteran Squad",
+        "ja": "Bladeguard Veteran Squad",
+        "ko": "Bladeguard Veteran Squad"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Sanctum",
+      "badge": "third",
+      "image": "assets/icons/units/spm-bladeguard.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Sanctum",
+        "hp": "3 / 2400 HP",
+        "cost": "500 Req, 20 Power"
+      },
+      "role": {
+        "zh-Hant": "配備風暴護盾的頂級近戰抗線菁英（50% 無敵豁免）。",
+        "zh-Hans": "配备風暴护盾的頂級近战抗線菁英（50% 无敵豁免）。",
+        "en": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save.",
+        "ja": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save.",
+        "ko": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極高近戰坦度，被纏住的敵軍無法使用遠程武器與技能。",
+          "適合以空投艙直接空降戰場核心。"
+        ],
+        "zh-Hans": [
+          "極高近战坦度，被纏住的敵军无法使用远程武器与技能。",
+          "適合以空投艙直接空降战場核心。"
+        ],
+        "en": [
+          "50% save makes them extremely hard to remove; locks enemies out of ranged attacks.",
+          "Ideal Drop Pod shock troops."
+        ],
+        "ja": [
+          "50% save makes them extremely hard to remove; locks enemies out of ranged attacks.",
+          "Ideal Drop Pod shock troops."
+        ],
+        "ko": [
+          "50% save makes them extremely hard to remove; locks enemies out of ranged attacks.",
+          "Ideal Drop Pod shock troops."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "避免讓遠程主力被近身，集中高爆發或範圍傷害清除。",
+        "zh-Hans": "避免讓远程主力被近身，集中高爆發或範圍傷害清除。",
+        "en": "Keep ranged lines screened and focus with heavy burst or AOE.",
+        "ja": "Keep ranged lines screened and focus with heavy burst or AOE.",
+        "ko": "Keep ranged lines screened and focus with heavy burst or AOE."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-eradicator",
+      "name": {
+        "zh-Hant": "Eradicator Squad（根除者小隊）",
+        "zh-Hans": "Eradicator Squad（根除者小队）",
+        "en": "Eradicator Squad",
+        "ja": "Eradicator Squad",
+        "ko": "Eradicator Squad"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Sanctum",
+      "badge": "third",
+      "image": "assets/icons/units/spm-eradicator.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Sanctum",
+        "hp": "3 / 1800 HP",
+        "cost": "450 Req, 30 Power"
+      },
+      "role": {
+        "zh-Hant": "星際戰士最強反裝甲步兵，專殺載具與超重巨獸。",
+        "zh-Hans": "星際战士最强反装甲步兵，專杀載具与超重巨獸。",
+        "en": "Highest anti-armour damage infantry in the Space Marine roster.",
+        "ja": "Highest anti-armour damage infantry in the Space Marine roster.",
+        "ko": "Highest anti-armour damage infantry in the Space Marine roster."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "熱熔武器對載具與建築具毀滅性穿甲傷害。",
+          "推薦優先升級重型熱熔步槍。"
+        ],
+        "zh-Hans": [
+          "熱熔武器对載具与建筑具毀灭性穿甲傷害。",
+          "推薦優先升級重型熱熔步槍。"
+        ],
+        "en": [
+          "Melta weaponry melts tanks, walkers, and structures.",
+          "Upgrade to Heavy Melta for peak anti-armour output."
+        ],
+        "ja": [
+          "Melta weaponry melts tanks, walkers, and structures.",
+          "Upgrade to Heavy Melta for peak anti-armour output."
+        ],
+        "ko": [
+          "Melta weaponry melts tanks, walkers, and structures.",
+          "Upgrade to Heavy Melta for peak anti-armour output."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "小隊僅 3 人且機動偏慢，用反步兵或近戰刺客貼身壓制。",
+        "zh-Hans": "小队僅 3 人且机動偏慢，用反步兵或近战刺客貼身压制。",
+        "en": "Only 3 models and slow; tie up in melee or focus with anti-infantry.",
+        "ja": "Only 3 models and slow; tie up in melee or focus with anti-infantry.",
+        "ko": "Only 3 models and slow; tie up in melee or focus with anti-infantry."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-terminator",
+      "name": {
+        "zh-Hant": "Terminator Squad（終結者小隊）",
+        "zh-Hans": "Terminator Squad（终结者小队）",
+        "en": "Terminator Squad",
+        "ja": "Terminator Squad",
+        "ko": "Terminator Squad"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Sanctum",
+      "badge": "third",
+      "image": "assets/icons/units/spm-terminator.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Sanctum",
+        "hp": "5 / 3100 HP",
+        "cost": "550 Req, 60 Power"
+      },
+      "role": {
+        "zh-Hant": "重裝菁英步兵，兼顧抗線與重火力深打。",
+        "zh-Hans": "重装菁英步兵，兼顧抗線与重火力深打。",
+        "en": "Heavily armoured elite infantry excelling at deep-strike pressure.",
+        "ja": "Heavily armoured elite infantry excelling at deep-strike pressure.",
+        "ko": "Heavily armoured elite infantry excelling at deep-strike pressure."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "高血量重甲，能承受大量普通步兵火力。",
+          "可配合連長阿斯托蘭組成重裝突擊核心。"
+        ],
+        "zh-Hans": [
+          "高血量重甲，能承受大量普通步兵火力。",
+          "可配合连長阿斯托蘭組成重装突击核心。"
+        ],
+        "en": [
+          "High durability against small arms.",
+          "Pairs strongly with Company Master Astoran for heavy assaults."
+        ],
+        "ja": [
+          "High durability against small arms.",
+          "Pairs strongly with Company Master Astoran for heavy assaults."
+        ],
+        "ko": [
+          "High durability against small arms.",
+          "Pairs strongly with Company Master Astoran for heavy assaults."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "使用高穿甲（AP）反重甲武器並拉開距離消耗。",
+        "zh-Hans": "使用高穿甲（AP）反重甲武器並拉开距離消耗。",
+        "en": "Bring high-AP weapons and kite their slower movement.",
+        "ja": "Bring high-AP weapons and kite their slower movement.",
+        "ko": "Bring high-AP weapons and kite their slower movement."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-redemptor",
+      "name": {
+        "zh-Hant": "Redemptor Dreadnought（救贖者無畏機兵）",
+        "zh-Hans": "Redemptor Dreadnought（救贖者无畏机兵）",
+        "en": "Redemptor Dreadnought",
+        "ja": "Redemptor Dreadnought",
+        "ko": "Redemptor Dreadnought"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Sanctum",
+      "badge": "third",
+      "image": "assets/icons/units/spm-redemptor.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Sanctum",
+        "hp": "1 / 5500 HP",
+        "cost": "720 Req, 75 Power"
+      },
+      "role": {
+        "zh-Hant": "全能重型無畏步行機甲，可由軌道儲備空投進場。",
+        "zh-Hans": "全能重型无畏步行机甲，可由軌道儲备空投进場。",
+        "en": "All-purpose heavy walker deployable from orbital reserves.",
+        "ja": "All-purpose heavy walker deployable from orbital reserves.",
+        "ko": "All-purpose heavy walker deployable from orbital reserves."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "兼備遠程重火力與毀滅性近戰重拳。",
+          "可從軌道預備隊空投切入關鍵戰局。"
+        ],
+        "zh-Hans": [
+          "兼备远程重火力与毀灭性近战重拳。",
+          "可從軌道預备队空投切入關鍵战局。"
+        ],
+        "en": [
+          "Heavy ranged firepower plus crushing melee.",
+          "Can drop directly from orbital reserves."
+        ],
+        "ja": [
+          "Heavy ranged firepower plus crushing melee.",
+          "Can drop directly from orbital reserves."
+        ],
+        "ko": [
+          "Heavy ranged firepower plus crushing melee.",
+          "Can drop directly from orbital reserves."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "消耗大量電力，優先以反甲火力集火擊破。",
+        "zh-Hans": "消耗大量电力，優先以反甲火力集火击破。",
+        "en": "High Power investment; counter with dedicated anti-armour.",
+        "ja": "High Power investment; counter with dedicated anti-armour.",
+        "ko": "High Power investment; counter with dedicated anti-armour."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-outrider",
+      "name": {
+        "zh-Hant": "Outrider Squad（先鋒摩托小隊）",
+        "zh-Hans": "Outrider Squad（先鋒摩托小队）",
+        "en": "Outrider Squad",
+        "ja": "Outrider Squad",
+        "ko": "Outrider Squad"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Armoury",
+      "badge": "third",
+      "image": "assets/icons/units/spm-outrider.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Armoury",
+        "hp": "3 / 1950 HP",
+        "cost": "450 Req, 15 Power"
+      },
+      "role": {
+        "zh-Hant": "極高速突擊摩托車小隊，搶點與切後排首選。",
+        "zh-Hans": "極高速突击摩托车小队，搶点与切後排首選。",
+        "en": "Ultra-fast melee bikes prized for raiding and flanking.",
+        "ja": "Ultra-fast melee bikes prized for raiding and flanking.",
+        "ko": "Ultra-fast melee bikes prized for raiding and flanking."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "高速衝鋒切斷敵方資源點與遠程火線。",
+          "與牧師埃茲拉爾搭配發揮極強機動優勢。"
+        ],
+        "zh-Hans": [
+          "高速衝鋒切斷敵方資源点与远程火線。",
+          "与牧師埃茲拉爾搭配發揮極强机動優勢。"
+        ],
+        "en": [
+          "Blistering map speed for raiding Power points and backlines.",
+          "Synergizes directly with Chaplain Ezrael."
+        ],
+        "ja": [
+          "Blistering map speed for raiding Power points and backlines.",
+          "Synergizes directly with Chaplain Ezrael."
+        ],
+        "ko": [
+          "Blistering map speed for raiding Power points and backlines.",
+          "Synergizes directly with Chaplain Ezrael."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "設防反裝甲單位或以重型近戰截擊其衝鋒路線。",
+        "zh-Hans": "設防反装甲單位或以重型近战截击其衝鋒路線。",
+        "en": "Screen flanks with anti-armour or heavy melee counters.",
+        "ja": "Screen flanks with anti-armour or heavy melee counters.",
+        "ko": "Screen flanks with anti-armour or heavy melee counters."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-gladiator",
+      "name": {
+        "zh-Hant": "Gladiator Reaper（角鬥士收割者戰車）",
+        "zh-Hans": "Gladiator Reaper（角鬥士收割者战车）",
+        "en": "Gladiator Reaper",
+        "ja": "Gladiator Reaper",
+        "ko": "Gladiator Reaper"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Armoury",
+      "badge": "third",
+      "image": "assets/icons/units/spm-gladiator.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Armoury",
+        "hp": "1 / 6800 HP",
+        "cost": "600 Req, 100 Power"
+      },
+      "role": {
+        "zh-Hant": "重型反步兵戰車，專治獸人與護教軍海兵。",
+        "zh-Hans": "重型反步兵战车，專治獸人与护教军海兵。",
+        "en": "Heavy anti-infantry tank built to shred infantry swarms.",
+        "ja": "Heavy anti-infantry tank built to shred infantry swarms.",
+        "ko": "Heavy anti-infantry tank built to shred infantry swarms."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "雙聯重型突擊砲高速清空成群輕中甲步兵。",
+          "6800 血量提供可靠裝甲推進核心。"
+        ],
+        "zh-Hans": [
+          "双聯重型突击炮高速清空成群輕中甲步兵。",
+          "6800 血量提供可靠装甲推进核心。"
+        ],
+        "en": [
+          "Twin heavy gatling firepower shreds Ork and Skitarii swarms.",
+          "6800 HP provides a durable armoured anchor."
+        ],
+        "ja": [
+          "Twin heavy gatling firepower shreds Ork and Skitarii swarms.",
+          "6800 HP provides a durable armoured anchor."
+        ],
+        "ko": [
+          "Twin heavy gatling firepower shreds Ork and Skitarii swarms.",
+          "6800 HP provides a durable armoured anchor."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "對重甲坦克較弱，派反甲載具或破甲步兵迎擊。",
+        "zh-Hans": "对重甲坦克較弱，派反甲載具或破甲步兵迎击。",
+        "en": "Counter with anti-armour walkers or heavy tanks.",
+        "ja": "Counter with anti-armour walkers or heavy tanks.",
+        "ko": "Counter with anti-armour walkers or heavy tanks."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "spm-repulsor",
+      "name": {
+        "zh-Hant": "Repulsor Executioner（斥力劊子手超重戰車）",
+        "zh-Hans": "Repulsor Executioner（斥力劊子手超重战车）",
+        "en": "Repulsor Executioner",
+        "ja": "Repulsor Executioner",
+        "ko": "Repulsor Executioner"
+      },
+      "kind": "unit",
+      "faction": "space-marines",
+      "subfaction": "Armoury",
+      "badge": "third",
+      "image": "assets/icons/units/spm-repulsor.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Armoury",
+        "hp": "1 / 9500 HP",
+        "cost": "1000 Req, 200 Power"
+      },
+      "role": {
+        "zh-Hant": "星際戰士最昂貴的超重型主戰載具（9500 HP）。",
+        "zh-Hans": "星際战士最昂貴的超重型主战載具（9500 HP）。",
+        "en": "Space Marine super-heavy main battle tank with 9500 HP.",
+        "ja": "Space Marine super-heavy main battle tank with 9500 HP.",
+        "ko": "Space Marine super-heavy main battle tank with 9500 HP."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "毀滅性主砲配合多組副武器，統治後期正面戰場。",
+          "極高電力造價代表後期終極王牌。"
+        ],
+        "zh-Hans": [
+          "毀灭性主炮配合多組副武器，統治後期正面战場。",
+          "極高电力造價代表後期终極王牌。"
+        ],
+        "en": [
+          "Devastating main cannon plus layered secondary weapons.",
+          "Late-game powerhouse requiring major Power control."
+        ],
+        "ja": [
+          "Devastating main cannon plus layered secondary weapons.",
+          "Late-game powerhouse requiring major Power control."
+        ],
+        "ko": [
+          "Devastating main cannon plus layered secondary weapons.",
+          "Late-game powerhouse requiring major Power control."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "前期切斷星際戰士電力點防止成型，後期集結多組反甲單位圍剿。",
+        "zh-Hans": "前期切斷星際战士电力点防止成型，後期集结多組反甲單位圍剿。",
+        "en": "Deny Power points early; focus fire with multiple anti-armour units late.",
+        "ja": "Deny Power points early; focus fire with multiple anti-armour units late.",
+        "ko": "Deny Power points early; focus fire with multiple anti-armour units late."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-beastboss-squigosaur",
+      "name": {
+        "zh-Hant": "Beastboss on Squigosaur（騎乘野獸頭目）",
+        "zh-Hans": "Beastboss on Squigosaur（騎乘野獸頭目）",
+        "en": "Beastboss on Squigosaur",
+        "ja": "Beastboss on Squigosaur",
+        "ko": "Beastboss on Squigosaur"
+      },
+      "kind": "commander",
+      "faction": "orks",
+      "subfaction": "Mega Bossbunka",
+      "badge": "third",
+      "image": "assets/icons/units/ork-beastboss-squigosaur.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Mega Bossbunka",
+        "hp": "1 / 2800 HP",
+        "cost": "550 Req, 40 Power, 18 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "古茲卡塔的史奎格龍騎乘型指揮官，高機動強突擊。",
+        "zh-Hans": "古茲卡塔的史奎格龍騎乘型指揮官，高机動强突击。",
+        "en": "Mounted Guzcutta commander form with high speed and devastating melee charge.",
+        "ja": "Mounted Guzcutta commander form with high speed and devastating melee charge.",
+        "ko": "Mounted Guzcutta commander form with high speed and devastating melee charge."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "高速衝鋒撕裂陣線並召喚炸彈史奎格支援。",
+          "實戰評價比徒步形態更具壓迫力。"
+        ],
+        "zh-Hans": [
+          "高速衝鋒撕裂陣線並召喚炸彈史奎格支援。",
+          "實战評價比徒步形態更具压迫力。"
+        ],
+        "en": [
+          "High-mobility charge with bomb squig support.",
+          "Widely rated stronger than the on-foot Beastboss form."
+        ],
+        "ja": [
+          "High-mobility charge with bomb squig support.",
+          "Widely rated stronger than the on-foot Beastboss form."
+        ],
+        "ko": [
+          "High-mobility charge with bomb squig support.",
+          "Widely rated stronger than the on-foot Beastboss form."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "集火高穿甲遠程在其衝臉前削血，避免讓脆皮後排落單。",
+        "zh-Hans": "集火高穿甲远程在其衝臉前削血，避免讓脆皮後排落單。",
+        "en": "Focus with high-AP fire on approach and guard ranged backlines.",
+        "ja": "Focus with high-AP fire on approach and guard ranged backlines.",
+        "ko": "Focus with high-AP fire on approach and guard ranged backlines."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-gretchin",
+      "name": {
+        "zh-Hant": "Gretchin（屁精小隊）",
+        "zh-Hans": "Gretchin（屁精小队）",
+        "en": "Gretchin",
+        "ja": "Gretchin",
+        "ko": "Gretchin"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Mega Bossbunka",
+      "badge": "third",
+      "image": "assets/icons/units/ork-gretchin.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Mega Bossbunka",
+        "hp": "10 / 600 HP",
+        "cost": "50 Req"
+      },
+      "role": {
+        "zh-Hant": "全遊戲最便宜（50 Req）的建築、探圖與搶點工具人。",
+        "zh-Hans": "全遊戲最便宜（50 Req）的建筑、探圖与搶点工具人。",
+        "en": "Cheapest unit in the game (50 Req) for scouting, capping, and building.",
+        "ja": "Cheapest unit in the game (50 Req) for scouting, capping, and building.",
+        "ko": "Cheapest unit in the game (50 Req) for scouting, capping, and building."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極低維持費，開局量產 3–4 隊迅速鋪滿資源點。",
+          "可建造與維修獸人武裝建築。"
+        ],
+        "zh-Hans": [
+          "極低維持費，开局量產 3–4 队迅速鋪滿資源点。",
+          "可建造与維修獸人武装建筑。"
+        ],
+        "en": [
+          "Ultra-low upkeep; open with 3–4 squads to flood resource points.",
+          "Builds and repairs armed Ork structures."
+        ],
+        "ja": [
+          "Ultra-low upkeep; open with 3–4 squads to flood resource points.",
+          "Builds and repairs armed Ork structures."
+        ],
+        "ko": [
+          "Ultra-low upkeep; open with 3–4 squads to flood resource points.",
+          "Builds and repairs armed Ork structures."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "極度脆皮，任何偵察單位即可輕鬆清剿阻斷獸人經濟。",
+        "zh-Hans": "極度脆皮，任何偵察單位即可輕鬆清剿阻斷獸人经濟。",
+        "en": "Very fragile; harass early with scouts to stall Ork map control.",
+        "ja": "Very fragile; harass early with scouts to stall Ork map control.",
+        "ko": "Very fragile; harass early with scouts to stall Ork map control."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-shoota-boyz",
+      "name": {
+        "zh-Hant": "Shoota Boyz（射擊小子）",
+        "zh-Hans": "Shoota Boyz（射击小子）",
+        "en": "Shoota Boyz",
+        "ja": "Shoota Boyz",
+        "ko": "Shoota Boyz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Boyz Fort",
+      "badge": "third",
+      "image": "assets/icons/units/ork-shoota-boyz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Boyz Fort",
+        "hp": "10 / 1200 HP",
+        "cost": "160 Req"
+      },
+      "role": {
+        "zh-Hant": "廉價遠程人海步兵，滿 Waaagh! 時免費生產。",
+        "zh-Hans": "廉價远程人海步兵，滿 Waaagh! 時免費生產。",
+        "en": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!.",
+        "ja": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!.",
+        "ko": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "10 人大編制，累積老兵升級速度極快。",
+          "Waaagh! 滿條時可免費爆兵淹沒地圖。"
+        ],
+        "zh-Hans": [
+          "10 人大編制，累積老兵升級速度極快。",
+          "Waaagh! 滿條時可免費爆兵淹沒地圖。"
+        ],
+        "en": [
+          "10-model squads that gain veterancy quickly.",
+          "Free at maximum Waaagh! for relentless map pressure."
+        ],
+        "ja": [
+          "10-model squads that gain veterancy quickly.",
+          "Free at maximum Waaagh! for relentless map pressure."
+        ],
+        "ko": [
+          "10-model squads that gain veterancy quickly.",
+          "Free at maximum Waaagh! for relentless map pressure."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "單兵火力偏弱，用重型反步兵戰車或範圍傷害清理。",
+        "zh-Hans": "單兵火力偏弱，用重型反步兵战车或範圍傷害清理。",
+        "en": "Weak individually; shred with anti-infantry vehicles or AOE.",
+        "ja": "Weak individually; shred with anti-infantry vehicles or AOE.",
+        "ko": "Weak individually; shred with anti-infantry vehicles or AOE."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-slugga-boyz",
+      "name": {
+        "zh-Hant": "Slugga Boyz（砍殺小子）",
+        "zh-Hans": "Slugga Boyz（砍杀小子）",
+        "en": "Slugga Boyz",
+        "ja": "Slugga Boyz",
+        "ko": "Slugga Boyz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Boyz Fort",
+      "badge": "third",
+      "image": "assets/icons/units/ork-slugga-boyz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Boyz Fort",
+        "hp": "10 / 1400 HP",
+        "cost": "160 Req"
+      },
+      "role": {
+        "zh-Hant": "廉價近戰人海主力，滿 Waaagh! 時免費生產。",
+        "zh-Hans": "廉價近战人海主力，滿 Waaagh! 時免費生產。",
+        "en": "Cheap melee swarm backbone; free to produce at maximum Waaagh!.",
+        "ja": "Cheap melee swarm backbone; free to produce at maximum Waaagh!.",
+        "ko": "Cheap melee swarm backbone; free to produce at maximum Waaagh!."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "10 人近戰壓線，開 Waaagh! 後爆發力大增。",
+          "可就地建置掩體與前線建築。"
+        ],
+        "zh-Hans": [
+          "10 人近战压線，开 Waaagh! 後爆發力大增。",
+          "可就地建置掩体与前線建筑。"
+        ],
+        "en": [
+          "10-model melee rush squads that spike hard during Waaagh!.",
+          "Can construct forward structures and cover."
+        ],
+        "ja": [
+          "10-model melee rush squads that spike hard during Waaagh!.",
+          "Can construct forward structures and cover."
+        ],
+        "ko": [
+          "10-model melee rush squads that spike hard during Waaagh!.",
+          "Can construct forward structures and cover."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "保持陣型火力集火或以重甲近戰菁英正面壓制。",
+        "zh-Hans": "保持陣型火力集火或以重甲近战菁英正面压制。",
+        "en": "Use concentrated anti-infantry fire or elite melee blockers.",
+        "ja": "Use concentrated anti-infantry fire or elite melee blockers.",
+        "ko": "Use concentrated anti-infantry fire or elite melee blockers."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-stormboyz",
+      "name": {
+        "zh-Hant": "Stormboyz（風暴小子）",
+        "zh-Hans": "Stormboyz（風暴小子）",
+        "en": "Stormboyz",
+        "ja": "Stormboyz",
+        "ko": "Stormboyz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Boyz Fort",
+      "badge": "third",
+      "image": "assets/icons/units/ork-stormboyz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Boyz Fort",
+        "hp": "10 / 2500 HP",
+        "cost": "210 Req, 5 Power"
+      },
+      "role": {
+        "zh-Hant": "10 人火箭背包跳躍步兵，高血量突襲後排。",
+        "zh-Hans": "10 人火箭背包跳躍步兵，高血量突襲後排。",
+        "en": "10-model jump-pack infantry for fast backline disruption.",
+        "ja": "10-model jump-pack infantry for fast backline disruption.",
+        "ko": "10-model jump-pack infantry for fast backline disruption."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "低電力造價即可獲得 2500 HP 跳躍突擊隊。",
+          "專門越過前線切入狙擊手與砲兵陣地。"
+        ],
+        "zh-Hans": [
+          "低电力造價即可獲得 2500 HP 跳躍突击队。",
+          "專門越過前線切入狙击手与炮兵陣地。"
+        ],
+        "en": [
+          "2500 HP jump squad for minimal Power cost.",
+          "Leaps past frontlines to disrupt snipers and gunlines."
+        ],
+        "ja": [
+          "2500 HP jump squad for minimal Power cost.",
+          "Leaps past frontlines to disrupt snipers and gunlines."
+        ],
+        "ko": [
+          "2500 HP jump squad for minimal Power cost.",
+          "Leaps past frontlines to disrupt snipers and gunlines."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "保留近戰反制單位或防空／反步兵砲台護衛後排。",
+        "zh-Hans": "保留近战反制單位或防空／反步兵炮台护卫後排。",
+        "en": "Guard backlines with melee screens or anti-infantry fire.",
+        "ja": "Guard backlines with melee screens or anti-infantry fire.",
+        "ko": "Guard backlines with melee screens or anti-infantry fire."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-flash-gitz",
+      "name": {
+        "zh-Hant": "Flash Gitz（閃亮佬）",
+        "zh-Hans": "Flash Gitz（閃亮佬）",
+        "en": "Flash Gitz",
+        "ja": "Flash Gitz",
+        "ko": "Flash Gitz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Boyz Fort",
+      "badge": "third",
+      "image": "assets/icons/units/ork-flash-gitz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Boyz Fort",
+        "hp": "5 / 2500 HP",
+        "cost": "250 Req, 25 Power, 10 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "獸人重型遠程反裝甲步兵，提供珍貴破甲火力。",
+        "zh-Hans": "獸人重型远程反装甲步兵，提供珍貴破甲火力。",
+        "en": "Heavy anti-armour ranged infantry supplying Ork fire support.",
+        "ja": "Heavy anti-armour ranged infantry supplying Ork fire support.",
+        "ko": "Heavy anti-armour ranged infantry supplying Ork fire support."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "高威力重槍對重甲步兵與載具威脅極大。",
+          "搭配前排小子掩護可持續傾瀉火力。"
+        ],
+        "zh-Hans": [
+          "高威力重槍对重甲步兵与載具威脅極大。",
+          "搭配前排小子掩护可持續傾瀉火力。"
+        ],
+        "en": [
+          "Heavy ranged firepower against armoured targets.",
+          "Deadly when screened by Boyz or Meganobz."
+        ],
+        "ja": [
+          "Heavy ranged firepower against armoured targets.",
+          "Deadly when screened by Boyz or Meganobz."
+        ],
+        "ko": [
+          "Heavy ranged firepower against armoured targets.",
+          "Deadly when screened by Boyz or Meganobz."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "近戰貼身即可大幅壓制其遠程輸出。",
+        "zh-Hans": "近战貼身即可大幅压制其远程輸出。",
+        "en": "Dive into melee to shut down their heavy shooting.",
+        "ja": "Dive into melee to shut down their heavy shooting.",
+        "ko": "Dive into melee to shut down their heavy shooting."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-meganobz",
+      "name": {
+        "zh-Hant": "Meganobz（裝甲老大）",
+        "zh-Hans": "Meganobz（装甲老大）",
+        "en": "Meganobz",
+        "ja": "Meganobz",
+        "ko": "Meganobz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Boyz Fort",
+      "badge": "third",
+      "image": "assets/icons/units/ork-meganobz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Boyz Fort",
+        "hp": "3 / 4800 HP",
+        "cost": "350 Req, 40 Power, 18 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "4800 HP 超硬菁英重裝步兵，可自由切換遠程火箭或近距噴火。",
+        "zh-Hans": "4800 HP 超硬菁英重装步兵，可自由切換远程火箭或近距噴火。",
+        "en": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts.",
+        "ja": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts.",
+        "ko": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "3 人小隊高達 4800 HP，正面推進極難撼動。",
+          "可依對手切換反裝甲火箭或反步兵火焰噴射器。"
+        ],
+        "zh-Hans": [
+          "3 人小队高達 4800 HP，正面推进極難撼動。",
+          "可依对手切換反装甲火箭或反步兵火焰噴射器。"
+        ],
+        "en": [
+          "Massive 4800 HP durability for frontline breakthroughs.",
+          "Flexible wargear: Kombi-Rokkits for range or Kombi-Skorchas for AOE."
+        ],
+        "ja": [
+          "Massive 4800 HP durability for frontline breakthroughs.",
+          "Flexible wargear: Kombi-Rokkits for range or Kombi-Skorchas for AOE."
+        ],
+        "ko": [
+          "Massive 4800 HP durability for frontline breakthroughs.",
+          "Flexible wargear: Kombi-Rokkits for range or Kombi-Skorchas for AOE."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "移速較慢，用高穿甲遠程拉打消耗。",
+        "zh-Hans": "移速較慢，用高穿甲远程拉打消耗。",
+        "en": "Slow movement; kite with high-AP anti-armour firepower.",
+        "ja": "Slow movement; kite with high-AP anti-armour firepower.",
+        "ko": "Slow movement; kite with high-AP anti-armour firepower."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-beast-snagga-boyz",
+      "name": {
+        "zh-Hant": "Beast Snagga Boyz（狩獸小子）",
+        "zh-Hans": "Beast Snagga Boyz（狩獸小子）",
+        "en": "Beast Snagga Boyz",
+        "ja": "Beast Snagga Boyz",
+        "ko": "Beast Snagga Boyz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Beast Snagga Hut",
+      "badge": "third",
+      "image": "assets/icons/units/ork-beast-snagga-boyz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Beast Snagga Hut",
+        "hp": "10 / 3000 HP",
+        "cost": "150 Req, 15 Power"
+      },
+      "role": {
+        "zh-Hant": "血量為普通小子兩倍（3000 HP），武器能傷載具與建築。",
+        "zh-Hans": "血量为普通小子兩倍（3000 HP），武器能傷載具与建筑。",
+        "en": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings.",
+        "ja": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings.",
+        "ko": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極高性價比全能前線主力，開局速出表現突出。",
+          "對載具與建築均具有效傷害。"
+        ],
+        "zh-Hans": [
+          "極高性價比全能前線主力，开局速出表現突出。",
+          "对載具与建筑均具有效傷害。"
+        ],
+        "en": [
+          "Outstanding value frontline squad; 3000 HP for 150 Req + 15 Power.",
+          "Effective against both infantry and vehicles."
+        ],
+        "ja": [
+          "Outstanding value frontline squad; 3000 HP for 150 Req + 15 Power.",
+          "Effective against both infantry and vehicles."
+        ],
+        "ko": [
+          "Outstanding value frontline squad; 3000 HP for 150 Req + 15 Power.",
+          "Effective against both infantry and vehicles."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "以重型反步兵單位或遠程風箏處理。",
+        "zh-Hans": "以重型反步兵單位或远程風箏处理。",
+        "en": "Counter with dedicated anti-infantry fire before they close in.",
+        "ja": "Counter with dedicated anti-infantry fire before they close in.",
+        "ko": "Counter with dedicated anti-infantry fire before they close in."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-bomb-squig",
+      "name": {
+        "zh-Hant": "Bomb Squig Horde（炸彈史奎格群）",
+        "zh-Hans": "Bomb Squig Horde（炸彈史奎格群）",
+        "en": "Bomb Squig Horde",
+        "ja": "Bomb Squig Horde",
+        "ko": "Bomb Squig Horde"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Beast Snagga Hut",
+      "badge": "third",
+      "image": "assets/icons/units/ork-bomb-squig.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Beast Snagga Hut",
+        "hp": "5 / 600 HP",
+        "cost": "50 Req, 25 Power"
+      },
+      "role": {
+        "zh-Hant": "高速廉價自爆生物群，專炸聚集步兵與掩體。",
+        "zh-Hans": "高速廉價自爆生物群，專炸聚集步兵与掩体。",
+        "en": "Cheap explosive beasts that detonate on clumped squads and cover.",
+        "ja": "Cheap explosive beasts that detonate on clumped squads and cover.",
+        "ko": "Cheap explosive beasts that detonate on clumped squads and cover."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "僅 50 Req 即可製造極高範圍爆發與心理壓迫。",
+          "適合衝散敵方遠程陣型與護教軍火線。"
+        ],
+        "zh-Hans": [
+          "僅 50 Req 即可製造極高範圍爆發与心理压迫。",
+          "適合衝散敵方远程陣型与护教军火線。"
+        ],
+        "en": [
+          "Low Requisition explosive disruption.",
+          "Punishes clumped gunlines and garrisoned positions."
+        ],
+        "ja": [
+          "Low Requisition explosive disruption.",
+          "Punishes clumped gunlines and garrisoned positions."
+        ],
+        "ko": [
+          "Low Requisition explosive disruption.",
+          "Punishes clumped gunlines and garrisoned positions."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "分散隊形並優先以遠程提前點殺。",
+        "zh-Hans": "分散队形並優先以远程提前点杀。",
+        "en": "Spread squads out and shoot them down before impact.",
+        "ja": "Spread squads out and shoot them down before impact.",
+        "ko": "Spread squads out and shoot them down before impact."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-squighog-boyz",
+      "name": {
+        "zh-Hant": "Squighog Boyz（史奎格騎兵）",
+        "zh-Hans": "Squighog Boyz（史奎格騎兵）",
+        "en": "Squighog Boyz",
+        "ja": "Squighog Boyz",
+        "ko": "Squighog Boyz"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Beast Snagga Hut",
+      "badge": "third",
+      "image": "assets/icons/units/ork-squighog-boyz.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Beast Snagga Hut",
+        "hp": "3 / 1500 HP",
+        "cost": "250 Req, 20 Power"
+      },
+      "role": {
+        "zh-Hant": "高速突擊反載具騎兵，專拆電力點與坦克。",
+        "zh-Hans": "高速突击反載具騎兵，專拆电力点与坦克。",
+        "en": "Fast raiding cavalry whose spears shred vehicles and Power points.",
+        "ja": "Fast raiding cavalry whose spears shred vehicles and Power points.",
+        "ko": "Fast raiding cavalry whose spears shred vehicles and Power points."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "機動性極強，擅長繞後拆除敵方電力發電機。",
+          "對裝甲載具具高破甲傷害。"
+        ],
+        "zh-Hans": [
+          "机動性極强，擅長繞後拆除敵方电力發电机。",
+          "对装甲載具具高破甲傷害。"
+        ],
+        "en": [
+          "Fast flankers ideal for destroying enemy Power points.",
+          "Anti-vehicle spears threaten early walkers and tanks."
+        ],
+        "ja": [
+          "Fast flankers ideal for destroying enemy Power points.",
+          "Anti-vehicle spears threaten early walkers and tanks."
+        ],
+        "ko": [
+          "Fast flankers ideal for destroying enemy Power points.",
+          "Anti-vehicle spears threaten early walkers and tanks."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "血量中等（1500 HP），集火反步兵火力可快速消滅。",
+        "zh-Hans": "血量中等（1500 HP），集火反步兵火力可快速消灭。",
+        "en": "Moderate 1500 HP pool; focus fire with anti-infantry units.",
+        "ja": "Moderate 1500 HP pool; focus fire with anti-infantry units.",
+        "ko": "Moderate 1500 HP pool; focus fire with anti-infantry units."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-wurrboy",
+      "name": {
+        "zh-Hant": "Wurrboy（獸群薩滿）",
+        "zh-Hans": "Wurrboy（獸群薩滿）",
+        "en": "Wurrboy",
+        "ja": "Wurrboy",
+        "ko": "Wurrboy"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Beast Snagga Hut",
+      "badge": "third",
+      "image": "assets/icons/units/ork-wurrboy.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Beast Snagga Hut",
+        "hp": "1 / 1700 HP",
+        "cost": "200 Req, 30 Power, 18 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "獸人靈能支援步兵，提供 Waaagh! 靈能輸出與強化。",
+        "zh-Hans": "獸人靈能支援步兵，提供 Waaagh! 靈能輸出与强化。",
+        "en": "Ork psyker infantry delivering psychic AOE and army buffs.",
+        "ja": "Ork psyker infantry delivering psychic AOE and army buffs.",
+        "ko": "Ork psyker infantry delivering psychic AOE and army buffs."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "利用 Waaagh! 能量施放強力靈能攻擊。",
+          "可隨獸群步兵推進支援團戰。"
+        ],
+        "zh-Hans": [
+          "利用 Waaagh! 能量施放强力靈能攻击。",
+          "可隨獸群步兵推进支援團战。"
+        ],
+        "en": [
+          "Channels Waaagh! energy into psychic attacks.",
+          "Supports frontline brawls with disruptive abilities."
+        ],
+        "ja": [
+          "Channels Waaagh! energy into psychic attacks.",
+          "Supports frontline brawls with disruptive abilities."
+        ],
+        "ko": [
+          "Channels Waaagh! energy into psychic attacks.",
+          "Supports frontline brawls with disruptive abilities."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "單人目標易被狙擊手（Eliminators / Deathmarks）優先點殺。",
+        "zh-Hans": "單人目標易被狙击手（Eliminators / Deathmarks）優先点杀。",
+        "en": "Single-model psyker vulnerable to snipers and focus fire.",
+        "ja": "Single-model psyker vulnerable to snipers and focus fire.",
+        "ko": "Single-model psyker vulnerable to snipers and focus fire."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-buzzsnap",
+      "name": {
+        "zh-Hant": "Buzzsnap（巴茲斯納普）",
+        "zh-Hans": "Buzzsnap（巴茲斯納普）",
+        "en": "Buzzsnap",
+        "ja": "Buzzsnap",
+        "ko": "Buzzsnap"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Mega Bossbunka",
+      "badge": "third",
+      "image": "assets/icons/units/ork-buzzsnap.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Mega Bossbunka",
+        "hp": "1 / 1700 HP",
+        "cost": "400 Req, 20 Power, 18 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "高階靈能英雄單位，於主堡生產的高爆發靈能者。",
+        "zh-Hans": "高階靈能英雄單位，於主堡生產的高爆發靈能者。",
+        "en": "High-tier Ork psyker trained from the Mega Bossbunka.",
+        "ja": "High-tier Ork psyker trained from the Mega Bossbunka.",
+        "ko": "High-tier Ork psyker trained from the Mega Bossbunka."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "強大範圍靈能技能，專破密集陣型。",
+          "與前排重甲單位搭配發揮最大生存力。"
+        ],
+        "zh-Hans": [
+          "强大範圍靈能技能，專破密集陣型。",
+          "与前排重甲單位搭配發揮最大生存力。"
+        ],
+        "en": [
+          "High-impact psychic abilities against dense formations.",
+          "Best protected behind Meganobz or Boyz."
+        ],
+        "ja": [
+          "High-impact psychic abilities against dense formations.",
+          "Best protected behind Meganobz or Boyz."
+        ],
+        "ko": [
+          "High-impact psychic abilities against dense formations.",
+          "Best protected behind Meganobz or Boyz."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "優先集火或以潛行刺客／狙擊手清除。",
+        "zh-Hans": "優先集火或以潛行刺客／狙击手清除。",
+        "en": "Focus down quickly with snipers or stealth melee.",
+        "ja": "Focus down quickly with snipers or stealth melee.",
+        "ko": "Focus down quickly with snipers or stealth melee."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-mekboy",
+      "name": {
+        "zh-Hant": "Mekboy（技師小子）",
+        "zh-Hans": "Mekboy（技師小子）",
+        "en": "Mekboy",
+        "ja": "Mekboy",
+        "ko": "Mekboy"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Scrap 'Eap",
+      "badge": "third",
+      "image": "assets/icons/units/ork-mekboy.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Scrap 'Eap",
+        "hp": "1 / 1000 HP",
+        "cost": "100 Req, 10 Power"
+      },
+      "role": {
+        "zh-Hant": "高速載具維修支援工兵，砲車與機甲必備搭檔。",
+        "zh-Hans": "高速載具維修支援工兵，炮车与机甲必备搭檔。",
+        "en": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts.",
+        "ja": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts.",
+        "ko": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極速修復受損載具與機甲，大幅延長前線續戰力。",
+          "造價低廉（100 Req），後期載具流必帶。"
+        ],
+        "zh-Hans": [
+          "極速修复受損載具与机甲，大幅延長前線續战力。",
+          "造價低廉（100 Req），後期載具流必帶。"
+        ],
+        "en": [
+          "Rapid field repairs keep Ork vehicles alive through heavy fights.",
+          "Cheap utility unit essential for vehicle compositions."
+        ],
+        "ja": [
+          "Rapid field repairs keep Ork vehicles alive through heavy fights.",
+          "Cheap utility unit essential for vehicle compositions."
+        ],
+        "ko": [
+          "Rapid field repairs keep Ork vehicles alive through heavy fights.",
+          "Cheap utility unit essential for vehicle compositions."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "先狙殺後方維修的技師小子，再集火擊毀重型載具。",
+        "zh-Hans": "先狙杀後方維修的技師小子，再集火击毀重型載具。",
+        "en": "Snipe the Mekboy first before trying to burn down a Gunwagon.",
+        "ja": "Snipe the Mekboy first before trying to burn down a Gunwagon.",
+        "ko": "Snipe the Mekboy first before trying to burn down a Gunwagon."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-deffkoptas",
+      "name": {
+        "zh-Hant": "Deffkoptas（死亡直升機）",
+        "zh-Hans": "Deffkoptas（死亡直升机）",
+        "en": "Deffkoptas",
+        "ja": "Deffkoptas",
+        "ko": "Deffkoptas"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Scrap 'Eap",
+      "badge": "third",
+      "image": "assets/icons/units/ork-deffkoptas.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Scrap 'Eap",
+        "hp": "3 / 2100 HP",
+        "cost": "300 Req, 20 Power"
+      },
+      "role": {
+        "zh-Hant": "3 架編組飛行騷擾單位，跨地形快速反甲與偷襲。",
+        "zh-Hans": "3 架編組飛行騷擾單位，跨地形快速反甲与偷襲。",
+        "en": "3-model flying raiders for rapid terrain-ignoring harassment.",
+        "ja": "3-model flying raiders for rapid terrain-ignoring harassment.",
+        "ko": "3-model flying raiders for rapid terrain-ignoring harassment."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "無視地形障礙，快速襲擊後方經濟與孤立目標。",
+          "可升級重型反甲武器強化威脅。"
+        ],
+        "zh-Hans": [
+          "无視地形障礙，快速襲击後方经濟与孤立目標。",
+          "可升級重型反甲武器强化威脅。"
+        ],
+        "en": [
+          "Ignores terrain to raid backline economy and isolated units.",
+          "Upgradable rockets threaten light vehicles."
+        ],
+        "ja": [
+          "Ignores terrain to raid backline economy and isolated units.",
+          "Upgradable rockets threaten light vehicles."
+        ],
+        "ko": [
+          "Ignores terrain to raid backline economy and isolated units.",
+          "Upgradable rockets threaten light vehicles."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "以防空／中程遠程主力集火壓制。",
+        "zh-Hans": "以防空／中程远程主力集火压制。",
+        "en": "Focus with ranged line infantry or anti-air walkers.",
+        "ja": "Focus with ranged line infantry or anti-air walkers.",
+        "ko": "Focus with ranged line infantry or anti-air walkers."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-deff-dread",
+      "name": {
+        "zh-Hant": "Deff Dread（死亡機甲）",
+        "zh-Hans": "Deff Dread（死亡机甲）",
+        "en": "Deff Dread",
+        "ja": "Deff Dread",
+        "ko": "Deff Dread"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Scrap 'Eap",
+      "badge": "third",
+      "image": "assets/icons/units/ork-deff-dread.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Scrap 'Eap",
+        "hp": "1 / 4000 HP",
+        "cost": "430 Req, 45 Power, 28 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "4000 HP 多用途獸人步行機甲，偏向功能與近戰支援。",
+        "zh-Hans": "4000 HP 多用途獸人步行机甲，偏向功能与近战支援。",
+        "en": "4000 HP all-purpose Ork walker serving as a midgame brawler.",
+        "ja": "4000 HP all-purpose Ork walker serving as a midgame brawler.",
+        "ko": "4000 HP all-purpose Ork walker serving as a midgame brawler."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可搭配多組近戰巨爪或遠程武器。",
+          "定位偏功能型步行機甲，前期不宜過早裸出。"
+        ],
+        "zh-Hans": [
+          "可搭配多組近战巨爪或远程武器。",
+          "定位偏功能型步行机甲，前期不宜過早裸出。"
+        ],
+        "en": [
+          "Configurable melee claws and heavy ranged mounts.",
+          "Utility walker rather than a pure frontline tank."
+        ],
+        "ja": [
+          "Configurable melee claws and heavy ranged mounts.",
+          "Utility walker rather than a pure frontline tank."
+        ],
+        "ko": [
+          "Configurable melee claws and heavy ranged mounts.",
+          "Utility walker rather than a pure frontline tank."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "容易被反甲步兵集火，救贖者無畏機兵對其具顯著優勢。",
+        "zh-Hans": "容易被反甲步兵集火，救贖者无畏机兵对其具顯著優勢。",
+        "en": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts.",
+        "ja": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts.",
+        "ko": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-gunwagon",
+      "name": {
+        "zh-Hant": "Gunwagon（獸人砲車）",
+        "zh-Hans": "Gunwagon（獸人炮车）",
+        "en": "Gunwagon",
+        "ja": "Gunwagon",
+        "ko": "Gunwagon"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Scrap 'Eap",
+      "badge": "third",
+      "image": "assets/icons/units/ork-gunwagon.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Scrap 'Eap",
+        "hp": "1 / 6500 HP",
+        "cost": "500 Req, 70 Power, 40 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "6500 HP 厚甲主力重型戰車，搭技師小子極難摧毀。",
+        "zh-Hans": "6500 HP 厚甲主力重型战车，搭技師小子極難摧毀。",
+        "en": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy.",
+        "ja": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy.",
+        "ko": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極高血量與重砲火力，務必升級主砲強化輸出。",
+          "搭配技師小子維修可長期稱霸正面戰場。"
+        ],
+        "zh-Hans": [
+          "極高血量与重炮火力，務必升級主炮强化輸出。",
+          "搭配技師小子維修可長期稱霸正面战場。"
+        ],
+        "en": [
+          "High 6500 HP pool with powerful upgradable cannon.",
+          "Extremely hard to kill when backed by a Mekboy."
+        ],
+        "ja": [
+          "High 6500 HP pool with powerful upgradable cannon.",
+          "Extremely hard to kill when backed by a Mekboy."
+        ],
+        "ko": [
+          "High 6500 HP pool with powerful upgradable cannon.",
+          "Extremely hard to kill when backed by a Mekboy."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "先清掉維修的技師小子，再以反裝甲步兵與重砲集火。",
+        "zh-Hans": "先清掉維修的技師小子，再以反装甲步兵与重炮集火。",
+        "en": "Kill accompanying Mekboys first, then focus with heavy anti-armour.",
+        "ja": "Kill accompanying Mekboys first, then focus with heavy anti-armour.",
+        "ko": "Kill accompanying Mekboys first, then focus with heavy anti-armour."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "ork-gorkanaut",
+      "name": {
+        "zh-Hant": "Gorkanaut（勾克機甲）",
+        "zh-Hans": "Gorkanaut（勾克机甲）",
+        "en": "Gorkanaut",
+        "ja": "Gorkanaut",
+        "ko": "Gorkanaut"
+      },
+      "kind": "unit",
+      "faction": "orks",
+      "subfaction": "Mega Bossbunka",
+      "badge": "third",
+      "image": "assets/icons/units/ork-gorkanaut.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Mega Bossbunka",
+        "hp": "1 / 10000 HP",
+        "cost": "800 Req, 100 Power, 70 Waaagh!"
+      },
+      "role": {
+        "zh-Hant": "10000 HP 獸人終極超重型步行巨獸。",
+        "zh-Hans": "10000 HP 獸人终極超重型步行巨獸。",
+        "en": "10,000 HP super-heavy Ork walker and late-game centerpiece.",
+        "ja": "10,000 HP super-heavy Ork walker and late-game centerpiece.",
+        "ko": "10,000 HP super-heavy Ork walker and late-game centerpiece."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "全遊戲最高血量階級（10000 HP），遠近火力毀天滅地。",
+          "需累積 70 Waaagh! 方可召喚部署。"
+        ],
+        "zh-Hans": [
+          "全遊戲最高血量階級（10000 HP），远近火力毀天灭地。",
+          "需累積 70 Waaagh! 方可召喚部署。"
+        ],
+        "en": [
+          "Tied for highest base HP (10,000) with overwhelming firepower.",
+          "Requires 70 Waaagh! plus heavy Requisition and Power."
+        ],
+        "ja": [
+          "Tied for highest base HP (10,000) with overwhelming firepower.",
+          "Requires 70 Waaagh! plus heavy Requisition and Power."
+        ],
+        "ko": [
+          "Tied for highest base HP (10,000) with overwhelming firepower.",
+          "Requires 70 Waaagh! plus heavy Requisition and Power."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "動用全軍反甲核心與策略技能集火，優先拆掉身邊維修單位。",
+        "zh-Hans": "動用全军反甲核心与策略技能集火，優先拆掉身邊維修單位。",
+        "en": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys.",
+        "ja": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys.",
+        "ko": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-datasmith",
+      "name": {
+        "zh-Hant": "Cybernetica Datasmith（數據鐵匠）",
+        "zh-Hans": "Cybernetica Datasmith（數據铁匠）",
+        "en": "Cybernetica Datasmith",
+        "ja": "Cybernetica Datasmith",
+        "ko": "Cybernetica Datasmith"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "Omnissian Cult",
+      "badge": "third",
+      "image": "assets/icons/units/adm-datasmith.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Omnissian Cult",
+        "hp": "1 / 500 HP",
+        "cost": "90 Req"
+      },
+      "role": {
+        "zh-Hant": "機械修會建造、維修與卡斯特蘭機器人協議切換專家。",
+        "zh-Hans": "机械修會建造、維修与卡斯特蘭机器人協議切換專家。",
+        "en": "Builder, repairer, and Kastelan Robot protocol controller.",
+        "ja": "Builder, repairer, and Kastelan Robot protocol controller.",
+        "ko": "Builder, repairer, and Kastelan Robot protocol controller."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可建造建築、維修機械單位，並可附屬卡斯特蘭機器人切換戰鬥協議。",
+          "不消耗電力，科技研究可進一步提供免費鐵匠支援。"
+        ],
+        "zh-Hans": [
+          "可建造建筑、維修机械單位，並可附属卡斯特蘭机器人切換战鬥協議。",
+          "不消耗电力，科技研究可进一步提供免費铁匠支援。"
+        ],
+        "en": [
+          "Constructs buildings, repairs constructs, and attaches to Kastelan Robots.",
+          "Costs zero Power and scales with tech upgrades."
+        ],
+        "ja": [
+          "Constructs buildings, repairs constructs, and attaches to Kastelan Robots.",
+          "Costs zero Power and scales with tech upgrades."
+        ],
+        "ko": [
+          "Constructs buildings, repairs constructs, and attaches to Kastelan Robots.",
+          "Costs zero Power and scales with tech upgrades."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "僅 500 HP，優先狙殺可切斷機器人協議切換與前線維修。",
+        "zh-Hans": "僅 500 HP，優先狙杀可切斷机器人協議切換与前線維修。",
+        "en": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps.",
+        "ja": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps.",
+        "ko": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-skitarii-rangers",
+      "name": {
+        "zh-Hant": "Skitarii Rangers（護教軍遊俠）",
+        "zh-Hans": "Skitarii Rangers（护教军遊俠）",
+        "en": "Skitarii Rangers",
+        "ja": "Skitarii Rangers",
+        "ko": "Skitarii Rangers"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "War Cohort Altar",
+      "badge": "third",
+      "image": "assets/icons/units/adm-skitarii-rangers.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Altar",
+        "hp": "10 / 1100 HP",
+        "cost": "100 Req"
+      },
+      "role": {
+        "zh-Hant": "超長射程遠程主力，心智空間等級越高造價越便宜（最低約 30–50 Req）。",
+        "zh-Hans": "超長射程远程主力，心智空間等級越高造價越便宜（最低約 30–50 Req）。",
+        "en": "Long-range core firing line whose cost drops drastically as Noosphere levels up.",
+        "ja": "Long-range core firing line whose cost drops drastically as Noosphere levels up.",
+        "ko": "Long-range core firing line whose cost drops drastically as Noosphere levels up."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "長射程電弧／狙擊步槍，駐守發散力場內發揮極致火力。",
+          "隨心智空間等級提升可降價至約 30–50 Req。"
+        ],
+        "zh-Hans": [
+          "長射程电弧／狙击步槍，駐守發散力場內發揮極致火力。",
+          "隨心智空間等級提升可降價至約 30–50 Req。"
+        ],
+        "en": [
+          "Superior long-range firepower, especially inside Emanatus shields.",
+          "Cost scales down to ~30–50 Req at high Noosphere levels."
+        ],
+        "ja": [
+          "Superior long-range firepower, especially inside Emanatus shields.",
+          "Cost scales down to ~30–50 Req at high Noosphere levels."
+        ],
+        "ko": [
+          "Superior long-range firepower, especially inside Emanatus shields.",
+          "Cost scales down to ~30–50 Req at high Noosphere levels."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "用高速近戰單位貼身卡位並拆毀中繼塔削弱心智空間。",
+        "zh-Hans": "用高速近战單位貼身卡位並拆毀中繼塔削弱心智空間。",
+        "en": "Pin them in melee and destroy Cogitator Relays to raise their cost.",
+        "ja": "Pin them in melee and destroy Cogitator Relays to raise their cost.",
+        "ko": "Pin them in melee and destroy Cogitator Relays to raise their cost."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-skitarii-vanguards",
+      "name": {
+        "zh-Hant": "Skitarii Vanguards（護教軍先鋒）",
+        "zh-Hans": "Skitarii Vanguards（护教军先鋒）",
+        "en": "Skitarii Vanguards",
+        "ja": "Skitarii Vanguards",
+        "ko": "Skitarii Vanguards"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "War Cohort Altar",
+      "badge": "third",
+      "image": "assets/icons/units/adm-skitarii-vanguards.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Altar",
+        "hp": "10 / 1100 HP",
+        "cost": "100 Req"
+      },
+      "role": {
+        "zh-Hant": "低價輕步兵，鐳射武器可削弱敵軍護甲。",
+        "zh-Hans": "低價輕步兵，鐳射武器可削弱敵军护甲。",
+        "en": "Cheap frontline infantry whose radium weapons reduce enemy armour.",
+        "ja": "Cheap frontline infantry whose radium weapons reduce enemy armour.",
+        "ko": "Cheap frontline infantry whose radium weapons reduce enemy armour."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "輻射減甲效果讓全軍遠程火力傷害倍增。",
+          "同樣享有心智空間大幅降價加成。"
+        ],
+        "zh-Hans": [
+          "輻射減甲效果讓全军远程火力傷害倍增。",
+          "同樣享有心智空間大幅降價加成。"
+        ],
+        "en": [
+          "Lowers enemy armour to amplify friendly gunline damage.",
+          "Scales down in cost with Noosphere Network level."
+        ],
+        "ja": [
+          "Lowers enemy armour to amplify friendly gunline damage.",
+          "Scales down in cost with Noosphere Network level."
+        ],
+        "ko": [
+          "Lowers enemy armour to amplify friendly gunline damage.",
+          "Scales down in cost with Noosphere Network level."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "血量較薄（1100 HP），範圍傷害與重型反步兵可快速蒸發。",
+        "zh-Hans": "血量較薄（1100 HP），範圍傷害与重型反步兵可快速蒸發。",
+        "en": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire.",
+        "ja": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire.",
+        "ko": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-sicarian-ruststalkers",
+      "name": {
+        "zh-Hant": "Sicarian Ruststalkers（西卡里安鏽蝕行者）",
+        "zh-Hans": "Sicarian Ruststalkers（西卡里安鏽蝕行者）",
+        "en": "Sicarian Ruststalkers",
+        "ja": "Sicarian Ruststalkers",
+        "ko": "Sicarian Ruststalkers"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "War Cohort Altar",
+      "badge": "third",
+      "image": "assets/icons/units/adm-sicarian-ruststalkers.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Altar",
+        "hp": "5 / 1000 HP",
+        "cost": "240 Req, 18 Power"
+      },
+      "role": {
+        "zh-Hant": "高速隱形近戰刺客，前中期切後排與掩護火線核心。",
+        "zh-Hans": "高速隱形近战刺客，前中期切後排与掩护火線核心。",
+        "en": "Fast stealth melee assassins; strong early flankers and gunline protectors.",
+        "ja": "Fast stealth melee assassins; strong early flankers and gunline protectors.",
+        "ko": "Fast stealth melee assassins; strong early flankers and gunline protectors."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "高速潛行切入，專門鎖住敵方遠程為己方遊俠爭取輸出空間。",
+          "前期壓制力極強，後期血量偏脆。"
+        ],
+        "zh-Hans": [
+          "高速潛行切入，專門鎖住敵方远程为己方遊俠爭取輸出空間。",
+          "前期压制力極强，後期血量偏脆。"
+        ],
+        "en": [
+          "Stealth melee divers that lock enemy gunlines for Rangers.",
+          "Strong early game; fragile (1000 HP) in late fights."
+        ],
+        "ja": [
+          "Stealth melee divers that lock enemy gunlines for Rangers.",
+          "Strong early game; fragile (1000 HP) in late fights."
+        ],
+        "ko": [
+          "Stealth melee divers that lock enemy gunlines for Rangers.",
+          "Strong early game; fragile (1000 HP) in late fights."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "保持視野反隱並用重型近戰或範圍傷害反制。",
+        "zh-Hans": "保持視野反隱並用重型近战或範圍傷害反制。",
+        "en": "Keep detection up and punish their 1000 HP pool with burst fire.",
+        "ja": "Keep detection up and punish their 1000 HP pool with burst fire.",
+        "ko": "Keep detection up and punish their 1000 HP pool with burst fire."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-electropriest",
+      "name": {
+        "zh-Hant": "Corpuscarii Electro-Priests（電能祭司）",
+        "zh-Hans": "Corpuscarii Electro-Priests（电能祭司）",
+        "en": "Corpuscarii Electro-Priests",
+        "ja": "Corpuscarii Electro-Priests",
+        "ko": "Corpuscarii Electro-Priests"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "Omnissian Cult",
+      "badge": "third",
+      "image": "assets/icons/units/adm-electropriest.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Omnissian Cult",
+        "hp": "5 / 1500 HP",
+        "cost": "250 Req, 20 Power"
+      },
+      "role": {
+        "zh-Hant": "高爆發電弧步兵，實戰極剋太空死靈。",
+        "zh-Hans": "高爆發电弧步兵，實战極剋太空死靈。",
+        "en": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons.",
+        "ja": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons.",
+        "ko": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極高持續電弧輸出，能快速集火秒殺死靈高血量單位。",
+          "可升級增加小隊人數擴大火力。"
+        ],
+        "zh-Hans": [
+          "極高持續电弧輸出，能快速集火秒杀死靈高血量單位。",
+          "可升級增加小队人數擴大火力。"
+        ],
+        "en": [
+          "Heavy burst damage ideal for finishing off Necrons before healing.",
+          "Can upgrade squad size for even higher DPS."
+        ],
+        "ja": [
+          "Heavy burst damage ideal for finishing off Necrons before healing.",
+          "Can upgrade squad size for even higher DPS."
+        ],
+        "ko": [
+          "Heavy burst damage ideal for finishing off Necrons before healing.",
+          "Can upgrade squad size for even higher DPS."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "移速偏慢且射程中短，利用長程狙擊或砲兵風箏。",
+        "zh-Hans": "移速偏慢且射程中短，利用長程狙击或炮兵風箏。",
+        "en": "Slow movement; kite from long range or focus with artillery.",
+        "ja": "Slow movement; kite from long range or focus with artillery.",
+        "ko": "Slow movement; kite from long range or focus with artillery."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-kataphron-breachers",
+      "name": {
+        "zh-Hant": "Kataphron Breachers（卡塔夫隆破陣者）",
+        "zh-Hans": "Kataphron Breachers（卡塔夫隆破陣者）",
+        "en": "Kataphron Breachers",
+        "ja": "Kataphron Breachers",
+        "ko": "Kataphron Breachers"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "Omnissian Cult",
+      "badge": "third",
+      "image": "assets/icons/units/adm-kataphron-breachers.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Omnissian Cult",
+        "hp": "3 / 1800 HP",
+        "cost": "190 Req, 15 Power"
+      },
+      "role": {
+        "zh-Hant": "履帶重甲反裝甲步兵，高性價比破甲核心。",
+        "zh-Hans": "履帶重甲反装甲步兵，高性價比破甲核心。",
+        "en": "Tracked anti-armour heavy infantry with strong cost efficiency.",
+        "ja": "Tracked anti-armour heavy infantry with strong cost efficiency.",
+        "ko": "Tracked anti-armour heavy infantry with strong cost efficiency."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "重型電弧步槍與扭力砲專打載具與高護甲目標。",
+          "1800 HP 履帶底盤可兼作中距離盾牌。"
+        ],
+        "zh-Hans": [
+          "重型电弧步槍与扭力炮專打載具与高护甲目標。",
+          "1800 HP 履帶底盤可兼作中距離盾牌。"
+        ],
+        "en": [
+          "Heavy Arc Rifles and Torsion Cannons shred vehicles.",
+          "Durable 1800 HP tracked platform."
+        ],
+        "ja": [
+          "Heavy Arc Rifles and Torsion Cannons shred vehicles.",
+          "Durable 1800 HP tracked platform."
+        ],
+        "ko": [
+          "Heavy Arc Rifles and Torsion Cannons shred vehicles.",
+          "Durable 1800 HP tracked platform."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "轉向與移速偏慢，側翼包抄或用近戰菁英纏鬥。",
+        "zh-Hans": "轉向与移速偏慢，側翼包抄或用近战菁英纏鬥。",
+        "en": "Slow turning and movement; flank or tie down in melee.",
+        "ja": "Slow turning and movement; flank or tie down in melee.",
+        "ko": "Slow turning and movement; flank or tie down in melee."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-kataphron-destroyers",
+      "name": {
+        "zh-Hant": "Kataphron Destroyers（卡塔夫隆毀滅者）",
+        "zh-Hans": "Kataphron Destroyers（卡塔夫隆毀灭者）",
+        "en": "Kataphron Destroyers",
+        "ja": "Kataphron Destroyers",
+        "ko": "Kataphron Destroyers"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "Omnissian Cult",
+      "badge": "third",
+      "image": "assets/icons/units/adm-kataphron-destroyers.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Omnissian Cult",
+        "hp": "3 / 1800 HP",
+        "cost": "190 Req, 15 Power"
+      },
+      "role": {
+        "zh-Hant": "履帶重火力步兵，裝備重力砲或電漿重砲洗地。",
+        "zh-Hans": "履帶重火力步兵，装备重力炮或电漿重炮洗地。",
+        "en": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins.",
+        "ja": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins.",
+        "ko": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "遠程重砲覆蓋敵方重步兵與陣地。",
+          "可升級裝備切換對重甲或範圍電漿輸出。"
+        ],
+        "zh-Hans": [
+          "远程重炮覆蓋敵方重步兵与陣地。",
+          "可升級装备切換对重甲或範圍电漿輸出。"
+        ],
+        "en": [
+          "Grav-Cannons and Plasma Culverins punish heavy infantry.",
+          "Upgradable wargear for flexible fire support."
+        ],
+        "ja": [
+          "Grav-Cannons and Plasma Culverins punish heavy infantry.",
+          "Upgradable wargear for flexible fire support."
+        ],
+        "ko": [
+          "Grav-Cannons and Plasma Culverins punish heavy infantry.",
+          "Upgradable wargear for flexible fire support."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "被近戰突入即失輸出，派快速近戰單位切入。",
+        "zh-Hans": "被近战突入即失輸出，派快速近战單位切入。",
+        "en": "Shut down their ranged output by diving into melee.",
+        "ja": "Shut down their ranged output by diving into melee.",
+        "ko": "Shut down their ranged output by diving into melee."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-kastelan",
+      "name": {
+        "zh-Hant": "Kastelan Robot Maniple（卡斯特蘭機器人）",
+        "zh-Hans": "Kastelan Robot Maniple（卡斯特蘭机器人）",
+        "en": "Kastelan Robot Maniple",
+        "ja": "Kastelan Robot Maniple",
+        "ko": "Kastelan Robot Maniple"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "Omnissian Cult",
+      "badge": "third",
+      "image": "assets/icons/units/adm-kastelan.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Omnissian Cult",
+        "hp": "2 / 2200 HP",
+        "cost": "400 Req, 50 Power"
+      },
+      "role": {
+        "zh-Hant": "2 機編組菁英戰鬥機器人，可透過鐵匠切換神盾／保護者協議。",
+        "zh-Hans": "2 机編組菁英战鬥机器人，可透過铁匠切換神盾／保护者協議。",
+        "en": "2-model elite combat constructs with switchable Aegis and Protector protocols.",
+        "ja": "2-model elite combat constructs with switchable Aegis and Protector protocols.",
+        "ko": "2-model elite combat constructs with switchable Aegis and Protector protocols."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可切換「神盾協議」（防禦）或「保護者協議」（強化火力）。",
+          "搭配數據鐵匠附屬可持續維修與強化。"
+        ],
+        "zh-Hans": [
+          "可切換「神盾協議」（防禦）或「保护者協議」（强化火力）。",
+          "搭配數據铁匠附属可持續維修与强化。"
+        ],
+        "en": [
+          "Switches between Aegis (defense) and Protector (firepower) protocols.",
+          "Pairs with Cybernetica Datasmith for repairs and buffs."
+        ],
+        "ja": [
+          "Switches between Aegis (defense) and Protector (firepower) protocols.",
+          "Pairs with Cybernetica Datasmith for repairs and buffs."
+        ],
+        "ko": [
+          "Switches between Aegis (defense) and Protector (firepower) protocols.",
+          "Pairs with Cybernetica Datasmith for repairs and buffs."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "優先狙殺附屬的數據鐵匠，並用高穿甲反裝甲火力擊毀。",
+        "zh-Hans": "優先狙杀附属的數據铁匠，並用高穿甲反装甲火力击毀。",
+        "en": "Snipe the attached Datasmith and focus with anti-armour.",
+        "ja": "Snipe the attached Datasmith and focus with anti-armour.",
+        "ko": "Snipe the attached Datasmith and focus with anti-armour."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-ironstrider",
+      "name": {
+        "zh-Hant": "Ironstrider Ballistarius（鐵行者步行砲）",
+        "zh-Hans": "Ironstrider Ballistarius（铁行者步行炮）",
+        "en": "Ironstrider Ballistarius",
+        "ja": "Ironstrider Ballistarius",
+        "ko": "Ironstrider Ballistarius"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "War Cohort Altar",
+      "badge": "third",
+      "image": "assets/icons/units/adm-ironstrider.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Altar",
+        "hp": "1 / 2000 HP",
+        "cost": "370 Req, 30 Power"
+      },
+      "role": {
+        "zh-Hant": "高機動反步兵／反甲步行機甲，機動火力平台。",
+        "zh-Hans": "高机動反步兵／反甲步行机甲，机動火力平台。",
+        "en": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons.",
+        "ja": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons.",
+        "ko": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "極高機動性，可快速轉場支援戰線並升級雙聯雷射砲反甲。",
+          "適合拉扯敵方慢速重步兵。"
+        ],
+        "zh-Hans": [
+          "極高机動性，可快速轉場支援战線並升級双聯雷射炮反甲。",
+          "適合拉扯敵方慢速重步兵。"
+        ],
+        "en": [
+          "High mobility for flanking and fast response.",
+          "Can upgrade to Cognis Lascannons for mobile anti-armour."
+        ],
+        "ja": [
+          "High mobility for flanking and fast response.",
+          "Can upgrade to Cognis Lascannons for mobile anti-armour."
+        ],
+        "ko": [
+          "High mobility for flanking and fast response.",
+          "Can upgrade to Cognis Lascannons for mobile anti-armour."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "2000 HP 在機甲中偏薄，抓準走位集火即可擊毀。",
+        "zh-Hans": "2000 HP 在机甲中偏薄，抓準走位集火即可击毀。",
+        "en": "Lighter 2000 HP hull; punish aggressively if caught out.",
+        "ja": "Lighter 2000 HP hull; punish aggressively if caught out.",
+        "ko": "Lighter 2000 HP hull; punish aggressively if caught out."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-dunecrawler",
+      "name": {
+        "zh-Hant": "Onager Dunecrawler（沙丘爬行者）",
+        "zh-Hans": "Onager Dunecrawler（沙丘爬行者）",
+        "en": "Onager Dunecrawler",
+        "ja": "Onager Dunecrawler",
+        "ko": "Onager Dunecrawler"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "War Cohort Armoury",
+      "badge": "third",
+      "image": "assets/icons/units/adm-dunecrawler.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Armoury",
+        "hp": "1 / 3200 HP",
+        "cost": "550 Req, 60 Power"
+      },
+      "role": {
+        "zh-Hant": "四足全能重型步行載具，可換中子雷射或防空導彈。",
+        "zh-Hans": "四足全能重型步行載具，可換中子雷射或防空導彈。",
+        "en": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles.",
+        "ja": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles.",
+        "ko": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可改裝中子雷射專殺坦克，或發射導彈反制空軍與輕甲。",
+          "穩固支撐機械修會中後期火力網。"
+        ],
+        "zh-Hans": [
+          "可改装中子雷射專杀坦克，或發射導彈反制空军与輕甲。",
+          "穩固支撐机械修會中後期火力网。"
+        ],
+        "en": [
+          "Highly versatile weapon swaps including Neutron Laser and Daedalus missiles.",
+          "Key mid-to-late-game fire support walker."
+        ],
+        "ja": [
+          "Highly versatile weapon swaps including Neutron Laser and Daedalus missiles.",
+          "Key mid-to-late-game fire support walker."
+        ],
+        "ko": [
+          "Highly versatile weapon swaps including Neutron Laser and Daedalus missiles.",
+          "Key mid-to-late-game fire support walker."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "以重型反裝甲武器集火，或利用近戰載具貼身壓迫。",
+        "zh-Hans": "以重型反装甲武器集火，或利用近战載具貼身压迫。",
+        "en": "Focus with anti-armour units or rush down in close quarters.",
+        "ja": "Focus with anti-armour units or rush down in close quarters.",
+        "ko": "Focus with anti-armour units or rush down in close quarters."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "adm-skorpius",
+      "name": {
+        "zh-Hant": "Skorpius Disintegrator（蠍式解體者戰車）",
+        "zh-Hans": "Skorpius Disintegrator（蠍式解体者战车）",
+        "en": "Skorpius Disintegrator",
+        "ja": "Skorpius Disintegrator",
+        "ko": "Skorpius Disintegrator"
+      },
+      "kind": "unit",
+      "faction": "adeptus-mechanicus",
+      "subfaction": "War Cohort Armoury",
+      "badge": "third",
+      "image": "assets/icons/units/adm-skorpius.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "War Cohort Armoury",
+        "hp": "1 / 4200 HP",
+        "cost": "620 Req, 110 Power"
+      },
+      "role": {
+        "zh-Hant": "機械修會主力重型懸浮戰車，可選迫擊曲射砲或直瞄重砲。",
+        "zh-Hans": "机械修會主力重型懸浮战车，可選迫击曲射炮或直瞄重炮。",
+        "en": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon.",
+        "ja": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon.",
+        "ko": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "超遠程曲射重砲能隔著掩體轟炸敵軍陣地。",
+          "亦可切換直瞄重砲對抗敵方主戰坦克。"
+        ],
+        "zh-Hans": [
+          "超远程曲射重炮能隔著掩体轟炸敵军陣地。",
+          "亦可切換直瞄重炮对抗敵方主战坦克。"
+        ],
+        "en": [
+          "Belleros Energy Cannon shells enemies behind cover.",
+          "Ferrumite Cannon option provides heavy direct anti-armour."
+        ],
+        "ja": [
+          "Belleros Energy Cannon shells enemies behind cover.",
+          "Ferrumite Cannon option provides heavy direct anti-armour."
+        ],
+        "ko": [
+          "Belleros Energy Cannon shells enemies behind cover.",
+          "Ferrumite Cannon option provides heavy direct anti-armour."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "缺乏近距自衛能力，派高速騎兵或飛行單位切入擊破。",
+        "zh-Hans": "缺乏近距自卫能力，派高速騎兵或飛行單位切入击破。",
+        "en": "Weak if flanked; dive with fast bikes, jump troops, or flyers.",
+        "ja": "Weak if flanked; dive with fast bikes, jump troops, or flyers.",
+        "ko": "Weak if flanked; dive with fast bikes, jump troops, or flyers."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-warriors",
+      "name": {
+        "zh-Hant": "Necron Warriors（太空死靈武士）",
+        "zh-Hans": "Necron Warriors（太空死靈武士）",
+        "en": "Necron Warriors",
+        "ja": "Necron Warriors",
+        "ko": "Necron Warriors"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Tomb Citadel",
+      "badge": "third",
+      "image": "assets/icons/units/nec-warriors.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "10 / 2100 HP",
+        "cost": "12 Dominion"
+      },
+      "role": {
+        "zh-Hant": "10 人高斯核心戰線步兵，低價耐打且可自癒復活。",
+        "zh-Hans": "10 人高斯核心战線步兵，低價耐打且可自癒复活。",
+        "en": "10-model Gauss core infantry with high durability and self-repair.",
+        "ja": "10-model Gauss core infantry with high durability and self-repair.",
+        "ko": "10-model Gauss core infantry with high durability and self-repair."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "僅需 12 Dominion 即可部署 2100 HP 核心火力線。",
+          "站在電力矩陣上大幅強化回血與生存力。"
+        ],
+        "zh-Hans": [
+          "僅需 12 Dominion 即可部署 2100 HP 核心火力線。",
+          "站在电力矩陣上大幅强化回血与生存力。"
+        ],
+        "en": [
+          "2100 HP frontline core for just 12 Dominion.",
+          "Greatly empowered when fighting inside the Power Matrix."
+        ],
+        "ja": [
+          "2100 HP frontline core for just 12 Dominion.",
+          "Greatly empowered when fighting inside the Power Matrix."
+        ],
+        "ko": [
+          "2100 HP frontline core for just 12 Dominion.",
+          "Greatly empowered when fighting inside the Power Matrix."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "務必集火徹底消滅全隊，避免殘血撤回矩陣免費回滿。",
+        "zh-Hans": "務必集火徹底消灭全队，避免殘血撤回矩陣免費回滿。",
+        "en": "Focus fire to wipe squads completely rather than leaving wounded survivors.",
+        "ja": "Focus fire to wipe squads completely rather than leaving wounded survivors.",
+        "ko": "Focus fire to wipe squads completely rather than leaving wounded survivors."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-immortals",
+      "name": {
+        "zh-Hant": "Immortals（不朽者小隊）",
+        "zh-Hans": "Immortals（不朽者小队）",
+        "en": "Immortals",
+        "ja": "Immortals",
+        "ko": "Immortals"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Tomb Citadel",
+      "badge": "third",
+      "image": "assets/icons/units/nec-immortals.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "5 / 2000 HP",
+        "cost": "20 Dominion"
+      },
+      "role": {
+        "zh-Hant": "重裝遠程精英步兵，射程與破甲火力皆優於武士。",
+        "zh-Hans": "重装远程精英步兵，射程与破甲火力皆優於武士。",
+        "en": "Heavy ranged infantry with stronger range and armour penetration than Warriors.",
+        "ja": "Heavy ranged infantry with stronger range and armour penetration than Warriors.",
+        "ko": "Heavy ranged infantry with stronger range and armour penetration than Warriors."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "2000 HP 搭配高斯／特斯拉武器，中距離對槍優勢極大。",
+          "與計時術士 Thothmek 搭配組成極難瓦解的陣線。"
+        ],
+        "zh-Hans": [
+          "2000 HP 搭配高斯／特斯拉武器，中距離对槍優勢極大。",
+          "与計時術士 Thothmek 搭配組成極難瓦解的陣線。"
+        ],
+        "en": [
+          "Superior range and AP firepower compared to Warriors.",
+          "Forms an ultra-durable gunline alongside Chronomancer Thothmek."
+        ],
+        "ja": [
+          "Superior range and AP firepower compared to Warriors.",
+          "Forms an ultra-durable gunline alongside Chronomancer Thothmek."
+        ],
+        "ko": [
+          "Superior range and AP firepower compared to Warriors.",
+          "Forms an ultra-durable gunline alongside Chronomancer Thothmek."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "移速緩慢且不用掩體，以重型範圍傷害或近戰菁英突破。",
+        "zh-Hans": "移速緩慢且不用掩体，以重型範圍傷害或近战菁英突破。",
+        "en": "Slow and ignores cover; break them with heavy AOE or elite melee.",
+        "ja": "Slow and ignores cover; break them with heavy AOE or elite melee.",
+        "ko": "Slow and ignores cover; break them with heavy AOE or elite melee."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-triarch-stalker",
+      "name": {
+        "zh-Hant": "Triarch Stalker（三聖機甲）",
+        "zh-Hans": "Triarch Stalker（三聖机甲）",
+        "en": "Triarch Stalker",
+        "ja": "Triarch Stalker",
+        "ko": "Triarch Stalker"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Tomb Citadel",
+      "badge": "third",
+      "image": "assets/icons/units/nec-triarch-stalker.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "1 / 3000 HP",
+        "cost": "45 Dominion"
+      },
+      "role": {
+        "zh-Hant": "六足全能步行機甲，能標記目標強化全軍命中與傷害。",
+        "zh-Hans": "六足全能步行机甲，能標記目標强化全军命中与傷害。",
+        "en": "All-purpose walker that marks targets to amplify Necron army firepower.",
+        "ja": "All-purpose walker that marks targets to amplify Necron army firepower.",
+        "ko": "All-purpose walker that marks targets to amplify Necron army firepower."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "3000 HP 兼顧重火力支援與戰場目標標記增益。",
+          "機動性優於多數死靈步兵。"
+        ],
+        "zh-Hans": [
+          "3000 HP 兼顧重火力支援与战場目標標記增益。",
+          "机動性優於多數死靈步兵。"
+        ],
+        "en": [
+          "3000 HP versatile walker with targeting relay buffs.",
+          "Faster than core Necron infantry."
+        ],
+        "ja": [
+          "3000 HP versatile walker with targeting relay buffs.",
+          "Faster than core Necron infantry."
+        ],
+        "ko": [
+          "3000 HP versatile walker with targeting relay buffs.",
+          "Faster than core Necron infantry."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "優先集火擊破以消除其對死靈火線的增傷增益。",
+        "zh-Hans": "優先集火击破以消除其对死靈火線的增傷增益。",
+        "en": "Focus down with anti-armour to remove its targeting buffs.",
+        "ja": "Focus down with anti-armour to remove its targeting buffs.",
+        "ko": "Focus down with anti-armour to remove its targeting buffs."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-lychguards",
+      "name": {
+        "zh-Hant": "Lychguards（巫妖衛隊）",
+        "zh-Hans": "Lychguards（巫妖卫队）",
+        "en": "Lychguards",
+        "ja": "Lychguards",
+        "ko": "Lychguards"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Tomb Citadel",
+      "badge": "third",
+      "image": "assets/icons/units/nec-lychguards.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "5 / 2750 HP",
+        "cost": "50 Dominion"
+      },
+      "role": {
+        "zh-Hant": "頂級重甲近戰護衛，極度耐打的死靈前排壁壘。",
+        "zh-Hans": "頂級重甲近战护卫，極度耐打的死靈前排壁壘。",
+        "en": "Elite melee bodyguards forming an immovable Necron frontline.",
+        "ja": "Elite melee bodyguards forming an immovable Necron frontline.",
+        "ko": "Elite melee bodyguards forming an immovable Necron frontline."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "2750 HP 配備分散護盾／戰鐮，為後方脆弱火力線扛傷。",
+          "在電力矩陣內極難被正面擊倒。"
+        ],
+        "zh-Hans": [
+          "2750 HP 配备分散护盾／战鐮，为後方脆弱火力線扛傷。",
+          "在电力矩陣內極難被正面击倒。"
+        ],
+        "en": [
+          "2750 HP heavy melee wall protecting ranged Necrons.",
+          "Extremely resilient inside the Power Matrix."
+        ],
+        "ja": [
+          "2750 HP heavy melee wall protecting ranged Necrons.",
+          "Extremely resilient inside the Power Matrix."
+        ],
+        "ko": [
+          "2750 HP heavy melee wall protecting ranged Necrons.",
+          "Extremely resilient inside the Power Matrix."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "切勿硬拚，拉開距離離開電力矩陣風箏消滅。",
+        "zh-Hans": "切勿硬拚，拉开距離離开电力矩陣風箏消灭。",
+        "en": "Draw them off the Power Matrix and kite with high-AP fire.",
+        "ja": "Draw them off the Power Matrix and kite with high-AP fire.",
+        "ko": "Draw them off the Power Matrix and kite with high-AP fire."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-monolith",
+      "name": {
+        "zh-Hant": "Monolith（夜石／巨石陣）",
+        "zh-Hans": "Monolith（夜石／巨石陣）",
+        "en": "Monolith",
+        "ja": "Monolith",
+        "ko": "Monolith"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Tomb Citadel",
+      "badge": "third",
+      "image": "assets/icons/units/nec-monolith.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "1 / 7000 HP",
+        "cost": "120 Dominion"
+      },
+      "role": {
+        "zh-Hant": "7000 HP 超重型傳送堡壘，具「永恆之門」前線部署能力。",
+        "zh-Hans": "7000 HP 超重型传送堡壘，具「永恆之門」前線部署能力。",
+        "en": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment.",
+        "ja": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment.",
+        "ko": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "可傳送至戰場要衝，直接透過永恆之門拉出主堡預備隊。",
+          "兼具重型粒子武器火力與移動基地功能。"
+        ],
+        "zh-Hans": [
+          "可传送至战場要衝，直接透過永恆之門拉出主堡預备队。",
+          "兼具重型粒子武器火力与移動基地功能。"
+        ],
+        "en": [
+          "Teleports across the map and deploys reserves via its Eternity Gate.",
+          "Combines heavy firepower with frontline reinforcement."
+        ],
+        "ja": [
+          "Teleports across the map and deploys reserves via its Eternity Gate.",
+          "Combines heavy firepower with frontline reinforcement."
+        ],
+        "ko": [
+          "Teleports across the map and deploys reserves via its Eternity Gate.",
+          "Combines heavy firepower with frontline reinforcement."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "屬於高價值戰略核心，集中全軍反甲單位與重型策略摧毀。",
+        "zh-Hans": "属於高價值战略核心，集中全军反甲單位与重型策略摧毀。",
+        "en": "High-priority target; commit anti-armour and heavy stratagems immediately.",
+        "ja": "High-priority target; commit anti-armour and heavy stratagems immediately.",
+        "ko": "High-priority target; commit anti-armour and heavy stratagems immediately."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-void-dragon",
+      "name": {
+        "zh-Hant": "C'tan Shard of the Void Dragon（虛空巨龍星神碎片）",
+        "zh-Hans": "C'tan Shard of the Void Dragon（虛空巨龍星神碎片）",
+        "en": "C'tan Shard of the Void Dragon",
+        "ja": "C'tan Shard of the Void Dragon",
+        "ko": "C'tan Shard of the Void Dragon"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Tomb Citadel",
+      "badge": "third",
+      "image": "assets/icons/units/nec-void-dragon.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Tomb Citadel",
+        "hp": "1 / 10000 HP",
+        "cost": "150 Dominion"
+      },
+      "role": {
+        "zh-Hant": "10000 HP 飛行終極星神巨獸，死靈最強決戰王牌。",
+        "zh-Hans": "10000 HP 飛行终極星神巨獸，死靈最强決战王牌。",
+        "en": "10,000 HP flying monster and the ultimate Necron endgame powerhouse.",
+        "ja": "10,000 HP flying monster and the ultimate Necron endgame powerhouse.",
+        "ko": "10,000 HP flying monster and the ultimate Necron endgame powerhouse."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "全遊戲並列最高 10000 HP，兼具毀滅性雷霆與反載具能力。",
+          "飛行機動彌補死靈全軍慢速缺點。"
+        ],
+        "zh-Hans": [
+          "全遊戲並列最高 10000 HP，兼具毀灭性雷霆与反載具能力。",
+          "飛行机動彌补死靈全军慢速缺点。"
+        ],
+        "en": [
+          "Tied for highest base HP (10,000) with devastating anti-vehicle lightning.",
+          "Flying mobility overcomes Necron slowness."
+        ],
+        "ja": [
+          "Tied for highest base HP (10,000) with devastating anti-vehicle lightning.",
+          "Flying mobility overcomes Necron slowness."
+        ],
+        "ko": [
+          "Tied for highest base HP (10,000) with devastating anti-vehicle lightning.",
+          "Flying mobility overcomes Necron slowness."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "前期壓制死靈電力矩陣阻止其累積 150 Dominion；成型後必須全軍集火。",
+        "zh-Hans": "前期压制死靈电力矩陣阻止其累積 150 Dominion；成型後必須全军集火。",
+        "en": "Deny Power Matrix expansion early; focus all heavy fire if deployed.",
+        "ja": "Deny Power Matrix expansion early; focus all heavy fire if deployed.",
+        "ko": "Deny Power Matrix expansion early; focus all heavy fire if deployed."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-skorpekh-destroyers",
+      "name": {
+        "zh-Hant": "Skorpekh Destroyers（毀滅者小隊）",
+        "zh-Hans": "Skorpekh Destroyers（毀灭者小队）",
+        "en": "Skorpekh Destroyers",
+        "ja": "Skorpekh Destroyers",
+        "ko": "Skorpekh Destroyers"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Destroyer Crypt",
+      "badge": "third",
+      "image": "assets/icons/units/nec-skorpekh-destroyers.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Destroyer Crypt",
+        "hp": "3 / 2550 HP",
+        "cost": "40 Dominion"
+      },
+      "role": {
+        "zh-Hant": "2550 HP 瘋狂近戰收割菁英，近距撕裂步兵與輕甲。",
+        "zh-Hans": "2550 HP 瘋狂近战收割菁英，近距撕裂步兵与輕甲。",
+        "en": "2550 HP melee killers that carve through infantry and armour.",
+        "ja": "2550 HP melee killers that carve through infantry and armour.",
+        "ko": "2550 HP melee killers that carve through infantry and armour."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "超高近戰爆發與旋風斬，搭配阿姆諾克領主極具威脅。",
+          "機動性高於一般死靈步兵。"
+        ],
+        "zh-Hans": [
+          "超高近战爆發与旋風斬，搭配阿姆諾克领主極具威脅。",
+          "机動性高於一般死靈步兵。"
+        ],
+        "en": [
+          "Brutal melee burst damage and cleave.",
+          "Synergizes with Skorpekh Lord Ahmnok for aggressive dives."
+        ],
+        "ja": [
+          "Brutal melee burst damage and cleave.",
+          "Synergizes with Skorpekh Lord Ahmnok for aggressive dives."
+        ],
+        "ko": [
+          "Brutal melee burst damage and cleave.",
+          "Synergizes with Skorpekh Lord Ahmnok for aggressive dives."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "在接觸前以遠程高傷害壓血，避免陷入近戰亂鬥。",
+        "zh-Hans": "在接觸前以远程高傷害压血，避免陷入近战亂鬥。",
+        "en": "Weaken with ranged fire before contact and avoid prolonged melee.",
+        "ja": "Weaken with ranged fire before contact and avoid prolonged melee.",
+        "ko": "Weaken with ranged fire before contact and avoid prolonged melee."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-lokhust-heavy",
+      "name": {
+        "zh-Hant": "Lokhust Heavy Destroyer（洛庫斯特重型毀滅者）",
+        "zh-Hans": "Lokhust Heavy Destroyer（洛庫斯特重型毀灭者）",
+        "en": "Lokhust Heavy Destroyer",
+        "ja": "Lokhust Heavy Destroyer",
+        "ko": "Lokhust Heavy Destroyer"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Destroyer Crypt",
+      "badge": "third",
+      "image": "assets/icons/units/nec-lokhust-heavy.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Destroyer Crypt",
+        "hp": "1 / 2000 HP",
+        "cost": "60 Dominion"
+      },
+      "role": {
+        "zh-Hant": "懸浮重型反裝甲狙擊平台，專殺坦克與超重巨獸。",
+        "zh-Hans": "懸浮重型反装甲狙击平台，專杀坦克与超重巨獸。",
+        "en": "Hovering heavy anti-armour specialist built to snipe tanks and walkers.",
+        "ja": "Hovering heavy anti-armour specialist built to snipe tanks and walkers.",
+        "ko": "Hovering heavy anti-armour specialist built to snipe tanks and walkers."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "超遠程高斯毀滅砲對載具造成致命穿甲傷害。",
+          "懸浮機動方便拉打與重新站位。"
+        ],
+        "zh-Hans": [
+          "超远程高斯毀灭炮对載具造成致命穿甲傷害。",
+          "懸浮机動方便拉打与重新站位。"
+        ],
+        "en": [
+          "Long-range Gauss Destructor shreds enemy tanks and walkers.",
+          "Hover mobility aids kiting and repositioning."
+        ],
+        "ja": [
+          "Long-range Gauss Destructor shreds enemy tanks and walkers.",
+          "Hover mobility aids kiting and repositioning."
+        ],
+        "ko": [
+          "Long-range Gauss Destructor shreds enemy tanks and walkers.",
+          "Hover mobility aids kiting and repositioning."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "單一目標 2000 HP，以快速近戰或飛行單位貼身擊殺。",
+        "zh-Hans": "單一目標 2000 HP，以快速近战或飛行單位貼身击杀。",
+        "en": "Single 2000 HP model; dive with fast melee or flyers.",
+        "ja": "Single 2000 HP model; dive with fast melee or flyers.",
+        "ko": "Single 2000 HP model; dive with fast melee or flyers."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-doomstalker",
+      "name": {
+        "zh-Hant": "Canoptek Doomstalker（末日行者）",
+        "zh-Hans": "Canoptek Doomstalker（末日行者）",
+        "en": "Canoptek Doomstalker",
+        "ja": "Canoptek Doomstalker",
+        "ko": "Canoptek Doomstalker"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Canoptek Foundry",
+      "badge": "third",
+      "image": "assets/icons/units/nec-doomstalker.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Canoptek Foundry",
+        "hp": "1 / 4000 HP",
+        "cost": "110 Dominion"
+      },
+      "role": {
+        "zh-Hant": "4000 HP 超遠程重砲步行機甲，死靈核心砲兵火力。",
+        "zh-Hans": "4000 HP 超远程重炮步行机甲，死靈核心炮兵火力。",
+        "en": "4000 HP long-range artillery walker providing devastating Doomsday blasts.",
+        "ja": "4000 HP long-range artillery walker providing devastating Doomsday blasts.",
+        "ko": "4000 HP long-range artillery walker providing devastating Doomsday blasts."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "末日衝擊砲超遠距離轟炸敵軍陣地與集群步兵。",
+          "站在電力矩陣內可獲額外加成與掩護。"
+        ],
+        "zh-Hans": [
+          "末日衝击炮超远距離轟炸敵军陣地与集群步兵。",
+          "站在电力矩陣內可獲額外加成与掩护。"
+        ],
+        "en": [
+          "Long-range Doomsday Blaster punishes static armies and structures.",
+          "Thrives when protected behind Lychguards inside the Power Matrix."
+        ],
+        "ja": [
+          "Long-range Doomsday Blaster punishes static armies and structures.",
+          "Thrives when protected behind Lychguards inside the Power Matrix."
+        ],
+        "ko": [
+          "Long-range Doomsday Blaster punishes static armies and structures.",
+          "Thrives when protected behind Lychguards inside the Power Matrix."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "切入其近身盲區，以反甲近戰或空降部隊優先解決。",
+        "zh-Hans": "切入其近身盲區，以反甲近战或空降部队優先解決。",
+        "en": "Close the distance with drop pods, bikes, or stealth melee.",
+        "ja": "Close the distance with drop pods, bikes, or stealth melee.",
+        "ko": "Close the distance with drop pods, bikes, or stealth melee."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "nec-wraiths",
+      "name": {
+        "zh-Hant": "Canoptek Wraiths（冥工幽靈）",
+        "zh-Hans": "Canoptek Wraiths（冥工幽靈）",
+        "en": "Canoptek Wraiths",
+        "ja": "Canoptek Wraiths",
+        "ko": "Canoptek Wraiths"
+      },
+      "kind": "unit",
+      "faction": "necrons",
+      "subfaction": "Canoptek Foundry",
+      "badge": "third",
+      "image": "assets/icons/units/nec-wraiths.jpg",
+      "modes": [
+        "skirmish",
+        "campaign"
+      ],
+      "stats": {
+        "building": "Canoptek Foundry",
+        "hp": "3 / 2400 HP",
+        "cost": "55 Dominion"
+      },
+      "role": {
+        "zh-Hant": "2400 HP 高機動穿牆近戰構造體，專治敵方後排。",
+        "zh-Hans": "2400 HP 高机動穿牆近战构造体，專治敵方後排。",
+        "en": "2400 HP fast phase-shifting melee constructs built to raid backlines.",
+        "ja": "2400 HP fast phase-shifting melee constructs built to raid backlines.",
+        "ko": "2400 HP fast phase-shifting melee constructs built to raid backlines."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "死靈少見的高速突襲單位，專打狙擊手、砲兵與資源點。",
+          "極強機動與生存能力，擅長打亂敵方陣型。"
+        ],
+        "zh-Hans": [
+          "死靈少見的高速突襲單位，專打狙击手、炮兵与資源点。",
+          "極强机動与生存能力，擅長打亂敵方陣型。"
+        ],
+        "en": [
+          "Rare high-speed Necron flankers ideal for backline disruption.",
+          "High survivability when diving ranged squads."
+        ],
+        "ja": [
+          "Rare high-speed Necron flankers ideal for backline disruption.",
+          "High survivability when diving ranged squads."
+        ],
+        "ko": [
+          "Rare high-speed Necron flankers ideal for backline disruption.",
+          "High survivability when diving ranged squads."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "以重型近戰單位護衛後排並集火清除。",
+        "zh-Hans": "以重型近战單位护卫後排並集火清除。",
+        "en": "Screen ranged units with melee counters and focus fire.",
+        "ja": "Screen ranged units with melee counters and focus fire.",
+        "ko": "Screen ranged units with melee counters and focus fire."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://www.dawnofwar4db.com/beginners-guide"
+      ]
+    },
+    {
+      "id": "imp-guardsman",
+      "name": {
+        "zh-Hant": "Guardsman Squad（帝國衛隊防暴步兵）",
+        "zh-Hans": "Guardsman Squad（帝國卫队防暴步兵）",
+        "en": "Astra Militarum Guardsmen",
+        "ja": "Astra Militarum Guardsmen",
+        "ko": "Astra Militarum Guardsmen"
+      },
+      "kind": "unit",
+      "faction": "astra-militarum",
+      "subfaction": "Prologue / Campaign",
+      "badge": "official",
+      "image": "assets/icons/units/imp-guardsman.jpg",
+      "modes": [
+        "campaign-only"
+      ],
+      "stats": {
+        "building": "Prologue / Campaign",
+        "hp": "Campaign Unit",
+        "cost": "Campaign Only"
+      },
+      "role": {
+        "zh-Hant": "序章「人類之盾」與戰役限定登場的帝國衛隊基礎步兵，不可於多人對戰選擇。",
+        "zh-Hans": "序章「人類之盾」与战役限定登場的帝國卫队基礎步兵，不可於多人对战選擇。",
+        "en": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer.",
+        "ja": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer.",
+        "ko": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "於序章教學關卡登場，配備雷射步槍並可升級火焰噴射器。",
+          "僅限戰役與序章使用，無法於多人模式選用。"
+        ],
+        "zh-Hans": [
+          "於序章教學關卡登場，配备雷射步槍並可升級火焰噴射器。",
+          "僅限战役与序章使用，无法於多人模式選用。"
+        ],
+        "en": [
+          "Featured in the Prologue and Campaign with lasguns and flamer upgrades.",
+          "Campaign-only unit; not selectable in Multiplayer."
+        ],
+        "ja": [
+          "Featured in the Prologue and Campaign with lasguns and flamer upgrades.",
+          "Campaign-only unit; not selectable in Multiplayer."
+        ],
+        "ko": [
+          "Featured in the Prologue and Campaign with lasguns and flamer upgrades.",
+          "Campaign-only unit; not selectable in Multiplayer."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "戰役限定單位，無多人對戰定位。",
+        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "en": "Campaign-only unit with no Multiplayer matchup role.",
+        "ja": "Campaign-only unit with no Multiplayer matchup role.",
+        "ko": "Campaign-only unit with no Multiplayer matchup role."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-factions/",
+        "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
+      ]
+    },
+    {
+      "id": "imp-veteran",
+      "name": {
+        "zh-Hant": "Astra Militarum Veterans（帝國衛隊老兵）",
+        "zh-Hans": "Astra Militarum Veterans（帝國卫队老兵）",
+        "en": "Astra Militarum Veterans",
+        "ja": "Astra Militarum Veterans",
+        "ko": "Astra Militarum Veterans"
+      },
+      "kind": "unit",
+      "faction": "astra-militarum",
+      "subfaction": "Prologue / Campaign",
+      "badge": "official",
+      "image": "assets/icons/units/imp-veteran.jpg",
+      "modes": [
+        "campaign-only"
+      ],
+      "stats": {
+        "building": "Prologue / Campaign",
+        "hp": "Campaign Unit",
+        "cost": "Campaign Only"
+      },
+      "role": {
+        "zh-Hant": "戰役限定帝國衛隊精銳步兵，具更強裝備與火力。",
+        "zh-Hans": "战役限定帝國卫队精銳步兵，具更强装备与火力。",
+        "en": "Campaign-only veteran Astra Militarum infantry with upgraded wargear.",
+        "ja": "Campaign-only veteran Astra Militarum infantry with upgraded wargear.",
+        "ko": "Campaign-only veteran Astra Militarum infantry with upgraded wargear."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "在序章與戰役協助防守克羅諾斯前線。",
+          "不可於小規模衝突與多人對戰中建造。"
+        ],
+        "zh-Hans": [
+          "在序章与战役協助防守克羅諾斯前線。",
+          "不可於小規模衝突与多人对战中建造。"
+        ],
+        "en": [
+          "Veteran Imperial Guard infantry featured in story missions.",
+          "Not available in Skirmish or Multiplayer."
+        ],
+        "ja": [
+          "Veteran Imperial Guard infantry featured in story missions.",
+          "Not available in Skirmish or Multiplayer."
+        ],
+        "ko": [
+          "Veteran Imperial Guard infantry featured in story missions.",
+          "Not available in Skirmish or Multiplayer."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "戰役限定單位，無多人對戰定位。",
+        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "en": "Campaign-only unit with no Multiplayer matchup role.",
+        "ja": "Campaign-only unit with no Multiplayer matchup role.",
+        "ko": "Campaign-only unit with no Multiplayer matchup role."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-factions/",
+        "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
+      ]
+    },
+    {
+      "id": "imp-sentinel",
+      "name": {
+        "zh-Hant": "Armoured Sentinel（帝國哨兵步行機）",
+        "zh-Hans": "Armoured Sentinel（帝國哨兵步行机）",
+        "en": "Astra Militarum Sentinel",
+        "ja": "Astra Militarum Sentinel",
+        "ko": "Astra Militarum Sentinel"
+      },
+      "kind": "unit",
+      "faction": "astra-militarum",
+      "subfaction": "Prologue / Campaign",
+      "badge": "official",
+      "image": "assets/icons/units/imp-sentinel.jpg",
+      "modes": [
+        "campaign-only"
+      ],
+      "stats": {
+        "building": "Prologue / Campaign",
+        "hp": "Campaign Walker",
+        "cost": "Campaign Only"
+      },
+      "role": {
+        "zh-Hant": "戰役限定輕型雙足偵察支援機甲。",
+        "zh-Hans": "战役限定輕型双足偵察支援机甲。",
+        "en": "Campaign-only light bipedal reconnaissance and fire-support walker.",
+        "ja": "Campaign-only light bipedal reconnaissance and fire-support walker.",
+        "ko": "Campaign-only light bipedal reconnaissance and fire-support walker."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "為序章帝國衛隊提供機動重火力支援。",
+          "僅限戰役模式登場，不屬於四大可玩對戰派系。"
+        ],
+        "zh-Hans": [
+          "为序章帝國卫队提供机動重火力支援。",
+          "僅限战役模式登場，不属於四大可玩对战派系。"
+        ],
+        "en": [
+          "Provides mobile fire support in the Astra Militarum Prologue.",
+          "Campaign-only unit; excluded from Multiplayer."
+        ],
+        "ja": [
+          "Provides mobile fire support in the Astra Militarum Prologue.",
+          "Campaign-only unit; excluded from Multiplayer."
+        ],
+        "ko": [
+          "Provides mobile fire support in the Astra Militarum Prologue.",
+          "Campaign-only unit; excluded from Multiplayer."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "戰役限定單位，無多人對戰定位。",
+        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "en": "Campaign-only unit with no Multiplayer matchup role.",
+        "ja": "Campaign-only unit with no Multiplayer matchup role.",
+        "ko": "Campaign-only unit with no Multiplayer matchup role."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-factions/",
+        "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
+      ]
+    },
+    {
+      "id": "imp-ordnance",
+      "name": {
+        "zh-Hant": "Field Ordnance Battery（野戰砲兵連）",
+        "zh-Hans": "Field Ordnance Battery（野战炮兵连）",
+        "en": "Field Ordnance Battery",
+        "ja": "Field Ordnance Battery",
+        "ko": "Field Ordnance Battery"
+      },
+      "kind": "unit",
+      "faction": "astra-militarum",
+      "subfaction": "Prologue / Campaign",
+      "badge": "official",
+      "image": "assets/icons/units/imp-ordnance.jpg",
+      "modes": [
+        "campaign-only"
+      ],
+      "stats": {
+        "building": "Prologue / Campaign",
+        "hp": "Campaign Artillery",
+        "cost": "Campaign Only"
+      },
+      "role": {
+        "zh-Hant": "戰役限定帝國衛隊固定重型砲兵支援班組。",
+        "zh-Hans": "战役限定帝國卫队固定重型炮兵支援班組。",
+        "en": "Campaign-only heavy artillery crew providing long-range bombardment.",
+        "ja": "Campaign-only heavy artillery crew providing long-range bombardment.",
+        "ko": "Campaign-only heavy artillery crew providing long-range bombardment."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "於序章與防禦戰役提供遠程火力壓制。",
+          "僅限戰役模式登場，不可於多人對戰建造。"
+        ],
+        "zh-Hans": [
+          "於序章与防禦战役提供远程火力压制。",
+          "僅限战役模式登場，不可於多人对战建造。"
+        ],
+        "en": [
+          "Delivers heavy artillery fire in Prologue and defense missions.",
+          "Campaign-only unit; not playable in Multiplayer."
+        ],
+        "ja": [
+          "Delivers heavy artillery fire in Prologue and defense missions.",
+          "Campaign-only unit; not playable in Multiplayer."
+        ],
+        "ko": [
+          "Delivers heavy artillery fire in Prologue and defense missions.",
+          "Campaign-only unit; not playable in Multiplayer."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "戰役限定單位，無多人對戰定位。",
+        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "en": "Campaign-only unit with no Multiplayer matchup role.",
+        "ja": "Campaign-only unit with no Multiplayer matchup role.",
+        "ko": "Campaign-only unit with no Multiplayer matchup role."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-factions/",
+        "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
+      ]
+    },
+    {
+      "id": "imp-rogal-dorn",
+      "name": {
+        "zh-Hant": "Rogal Dorn Battle Tank（羅格多恩主戰坦克）",
+        "zh-Hans": "Rogal Dorn Battle Tank（羅格多恩主战坦克）",
+        "en": "Rogal Dorn Battle Tank",
+        "ja": "Rogal Dorn Battle Tank",
+        "ko": "Rogal Dorn Battle Tank"
+      },
+      "kind": "unit",
+      "faction": "astra-militarum",
+      "subfaction": "Prologue / Campaign",
+      "badge": "official",
+      "image": "assets/icons/units/imp-rogal-dorn.jpg",
+      "modes": [
+        "campaign-only"
+      ],
+      "stats": {
+        "building": "Prologue / Campaign",
+        "hp": "Campaign Heavy Tank",
+        "cost": "Campaign Only"
+      },
+      "role": {
+        "zh-Hant": "戰役限定帝國衛隊重型主戰坦克，不可於多人對戰使用。",
+        "zh-Hans": "战役限定帝國卫队重型主战坦克，不可於多人对战使用。",
+        "en": "Campaign-only Astra Militarum heavy battle tank featured in story missions.",
+        "ja": "Campaign-only Astra Militarum heavy battle tank featured in story missions.",
+        "ko": "Campaign-only Astra Militarum heavy battle tank featured in story missions."
+      },
+      "abilities": {
+        "zh-Hant": [
+          "重甲雙砲管主戰載具，於戰役劇情中支援帝國防線。",
+          "僅限戰役登場，不屬於多人可選派系。"
+        ],
+        "zh-Hans": [
+          "重甲双炮管主战載具，於战役劇情中支援帝國防線。",
+          "僅限战役登場，不属於多人可選派系。"
+        ],
+        "en": [
+          "Heavily armoured Imperial Guard battle tank in Campaign missions.",
+          "Campaign-only; not playable in Skirmish or Multiplayer."
+        ],
+        "ja": [
+          "Heavily armoured Imperial Guard battle tank in Campaign missions.",
+          "Campaign-only; not playable in Skirmish or Multiplayer."
+        ],
+        "ko": [
+          "Heavily armoured Imperial Guard battle tank in Campaign missions.",
+          "Campaign-only; not playable in Skirmish or Multiplayer."
+        ]
+      },
+      "counterplay": {
+        "zh-Hant": "戰役限定單位，無多人對戰定位。",
+        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "en": "Campaign-only unit with no Multiplayer matchup role.",
+        "ja": "Campaign-only unit with no Multiplayer matchup role.",
+        "ko": "Campaign-only unit with no Multiplayer matchup role."
+      },
+      "appearances": [
+        {
+          "label": {
+            "zh-Hant": "全單位數值資料庫",
+            "zh-Hans": "全单位数值数据库",
+            "en": "Unit Stats Database",
+            "ja": "全ユニット数値DB",
+            "ko": "전체 유닛 수치 DB"
+          },
+          "kind": "dow4",
+          "slug": "achievements-database"
+        }
+      ],
+      "related_slugs": [
+        "factions",
+        "achievements-database"
+      ],
+      "sources": [
+        "https://allthings.how/dawn-of-war-4-factions/",
+        "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
       ]
     }
   ]
