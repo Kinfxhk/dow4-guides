@@ -1,6 +1,57 @@
 {
   "entries": [
     {
+      "at": "2026-12-02T01:34:17+08:00",
+      "kind": "patch",
+      "version": "1.0.3",
+      "title": "Warhammer 40,000: Dawn of War IV – Hotfix Update 1.0.3",
+      "gid": "1850460853004369",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1850460853004369",
+      "changes": [],
+      "highlights": {
+        "zh-Hant": [
+          "改善 Last Stand 穩定性。",
+          "改善多人大廳效能。",
+          "啟用 Steam Cloud 雲端存檔。",
+          "改善伺服器效能與穩定性。",
+          "官方預告更多修正正開發中，目標於 12 月 3 日全球上市前推出，包括改善寬螢幕支援、在 Painter 暫停待機動畫等。",
+          "本次未提及單位數值或平衡改動；加入多人或合作前，所有玩家須更新至最新版本（若 Steam 未顯示更新，請重啟 Steam）。"
+        ],
+        "zh-Hans": [
+          "改善 Last Stand 稳定性。",
+          "改善多人大厅性能。",
+          "启用 Steam Cloud 云端存档。",
+          "改善服务器性能与稳定性。",
+          "官方预告更多修正正在开发中，目标于 12 月 3 日全球上市前推出，包括改善宽屏支持、在 Painter 暂停待机动画等。",
+          "本次未提及单位数值或平衡改动；加入多人或合作前，所有玩家须更新至最新版本（若 Steam 未显示更新，请重启 Steam）。"
+        ],
+        "en": [
+          "Improved Last Stand stability.",
+          "Improved multiplayer lobby performance.",
+          "Steam Cloud saves enabled.",
+          "Server performance and stability improvements.",
+          "Further fixes are in development targeting deployment ahead of the December 3 global launch, including improved widescreen support and pausing idle animations in the Painter.",
+          "No unit balance changes are listed; all players must install the latest update before joining multiplayer or co-op sessions (restart Steam if the update does not appear)."
+        ],
+        "ja": [
+          "Last Stand の安定性を改善した。",
+          "マルチプレイヤーロビーのパフォーマンスを改善した。",
+          "Steam クラウドセーブを有効化した。",
+          "サーバーのパフォーマンスと安定性を改善した。",
+          "12 月 3 日のグローバル発売前を目標に、ワイドスクリーン対応の改善や Painter での待機アニメーション一時停止など、さらなる修正を開発中としている。",
+          "ユニットのバランス調整は含まれていない。マルチや協力プレイ参加前に全員が最新アップデートを適用する必要がある（表示されない場合は Steam を再起動）。"
+        ],
+        "ko": [
+          "Last Stand 안정성을 개선했다.",
+          "멀티플레이어 로비 성능을 개선했다.",
+          "Steam 클라우드 저장을 활성화했다.",
+          "서버 성능과 안정성을 개선했다.",
+          "12월 3일 글로벌 출시 전 배포를 목표로 와이드스크린 지원 개선, Painter 대기 애니메이션 일시정지 등 추가 수정을 개발 중이라고 밝혔다.",
+          "유닛 밸런스 변경은 포함되지 않았으며, 멀티·협동 참가 전 모든 플레이어가 최신 업데이트를 설치해야 한다(업데이트가 보이지 않으면 Steam 재시작)."
+        ]
+      }
+    },
+    {
       "at": "2026-12-02T00:04:00+08:00",
       "kind": "announcement",
       "title": "Introducing the cast of Warhammer 40,000: Dawn of War IV",

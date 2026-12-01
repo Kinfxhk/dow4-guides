@@ -16,11 +16,11 @@
         "https://x.com/ShibayanEnjoyer/status/2127583993394831832"
       ],
       "why": {
-        "zh-Hant": "目前僅見玩家回報，尚未有官方已知問題清單或熱修公告確認影響範圍。",
-        "zh-Hans": "目前仅见玩家回报，尚未有官方已知问题清单或热修公告确认影响范围。",
-        "en": "Player reports only so far; no official known-issues post or hotfix note has confirmed scope yet.",
-        "ja": "現時点ではプレイヤー報告のみで、公式の既知の問題一覧やホットフィックス告知はまだ出ていない。",
-        "ko": "현재는 플레이어 보고만 있으며, 공식 알려진 문제 목록이나 핫픽스 공지는 아직 나오지 않았다."
+        "zh-Hant": "Hotfix Update 1.0.3（2026-12-02）已宣布改善 Last Stand 與伺服器穩定性，但未點名 Connection error 32；待熱修後玩家實測確認是否徹底解決。",
+        "zh-Hans": "Hotfix Update 1.0.3（2026-12-02）已宣布改善 Last Stand 与服务器稳定性，但未点名 Connection error 32；待热修后玩家实测确认是否彻底解决。",
+        "en": "Hotfix Update 1.0.3 (2026-12-02) announced Last Stand and server stability improvements without naming Connection error 32; awaiting post-hotfix player confirmation.",
+        "ja": "Hotfix Update 1.0.3（2026-12-02）で Last Stand とサーバーの安定性改善が発表されたが Connection error 32 への言及はなく、適用後の実機確認待ち。",
+        "ko": "Hotfix Update 1.0.3(2026-12-02)에서 Last Stand 및 서버 안정성 개선이 발표됐으나 Connection error 32 언급은 없어 패치 후 실기 확인이 필요하다."
       }
     },
     {

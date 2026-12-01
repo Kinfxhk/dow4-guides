@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-02T01:34:17+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄首則官方熱修補丁 Hotfix Update 1.0.3（改善 Last Stand 與伺服器穩定性、多人大廳效能、啟用 Steam Cloud 存檔，無單位平衡改動）。",
+        "zh-Hans": "收录首则官方热修补丁 Hotfix Update 1.0.3（改善 Last Stand 与服务器稳定性、多人大厅性能、启用 Steam Cloud 存档，无单位平衡改动）。",
+        "en": "Added Hotfix Update 1.0.3 (Last Stand and server stability, multiplayer lobby performance, Steam Cloud saves; no unit balance changes).",
+        "ja": "初の公式ホットフィックス Hotfix Update 1.0.3（Last Stand・サーバー安定性、マルチロビー性能改善、Steam クラウドセーブ有効化、バランス調整なし）を追加した。",
+        "ko": "첫 공식 핫픽스 Hotfix Update 1.0.3(Last Stand·서버 안정성 및 멀티 로비 성능 개선, Steam 클라우드 저장 활성화, 밸런스 변경 없음)을 추가했다."
+      }
+    },
+    {
       "at": "2026-12-02T00:55:00+08:00",
       "category": "play",
       "slug": "competitive",
