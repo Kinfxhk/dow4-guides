@@ -502,14 +502,12 @@ def replace_bold(text: str) -> str:
 
 def linkify(text: str) -> str:
     def repl(match: re.Match[str]) -> str:
-        url = match.group(0)
-        trim = ""
-        while url and url[-1] in ".,;:，。、":
-            trim = url[-1] + trim
-            url = url[:-1]
-        return f"[{url}]({url}){trim}"
+        raw = match.group(0)
+        url = clean_url(raw)
+        tail = raw[len(url):] if raw.startswith(url) else ""
+        return f"[{url}]({url}){tail}"
 
-    return re.sub(r"(?<![\(\"\[])https?://[^\s<>\])]+", repl, text)
+    return re.sub(r"(?<![\(\"\[])" + URL_FIND.pattern, repl, text)
 
 
 def page_url(locale: str, slug: str) -> str:
@@ -710,12 +708,19 @@ SRC_LABEL = re.compile(
     r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*(?P<rest>.*)$",
     re.I,
 )
-URL_FIND = re.compile(r"https?://[^\s<>\[\]\"']+")
+# ASCII URL characters, plus the en dash and em dash used in Wikipedia titles.
+# Stop before whitespace, quotes, brackets, CJK, and fullwidth punctuation.
+URL_FIND = re.compile(r"https?://(?:[A-Za-z0-9\-._~:/?#@!$&*+,;=%()]|\u2013|\u2014)+")
 MD_LINK = re.compile(r"\[[^\]]*\]\((https?://[^)\s]+)\)")
+_URL_TAIL = re.compile(
+    r"(?:[\u3000-\u303F\uFF00-\uFFEF\u4E00-\u9FFF\u3400-\u4DBF\u3040-\u30FF\uAC00-\uD7AF"
+    r"（）「」『』【】。，、；：！？])+$"
+)
 
 
 def clean_url(url: str) -> str:
-    url = url.rstrip(".,;:，。、；！？!?）」\"'")
+    url = _URL_TAIL.sub("", url)
+    url = url.rstrip(".,;:!?\"'")
     while url.endswith(")") and url.count("(") < url.count(")"):
         url = url[:-1]
     return url
@@ -748,7 +753,10 @@ def is_bare_url_line(line: str) -> bool:
     body = stripped[2:].strip() if stripped.startswith("- ") else stripped
     if not body.startswith(("http://", "https://")):
         return False
-    return bool(line_urls(body))
+    if not URL_FIND.search(body):
+        return False
+    rest = URL_FIND.sub("", body)
+    return re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", rest) is None
 
 
 def opened_time(text: str) -> str:
@@ -857,7 +865,14 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             _attach_cites(kept, " " + marks)
             continue
         if not urls:
-            kept.extend(block)
+            for item in block:
+                label = source_line_match(item)
+                if label and not URL_FIND.search(item):
+                    rest = (label.group("rest") or "").strip()
+                    if rest:
+                        kept.append(rest)
+                    continue
+                kept.append(item)
             continue
         numbers: list[int] = []
         pieces: list[str] = []
@@ -890,7 +905,21 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             if number not in numbers:
                 numbers.append(number)
                 pieces.append(cite_html(number, host_label(url), next_cite_id(number, cite_counts)))
-        _attach_cites(kept, " " + " ".join(pieces))
+        visible = URL_FIND.sub(" ", block_text)
+        visible = re.sub(
+            r"(?m)^(?:社區|社区|コミュニティ|커뮤니티)?\s*(?:來源|来源|Sources?|出典|출처)"
+            r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*",
+            " ",
+            visible,
+            flags=re.I,
+        )
+        visible = re.sub(r"(?m)^\s*-\s*", " ", visible)
+        visible = re.sub(r"\s+", " ", visible).strip(" -—–:：")
+        prose = re.sub(r"[\s()（）「」『』【】。，、；：！？!?,.;:\-–—]+", "", visible)
+        if prose:
+            kept.append(visible + " " + " ".join(pieces))
+        else:
+            _attach_cites(kept, " " + " ".join(pieces))
         last_numbers = numbers
 
     def remember(url: str) -> int:
@@ -2728,6 +2757,31 @@ def self_check(pages: dict, archive: dict) -> None:
     )
     assert "尚未確認（網站要有明確狀態" not in published
     assert "dow4-guides/dow4-guides" not in published
+    bad_href = re.compile(
+        r"https?://[^\"\\\s]*[\u3000-\u303F\uFF00-\uFFEF\u4E00-\u9FFF\u3400-\u4DBF\u3040-\u30FF\uAC00-\uD7AF]"
+    )
+    dirty_hrefs = []
+    for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.json")):
+        text = html.unescape(path.read_text(encoding="utf-8"))
+        for href in re.findall(r'href="(https?://[^"]*)"', text):
+            if bad_href.search(href):
+                dirty_hrefs.append(f"{path.relative_to(DIST)}:{href[:80]}")
+    assert not dirty_hrefs, dirty_hrefs[:6]
+    soul = (DIST / "zh-Hant" / "archive" / "soulstorm" / "index.html").read_text(encoding="utf-8")
+    assert "佔領後可以跨行星移動。因為 Warp Storm" in soul
+    assert "」是 Space Marine" in soul
+    hot = (DIST / "zh-Hant" / "archive" / "controls-hotkeys" / "index.html").read_text(encoding="utf-8")
+    assert "（pdftotext）。下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。" in hot
+    equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
+    assert "（指南正文）" in equip
+    reviews = (DIST / "zh-Hant" / "archive" / "series-reviews" / "index.html").read_text(encoding="utf-8")
+    for wiki in (
+        "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War",
+        "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_–_Winter_Assault",
+        "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_–_Dark_Crusade",
+        "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_–_Soulstorm",
+    ):
+        assert wiki in reviews, wiki
     sample, sample_note = lift_sources("來源：https://en.wikipedia.org/wiki/Foo_(bar)\n", "zh-Hant")
     assert "Foo_(bar)" in sample_note
     assert "badge-pair" in badge_from_plain("公式対この AMA")
