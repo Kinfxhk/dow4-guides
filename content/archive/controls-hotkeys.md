@@ -31,7 +31,7 @@ StrategyWiki：
 | 滑鼠中鍵滾輪 | 拉近／拉遠 |
 | 方向鍵，或游標移去螢幕邊緣 | 平移鏡頭 |
 
-來源：官方 PDF https://cdn.akamai.steamstatic.com/steam/apps/9450/manuals/DOW1SS_ESD_MANUAL_UK.pdf （頁首 HOT KEYS；打開 2026-12-01 香港時間）；StrategyWiki 與上。
+來源：官方 PDF https://cdn.akamai.steamstatic.com/steam/apps/9450/manuals/DOW1SS_ESD_MANUAL_UK.pdf （頁首 HOT KEYS；打開 2026-12-01 香港時間）；StrategyWiki 同上。
 
 ### 單位指令（Unit Commands）
 
@@ -98,7 +98,7 @@ StrategyWiki：
 
 官方說明書與 StrategyWiki 上述表格一致。說明書後面還有好長的各族生產／升級熱鍵（例如部分 SM 升級），解說「起兵快捷鍵」時應直接看 PDF，不要憑記憶背成套。
 
-來源：與上官方 PDF；StrategyWiki Controls。
+來源：同上官方 PDF；StrategyWiki Controls。
 
 ### 解說時常用提醒（有來源）
 

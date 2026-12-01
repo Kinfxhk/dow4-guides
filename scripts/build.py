@@ -1413,7 +1413,7 @@ def self_check(pages: dict, archive: dict) -> None:
             if re.search(r"(?<![關])係", visible):
                 hits.append(f"{path.relative_to(DIST)}:{i}:係")
     assert not hits, hits[:12]
-    banned = ("不必用", "不必解包", "打完先解鎖", "由細基地", "未解釋到", "打完一關先")
+    banned = ("不必用", "不必解包", "打完先解鎖", "由細基地", "未解釋到", "打完一關先", "與等", "（與上）", "與 S08")
     for path in list((DIST / "zh-Hant").rglob("*.html")) + list((DIST / "zh-Hans").rglob("*.html")):
         visible = re.sub(r"<[^>]+>", "", path.read_text(encoding="utf-8"))
         for phrase in banned:

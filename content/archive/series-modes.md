@@ -15,7 +15,7 @@
 | Dark Crusade | 非線性行星戰略地圖（metamap），25 個領地 | 有。Honour Guard、指揮官 wargear、領地加成會累積 | 多數戰鬥是對 AI 的自由 Skirmish；只有部分特別領地才有腳本關 |
 | Soulstorm | 同樣非線性，但換成 Kaurava 星系多個星球 | 有。另加 Ancient Gates 做跨星移動 | 九族可玩；商店頁強調比 DC 再多兩族（Dark Eldar、Sisters of Battle） |
 | Dawn of War II | 半線性：主線腳本關固定，可選任務與順序有自由度 | 有。等級、wargear、戰略資產、感染會帶著走 | **沒有建造基地**；每關從 6 個單位（指揮官＋四個步兵小隊＋一輛載具）選 4 個出發 |
-| Chaos Rising | 新戰役，保留 DoW2 結構，加腐化 | 可繼承 DoW2 進度（等級 20、部分裝備） | 與上，另有腐化／救贖選擇 |
+| Chaos Rising | 新戰役，保留 DoW2 結構，加腐化 | 可繼承 DoW2 進度（等級 20、部分裝備） | 同上，另有腐化／救贖選擇 |
 | Retribution | 六族各有一條戰役，講述 Exterminatus 前夕 | 各族獨立視角 | 仍然是 DoW2 式小隊戰；另有新多人種族與 Last Stand 新內容 |
 | The Last Stand | 3 人合作生存，不是戰役 | 英雄升級與 wargear 永久解鎖 | 每人只控制 **一個** 超強化英雄，打 20 波 |
 | Skirmish／多人 | 即時對戰或對 AI | 單場計 | DoW1 系是基地 RTS；DoW2 系是小隊／搶點 |
@@ -136,7 +136,7 @@ Fandom Campaign 續段（同一頁）：
 - 若打過原版 DoW2：部隊由 20 級開始，並保留許多裝備（包括 Terminator armour）；但 Terminator armour 再次受損，要 Tech Priest 修理，戰役裡面不會好耐。
 - 新增 **Corruption（腐化）** 系統（詳見 `chaos-rising/campaign-overview.md` 與 Traits 頁）。
 
-來源：與上 Campaign 頁；https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits
+來源：同上 Campaign 頁；https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits
 
 ---
 

@@ -154,7 +154,7 @@
 
 1. **Tartarus 關卡順序**：網上搜尋摘要曾經把 Fandom 關卡表顯示成「All Out War 是第 1 關」。已打開的 Fandom Campaign overview、每一關頁（例如 Infiltration「第 2 關，完成 Planet Fall 後解鎖」；All Out War「第 11 關，完成 Old Friend 後解鎖」）以及 StrategyWiki 目錄，全部是 Planet Fall → … → All Out War。**以已打開頁為準，搜尋摘要不要用。**
 2. **Definitive Edition 發行日**：Steam 商店頁與 Fandom infobox 寫 2025年8月14日；Wikipedia 寫 2025年8月15日。Fandom 正文還留住「將於 2025 年後期發行」的舊句。解說時建議講「2025年8月中，商店頁標 8月14日」，並提日期來源不完全一致。
-3. **Dark Crusade 難度**：Fandom 指遊戲內說明（你方單位強／與等／弱）是誤導，並列出實際生命百分比。見該檔。
+3. **Dark Crusade 難度**：Fandom 指遊戲內說明（你方單位強／同等／弱）是誤導，並列出實際生命百分比。見該檔。
 4. **Last Stand Colosseum 第 20 波預埋炸藥**：wiki.gg 同一頁既寫「開場爆炸可引爆預埋炸藥秒殺 Chaos Lord 與分身」，又有編輯補充說某次「似乎沒有按預期引爆」。當作社區技巧，不要說成必定成功。
 
 ## 原始來源備份
