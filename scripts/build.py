@@ -55,7 +55,7 @@ LANG_NAME = {
 
 PLAY = ["gameplay-basics", "controls"]
 STORY = ["characters-story", "campaign", "dev-diaries", "developer-ama"]
-FACTIONS = ["factions", "commanders-equipment", "units-codex"]
+FACTIONS = ["factions", "commanders-equipment", "units-codex", "achievements-database"]
 MODES = ["last-stand", "skirmish-multiplayer", "army-painter"]
 REF = ["official-updates", "competitive", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
 GROUP_SLUGS = {
@@ -76,6 +76,7 @@ SUBLINKS = {
     "skirmish-multiplayer",
     "developer-ama",
     "units-codex",
+    "achievements-database",
 }
 LEARNING_PATH = [
     "overview",
@@ -88,6 +89,7 @@ LEARNING_PATH = [
     "factions",
     "commanders-equipment",
     "units-codex",
+    "achievements-database",
     "last-stand",
     "skirmish-multiplayer",
     "army-painter",
@@ -3537,6 +3539,8 @@ def build() -> None:
     shutil.copy(SRC / "favicon.svg", DIST / "assets" / "favicon.svg")
     if (SRC / "painter").exists():
         shutil.copytree(SRC / "painter", DIST / "assets" / "painter")
+    if (SRC / "icons").exists():
+        shutil.copytree(SRC / "icons", DIST / "assets" / "icons")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     global PAGE_TITLES

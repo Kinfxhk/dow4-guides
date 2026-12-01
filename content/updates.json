@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-01T21:55:00+08:00",
+      "category": "factions",
+      "slug": "achievements-database",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "新增成就、全 64 單位實測數值、68 關戰役索引、29 個塗裝預設圖示與全派系技能科技資料庫。",
+        "zh-Hans": "新增成就、全 64 单位实测数值、68 关战役索引、29 个涂装预设图示与全阵营技能科技数据库。",
+        "en": "Added all 43 Steam achievements with icons, Skirmish stats for 64 units and 10 commanders, 68-mission index, 29 preset scheme previews, and faction tech/ability database.",
+        "ja": "Steam 実績 43 種（アイコン付き）、全 64 ユニット・10 指揮官の実測数値、全 68 ミッション索引、ペインター公式プリセット 29 種、勢力別スキル・研究データベースを追加した。",
+        "ko": "Steam 도전 과제 43종(아이콘 포함), 64개 유닛 및 10명 커맨더 실측 수치, 68개 미션 색인, 페인터 공식 프리셋 29종 및 진영별 스킬·연구 데이터베이스를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-01T17:15:00+08:00",
       "category": "factions",
       "slug": "units-codex",
