@@ -477,6 +477,22 @@ def archive_url(slug: str) -> str:
     return f"{BASE}/zh-Hant/archive/{slug}/"
 
 
+def abs_url(path: str) -> str:
+    """Absolute URL for a site path that already includes BASE.
+
+    ORIGIN is the project-Pages root (https://kinfxhk.github.io/dow4-guides).
+    page_url() also starts with /dow4-guides, so do not concatenate them.
+    """
+    if path in ("", "/"):
+        return ORIGIN + "/"
+    if not path.startswith("/"):
+        path = "/" + path
+    if path == BASE or path.startswith(BASE + "/"):
+        host = ORIGIN[: -len(BASE)] if ORIGIN.endswith(BASE) else ORIGIN
+        return host + path
+    return ORIGIN + path
+
+
 def resolve(href: str, locale: str) -> str:
     if href.startswith(("http://", "https://", "mailto:", "#", BASE + "/")):
         return href
@@ -924,16 +940,16 @@ def alternates(locale: str, current: str, kind: str) -> str:
     if kind in ("dow4", "home"):
         slug = "index" if kind == "home" else current
         for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{ORIGIN}{page_url(loc, slug)}">')
-        tags.append(f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{page_url(DEFAULT, slug)}">')
+            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(page_url(loc, slug))}">')
+        tags.append(f'<link rel="alternate" hreflang="x-default" href="{abs_url(page_url(DEFAULT, slug))}">')
     elif kind == "archive-index":
         for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{ORIGIN}{BASE}/{loc}/archive/">')
+            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(f"{BASE}/{loc}/archive/")}">')
     elif kind in ("sources", "site-notes"):
         for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{ORIGIN}{BASE}/{loc}/{current}/">')
+            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(f"{BASE}/{loc}/{current}/")}">')
     else:
-        tags.append(f'<link rel="alternate" hreflang="zh-Hant" href="{ORIGIN}{archive_url(current)}">')
+        tags.append(f'<link rel="alternate" hreflang="zh-Hant" href="{abs_url(archive_url(current))}">')
     return "\n".join(tags)
 
 
@@ -1081,7 +1097,7 @@ def build() -> None:
                 "group": group,
             }
         )
-        sitemap.append(ORIGIN + url)
+        sitemap.append(abs_url(url))
 
     for locale in LOCALES:
         ui = UI[locale]
@@ -1105,7 +1121,7 @@ def build() -> None:
         doc_title = f'{ui["wordmark"]} · {bits["title"]}'
         write(
             f"{locale}/index.html",
-            shell(locale, doc_title, desc_from(bits["intro"]), ORIGIN + page_url(locale, "index"), home_body, "index", "home", True),
+            shell(locale, doc_title, desc_from(bits["intro"]), abs_url(page_url(locale, "index")), home_body, "index", "home", True),
         )
         remember(locale, bits["title"], page_url(locale, "index"), [], pages[locale]["index"]["plain"], ui["groups"]["start"])
 
@@ -1139,7 +1155,7 @@ def build() -> None:
                     locale,
                     f'{page["title"]} · {ui["wordmark"]}',
                     desc_from(page["plain"]),
-                    ORIGIN + page_url(locale, slug),
+                    abs_url(page_url(locale, slug)),
                     body,
                     slug,
                     "dow4",
@@ -1179,7 +1195,7 @@ def build() -> None:
                 locale,
                 f'{ui["groups"]["archive"]} · {ui["wordmark"]}',
                 ui["archive_note"][:180],
-                ORIGIN + f"{BASE}/{locale}/archive/",
+                abs_url(f"{BASE}/{locale}/archive/"),
                 top + article + foot + drawer,
                 "archive",
                 "archive-index",
@@ -1211,7 +1227,7 @@ def build() -> None:
             )
             write(
                 f"{locale}/{stub_slug}/index.html",
-                shell(locale, f'{stub_slug} · {ui["wordmark"]}', ui[stub_key][:180], ORIGIN + f"{BASE}/{locale}/{stub_slug}/", top + article + foot + drawer, stub_slug, stub_slug, False),
+                shell(locale, f'{stub_slug} · {ui["wordmark"]}', ui[stub_key][:180], abs_url(f"{BASE}/{locale}/{stub_slug}/"), top + article + foot + drawer, stub_slug, stub_slug, False),
             )
 
     # zh-Hant archive articles + reference docs
@@ -1242,7 +1258,7 @@ def build() -> None:
                 "zh-Hant",
                 f'{page["title"]} · {ui["wordmark"]}',
                 desc_from(page["plain"]),
-                ORIGIN + archive_url(slug),
+                abs_url(archive_url(slug)),
                 top + article + foot + drawer,
                 slug,
                 "archive",
@@ -1273,7 +1289,7 @@ def build() -> None:
         )
         write(
             f"zh-Hant/{slug}/index.html",
-            shell("zh-Hant", f"{title} · {ui['wordmark']}", desc_from(article_html), ORIGIN + f"{BASE}/zh-Hant/{slug}/", top + article + foot + drawer, slug, slug, False),
+            shell("zh-Hant", f"{title} · {ui['wordmark']}", desc_from(article_html), abs_url(f"{BASE}/zh-Hant/{slug}/"), top + article + foot + drawer, slug, slug, False),
         )
         remember("zh-Hant", title, f"{BASE}/zh-Hant/{slug}/", [t for _, t in h2s], plain_text(article_html), ui["groups"]["reference"])
 
@@ -1333,7 +1349,7 @@ def build() -> None:
             "zh-Hant",
             "404 · 戰錄",
             UI["zh-Hant"]["not_found"],
-            ORIGIN + "/",
+            abs_url("/"),
             f'<div class="wrap"><h1>404</h1><ul>{"".join(missing_bits)}</ul></div>',
             "index",
             "home",
@@ -1392,6 +1408,13 @@ def self_check(pages: dict, archive: dict) -> None:
             for hit in re.findall(r"<a\b[^>]*>([^<]*\.md)\s*</a>", text, flags=re.I)
         )
     assert not filename_links, filename_links[:8]
+    doubled = [
+        str(path.relative_to(DIST))
+        for pattern in ("*.html", "*.xml", "*.json")
+        for path in DIST.rglob(pattern)
+        if "/dow4-guides/dow4-guides" in path.read_text(encoding="utf-8")
+    ]
+    assert not doubled, doubled[:8]
     for locale in LOCALES:
         page = (DIST / locale / "index.html").read_text(encoding="utf-8")
         title = PAGE_TITLES[locale]["badge-legend"]
