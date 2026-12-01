@@ -1,6 +1,136 @@
 {
   "entries": [
     {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "story",
+      "slug": "dev-diaries",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "新增開發日誌頁，收錄官方開發者日誌。",
+        "zh-Hans": "新增开发日志页，收录官方开发者日志。",
+        "en": "Added a developer diaries page for official developer posts.",
+        "ja": "公式の開発者日誌を収めるページを追加した。",
+        "ko": "공식 개발자 일지를 모은 페이지를 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 Commander Edition 上市變更摘要，以及 Closed Beta 開發者訊息。",
+        "zh-Hans": "补上 Commander Edition 上市变更摘要，以及 Closed Beta 开发者消息。",
+        "en": "Added the Commander Edition launch-changelog summary and the Closed Beta developer message.",
+        "ja": "Commander Edition の発売時変更摘要と、Closed Beta の開発者メッセージを加えた。",
+        "ko": "Commander Edition 출시 변경 요약과 Closed Beta 개발자 메시지를 더했다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "factions",
+      "slug": "factions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "對齊上市變更日誌裡與 Stratagems 及單位行為有關的官方說明。",
+        "zh-Hans": "对齐上市变更日志里与 Stratagems 及单位行为有关的官方说明。",
+        "en": "Aligned with the launch changelog on Stratagems and unit behaviour.",
+        "ja": "発売時変更ログの Stratagems とユニット挙動に関する公式説明に合わせた。",
+        "ko": "출시 변경 로그의 Stratagems와 유닛 행동에 관한 공식 설명에 맞췄다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "story",
+      "slug": "campaign",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫明世界地圖上可用的任務，完成前即可在 Play Mission 解鎖。",
+        "zh-Hans": "写明世界地图上可用的任务，完成前即可在 Play Mission 解锁。",
+        "en": "Noted that missions unlock in Play Mission once they are available on the Worldmap, before completion.",
+        "ja": "Worldmap で利用可能になった任務は、完了前に Play Mission で解禁されると記した。",
+        "ko": "Worldmap에서 사용 가능해진 임무는 완료 전에 Play Mission에서 잠금 해제된다고 적었다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "play",
+      "slug": "controls",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫明生產、升級、研究與 Stratagems 的新增熱鍵，以及 Tab 選單位。",
+        "zh-Hans": "写明生产、升级、研究与 Stratagems 的新增热键，以及 Tab 选单位。",
+        "en": "Noted the new production, upgrade, research, and Stratagem hotkeys, plus Tab unit selection.",
+        "ja": "生産、アップグレード、研究、Stratagems の追加ホットキーと、Tab によるユニット選択を記した。",
+        "ko": "생산, 업그레이드, 연구, Stratagems 단축키 추가와 Tab 유닛 선택을 적었다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "modes",
+      "slug": "army-painter",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫明可用 Ctrl+C 與 Ctrl+V 複製所選部件的樣式。",
+        "zh-Hans": "写明可用 Ctrl+C 与 Ctrl+V 复制所选部件的样式。",
+        "en": "Noted Ctrl+C and Ctrl+V to copy a selected part's style.",
+        "ja": "選択したパーツのスタイルを Ctrl+C と Ctrl+V でコピーできると記した。",
+        "ko": "선택한 파츠의 스타일을 Ctrl+C와 Ctrl+V로 복사할 수 있다고 적었다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "reference",
+      "slug": "release-editions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "對齊 Commander Edition 現已推出。",
+        "zh-Hans": "对齐 Commander Edition 现已推出。",
+        "en": "Aligned with Commander Edition being out now.",
+        "ja": "Commander Edition が発売済みであることに合わせた。",
+        "ko": "Commander Edition이 출시된 상태에 맞췄다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫明合作模式在連線不穩時的穩定性改善。",
+        "zh-Hans": "写明合作模式在连接不稳时的稳定性改善。",
+        "en": "Noted co-op stability improvements on less reliable connections.",
+        "ja": "回線が不安定なときの協力プレイの安定性改善を記した。",
+        "ko": "연결이 불안정할 때의 협동 안정성 개선을 적었다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "對齊 Commander Edition 上市公告。",
+        "zh-Hans": "对齐 Commander Edition 上市公告。",
+        "en": "Aligned with the Commander Edition launch announcement.",
+        "ja": "Commander Edition の発売告知に合わせた。",
+        "ko": "Commander Edition 출시 공지에 맞췄다."
+      }
+    },
+    {
+      "at": "2026-12-01T16:30:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "依上市變更日誌，更新尚未確認與已由官方寫明的界線。",
+        "zh-Hans": "依上市变更日志，更新尚未确认与已由官方写明的界线。",
+        "en": "Updated the line between unconfirmed items and what the launch changelog now states.",
+        "ja": "発売時変更ログに合わせ、未確認と公式が書いた項目の線を更新した。",
+        "ko": "출시 변경 로그에 맞춰, 미확인과 공식이 적은 항목의 경계를 고쳤다."
+      }
+    },
+    {
       "at": "2026-12-01T11:25:00+08:00",
       "category": "play",
       "slug": "gameplay-basics",

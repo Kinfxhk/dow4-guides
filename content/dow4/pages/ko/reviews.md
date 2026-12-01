@@ -20,6 +20,7 @@ updated: 2026-12-01
 | GamesRadar+ | 정성 평가. OpenCritic은 4.5／5 | 2026-11-30 |
 | PC Games | 그 매체 기준으로 올해 최고의 RTS. 숫자 점수 없음 | 2026-11-30 |
 | OpenCritic | Top Critic Average 84. 추천 96% | 2026-12-01 |
+| Metacritic | Metascore 82（Generally Favorable）. 21건: 17 긍정／85%, 3 혼합／15%, 0 부정 | 2026-12-01 |
 
 ## Steam（상점 표시）
 
@@ -46,6 +47,10 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 집계 사이트
 
-**【제3자】** OpenCritic: Top Critic Average **84**, Critics Recommend **96%**. 페이지 상단 출시일은 여전히 잘못된 Sep 17, 2026입니다. 플레이어 점수는 20건 미만이라 숨김（당시 3／20）. Metacritic은 공개되지 않았습니다.
+**【제3자】** OpenCritic: Top Critic Average **84**, Critics Recommend **96%**. 페이지 상단 출시일은 여전히 잘못된 Sep 17, 2026입니다. 플레이어 점수는 20건 미만이라 숨김（당시 3／20）.
 
 출처: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+
+**【제3자】** Metacritic PC 평론 페이지가 공개되었습니다. **Metascore 82**（Generally Favorable）. 실린 평론은 21건: 17건 긍정／85%, 3건 혼합／15%, 부정 0건. PC Gamer 93, GamesRadar+ 90, Indigo GEEK 90, GameWatcher 85가 포함됩니다.
+
+출처: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc

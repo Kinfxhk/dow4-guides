@@ -9,7 +9,13 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). See the [Unofficial fan-guide disclaimer](disclaimer.md).
 
-A complete official hotkey chart is not public. The keys below come from reviews, previews, and community lists.
+A complete official hotkey chart is not public. The launch changelog confirms a set of new hotkeys. The other keys below still come from reviews, previews, and community lists.
+
+## Launch changelog
+
+**[Official]** The Steam Launch Changelog (2026-12-01, Hong Kong time) confirms new hotkeys for production (buildings, units), upgrades, research, and Stratagems, plus unit selection with the Tab key. That post is not a complete official hotkey manual or chart.
+
+Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 ## Official concepts, plus third-party previews and reviews
 

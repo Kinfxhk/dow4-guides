@@ -30,6 +30,7 @@ updated: 2026-12-01
 - [操作とホットキー](controls.md)
 - [登場人物と物語](characters-story.md)
 - [開発者 AMA](developer-ama.md)
+- [開発者日誌・インタビュー](dev-diaries.md)
 - [キャンペーン](campaign.md)
 - [勢力](factions.md)
 - [指揮官と装備](commanders-equipment.md)

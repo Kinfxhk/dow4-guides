@@ -30,6 +30,7 @@ After that, go to Last Stand, Skirmish / multiplayer, and Army Painter. The othe
 - [Controls and hotkeys](controls.md)
 - [Characters and story](characters-story.md)
 - [Developer AMAs](developer-ama.md)
+- [Dev Diaries & Interviews](dev-diaries.md)
 - [Campaign](campaign.md)
 - [Factions](factions.md)
 - [Commanders and equipment](commanders-equipment.md)

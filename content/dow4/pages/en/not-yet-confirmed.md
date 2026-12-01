@@ -18,7 +18,11 @@ These items are still too thin in public sources to treat as settled. Where publ
 - An official complete mission list, counts per campaign, an optimal route, and any star or bonus-objective system.
 - Full endings and every branch outcome are left off this page, to avoid spoilers.
 - The real name of the “legendary commander/hero” in the Blood Ravens Story Prologue.
-- The Aftermath fifth faction’s name and release date.
+- The Aftermath fifth faction’s name.
+
+**[Official]** The Commander Edition trailer now dates the seasons: the Prologue returns to Aurelia, the Blood Ravens' lost homeworld, in Spring 2027. Aftermath introduces a new playable faction in Summer 2027. The name and the hero remain in the list above.
+
+Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
 ## Modes
 
@@ -31,7 +35,12 @@ These items are still too thin in public sources to treat as settled. Where publ
 
 **[Unconfirmed]**
 
-- An official full hotkey list, and whether the modern RTS keys missing in beta were added at launch.
+- An official full hotkey manual or chart.
+
+**[Official]** The launch changelog already adds production (buildings, units), upgrade, research, and Stratagem hotkeys, plus Tab unit selection. A full official keybind table is still not public. Camera-location hotkeys and select-all-army, raised in beta discussion, are not itemised in that post.
+
+Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
 - Complete unit, wargear and multiplayer balance tables, and a full map list.
 - A confirmed easter-egg list.
 
@@ -40,7 +49,10 @@ These items are still too thin in public sources to treat as settled. Where publ
 **[Unconfirmed]**
 
 - The official release-time page is a chart. A full text timetable is not public.
-- A Metacritic score.
+
+**[Third-party]** The Metacritic PC critic-reviews page is live. Scores are on [Reviews](reviews.md).
+
+Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
 
 ## Source conflicts
 

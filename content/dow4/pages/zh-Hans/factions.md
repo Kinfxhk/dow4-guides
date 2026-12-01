@@ -18,6 +18,17 @@ updated: 2026-12-01
 来源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
+## 四阵营对照
+
+下表只压缩各阵营小节里已经写过的官方设计意图。出处在各阵营小节。Armor of Contempt 是专访，不放进「官方对敌」。
+
+| 阵营 | 定位 | 核心机制 | 官方对敌 |
+|---|---|---|---|
+| Space Marines | 精英、昂贵，单对单占优 | 轨道预备，Drop Pod 部署；Thunderhawk Relay 再调动 | 分散战斗，打消耗，切断资源点，尤其是 Power |
+| Orks | 人海，不停往前压 | Waaagh! 槽（场上数量与击杀填充，可主动触发）；多建 Waaagh! Banners | 单个单位尤其远程不是强项；建筑有武装，但是比较容易拆 |
+| Adeptus Mechanicus | 相对快，擅远程 | Noosphere Network；等级愈高，范围内单位更强，也更便宜 | 不要企图在产能上压过他们 |
+| Necrons | 韧性；脱离战斗会治疗 | Power Matrix 与 Resurrection Galleries；建筑扩张 Matrix，愈大 Dominion 愈多 | 集火击杀，不要只打伤 |
+
 ## Space Marines（含 Blood Ravens 与 Dark Angels）
 
 精英、昂贵，通常单对单占优。两个 Chapter 共用许多单位，差异主要在指挥官。
@@ -38,6 +49,17 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 ### 对敌
 
 分散他们，打消耗，切断资源点，尤其是 Power。
+
+### Armor of Contempt
+
+**【第三方（媒体专访）】** TechRadar 对创意总监的专访。这不是官方深访的对敌提示。
+
+- Space Marines 击杀敌人，或失去一名队员，会累积 Contempt。
+- 受到的伤害先消耗 Contempt，再扣生命值。
+
+来源：https://www.techradar.com/gaming/warhammer-40-000-dawn-of-war-4-creative-director-explains-how-core-40k-tabletop-features-like-armor-of-contempt-were-adapted-to-the-rts-its-not-the-same-mechanic-but-it-does-kind-of-the-same-thing
+
+专访全文见 [开发者日志与专访](dev-diaries.md)。
 
 ### 两个 Chapter
 
@@ -134,6 +156,17 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 来源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
+
+## 上市没有的阵营
+
+**【第三方（媒体专访）】** IGN Gamescom 专访：Chaos 在上市时延后，理由是 “story reasons”，之后会更合适。专访没有把 Chaos 定成第五阵营。
+
+**【第三方（媒体专访）】** IGN Year 1 专访：Space Marine 的 Chapter 与 Ork 的 Clan 是子阵营，不是对等的新阵营。Aftermath 的第五个可玩阵营是完整的新阵营，专访称为 “big new thing”。这则专访没有公布名字。同一专访写，Year 1 路线图涵盖上市后头 9 个月。
+
+来源：https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-year-1-roadmap-new-playable-factions-and-more
+
+专访摘记见 [开发者日志与专访](dev-diaries.md)。
 
 ## 新手入门
 

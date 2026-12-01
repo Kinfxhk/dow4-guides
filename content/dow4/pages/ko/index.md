@@ -30,6 +30,7 @@ updated: 2026-12-01
 - [조작과 단축키](controls.md)
 - [인물과 이야기](characters-story.md)
 - [개발자 AMA](developer-ama.md)
+- [개발자 일지 및 인터뷰](dev-diaries.md)
 - [캠페인](campaign.md)
 - [진영](factions.md)
 - [커맨더와 장비](commanders-equipment.md)

@@ -30,6 +30,7 @@ updated: 2026-12-01
 - [操作与热键](controls.md)
 - [人物与剧情关系](characters-story.md)
 - [开发者 AMA](developer-ama.md)
+- [开发者日志与专访](dev-diaries.md)
 - [战役](campaign.md)
 - [阵营](factions.md)
 - [指挥官与装备](commanders-equipment.md)

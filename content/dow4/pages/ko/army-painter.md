@@ -30,6 +30,12 @@ https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 
+## 출시 변경 기록
+
+**【공식】** Launch Changelog（2026-12-01, 홍콩 시간）는 Ctrl+C와 Ctrl+V를 추가해, 선택한 3D 모델 부품의 스타일을 다른 부품에 복사할 수 있게 했습니다. 부품 선택과 시각적 일관성도 개선했습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 
 **【공식 발언, 제3자 전사】** AMA 2（2025-12-11 홍콩 시간）, Jan: 원칙적으로 게임 안 모든 유닛이 페인터에서 쓰이며 Dark Angels 전용 유닛도 포함. Elliott: 프로필과 군대를 꾸미는 방법도 계획했음. 이는 출시 전 계획입니다. 이후 공개된 체험판에는 기본과 고급 두 도구, 저장과 공유 코드가 이미 있습니다. 세부는 [개발자 AMA（공식 Discord, Reddit 전사）](developer-ama.md).

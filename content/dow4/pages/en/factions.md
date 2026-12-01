@@ -18,6 +18,17 @@ Start with [How to play (core rules)](gameplay-basics.md). The recommended campa
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
+## Four-faction comparison
+
+The table only compresses official design intent already written in the faction sections below. Sources stay with those sections. Armor of Contempt is an interview, and is not in the official-counterplay column.
+
+| Faction | Role | Core mechanic | Official counterplay |
+|---|---|---|---|
+| Space Marines | Elite, expensive, favoured in a straight fight | Orbital reserve, Drop Pod deploy; Thunderhawk Relay to move again | Force multiple fights, trade efficiently, deny resource points, especially Power |
+| Orks | Numbers, and constant pressure | Waaagh! meter (Orks on the field and kills; you trigger it); many Waaagh! Banners | Individual units, especially ranged, are not the strength; buildings are armed but relatively easy to destroy |
+| Adeptus Mechanicus | Relatively fast, strong at range | Noosphere Network; a higher level makes units in range stronger and cheaper | Do not try to outproduce them |
+| Necrons | Toughness; they heal out of combat | Power Matrix and Resurrection Galleries; buildings expand the Matrix and raise Dominion | Focus fire and kill; do not merely wound |
+
 ## Space Marines (Blood Ravens and Dark Angels)
 
 Elite and expensive, usually favoured in a straight fight. The two Chapters share many units. Commanders are the main difference.
@@ -38,6 +49,17 @@ Elite and expensive, usually favoured in a straight fight. The two Chapters shar
 ### Counterplay
 
 Force multiple fights, trade efficiently, and deny resource points, especially Power.
+
+### Armor of Contempt
+
+**[Third-party (press interview)]** TechRadar interview with the creative director. This is not an official deep-dive counterplay note.
+
+- Space Marines' Armor of Contempt builds Contempt when Space Marines kill enemies or lose a squad member.
+- Incoming damage drains Contempt before HP.
+
+Source: https://www.techradar.com/gaming/warhammer-40-000-dawn-of-war-4-creative-director-explains-how-core-40k-tabletop-features-like-armor-of-contempt-were-adapted-to-the-rts-its-not-the-same-mechanic-but-it-does-kind-of-the-same-thing
+
+The interview is on [Dev Diaries & Interviews](dev-diaries.md).
 
 ### The two Chapters
 
@@ -134,6 +156,17 @@ The deep-dive article still says September 17th. That date is stale. The mechani
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
+
+## Not at launch
+
+**[Third-party (press interview)]** IGN Gamescom interview: Chaos was deferred at launch for "story reasons", and would be a better fit later. The interview does not make Chaos the fifth faction.
+
+**[Third-party (press interview)]** IGN Year 1 interview: Space Marine Chapters and Ork Clans are sub-factions, not peer factions. Aftermath's fifth playable faction is a full new faction, called a "big new thing". The interview does not name it. The same interview says the Year 1 roadmap covers the first nine months after launch.
+
+Sources: https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-year-1-roadmap-new-playable-factions-and-more
+
+Interview notes: [Dev Diaries & Interviews](dev-diaries.md).
 
 ## Beginner
 

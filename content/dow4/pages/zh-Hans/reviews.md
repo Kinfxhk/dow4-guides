@@ -20,6 +20,7 @@ updated: 2026-12-01
 | GamesRadar+ | 定性；OpenCritic 列为 4.5／5 | 2026-11-30 |
 | PC Games | 该站称为本年度最佳 RTS，无数字分 | 2026-11-30 |
 | OpenCritic | Top Critic Average 84；推荐 96% | 2026-12-01 |
+| Metacritic | Metascore 82（Generally Favorable）；21 则：17 正面／85%、3 混合／15%、0 负面 | 2026-12-01 |
 
 ## Steam（官方商店显示）
 
@@ -46,6 +47,10 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 汇总站
 
-**【第三方】** OpenCritic：Top Critic Average **84**，Critics Recommend **96%**。页首发行日仍误标 Sep 17, 2026。玩家分未满 20 则不显示（当时 3／20）。Metacritic 尚未公开。
+**【第三方】** OpenCritic：Top Critic Average **84**，Critics Recommend **96%**。页首发行日仍误标 Sep 17, 2026。玩家分未满 20 则不显示（当时 3／20）。
 
 来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+
+**【第三方】** Metacritic PC 评论页已公开：**Metascore 82**（Generally Favorable）。列出 21 则评论：17 则正面／85%、3 则混合／15%、0 则负面。其中包括 PC Gamer 93、GamesRadar+ 90、Indigo GEEK 90、GameWatcher 85。
+
+来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc

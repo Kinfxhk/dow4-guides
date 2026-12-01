@@ -18,6 +18,17 @@ updated: 2026-12-01
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
+## 네 진영 대조
+
+아래 표는 각 진영 절에 이미 적힌 공식 설계 의도만 압축한 것입니다. 출처는 각 절에 둡니다. Armor of Contempt는 인터뷰이며, 「공식 대응」에는 넣지 않습니다.
+
+| 진영 | 역할 | 핵심 체계 | 공식 대응 |
+|---|---|---|---|
+| Space Marines | 정예이고 비싸며, 대개 일대일에서 유리 | 궤도 예비에서 Drop Pod로 전개. Thunderhawk Relay로 다시 이동 | 여러 교전으로 분산시키고, 효율적으로 소모전을 하며, 자원 지점, 특히 Power를 끊는다 |
+| Orks | 물량과 끊임없는 공세 | Waaagh! 게이지（필드 위 Ork 수와 처치로 차고, 직접 발동）. Waaagh! Banners를 많이 짓는다 | 개별 유닛, 특히 원거리는 강점이 아니다. 건물은 무장이 있지만 비교적 쉽게 부서진다 |
+| Adeptus Mechanicus | 비교적 빠르고 원거리에 강함 | Noosphere Network. 레벨이 높을수록 범위 안 유닛은 더 강하고 더 싸다 | 생산량으로 이기려 하지 않는다 |
+| Necrons | 내구. 전투에서 벗어나면 회복 | Power Matrix와 Resurrection Galleries. 건물이 Matrix를 넓히고 Dominion이 늘어난다 | 집중 사격으로 처치한다. 상처만 입히는 것으로는 부족하다 |
+
 ## Space Marines（Blood Ravens와 Dark Angels）
 
 정예이고 비싸며, 대개 일대일에서 유리합니다. 두 Chapter는 많은 유닛을 공유하고, 차이는 주로 커맨더입니다.
@@ -38,6 +49,17 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 ### 상대할 때
 
 여러 교전으로 분산시키고, 효율적으로 소모전을 하며, 자원 지점, 특히 Power를 끊습니다.
+
+### Armor of Contempt
+
+**【제3자（언론 인터뷰）】** TechRadar의 크리에이티브 디렉터 인터뷰입니다. 공식 심층의 대응 안내가 아닙니다.
+
+- Space Marines가 적을 처치하거나 분대원을 잃으면, Armor of Contempt의 Contempt가 쌓입니다.
+- 받는 피해는 HP보다 먼저 Contempt를 깎습니다.
+
+출처: https://www.techradar.com/gaming/warhammer-40-000-dawn-of-war-4-creative-director-explains-how-core-40k-tabletop-features-like-armor-of-contempt-were-adapted-to-the-rts-its-not-the-same-mechanic-but-it-does-kind-of-the-same-thing
+
+인터뷰 전문은 [개발자 일지 및 인터뷰](dev-diaries.md).
 
 ### 두 Chapter
 
@@ -134,6 +156,17 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
+
+## 출시 때 없는 진영
+
+**【제3자（언론 인터뷰）】** IGN Gamescom 인터뷰: Chaos는 출시 때 미뤄졌고, 이유는 “story reasons”이며, 나중에 더 맞는다. 인터뷰는 Chaos를 다섯 번째 진영으로 정하지 않는다.
+
+**【제3자（언론 인터뷰）】** IGN Year 1 인터뷰: Space Marine Chapter와 Ork Clan은 하위 세력이며, 동급의 새 진영이 아니다. Aftermath의 다섯 번째 플레이 가능 진영은 완전한 새 진영이며, 인터뷰는 “big new thing”이라고 부른다. 이름은 나오지 않았다. 같은 인터뷰는 Year 1 로드맵이 출시 후 첫 9개월을 다룬다고 쓴다.
+
+출처: https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-year-1-roadmap-new-playable-factions-and-more
+
+인터뷰 메모는 [개발자 일지 및 인터뷰](dev-diaries.md).
 
 ## 초보자
 

@@ -13,6 +13,8 @@ updated: 2026-12-01
 
 どちらも 2025 年末で、2026-12-03 の発売の約1年前です。「当時」と書いた文は、その日の発言です。後の公式ページで表現が違うときは、二つの言い方を日付つきで並べます。
 
+2026年の Steam 更新ログ、公式の戦場報告、メディア取材は [開発者日誌・インタビュー](dev-diaries.md)。このページは 2025 年の二本の AMA のままです。
+
 ## 二本の AMA
 
 - AMA 1：「Dawn of War IV AMA. The developers answer your questions」。書き起こし投稿は 2025-10-02 02:40（香港時間）。登壇者：Grant（Deep Silver コミュニティチーム）、Jan Theysen（KING Art Creative Director 兼 DoW IV Game Director）、Elliott（KING Art シニアデザイナー。Iron Harvest に参加）。

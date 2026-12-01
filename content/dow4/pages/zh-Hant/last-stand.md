@@ -43,6 +43,12 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 來源：https://game.wiki/dawn-of-war-4/last-stand
 
+## 單人與雙人
+
+**【第三方】** Beta 之後的訪談裡，創意總監 Jan Theysen 說，KING Art 正在考慮於日後更新加入單人與雙人 Last Stand，其中一種可能是 AI 隊友。沒有承諾時程。
+
+來源：https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 
 **【官方陳述，第三方轉寫】** AMA 2，Elliott：當時 Last Stand 的可玩指揮官會少於小規模衝突／多人裡每派的 2–4 位，並打算上市後再加入現有指揮官。Jan：Last Stand 不必像戰役那樣符合 lore。

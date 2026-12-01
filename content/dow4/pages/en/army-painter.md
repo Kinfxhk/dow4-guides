@@ -30,6 +30,12 @@ https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 
+## Launch changelog
+
+**[Official]** The Launch Changelog (2026-12-01, Hong Kong time) adds Ctrl+C and Ctrl+V, to copy the style of a selected 3D model part onto another part. It also improves part selection and visual consistency.
+
+Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
 ## Developer AMA addendum (official statements, third-party transcription)
 
 **[Official statement, third-party transcription]** AMA 2 (11 December 2025, Hong Kong time), Jan: in general every unit in the game would be available in the Painter, including Dark Angels-specific units. Elliott: they also planned ways to customise a player profile as well as armies. That was a pre-launch plan. The later demo already has Basic and Advanced tools, plus save and share codes. See [Developer AMAs (official Discord, Reddit transcription)](developer-ama.md).

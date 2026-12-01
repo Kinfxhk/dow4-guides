@@ -54,7 +54,7 @@ LANG_NAME = {
 }
 
 PLAY = ["gameplay-basics", "controls"]
-STORY = ["characters-story", "campaign", "developer-ama"]
+STORY = ["characters-story", "campaign", "dev-diaries", "developer-ama"]
 FACTIONS = ["factions", "commanders-equipment"]
 MODES = ["last-stand", "skirmish-multiplayer", "army-painter"]
 REF = ["official-updates", "competitive", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
@@ -70,6 +70,7 @@ SUBLINKS = {
     "controls",
     "factions",
     "campaign",
+    "dev-diaries",
     "characters-story",
     "last-stand",
     "skirmish-multiplayer",
@@ -685,6 +686,7 @@ HOST_LABELS = {
     "deepsilver.com": "Deep Silver",
     "presse.plaion.com": "PLAION",
     "press.plaion.com": "PLAION",
+    "to.plaion.com": "PLAION",
     "dawnofwar4.com": "dawnofwar4.com",
     "www.dawnofwar4.com": "dawnofwar4.com",
     "www.warhammer-community.com": "Warhammer Community",
@@ -2287,6 +2289,20 @@ def official_panel(locale: str) -> str:
     )
 
 
+def locale_highlights(item: dict, locale: str) -> list[str]:
+    """Launch-changelog bullets. highlights is a locale dict, or a shared list."""
+    raw = item.get("highlights")
+    if isinstance(raw, dict):
+        bullets = raw.get(locale) or raw.get(DEFAULT) or []
+    elif isinstance(raw, list):
+        bullets = raw
+    else:
+        return []
+    if isinstance(bullets, str):
+        bullets = [bullets]
+    return [str(bullet).strip() for bullet in bullets if str(bullet).strip()]
+
+
 def render_official_updates(locale: str) -> tuple[str, str]:
     copy = OFFICIAL_COPY[locale]
     entries = load_patch_entries()
@@ -2294,6 +2310,13 @@ def render_official_updates(locale: str) -> tuple[str, str]:
     sep = ". " if locale == "en" else "。"
     source_label = {"zh-Hant": "來源", "zh-Hans": "来源", "en": "Source", "ja": "出典", "ko": "출처"}[locale]
     colon = ": " if locale in ("en", "ko") else "："
+    support_tag = {
+        "zh-Hant": "玩家支援",
+        "zh-Hans": "玩家支持",
+        "en": "Support",
+        "ja": "サポート",
+        "ko": "지원",
+    }[locale]
     lines: list[str] = []
     if not has_patch:
         lines.extend([copy["empty_patch"], ""])
@@ -2302,6 +2325,16 @@ def render_official_updates(locale: str) -> tuple[str, str]:
         kind = copy["patch_word"] if item.get("kind") == "patch" else copy["announce"]
         lines.append(f'- {format_hk(item["at"], locale)}{sep}{item["title"]}{sep}{kind}')
         lines.append(f'  {source_label}{colon}{entry_url(item)}')
+        support = str(item.get("support_url") or "").strip()
+        if support:
+            if locale in ("en", "ko"):
+                tagged = f"{source_label} ({support_tag})"
+            else:
+                tagged = f"{source_label}（{support_tag}）"
+            lines.append(f"  {tagged}{colon}{support}")
+        # Four spaces: sane_lists only nests a list indented to the parent's text.
+        for bullet in locale_highlights(item, locale):
+            lines.append(f"    - {bullet}")
         lines.append("")
     body, note = lift_sources("\n".join(lines), locale)
     return render_md(body, locale), note
