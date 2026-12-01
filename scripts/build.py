@@ -2648,13 +2648,15 @@ def official_panel(locale: str) -> str:
         )
     when = format_hk(shown["at"], locale)
     tag = copy["patch_word"] if shown.get("kind") == "patch" else copy["announce"]
+    link_url = entry_url(shown)
+    link_label = "Deep Silver" if "deepsilver.com" in link_url else "Steam"
     return (
         f'<section class="official-panel" aria-labelledby="official-now">'
         f'<p class="eyebrow" id="official-now">{esc(copy["kicker"])}</p>'
         f'<p class="official-when"><time datetime="{esc(shown["at"])}">{esc(when)}</time> '
         f'<span class="official-tag">{esc(tag)}</span></p>'
         f'<h2>{esc(shown["title"])}</h2>'
-        f'<p class="official-links"><a href="{esc(entry_url(shown))}">Steam</a> '
+        f'<p class="official-links"><a href="{esc(link_url)}">{esc(link_label)}</a> '
         f'<a href="{page_url(locale, "official-updates")}">{esc(copy["page"])}</a></p>'
         f"</section>"
     )

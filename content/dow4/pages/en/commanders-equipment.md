@@ -2,7 +2,7 @@
 locale: en
 slug: commanders-equipment
 title: Commanders and equipment
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Commanders and equipment
@@ -32,9 +32,9 @@ Campaign squad weapon and ability upgrades are a different system from Last Stan
 
 ### Adeptus Mechanicus
 
-- Potentia Delta-9: Technoarcheologist. The official spelling uses a space. Servo-skulls can scout. The loadout can lean melee or ranged.
+- Potentia Delta-9: Technoarcheologist. The faction deep dive uses a space; the cast post uses Potentia-Delta-9. Servo-skulls can scout. The loadout can lean melee or ranged.
 - Sek-Ix-23: Skitarii Marshal. Buffs the attached unit and units in range. Officially the only Commander made of multiple models.
-- The campaign asks you to side with a Magos Dominus or break ranks with Potentia. The published prose does not give that Magos a personal name.
+- Magos Dominus Nulpherus-1: officially named in Deep Silver's cast post, voiced by Ben Whitehead. The campaign asks you to side with a Magos Dominus or break ranks with Potentia.
 
 ### Necrons
 
@@ -46,14 +46,15 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## Third-party (named review)
 
 **[Third-party]** GamesRadar+ writes Potentia-Delta-9 (hyphen) and mentions the ability Rad-Bombardment.
 
-**[Official]** The deep dive spells it Potentia Delta-9 (space).
+**[Official]** The faction deep dive spells it Potentia Delta-9 (space). Deep Silver's cast post spells it Potentia-Delta-9 (hyphen), voiced by Jess Nesling.
 
-Both spellings are listed. The review spelling is not the official name.
+Both official spellings are listed, alongside GamesRadar+.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -61,7 +62,6 @@ Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-daw
 
 **[Third-party / Unconfirmed]** Names often listed on community wikis, and not named in published official prose:
 
-- Magos Dominus Nulpherus-1
 - Prologue Lieutenant Dansk
 - Commander Cassius
 
