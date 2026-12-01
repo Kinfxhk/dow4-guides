@@ -2,7 +2,7 @@
 locale: ja
 slug: commanders-equipment
 title: 指揮官と装備
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 指揮官と装備
@@ -32,9 +32,9 @@ updated: 2026-12-01
 
 ### Adeptus Mechanicus
 
-- Potentia Delta-9：Technoarcheologist。公式表記は間にスペースがあります。サーボスカルで偵察でき、近接にも遠隔にも振れます。
+- Potentia Delta-9：Technoarcheologist。勢力深掘りは間にスペース、キャスト記事は Potentia-Delta-9 です。サーボスカルで偵察でき、近接にも遠隔にも振れます。
 - Sek-Ix-23：Skitarii Marshal。付随するユニットと、範囲内のユニットを強化します。公式は、複数モデルで構成される唯一の Commander としています。
-- キャンペーンでは Magos Dominus 側に付くか、Potentia と決裂するかを選びます。公開の公式本文は、その Magos の個人名を出していません。
+- Magos Dominus Nulpherus-1：Deep Silver のキャスト記事で公式に名が挙がり、声優は Ben Whitehead です。キャンペーンでは Magos Dominus 側に付くか、Potentia と決裂するかを選びます。
 
 ### Necrons
 
@@ -46,14 +46,15 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## 第三者（記名レビュー）
 
 **【第三者】** GamesRadar+ は Potentia-Delta-9（ハイフン）と書き、能力 Rad-Bombardment に触れます。
 
-**【公式】** 深掘りの表記は Potentia Delta-9（スペース）です。
+**【公式】** 勢力深掘りの表記は Potentia Delta-9（スペース）です。Deep Silver のキャスト記事は Potentia-Delta-9（ハイフン）で、声優は Jess Nesling です。
 
-二つの表記をここに置きます。レビューの表記は公式名ではありません。
+二つの公式表記を、GamesRadar+ と並べてここに置きます。
 
 出典：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -61,7 +62,6 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【第三者／未確認】** コミュニティ wiki によく出るが、公開の公式本文では名前を確認できなかった人物：
 
-- Magos Dominus Nulpherus-1
 - プロローグの Lieutenant Dansk
 - Commander Cassius
 

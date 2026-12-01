@@ -2,14 +2,14 @@
 locale: ko
 slug: characters-story
 title: 인물과 이야기
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 인물과 이야기
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 [비공식 팬 가이드 고지](disclaimer.md)입니다.
 
-이 페이지는 공식이 공개한 개막만 다루며, 결말은 쓰지 않습니다.
+이 페이지는 공식이 공개한 개막과 공식 성우 배역만 다루며, 결말은 쓰지 않습니다.
 
 ## 시기와 동기
 
@@ -50,6 +50,31 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 - Necrons: Chronomancer Thothmek, Ahmnok
 - Orks: Gorgutz와 Guzcutta는 Ork 선 시작부터 대립합니다
 - Blood Ravens Story Prologue의 전설적인 커맨더／영웅: 공식은 이름을 밝히지 않았습니다
+
+## 공식 성우
+
+**【공식】** Deep Silver 성우 발표는 성우와 배역 또는 유닛 16쌍을 밝힙니다. Various Space Marines와 Orks는 한 명의 이름 있는 배역이 아니라 유닛 음성입니다.
+
+발표 표기는 Potentia-Delta-9（하이픈）입니다. [커맨더와 장비](commanders-equipment.md)에 적어 둔 심층 표기는 Potentia Delta-9（띄어쓰기）입니다. 둘 다 공식 페이지에 있습니다.
+
+- Brian Drummond – Warboss Gorgutz
+- Alex Jordan – Chaplain Ezrael
+- Toby Longworth – Various Space Marines (including the Redemptor Dreadnought)
+- James Alexander – Thothmek
+- Alistair Petrie – The Lion
+- Steve Blum – Cyrus
+- Chris Tester – Orks
+- Richard Reed – Marshal Sek-Ix-23
+- Trev Fleming – Engram
+- Joseph Capp – Buzzsnap
+- Ben Whitehead – Magos Dominus Nulpherus-1
+- Jess Nesling – Potentia-Delta-9
+- Joshua Manning – Guzcutta
+- Bethan Bixton Bate – Governor Augusta Vorn
+- Ashley Zhangazha – Company Master Astoran
+- Aaron Neil – Chief Librarian Jonah Orion
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## 고급: 이 게임의 이야기이며, 바깥 위키가 아닙니다
 

@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: commanders-equipment
 title: 指揮官與裝備
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 指揮官與裝備
@@ -32,9 +32,9 @@ updated: 2026-12-01
 
 ### Adeptus Mechanicus
 
-- Potentia Delta-9：Technoarcheologist。官方拼法中間是空格。可派伺服頭骨偵查，配裝可走近戰或遠程。
+- Potentia Delta-9：Technoarcheologist。派系深訪用空格，配音陣容文用 Potentia-Delta-9。可派伺服頭骨偵查，配裝可走近戰或遠程。
 - Sek-Ix-23：Skitarii Marshal。增益依附的單位，以及範圍內的單位。官方稱他是唯一由多個模型組成的 Commander。
-- 戰役要選擇站在 Magos Dominus 一邊，還是跟 Potentia 決裂。該文沒有在公開正文點出這位 Magos 的真名。
+- Magos Dominus Nulpherus-1：Deep Silver 配音陣容文正式點名，由 Ben Whitehead 配音。戰役要選擇站在 Magos Dominus 一邊，還是跟 Potentia 決裂。
 
 ### Necrons
 
@@ -46,14 +46,15 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## 第三方（具名評測）
 
 **【第三方】** GamesRadar+ 寫成 Potentia-Delta-9（連字號），並提到技能 Rad-Bombardment。
 
-**【官方】** 深訪拼法是 Potentia Delta-9（空格）。
+**【官方】** 派系深訪拼成 Potentia Delta-9（空格）。Deep Silver 配音陣容文拼成 Potentia-Delta-9（連字號），由 Jess Nesling 配音。
 
-兩種拼法都列在這裡。評測拼法不是官方名稱。
+兩種官方拼法都列在這裡，並與 GamesRadar+ 並列。
 
 來源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -61,7 +62,6 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【第三方／尚未確認】** 社區 wiki 常列、但公開的官方正文未點名的名字：
 
-- Magos Dominus Nulpherus-1
 - 序章 Lieutenant Dansk
 - Commander Cassius
 

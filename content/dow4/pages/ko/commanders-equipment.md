@@ -2,7 +2,7 @@
 locale: ko
 slug: commanders-equipment
 title: 커맨더와 장비
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 커맨더와 장비
@@ -32,9 +32,9 @@ updated: 2026-12-01
 
 ### Adeptus Mechanicus
 
-- Potentia Delta-9: Technoarcheologist. 공식 표기는 가운데 공백입니다. 서보 스컬로 정찰할 수 있고, 근접 또는 원거리로 갈 수 있습니다.
+- Potentia Delta-9: Technoarcheologist. 진영 심층은 가운데 공백, 캐스트 글은 Potentia-Delta-9입니다. 서보 스컬로 정찰할 수 있고, 근접 또는 원거리로 갈 수 있습니다.
 - Sek-Ix-23: Skitarii Marshal. 부착된 유닛과 범위 안 유닛을 강화합니다. 공식은 여러 모델로 구성된 유일한 Commander라고 합니다.
-- 캠페인에서는 Magos Dominus 편에 설지, Potentia와 결렬할지를 고릅니다. 공개된 공식 본문은 그 Magos의 개인 이름을 밝히지 않았습니다.
+- Magos Dominus Nulpherus-1: Deep Silver 캐스트 글에서 공식으로 이름이 나왔고, 성우는 Ben Whitehead입니다. 캠페인에서는 Magos Dominus 편에 설지, Potentia와 결렬할지를 고릅니다.
 
 ### Necrons
 
@@ -46,14 +46,15 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## 제3자（기자 명의 리뷰）
 
 **【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）로 쓰고, 기술 Rad-Bombardment를 언급합니다.
 
-**【공식】** 심층 표기는 Potentia Delta-9（공백）입니다.
+**【공식】** 진영 심층 표기는 Potentia Delta-9（공백）입니다. Deep Silver 캐스트 글은 Potentia-Delta-9（하이픈）이며, 성우는 Jess Nesling입니다.
 
-두 표기를 여기에 둡니다. 리뷰 표기는 공식 이름이 아닙니다.
+두 공식 표기를 GamesRadar+와 함께 여기에 둡니다.
 
 출처: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -61,7 +62,6 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【제3자／미확인】** 커뮤니티 위키에 자주 나오지만, 공개된 공식 본문에서 이름을 확인하지 못한 인물:
 
-- Magos Dominus Nulpherus-1
 - 프롤로그의 Lieutenant Dansk
 - Commander Cassius
 

@@ -2,14 +2,14 @@
 locale: zh-Hant
 slug: characters-story
 title: 人物與劇情關係
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 人物與劇情關係
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是 [非官方粉絲攻略聲明](disclaimer.md)。
 
-本頁只寫官方已公開的開場設定，不寫結局。
+本頁只寫官方已公開的開場設定與配音對照，不寫結局。
 
 ## 時間與動機
 
@@ -50,6 +50,31 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 - Necrons：Chronomancer Thothmek、Ahmnok
 - Orks：Gorgutz 與 Guzcutta 在 Ork 線一開始就對立
 - Blood Ravens Story Prologue 的傳奇指揮官／英雄：官方未點名
+
+## 官方配音
+
+**【官方】** Deep Silver 的配音公告點了 16 組配音員與角色或單位。Various Space Marines 與 Orks 是單位配音，不是單一具名角色。
+
+公告拼法是 Potentia-Delta-9（連字號）。[指揮官與裝備](commanders-equipment.md) 記下的深訪拼法是 Potentia Delta-9（空格）。兩種都出現在官方頁上。
+
+- Brian Drummond – Warboss Gorgutz
+- Alex Jordan – Chaplain Ezrael
+- Toby Longworth – Various Space Marines (including the Redemptor Dreadnought)
+- James Alexander – Thothmek
+- Alistair Petrie – The Lion
+- Steve Blum – Cyrus
+- Chris Tester – Orks
+- Richard Reed – Marshal Sek-Ix-23
+- Trev Fleming – Engram
+- Joseph Capp – Buzzsnap
+- Ben Whitehead – Magos Dominus Nulpherus-1
+- Jess Nesling – Potentia-Delta-9
+- Joshua Manning – Guzcutta
+- Bethan Bixton Bate – Governor Augusta Vorn
+- Ashley Zhangazha – Company Master Astoran
+- Aaron Neil – Chief Librarian Jonah Orion
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## 進階：這部遊戲的故事，不是局外設定
 

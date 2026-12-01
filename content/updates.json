@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "at": "2026-12-02T00:04:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄 Deep Silver 官方配音陣容公佈（Introducing the cast of Warhammer 40,000: Dawn of War IV）。",
+        "zh-Hans": "收录 Deep Silver 官方配音阵容公布（Introducing the cast of Warhammer 40,000: Dawn of War IV）。",
+        "en": "Added Deep Silver's official voice cast announcement (Introducing the cast of Warhammer 40,000: Dawn of War IV).",
+        "ja": "Deep Silver の公式ボイスキャスト発表記事（Introducing the cast of Warhammer 40,000: Dawn of War IV）を追加した。",
+        "ko": "Deep Silver의 공식 성우진 발표(Introducing the cast of Warhammer 40,000: Dawn of War IV)를 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-02T00:04:00+08:00",
+      "category": "story",
+      "slug": "characters-story",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 Deep Silver 官方公開的 16 組角色與單位配音員名單。",
+        "zh-Hans": "补上 Deep Silver 官方公开的 16 组角色与单位配音员名单。",
+        "en": "Added the 16 official voice cast pairings announced by Deep Silver.",
+        "ja": "Deep Silver が公開した公式ボイスキャスト 16 組を追加した。",
+        "ko": "Deep Silver가 공개한 공식 성우진 16명의 배역 목록을 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-02T00:04:00+08:00",
+      "category": "factions",
+      "slug": "commanders-equipment",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "依 Deep Silver 官方配音陣容公告，將 Magos Dominus Nulpherus-1 升格為官方已點名角色，並補充 Potentia-Delta-9 的官方拼法對照。",
+        "zh-Hans": "依 Deep Silver 官方配音阵容公告，将 Magos Dominus Nulpherus-1 升格为官方已点名角色，并补充 Potentia-Delta-9 的官方拼法对照。",
+        "en": "Promoted Magos Dominus Nulpherus-1 to officially named per Deep Silver's cast post, and noted its hyphenated Potentia-Delta-9 spelling.",
+        "ja": "Deep Silver のキャスト発表に基づき Magos Dominus Nulpherus-1 を公式明記へ更新し、Potentia-Delta-9 の表記を補足した。",
+        "ko": "Deep Silver 성우진 발표에 따라 Magos Dominus Nulpherus-1을 공식 명기 항목으로 올리고 Potentia-Delta-9 표기를 보완했다."
+      }
+    },
+    {
       "at": "2026-12-01T23:25:00+08:00",
       "category": "factions",
       "slug": "competitive",

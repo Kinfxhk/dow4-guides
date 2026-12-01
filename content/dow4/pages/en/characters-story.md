@@ -2,14 +2,14 @@
 locale: en
 slug: characters-story
 title: Characters and story
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Characters and story
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page stays on the published opening. It does not cover endings.
+This page stays on the published opening and the official voice cast. It does not cover endings.
 
 ## Time and motive
 
@@ -50,6 +50,31 @@ Official deep dives add these names. Ranks, abilities, and the spelling conflict
 - Necrons: Chronomancer Thothmek, Ahmnok
 - Orks: Gorgutz and Guzcutta are already in conflict at the start of the Ork campaign
 - The legendary commander / hero of the Blood Ravens Story Prologue: not named
+
+## Official voice cast
+
+**[Official]** Deep Silver's cast announcement names 16 voice actors and the roles they play. Various Space Marines and Orks are unit voices, not a single named character.
+
+The announcement spells the name Potentia-Delta-9. [Commanders and equipment](commanders-equipment.md) records the deep-dive spelling Potentia Delta-9. Both appear on official pages.
+
+- Brian Drummond – Warboss Gorgutz
+- Alex Jordan – Chaplain Ezrael
+- Toby Longworth – Various Space Marines (including the Redemptor Dreadnought)
+- James Alexander – Thothmek
+- Alistair Petrie – The Lion
+- Steve Blum – Cyrus
+- Chris Tester – Orks
+- Richard Reed – Marshal Sek-Ix-23
+- Trev Fleming – Engram
+- Joseph Capp – Buzzsnap
+- Ben Whitehead – Magos Dominus Nulpherus-1
+- Jess Nesling – Potentia-Delta-9
+- Joshua Manning – Guzcutta
+- Bethan Bixton Bate – Governor Augusta Vorn
+- Ashley Zhangazha – Company Master Astoran
+- Aaron Neil – Chief Librarian Jonah Orion
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cast-of-warhammer-40-000-dawn-of-war-iv
 
 ## Advanced: this game's story, not the wider wiki
 
