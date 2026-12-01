@@ -385,24 +385,38 @@
     var lineRight = pushLines(blockEl, true) || rect.right;
     var follow = blockEl.nextElementSibling;
     while (follow && follow.getBoundingClientRect().height < 2) follow = follow.nextElementSibling;
-    var followBottom = block.bottom;
-    if (follow && !/^H[1-6]$/.test(follow.tagName)) {
-      pushLines(follow, false);
-      followBottom = follow.getBoundingClientRect().bottom;
+    var followBottom = follow && !/^H[1-6]$/.test(follow.tagName) ? follow.getBoundingClientRect().bottom : block.bottom;
+    var article = blockEl.closest("article") || document.getElementById("content");
+    if (article) {
+      var walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT, null);
+      var textNode;
+      var textRange = document.createRange();
+      while ((textNode = walker.nextNode())) {
+        if (!textNode.nodeValue || !textNode.nodeValue.trim()) continue;
+        if (pop.contains(textNode)) continue;
+        textRange.selectNodeContents(textNode);
+        var textRects = textRange.getClientRects();
+        for (var ti = 0; ti < textRects.length; ti++) {
+          if (textRects[ti].width < 1 || textRects[ti].height < 1) continue;
+          if (textRects[ti].bottom < 0 || textRects[ti].top > window.innerHeight) continue;
+          zones.push(textRects[ti]);
+        }
+      }
     }
-    var before = blockEl.previousElementSibling;
-    while (before && before.getBoundingClientRect().height < 2) before = before.previousElementSibling;
-    if (before && !/^H[1-6]$/.test(before.tagName)) pushLines(before, false);
     if (nextHead) zones.push(nextHead.getBoundingClientRect());
     if (prevHead) zones.push(prevHead.getBoundingClientRect());
-    var chrome = document.querySelectorAll(".toc-fold, blockquote.callout, .callout, .site-header");
+    var chrome = document.querySelectorAll("h1, .toc-fold, blockquote.callout, .callout, .site-header");
     for (var i = 0; i < chrome.length; i++) {
       var chromeBox = chrome[i].getBoundingClientRect();
       if (chromeBox.width > 8 && chromeBox.height > 8) zones.push(chromeBox);
     }
+    var edge = 8;
+    var maxTop = Math.max(edge, window.innerHeight - height - edge);
+    function fits(top, left) {
+      return top >= edge && top + height <= window.innerHeight - edge && left >= minLeft - 1 && left + width <= window.innerWidth - edge;
+    }
     function hits(top, left) {
-      if (top < 8 || top + height > window.innerHeight - 8) return true;
-      if (left < minLeft - 1 || left > window.innerWidth - 48) return true;
+      if (!fits(top, left)) return true;
       if (side && overlaps(top, left, width, height, side)) return true;
       for (var z = 0; z < zones.length; z++) {
         if (overlaps(top, left, width, height, zones[z])) return true;
@@ -426,22 +440,37 @@
     if (!chosen) {
       var best = null;
       var bestDist = Infinity;
-      var scanRight = window.innerWidth - 48;
-      for (var top = 8; top <= window.innerHeight - height - 8; top += 16) {
-        for (var left = minLeft; left <= scanRight; left += 16) {
-          if (hits(top, left)) continue;
+      var partial = null;
+      var partialArea = Infinity;
+      var partialDist = Infinity;
+      for (var top = edge; top <= maxTop; top += 16) {
+        for (var left = minLeft; left <= maxLeft; left += 16) {
+          if (!fits(top, left)) continue;
+          var area = 0;
+          var spot = { left: left, right: left + width, top: top, bottom: top + height };
+          for (var z = 0; z < zones.length; z++) {
+            var zone = zones[z];
+            var overlapW = Math.min(spot.right, zone.right) - Math.max(spot.left, zone.left);
+            var overlapH = Math.min(spot.bottom, zone.bottom) - Math.max(spot.top, zone.top);
+            if (overlapW > 0 && overlapH > 0) area += overlapW * overlapH;
+          }
+          if (side && overlaps(top, left, width, height, side)) area += 100000;
           var dist = Math.abs(top - rect.top) + Math.abs(left - rect.left);
-          if (dist < bestDist) {
+          if (area === 0 && dist < bestDist) {
             bestDist = dist;
             best = { top: top, left: left };
           }
+          if (area < partialArea || (area === partialArea && dist < partialDist)) {
+            partialArea = area;
+            partialDist = dist;
+            partial = { top: top, left: left };
+          }
         }
       }
-      chosen = best || { top: Math.max(8, Math.min(rect.top, window.innerHeight - height - 8)), left: Math.min(lineRight + gap, scanRight) };
+      chosen = best || partial || { top: Math.max(edge, Math.min(rect.top, maxTop)), left: maxLeft };
     }
-    var maxTop = Math.max(8, window.innerHeight - height - 8);
-    pop.style.top = Math.max(8, Math.min(chosen.top, maxTop)) + "px";
-    pop.style.left = Math.max(chosen.left, minLeft) + "px";
+    pop.style.top = Math.max(edge, Math.min(chosen.top, maxTop)) + "px";
+    pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
   }
 
   function inBridge(x, y) {
