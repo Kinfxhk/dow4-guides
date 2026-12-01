@@ -81,7 +81,7 @@ wiki.gg Introduction：英雄靠升級解鎖 wargear；同一英雄可以用裝�
 
 Feral 手冊：每個 LS 英雄的 wargear 提供他們可以用的能力、特質與屬性；升級先得到新 wargear，從而有新能力。
 
-Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁未作為公開正本**；英雄定位以 wiki.gg 與 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是指南段落裡面**明確寫出**的例子，當社區意見：
+Steam 商店（Last Standalone；英雄定位以 wiki.gg 與 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是指南段落裡面**明確寫出**的例子，當社區意見：
 
 ### Captain（Steam 指南）
 

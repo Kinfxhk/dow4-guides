@@ -772,6 +772,7 @@ def drop_source_annotations(text: str) -> str:
     text = re.sub(r"\s*[（(][^）)\n]*頁首\s*HOT KEYS[^）)\n]*[）)]", "", text, flags=re.I)
     text = re.sub(r"\s*[（(][^）)\n]*用來警示[^）)\n]*[）)]", "", text)
     text = re.sub(r"\s*[（(][^）)\n]*目錄列出同樣關卡順序[^）)\n]*[）)]", "", text)
+    text = re.sub(r"\s*[（(]與[^）)\n]*各條[）)]", "", text)
     text = re.sub(r"pdftotext|指南正文|Firecrawl", "", text, flags=re.I)
     text = _PROCESS_OPENED.sub("", text)
     text = _PROCESS_REV.sub("", text)
@@ -957,8 +958,12 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
     while index < len(lines):
         line = lines[index]
         inline = inline_source.match(line.strip()) if not source_line_match(line) else None
+        raw_line = line
+        verification = re.search(r"(?:核實|核实)\s*(?:來源|来源)\s*[:：]", raw_line) is not None
         if inline and inline.group("before").strip():
-            keep_line(inline.group("before").rstrip())
+            before = inline.group("before").rstrip()
+            if not re.fullmatch(r"(?:[-*]\s*)?(?:核實|核实)", before.strip()):
+                keep_line(before)
             line = f'{inline.group("label")}：{inline.group("rest")}'
         if not (source_line_match(line) or continues_source_block(line)):
             keep_line(line)
@@ -996,6 +1001,8 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             )
             continue
         if not urls:
+            if verification:
+                continue
             for item in block:
                 label = source_line_match(item)
                 if label and not URL_FIND.search(item):
@@ -1036,7 +1043,7 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             if number not in numbers:
                 numbers.append(number)
                 pieces.append(cite_html(number, host_label(url), next_cite_id(number, cite_counts)))
-        visible = reader_remainder(block_text)
+        visible = "" if verification else reader_remainder(block_text)
         if visible:
             keep_line(visible + " " + " ".join(pieces))
         else:
@@ -1075,7 +1082,7 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             text = drop_source_annotations(text)
             text = re.sub(
                 r"([：:])\s*(<a class=\"cite\"[^>]*>\(\d+\)</a>)\s*。",
-                r" \2 ",
+                r" \2。",
                 text,
             )
         return text.replace('</a><a class="cite"', '</a> <a class="cite"')
@@ -2933,12 +2940,30 @@ def self_check(pages: dict, archive: dict) -> None:
     reviews_hant = (DIST / "zh-Hant" / "reviews" / "index.html").read_text(encoding="utf-8")
     assert "頁首發行日仍誤標" in reviews_hant
     equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
-    assert "完整表見原文" in equip and "數字以該頁為準" in equip
+    assert re.search(
+        r"完整表見原文\s*<a class=\"cite\"[^>]*>\(\d+\)</a>。數字以該頁為準",
+        equip,
+    ), "equipment cite lost the clause period"
+    dow1 = (DIST / "zh-Hant" / "archive" / "dow1" / "index.html").read_text(encoding="utf-8")
+    dow1_body = re.sub(r'<section class="sources-note"[\s\S]*?</section>', "", dow1.split("<article", 1)[-1])
+    assert "核實來源" not in dow1_body
+    assert "上述 Campaign overview" not in dow1_body
+    for para in re.findall(r"<p>(.*?)</p>", dow1_body, flags=re.S):
+        plain = re.sub(r"<[^>]+>", "", para).strip()
+        assert not plain.startswith("核實"), plain[:40]
+    series_reviews = (DIST / "zh-Hant" / "archive" / "series-reviews" / "index.html").read_text(encoding="utf-8")
+    series_body = re.sub(
+        r'<section class="sources-note"[\s\S]*?</section>',
+        "",
+        series_reviews.split("<article", 1)[-1],
+    )
+    assert "各條" not in series_body
     process_hits = []
     process_needles = ("Firecrawl", "pdftotext", "指南正文", "打開 20", "打开 20", "— 修訂 20", "— 修订 20", "– 修訂 20", "– 修订 20")
     body_needles = ("頁末", "页末", "指南 id=", "Firecrawl", "用來警示", "目錄列出同樣關卡順序")
+    editor_needles = ("Games Press 要登入", "搜尋曾見", "未作為公開正本", "標：升級政策")
     index_text = (DIST / "assets" / "search-index.json").read_text(encoding="utf-8")
-    for needle in process_needles:
+    for needle in process_needles + editor_needles:
         if needle in index_text:
             process_hits.append(f"search-index.json:{needle}")
     for path in DIST.rglob("*.html"):
@@ -2950,7 +2975,7 @@ def self_check(pages: dict, archive: dict) -> None:
             if needle in article:
                 process_hits.append(f"{path.relative_to(DIST)}:{needle}")
         body = re.sub(r'<section class="sources-note"[\s\S]*?</section>', "", article)
-        for needle in body_needles:
+        for needle in body_needles + editor_needles:
             if needle in body:
                 process_hits.append(f"{path.relative_to(DIST)}:body:{needle}")
         for para in re.findall(r"<p>.*?</p>", body, flags=re.S):
@@ -2983,7 +3008,8 @@ def self_check(pages: dict, archive: dict) -> None:
     )
     assert "這是攻略句" in kept_bullet
     prose_kept, _prose_note = lift_sources("- 核實來源：每條主張下顯示 URL，不是頁腳。\n", "zh-Hant")
-    assert "每條主張下顯示 URL" in prose_kept
+    assert "核實" not in prose_kept
+    assert "每條主張" not in prose_kept
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
 
 
