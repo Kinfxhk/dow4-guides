@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page does not offer unverified mission walkthroughs, and it does not describe endings.
+This page has no mission-by-mission walkthrough, and it does not describe endings.
 
 ## Officially confirmed
 
@@ -43,7 +43,7 @@ https://game.wiki/dawn-of-war-4/campaign
 
 ## Beginner (spoiler warning)
 
-This page **does not cover endings and does not invent unverified mission walkthroughs**. The four campaigns are four viewpoints on the same war on Kronus; see below and [Characters and story](characters-story.md).
+This page **does not describe endings and has no mission-by-mission walkthrough**. The four campaigns are four viewpoints on the same war on Kronus; see below and [Characters and story](characters-story.md).
 
 **[Official]** Each of the four factions has a campaign, woven into one overall story (multiple non-linear campaigns); 70+ missions; solo or two-player co-op. John French worked on the writing. Lion El'Jonson is a small but pivotal playable role, not in every mission.
 
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### Recommended order: third-party, not an official mandate
 
-**[Third-party]** PC Games (21 October 2026 preview) says the developers recommended Orks → Adeptus Mechanicus → Necrons → Space Marines, and that any order is allowed. **[Third-party]** GamesRadar+ (30 November 2026 review) says the game recommends starting with the Orks—that is what the review reported; this agent did not open an official page or capture an in-game screenshot of that prompt. Keep both reports; **do not elevate them to an official mandatory route**. The full preview notes are in the “Third-party (named previews / reviews)” section above.
+**[Third-party]** PC Games (21 October 2026 preview) says the developers recommended Orks → Adeptus Mechanicus → Necrons → Space Marines, and that any order is allowed. **[Third-party]** GamesRadar+ (30 November 2026 review) says the game recommends starting with the Orks. That is a review, not an official required order. It is shown beside the PC Games preview order. Both are third-party. The full preview notes are in the “Third-party (named previews / reviews)” section above.
 
 **[Unconfirmed]** An optimal route, and official exact mission counts or total playtime per campaign.
 

@@ -46,7 +46,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **【第三者（GamesRadar+ レビュー）】** マップには Requisition と Power のノードがある。同レビューは、一時停止はできるが、停止中は命令も建設もできないとする。
 
-**【第三者（wiki、プレビュー版 tooltip）】** game.wiki は資源を3種とする。Space Marines、Orks、Adeptus Mechanicus は Requisition と Power、Necrons は Dominion（Power Matrix を参照）。ユニットカードに毎分の Supply Cost。Necron が Power Node を占領すると生産費が下がる。徴用ポイントの強化は敵の再占領を防ぎ、収入を上げ、上位では武器が付く。当該 wiki の一部欄は ??。**公式に昇格させない。**
+**【第三者（wiki、プレビュー版 tooltip）】** game.wiki は資源を3種とする。Space Marines、Orks、Adeptus Mechanicus は Requisition と Power、Necrons は Dominion（Power Matrix を参照）。ユニットカードに毎分の Supply Cost。Necron が Power Node を占領すると生産費が下がる。徴用ポイントの強化は敵の再占領を防ぎ、収入を上げ、上位では武器が付く。当該 wiki の一部欄は ??。**公式の説明ではありません。**
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/

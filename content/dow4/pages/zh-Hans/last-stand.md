@@ -32,7 +32,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 新手入门
 
-**【官方】** 3 名玩家合作，撑过 20 波。每人操控可自定义武器、护甲与能力的 Commander，并可带一支最多 4 个 companion units 的 Strike Force。有限 deployment points，要在强化指挥官、额外单位与可部署防御之间取舍。分数来自清波速度、指挥官保持站立、控制治疗物资地点。Steam 简中译「背水一战」。怎样开始：先熟悉一个 Commander 的配装选择，再约队友；不要把社区波次表当成官方手册。
+**【官方】** 3 名玩家合作，撑过 20 波。每人操控可自定义武器、护甲与能力的 Commander，并可带一支最多 4 个 companion units 的 Strike Force。有限 deployment points，要在强化指挥官、额外单位与可部署防御之间取舍。分数来自清波速度、指挥官保持站立、控制治疗物资地点。Steam 简中译「背水一战」。怎样开始：先熟悉一个 Commander 的配装选择，再约队友；社区波次表不是官方手册。
 
 ## 进阶／深度，以及冲突
 

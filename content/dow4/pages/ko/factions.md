@@ -81,4 +81,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 
-경제, Waaagh! 임계값／재사용 대기, Necron 영역, Armour 대 Armour Penetration, 은폐 탐지, 사기 없음, 근접 속박, 하위 진영 비대칭의 정도, 그리고 이후 공식 심층과의 병기는 [개발자 AMA](developer-ama.md)에 모여 있습니다（AMA 1: 2025-10-02 홍콩 시간; AMA 2: 2025-12-11 홍콩 시간）. AMA로 이후 공식 심층을 바꾸지 말고, 그 반대도 하지 마세요.
+경제, Waaagh! 임계값／재사용 대기, Necron 영역, Armour 대 Armour Penetration, 은폐 탐지, 사기 없음, 근접 속박, 하위 진영 비대칭의 정도, 그리고 이후 공식 심층과의 병기는 [개발자 AMA](developer-ama.md)에 모여 있습니다（AMA 1: 2025-10-02 홍콩 시간; AMA 2: 2025-12-11 홍콩 시간）. AMA와 이후 공식 심층은 나란히 두며, 서로 대체하지 않습니다.

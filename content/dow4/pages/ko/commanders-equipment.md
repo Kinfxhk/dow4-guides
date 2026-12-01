@@ -28,7 +28,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 제3자（기자 명의 리뷰）
 
-**【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）와 기술 Rad-Bombardment를 적습니다. 공식 「Potentia Delta-9」（공백）와 나란히 두세요. 제3자 표기를 공식으로 올리지 말고, 어느 쪽을 「오타」라고 몰래 정하지 마세요.
+**【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）와 기술 Rad-Bombardment를 적습니다. 공식 「Potentia Delta-9」（공백）와 나란히 두세요. 위키 표기와 공식 표기를 모두 적습니다. 이 페이지는 위키 표기를 공식 이름으로 보지 않으며, 어느 쪽도 오타라고 하지 않습니다.
 
 출처: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

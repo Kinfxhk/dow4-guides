@@ -81,4 +81,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 
-経済、Waaagh! の閾値／クールダウン、Necron の領域、Armour 対 Armour Penetration、ステルス探知、士気なし、近接拘束、サブ勢力の非対称の程度、および後の公式深掘りとの並記は [開発者 AMA](developer-ama.md) にまとめてあります（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA で後の公式深掘りを置き換えず、その逆もしないでください。
+経済、Waaagh! の閾値／クールダウン、Necron の領域、Armour 対 Armour Penetration、ステルス探知、士気なし、近接拘束、サブ勢力の非対称の程度、および後の公式深掘りとの並記は [開発者 AMA](developer-ama.md) にまとめてあります（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA と後の公式深掘りは並べ、互いに置き換えません。

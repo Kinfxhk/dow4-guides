@@ -28,7 +28,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 第三方（具名評測）
 
-**【第三方】** GamesRadar+ 寫作 Potentia-Delta-9（連字號），並提到技能 Rad-Bombardment。這個拼法與官方「Potentia Delta-9」（空格）並列，不要把第三方拼法升成官方，亦不要默認哪個是「錯字」。
+**【第三方】** GamesRadar+ 寫作 Potentia-Delta-9（連字號），並提到技能 Rad-Bombardment。這個拼法與官方「Potentia Delta-9」（空格）並列，wiki 拼法與官方拼法都列出。本頁不把 wiki 拼法當成官方名稱，也不把任何一個稱為錯字。
 
 來源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

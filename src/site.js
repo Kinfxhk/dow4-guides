@@ -362,16 +362,47 @@
     }
     var minLeft = side ? side.right + gap : 8;
     var maxLeft = Math.max(minLeft, window.innerWidth - width - 8);
-    var zones = [rect, block];
+    function pushLines(el, termLine) {
+      if (!el) return null;
+      var rightEdge = 0;
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(el);
+        var lines = range.getClientRects();
+        for (var li = 0; li < lines.length; li++) {
+          if (lines[li].width < 1 || lines[li].height < 1) continue;
+          zones.push(lines[li]);
+          if (!termLine || (lines[li].bottom > rect.top - 1 && lines[li].top < rect.bottom + 1)) {
+            rightEdge = Math.max(rightEdge, lines[li].right);
+          }
+        }
+      } catch (err) {
+        zones.push(el.getBoundingClientRect());
+      }
+      return rightEdge;
+    }
+    var zones = [rect];
+    var lineRight = pushLines(blockEl, true) || rect.right;
+    var follow = blockEl.nextElementSibling;
+    while (follow && follow.getBoundingClientRect().height < 2) follow = follow.nextElementSibling;
+    var followBottom = block.bottom;
+    if (follow && !/^H[1-6]$/.test(follow.tagName)) {
+      pushLines(follow, false);
+      followBottom = follow.getBoundingClientRect().bottom;
+    }
+    var before = blockEl.previousElementSibling;
+    while (before && before.getBoundingClientRect().height < 2) before = before.previousElementSibling;
+    if (before && !/^H[1-6]$/.test(before.tagName)) pushLines(before, false);
     if (nextHead) zones.push(nextHead.getBoundingClientRect());
     if (prevHead) zones.push(prevHead.getBoundingClientRect());
-    var chrome = document.querySelectorAll(".toc-fold, blockquote.callout, .callout");
+    var chrome = document.querySelectorAll(".toc-fold, blockquote.callout, .callout, .site-header");
     for (var i = 0; i < chrome.length; i++) {
       var chromeBox = chrome[i].getBoundingClientRect();
       if (chromeBox.width > 8 && chromeBox.height > 8) zones.push(chromeBox);
     }
     function hits(top, left) {
-      if (top < 8 || left < minLeft - 1 || left > maxLeft + 1) return true;
+      if (top < 8 || top + height > window.innerHeight - 8) return true;
+      if (left < minLeft - 1 || left > window.innerWidth - 48) return true;
       if (side && overlaps(top, left, width, height, side)) return true;
       for (var z = 0; z < zones.length; z++) {
         if (overlaps(top, left, width, height, zones[z])) return true;
@@ -380,51 +411,37 @@
     }
     var align = Math.min(Math.max(rect.left, minLeft), maxLeft);
     var preferred = [
-      { top: rect.top - height - gap, left: align },
-      { top: rect.top - height - gap, left: maxLeft },
-      { top: block.bottom + gap, left: align },
-      { top: block.bottom + gap, left: maxLeft },
-      { top: rect.top, left: maxLeft }
+      { top: rect.top, left: lineRight + gap },
+      { top: block.top - height - gap, left: align },
+      { top: followBottom + gap, left: align },
+      { top: followBottom + gap, left: maxLeft }
     ];
     var chosen = null;
     for (var c = 0; c < preferred.length; c++) {
-      if (!hits(preferred[c].top, preferred[c].left) && preferred[c].top + height <= window.innerHeight - 8) {
+      if (!hits(preferred[c].top, preferred[c].left)) {
         chosen = preferred[c];
         break;
       }
     }
     if (!chosen) {
       var best = null;
-      var bestArea = Infinity;
-      for (var top = 8; top <= window.innerHeight - height - 8; top += 20) {
-        var trial = [align, maxLeft, minLeft];
-        for (var k = 0; k < trial.length; k++) {
-          var area = 0;
-          var spot = { left: trial[k], right: trial[k] + width, top: top, bottom: top + height };
-          for (var z = 0; z < zones.length; z++) {
-            var zone = zones[z];
-            var overlapW = Math.min(spot.right, zone.right) - Math.max(spot.left, zone.left);
-            var overlapH = Math.min(spot.bottom, zone.bottom) - Math.max(spot.top, zone.top);
-            if (overlapW > 0 && overlapH > 0) area += overlapW * overlapH;
+      var bestDist = Infinity;
+      var scanRight = window.innerWidth - 48;
+      for (var top = 8; top <= window.innerHeight - height - 8; top += 16) {
+        for (var left = minLeft; left <= scanRight; left += 16) {
+          if (hits(top, left)) continue;
+          var dist = Math.abs(top - rect.top) + Math.abs(left - rect.left);
+          if (dist < bestDist) {
+            bestDist = dist;
+            best = { top: top, left: left };
           }
-          if (side) {
-            var sideW = Math.min(spot.right, side.right) - Math.max(spot.left, side.left);
-            var sideH = Math.min(spot.bottom, side.bottom) - Math.max(spot.top, side.top);
-            if (sideW > 0 && sideH > 0) area += sideW * sideH + 100000;
-          }
-          if (area < bestArea) {
-            bestArea = area;
-            best = { top: top, left: trial[k] };
-          }
-          if (area === 0) break;
         }
-        if (bestArea === 0) break;
       }
-      chosen = best || { top: 8, left: minLeft };
+      chosen = best || { top: Math.max(8, Math.min(rect.top, window.innerHeight - height - 8)), left: Math.min(lineRight + gap, scanRight) };
     }
     var maxTop = Math.max(8, window.innerHeight - height - 8);
     pop.style.top = Math.max(8, Math.min(chosen.top, maxTop)) + "px";
-    pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
+    pop.style.left = Math.max(chosen.left, minLeft) + "px";
   }
 
   function inBridge(x, y) {

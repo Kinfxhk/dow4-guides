@@ -29,7 +29,7 @@ Space Marines と Astra Militarum が四面から攻められると、Dark Angel
 
 開発側は、前3作の単なる続編ではなく、馴染みの顔が出る新しい叙事詩であり、旧作と繋がりつつも独立した物語だと強調しています。
 
-Blood Ravens Story Prologue は公式に「伝説的な指揮官／英雄の帰還」とされますが、**名前はありません**。Gabriel Angelos など未確認の名を補完しないでください。
+Blood Ravens Story Prologue は公式に「伝説的な指揮官／英雄の帰還」とされますが、**名前はありません**。公式テキストはその英雄の名を書いていません。このページは名前を補いません。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe

@@ -24,7 +24,7 @@ updated: 2026-12-01
 
 **【공식 발언, 제3자의 공식 Discord AMA Reddit 전사】** Jan Theysen（AMA 2）: Great Rift가 열린 뒤 Kronus는 Segmentum Nihilus에 놓였습니다（철자는 전사 그대로）. 그 관점에서는 Lion을 쓰는 편이 더 맞습니다. 한편 이는 내부에서 본격 토론한 일은 아니었고, 다른 Space Marine Chapter를 넣을 거면 게임에 많이 나오지 않은, 주요 챕터이면서도 신선하게 느껴질 챕터를 원했다고 합니다. 위치와 은하 상황을 보면 Dark Angels가 가장 타당했다고 합니다.
 
-질문자가 덧붙인 전제（Ultramar, Horus Heresy, Tau의 Kronus 식민）는 질문자의 것이며 공식 답이 아닙니다. 공식으로 올리지 마세요.
+질문자가 덧붙인 전제（Ultramar, Horus Heresy, Tau의 Kronus 식민）는 질문자의 것이며 공식 답이 아닙니다.
 
 **【공식 발언, 제3자 전사】** Elliott（AMA 2）: Lion은 Primarch라 매우 강하므로 캠페인에서는 제한적으로만 등장하고, 보거나 상호작용하는 일은 드물지만 특별합니다. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았습니다（너무 강할 수 있음）. 그것이 Lion이 Commander가 **아니며** 멀티에서도 쓸 수 없는 이유이기도 합니다. 캠페인에서는 「특별 게스트」로 등장하며 거기서 매우 강해질 수 있습니다. Jan은 그와 Gabriel이 일반 Commander의 파워 커브에서 벗어나 있다고 말합니다. **이는 Blood Ravens Story Prologue의 이름 없는 「전설적 커맨더／영웅」을 지목하지 않습니다.** 프롤로그 문장은 그 영웅의 이름을 쓰지 않았습니다. 이 페이지는 Angelos를 보태지 않습니다.
 
@@ -123,8 +123,8 @@ Necron 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep
 
 **【공식 발언, 제3자 전사】** Jan（AMA 1）: Iron Harvest의 대략 45분 규칙은 따르지 않으며, DoW IV 임무는 이야기와 내용에 따라 짧을 수도 길 수도 있습니다. 화면 위 유닛 수도 Iron Harvest보다 늘릴 수 있습니다.
 
-**【공식 발언, 제3자 전사】** Elliott（AMA 2）: 진영 구성을 Soulstorm 규모로 키우는 이야기나 Tau, Eldar, Tyranids, Imperial Guard에 대해서는 당시 너무 이르고, 먼저 출시작을 최대한 잘 만드는 데 집중합니다. 이후 공식 Year One／Aftermath（다섯 번째 진영은 「아직 미발표」）는 공식 그대로 따로 적으세요. AMA가 다섯 번째 진영을 지목한 것처럼 쓰지 마세요.
+**【공식 발언, 제3자 전사】** Elliott（AMA 2）: 진영 구성을 Soulstorm 규모로 키우는 이야기나 Tau, Eldar, Tyranids, Imperial Guard에 대해서는 당시 너무 이르고, 먼저 출시작을 최대한 잘 만드는 데 집중합니다. 이후 공식 Year One／Aftermath（다섯 번째 진영은 「아직 미발표」）는 공식 그대로 따로 적습니다. AMA는 다섯 번째 진영을 지목하지 않습니다.
 
-**【공식 발언, 제3자 전사】** Elliott（AMA 1）: 모드 지원은 레이더에 있지만 당시 더 말할 준비는 안 됐습니다. 전사는 Jan이 입을 막힌 gif로 답했다고 적습니다. AMA 2: Elliott는 “stay tuned”라고 했습니다. 이후 공식 Year One 목록에는 Mission Editor가 있습니다. 2025년 말의 「계속 지켜보라」와 이후 공식 Year One 문구를 나란히 남기세요. AMA를 당시 이미 Mission Editor를 발표한 것처럼 고치지 마세요. 공식 페이지가 분명히 쓰지 않는 한 Mission Editor를 완전한 모드 도구로도 보지 마세요.
+**【공식 발언, 제3자 전사】** Elliott（AMA 1）: 모드 지원은 레이더에 있지만 당시 더 말할 준비는 안 됐습니다. 전사는 Jan이 입을 막힌 gif로 답했다고 적습니다. AMA 2: Elliott는 “stay tuned”라고 했습니다. 이후 공식 Year One 목록에는 Mission Editor가 있습니다. 2025년 말의 「계속 지켜보라」와 이후 공식 Year One 문구를 나란히 둡니다. AMA는 당시 Mission Editor를 발표하지 않았습니다. 공식 페이지가 분명히 쓰지 않으면 Mission Editor는 완전한 모드 도구가 아닙니다.
 
 다른 Reddit 댓글은 공식이 아닙니다. 소셜 미디어에 도는 결말이나 보스 스포일러는 이 페이지에 반복하지 않습니다.

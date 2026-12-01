@@ -65,7 +65,7 @@ Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collect
 - 修任務對白可能不觸發或跳行。
 - 模組：相容基於 Dark Crusade／Soulstorm、.module 含 DXP2 類子模組的線性戰役模組（公告舉例 Ultimate Apocalypse 等）。
 
-當時公告列了一批「目標 9 月修」的已知問題（例如 Automatch 不正確載入 Gridkeys、戰略點在 shroud 不可見、Dark Eldar Raider 卸載等）。其後補丁是否逐項修完，要用後續公告對，不要把 8 月底這張已知問題表當成 2026 年 12 月仍然全部存在。
+當時公告列了一批「目標 9 月修」的已知問題（例如 Automatch 不正確載入 Gridkeys、戰略點在 shroud 不可見、Dark Eldar Raider 卸載等）。其後補丁是否逐項修完，要用後續公告對，8 月底這張已知問題表不是 2026 年 12 月仍然全部存在的清單。
 
 ### 2.2.0（2025-09-10）——戰役腳本／裝備，錄影前值得知
 

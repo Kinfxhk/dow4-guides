@@ -28,7 +28,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## Third-party (named review)
 
-**[Third-party]** GamesRadar+ writes Potentia-Delta-9 (hyphen) and mentions the ability Rad-Bombardment. Keep that spelling beside the official “Potentia Delta-9” (space). Do not elevate the third-party form to Official, and do not silently call either a typo.
+**[Third-party]** GamesRadar+ writes Potentia-Delta-9 (hyphen) and mentions the ability Rad-Bombardment. Keep that spelling beside the official “Potentia Delta-9” (space). The wiki spelling and the official spelling are both shown. This page does not treat the wiki spelling as the official name, and does not call either a typo.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

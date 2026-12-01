@@ -24,7 +24,7 @@ These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where 
 
 **[Official statement, third-party Reddit transcription of official Discord AMA]** Jan Theysen (AMA 2): after the opening of the Great Rift, Kronus found itself in the Segmentum Nihilus (spelling as in the transcription). From that perspective, using the Lion made more sense. He also said this was not really an internal debate: if they added another Space Marine Chapter, they wanted one that had not been in games a ton, a main Chapter that still felt new. Given the location and the state of the galaxy, Dark Angels made the most sense to them.
 
-The questioner’s extra premises (Ultramar, the Horus Heresy, Tau colonisation of Kronus) are the questioner’s, not official answers. Do not elevate them.
+The questioner’s extra premises (Ultramar, the Horus Heresy, Tau colonisation of Kronus) are the questioner’s, not an official answer.
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): the Lion is a Primarch and very powerful, so he appears in the campaign only in a limited way; seeing or interacting with him is rare but special. Jan: they did not want Gabriel Angelos as one of the regular Commanders because he might be overpowered; that is also why the Lion is **not** a Commander and cannot be played in multiplayer. He has a “special guest” role in the campaign and can be very strong there. Jan said he and Gabriel are off the power curve for normal Commanders. **This does not name the unnamed “legendary commander / hero” of the Blood Ravens Story Prologue.** The Prologue text did not name that hero. This page does not add Angelos.
 
@@ -77,7 +77,7 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_t
 5. Necron structures expand their domain, compared in the answer to creep in StarCraft; the faction gains more resources the more of the map it covers, and units are buffed while on it. Capturing resource points may not grant them resources, but they still gain benefits when doing so.
 6. The economy was iterated in development.
 
-**[Official vs this AMA]** A later official Ork deep dive says Ork Stratagems are free, and describes a Waaagh! meter filled by Orks on the field and by kills, triggered into a stronger combat state. Keep that official page beside this AMA wording (thresholds and cooldowns). Do not silently replace one with the other. Official later pages on the Power Matrix / Dominion, and the third-party game.wiki note that capturing a Power Node can lower Necron production costs, should also stay side by side with point 5.
+**[Official vs this AMA]** A later official Ork deep dive says Ork Stratagems are free, and describes a Waaagh! meter filled by Orks on the field and by kills, triggered into a stronger combat state. That official page stays beside this AMA wording (thresholds and cooldowns). Neither replaces the other. Official later pages on the Power Matrix / Dominion, and the third-party game.wiki note that capturing a Power Node can lower Necron production costs, should also stay side by side with point 5.
 
 Ork deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
@@ -106,7 +106,7 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_t
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): at that time they had **between two and four playable, named commanders per faction** in skirmish and multiplayer. They would have somewhat fewer for Last Stand, and intended to add more of the existing commanders after launch. Jan: in the campaigns everything must be lore-conform and make sense in the world; in multiplayer, skirmish, and Last Stand, not so much (for example Blood Ravens allied with Necrons against other Blood Ravens).
 
-**[Official vs this AMA]** Later official Last Stand pages say five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels, with more in free updates. Keep the December 2025 “fewer for Last Stand” AMA wording beside that later official launch figure. Do not silently treat “five at launch” as if the AMA had already said it, and do not treat the AMA as proof that launch shipped with fewer than five.
+**[Official vs this AMA]** Later official Last Stand pages say five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels, with more in free updates. The December 2025 “fewer for Last Stand” AMA wording sits beside that later official launch figure. The AMA did not say “five at launch.” That sentence is not proof that launch shipped with fewer than five.
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): they do not plan sub-faction asymmetry at the level of unique mechanics or unique units; nuance is meant to come from each major faction’s playstyle and from commanders’ unique stratagems and abilities. Jan: the four factions already play very differently.
 
@@ -122,8 +122,8 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_t
 
 **[Official statement, third-party transcription]** Jan (AMA 1): unlike a roughly 45-minute mission rule on Iron Harvest, DoW IV missions can be short or long as the mission and story demand. They can also put more units on screen than in Iron Harvest.
 
-**[Official statement, third-party transcription]** Elliott (AMA 2): it was too early to talk in any detail about growing the roster toward a Soulstorm-sized line-up or about Tau, Eldar, Tyranids, or Imperial Guard; the focus was on making the best launch game first. Later official Year One / Aftermath materials (a fifth faction “yet to be announced”) stay official and separate; do not treat the AMA as naming that fifth faction.
+**[Official statement, third-party transcription]** Elliott (AMA 2): it was too early to talk in any detail about growing the roster toward a Soulstorm-sized line-up or about Tau, Eldar, Tyranids, or Imperial Guard; the focus was on making the best launch game first. Later official Year One / Aftermath materials (a fifth faction “yet to be announced”) stay official and separate. The AMA does not name that fifth faction.
 
-**[Official statement, third-party transcription]** Elliott (AMA 1): modding was on their radar, but they were not ready to share more. Jan answered with a gag-gif, as the transcription notes. AMA 2: Elliott said “stay tuned.” A later official Year One list includes a Mission Editor. Keep “stay tuned” (late 2025) beside that later official Year One wording; do not rewrite the AMA as if it had already announced the Mission Editor, and do not treat Mission Editor as full modding tools unless an official page says so.
+**[Official statement, third-party transcription]** Elliott (AMA 1): modding was on their radar, but they were not ready to share more. Jan answered with a gag-gif, as the transcription notes. AMA 2: Elliott said “stay tuned.” A later official Year One list includes a Mission Editor. “Stay tuned” (late 2025) stays beside that later official Year One wording. The AMA had not announced the Mission Editor. Where an official page does not say so, Mission Editor is not a full modding tool.
 
 Other Reddit comments are not official. Ending or boss spoilers circulating on social media are not repeated here.

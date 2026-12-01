@@ -188,7 +188,7 @@ Steam 商店頁亦寫 DE 有「improved gameplay camera」、支援 4K、HUD 為
 
 PDF 其餘大部分是各英雄／wargear／戰略能力熱鍵（例如 Thaddeus Assault Jump 為 Q，Frag Grenade 為 G 等）。完整表很長，以 PDF 為準。
 
-Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角度）、Unit Selection、Hotkeys、Using your Units。手冊頁面，細項鍵位以 PDF 與手冊畫面為準；若要逐字抄 Extra 鏡頭鍵，可再擷取手冊該節全文。
+Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角度）、Unit Selection、Hotkeys、Using your Units。細項鍵位見該 PDF 與手冊畫面。
 
 來源：上述 PDF；https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/linux/
 
@@ -208,4 +208,4 @@ Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角�
 - 鍵位檔會複製到使用者 Profile 目錄，方便改鍵。新增任何地區都可選的 AZERTY／QWERTZ Gridkeys。
 - 修若干重疊熱鍵（公告舉：Ecclesiarchal Chapel、Haemonculus’ Laboratory、Techpriests）。
 - Gridkeys 調整：近戰姿態 F、戰鬥姿態 F1；Dark Eldar 全局技能改 Alt+鍵以讓出 Shift+WASD；選項選單改 Escape。
-- 2.1.0 當時已知：Gridkeys 在 Automatch 可能載入不正確（列在「目標 9 月修」）。之後有無完全修好要以後續補丁為準，未逐條追蹤這一項到 2.10.3。
+- 2.1.0 當時已知：Gridkeys 在 Automatch 可能載入不正確（列在「目標 9 月修」）。這項有沒有在之後的補丁修好，本頁沒有寫到 2.10.3。

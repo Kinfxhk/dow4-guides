@@ -16,7 +16,7 @@ updated: 2026-12-01
 - AMA 2：「Dawn of War 4 second Developer AMA」，轉寫帖標為 2025-12-11 05:36（香港時間）。保存正文以 Jan Theysen 與 Elliott 為嘉賓，結尾寫 “From Dawn of War 4 official Discord.” 開場沒有清楚點出主持人名。
 來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**兩邊保留，並註日期與 URL**。不要把「當時」（at this time）的答案改成上市現況。
+兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**兩邊保留，並註日期與 URL**。「當時」（at this time）的答案仍是當時的說法。
 
 ## 新手入門
 
@@ -24,7 +24,7 @@ updated: 2026-12-01
 
 **【官方陳述，第三方 Reddit 轉寫官方 Discord AMA】** Jan Theysen（AMA 2）：Great Rift 開啟之後，Kronus 落入 Segmentum Nihilus（拼法從轉寫原文）。從這個角度，用 Lion 更合理。他也說這件事其實不算內部爭論：若要再加一個 Space Marine Chapter，他們想選一個較少出現在遊戲、但又是主要 Chapter、仍然感覺新鮮的選擇。考慮地點與銀河局勢，Dark Angels 對他們最合理。
 
-提問者額外前提（Ultramar、Horus Heresy、Tau 殖民 Kronus）屬於提問者，不是官方答案，不要升成官方。
+提問者額外前提（Ultramar、Horus Heresy、Tau 殖民 Kronus）屬於提問者，不是官方答案。
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 2）：Lion 是 Primarch，非常強，因此在戰役只以有限方式出現；見到或互動都稀有但特別。Jan：他們不想把 Gabriel Angelos 做成常規 Commander，因為可能過強；同樣原因，Lion **不是** Commander，亦不能在多人使用。他在戰役有「特別嘉賓」角色，可以非常強。Jan 說他與 Gabriel 都超出普通 Commander 的強度曲線。**這句並沒有點名 Blood Ravens Story Prologue 那位未具名的「傳奇指揮官／英雄」。** 這句沒有寫出他的名字。本頁不補上名字。
 
@@ -106,7 +106,7 @@ Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 2）：當時每個派系在小規模衝突與多人有**兩至四位可玩、具名**指揮官。Last Stand 會少一些，並打算上市後再加入更多現有指揮官。Jan：戰役一切要符合 lore、在世界裡說得通；多人、小規模衝突與 Last Stand 就不是（例如 Blood Ravens 與 Necrons 聯手打其他 Blood Ravens）。
 
-**【官方對這場 AMA】** 較後官方 Last Stand 頁寫上市有五位 Commander，覆蓋四派並包括 Blood Ravens 與 Dark Angels，更多以免費更新加入。把 2025 年 12 月 AMA「Last Stand 會少一些」與這個較後官方上市數字並列。不要當成 AMA 已經講過「上市五位」，亦不要把 AMA 當成上市少於五位的證據。
+**【官方對這場 AMA】** 較後官方 Last Stand 頁寫上市有五位 Commander，覆蓋四派並包括 Blood Ravens 與 Dark Angels，更多以免費更新加入。2025 年 12 月 AMA「Last Stand 會少一些」與這個較後官方上市數字並列。AMA 沒有講過「上市五位」。這句話也不是上市少於五位的證據。
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 2）：子派系不打算做到獨特機制或獨特單位這樣大的不對稱；差異主要來自各主派玩法，以及指揮官獨特的 stratagem 與能力。Jan：四個主派已經差很遠。
 
@@ -122,8 +122,8 @@ Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 **【官方陳述，第三方轉寫】** Jan（AMA 1）：不再跟 Iron Harvest 大約 45 分鐘一關的規矩；DoW IV 關卡可短可長，視任務與故事。螢幕上亦可放比 Iron Harvest 更多單位。
 
-**【官方陳述，第三方轉寫】** Elliott（AMA 2）：講到不到 Soulstorm 這樣大的派系陣容，或 Tau、Eldar、Tyranids、Imperial Guard，當時都太早；先集中做好上市。較後官方 Year One／Aftermath（第五派系「尚未公布」）仍然是官方，並且分開寫；不要把 AMA 當成已經點名第五派。
+**【官方陳述，第三方轉寫】** Elliott（AMA 2）：講到不到 Soulstorm 這樣大的派系陣容，或 Tau、Eldar、Tyranids、Imperial Guard，當時都太早；先集中做好上市。較後官方 Year One／Aftermath（第五派系「尚未公布」）仍然是官方，並且分開寫；AMA 沒有點名第五派。
 
-**【官方陳述，第三方轉寫】** Elliott（AMA 1）：模組化在雷達上，但未準備好講更多。轉寫註 Jan 用一張被堵住嘴的 gif 作答。AMA 2：Elliott 說 “stay tuned”。較後官方 Year One 名單包括 Mission Editor。把 2025 年末「敬請期待」與較後官方 Year One 用字並列；不要把 AMA 改寫成當時已宣布 Mission Editor，亦不要在官方頁沒寫清楚時，把 Mission Editor 當成完整模組工具。
+**【官方陳述，第三方轉寫】** Elliott（AMA 1）：模組化在雷達上，但未準備好講更多。轉寫註 Jan 用一張被堵住嘴的 gif 作答。AMA 2：Elliott 說 “stay tuned”。較後官方 Year One 名單包括 Mission Editor。把 2025 年末「敬請期待」與較後官方 Year One 用字並列；AMA 當時沒有宣布 Mission Editor。官方頁沒有寫清楚時，Mission Editor 不是完整模組工具。
 
 其他 Reddit 留言不是官方。社交媒體上流傳的結局或 Boss 劇透，本頁不收錄。

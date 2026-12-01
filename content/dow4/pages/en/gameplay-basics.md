@@ -46,7 +46,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **[Third-party (GamesRadar+ review)]** Maps have Requisition and Power nodes. That review says you can pause, but you cannot issue orders or build while paused.
 
-**[Third-party (wiki, preview-build tooltips)]** game.wiki describes three resources: Space Marines, Orks and Adeptus Mechanicus use Requisition and Power; Necrons use Dominion (see the Power Matrix). Unit cards list a per-minute Supply Cost. For Necrons, a captured Power Node reduces production costs. Upgrading a requisition point can block enemy recapture, raise income, and at higher tiers add a weapon. Some table cells on that wiki are marked ??. **Do not promote this to Official.**
+**[Third-party (wiki, preview-build tooltips)]** game.wiki describes three resources: Space Marines, Orks and Adeptus Mechanicus use Requisition and Power; Necrons use Dominion (see the Power Matrix). Unit cards list a per-minute Supply Cost. For Necrons, a captured Power Node reduces production costs. Upgrading a requisition point can block enemy recapture, raise income, and at higher tiers add a weapon. Some table cells on that wiki are marked ??. **This is not an official description.**
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ 

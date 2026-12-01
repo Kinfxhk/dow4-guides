@@ -81,4 +81,4 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-s
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
-Economy, Waaagh! thresholds / cooldowns, the Necron domain, Armour versus Armour Penetration, stealth detection, the lack of morale, melee binding, and the planned limit on sub-faction asymmetry — plus conflicts with later official deep dives — are collected in [Developer AMAs](developer-ama.md) (AMA 1: 2025-10-02 Hong Kong time; AMA 2: 2025-12-11 Hong Kong time). Do not silently replace a later official deep dive with the AMA, or the other way around.
+Economy, Waaagh! thresholds / cooldowns, the Necron domain, Armour versus Armour Penetration, stealth detection, the lack of morale, melee binding, and the planned limit on sub-faction asymmetry — plus conflicts with later official deep dives — are collected in [Developer AMAs](developer-ama.md) (AMA 1: 2025-10-02 Hong Kong time; AMA 2: 2025-12-11 Hong Kong time). The AMA and the later official deep dives stay side by side. Neither replaces the other.

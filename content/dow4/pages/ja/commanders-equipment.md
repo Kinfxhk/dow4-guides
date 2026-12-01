@@ -28,7 +28,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 第三者（記名レビュー）
 
-**【第三者】** GamesRadar+ は Potentia-Delta-9（ハイフン）と能力 Rad-Bombardment と書きます。公式の「Potentia Delta-9」（スペース）と並べて残してください。第三者表記を公式に昇格させず、どちらかを誤記と黙って決めないでください。
+**【第三者】** GamesRadar+ は Potentia-Delta-9（ハイフン）と能力 Rad-Bombardment と書きます。公式の「Potentia Delta-9」（スペース）と並べて残してください。wiki の表記と公式の表記を両方記します。このページは wiki の表記を公式名とはせず、どちらも誤記とは呼びません。
 
 出典：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

@@ -32,7 +32,7 @@ Source: https://game.wiki/dawn-of-war-4/last-stand
 
 ## Beginner
 
-**[Official]** Three players co-operate through 20 increasingly hard waves. Each player controls a Commander whose weapons, armour, and abilities can be customised, and can bring a Strike Force of up to four companion units. Deployment points are limited, so you trade off a stronger commander, extra units, and placeable defences. Score comes from clear speed, how long the commander stays standing, and holding map locations that supply healing. How to start: learn one Commander’s loadout options, then group with teammates. Do not treat a community wave table as an official manual.
+**[Official]** Three players co-operate through 20 increasingly hard waves. Each player controls a Commander whose weapons, armour, and abilities can be customised, and can bring a Strike Force of up to four companion units. Deployment points are limited, so you trade off a stronger commander, extra units, and placeable defences. Score comes from clear speed, how long the commander stays standing, and holding map locations that supply healing. How to start: learn one Commander’s loadout options, then group with teammates. A community wave table is not an official manual.
 
 ## Advanced / hardcore, and a conflict
 

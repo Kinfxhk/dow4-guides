@@ -24,7 +24,7 @@ updated: 2026-12-01
 
 **【公式発言、第三者による公式 Discord AMA の Reddit 書き起こし】** Jan Theysen（AMA 2）：Great Rift の開口後、Kronus は Segmentum Nihilus に位置した（綴りは書き起こしどおり）。その視点では Lion を使う方が理にかなう。一方で、これは内部で本格的に議論した話ではなく、別の Space Marine Chapter を加えるならゲームにあまり出ていない、主要なのに新鮮に感じられる Chapter にしたかった、とも述べます。場所と銀河の状況から、Dark Angels が最も妥当だと考えた、と。
 
-質問者側の追加前提（Ultramar、Horus Heresy、Tau による Kronus 植民）は質問者のものであり、公式回答ではありません。公式に昇格させないでください。
+質問者側の追加前提（Ultramar、Horus Heresy、Tau による Kronus 植民）は質問者のものであり、公式の回答ではありません。
 
 **【公式発言、第三者の書き起こし】** Elliott（AMA 2）：Lion は Primarch であり非常に強いため、キャンペーンでは限定的にしか登場せず、目撃ややり取りは稀だが特別です。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性がある）。それが、Lion が Commander **ではなく**、マルチプレイでも使えない理由でもある。キャンペーンでは「特別ゲスト」として現れ、そこでは非常に強くなり得る。Jan は、彼と Gabriel は通常の Commander のパワーカーブから外れている、と述べます。**これは Blood Ravens Story Prologue の無名の「伝説的指揮官／英雄」を特定するものではありません。** 序章の文はその英雄の名を書いていません。このページは Angelos を補いません。
 
@@ -107,7 +107,7 @@ Necron 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-
 
 **【公式発言、第三者の書き起こし】** Elliott（AMA 2）：当時、Skirmish とマルチでは各勢力に**2〜4人の操作可能な、名前のある**指揮官がいた。Last Stand はそれより少なく、発売後に既存指揮官を追加するつもりだった。Jan：キャンペーンではすべてが lore に沿い、世界として筋が通る必要がある。マルチ、Skirmish、Last Stand ではそうではない（例：Blood Ravens が Necrons と組んで別の Blood Ravens と戦う）。
 
-**【公式対この AMA】** 後の公式 Last Stand ページは、発売時に5人の Commander が4勢力をカバーし、Blood Ravens と Dark Angels の両方を含み、追加は無料更新で入る、と書きます。2025年12月 AMA の「Last Stand は少なめ」と、この後の公式発売時数字を並べて残してください。AMA が「発売時5人」と言い切ったかのようにしないでください。逆に、AMA を発売時が5人未満だった証拠にもしないでください。
+**【公式対この AMA】** 後の公式 Last Stand ページは、発売時に5人の Commander が4勢力をカバーし、Blood Ravens と Dark Angels の両方を含み、追加は無料更新で入る、と書きます。2025年12月 AMA の「Last Stand は少なめ」と、この後の公式発売時数字を並べます。AMA は「発売時5人」とは言っていません。この文は、発売時が5人未満だった証拠でもありません。
 
 **【公式発言、第三者の書き起こし】** Elliott（AMA 2）：サブ勢力に独特の機制や独特ユニットほどの非対称は計画していない。ニュアンスは主要4勢力のプレイスタイルと、指揮官固有の stratagem と能力から来る。Jan：4つの主要勢力はすでに大きく異なる。
 
@@ -123,8 +123,8 @@ Necron 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-
 
 **【公式発言、第三者の書き起こし】** Jan（AMA 1）：Iron Harvest のおおよそ45分ルールは採らず、DoW IV のミッションは物語と内容に応じて短くも長くもできる。画面上のユニット数も Iron Harvest より増やせる。
 
-**【公式発言、第三者の書き起こし】** Elliott（AMA 2）：Soulstorm 級まで勢力を増やす話や、Tau、Eldar、Tyranids、Imperial Guard については、当時まだ早すぎる。まずは発売版を最善にすることに集中。後の公式 Year One／Aftermath（第五勢力は「未発表」）は公式のまま、別に書いてください。AMA が第五勢力を指名したかのようにしないでください。
+**【公式発言、第三者の書き起こし】** Elliott（AMA 2）：Soulstorm 級まで勢力を増やす話や、Tau、Eldar、Tyranids、Imperial Guard については、当時まだ早すぎる。まずは発売版を最善にすることに集中。後の公式 Year One／Aftermath（第五勢力は「未発表」）は公式のまま、別に記します。AMA は第五勢力を指名していません。
 
-**【公式発言、第三者の書き起こし】** Elliott（AMA 1）：Mod 対応は視野にあるが、当時は詳述できなかった。書き起こしは、Jan が口を塞がれた gif で答えたと注記する。AMA 2：Elliott は “stay tuned” と述べた。後の公式 Year One 一覧には Mission Editor が含まれる。2025年末の「続報を」と、後の公式 Year One の文言を並べて残してください。AMA を、当時すでに Mission Editor を発表したかのように書き直さないでください。公式ページが明言しない限り、Mission Editor を完全な Mod ツールともしないでください。
+**【公式発言、第三者の書き起こし】** Elliott（AMA 1）：Mod 対応は視野にあるが、当時は詳述できなかった。書き起こしは、Jan が口を塞がれた gif で答えたと注記する。AMA 2：Elliott は “stay tuned” と述べた。後の公式 Year One 一覧には Mission Editor が含まれる。2025年末の「続報を」と、後の公式 Year One の文言を並べます。AMA は当時 Mission Editor を発表していません。公式ページが明言しないとき、Mission Editor は完全な Mod ツールではありません。
 
 他の Reddit コメントは公式ではありません。ソーシャルメディアで流れる結末やボスのネタバレは、このページでは繰り返しません。

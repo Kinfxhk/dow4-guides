@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
 
-本頁不提供未核實的逐關 walkthrough，亦不寫結局。
+本頁沒有逐關攻略，也不寫結局。
 
 ## 官方已確認
 
@@ -43,7 +43,7 @@ https://game.wiki/dawn-of-war-4/campaign
 
 ## 新手入門（劇透警告）
 
-本頁**不寫結局、不提供未核實逐關 walkthrough**。四條戰役是同一場 Kronus 戰爭的四個視角；細節見下文與 [人物與劇情關係](characters-story.md)。
+本頁**不寫結局，也沒有逐關攻略**。四條戰役是同一場 Kronus 戰爭的四個視角；細節見下文與 [人物與劇情關係](characters-story.md)。
 
 **【官方】** 四個派系各有戰役，匯成一條總故事（multiple non-linear campaigns）；70+ 任務；單人或兩人合作。寫作有 John French。Lion El'Jonson 角色細但關鍵，不是每關可玩。
 
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 推薦順序：第三方，不是官方強制
 
-**【第三方】** PC Games（2026-10-21 預覽）寫開發者建議 Orks → Adeptus Mechanicus → Necrons → Space Marines，並寫可按任意順序。**【第三方】** GamesRadar+（2026-11-30 評測）寫「遊戲建議由 Orks 開始」——這句是評測所見，本代理人尚未公開官方頁或自行截到遊戲內畫面去核對。兩邊並列；**不要升成官方強制路線**。完整清單見上面「第三方（具名預覽／評測）」一節。
+**【第三方】** PC Games（2026-10-21 預覽）寫開發者建議 Orks → Adeptus Mechanicus → Necrons → Space Marines，並寫可按任意順序。**【第三方】** GamesRadar+（2026-11-30 評測）寫遊戲建議由 Orks 開始。這是評測，不是官方必選順序。與 PC Games 的預覽順序並列，兩者都是第三方。完整清單見上面「第三方（具名預覽／評測）」一節。
 
 **【尚未確認】** 最優路線、每條戰役的官方準確關數與總時數。
 

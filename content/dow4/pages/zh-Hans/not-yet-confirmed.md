@@ -37,6 +37,6 @@ https://game.wiki/dawn-of-war-4/last-stand
 - 重播系统和观察者模式：会有，但当时未定上市还是上市后。
 - 排名队列：提问有，保存答案没有明确是或否。
 - 随机阵营：当时没有，可能之后加。
-- 模组／地图编辑：当时“敬请期待”；较后官方 Year One 有 Mission Editor，两边并列，不要把 AMA 改写成当时已宣布 Editor。
+- 模组／地图编辑：当时“敬请期待”；较后官方 Year One 有 Mission Editor，两边并列，AMA 当时没有宣布 Mission Editor。
 - 专职潜行侦测单位：当时没有计划。
 - 可建造运输单位：当时没有计划（较后官方有 Drop Pod／Thunderhawk Relay 等独特调动，并列）。

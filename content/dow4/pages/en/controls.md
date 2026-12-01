@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-**No official full hotkey manual was found.** Do not present a third-party chart as the “official default” unless a later pass verifies it against an in-game settings screen or an official document.
+An official full hotkey manual is not public. A third-party chart is not the official default.
 
 ## Official concepts, plus controls reported by third-party previews / reviews
 
