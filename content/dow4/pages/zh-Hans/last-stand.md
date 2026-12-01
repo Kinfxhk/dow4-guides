@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三方（社区）／尚未确认
 
-官方页未在本轮正文公布五位上市 Commander 的真名对照。game.wiki 用职称列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss，并整理波次、配装栏和地图名 Crucible of Blood。该站亦指官方“最多 4 companion”与预告片配装画面见到 3 个单位栏并存。这些细节**未经本轮进游戏核对**，不要当成已核实攻略。
+官方页未在正文公布五位上市 Commander 的真名对照。game.wiki 用职称列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss，并整理波次、配装栏和地图名 Crucible of Blood。该站亦指官方“最多 4 companion”与预告片配装画面见到 3 个单位栏并存。这些细节**未经进游戏核对**，不要当成已核实攻略。
 
 来源：https://game.wiki/dawn-of-war-4/last-stand
 
@@ -38,7 +38,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【官方】** 经验解锁 wargear、能力与单位，重点是扩充配装选择而非只加基础数值。单场 Commander 最多升到 30 级。上市有 5 位 Commander，代表四个阵营并包括 Blood Ravens 与 Dark Angels；更多以免费更新加入。已打开官方页**未**公布五位真名对照。
 
-**【官方】对【第三方】冲突：** 官方写每个 Commander 最多 4 个 companion units。**【第三方】** game.wiki 指预告片配装画面见到 3 个单位栏，并与官方「最多 4」并存。两边保留，各附 URL；本轮未入机核对，不要自行选一个“正确”数字。
+**【官方】对【第三方】冲突：** 官方写每个 Commander 最多 4 个 companion units。**【第三方】** game.wiki 指预告片配装画面见到 3 个单位栏，并与官方「最多 4」并存。两边保留，各附 URL；未入机核对，不要自行选一个“正确”数字。
 
 来源（社区）：https://game.wiki/dawn-of-war-4/last-stand
 

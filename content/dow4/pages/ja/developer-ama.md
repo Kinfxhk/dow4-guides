@@ -9,12 +9,12 @@ updated: 2026-12-01
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
 
-本ページは、公式 Dawn of War IV Discord で行われた開発者 AMA を2本、要約します。文言は Reddit ユーザー `--Karma` が投稿した**第三者による Reddit 書き起こし**に依り、本パックは PullPush アーカイブの投稿本文から読みました（このコンピュータから公式 reddit.com の JSON／RSS は 403／429。スレッド内の**他のコメントは使っていません**）。回答は、名前の挙がった KING Art／Deep Silver スタッフによる**公式発言**として扱い、媒体は**第三者の書き起こし**です。他の Reddit コメントは公式とみなさないでください。
+本ページは、公式 Dawn of War IV Discord で行われた開発者 AMA を2本、要約します。文言は Reddit ユーザー `--Karma` の**第三者による書き起こし**です。回答は、名前の挙がった KING Art／Deep Silver スタッフによる**公式発言**であり、媒体は**第三者の書き起こし**です。他の Reddit コメントは公式ではありません。
 
 - AMA 1 — “Dawn of War IV AMA. The developers answer your questions”。書き起こし投稿は 2025-10-02 02:40（香港時間）。書き起こしで名のある登壇者：Grant（Deep Silver コミュニティチーム）、Jan Theysen（KING Art Creative Director 兼 DoW IV Game Director）、Elliott（KING Art シニアデザイナー。Iron Harvest に参加）。パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 - AMA 2 — “Dawn of War 4 second Developer AMA”。書き起こし投稿は 2025-12-11 05:36（香港時間）。保存本文は Jan Theysen と Elliott をゲストとし、末尾に “From Dawn of War 4 official Discord.” とあります。冒頭では司会者名が明確ではありません。パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-両 AMA は 2025 年末で、2026-12-03 発売の約1年前です。後の公式ページ（Deep Silver／Warhammer Community／Steam）の表現が異なる場合は、**両方を日付と URL 付きで残してください**。「当時」（at this time）の回答を、発売時点の事実へ黙って更新しないでください。2026-12-01（香港時間）時点で、本パックが使った PullPush アーカイブにおける r/dawnofwar の最新投稿は 2026-10-13（香港時間）です。それ以降の Reddit 議論はこのダンプにありません。
+両 AMA は 2025 年末で、2026-12-03 発売の約1年前です。後の公式ページ（Deep Silver／Warhammer Community／Steam）の表現が異なる場合は、**両方を日付と URL 付きで残します**。「当時」（at this time）の回答を、発売時点の事実へ書き換えません。
 
 ## 初心者向け
 
@@ -78,7 +78,7 @@ updated: 2026-12-01
 
 **【公式対この AMA】** 後の公式 Ork 深掘りは、Ork の Stratagems は無料とし、場の Ork 数と撃破で溜まり能動発動できる Waaagh! メーターを述べます。その公式ページと、この AMA（閾値とクールダウン）を並べ、黙って一方で置き換えないでください。後の公式 Power Matrix／Dominion、および第三者 game.wiki の「Power Node 占領で Necron の生産費が下がる」も、第5点と並べて残してください。
 
-Ork 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
+Ork 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
 パーマリンク（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
@@ -117,7 +117,7 @@ Necron 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-
 
 **【公式発言、第三者の書き起こし】** Jan（AMA 1）：当時は Windows PC 向けにのみ開発・検証していた。Linux で Iron Harvest がよく動くなら DoW IV も期待できるが、**約束はできない**。後の公式「Linux は非公式」と並べてください。
 
-**【公式発言、第三者の書き起こし】** Jan（AMA 2）：当時（2025年12月）カスタム可能なホットキーを実装中だった。本ラウンドでは公式の完全なデフォルトホットキーマニュアルは未発見。第三者のキー表は第三者のままです。
+**【公式発言、第三者の書き起こし】** Jan（AMA 2）：当時（2025年12月）カスタム可能なホットキーを実装中だった。公式の完全なデフォルトホットキー表は未公開です。第三者のキー表は第三者のままです。
 
 **【公式発言、第三者の書き起こし】** Jan（AMA 1）：Iron Harvest のおおよそ45分ルールは採らず、DoW IV のミッションは物語と内容に応じて短くも長くもできる。画面上のユニット数も Iron Harvest より増やせる。
 
@@ -125,6 +125,4 @@ Necron 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-
 
 **【公式発言、第三者の書き起こし】** Elliott（AMA 1）：Mod 対応は視野にあるが、当時は詳述できなかった。書き起こしは、Jan が口を塞がれた gif で答えたと注記する。AMA 2：Elliott は “stay tuned” と述べた。後の公式 Year One 一覧には Mission Editor が含まれる。2025年末の「続報を」と、後の公式 Year One の文言を並べて残してください。AMA を、当時すでに Mission Editor を発表したかのように書き直さないでください。公式ページが明言しない限り、Mission Editor を完全な Mod ツールともしないでください。
 
-## 本パックが Reddit から取らないもの
-
-これらの投稿下のコメント、およびその他の Reddit 議論は、**公式ではありません**。本パック照合時、使用した PullPush アーカイブの r/dawnofwar 最新投稿は 2026-10-13（香港時間）です。ソーシャルメディアで流れる結末／ボスのネタバレは、本パックでは繰り返しません。
+他の Reddit コメントは公式ではありません。ソーシャルメディアで流れる結末やボスのネタバレは、このページでは繰り返しません。

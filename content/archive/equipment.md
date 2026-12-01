@@ -1,6 +1,4 @@
-# 裝備／Wargear（解說用）
-
-本輪打開時間：2026-12-01 上午（香港時間）。完整物品表好長，已備份在 `raw/`；這裡寫**系統規則**同「會影響打法／解說」的選擇。社區 Last Stand build 是玩家意見，不是官方「最優保證」。
+# 裝備／Wargear
 
 ---
 
@@ -36,7 +34,7 @@
   - 守成功 3 次
   - 守成功 5 次
 
-頁面接著按指揮官列出每件裝備效果（本輪已打開全文，例如 Eliphas 的 Plasma Pistol／Melta Gun／Manreaper 等有具體傷害加減）。完整表見原文：https://dow.fandom.com/wiki/Dark_Crusade/Wargear — 修訂 2026-02-02 — 打開 2026-12-01 香港時間。解說某族指揮官前，直接對該段，不要憑記憶背傷害數字。
+頁面接著按指揮官列出每件裝備效果（已打開全文，例如 Eliphas 的 Plasma Pistol／Melta Gun／Manreaper 等有具體傷害加減）。完整表見原文：https://dow.fandom.com/wiki/Dark_Crusade/Wargear — 修訂 2026-02-02 — 打開 2026-12-01 香港時間。解說某族指揮官前，直接對該段，不要憑記憶背傷害數字。
 
 ### Honour Guard
 
@@ -50,7 +48,7 @@ Fandom Honor Guard：
 
 解說建議：打 DC 前可以開本頁對住地圖，決定「為了哪個 Honour Guard 先擴哪一邊」。
 
-Soulstorm 亦有 Honor Guard／領地加成（Bonuses 頁已打開）；SS 的 Honour Guard 專頁本輪檔案好短，可能是 stub，詳表下一輪再核。
+Soulstorm 亦有 Honor Guard／領地加成（Bonuses 頁已打開）；SS 的 Honour Guard 專頁檔案好短，可能是 stub，詳表再核。
 
 ---
 
@@ -73,8 +71,6 @@ Fandom Campaign 補充：不是每個單位都可以用每一類裝備；Force C
 - https://dawnofwar2.wiki.gg/wiki/Dawn_of_War_II/Wargear — 修訂 2021-03-13 — 打開 2026-12-01 香港時間
 - https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12
 
-Fandom 另有分類頁：Weapons / Armor / Accessories / Commander Items（campaign），原文已下載在 `raw/fandom/`。物品數量極多，本輪不逐件翻譯。
-
 Chaos Rising：等級上限 30、可繼承 DoW2 裝備；Terminator armour 會再壞要修。腐化會改能力（見 `chaos-rising/`）。
 
 ---
@@ -85,7 +81,7 @@ wiki.gg Introduction：英雄靠升級解鎖 wargear；同一英雄可以用裝�
 
 Feral 手冊：每個 LS 英雄的 wargear 提供他們可以用的能力、特質與屬性；升級先得到新 wargear，從而有新能力。
 
-Steam 商店（Last Standalone，本輪僅部分見於較早搜尋，**完整商店頁未作為已打開正本**；英雄定位以 wiki.gg 與已打開的 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是已打開指南段落裡面**明確寫出**的例子，當社區意見：
+Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁未作為已打開正本**；英雄定位以 wiki.gg 與已打開的 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是已打開指南段落裡面**明確寫出**的例子，當社區意見：
 
 ### Captain（Steam 指南 id=326401673）
 
@@ -120,4 +116,4 @@ Fandom／wiki.gg 有各英雄 Wargear 子頁（例如 Captain/Wargear），原�
 
 ## DoW1 多人／Skirmish 裝備
 
-官方說明書有各族升級熱鍵與單位升級名稱，但本輪未整理成「對戰最優出裝」。標為薄。
+官方說明書有各族升級熱鍵與單位升級名稱，但未整理成「對戰最優出裝」。標為薄。

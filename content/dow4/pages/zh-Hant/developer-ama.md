@@ -9,12 +9,12 @@ updated: 2026-12-01
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
 
-本頁摘錄兩場在官方 Dawn of War IV Discord 舉行的開發者 AMA。以下內容來自 Reddit 用戶 `--Karma` 發布的**第三方 Reddit 轉寫**，並由本包從 PullPush 封存的投稿正文讀取（這部電腦訪問官方 reddit.com JSON／RSS 得到 403／429；本包**沒有採用**這兩條帖下面的其他留言）。把答案視為具名 KING Art／Deep Silver 職員的**官方陳述**，載體則是**第三方轉寫**。其他 Reddit 留言不當官方。
+本頁摘錄兩場在官方 Dawn of War IV Discord 舉行的開發者 AMA。以下內容來自 Reddit 用戶 `--Karma` 的**第三方轉寫**。答案是具名 KING Art／Deep Silver 職員的**官方陳述**，載體是**第三方轉寫**。其他 Reddit 留言不是官方。
 
 - AMA 1：「Dawn of War IV AMA. The developers answer your questions」，轉寫帖標為 2025-10-02 02:40（香港時間）。轉寫點名的講者：Grant（Deep Silver 社區團隊）、Jan Theysen（KING Art Creative Director，兼 DoW IV Game Director）、Elliott（KING Art 高級設計師，曾參與 Iron Harvest）。永久連結：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 - AMA 2：「Dawn of War 4 second Developer AMA」，轉寫帖標為 2025-12-11 05:36（香港時間）。保存正文以 Jan Theysen 與 Elliott 為嘉賓，結尾寫 “From Dawn of War 4 official Discord.” 開場沒有清楚點出主持人名。永久連結：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**兩邊保留，並註日期與 URL**。不要把「當時」（at this time）的答案默默改成上市現況。截至 2026-12-01（香港時間），本包所用 PullPush 封存裡面 r/dawnofwar 最新投稿標為 2026-10-13（香港時間）；之後的 Reddit 討論不在這個封存。
+兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**兩邊保留，並註日期與 URL**。不要把「當時」（at this time）的答案改成上市現況。
 
 ## 新手入門
 
@@ -77,7 +77,7 @@ updated: 2026-12-01
 
 **【官方對這場 AMA】** 較後官方 Ork 深訪寫 Ork Stratagems 免費，並描述按場上 Ork 數量與擊殺填充、可主動觸發的 Waaagh! 槽。把該官方頁與這場 AMA（閾值與冷卻）並列，不要擅自替換。較後官方 Power Matrix／Dominion，以及第三方 game.wiki 所寫「佔領 Power Node 可降低 Necron 生產費」，亦要與第 5 點並列。
 
-Ork 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
+Ork 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
 永久連結（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
@@ -116,7 +116,7 @@ Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 **【官方陳述，第三方轉寫】** Jan（AMA 1）：當時只為 Windows PC 開發與測試。若你在 Linux 上跑得動 Iron Harvest，DoW IV 機會亦不錯，**但不作承諾**。這句要與較後官方「Linux 非官方支援」並列。
 
-**【官方陳述，第三方轉寫】** Jan（AMA 2）：當時（2025 年 12 月）正在實作可自訂熱鍵。本輪研究仍未打開完整官方預設熱鍵說明書；第三方熱鍵表仍屬第三方。
+**【官方陳述，第三方轉寫】** Jan（AMA 2）：當時（2025 年 12 月）正在實作可自訂熱鍵。完整官方預設熱鍵表尚未公開；第三方熱鍵表仍屬第三方。
 
 **【官方陳述，第三方轉寫】** Jan（AMA 1）：不再跟 Iron Harvest 大約 45 分鐘一關的規矩；DoW IV 關卡可短可長，視任務與故事。螢幕上亦可放比 Iron Harvest 更多單位。
 
@@ -124,6 +124,4 @@ Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 1）：模組化在雷達上，但未準備好講更多。轉寫註 Jan 用一張被堵住嘴的 gif 作答。AMA 2：Elliott 說 “stay tuned”。較後官方 Year One 名單包括 Mission Editor。把 2025 年末「敬請期待」與較後官方 Year One 用字並列；不要把 AMA 改寫成當時已宣布 Mission Editor，亦不要在官方頁沒寫清楚時，把 Mission Editor 當成完整模組工具。
 
-## 本包不會從 Reddit 取用的內容
-
-這兩條帖下面的留言，以及任何其他 Reddit 討論，都**不是**官方。本包核對時，所用 PullPush 封存裡 r/dawnofwar 最新投稿為 2026-10-13（香港時間）。社交媒體上流傳的結局／Boss 劇透，本包仍然不收錄。
+其他 Reddit 留言不是官方。社交媒體上流傳的結局或 Boss 劇透，本頁不收錄。

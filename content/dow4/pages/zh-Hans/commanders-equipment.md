@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-战役里的小队武器／能力升级，和 Last Stand 的 Commander 配装要分开写。完整 wargear 表、升级树、多人可选指挥官组合：本轮未见官方公开总表。
+战役里的小队武器／能力升级，和 Last Stand 的 Commander 配装要分开写。完整 wargear 表、升级树、多人可选指挥官组合：未见官方公开总表。
 
 ## 官方点名（战役／故事）
 
@@ -34,7 +34,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 第三方（社区）／尚未确认
 
-**【第三方／尚未确认】** 社区 wiki 仍常列、但本轮已打开官方正文未点名的名字包括：Magos Dominus Nulpherus-1、序章 Lieutenant Dansk、Commander Cassius。Last Stand 上市 5 位 Commander 官方未公布真名对照。完整 wargear 表、升级树、多人可选指挥官组合：尚未确认。
+**【第三方／尚未确认】** 社区 wiki 仍常列、但已打开官方正文未点名的名字包括：Magos Dominus Nulpherus-1、序章 Lieutenant Dansk、Commander Cassius。Last Stand 上市 5 位 Commander 官方未公布真名对照。完整 wargear 表、升级树、多人可选指挥官组合：尚未确认。
 
 来源：https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/

@@ -15,7 +15,7 @@ updated: 2026-12-01
 
 **【官方】** *Dawn of War IV* 是即时战略：建基地、扩张部队、占领并升级资源点，用小队武器和能力专精去打赢。官方也强调掩体和进驻建筑、Combat Director（擴展的 sync kill），以及单位在战斗中通过 Unit Veterancy 變強。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 
 ### 为什么重要
@@ -29,11 +29,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 1. 先用战役序章或 Skirmish 对 AI 学占领点，不要一开始就跳到多人。**【第三方】** GamesRadar+ 评测写标准难度 AI 已相当积极；官方未在已打开页写“建议先打哪个模式”。
 2. **【官方】** 寻找掩体、需要时进驻建筑，保住部队。
 3. **【第三方（评测／预览）】** PC Games 同 GamesRadar+／TechRadar 写：技能可右键设自动施放；框选敌人时单位会打适性目标；Space Marines 有撤退指令，可自动撤回最近据点；可开自动补充损失成员，但大军会很快耗资源。这些是评测／预览所见，不是已打开的官方说明书条目。
-4. 完整预设热键：**【尚未确认】** 本轮未找到官方完整热键说明书。第三方表见 [controls.md](controls.md)。
+4. 完整预设热键：**【尚未确认】** 未找到官方完整热键说明书。第三方表见 [controls.md](controls.md)。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
-https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/  
-https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/ 
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/ 
 https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 ## 进阶／深度游玩
@@ -48,9 +48,9 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **【第三方（wiki，预览版 tooltip；尚未进游戏核对）】** game.wiki 写有三种资源：Space Marines、Orks、Adeptus Mechanicus 用 Requisition 和 Power；Necrons 用 Dominion（見 Power Matrix）。单位卡有每分钟 Supply Cost。Necron 占领 Power Node 会降低生产费用。升级征用点可阻止敌方再占领并加收入，高阶加武器。该站部分栏目自己标 ??。**不升格成官方。**
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
-https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/  
-https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ 
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/ 
 https://game.wiki/dawn-of-war-4/resources
 
 ### 阵营核心（官方深访／官网，细节见阵营页）
@@ -60,10 +60,10 @@ https://game.wiki/dawn-of-war-4/resources
 - **【官方】** Necrons：多数建筑建在 Power Matrix 上，建筑也扩张 Matrix；Matrix 越大 Dominion 越多；单位在其上更耐打、治疗更快。Resurrection Galleries 可按选定类型免费召回阵亡单位。官方也写集火击杀，不要只打伤。
 - **【官方】** Space Marines：精英昂贵、升级和战场补充、必要时撤退；Reserves／Drop Pod 同 Thunderhawk Relay 调动。官方对敌：分散他们、打消耗、断 Power。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
-https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
-https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus  
-https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus 
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ### 尚未确认

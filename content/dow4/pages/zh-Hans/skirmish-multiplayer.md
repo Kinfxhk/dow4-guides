@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 - Skirmish：可选地图、阵营、难度等，用作练习或自定义对战。
 - 多人于上市支援 1v1、2v2、3v3。
-- 官方称战役、Last Stand、Skirmish 和多人都支持合作（概括描述；完整规则手册本轮未见）。
+- 官方称战役、Last Stand、Skirmish 和多人都支持合作（概括描述；完整规则手册未见）。
 - 网上对战有 30 张多人地图。
 - Warhammer Community：Skirmish 有大量自定义、**四种游戏类型**、最多五个 AI 对手。
 
@@ -23,13 +23,13 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三方（具名评测）
 
-GamesRadar+（2026-11-30）点名四种类型：Annihilation（摧毁敌方 HQ）、Maelstrom（抢刷新目标；评测认为是亮点）、Domination（占战略点）、Defense（守家挡波）。并提到地图名 Lost Plateau。官方“四種类型”未在本轮已打开官方正文逐一命名，名称以评测为准并标明。
+GamesRadar+（2026-11-30）点名四种类型：Annihilation（摧毁敌方 HQ）、Maelstrom（抢刷新目标；评测认为是亮点）、Domination（占战略点）、Defense（守家挡波）。并提到地图名 Lost Plateau。官方“四種类型”未在已打开官方正文逐一命名，名称以评测为准并标明。
 
 来源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 尚未确认
 
-完整地图列表、对战 meta、平衡补丁表，本轮未有已核实官方清单。PC Games 评测写测试时只打过小场，暂不下最终多人结论。Beta／Reddit 印象可能过时。
+完整地图列表、对战 meta、平衡补丁表，未有已核实官方清单。PC Games 评测写测试时只打过小场，暂不下最终多人结论。Beta／Reddit 印象可能过时。
 
 ## 新手入门
 
@@ -37,19 +37,19 @@ GamesRadar+（2026-11-30）点名四种类型：Annihilation（摧毁敌方 HQ�
 
 ## 进阶：官方 Battlefield Reports，以及类型名称冲突
 
-**【官方】** 1v1 Space Marines vs Orks：地图控制与节奏；Space Marines 火力对 Orks 数量滚雪球。  
+**【官方】** 1v1 Space Marines vs Orks：地图控制与节奏；Space Marines 火力对 Orks 数量滚雪球。 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-space-marines-vs-orks
 
-**【官方】** 1v1 Annihilation，Orks vs Necrons：提到对战设定；Power Matrix 曾因社群意见调整。  
+**【官方】** 1v1 Annihilation，Orks vs Necrons：提到对战设定；Power Matrix 曾因社群意见调整。 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons
 
-**【官方】** 2v2 Team Domination：四阵营，Victory Points。  
+**【官方】** 2v2 Team Domination：四阵营，Victory Points。 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-domination
 
-**【官方】** 2v2 Maelstrom PvE（Hard AI）：官方写队伍要“收集并摧毁场上出现的目标”（collect and destroy objectives as they appear）。  
+**【官方】** 2v2 Maelstrom PvE（Hard AI）：官方写队伍要“收集并摧毁场上出现的目标”（collect and destroy objectives as they appear）。 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**【第三方】** GamesRadar+ 点名四种类型：Annihilation（摧毁敌方 HQ）、Maelstrom（抢刷新目标；评测认为是亮点）、Domination（占战略点）、Defense（守家挡波），并提到地图名 Lost Plateau。官方“四种类型”未在本轮已打开官方正文逐一用同一套短名定义。**【官方】对【第三方】：** 官方 Maelstrom 用“收集并摧毁出现的目标”；评测侧重“要比对手先占”。两边并列，不要用评测句取代官方句。
+**【第三方】** GamesRadar+ 点名四种类型：Annihilation（摧毁敌方 HQ）、Maelstrom（抢刷新目标；评测认为是亮点）、Domination（占战略点）、Defense（守家挡波），并提到地图名 Lost Plateau。官方“四种类型”未在已打开官方正文逐一用同一套短名定义。**【官方】对【第三方】：** 官方 Maelstrom 用“收集并摧毁出现的目标”；评测侧重“要比对手先占”。两边并列，不要用评测句取代官方句。
 
 来源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

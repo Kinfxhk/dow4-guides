@@ -1,9 +1,8 @@
-# The Last Stand — 模式總覽（解說用）
+# The Last Stand — 模式總覽
 
 來源（兩邊已打開，內容一致）：  
 https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction  
 https://dow.fandom.com/wiki/The_Last_Stand/Introduction  
-打開時間：2026-12-01 上午（香港時間）
 
 Feral 手冊：https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/linux/
 

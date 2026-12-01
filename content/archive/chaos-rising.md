@@ -25,4 +25,4 @@ https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits — 打開 2026-12-01
 
 這關 walkthrough 正文幾乎是空（只有「Expect」清單），打法細節薄。
 
-解說重點：CR 不只是「多幾個任務」，而是每個選擇都可能加腐化或救贖，改變角色能力與結局走向（結局分支細節本輪未寫滿，下一輪補 Locations／結局頁）。
+解說重點：CR 不只是「多幾個任務」，而是每個選擇都可能加腐化或救贖，改變角色能力與結局走向（結局分支細節未寫滿，補 Locations／結局頁）。

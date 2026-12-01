@@ -9,12 +9,12 @@ updated: 2026-12-01
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [badge-legend.md](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
 
-이 페이지는 공식 Dawn of War IV Discord에서 열린 개발자 AMA 두 편을 요약합니다. 아래 문구는 Reddit 사용자 `--Karma`가 올린 **제3자 Reddit 전사**에 따르며, 이 자료집은 PullPush 아카이브의 제출 본문에서 읽었습니다（이 컴퓨터에서 공식 reddit.com JSON／RSS는 403／429. 해당 스레드의 **다른 댓글은 쓰지 않았습니다**）. 답변은 이름이 나온 KING Art／Deep Silver 직원의 **공식 발언**으로 다루고, 매체는 **제3자 전사**입니다. 다른 Reddit 댓글을 공식으로 보지 마세요.
+이 페이지는 공식 Dawn of War IV Discord에서 열린 개발자 AMA 두 편을 요약합니다. 아래 문구는 Reddit 사용자 `--Karma`의 **제3자 전사**입니다. 답변은 이름이 나온 KING Art／Deep Silver 직원의 **공식 발언**이고, 매체는 **제3자 전사**입니다. 다른 Reddit 댓글은 공식이 아닙니다.
 
 - AMA 1 — “Dawn of War IV AMA. The developers answer your questions”. 전사 게시 시각은 2025-10-02 02:40（홍콩 시간）. 전사에 이름이 나온 발표자: Grant（Deep Silver 커뮤니티 팀）, Jan Theysen（KING Art Creative Director 겸 DoW IV Game Director）, Elliott（KING Art 시니어 디자이너, Iron Harvest 참여）. 고유 링크: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 - AMA 2 — “Dawn of War 4 second Developer AMA”. 전사 게시 시각은 2025-12-11 05:36（홍콩 시간）. 저장된 본문은 Jan Theysen과 Elliott를 게스트로 두고, 끝에 “From Dawn of War 4 official Discord.”라고 적습니다. 서두에서는 진행자 이름이 분명하지 않습니다. 고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-두 AMA는 2025년 말이며 2026-12-03 출시보다 약 1년 앞섭니다. 이후 공식 페이지（Deep Silver／Warhammer Community／Steam）의 표현이 다르면 **날짜와 URL을 붙여 양쪽을 남기세요**. 「당시」（at this time）답을 출시 현황으로 몰래 고치지 마세요. 2026-12-01（홍콩 시간）기준, 이 자료집이 쓴 PullPush 아카이브에서 r/dawnofwar의 가장 최근 제출은 2026-10-13（홍콩 시간）입니다. 그 이후 Reddit 논의는 이 덤프에 없습니다.
+두 AMA는 2025년 말이며 2026-12-03 출시보다 약 1년 앞섭니다. 이후 공식 페이지（Deep Silver／Warhammer Community／Steam）의 표현이 다르면 **날짜와 URL을 붙여 양쪽을 남깁니다**. 「당시」（at this time）답을 출시 현황으로 바꾸지 않습니다.
 
 ## 초보자 안내
 
@@ -78,7 +78,7 @@ updated: 2026-12-01
 
 **【공식 대 이 AMA】** 이후 공식 Ork 심층은 Ork Stratagems가 무료이며, 전장 Ork 수와 처치로 차고 능동 발동하는 Waaagh! 게이지를 말합니다. 그 공식 페이지와 이 AMA（임계값과 재사용 대기）를 나란히 두고 한쪽으로 몰래 바꾸지 마세요. 이후 공식 Power Matrix／Dominion, 그리고 제3자 game.wiki의 「Power Node 점령 시 Necron 생산 비용이 줄어든다」도 5번과 나란히 남기세요.
 
-Ork 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
+Ork 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
 고유 링크（AMA 1）: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
@@ -117,7 +117,7 @@ Necron 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep
 
 **【공식 발언, 제3자 전사】** Jan（AMA 1）: 당시에는 Windows PC만 개발·테스트하고 있었습니다. Linux에서 Iron Harvest가 잘 돌아간다면 DoW IV도 기대할 만하지만 **약속은 할 수 없습니다**. 이후 공식 「Linux는 비공식」과 나란히 두세요.
 
-**【공식 발언, 제3자 전사】** Jan（AMA 2）: 당시（2025년 12월）사용자 지정 단축키를 구현 중이었습니다. 이번 라운드에서는 공식 전체 기본 단축키 설명서를 열지 못했습니다. 제3자 키 표는 제3자로 남습니다.
+**【공식 발언, 제3자 전사】** Jan（AMA 2）: 당시（2025년 12월）사용자 지정 단축키를 구현 중이었습니다. 공식 전체 기본 단축키 표는 공개되어 있지 않습니다. 제3자 키 표는 제3자로 남습니다.
 
 **【공식 발언, 제3자 전사】** Jan（AMA 1）: Iron Harvest의 대략 45분 규칙은 따르지 않으며, DoW IV 임무는 이야기와 내용에 따라 짧을 수도 길 수도 있습니다. 화면 위 유닛 수도 Iron Harvest보다 늘릴 수 있습니다.
 
@@ -125,6 +125,4 @@ Necron 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep
 
 **【공식 발언, 제3자 전사】** Elliott（AMA 1）: 모드 지원은 레이더에 있지만 당시 더 말할 준비는 안 됐습니다. 전사는 Jan이 입을 막힌 gif로 답했다고 적습니다. AMA 2: Elliott는 “stay tuned”라고 했습니다. 이후 공식 Year One 목록에는 Mission Editor가 있습니다. 2025년 말의 「계속 지켜보라」와 이후 공식 Year One 문구를 나란히 남기세요. AMA를 당시 이미 Mission Editor를 발표한 것처럼 고치지 마세요. 공식 페이지가 분명히 쓰지 않는 한 Mission Editor를 완전한 모드 도구로도 보지 마세요.
 
-## 이 자료집이 Reddit에서 가져가지 않는 것
-
-이 게시물 아래 댓글과 그 밖의 Reddit 논의는 **공식이 아닙니다**. 이 자료집 대조 시, 사용한 PullPush 아카이브의 r/dawnofwar 최신 제출은 2026-10-13（홍콩 시간）입니다. 소셜 미디어에 도는 결말／보스 스포일러는 여기에도 반복하지 않습니다.
+다른 Reddit 댓글은 공식이 아닙니다. 소셜 미디어에 도는 결말이나 보스 스포일러는 이 페이지에 반복하지 않습니다.

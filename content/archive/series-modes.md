@@ -1,6 +1,4 @@
-# 各遊戲模式有什麼特別（解說用）
-
-本輪打開時間：2026-12-01 上午（香港時間）。只寫已打開來源。
+# 各遊戲模式有什麼特別
 
 ---
 
@@ -43,8 +41,6 @@
 - StrategyWiki 與 Fandom 名單一致。戰役只 Necrons 出現在戰役（portal 標 campaign only）。
 - 舞台／目標（商店與 Fandom DE 頁）：Lorn V，Order（禁衛軍＋Eldar）或 Disorder（Orks＋Chaos）搶一架巨型 Titan。
 
-解說提示：這個擴充最特別的不是「多一關」，而是**同一關裡面換手指揮盟友**，以及第 4 關哪一方打得較好會鎖定結局種族。詳細切換規則以各關 Fandom 頁為準（原文已備份在 `raw/fandom/`）。
-
 來源：
 
 - https://dow.fandom.com/wiki/Winter_Assault — 修訂 2021-06-10 — 打開 2026-12-01 香港時間
@@ -72,7 +68,7 @@
 
 來源：https://dow.fandom.com/wiki/Dark_Crusade/Campaign — 修訂 2025-01-15 — 打開 2026-12-01 香港時間
 
-勝利條件（戰役層）：攻下全部敵對種族的 Stronghold／排除其他勢力（具體終勝條件以遊戲內與領地頁為準；本輪以「必須攻下敵方家鄉」為社區與 Wiki 通行寫法，詳細終局句若要一字不差，下一輪再對官方手冊）。
+勝利條件（戰役層）：攻下全部敵對種族的 Stronghold／排除其他勢力（具體終勝條件以遊戲內與領地頁為準；以「必須攻下敵方家鄉」為社區與 Wiki 通行寫法，詳細終局句若要一字不差，再對官方手冊）。
 
 ---
 
@@ -100,8 +96,6 @@ Steam DE 商店頁：
 - 功能標籤包括 Online PvP、Online Co-op、Cross-Platform Multiplayer、地圖編輯器
 
 Fandom Campaign overview：單人關卡用的機制大致與多人一樣（單位與開場條件有差異）。
-
-更細的勝負條件（例如標準 Annihilation、控制 Strategic Points 等）本輪未打開一份完整官方模式表；解說「消滅對手／控制關鍵點」前，下一輪應打開說明書對應章節或遊戲內說明。官方 Soulstorm 說明書 PDF 已下載在 `raw/manuals/DOW1SS_ESD_MANUAL_UK.pdf`，可補。
 
 來源：Steam DE 商店頁；https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview
 
@@ -172,4 +166,4 @@ Fandom Space Marine Campaign：SM 戰役由 Diomedes 視角，時間是 Chaos Ri
 
 ## Dawn of War III
 
-本輪只有 Wikipedia 概述與評測表，Fandom 戰役頁幾乎空白。模式細節（例如 Doctrine、精英單位等）標為未核實，不在這裡發明。見 `dow3/overview.md`。
+只有 Wikipedia 概述與評測表，Fandom 戰役頁幾乎空白。模式細節（例如 Doctrine、精英單位等）標為未核實，不在這裡發明。

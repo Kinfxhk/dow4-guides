@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-Treat campaign squad weapon / ability upgrades as separate from Last Stand Commander loadouts. A complete official wargear table, upgrade tree, or multiplayer commander roster was not published in the pages opened this round.
+Treat campaign squad weapon / ability upgrades as separate from Last Stand Commander loadouts. A complete official wargear table, upgrade tree, or multiplayer commander roster was not published in the pages opened.
 
 ## Officially named (campaign / story)
 
@@ -34,7 +34,7 @@ Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-daw
 
 ## Third-party (community) / Unconfirmed
 
-**[Third-party / Unconfirmed]** Names still often listed on community wikis, but not spotted in official prose opened this round, include Magos Dominus Nulpherus-1 and prologue characters Lieutenant Dansk and Commander Cassius. Official pages also did not publish a named roster for the five launch Last Stand Commanders. A complete wargear table, upgrade tree, or multiplayer commander roster remains unconfirmed.
+**[Third-party / Unconfirmed]** Names still often listed on community wikis, but not spotted in official prose opened, include Magos Dominus Nulpherus-1 and prologue characters Lieutenant Dansk and Commander Cassius. Official pages also did not publish a named roster for the five launch Last Stand Commanders. A complete wargear table, upgrade tree, or multiplayer commander roster remains unconfirmed.
 
 Sources: https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/

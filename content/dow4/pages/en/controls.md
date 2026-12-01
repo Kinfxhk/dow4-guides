@@ -39,7 +39,7 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
-**[Official statement, third-party transcription]** AMA 1, Jan: right-click Auto abilities and the attack rectangle (see [How to play](gameplay-basics.md)); Retreat is an instant disengage that costs control for a while. AMA 2, Jan: customisable hotkeys were being implemented in December 2025. A complete official default-hotkey manual was still not opened this round; third-party lists stay third-party. See [Developer AMAs](developer-ama.md).
+**[Official statement, third-party transcription]** AMA 1, Jan: right-click Auto abilities and the attack rectangle (see [How to play](gameplay-basics.md)); Retreat is an instant disengage that costs control for a while. AMA 2, Jan: customisable hotkeys were being implemented in December 2025. A complete official default-hotkey manual was still not opened; third-party lists stay third-party. See [Developer AMAs](developer-ama.md).
 
 Permalinks: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

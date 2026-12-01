@@ -192,14 +192,6 @@
     },
     {
       "at": "2026-12-01T11:25:00+08:00",
-      "category": "archive",
-      "slug": "research-index",
-      "scope": "page",
-      "note_key": "first",
-      "kind": "archive"
-    },
-    {
-      "at": "2026-12-01T11:25:00+08:00",
       "category": "reference",
       "slug": "overview",
       "scope": "page",
@@ -244,20 +236,6 @@
       "at": "2026-12-01T11:25:00+08:00",
       "category": "reference",
       "slug": "badge-legend",
-      "scope": "page",
-      "note_key": "first"
-    },
-    {
-      "at": "2026-12-01T11:25:00+08:00",
-      "category": "reference",
-      "slug": "sources",
-      "scope": "page",
-      "note_key": "first"
-    },
-    {
-      "at": "2026-12-01T11:25:00+08:00",
-      "category": "reference",
-      "slug": "site-notes",
       "scope": "page",
       "note_key": "first"
     },

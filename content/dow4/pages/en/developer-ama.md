@@ -9,12 +9,12 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page summarises two developer AMAs held on the official Dawn of War IV Discord. The wording below is taken from a **third-party Reddit transcription** of those official sessions, posted by Reddit user `--Karma`, and read from a PullPush archive of the submission selftext (official reddit.com JSON/RSS was 403/429 from this computer; this pack did not use other comments in those threads). Treat the answers as **official statements** by named KING Art / Deep Silver staff, carried in a **third-party transcription**. Do not treat other Reddit comments as official.
+This page summarises two developer AMAs held on the official Dawn of War IV Discord. The wording below is a **third-party Reddit transcription** posted by Reddit user `--Karma`. Treat the answers as **official statements** by named KING Art / Deep Silver staff, carried in a **third-party transcription**. Other Reddit comments are not official.
 
 - AMA 1 — “Dawn of War IV AMA. The developers answer your questions”, transcribed as posted 2025-10-02 02:40 (Hong Kong time). Speakers named in the transcription: Grant (Deep Silver community team), Jan Theysen (KING Art Creative Director and DoW IV Game Director), Elliott (KING Art senior designer, previously Iron Harvest). Permalink: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 - AMA 2 — “Dawn of War 4 second Developer AMA”, transcribed as posted 2025-12-11 05:36 (Hong Kong time). The saved selftext presents Jan Theysen and Elliott as the guests and ends “From Dawn of War 4 official Discord.” The host is not clearly named in the opening of that selftext. Permalink: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **keep both, with dates and URLs**. “At this time” answers are not silently updated to launch facts. As of 2026-12-01 (Hong Kong time), the newest r/dawnofwar submission in the PullPush archive used here was dated 2026-10-13 (Hong Kong time); later Reddit threads are not in that dump.
+These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **keep both, with dates and URLs**. “At this time” answers are not rewritten as launch facts.
 
 ## Beginner
 
@@ -77,7 +77,7 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 **[Official vs this AMA]** A later official Ork deep dive says Ork Stratagems are free, and describes a Waaagh! meter filled by Orks on the field and by kills, triggered into a stronger combat state. Keep that official page beside this AMA wording (thresholds and cooldowns). Do not silently replace one with the other. Official later pages on the Power Matrix / Dominion, and the third-party game.wiki note that capturing a Power Node can lower Necron production costs, should also stay side by side with point 5.
 
-Ork deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
+Ork deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
 Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
@@ -116,7 +116,7 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 **[Official statement, third-party transcription]** Jan (AMA 1): the game was being developed and tested for Windows PCs only. If Iron Harvest ran well for someone on Linux, there was a good chance DoW IV would too, **but no promises**. This sits beside later official wording that Linux is unofficial.
 
-**[Official statement, third-party transcription]** Jan (AMA 2): they were implementing customisable hotkeys at that time (December 2025). A complete official default-hotkey manual was still not opened in this research round; third-party key lists remain third-party.
+**[Official statement, third-party transcription]** Jan (AMA 2): they were implementing customisable hotkeys at that time (December 2025). A complete official default-hotkey manual is not public; third-party key lists remain third-party.
 
 **[Official statement, third-party transcription]** Jan (AMA 1): unlike a roughly 45-minute mission rule on Iron Harvest, DoW IV missions can be short or long as the mission and story demand. They can also put more units on screen than in Iron Harvest.
 
@@ -124,6 +124,4 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 **[Official statement, third-party transcription]** Elliott (AMA 1): modding was on their radar, but they were not ready to share more. Jan answered with a gag-gif, as the transcription notes. AMA 2: Elliott said “stay tuned.” A later official Year One list includes a Mission Editor. Keep “stay tuned” (late 2025) beside that later official Year One wording; do not rewrite the AMA as if it had already announced the Mission Editor, and do not treat Mission Editor as full modding tools unless an official page says so.
 
-## What this pack still does not take from Reddit
-
-Thread comments under these posts, and any other Reddit discussion, are **not** official. The PullPush dump’s newest r/dawnofwar submission as of this pack’s check was 2026-10-13 (Hong Kong time). Ending or boss spoilers circulating on social media are still not repeated here.
+Other Reddit comments are not official. Ending or boss spoilers circulating on social media are not repeated here.

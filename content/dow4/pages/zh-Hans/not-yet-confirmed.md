@@ -18,9 +18,9 @@ updated: 2026-12-01
 - 官方完整热键表，以及 Beta 所议的现代 RTS 热键缺口是否已在上市版补齐。
 - Last Stand 五位上市 Commander 的官方真名，以及经核实的波次／地图／build 指南。
 - 完整单位、wargear、多人平衡表和地图清单。
-- 经核实彩蛋清单（本轮已打开官方、评测和主要 wiki 未找到）。
+- 经核实彩蛋清单（已打开官方、评测和主要 wiki 未找到）。
 - 全球各时区精确开卖钟点（官方只有图，文字未完整抽出）。
-- Metacritic 分数（本轮未打开该页）。
+- Metacritic 分数（未打开该页）。
 
 亦见 `SOURCES.md` 的冲突项：约 200 年 vs“数十年”；Crusade 日程；Last Stand companion 栏数。
 

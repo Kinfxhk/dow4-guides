@@ -1,6 +1,6 @@
 # Dawn of War（2004）— Tartarus 戰役總覽
 
-來源：對應 Fandom 關卡頁（見各檔文末）。打開時間：2026-12-01 上午（香港時間）。以下打法是社區 walkthrough（多數以 Insane 視角），不是官方唯一最優解。
+以下打法是社區 walkthrough（多數以 Insane 視角），不是官方唯一最優解。
 
 ## 模式特點
 

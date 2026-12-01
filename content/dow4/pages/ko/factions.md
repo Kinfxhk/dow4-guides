@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 공식의 동급 진영은 네 개입니다. Dark Angels는 Space Marines의 플레이 가능한 하위 세력이며, 다섯 번째 동급 진영이 아닙니다. Astra Militarum은 프롤로그에 등장합니다. 캠페인과 멀티는 따로 밸런스를 맞추며, 공식은 이야기 때문에 캠페인에서 유닛을 더 강하게 만들 수 있다고 합니다.
 
-출처: https://www.deepsilver.com/games/dawn-of-war-iv  
+출처: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Space Marines（Blood Ravens와 Dark Angels）
@@ -22,7 +22,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 공식 스토리 글: 더 유연한 Blood Ravens, 또는 충격과 위력을 중시하고 Deathwing（느리지만 벌이 크고, 파워 피스트로 중장갑을 부숨）과 Ravenwing（치고 빠지기） 정예를 가진 Dark Angels를 고를 수 있습니다. 두 Chapter는 많은 유닛을 공유하며, 차이는 주로 커맨더입니다. Astoran은 터미네이터 갑주로 Deathwing을 이끌고, Ezrael은 Ravenwing 바이크와 함께 기습합니다.
 
-출처: https://www.deepsilver.com/games/dawn-of-war-iv  
+출처: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 
 ## Orks
@@ -35,14 +35,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 
 공식과 Steam 소개: 시리즈 첫 등장. Steam은 번체 「機械修會」, 간체 「机械修会」, 일본어 「帝国技術局（アデプトゥス・メカニカス）」, 한국어 「아뎁투스 메카니쿠스」. 초반에 Noosphere Network를 탄탄히 짓고 핵심 자원 지점으로 확장하세요. Noosphere Level이 연구와 업그레이드를 엽니다. Cogitator Relays를 지키세요. 공식은 생산량으로 이들을 이길 수 없다고 경고합니다.
 
-출처: https://www.deepsilver.com/games/dawn-of-war-iv  
+출처: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana
 
 ## Necrons
 
 공식: 필멸의 육체를 기계적 우위로 바꿨고, 약 6,000만 년의 잠에서 깨어납니다. 내구와 Resurrection Galleries로 손실을 회복하고, Power Matrix를 전진시키며 그 안에서 싸우세요. 중후반에는 전위로 느린 이동을 보완합니다. 상처만 입히지 말고 집중 사격으로 처치하라고 나옵니다. 시리즈에서는 Dark Crusade 이후 다시 플레이 가능합니다.
 
-출처: https://www.deepsilver.com/games/dawn-of-war-iv  
+출처: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## 초보자 안내

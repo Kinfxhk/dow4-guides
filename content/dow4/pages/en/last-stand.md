@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## Third-party (community) / Unconfirmed
 
-Official pages opened this round did not name the five launch Commanders. game.wiki lists them under the generic titles Captain, Chaplain, Chronomancer, Technoarcheologist and Warboss, and compiles wave tables, loadout slots, and a map name, Crucible of Blood. That wiki also notes a tension between the official “up to four companion units” wording and three unit slots visible in a trailer loadout screen. **Those details were not checked in-game this pass** and should not be treated as a verified guide.
+Official pages opened did not name the five launch Commanders. game.wiki lists them under the generic titles Captain, Chaplain, Chronomancer, Technoarcheologist and Warboss, and compiles wave tables, loadout slots, and a map name, Crucible of Blood. That wiki also notes a tension between the official “up to four companion units” wording and three unit slots visible in a trailer loadout screen. **Those details were not checked in-game this pass** and should not be treated as a verified guide.
 
 Source: https://game.wiki/dawn-of-war-4/last-stand
 
@@ -36,7 +36,7 @@ Source: https://game.wiki/dawn-of-war-4/last-stand
 
 ## Advanced / hardcore, and a conflict
 
-**[Official]** Experience unlocks wargear, abilities, and units, expanding loadout choices rather than only raising base stats. A Commander can reach level 30 in a session. Five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels; more arrive in free updates. Official pages opened this round **did not** publish a named roster of those five.
+**[Official]** Experience unlocks wargear, abilities, and units, expanding loadout choices rather than only raising base stats. A Commander can reach level 30 in a session. Five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels; more arrive in free updates. Official pages opened **did not** publish a named roster of those five.
 
 **Official vs Third-party conflict:** official pages say up to four companion units per Commander. **[Third-party]** game.wiki notes that a trailer loadout screen appears to show three unit slots, and records that beside the official “up to four.” Keep both, with URLs. This pack did not verify either figure in-game, and does not silently pick a “correct” number.
 

@@ -95,7 +95,6 @@ ARCHIVE = [
     ("series-reviews", "series-reviews.md", False),
     ("controls-hotkeys", "controls-hotkeys.md", False),
     ("equipment", "equipment.md", False),
-    ("research-index", "research-index.md", False),
 ]
 
 AMA_LABEL = {
@@ -697,11 +696,14 @@ SRC_LABEL = re.compile(
     r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*(?P<rest>.*)$",
     re.I,
 )
-URL_FIND = re.compile(r"https?://[A-Za-z0-9\-._~:/?#\[\]@!$&'*+,;=%]+")
+URL_FIND = re.compile(r"https?://[A-Za-z0-9\-._~:/?#\[\]@!$&'*+,;=%()]+")
 
 
 def clean_url(url: str) -> str:
-    return url.rstrip(".,;:，。、)")
+    url = url.rstrip(".,;:，。、")
+    while url.endswith(")") and url.count("(") < url.count(")"):
+        url = url[:-1]
+    return url
 
 
 def url_key(url: str) -> str:
@@ -819,14 +821,12 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
                 look = index + 1
                 while look < len(lines) and lines[look].strip() == "":
                     look += 1
-                if look < len(lines) and (
-                    is_bare_url_line(lines[look]) or (lines[look].strip().startswith("- ") and line_urls(lines[look]))
-                ):
+                if look < len(lines) and is_bare_url_line(lines[look]):
                     block.append(nxt)
                     index += 1
                     continue
                 break
-            if is_bare_url_line(nxt) or (nxt.strip().startswith("- ") and line_urls(nxt)):
+            if is_bare_url_line(nxt):
                 block.append(nxt)
                 index += 1
                 continue
@@ -844,19 +844,6 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
                 page_methods.append(note)
             continue
         if not urls:
-            number = len(sources) + 1
-            sources.append(
-                {
-                    "n": number,
-                    "url": "",
-                    "label": note[:36] or SRC_UI[locale]["heading"],
-                    "when": opened_time(block_text),
-                    "note": note,
-                }
-            )
-            cite_counts[number] = 0
-            _attach_cites(kept, " " + cite_html(number, sources[-1]["label"], next_cite_id(number, cite_counts)))
-            last_numbers = [number]
             continue
         numbers: list[int] = []
         pieces: list[str] = []
@@ -894,39 +881,20 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
     ui = SRC_UI[locale]
     items = []
     for source in sources:
-        when = source["when"]
-        method = source["note"]
-        if when and when in method:
-            when = ""
-        when_html = f'<span class="src-when">{esc(source["when"])}</span>' if when else ""
-        method_html = f'<span class="src-method">{esc(method)}</span>' if method else ""
-        url_html = ""
-        if source["url"]:
-            url_html = (
-                f'<a class="src-url" href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">'
-                f'{esc(source["url"])}</a> '
-            )
+        if not source["url"]:
+            continue
         items.append(
             f'<li id="src-{source["n"]}">'
             f'<a class="src-back" href="#cite-{source["n"]}" aria-label="{esc(source["label"])}">({source["n"]})</a> '
             f'<span class="src-label">{esc(source["label"])}</span> '
-            f"{url_html}{when_html}{method_html}"
+            f'<a class="src-url" href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">{esc(source["url"])}</a>'
             f"</li>"
         )
     listing = f'<ol class="src-list">{"".join(items)}</ol>' if items else ""
-    if page_methods:
-        method_block = "<ul>" + "".join(f"<li>{esc(item)}</li>" for item in page_methods) + "</ul>"
-    else:
-        method_block = (
-            f'<p>{esc(ui["standing"])} '
-            f'<a href="{page_url(locale, "badge-legend")}">{esc(ui["legend"])}</a></p>'
-        )
     note = (
         f'<section class="sources-note" aria-labelledby="page-sources">'
         f'<h2 id="page-sources">{esc(ui["heading"])}</h2>'
         f"{listing}"
-        f'<h3>{esc(ui["method"])}</h3>'
-        f"{method_block}"
         f"</section>"
     )
     return "\n".join(kept).strip() + "\n", note
@@ -1160,11 +1128,11 @@ def claim_flow(locale: str) -> str:
         "ko": [f"단서가 있으나 미조사 → {research}", f"출처는 열었으나 미확인 → {verify}", f"유용하지만 절에 없음 → {organize}"],
     }[locale]
     inbox_label = {
-        "zh-Hant": "收件匣（不是已核實的正文）",
-        "zh-Hans": "收件匣（不是已核实的正文）",
-        "en": "Inbox (not verified guide text)",
-        "ja": "受信箱（確認済み本文ではない）",
-        "ko": "보관함（확인된 본문 아님）",
+        "zh-Hant": "尚未確認的主張（不是已核實的正文）",
+        "zh-Hans": "尚未确认的主张（不是已核实的正文）",
+        "en": "Unconfirmed claims (not verified guide text)",
+        "ja": "未確認の主張（確認済み本文ではない）",
+        "ko": "미확인 주장（확인된 본문 아님）",
     }[locale]
     return (
         f'<div class="flow-wrap"><p class="flow-title">{esc(title)}</p>'
@@ -1304,8 +1272,9 @@ def load_archive() -> dict[str, dict]:
         if spoil:
             article = (
                 f'<details class="spoiler-gate"><summary>{esc(ui["spoiler_summary"])}</summary>'
-                f'<div class="prose">{article}</div></details>'
+                f'<div class="prose">{article}</div>{sources_note}</details>'
             )
+            sources_note = ""
         article = banners + article
         found[slug] = {
             "title": title,
@@ -1512,8 +1481,8 @@ def render_updates(locale: str, pages: dict, archive: dict) -> str:
 
 INBOX_UI = {
     "zh-Hant": {
-        "title": "待核實收件匣",
-        "lead": "此匣與攻略正文分開。每一條都是來源裡的主張，不是已核實的事實。沒有來源 URL 的材料不收。",
+        "title": "待研究、待核實與待整理",
+        "lead": "這些是尚未確認的主張，不是已核實的事實。",
         "empty": "目前沒有項目。",
         "buckets": {
             "research": ("待研究", "inbox-research", "有線索，尚未調查。"),
@@ -1522,8 +1491,8 @@ INBOX_UI = {
         },
     },
     "zh-Hans": {
-        "title": "待核实收件匣",
-        "lead": "此匣与攻略正文分开。每一条都是来源里的主张，不是已核实的事实。没有来源 URL 的材料不收。",
+        "title": "待研究、待核实与待整理",
+        "lead": "这些是尚未确认的主张，不是已核实的事实。",
         "empty": "目前没有项目。",
         "buckets": {
             "research": ("待研究", "inbox-research", "有线索，尚未调查。"),
@@ -1532,8 +1501,8 @@ INBOX_UI = {
         },
     },
     "en": {
-        "title": "Inbox",
-        "lead": "This inbox is separate from the guide. Each row is a claim from a source, not a confirmed fact. Items without a source URL are not listed.",
+        "title": "To research, to verify, and to file",
+        "lead": "These are unconfirmed claims, not verified facts.",
         "empty": "No items.",
         "buckets": {
             "research": ("To research", "inbox-research", "A lead exists and has not been investigated."),
@@ -1542,8 +1511,8 @@ INBOX_UI = {
         },
     },
     "ja": {
-        "title": "受信箱",
-        "lead": "この受信箱は攻略本文とは別です。各行は出典上の主張であり、確認済みの事実ではありません。出典 URL のない材料は載せません。",
+        "title": "調査待ち、照合待ち、整理待ち",
+        "lead": "これらは未確認の主張であり、確認済みの事実ではありません。",
         "empty": "項目はありません。",
         "buckets": {
             "research": ("調査待ち", "inbox-research", "手がかりがあり、まだ調べていません。"),
@@ -1552,8 +1521,8 @@ INBOX_UI = {
         },
     },
     "ko": {
-        "title": "보관함",
-        "lead": "이 함은 공략 본문과 따로입니다. 각 줄은 출처의 주장이며, 확인된 사실이 아닙니다. 출처 URL이 없는 자료는 올리지 않습니다.",
+        "title": "조사 대기, 확인 대기, 정리 대기",
+        "lead": "이것은 확인되지 않은 주장이지, 확인된 사실이 아닙니다.",
         "empty": "항목이 없습니다.",
         "buckets": {
             "research": ("조사 대기", "inbox-research", "단서가 있으나 아직 조사하지 않았습니다."),
@@ -1570,10 +1539,21 @@ def render_inbox(locale: str) -> str:
     items = data.get("items") or []
     if not isinstance(items, list):
         raise SystemExit("content/pending.json items must be a list")
-    def field(value: object) -> str:
+    def field(value: object) -> tuple[str, bool]:
         if isinstance(value, dict):
-            return str(value.get(locale) or value.get(DEFAULT) or "")
-        return str(value or "")
+            own = value.get(locale)
+            if own:
+                return str(own), False
+            fallback = value.get(DEFAULT) or value.get("zh-Hant") or ""
+            return str(fallback), bool(fallback) and locale != "zh-Hant"
+        return str(value or ""), False
+
+    def shown(value: object) -> str:
+        text, borrowed = field(value)
+        if not text:
+            return ""
+        mark = f' <span class="lang-tag">{esc(UI[locale]["zh_tag"])}</span>' if borrowed else ""
+        return esc(text) + mark
 
     grouped = {key: [] for key in ("research", "verify", "organize")}
     for item in items:
@@ -1593,13 +1573,13 @@ def render_inbox(locale: str) -> str:
                     f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(url)}</a> '
                     for url in row["urls"]
                 )
-                author = f'<span>{esc(field(row.get("author")))}</span>' if row.get("author") else ""
+                author = f'<span>{shown(row.get("author"))}</span>' if row.get("author") else ""
                 lis.append(
                     "<li>"
                     f'<time datetime="{esc(row["at"])}">{esc(format_hk(row["at"], locale))}</time> '
-                    f'<span>{esc(field(row.get("claim")))}</span> '
+                    f'<span>{shown(row.get("claim"))}</span> '
                     f"{author}{urls}"
-                    f'<span>{esc(field(row.get("why")))}</span>'
+                    f'<span>{shown(row.get("why"))}</span>'
                     "</li>"
                 )
             body = f'<ul class="inbox-list">{"".join(lis)}</ul>'
@@ -1654,21 +1634,7 @@ def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, in
         f'<li><a href="{page_url(locale, "not-yet-confirmed")}#inbox">{esc(inbox_ui["title"])}</a>'
         f'<ul class="menu-list">{inbox_links}</ul></li>'
     )
-    ref_links += (
-        f'<li><a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a>'
-        + (f' <span class="lang-tag">{esc(ui["zh_tag"])}</span>' if locale != "zh-Hant" else "")
-        + "</li>"
-        f'<li><a href="{BASE}/zh-Hant/site-notes/">{esc(ui["site_notes_label"])}</a>'
-        + (f' <span class="lang-tag">{esc(ui["zh_tag"])}</span>' if locale != "zh-Hant" else "")
-        + "</li>"
-    )
-    nested = (
-        f'<details class="acc"><summary><span class="acc-title">{esc(ui["all_pages"])}</span>'
-        f'<span class="acc-chev" aria-hidden="true"></span></summary>'
-        f'<div class="acc-panel prose">{bits["list_html"]}</div></details>'
-        f'<div class="prose">{bits["sources_html"]}</div>'
-    )
-    panels.append(("reference", f'<ul class="menu-list">{ref_links}</ul>{nested}'))
+    panels.append(("reference", f'<ul class="menu-list">{ref_links}</ul>'))
 
     blocks = []
     for index, (gid, inner) in enumerate(panels):
@@ -1841,8 +1807,7 @@ def footer(locale: str, disclaimer_html: str) -> str:
     return (
         f'<footer class="site-footer"><div class="disclaimer prose">{disclaimer_html}</div>'
         f'<p class="foot-links"><a href="{page_url(locale, "disclaimer")}">{esc(ui["more"])}</a>'
-        f'<a href="{page_url(locale, "badge-legend")}">{esc(UI[locale]["groups"]["reference"])}</a>'
-        f'<a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a></p>'
+        f'<a href="{page_url(locale, "badge-legend")}">{esc(UI[locale]["groups"]["reference"])}</a></p>'
         f'<p class="credit">{esc(ui["credit"])} '
         f'<a href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">@sc2nohope</a></p>'
         f'<p class="foot-small">{esc(ui["footer_note"])}</p></footer>'
@@ -2219,33 +2184,7 @@ def build() -> None:
         )
         remember(locale, ui["groups"]["archive"], f"{BASE}/{locale}/archive/", [], hub_plain, ui["groups"]["archive"])
 
-        for stub_slug, stub_key, target in (
-            ("sources", "sources_stub", f"{BASE}/zh-Hant/sources/"),
-            ("site-notes", "notes_stub", f"{BASE}/zh-Hant/site-notes/"),
-        ):
-            if locale == "zh-Hant":
-                continue
-            stub = (
-                f'<p>{esc(ui[stub_key])}</p><p><a href="{target}">{esc(ui["open_zh"])}</a></p>'
-            )
-            side = accordion(locale, stub_slug, stub_slug, "side", pages, index_bits, archive)
-            drawer = (
-                f'<div id="drawer" class="drawer" hidden><div class="drawer-backdrop" data-close></div>'
-                f'<div class="drawer-panel" role="dialog" aria-modal="true">'
-                f'<button type="button" class="drawer-close" data-close>{esc(ui["close"])}</button>'
-                + accordion(locale, stub_slug, stub_slug, "draw", pages, index_bits, archive)
-                + "</div></div>"
-            )
-            article = (
-                f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
-                f'<article class="article-card"><h1>{esc(stub_slug)}</h1><div class="prose">{stub}</div></article></div></div>'
-            )
-            write(
-                f"{locale}/{stub_slug}/index.html",
-                shell(locale, f'{stub_slug} · {ui["wordmark"]}', ui[stub_key][:180], abs_url(f"{BASE}/{locale}/{stub_slug}/"), top + article + foot + drawer, stub_slug, stub_slug, False),
-            )
-
-    # zh-Hant archive articles + reference docs
+    # zh-Hant archive articles
     ui = UI["zh-Hant"]
     disclaimer = pages["zh-Hant"]["disclaimer"]["html"]
     foot = footer("zh-Hant", disclaimer)
@@ -2283,35 +2222,6 @@ def build() -> None:
             ),
         )
         remember("zh-Hant", page["title"], archive_url(slug), [t for _, t in page["h2s"]], page["plain"], ui["groups"]["archive"])
-
-    for slug, filename, doc_title in (
-        ("sources", CONTENT / "dow4" / "SOURCES.md", "SOURCES"),
-        ("site-notes", CONTENT / "dow4" / "SITE-IA.md", "SITE-IA"),
-    ):
-        raw_doc, sources_note = lift_sources(filename.read_text(encoding="utf-8"), "zh-Hant")
-        article_html, h2s = render_article(raw_doc, "zh-Hant")
-        title = first_h1(raw_doc) or doc_title
-        side = accordion("zh-Hant", slug, slug, "side", pages, index_bits, archive)
-        drawer = (
-            f'<div id="drawer" class="drawer" hidden><div class="drawer-backdrop" data-close></div>'
-            f'<div class="drawer-panel" role="dialog" aria-modal="true">'
-            f'<button type="button" class="drawer-close" data-close>{esc(ui["close"])}</button>'
-            + accordion("zh-Hant", slug, slug, "draw", pages, index_bits, archive)
-            + "</div></div>"
-        )
-        article = (
-            f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
-            f'<article class="article-card"><h1>{esc(title)}</h1>'
-            + toc_html(h2s, "zh-Hant")
-            + f'<div class="prose">{article_html}</div>'
-            + sources_note
-            + "</article></div></div>"
-        )
-        write(
-            f"zh-Hant/{slug}/index.html",
-            shell("zh-Hant", f"{title} · {ui['wordmark']}", desc_from(article_html), abs_url(f"{BASE}/zh-Hant/{slug}/"), top + article + foot + drawer, slug, slug, False),
-        )
-        remember("zh-Hant", title, f"{BASE}/zh-Hant/{slug}/", [t for _, t in h2s], plain_text(article_html), ui["groups"]["reference"])
 
     write("assets/search-index.json", json.dumps(records, ensure_ascii=False, separators=(",", ":")))
     urlset = "\n".join(f"  <url><loc>{esc(u)}</loc></url>" for u in sitemap)
@@ -2582,6 +2492,34 @@ def self_check(pages: dict, archive: dict) -> None:
     assert (DIST / "zh-Hant" / "official-updates" / "index.html").exists()
     assert (DIST / "zh-Hant" / "competitive" / "index.html").exists()
     assert "尚未有已核實資料" in (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
+    forbidden = (
+        "/workspace",
+        "raw/fandom",
+        "METHOD-6h",
+        "ISteamNews",
+        "PullPush",
+        "本輪打開",
+        "核實方法",
+        "建站說明",
+        "研究庫索引",
+        "全部頁面（原清單）",
+        "appid=",
+        "gid=",
+    )
+    leaked = []
+    for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.xml")) + list(DIST.rglob("*.json")):
+        text = path.read_text(encoding="utf-8")
+        for needle in forbidden:
+            if needle in text:
+                leaked.append(f"{path.relative_to(DIST)}:{needle}")
+    assert not leaked, leaked[:12]
+    sample, sample_note = lift_sources("來源：https://en.wikipedia.org/wiki/Foo_(bar)\n", "zh-Hant")
+    assert "Foo_(bar)" in sample_note
+    kept_bullet, _bullet_note = lift_sources(
+        "來源：https://example.com/a\n\n- 這是攻略句，見 https://example.com/b 的說明。\n",
+        "zh-Hant",
+    )
+    assert "這是攻略句" in kept_bullet
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
 
 

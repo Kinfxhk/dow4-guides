@@ -18,9 +18,9 @@ The site and commentary should show a clear “not yet confirmed” state for th
 - An official full hotkey list, and whether beta complaints about missing modern RTS keys were addressed at launch.
 - Official real names for the five launch Last Stand Commanders, plus a verified wave / map / build guide.
 - Complete unit, wargear and multiplayer balance tables, and a full map list.
-- A verified easter-egg list (none was found in official, review or major wiki pages opened this round).
+- A verified easter-egg list (none was found in official, review or major wiki pages opened).
 - Exact global unlock clock times (official text pointed to a graphic not fully extracted).
-- A Metacritic score (page not opened this round).
+- A Metacritic score (page not opened).
 
 See also the conflicts in `SOURCES.md`: “about 200 years” versus “decades”; Crusade timing; Last Stand companion slot counts.
 

@@ -37,7 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## Beginner: officially named characters (no endings)
 
-Besides the opening relationships, official deep dives also confirm Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, and Ahmnok, and that Gorgutz and Guzcutta are already in conflict at the start of the Ork campaign. For the full commander list and the spelling conflict, see [Commanders and equipment](commanders-equipment.md). The “legendary commander / hero” of the Blood Ravens Story Prologue is **not named** on official pages opened this round; do not fill in Gabriel Angelos.
+Besides the opening relationships, official deep dives also confirm Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, and Ahmnok, and that Gorgutz and Guzcutta are already in conflict at the start of the Ork campaign. For the full commander list and the spelling conflict, see [Commanders and equipment](commanders-equipment.md). The “legendary commander / hero” of the Blood Ravens Story Prologue is **not named** on official pages opened; do not fill in Gabriel Angelos.
 
 ## Advanced: wider lore versus this game’s story
 

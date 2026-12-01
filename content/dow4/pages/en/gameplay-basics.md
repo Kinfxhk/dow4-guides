@@ -15,7 +15,7 @@ updated: 2026-12-01
 
 **[Official]** *Dawn of War IV* is a real-time strategy game: build a base, expand your force, capture and upgrade resource points, and specialise squads with weapons and abilities. Official copy also stresses cover and garrison buildings, the Combat Director (an expanded sync-kill system), and units growing through Unit Veterancy in battle.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 
 ### Why it matters
@@ -29,11 +29,11 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv
 1. Learn capturing points in the campaign prologue or Skirmish against AI before jumping into competitive play. **[Third-party]** A GamesRadar+ review said the standard-difficulty AI was already aggressive. No opened official page said which mode you should play first.
 2. **[Official]** Use cover and, when needed, garrison buildings to keep troops alive.
 3. **[Third-party (review / preview)]** PC Games, GamesRadar+ and TechRadar report that abilities can be set to auto-use with a right-click; boxed enemies are attacked by units suited to them; Space Marines have a retreat order that sends units back to the nearest outpost; auto-reinforcing lost members exists but drains resources on large armies. These are preview/review observations, not entries from an opened official manual.
-4. A complete default hotkey list is **[Unconfirmed]**: no official full manual was found this round. Third-party charts are on [controls.md](controls.md).
+4. A complete default hotkey list is **[Unconfirmed]**: no official full manual was found. Third-party charts are on [controls.md](controls.md).
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
-https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/  
-https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/ 
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/ 
 https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 ## Advanced / hardcore
@@ -48,9 +48,9 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **[Third-party (wiki, preview-build tooltips; not checked in-game)]** game.wiki describes three resources: Space Marines, Orks and Adeptus Mechanicus use Requisition and Power; Necrons use Dominion (see the Power Matrix). Unit cards list a per-minute Supply Cost. For Necrons, a captured Power Node reduces production costs. Upgrading a requisition point can block enemy recapture, raise income, and at higher tiers add a weapon. Some table cells on that wiki are marked ??. **Do not promote this to Official.**
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
-https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/  
-https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ 
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/ 
 https://game.wiki/dawn-of-war-4/resources
 
 ### Faction cores (official deep dives / official site; more on the factions page)
@@ -60,10 +60,10 @@ https://game.wiki/dawn-of-war-4/resources
 - **[Official]** Necrons: many buildings must be placed on the Power Matrix, and buildings also spread it; a larger Matrix yields more Dominion; units on it heal faster and are tougher. Resurrection Galleries can return a chosen unit type for free when it falls. Official advice is to focus fire and kill units outright rather than merely wounding them.
 - **[Official]** Space Marines: elite and expensive; upgrade and reinforce on the field, retreat if needed; reposition with Reserves / Drop Pods and the Thunderhawk Relay. Official versus advice: stretch them across fights, trade efficiently, and cut off Power.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
-https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
-https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus  
-https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus 
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ### Unconfirmed

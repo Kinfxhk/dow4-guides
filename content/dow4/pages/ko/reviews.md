@@ -20,11 +20,11 @@ Very Positive. 「84% of the 1,255 user reviews for this game are positive」. A
 ## 제3자（연 미디어 리뷰）
 
 - PC Gamer（Fraser Brown, 2026-11-30）: **93**. 제목 "The best RTS since StarCraft 2". 테스트 기기 RTX 4090, i9-13900k, 32GB. 대부분 임무 80–100 fps, 일부 초대형 캠페인 전투는 40까지 하락. 주요 불만은 극단적 성능과 UI 색 가독성.
-  https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
+ https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 - GamesRadar+（Joe Chivers, 2026-11-30）: 정성 평은 "Strategic, tough, and very fun – a true successor to the series". 진영 차이와 분량을 칭찬하고 UI와 유닛 식별을 비판. OpenCritic은 4.5／5로 기재. 그 숫자는 이번 라운드 GamesRadar 본문 추출에서 보이지 않았습니다.
-  https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 - PC Games（Tanja Barth, 2026-11-30）: 시리즈 뿌리로의 회귀이며 「우리에게는 올해 최고의 RTS」라고 쓰면서, 긴 로딩과 대규모 전투의 프레임 하락을 강하게 비판. 추출 본문에 숫자 점수는 보이지 않았습니다. 독일어 음성이 없고, 독일어 자막이 가끔 너무 작다고도 합니다.
-  https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/
+ https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/
 
 ## 집계 사이트
 

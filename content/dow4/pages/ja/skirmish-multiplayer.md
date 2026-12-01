@@ -37,16 +37,16 @@ GamesRadar+（2026-11-30）は4タイプを挙げます。Annihilation（敵 HQ 
 
 ## 上級：公式 Battlefield Reports と、タイプ名の食い違い
 
-**【公式】** 1v1 Space Marines vs Orks：マップ支配とテンポ。Space Marines の火力対 Orks の数による雪だるま。  
+**【公式】** 1v1 Space Marines vs Orks：マップ支配とテンポ。Space Marines の火力対 Orks の数による雪だるま。 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-space-marines-vs-orks
 
-**【公式】** 1v1 Annihilation、Orks vs Necrons：対戦設定に言及。Power Matrix はコミュニティ意見を受けて調整された。  
+**【公式】** 1v1 Annihilation、Orks vs Necrons：対戦設定に言及。Power Matrix はコミュニティ意見を受けて調整された。 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons
 
-**【公式】** 2v2 Team Domination：4勢力、Victory Points。  
+**【公式】** 2v2 Team Domination：4勢力、Victory Points。 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-domination
 
-**【公式】** 2v2 Maelstrom PvE（Hard AI）：公式の文言は、チームが「出現する目標を収集して破壊する」（collect and destroy objectives as they appear）というものです。  
+**【公式】** 2v2 Maelstrom PvE（Hard AI）：公式の文言は、チームが「出現する目標を収集して破壊する」（collect and destroy objectives as they appear）というものです。 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
 **【第三者】** GamesRadar+ は4タイプを Annihilation（敵 HQ 破壊）、Maelstrom（出現目標の先取り。レビューは目玉とする）、Domination（戦略地点の確保）、Defense（本拠の防衛）と名付け、地図名 Lost Plateau にも触れます。公式の「4つのゲームタイプ」は、本ラウンドで開いた公式本文では同じ短い名称一覧としては定義されていません。**【公式】対【第三者】：** 公式の Maelstrom は「出現する目標を収集して破壊」；レビューは「相手より先に確保」に寄ります。両方を残し、公式文をレビュー文で置き換えないでください。

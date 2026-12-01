@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 - Skirmish: choose the map, factions, difficulty and more, to practise or play custom battles.
 - Multiplayer at launch supports 1v1, 2v2 and 3v3.
-- Official copy says the campaign, Last Stand, Skirmish and multiplayer all support co-op (a general statement; no complete rulebook was opened this round).
+- Official copy says the campaign, Last Stand, Skirmish and multiplayer all support co-op (a general statement; no complete rulebook was opened).
 - Online play uses 30 multiplayer maps.
 - Warhammer Community: Skirmish has dozens of customisable settings, **four game types**, and support for up to five AI opponents.
 
@@ -23,13 +23,13 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## Third-party (named review)
 
-GamesRadar+ (30 November 2026) names four types: Annihilation (destroy enemy HQs), Maelstrom (contest spawning objectives; the review’s standout), Domination (capture and hold strategic points), and Defense (protect your base against waves). It also names a map, Lost Plateau. Official “four game types” were not individually named in the official prose opened this round, so the type names are attributed to the review.
+GamesRadar+ (30 November 2026) names four types: Annihilation (destroy enemy HQs), Maelstrom (contest spawning objectives; the review’s standout), Domination (capture and hold strategic points), and Defense (protect your base against waves). It also names a map, Lost Plateau. Official “four game types” were not individually named in the official prose opened, so the type names are attributed to the review.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## Not yet confirmed
 
-A complete map list, the competitive meta, and a balance-patch table were not verified from official documents this round. The PC Games review said the testers had only played small multiplayer sessions and would not give a final verdict yet. Beta and Reddit impressions may already be outdated.
+A complete map list, the competitive meta, and a balance-patch table were not verified from official documents. The PC Games review said the testers had only played small multiplayer sessions and would not give a final verdict yet. Beta and Reddit impressions may already be outdated.
 
 ## Beginner
 
@@ -37,19 +37,19 @@ A complete map list, the competitive meta, and a balance-patch table were not ve
 
 ## Advanced: official Battlefield Reports, and a wording conflict
 
-**[Official]** 1v1 Space Marines vs Orks: map control and pace; Space Marine firepower versus an Ork numbers snowball.  
+**[Official]** 1v1 Space Marines vs Orks: map control and pace; Space Marine firepower versus an Ork numbers snowball. 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-space-marines-vs-orks
 
-**[Official]** 1v1 Annihilation, Orks vs Necrons: match settings are discussed; the Power Matrix was adjusted after community feedback.  
+**[Official]** 1v1 Annihilation, Orks vs Necrons: match settings are discussed; the Power Matrix was adjusted after community feedback. 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons
 
-**[Official]** 2v2 Team Domination: all four factions, Victory Points.  
+**[Official]** 2v2 Team Domination: all four factions, Victory Points. 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-domination
 
-**[Official]** 2v2 Maelstrom PvE (Hard AI): official wording is that teams must collect and destroy objectives as they appear.  
+**[Official]** 2v2 Maelstrom PvE (Hard AI): official wording is that teams must collect and destroy objectives as they appear. 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**[Third-party]** GamesRadar+ names four types: Annihilation (destroy the enemy HQ), Maelstrom (race to objectives that spawn; the review calls it a highlight), Domination (hold strategic points), and Defense (hold the base against waves), and mentions a map called Lost Plateau. Official pages opened this round said there are four game types, but did not define that same short name-list in the prose we opened. **Official vs Third-party:** official Maelstrom wording is “collect and destroy objectives as they appear”; the review emphasises capturing them first. Keep both; do not replace the official sentence with the review’s.
+**[Third-party]** GamesRadar+ names four types: Annihilation (destroy the enemy HQ), Maelstrom (race to objectives that spawn; the review calls it a highlight), Domination (hold strategic points), and Defense (hold the base against waves), and mentions a map called Lost Plateau. Official pages opened said there are four game types, but did not define that same short name-list in the prose we opened. **Official vs Third-party:** official Maelstrom wording is “collect and destroy objectives as they appear”; the review emphasises capturing them first. Keep both; do not replace the official sentence with the review’s.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

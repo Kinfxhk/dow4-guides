@@ -51,8 +51,8 @@ Fandom 建議的循環（為求額外部署）：佔領 Calderis 全部 Foundry�
 - **Assassinate**：找與殺掉 BOSS；可選或強制
 - **Defend**：守一個戰略資產，擋一波波敵人；第一次防禦強制，之後多數可選
 
-星球方面（由戰略資產討論與社區指南可見，本輪已在 Campaign 頁見到 **Calderis** 作為 Foundry 最多的例子）：戰役在多個星球之間調動。完整星球／地圖表見 https://dow.fandom.com/wiki/Dawn_of_War_II/Locations （已下載，本輪未逐圖寫）。
+星球方面（由戰略資產討論與社區指南可見，已在 Campaign 頁見到 **Calderis** 作為 Foundry 最多的例子）：戰役在多個星球之間調動。完整星球／地圖表見 https://dow.fandom.com/wiki/Dawn_of_War_II/Locations （已下載，未逐圖寫）。
 
-## 逐關最優路線：本輪狀態
+## 逐關最優路線：狀態
 
-結構規則：**實**。可選任務逐關（例如 The Killer Serpent、Hand of the Hive Mind、主線 Boss 關）有高質社區指南線索（Steam「Cracking open Primarch」、舊 blog walkthrough），本輪**未把那些指南全文打開寫成逐關檔**。標為薄–中，6 小時輪優先補。
+結構規則：**實**。可選任務逐關（例如 The Killer Serpent、Hand of the Hive Mind、主線 Boss 關）有高質社區指南線索（Steam「Cracking open Primarch」、舊 blog walkthrough），**未把那些指南全文打開寫成逐關檔**。標為薄–中，優先補。

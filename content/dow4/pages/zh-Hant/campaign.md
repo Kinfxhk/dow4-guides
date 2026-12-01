@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 第三方（社區）／尚未確認
 
-dow4.wiki 與 game.wiki 列出戰役標題、分支規則，甚至完整任務表與數量。這些**未經本輪在遊戲內核對**，不要當成官方攻略。wiki 提到的 Manufactorum Complex／Hive City 取捨，該站稱為官方例子，但本輪已打開官方正文未找到原句，標「未獨立核實」。官方未公布每條戰役的準確關數與總遊玩時數。最優路線：**尚未確認**。
+dow4.wiki 與 game.wiki 列出戰役標題、分支規則，甚至完整任務表與數量。這些**未經在遊戲內核對**，不要當成官方攻略。wiki 提到的 Manufactorum Complex／Hive City 取捨，該站稱為官方例子，但已打開官方正文未找到原句，標「未獨立核實」。官方未公布每條戰役的準確關數與總遊玩時數。最優路線：**尚未確認**。
 
 來源：https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign

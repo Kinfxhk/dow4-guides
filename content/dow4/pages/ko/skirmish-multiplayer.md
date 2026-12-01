@@ -37,16 +37,16 @@ GamesRadar+（2026-11-30）는 네 유형을 지목합니다. Annihilation（적
 
 ## 고급: 공식 Battlefield Reports, 그리고 유형 이름 충돌
 
-**【공식】** 1v1 Space Marines vs Orks: 맵 장악과 템포. Space Marines 화력 대 Orks 물량 눈덩이.  
+**【공식】** 1v1 Space Marines vs Orks: 맵 장악과 템포. Space Marines 화력 대 Orks 물량 눈덩이. 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-space-marines-vs-orks
 
-**【공식】** 1v1 Annihilation, Orks vs Necrons: 대전 설정을 다루며, Power Matrix는 커뮤니티 의견으로 조정된 적이 있습니다.  
+**【공식】** 1v1 Annihilation, Orks vs Necrons: 대전 설정을 다루며, Power Matrix는 커뮤니티 의견으로 조정된 적이 있습니다. 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons
 
-**【공식】** 2v2 Team Domination: 네 진영, Victory Points.  
+**【공식】** 2v2 Team Domination: 네 진영, Victory Points. 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-domination
 
-**【공식】** 2v2 Maelstrom PvE（Hard AI）: 공식 문장은 팀이 「나타나는 목표를 수집하고 파괴한다」（collect and destroy objectives as they appear）는 것입니다.  
+**【공식】** 2v2 Maelstrom PvE（Hard AI）: 공식 문장은 팀이 「나타나는 목표를 수집하고 파괴한다」（collect and destroy objectives as they appear）는 것입니다. 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
 **【제3자】** GamesRadar+는 네 유형을 Annihilation（적 HQ 파괴）, Maelstrom（새로 뜨는 목표 선점. 리뷰는 하이라이트로 봄）, Domination（전략 지점 장악）, Defense（기지 방어）로 적고, 맵 이름 Lost Plateau도 언급합니다. 공식의 「네 가지 게임 유형」은 이번 라운드에서 연 공식 본문에서 같은 짧은 이름 목록으로 정의되지 않았습니다. **【공식】 대 【제3자】:** 공식 Maelstrom은 「나타나는 목표를 수집하고 파괴」; 리뷰는 「상대보다 먼저 점령」에 기울입니다. 양쪽을 남기고 공식 문장을 리뷰 문장으로 바꾸지 마세요.
