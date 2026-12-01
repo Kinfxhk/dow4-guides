@@ -49,7 +49,7 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-da
 **[Official]** 2v2 Maelstrom PvE (Hard AI): official wording is that teams must collect and destroy objectives as they appear. 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**[Third-party]** GamesRadar+ names four types: Annihilation (destroy the enemy HQ), Maelstrom (race to objectives that spawn; the review calls it a highlight), Domination (hold strategic points), and Defense (hold the base against waves), and mentions a map called Lost Plateau. Official published pages said there are four game types, but did not define that same short name-list in the published prose. **Official vs Third-party:** official Maelstrom wording is “collect and destroy objectives as they appear”; the review emphasises capturing them first. Keep both; do not replace the official sentence with the review’s.
+**[Third-party]** GamesRadar+ names four types: Annihilation (destroy the enemy HQ), Maelstrom (race to objectives that spawn; the review calls it a highlight), Domination (hold strategic points), and Defense (hold the base against waves), and mentions a map called Lost Plateau. Official published pages said there are four game types, but did not define that same short name-list in the published prose. **Official vs Third-party:** official Maelstrom wording is “collect and destroy objectives as they appear”; the review emphasises capturing them first. Both are shown. This page does not replace the official sentence with the review’s.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

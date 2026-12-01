@@ -32,7 +32,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 초보자 안내
 
-**【공식】** 플레이어 3명이 협력해 20파를 견딥니다. 각자 무기·장갑·능력을 꾸밀 수 있는 Commander를 조작하고, companion units 최대 4기로 이뤄진 Strike Force를 데려갈 수 있습니다. deployment points는 한정되어 있으므로 커맨더 강화, 추가 유닛, 설치 방어 사이에서 나눠야 합니다. 점수는 클리어 속도, 커맨더가 서 있는 시간, 치료 물자가 있는 지점 장악에서 나옵니다. 시작 방법: 먼저 한 Commander의 편성을 익힌 뒤 팀원과 모이세요. 커뮤니티 웨이브 표를 공식 설명서로 쓰지 마세요.
+**【공식】** 플레이어 3명이 협력해 20파를 견딥니다. 각자 무기·장갑·능력을 꾸밀 수 있는 Commander를 조작하고, companion units 최대 4기로 이뤄진 Strike Force를 데려갈 수 있습니다. deployment points는 한정되어 있으므로 커맨더 강화, 추가 유닛, 설치 방어 사이에서 나눠야 합니다. 점수는 클리어 속도, 커맨더가 서 있는 시간, 치료 물자가 있는 지점 장악에서 나옵니다. 시작 방법: 먼저 한 Commander의 편성을 익힌 뒤 팀원과 모이세요. 커뮤니티 웨이브 표는 공식 설명서가 아닙니다.
 
 ## 고급／하드코어, 그리고 충돌
 
@@ -44,6 +44,6 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 
-**【공식 발언, 제3자 전사】** AMA 2, Elliott: 당시 Last Stand의 조작 가능 커맨더 수는 스커미시／멀티의 진영당 2~4명보다 적었고, 출시 후 기존 커맨더를 더할 계획이었음. Jan: Last Stand는 캠페인만큼 lore에 맞을 필요가 없음. **【공식 대 이 AMA】** 이후 공식 페이지는 출시 때 5명, 네 진영을 아우르고 두 Space Marine Chapter를 포함한다고 함. 양쪽을 남기세요. 세부는 [개발자 AMA](developer-ama.md).
+**【공식 발언, 제3자 전사】** AMA 2, Elliott: 당시 Last Stand의 조작 가능 커맨더 수는 스커미시／멀티의 진영당 2~4명보다 적었고, 출시 후 기존 커맨더를 더할 계획이었음. Jan: Last Stand는 캠페인만큼 lore에 맞을 필요가 없음. **【공식 대 이 AMA】** 이후 공식 페이지는 출시 때 5명, 네 진영을 아우르고 두 Space Marine Chapter를 포함한다고 함. 두 숫자를 모두 적습니다. 이 페이지는 어느 쪽도 맞는 숫자라고 하지 않습니다. 세부는 [개발자 AMA](developer-ama.md).
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

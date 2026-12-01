@@ -13,9 +13,9 @@ updated: 2026-12-01
 
 ## 시기와 동기
 
-**【공식】과【공식】 표현이 다릅니다.** 공식 스토리 글은 사건을 *Dawn of War: Dark Crusade* 약 200년 후로 둡니다. PLAION 홍보문은 「수십 년 후」（decades later）라고 씁니다. 양쪽을 남기고 하나를 고르지 마세요. 이는 인용한 KING Art／Deep Silver 페이지에 있는 이 게임의 공식 스토리 문장입니다. 이는 인용한 페이지에 있는 이 게임의 공식 스토리 문장입니다.
+**【공식】과【공식】 표현이 다릅니다.** 공식 스토리 글은 사건을 *Dawn of War: Dark Crusade* 약 200년 후로 둡니다. PLAION 홍보문은 「수십 년 후」（decades later）라고 씁니다. 양쪽을 모두 적습니다. 이 페이지는 하나를 고르지 않습니다. 이는 인용한 KING Art／Deep Silver 페이지에 있는 이 게임의 공식 스토리 문장입니다. 이는 인용한 페이지에 있는 이 게임의 공식 스토리 문장입니다.
 
- Great Rift 이후 Kronus와 일부 Blood Ravens는 격리됩니다. Cyrus와 Jonah는 Kronus로 향합니다. 공식 한 글은 새 aspirants를 모아 챕터를 재건한다고 하고, 다른 글은 옛 챕터를 찾으려 한다고 합니다. 두 표현을 나란히 적으세요. 그들은 하위 섹터 전체를 위협하는 위험을 발견합니다.
+ Great Rift 이후 Kronus와 일부 Blood Ravens는 격리됩니다. Cyrus와 Jonah는 Kronus로 향합니다. 공식 한 글은 새 aspirants를 모아 챕터를 재건한다고 하고, 다른 글은 옛 챕터를 찾으려 한다고 합니다. 두 표현을 모두 적습니다. 그들은 하위 섹터 전체를 위협하는 위험을 발견합니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv

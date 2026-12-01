@@ -22,7 +22,7 @@ updated: 2026-12-01
 - 공식 출시 시각은 도표입니다. 완전한 문자 시각표는 아직 확인되지 않았습니다.
 - Metacritic 점수（아직 확인하지 못함）.
 
-공식 문장은 나란히 둡니다. 이야기 글은 약 200년 후: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION 글은 수십 년 후: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: 더 새로운 공식 안내는 Year One 무료 업데이트, 이른 글은 출시 때 포함: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: 공식은 companion 최대 4: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . 제3자는 예고편의 3칸: https://game.wiki/dawn-of-war-4/last-stand .
+두 공식 문장을 모두 적습니다. 이야기 글은 약 200년 후: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION 글은 수십 년 후: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: 더 새로운 공식 안내는 Year One 무료 업데이트, 이른 글은 출시 때 포함: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: 공식은 companion 최대 4: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . 제3자는 예고편의 3칸: https://game.wiki/dawn-of-war-4/last-stand .
 
 ## 2025년 말 AMA에서 아직 미결인 항목
 
@@ -33,4 +33,4 @@ updated: 2026-12-01
 - 무작위 진영: 당시 없음. 나중에 추가될 수 있음.
 - 모드／맵 편집: 당시 “stay tuned”. 이후 공식 Year One에 Mission Editor가 있음. 양쪽을 남기고, AMA를 당시 이미 Editor를 발표한 것처럼 고치지 말 것.
 - 전담 은폐 탐지 유닛: 당시 계획 없음.
-- 건설 가능한 수송 유닛: 당시 계획 없음（이후 공식은 Drop Pod／Thunderhawk Relay 등 고유 이동을 말함. 나란히 남길 것）.
+- 건설 가능한 수송 유닛: 당시 계획 없음（이후 공식은 Drop Pod／Thunderhawk Relay 등 고유 이동을 말함. 둘을 함께 적습니다）.

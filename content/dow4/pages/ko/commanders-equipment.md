@@ -28,7 +28,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 제3자（기자 명의 리뷰）
 
-**【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）와 기술 Rad-Bombardment를 적습니다. 공식 「Potentia Delta-9」（공백）와 나란히 두세요. 위키 표기와 공식 표기를 모두 적습니다. 이 페이지는 위키 표기를 공식 이름으로 보지 않으며, 어느 쪽도 오타라고 하지 않습니다.
+**【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）와 기술 Rad-Bombardment를 적습니다. 공식 「Potentia Delta-9」（공백）와 함께 적습니다. 위키 표기와 공식 표기를 모두 적습니다. 이 페이지는 위키 표기를 공식 이름으로 보지 않으며, 어느 쪽도 오타라고 하지 않습니다.
 
 출처: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -41,7 +41,7 @@ https://dow4.wiki/guides/campaign-guide/
 
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 
-**【공식 발언, 제3자 전사】** AMA 1, Jan: 캠페인에서 장비·능력·Stratagems가 해금됨. Stratagems는 해금 후 캠페인 나머지에서 사용 가능. 장비／능력은 매 임무마다 다시 장착하고, 도중 변경은 반드시 자원을 씀. 매 임무는 기본 편성에서 시작. AMA 2, Elliott: 당시 스커미시／멀티에서는 진영마다 **이름 있는 조작 가능 커맨더 2~4명**. Last Stand는 더 적고 출시 후 추가 예정. 커맨더는 다른 유닛처럼 XP를 얻으며 **10단계** Veterancy. 능력 자체에는 레벨이 없고 일부는 배타적. Jan: 캠페인은 lore에 맞아야 하고, 멀티／스커미시／Last Stand는 그렇지 않아도 됨. **【공식 대 이 AMA】** 이후 공식은 출시 Last Stand Commander를 5명이라고 함. 2025년 12월의 「더 적음」과 나란히 두고 한쪽을 고르지 마세요. 세부는 [개발자 AMA](developer-ama.md)와 [라스트 스탠드（Last Stand）](last-stand.md).
+**【공식 발언, 제3자 전사】** AMA 1, Jan: 캠페인에서 장비·능력·Stratagems가 해금됨. Stratagems는 해금 후 캠페인 나머지에서 사용 가능. 장비／능력은 매 임무마다 다시 장착하고, 도중 변경은 반드시 자원을 씀. 매 임무는 기본 편성에서 시작. AMA 2, Elliott: 당시 스커미시／멀티에서는 진영마다 **이름 있는 조작 가능 커맨더 2~4명**. Last Stand는 더 적고 출시 후 추가 예정. 커맨더는 다른 유닛처럼 XP를 얻으며 **10단계** Veterancy. 능력 자체에는 레벨이 없고 일부는 배타적. Jan: 캠페인은 lore에 맞아야 하고, 멀티／스커미시／Last Stand는 그렇지 않아도 됨. **【공식 대 이 AMA】** 이후 공식은 출시 Last Stand Commander를 5명이라고 함. 2025년 12월의 「더 적음」과 함께 적습니다. 이 페이지는 한쪽을 고르지 않습니다. 세부는 [개발자 AMA](developer-ama.md)와 [라스트 스탠드（Last Stand）](last-stand.md).
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

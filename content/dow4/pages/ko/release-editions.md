@@ -49,7 +49,7 @@ Commander Edition에는 본편, 3일 조기 해금, Year One Expansion（Blood R
 
 Aftermath는 본편 이후 Kronus 이야기를 이어갑니다. Warhammer Community는 다섯 번째 진영이 「아직 발표되지 않았다」고 씁니다. 공식은 Prologue에 「전설적인 커맨더／영웅의 귀환」이 있다고 하지만, **이름은 공개되지 않았습니다**.
 
-더 새로운 공식 안내는 **Crusade Mode**, 새 맵, 새 모드, Last Stand 새 Commanders, Mission Editor를 Year One **무료 업데이트**로 일관되게 적습니다. 더 이른 Crusade 기사는 규칙을 자세히 설명하지만, 글 끝은 9월 일정을 쓰고 출시 때 Crusade가 있다고 합니다. **11월 30일 조기 해금판 또는 12월 3일 본편에 Crusade가 이미 들어 있는지는 아직 확인되지 않았습니다.** 규칙은 해당 기사, 시기는 새 Year One 문구를 우선하세요.
+더 새로운 공식 안내는 **Crusade Mode**, 새 맵, 새 모드, Last Stand 새 Commanders, Mission Editor를 Year One **무료 업데이트**로 일관되게 적습니다. 더 이른 Crusade 기사는 규칙을 자세히 설명하지만, 글 끝은 9월 일정을 쓰고 출시 때 Crusade가 있다고 합니다. **11월 30일 조기 해금판 또는 12월 3일 본편에 Crusade가 이미 들어 있는지는 아직 확인되지 않았습니다.** 규칙은 해당 기사, 시기는 새 Year One 문구를 따릅니다.
 
 출처: https://store.steampowered.com/sub/1624417/?l=english 
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/ 

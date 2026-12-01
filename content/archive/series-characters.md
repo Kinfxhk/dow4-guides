@@ -24,13 +24,13 @@ Lexicanum 指出 Tartarus 條目含 **Dawn of War 小說系列**劇透。這些�
 
 ## 之後作品會再見到的人
 
-- **Davian Thule**：Fandom 有專頁（已下載）。Dark Crusade 的 Blood Ravens 指揮官；後入 DoW2。詳情見該頁 https://dow.fandom.com/wiki/Davian_Thule （未全文翻譯）。
-- **Gorgutz 'Ead 'Unter**：Fandom 專頁已下載。Winter Assault／Dark Crusade 等出現的 Ork Warboss；Green Coast Stronghold 打贏後他逃離 Kronus。
-- **Taldeer**：Fandom 專頁已下載。Winter Assault Order 側 Eldar；後續作品再出現。
+- **Davian Thule**：Dark Crusade 的 Blood Ravens 指揮官；後入 DoW2。https://dow.fandom.com/wiki/Davian_Thule
+- **Gorgutz 'Ead 'Unter**：Winter Assault／Dark Crusade 等出現的 Ork Warboss；Green Coast Stronghold 打贏後他逃離 Kronus。
+- **Taldeer**：Winter Assault Order 側 Eldar；後續作品再出現。
 - **Eliphas**：Dark Crusade Chaos 指揮官（Wargear 頁用全名 Eliphas the Inheritor）。
-- **DoW2 小隊**：Force Commander（社區常稱 Aramus，Fandom 有 Aramus 頁）、**Tarkus**、**Avitus**、**Thaddeus**、**Cyrus**、後加入的 **The Ancient**、**Jonah Orion** 等，專頁已下載。Chaos Rising 腐化會改變他們。Retribution SM 線改由 **Apollo Diomedes** 帶領，隊員包括 Martellus、The Ancient（Tarkus）、Cyrus。
+- **DoW2 小隊**：Force Commander（社區常稱 Aramus）、**Tarkus**、**Avitus**、**Thaddeus**、**Cyrus**、後加入的 **The Ancient**、**Jonah Orion** 等。Chaos Rising 腐化會改變他們。Retribution SM 線改由 **Apollo Diomedes** 帶領，隊員包括 Martellus、The Ancient（Tarkus）、Cyrus。
 - **Martellus**：CR 任務「A Brother's Return」顯示他在 Tyranid 之戰後生還，在 Typhon 陣列求救；Retribution 再作為 Techmarine 英雄。
-- **Indrick Boreale**：Soulstorm Blood Ravens 指揮官——尚未公開完整可靠人物專頁，標未能核實細節（只作名字線索）。
+- **Indrick Boreale**：Soulstorm 的 Blood Ravens 指揮官。本頁沒有更完整的人物條目。
 
 ## 補充
 
@@ -38,6 +38,6 @@ Lexicanum 指出 Tartarus 條目含 **Dawn of War 小說系列**劇透。這些�
 - Governor-General Vance Stubbs：https://dow.fandom.com/wiki/Dussala_Precinct
 - Canoness Selena Agna、Living Saint Anais、Confessor Turgenum March：https://dow.fandom.com/wiki/Sama_District
 - Farseer Caerys：https://dow.fandom.com/wiki/Upper_Wastes
-- Lord Firaeveus Carron：https://dow.fandom.com/wiki/Lands_of_Solitude 對白節有「Rhinos / metal boxes」一段；強關本身見 https://dow.fandom.com/wiki/Peninsula_of_Iseult
-- Commander Or'es'Ka：Nan Yanoi／Peninsula 對白節
-- Archon Tahril（文中並提及 Asdrubael Vect、Haemonculus Grumenael）：https://dow.fandom.com/wiki/Lacunae
+- Lord Firaeveus Carron：https://dow.fandom.com/wiki/Lands_of_Solitude 有「Rhinos / metal boxes」一段；強關本身見 https://dow.fandom.com/wiki/Peninsula_of_Iseult
+- Commander Or'es'Ka：見 Nan Yanoi／Peninsula。
+- Archon Tahril，並寫到 Asdrubael Vect、Haemonculus Grumenael：https://dow.fandom.com/wiki/Lacunae

@@ -29,7 +29,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 官方写有四个“机制上相异”的阵营，各自拥有战役，再汇入同一主线：Space Marines、Orks、Necrons，以及系列首次登场的 Adeptus Mechanicus（Steam 简中短介译“机械修会”）。
 
-Dark Angels 是 Space Marines 的可玩子阵营（Chapter），不要算成第五个对等阵营。Astra Militarum 出现在序章，也不属于上市的四个阵营。
+Dark Angels 是 Space Marines 的可玩子阵营（Chapter），不是第五个对等阵营。Astra Militarum 出现在序章，也不属于上市的四个阵营。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://store.steampowered.com/app/2272360/?l=schinese

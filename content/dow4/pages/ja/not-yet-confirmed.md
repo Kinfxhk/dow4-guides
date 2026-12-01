@@ -22,7 +22,7 @@ updated: 2026-12-01
 - 公式の発売時刻は図です。完全な文字の時刻表はまだ確認できていません。
 - Metacritic の点数（未確認）。
 
-公式の文言は並べたままです。物語記事は約200年後：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 。PLAION は数十年後：https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 。Crusade：新しい公式案内は Year One の無料更新、早い記事は発売時からと書きます：https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv 。Last Stand：公式は companion 最大4：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand 。第三者は予告の3枠：https://game.wiki/dawn-of-war-4/last-stand 。
+二つの公式の文言を両方記します。物語記事は約200年後：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 。PLAION は数十年後：https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 。Crusade：新しい公式案内は Year One の無料更新、早い記事は発売時からと書きます：https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv 。Last Stand：公式は companion 最大4：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand 。第三者は予告の3枠：https://game.wiki/dawn-of-war-4/last-stand 。
 
 ## 2025年末の AMA では未決のままの項目
 
@@ -31,6 +31,6 @@ updated: 2026-12-01
 - リプレイと観戦モード：来るが、発売時か発売後かは当時未定。
 - ランクキュー：質問されたが、保存された回答は可否を明言していない。
 - ランダム勢力：当時なし。後で追加される可能性。
-- Mod／マップ編集：当時は “stay tuned”。後の公式 Year One に Mission Editor がある。両方を残し、AMA を当時すでに Editor を発表したかのように書き直さない。
+- Mod／マップ編集：当時は “stay tuned”。後の公式 Year One に Mission Editor がある。両方を記します。AMA は当時 Editor を発表していません。
 - 専用ステルス探知ユニット：当時計画なし。
-- 建造可能な輸送ユニット：当時計画なし（後の公式は Drop Pod／Thunderhawk Relay など独自の移動手段を述べる。並べて残す）。
+- 建造可能な輸送ユニット：当時計画なし（後の公式は Drop Pod／Thunderhawk Relay など独自の移動手段を述べる。両方を記します）。

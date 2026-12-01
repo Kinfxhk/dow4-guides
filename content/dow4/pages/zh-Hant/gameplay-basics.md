@@ -7,7 +7,7 @@ updated: 2026-12-01
 
 # 如何玩（核心規則）
 
-> 資料標籤見 [badge-legend.md](badge-legend.md)。本頁先講新手入門，再講進階。未標官方的機制，不要當成官方手冊。
+> 資料標籤見 [badge-legend.md](badge-legend.md)。本頁先講新手入門，再講進階。沒有官方標籤的機制，不是出自官方手冊。
 
 ## 新手入門
 

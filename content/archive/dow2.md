@@ -51,7 +51,7 @@ Fandom 建議的循環（為求額外部署）：佔領 Calderis 全部 Foundry�
 - **Assassinate**：找與殺掉 BOSS；可選或強制
 - **Defend**：守一個戰略資產，擋一波波敵人；第一次防禦強制，之後多數可選
 
-星球方面（由戰略資產討論與社區指南可見，已在 Campaign 頁見到 **Calderis** 作為 Foundry 最多的例子）：戰役在多個星球之間調動。完整星球／地圖表見 https://dow.fandom.com/wiki/Dawn_of_War_II/Locations 。
+戰役在多個星球之間調動。Calderis 是 Automated Foundry 最多的例子。完整星球與地圖表見 https://dow.fandom.com/wiki/Dawn_of_War_II/Locations 。
 
 ## 逐關
 

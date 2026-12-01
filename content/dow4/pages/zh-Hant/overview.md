@@ -29,7 +29,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 官方寫有四個「機械上相異」的派系，各自有戰役，再匯入同一條主線：Space Marines、Orks、Necrons，以及系列首次登場的 Adeptus Mechanicus（Steam 繁中短介譯「機械修會」）。
 
-Dark Angels 是 Space Marines 的可玩子派系（Chapter），不要當成第五個對等派系。Astra Militarum 出現在序章，亦不屬上市四派系。
+Dark Angels 是 Space Marines 的可玩子派系（Chapter），不是第五個對等派系。Astra Militarum 出現在序章，亦不屬上市四派系。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://store.steampowered.com/app/2272360/?l=tchinese

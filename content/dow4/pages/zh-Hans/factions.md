@@ -11,7 +11,7 @@ updated: 2026-12-01
 
 **状态：以官方为主。** 对战提示来自官方网站，属于设计意图而非保证的平衡补丁。
 
-官方有四个机制上相异的阵营。Dark Angels 是 Space Marines 的可玩子阵营，不要算成第五个对等阵营。Astra Militarum 出现在序章。战役与多人分开平衡，官方说过剧情需要可以让单位在战役中更强。
+官方有四个机制上相异的阵营。Dark Angels 是 Space Marines 的可玩子阵营，不是第五个对等阵营。Astra Militarum 出现在序章。战役与多人分开平衡，官方说过剧情需要可以让单位在战役中更强。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe

@@ -7,7 +7,7 @@ updated: 2026-12-01
 
 # 플레이 방법（핵심 규칙）
 
-> 라벨 정의는 [badge-legend.md](badge-legend.md). 이 페이지는 초보자 설명 다음에 고급 내용을 둡니다. 공식으로 표시하지 않은 체계를 공식 설명서로 다루지 마세요.
+> 라벨 정의는 [badge-legend.md](badge-legend.md). 이 페이지는 초보자 설명 다음에 고급 내용을 둡니다. 공식 표시가 없는 체계는 공식 설명서의 내용이 아닙니다.
 
 ## 초보자 안내
 
@@ -46,7 +46,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **【제3자（GamesRadar+ 리뷰）】** 맵에는 Requisition과 Power 노드가 있습니다. 해당 리뷰는 일시 정지는 가능하지만 정지 중에는 명령이나 건설을 할 수 없다고 합니다.
 
-**【제3자（위키, 프리뷰 빌드 tooltip）】** game.wiki는 자원을 세 가지로 적습니다. Space Marines, Orks, Adeptus Mechanicus는 Requisition과 Power, Necrons는 Dominion（Power Matrix 참고）. 유닛 카드에 분당 Supply Cost. Necron이 Power Node를 점령하면 생산 비용이 줄어듭니다. 징용 지점 강화는 적의 재점령을 막고 수입을 올리며, 상위 단계에서는 무기가 붙습니다. 해당 위키의 일부 칸은 ??. **공식으로 올리지 마세요.**
+**【제3자（위키, 프리뷰 빌드 tooltip）】** game.wiki는 자원을 세 가지로 적습니다. Space Marines, Orks, Adeptus Mechanicus는 Requisition과 Power, Necrons는 Dominion（Power Matrix 참고）. 유닛 카드에 분당 Supply Cost. Necron이 Power Node를 점령하면 생산 비용이 줄어듭니다. 징용 지점 강화는 적의 재점령을 막고 수입을 올리며, 상위 단계에서는 무기가 붙습니다. 해당 위키의 일부 칸은 ??. **공식 설명서의 내용이 아닙니다.**
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
@@ -72,7 +72,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 
-**【공식 발언, 제3자 전사】** AMA 1, Jan: 기술을 우클릭해 Auto로 둘 수 있음. 「공격 사각형」으로 고른 적 중에서 상대를 고르게 할 수 있음. 근접은 적을 「묶을」 수 있음. Retreat는 즉시 이탈이지만 잠시 조작을 잃음. Elliott: upkeep가 있음（당시 Requisition만. 스커미시／멀티에서는 선택）. 당시 자원 지점 감쇠 계획은 없음. Power는 DoW2처럼 점령 후 발전기. 은폐는 공격하거나 탐지 범위에 들어갈 때까지 보이지 않고, 드러난 뒤 원거리 피해가 줄어듦. 당시 전담 탐지 유닛은 없고 어떤 유닛이든 탐지 가능. Veterancy는 모든 진영에 있으며 HP와 피해를 올림. AMA 2: Armour 대 Armour Penetration. 관통이 충분하면 피해가 그대로. invulnerable save에 가까운 무효화 기회도 있음. **【공식 대 이 AMA】** 이후 공식 Ork 심층은 Stratagems가 무료라고 함. AMA 1의 Waaagh! 임계값과 무거운 재사용 대기와 나란히 두세요. 세부는 [개발자 AMA](developer-ama.md)와 [진영](factions.md).
+**【공식 발언, 제3자 전사】** AMA 1, Jan: 기술을 우클릭해 Auto로 둘 수 있음. 「공격 사각형」으로 고른 적 중에서 상대를 고르게 할 수 있음. 근접은 적을 「묶을」 수 있음. Retreat는 즉시 이탈이지만 잠시 조작을 잃음. Elliott: upkeep가 있음（당시 Requisition만. 스커미시／멀티에서는 선택）. 당시 자원 지점 감쇠 계획은 없음. Power는 DoW2처럼 점령 후 발전기. 은폐는 공격하거나 탐지 범위에 들어갈 때까지 보이지 않고, 드러난 뒤 원거리 피해가 줄어듦. 당시 전담 탐지 유닛은 없고 어떤 유닛이든 탐지 가능. Veterancy는 모든 진영에 있으며 HP와 피해를 올림. AMA 2: Armour 대 Armour Penetration. 관통이 충분하면 피해가 그대로. invulnerable save에 가까운 무효화 기회도 있음. **【공식 대 이 AMA】** 이후 공식 Ork 심층은 Stratagems가 무료라고 함. 공식 페이지의 Waaagh!와 AMA 1의 설명을 모두 적습니다. 세부는 [개발자 AMA](developer-ama.md)와 [진영](factions.md).
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -22,7 +22,7 @@ The items below are not yet confirmed. This site will not fill them in without a
 - The official release-time page shows a chart. A full text timetable is not yet confirmed.
 - A Metacritic score: not yet confirmed.
 
-Official wordings kept side by side. The story post says about 200 years later: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION copy says decades later: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: newer official copy places it in Year One free updates; an earlier article said it was in at launch: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: official copy says up to 4 companions: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . A third-party page says a trailer showed 3 slots: https://game.wiki/dawn-of-war-4/last-stand .
+Both official wordings are shown. The story post says about 200 years later: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION copy says decades later: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: newer official copy places it in Year One free updates; an earlier article said it was in at launch: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: official copy says up to 4 companions: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . A third-party page says a trailer showed 3 slots: https://game.wiki/dawn-of-war-4/last-stand .
 
 ## Still open in the late-2025 AMAs
 
@@ -31,6 +31,6 @@ These are official statements (third-party Reddit transcriptions) about plans or
 - Replay and observer mode: coming, but launch versus post-launch was unset.
 - Ranked queues: asked, not clearly answered yes or no.
 - Random faction: not present then; might be added later.
-- Modding / mapping: “stay tuned” at the time; later official Year One lists a Mission Editor — keep both, and do not rewrite the AMA as if it had already announced the Editor.
+- Modding / mapping: “stay tuned” at the time; later official Year One lists a Mission Editor — both are shown. The AMA had not announced the Editor.
 - Dedicated stealth detectors: not planned at that time.
 - Buildable transport units: not planned at that time (later official pages describe unique movement such as Drop Pods and the Thunderhawk Relay — keep both).

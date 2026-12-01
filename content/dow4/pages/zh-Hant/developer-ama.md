@@ -77,7 +77,7 @@ updated: 2026-12-01
 5. Necron 建築會擴張領域，答案拿來與 StarCraft 的 creep 比較；佔地圖愈多，資源愈多，單位在領域上亦有加成。佔領資源點未必直接給他們資源，但仍有好處。
 6. 經濟系統在開發中經過反覆調整。
 
-**【官方對這場 AMA】** 較後官方 Ork 深訪寫 Ork Stratagems 免費，並描述按場上 Ork 數量與擊殺填充、可主動觸發的 Waaagh! 槽。把該官方頁與這場 AMA（閾值與冷卻）並列，兩邊都保留。較後官方 Power Matrix／Dominion，以及第三方 game.wiki 所寫「佔領 Power Node 可降低 Necron 生產費」，亦要與第 5 點並列。
+**【官方對這場 AMA】** 較後官方 Ork 深訪寫 Ork Stratagems 免費，並描述按場上 Ork 數量與擊殺填充、可主動觸發的 Waaagh! 槽。該官方頁與這場 AMA（閾值與冷卻）都列出。本頁不拿其中一邊取代另一邊。較後官方 Power Matrix／Dominion，以及第三方 game.wiki 所寫「佔領 Power Node 可降低 Necron 生產費」，也與第 5 點一併列出。
 
 Ork 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
@@ -98,7 +98,7 @@ Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 **【官方陳述，第三方轉寫】** Jan（AMA 1）近戰綁定見上面 Retreat。Elliott：當時沒有計劃可建造的運輸單位；各派會有自己獨特的快速調動方式。較後官方深訪寫 Space Marines 的 Drop Pod 與 Thunderhawk Relay——把這些官方頁與 AMA「當時無可建造運輸」並列。
 
-**【官方陳述，第三方轉寫】** Elliott（AMA 1）：武器配裝／選項不計入當時預期上市「超過 100 個單位與建築」的總數。Jan 隨口補充，若這樣計可能有大約 400。把 400 當成轉寫裡的隨口說法，不要當成第二個官方編制規模。
+**【官方陳述，第三方轉寫】** Elliott（AMA 1）：武器配裝／選項不計入當時預期上市「超過 100 個單位與建築」的總數。Jan 補充：若把那些也算進去，大約是 400。這個 400 是轉寫裡的旁白，不是第二個官方單位數。
 
 **【官方陳述，第三方轉寫】** Elliott 與 Jan（AMA 2）：有些升級會給單位固定數量的特殊武器，有些會升級整隊所有武器。例子：三個 Mega Nobz 可以各選三種武器之一；其他單位可能只有一個模型能用特殊武器。允許範圍被形容為相當接近第 10 版桌面規則。你往往可以加入 Sergeant、Nob、Alpha 之類，通常自帶武器或升級。
 

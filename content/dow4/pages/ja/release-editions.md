@@ -49,7 +49,7 @@ Commander Edition には、本編、3日前の早期解除、Year One Expansion�
 
 Aftermath は本編後の Kronus の物語を続けます。Warhammer Community は第5勢力を「未発表」と書いています。公式は Prologue に「伝説的な指揮官／英雄の帰還」があると述べますが、**名前は公表されていません**。
 
-新しい公式案内は、**Crusade Mode**、新マップ、新モード、Last Stand の新 Commander、Mission Editor を Year One の**無料アップデート**として一貫して挙げます。より早い Crusade 記事はルールを詳しく説明しますが、文末は9月の日程のままで、発売時に Crusade があると書いています。**11月30日の早期解除版または12月3日の本編に Crusade が既に入っているかは未確認です。** ルールは当該記事、時期は新しい Year One の文言を優先してください。
+新しい公式案内は、**Crusade Mode**、新マップ、新モード、Last Stand の新 Commander、Mission Editor を Year One の**無料アップデート**として一貫して挙げます。より早い Crusade 記事はルールを詳しく説明しますが、文末は9月の日程のままで、発売時に Crusade があると書いています。**11月30日の早期解除版または12月3日の本編に Crusade が既に入っているかは未確認です。** ルールは当該記事、時期は新しい Year One の文言に従います。
 
 出典：https://store.steampowered.com/sub/1624417/?l=english 
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/ 

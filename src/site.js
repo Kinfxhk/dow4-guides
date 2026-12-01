@@ -386,6 +386,8 @@
     var follow = blockEl.nextElementSibling;
     while (follow && follow.getBoundingClientRect().height < 2) follow = follow.nextElementSibling;
     var followBottom = follow && !/^H[1-6]$/.test(follow.tagName) ? follow.getBoundingClientRect().bottom : block.bottom;
+    var followBox = follow && !/^H[1-6]$/.test(follow.tagName) ? follow.getBoundingClientRect() : null;
+    var sentenceBox = block;
     var article = blockEl.closest("article") || document.getElementById("content");
     if (article) {
       var walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT, null);
@@ -415,13 +417,16 @@
     function fits(top, left) {
       return top >= edge && top + height <= window.innerHeight - edge && left >= minLeft - 1 && left + width <= window.innerWidth - edge;
     }
-    function hits(top, left) {
-      if (!fits(top, left)) return true;
+    function overlapsZones(top, left) {
       if (side && overlaps(top, left, width, height, side)) return true;
       for (var z = 0; z < zones.length; z++) {
         if (overlaps(top, left, width, height, zones[z])) return true;
       }
       return false;
+    }
+    function hits(top, left) {
+      if (!fits(top, left)) return true;
+      return overlapsZones(top, left);
     }
     var align = Math.min(Math.max(rect.left, minLeft), maxLeft);
     var preferred = [
@@ -452,7 +457,12 @@
             var zone = zones[z];
             var overlapW = Math.min(spot.right, zone.right) - Math.max(spot.left, zone.left);
             var overlapH = Math.min(spot.bottom, zone.bottom) - Math.max(spot.top, zone.top);
-            if (overlapW > 0 && overlapH > 0) area += overlapW * overlapH;
+            if (overlapW > 0 && overlapH > 0) {
+              var onSentence = zone.top < sentenceBox.bottom && zone.bottom > sentenceBox.top && zone.left < sentenceBox.right && zone.right > sentenceBox.left;
+              var onFollow = followBox && zone.top < followBox.bottom && zone.bottom > followBox.top && zone.left < followBox.right && zone.right > followBox.left;
+              var weight = onSentence || onFollow ? 1e9 : 1;
+              area += overlapW * overlapH * weight;
+            }
           }
           if (side && overlaps(top, left, width, height, side)) area += 100000;
           var dist = Math.abs(top - rect.top) + Math.abs(left - rect.left);
@@ -467,10 +477,17 @@
           }
         }
       }
-      chosen = best || partial || { top: Math.max(edge, Math.min(rect.top, maxTop)), left: maxLeft };
+      chosen = best || null;
+      if (!chosen) {
+        var beside = { top: rect.top, left: lineRight + gap };
+        if (beside.left < window.innerWidth - 48 && beside.left >= minLeft && beside.top >= edge && beside.top + height <= window.innerHeight - edge && !overlapsZones(beside.top, beside.left)) {
+          chosen = beside;
+        }
+      }
+      chosen = chosen || partial || { top: Math.max(edge, Math.min(rect.top, maxTop)), left: maxLeft };
     }
     pop.style.top = Math.max(edge, Math.min(chosen.top, maxTop)) + "px";
-    pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
+    pop.style.left = Math.max(chosen.left, minLeft) + "px";
   }
 
   function inBridge(x, y) {

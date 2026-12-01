@@ -2,7 +2,7 @@
 
 ## 模式特別之處
 
-- 第二個非線性戰略戰役，舞台由一顆行星變成 **Kaurava 星系** 多個世界。九族都可玩（DC 七族再加 **Dark Eldar** 同 **Sisters of Battle**）。Blood Ravens 這裡由另一個指揮官帶領（社區／後作常提 Indrick Boreale；Fandom 搜「Boreale」未直接中人物專頁，**未把其全名故事當已核實全文**）。
+- 第二個非線性戰略戰役，舞台由一顆行星變成 **Kaurava 星系** 多個世界。九族都可玩（DC 七族再加 **Dark Eldar** 同 **Sisters of Battle**）。Blood Ravens 這裡由 Force Commander Boreale 帶領。本頁沒有更完整的人物條目。
 - Steam DE：2 至 8 人多人；戰役本身仍是單人戰略地圖。
 - **Ancient Gates**（https://dow.fandom.com/wiki/Soulstorm/Bonuses）：佔領後可以跨行星移動。因為 Warp Storm，這些閘是跨星旅行的**唯一方法**。通常一扇閘連去另外兩扇指定閘（Lacunae 除外）。Dark Eldar 大本營 **Lacunae** 的加成 **Ancient Gate Raiding** 可以無視預設路徑、在所有閘之間自由走。
 - 其他領地有各種戰役加成（收入、單位、特殊能力等），全文見 Bonuses 頁——物品多，以 Bonuses 頁原文為準。
@@ -21,6 +21,6 @@ Fandom「https://dow.fandom.com/wiki/Soulstorm/Stronghold」是 Space Marine **�
 
 ## 補充
 
-另外：Lands of Solitude 頁確認戰役裡的 Blood Ravens 指揮官寫作 Force Commander Boreale（曾受教於 Angelos）。未把此名當已核實全文，現可作有來源的關卡人物名使用，但尚未公開獨立人物傳記頁。
+Lands of Solitude 頁把戰役裡的 Blood Ravens 指揮官寫作 Force Commander Boreale（曾受教於 Angelos）。本頁沒有更完整的人物條目。
 
 DE：2.2.0 更新過 Tau 與 Space Marine stronghold 的英文對白；2.10.3 修過 Tau Stronghold 可能致命的 scar error。

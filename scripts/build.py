@@ -703,11 +703,12 @@ SRC_LABEL = re.compile(
     r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*(?P<rest>.*)$",
     re.I,
 )
-URL_FIND = re.compile(r"https?://[A-Za-z0-9\-._~:/?#\[\]@!$&'*+,;=%()]+")
+URL_FIND = re.compile(r"https?://[^\s<>\[\]\"']+")
+MD_LINK = re.compile(r"\[[^\]]*\]\((https?://[^)\s]+)\)")
 
 
 def clean_url(url: str) -> str:
-    url = url.rstrip(".,;:，。、")
+    url = url.rstrip(".,;:，。、；！？!?）」\"'")
     while url.endswith(")") and url.count("(") < url.count(")"):
         url = url[:-1]
     return url
@@ -884,6 +885,35 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
                 pieces.append(cite_html(number, host_label(url), next_cite_id(number, cite_counts)))
         _attach_cites(kept, " " + " ".join(pieces))
         last_numbers = numbers
+
+    def remember(url: str) -> int:
+        key = url_key(url)
+        if key in by_key:
+            return by_key[key]
+        number = len(sources) + 1
+        by_key[key] = number
+        sources.append(
+            {
+                "n": number,
+                "url": clean_url(url),
+                "label": host_label(url),
+                "when": "",
+                "note": "",
+            }
+        )
+        cite_counts[number] = 0
+        return number
+
+    def cite_for(url: str) -> str:
+        number = remember(url)
+        return cite_html(number, host_label(url), next_cite_id(number, cite_counts))
+
+    def sweep(text: str) -> str:
+        text = MD_LINK.sub(lambda match: cite_for(match.group(1)), text)
+        text = URL_FIND.sub(lambda match: cite_for(match.group(0)), text)
+        return text.replace('</a><a class="cite"', '</a> <a class="cite"')
+
+    kept = [sweep(line) for line in kept]
     ui = SRC_UI[locale]
     items = []
     for source in sources:
@@ -2644,6 +2674,20 @@ def self_check(pages: dict, archive: dict) -> None:
         "未抄",
         "摘到",
         "未核實的逐關",
+        "不要當成",
+        "不要当成",
+        "截到",
+        "已下載",
+        "未全文翻譫",
+        "未全文翻譯",
+        "只作名字",
+        "残してください",
+        "Keep that",
+        "두세요",
+        "남기세요",
+        "마세요",
+        "據 Wikipedia 表整理",
+        "本頁沒有該評",
         "為什麼算新",
         "講的系",
         "这些系",
@@ -2657,6 +2701,22 @@ def self_check(pages: dict, archive: dict) -> None:
             if needle in text:
                 leaked.append(f"{path.relative_to(DIST)}:{needle}")
     assert not leaked, leaked[:12]
+    bare_urls = []
+    for path in DIST.rglob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        if "<article" not in text:
+            continue
+        article = text.split("<article", 1)[-1].split("</article>", 1)[0]
+        article = re.sub(r'<section class="sources-note"[\s\S]*?</section>', "", article)
+        if re.search(r"https?://", article):
+            bare_urls.append(str(path.relative_to(DIST)))
+    assert not bare_urls, bare_urls[:8]
+    published = "\n".join(
+        path.read_text(encoding="utf-8")
+        for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.json"))
+    )
+    assert "尚未確認（網站要有明確狀態" not in published
+    assert "dow4-guides/dow4-guides" not in published
     sample, sample_note = lift_sources("來源：https://en.wikipedia.org/wiki/Foo_(bar)\n", "zh-Hant")
     assert "Foo_(bar)" in sample_note
     assert "badge-pair" in badge_from_plain("公式対この AMA")

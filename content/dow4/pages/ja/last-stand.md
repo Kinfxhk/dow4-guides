@@ -38,7 +38,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【公式】** 経験で wargear、能力、ユニットが解除され、基礎値を上げるだけでなく編成の選択肢を広げます。1セッションで Commander は最大30レベル。発売時は5人の Commander で、4勢力をカバーし Blood Ravens と Dark Angels の両方を含みます。追加は無料更新で入ります。公開の公式ページは、その5人の**実名対応を示していません**。
 
-**【公式】対【第三者】の食い違い：** 公式は Commander ごとに最大4体の companion units と書きます。**【第三者】** game.wiki は予告編の編成画面に3つのユニット欄が見えるとし、公式の「最大4」と併記します。両方を URL 付きで残してください。このページはどちらか一方を「正しい」数字にはしません。
+**【公式】対【第三者】の食い違い：** 公式は Commander ごとに最大4体の companion units と書きます。**【第三者】** game.wiki は予告編の編成画面に3つのユニット欄が見えるとし、公式の「最大4」と併記します。両方の数字を、それぞれ出典つきで記します。このページはどちらか一方を正しい数とはしません。
 
 コミュニティ出典：https://game.wiki/dawn-of-war-4/last-stand
 

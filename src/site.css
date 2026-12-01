@@ -376,6 +376,8 @@ a.is-here, a[aria-current="page"] { color: #fff; font-weight: 700; }
   box-shadow: var(--shadow);
 }
 .prose { overflow-wrap: anywhere; }
+.prose table th, .prose table td { overflow-wrap: normal; word-break: normal; }
+.prose table th { white-space: nowrap; }
 .prose h2 { font-size: 1.45rem; margin: 0 0 0.6rem; }
 .prose h3 { font-size: 1.15rem; margin: 1.1rem 0 0.4rem; color: var(--ink); }
 .prose p, .prose li { color: var(--ink); }

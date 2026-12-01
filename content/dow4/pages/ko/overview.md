@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## 이야기 배경（결말 없음）
 
-**【공식】과【공식】 표현이 다릅니다. 양쪽을 모두 남기고, 하나를 「올바른」 쪽으로 몰래 고르지 마세요.** 공식 스토리 글은 무대가 Kronus이며 *Dawn of War: Dark Crusade* 약 200년 후라고 합니다. PLAION 홍보문은 「수십 년 후」（decades later）라고 씁니다. 둘 다 공식입니다. 이야기에는 Black Library 작가 John French가 참여했습니다. 둘 다 인용한 페이지에 있는 이 게임의 공식 스토리 문장입니다.
+**【공식】과【공식】 표현이 다릅니다. 양쪽을 모두 적습니다. 이 페이지는 하나를 「올바른」 쪽으로 고르지 않습니다.** 공식 스토리 글은 무대가 Kronus이며 *Dawn of War: Dark Crusade* 약 200년 후라고 합니다. PLAION 홍보문은 「수십 년 후」（decades later）라고 씁니다. 둘 다 공식입니다. 이야기에는 Black Library 작가 John French가 참여했습니다. 둘 다 인용한 페이지에 있는 이 게임의 공식 스토리 문장입니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

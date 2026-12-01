@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## 物語の舞台（結末なし）
 
-**【公式】と【公式】の表現が食い違います。両方を残し、一方を「正しい」と黙って選ばないでください。** 公式のストーリー記事では、舞台は Kronus、*Dawn of War: Dark Crusade* の約 200 年後です。PLAION の宣伝文は「数十年後」（decades later）と書きます。どちらも公式です。物語には Black Library の John French が参加しています。いずれも、引用したページにある本作の公式ストーリーの文言です。
+**【公式】と【公式】の表現が食い違います。両方を記します。このページは一方を「正しい」とはしません。** 公式のストーリー記事では、舞台は Kronus、*Dawn of War: Dark Crusade* の約 200 年後です。PLAION の宣伝文は「数十年後」（decades later）と書きます。どちらも公式です。物語には Black Library の John French が参加しています。いずれも、引用したページにある本作の公式ストーリーの文言です。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
