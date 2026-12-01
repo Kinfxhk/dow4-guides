@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-02T04:02:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增序章帝國衛隊沿用初代語音彩蛋線索，以及 Ctrl+Shift+A 全軍選取與 Shift 連選操作回報。",
+        "zh-Hans": "待核实清单新增序章帝国卫队沿用初代语音彩蛋线索，以及 Ctrl+Shift+A 全军选取与 Shift 连选操作回报。",
+        "en": "Added two community verification leads to the unconfirmed list: classic DoW1 Guardsmen voice lines in the prologue, and Ctrl+Shift+A / Shift-click range selection.",
+        "ja": "未確認リストに、序章の帝国防衛軍による初代音声再利用の小ネタ報告と、Ctrl+Shift+A 全選択・Shift 範囲選択の操作報告を追加した。",
+        "ko": "미확인 목록에 프롤로그 제국 방위군의 초대 음성 재사용 제보와 Ctrl+Shift+A 전체 선택·Shift 구간 선택 조작 제보를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-02T02:53:00+08:00",
       "category": "reference",
       "slug": "official-updates",
