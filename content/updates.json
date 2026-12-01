@@ -214,6 +214,20 @@
     {
       "at": "2026-12-01T11:25:00+08:00",
       "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "competitive",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
       "slug": "reviews",
       "scope": "page",
       "note_key": "first"

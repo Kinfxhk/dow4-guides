@@ -276,7 +276,7 @@
   function skip(el) {
     if (!el || el.nodeType !== 1) return false;
     var tag = el.tagName;
-    if (/^H[1-6]$/.test(tag) || tag === "A" || tag === "CODE" || tag === "PRE" || tag === "SCRIPT" || tag === "STYLE" || tag === "BUTTON" || tag === "INPUT" || tag === "TEXTAREA" || tag === "FOOTER" || tag === "HEADER") return true;
+    if (/^H[1-6]$/.test(tag) || tag === "A" || tag === "CODE" || tag === "PRE" || tag === "SCRIPT" || tag === "STYLE" || tag === "BUTTON" || tag === "INPUT" || tag === "TEXTAREA" || tag === "FOOTER" || tag === "HEADER" || tag === "SUMMARY") return true;
     return el.classList.contains("sources-note") || el.classList.contains("cite") || el.classList.contains("term") || el.classList.contains("src-list") || el.classList.contains("term-pop") || el.classList.contains("banner") || el.classList.contains("flow-wrap") || el.classList.contains("chart") || el.classList.contains("official-panel") || el.classList.contains("site-footer") || el.classList.contains("sidebar") || el.classList.contains("drawer");
   }
 
@@ -289,27 +289,30 @@
   function nextMatch(text) {
     var found = null;
     terms.forEach(function (term) {
-      var from = 0;
-      while (from < text.length) {
-        var idx = text.indexOf(term.en, from);
-        if (idx < 0) return;
-        if (boundary(text, idx, term.en.length)) {
-          if (!found || idx < found.idx || (idx === found.idx && term.en.length > found.term.en.length)) {
-            found = { idx: idx, term: term };
-          }
-          return;
+      var needle = term.en || "";
+      var folded = needle.toLowerCase();
+      var length = needle.length;
+      if (!length) return;
+      var last = text.length - length;
+      for (var i = 0; i <= last; i++) {
+        if (text.slice(i, i + length).toLowerCase() !== folded) continue;
+        if (!boundary(text, i, length)) continue;
+        if (!found || i < found.idx || (i === found.idx && length > found.term.en.length)) {
+          found = { idx: i, length: length, term: term };
         }
-        from = idx + 1;
+        return;
       }
     });
     return found;
   }
 
   function wrapText(node) {
-    var found = nextMatch(node.nodeValue || "");
+    var value = node.nodeValue || "";
+    var found = nextMatch(value);
     if (!found) return;
+    var length = found.length || found.term.en.length;
     var rest = found.idx > 0 ? node.splitText(found.idx) : node;
-    var tail = rest.splitText(found.term.en.length);
+    var tail = rest.splitText(length);
     if (found.term.mark && found.term.forms && found.term.forms.length) {
       var span = document.createElement("span");
       span.className = "term";
@@ -318,7 +321,7 @@
       span.setAttribute("aria-expanded", "false");
       span.setAttribute("aria-haspopup", "dialog");
       span.dataset.en = found.term.en;
-      span.textContent = found.term.en;
+      span.textContent = rest.nodeValue;
       rest.parentNode.replaceChild(span, rest);
     }
     if (tail && tail.nodeValue) wrapText(tail);

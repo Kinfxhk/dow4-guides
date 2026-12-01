@@ -25,7 +25,7 @@ python scripts/serve.py
 
 `scripts/build.py` fails if a locale is missing a slug the others have.
 
-GitHub Actions (`.github/workflows/pages.yml`) builds `dist/` and deploys Pages when that workflow is on `main`. Project Pages need the site base `/dow4-guides/`.
+GitHub Actions (`.github/workflows/pages.yml`) builds `dist/` and deploys Pages when that workflow is on `main`. Pull requests to `main` run the build check in `.github/workflows/ci.yml` (`workflow_dispatch` can run it too). Project Pages need the site base `/dow4-guides/`.
 
 ## What the first ship leaves out
 
@@ -36,4 +36,4 @@ GitHub Actions (`.github/workflows/pages.yml`) builds `dist/` and deploys Pages 
 
 ## Fonts
 
-Cinzel, Source Serif 4, and Noto Sans / Noto Serif (TC, SC, JP, KR) via Google Fonts. All are SIL Open Font License. No publisher fonts.
+Libre Baskerville, Barlow, Barlow Condensed, Source Serif 4, and Noto Sans / Noto Serif (TC, SC, JP, KR) via Google Fonts. These are the OFL faces loaded by `src/site.css` and `scripts/build.py`. All are SIL Open Font License. No publisher fonts. Pull requests to `main` are checked by `.github/workflows/ci.yml`.

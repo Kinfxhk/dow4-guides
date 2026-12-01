@@ -72,7 +72,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 
-**【公式発言、第三者の書き起こし】** AMA 1、Jan：能力を右クリックで Auto にできる。「攻撃矩形」で、選んだ敵から相手を選ばせられる。近接は敵を「拘束」できる。Retreat は即座の離脱だが、しばらく操作を失う。Elliott：upkeep がある（当時は Requisition のみ。Skirmish／マルチでは任意）。当時、資源ポイント減衰の計画はなし。Power は DoW2 のように確保後に発電機。ステルスは攻撃するか探知範囲に入るまで不可視で、露見後は遠隔ダメージが減る。当時専用探知ユニットはなく、どのユニットでも探知できる。Veterancy は全勢力にあり、HP とダメージを上げる。AMA 2：Armour 対 Armour Penetration。貫通が足りればフルダメージ。invulnerable save に似た無効化の機会もある。**【公式対この AMA】** 後の公式 Ork 深掘りは Stratagems を無料とする。公式頁の Waaagh! と AMA 1 の記述を両方記します。詳細は [開発者 AMA](developer-ama.md) と [勢力](factions.md)。
+**【公式発言、第三者の書き起こし】** AMA 1、Jan：能力を右クリックで Auto にできる。「攻撃矩形」で、選んだ敵から相手を選ばせられる。近接は敵を「拘束」できる。Retreat は即座の離脱だが、しばらく操作を失う。Elliott：upkeep がある（当時は Requisition のみ。Skirmish／マルチでは任意）。当時、資源ポイント減衰の計画はなし。Power は DoW2 のように確保後に発電機。ステルスは攻撃するか探知範囲に入るまで不可視で、露見後は遠隔ダメージが減る。当時専用探知ユニットはなく、どのユニットでも探知できる。Veterancy は全勢力にあり、HP とダメージを上げる。AMA 2：Armour 対 Armour Penetration。貫通が足りればフルダメージ。invulnerable save に似た無効化の機会もある。**【公式対この AMA】** 後の公式 Ork 深掘りは Stratagems を無料とする。公式ページの Waaagh! と AMA 1 の記述を両方記します。詳細は [開発者 AMA](developer-ama.md) と [勢力](factions.md)。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

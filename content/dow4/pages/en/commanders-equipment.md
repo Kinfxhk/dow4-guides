@@ -17,7 +17,7 @@ Treat campaign squad weapon / ability upgrades as separate from Last Stand Comma
 - Orks: Warboss Gorgutz (Mega Armour; ability “I'm Out of Here”), Beastboss Guzcutta (official: essentially two units in one; a rideable Squigosaur unlocks later in the campaign).
 - Dark Angels: Company Master Astoran (Terminator / Deathwing), Chaplain Ezrael (Ravenwing; Raider-pattern bike).
 - Lion El'Jonson: a small but pivotal playable role, not in every mission.
-- Adeptus Mechanicus (official deep dive): Potentia Delta-9 (Technoarcheologist; official spelling uses a space; can deploy servo-skulls to scout and can lean melee or ranged) and Sek-Ix-23 (Skitarii Marshal; buffs attached and nearby units; officially the only Commander made of multiple models). The campaign asks you to side with a Magos Dominus or break ranks with Potentia. The opened official prose does not give that Magos a personal name.
+- Adeptus Mechanicus (official deep dive): Potentia Delta-9 (Technoarcheologist; official spelling uses a space; can deploy servo-skulls to scout and can lean melee or ranged) and Sek-Ix-23 (Skitarii Marshal; buffs attached and nearby units; officially the only Commander made of multiple models). The campaign asks you to side with a Magos Dominus or break ranks with Potentia. The published official prose does not give that Magos a personal name.
 - Necrons (official deep dive): Chronomancer Thothmek (temporal abilities; seeks power for the dynasty) and Ahmnok (melee claws, little long-range manipulation).
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer

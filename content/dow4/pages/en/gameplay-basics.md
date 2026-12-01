@@ -26,7 +26,7 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv
 
 ### How to start
 
-1. Learn capturing points in the campaign prologue or Skirmish against AI before jumping into competitive play. **[Third-party]** A GamesRadar+ review said the standard-difficulty AI was already aggressive. No opened official page said which mode you should play first.
+1. Learn capturing points in the campaign prologue or Skirmish against AI before jumping into competitive play. **[Third-party]** A GamesRadar+ review said the standard-difficulty AI was already aggressive. No published official page says which mode you should play first.
 2. **[Official]** Use cover and, when needed, garrison buildings to keep troops alive.
 3. **[Third-party (review / preview)]** PC Games, GamesRadar+ and TechRadar report that abilities can be set to auto-use with a right-click; boxed enemies are attacked by units suited to them; Space Marines have a retreat order that sends units back to the nearest outpost; auto-reinforcing lost members exists but drains resources on large armies. These are preview/review observations, not entries from an official manual.
 4. A complete default hotkey list is **[Unconfirmed]**: no official full manual was found. Third-party charts are on [controls.md](controls.md).

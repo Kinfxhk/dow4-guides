@@ -906,6 +906,107 @@ def next_cite_id(number: int, cite_counts: dict[int, int]) -> str:
     return f"cite-{number}" if count == 0 else f"cite-{number}-{count + 1}"
 
 
+def new_source_ledger(start: int = 0) -> dict:
+    """URLs collected for one page. start is the highest src-N already on the page."""
+    return {"sources": [], "by_key": {}, "cite_counts": {}, "next": start}
+
+
+def ledger_cite(ledger: dict, url: str) -> str:
+    cleaned = clean_url(str(url or "").strip())
+    if not cleaned.startswith(("http://", "https://")):
+        return ""
+    key = url_key(cleaned)
+    if key not in ledger["by_key"]:
+        ledger["next"] += 1
+        number = ledger["next"]
+        ledger["by_key"][key] = number
+        ledger["sources"].append(
+            {
+                "n": number,
+                "url": cleaned,
+                "label": host_label(cleaned),
+                "when": "",
+                "note": "",
+            }
+        )
+        ledger["cite_counts"][number] = 0
+    number = ledger["by_key"][key]
+    return cite_html(number, host_label(cleaned), next_cite_id(number, ledger["cite_counts"]))
+
+
+def cite_inline(text: str, ledger: dict) -> str:
+    """Escape prose and replace each URL with a cite. Keep punctuation clean_url strips."""
+    if not text:
+        return ""
+    parts: list[str] = []
+    last = 0
+    for match in URL_FIND.finditer(text):
+        raw = match.group(0)
+        cleaned = clean_url(raw)
+        if cleaned and raw.startswith(cleaned):
+            tail = raw[len(cleaned):]
+        else:
+            cleaned = raw
+            tail = ""
+        parts.append(esc(text[last:match.start()]))
+        cited = ledger_cite(ledger, cleaned)
+        parts.append(cited if cited else esc(raw))
+        parts.append(esc(tail))
+        last = match.end()
+    parts.append(esc(text[last:]))
+    return "".join(parts)
+
+
+def source_item_html(source: dict) -> str:
+    return (
+        f'<li id="src-{source["n"]}">'
+        f'<a class="src-back" href="#cite-{source["n"]}" aria-label="{esc(source["label"])}">({source["n"]})</a> '
+        f'<span class="src-label">{esc(source["label"])}</span> '
+        f'<a class="src-url" href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">{esc(source["url"])}</a>'
+        f"</li>"
+    )
+
+
+def sources_note_html(sources: list[dict], locale: str) -> str:
+    ui = SRC_UI[locale]
+    items = [source_item_html(source) for source in sources if source.get("url")]
+    listing = f'<ol class="src-list">{"".join(items)}</ol>' if items else ""
+    return (
+        f'<section class="sources-note" aria-labelledby="page-sources">'
+        f'<h2 id="page-sources">{esc(ui["heading"])}</h2>'
+        f"{listing}"
+        f"</section>"
+    )
+
+
+def max_src_number(note: str) -> int:
+    nums = [int(item) for item in re.findall(r'id="src-(\d+)"', note or "")]
+    return max(nums) if nums else 0
+
+
+def extend_sources_note(note: str, sources: list[dict], locale: str) -> str:
+    fresh = [source for source in sources if source.get("url")]
+    if not fresh:
+        return note
+    if not note:
+        return sources_note_html(fresh, locale)
+    extra = "".join(source_item_html(source) for source in fresh)
+    if "</ol>" in note:
+        return note.replace("</ol>", extra + "</ol>", 1)
+    listing = f'<ol class="src-list">{extra}</ol>'
+    if "</section>" in note:
+        return note.replace("</section>", listing + "</section>", 1)
+    return note + sources_note_html(fresh, locale)
+
+
+def article_has_bare_url(text: str) -> bool:
+    if "<article" not in text:
+        return False
+    article = text.split("<article", 1)[-1].split("</article>", 1)[0]
+    article = re.sub(r'<section class="sources-note"[\s\S]*?</section>', "", article)
+    return re.search(r"https?://", article) is not None
+
+
 def lift_sources(body: str, locale: str) -> tuple[str, str]:
     """Move source lines out of the prose and into a bottom note."""
     lines = body.splitlines()
@@ -1088,26 +1189,7 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
         return text.replace('</a><a class="cite"', '</a> <a class="cite"')
 
     kept = [sweep(line) for line in kept]
-    ui = SRC_UI[locale]
-    items = []
-    for source in sources:
-        if not source["url"]:
-            continue
-        items.append(
-            f'<li id="src-{source["n"]}">'
-            f'<a class="src-back" href="#cite-{source["n"]}" aria-label="{esc(source["label"])}">({source["n"]})</a> '
-            f'<span class="src-label">{esc(source["label"])}</span> '
-            f'<a class="src-url" href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">{esc(source["url"])}</a>'
-            f"</li>"
-        )
-    listing = f'<ol class="src-list">{"".join(items)}</ol>' if items else ""
-    note = (
-        f'<section class="sources-note" aria-labelledby="page-sources">'
-        f'<h2 id="page-sources">{esc(ui["heading"])}</h2>'
-        f"{listing}"
-        f"</section>"
-    )
-    return "\n".join(kept).strip() + "\n", note
+    return "\n".join(kept).strip() + "\n", sources_note_html(sources, locale)
 
 
 def _attach_cites(kept: list[str], marks: str) -> None:
@@ -1723,10 +1805,14 @@ INBOX_UI = {
 }
 
 
-def render_inbox(locale: str) -> str:
+def render_inbox(locale: str, sources_note: str = "", data: dict | None = None) -> tuple[str, str]:
+    """Inbox HTML plus the page sources note, with pending URLs lifted into that note.
+
+    data overrides content/pending.json so self_check can pass an in-memory list.
+    """
     ui = INBOX_UI[locale]
-    data = json.loads((CONTENT / "pending.json").read_text(encoding="utf-8"))
-    items = data.get("items") or []
+    payload = data if data is not None else json.loads((CONTENT / "pending.json").read_text(encoding="utf-8"))
+    items = payload.get("items") or []
     if not isinstance(items, list):
         raise SystemExit("content/pending.json items must be a list")
     def field(value: object) -> tuple[str, bool]:
@@ -1738,12 +1824,14 @@ def render_inbox(locale: str) -> str:
             return str(fallback), bool(fallback) and locale != "zh-Hant"
         return str(value or ""), False
 
+    ledger = new_source_ledger(max_src_number(sources_note))
+
     def shown(value: object) -> str:
         text, borrowed = field(value)
         if not text:
             return ""
         mark = f' <span class="lang-tag">{esc(UI[locale]["zh_tag"])}</span>' if borrowed else ""
-        return esc(text) + mark
+        return cite_inline(text, ledger) + mark
 
     grouped = {key: [] for key in ("research", "verify", "organize")}
     for item in items:
@@ -1759,17 +1847,18 @@ def render_inbox(locale: str) -> str:
         if rows:
             lis = []
             for row in rows:
-                urls = "".join(
-                    f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(url)}</a> '
-                    for url in row["urls"]
-                )
-                author = f'<span>{shown(row.get("author"))}</span>' if row.get("author") else ""
+                claim_html = shown(row.get("claim"))
+                author = f'<span>{shown(row.get("author"))}</span> ' if row.get("author") else ""
+                cites = " ".join(filter(None, (ledger_cite(ledger, str(url)) for url in row["urls"])))
+                if cites:
+                    cites += " "
+                why_html = shown(row.get("why"))
                 lis.append(
                     "<li>"
                     f'<time datetime="{esc(row["at"])}">{esc(format_hk(row["at"], locale))}</time> '
-                    f'<span>{shown(row.get("claim"))}</span> '
-                    f"{author}{urls}"
-                    f'<span>{shown(row.get("why"))}</span>'
+                    f"<span>{claim_html}</span> "
+                    f"{author}{cites}"
+                    f"<span>{why_html}</span>"
                     "</li>"
                 )
             body = f'<ul class="inbox-list">{"".join(lis)}</ul>'
@@ -1780,13 +1869,14 @@ def render_inbox(locale: str) -> str:
             f'<h3>{badge_span(label, kind)}<span>{esc(label)}</span></h3>'
             f'<p>{esc(blurb)}</p>{body}</section>'
         )
-    return (
+    html_body = (
         f'<section class="inbox" id="inbox" aria-labelledby="inbox-title">'
         f'<h2 id="inbox-title">{esc(ui["title"])}</h2>'
         f'<p>{esc(ui["lead"])}</p>'
         + "".join(blocks)
         + "</section>"
     )
+    return html_body, extend_sources_note(sources_note, ledger["sources"], locale)
 
 
 def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, index_bits: dict, archive: dict) -> str:
@@ -2215,46 +2305,61 @@ def render_official_updates(locale: str) -> tuple[str, str]:
     return render_md(body, locale), note
 
 
-def render_competitive(locale: str) -> tuple[str, str]:
+def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]:
+    """Competitive table plus the page sources note. data overrides content/unit-changes.json."""
     copy = OFFICIAL_COPY[locale]
     heads = "".join(f"<th>{esc(name)}</th>" for name in copy["unit_cols"])
     span = len(copy["unit_cols"])
-    table = (
-        f'<div class="table-wrap"><table><thead><tr>{heads}</tr></thead>'
-        f'<tbody><tr><td colspan="{span}">{esc(copy["empty_units"])}</td></tr></tbody></table></div>'
-    )
-    changes = json.loads((CONTENT / "unit-changes.json").read_text(encoding="utf-8"))
+    if data is None:
+        changes = json.loads((CONTENT / "unit-changes.json").read_text(encoding="utf-8"))
+    else:
+        changes = data
+    ledger = new_source_ledger()
     rows = changes.get("rows") or []
     if rows:
         body_rows = []
         for row in rows:
-            body_rows.append(
-                "<tr>"
-                + "".join(
-                    f"<td>{esc(str(row.get(key, '')))}</td>"
-                    for key in ("unit", "faction", "patch_at", "verdict", "summary", "source")
-                )
-                + "</tr>"
+            cells = "".join(
+                f"<td>{cite_inline(str(row.get(key) or ''), ledger)}</td>"
+                for key in ("unit", "faction", "patch_at", "verdict", "summary", "source")
             )
+            body_rows.append(f"<tr>{cells}</tr>")
         table = (
             f'<div class="table-wrap"><table><thead><tr>{heads}</tr></thead>'
             f"<tbody>{''.join(body_rows)}</tbody></table></div>"
         )
+    else:
+        table = (
+            f'<div class="table-wrap"><table><thead><tr>{heads}</tr></thead>'
+            f'<tbody><tr><td colspan="{span}">{esc(copy["empty_units"])}</td></tr></tbody></table></div>'
+        )
     third_rows = changes.get("third_party") or []
     counter_rows = changes.get("counters") or []
+
+    def bits(*parts: str) -> str:
+        return " ".join(part for part in parts if part)
+
     if third_rows:
         third_html = "<ul>" + "".join(
-            f'<li>{esc(str(row.get("source_name", "")))} '
-            f'<a href="{esc(str(row.get("url", "")))}">{esc(str(row.get("url", "")))}</a> '
-            f'{esc(str(row.get("note", "")))}</li>'
+            "<li>"
+            + bits(
+                cite_inline(str(row.get("source_name") or ""), ledger),
+                ledger_cite(ledger, str(row.get("url") or "")),
+                cite_inline(str(row.get("note") or ""), ledger),
+            )
+            + "</li>"
             for row in third_rows
         ) + "</ul>"
     else:
         third_html = f"<p>{esc(copy['third_note'])}</p>"
     if counter_rows:
         counter_html = "<ul>" + "".join(
-            f'<li>{esc(str(row.get("note", "")))} '
-            f'<a href="{esc(str(row.get("url", "")))}">{esc(str(row.get("url", "")))}</a></li>'
+            "<li>"
+            + bits(
+                cite_inline(str(row.get("note") or ""), ledger),
+                ledger_cite(ledger, str(row.get("url") or "")),
+            )
+            + "</li>"
             for row in counter_rows
         ) + "</ul>"
     else:
@@ -2264,8 +2369,7 @@ def render_competitive(locale: str) -> tuple[str, str]:
         f"<h2>{esc(copy['third'])}</h2>{third_html}"
         f"<h2>{esc(copy['counter'])}</h2>{counter_html}"
     )
-    _body, note = lift_sources("", locale)
-    return html_body, note
+    return html_body, sources_note_html(ledger["sources"], locale)
 
 
 def attach_status_pages(pages: dict) -> None:
@@ -2370,6 +2474,10 @@ def build() -> None:
                 + "</div></div>"
             )
             crumb = ui["groups"].get(group, "")
+            inbox_html = ""
+            sources_note = page.get("sources_note", "")
+            if slug == "not-yet-confirmed":
+                inbox_html, sources_note = render_inbox(locale, sources_note)
             article = (
                 f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
                 f'<article class="article-card">'
@@ -2378,8 +2486,8 @@ def build() -> None:
                 + (f'<p class="updated">{esc(ui["updated"])} {esc(page["updated"])}</p>' if page["updated"] else "")
                 + toc_html(page["h2s"], locale)
                 + f'<div class="prose">{page["html"]}</div>'
-                + (render_inbox(locale) if slug == "not-yet-confirmed" else "")
-                + page.get("sources_note", "")
+                + inbox_html
+                + sources_note
                 + "</article></div></div>"
             )
             body = top + article + foot + drawer
@@ -2658,7 +2766,10 @@ def self_check(pages: dict, archive: dict) -> None:
     assert not emoji_hits, emoji_hits[:8]
     assert "最近更新" in home
     assert "中文改為書面語" in home
-    assert "從這裡開始" not in home.split('id="recent-updates"')[-1].split("<nav")[0]
+    recent = home.split('id="recent-updates"')[-1].split("<nav")[0]
+    assert "從這裡開始" not in recent
+    assert f"{BASE}/zh-Hant/official-updates/" in recent
+    assert f"{BASE}/zh-Hant/competitive/" in recent
     src_prefix = re.compile(r"(?:來源|来源|Source|出典|출처)\s*[:：]\s*https?://", re.I)
     leftover = [str(path.relative_to(DIST)) for path in DIST.rglob("*.html") if src_prefix.search(path.read_text(encoding="utf-8"))]
     assert not leftover, leftover[:8]
@@ -2870,15 +2981,7 @@ def self_check(pages: dict, archive: dict) -> None:
             if needle in text:
                 leaked.append(f"{path.relative_to(DIST)}:{needle}")
     assert not leaked, leaked[:12]
-    bare_urls = []
-    for path in DIST.rglob("*.html"):
-        text = path.read_text(encoding="utf-8")
-        if "<article" not in text:
-            continue
-        article = text.split("<article", 1)[-1].split("</article>", 1)[0]
-        article = re.sub(r'<section class="sources-note"[\s\S]*?</section>', "", article)
-        if re.search(r"https?://", article):
-            bare_urls.append(str(path.relative_to(DIST)))
+    bare_urls = [str(path.relative_to(DIST)) for path in DIST.rglob("*.html") if article_has_bare_url(path.read_text(encoding="utf-8"))]
     assert not bare_urls, bare_urls[:8]
     dead = []
     for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.xml")) + list(DIST.rglob("*.json")):
@@ -3010,6 +3113,104 @@ def self_check(pages: dict, archive: dict) -> None:
     prose_kept, _prose_note = lift_sources("- 核實來源：每條主張下顯示 URL，不是頁腳。\n", "zh-Hant")
     assert "核實" not in prose_kept
     assert "每條主張" not in prose_kept
+    # In-memory tests using sample data (leaves content/pending.json and content/unit-changes.json untouched).
+    cite_re = re.compile(
+        r'<a class="cite" href="#src-(\d+)" id="(cite-\d+(?:-\d+)?)" aria-label="[^"]*">\(\1\)</a>'
+    )
+
+    def unresolved(text: str) -> list[str]:
+        ids = set(re.findall(r'id="(src-\d+)"', text))
+        return [href for href in re.findall(r'href="#(src-\d+)"', text) if href not in ids]
+
+    def duplicate_ids(text: str) -> list[str]:
+        found = re.findall(r'\bid="([^"]+)"', text)
+        return sorted({item for item in found if found.count(item) > 1})
+
+    prior_note = lift_sources("來源：https://example.com/already-there\n", "zh-Hant")[1]
+    pending_sample = {
+        "items": [
+            {
+                "bucket": "research",
+                "at": "2026-12-01T10:00:00+08:00",
+                "claim": {"zh-Hant": "主張見 https://example.com/claim-inline 。"},
+                "author": "tester",
+                "urls": ["https://example.com/pending-a", "https://example.com/pending-b"],
+                "why": "尚未有第二來源。",
+            },
+            {
+                "bucket": "verify",
+                "at": "2026-12-01T11:00:00+08:00",
+                "claim": "較新的主張。",
+                "urls": ["https://example.com/pending-a"],
+                "why": "重複來源應共用編號。",
+            },
+        ]
+    }
+    inbox_html, inbox_note = render_inbox("zh-Hant", prior_note, pending_sample)
+    inbox_page = f"<article>{inbox_html}{inbox_note}</article>"
+    assert inbox_note.count('class="sources-note"') == 1
+    assert "https://example.com/already-there" in inbox_note
+    assert 'id="src-1"' in inbox_note and 'href="#src-2"' in inbox_html
+    inbox_cites = cite_re.findall(inbox_html)
+    assert len(inbox_cites) >= 4, inbox_cites
+    assert inbox_html.count('href="#src-3"') == 2
+    assert 'id="cite-3-2"' in inbox_html
+    assert inbox_note.count('id="src-3"') == 1
+    for url in (
+        "https://example.com/claim-inline",
+        "https://example.com/pending-a",
+        "https://example.com/pending-b",
+    ):
+        assert url in inbox_note, url
+        assert url not in inbox_html, url
+    assert not article_has_bare_url(inbox_page), inbox_page
+    assert not unresolved(inbox_page), unresolved(inbox_page)
+    assert not duplicate_ids(inbox_page), duplicate_ids(inbox_page)
+    bare_inbox, bare_note = render_inbox("zh-Hant", "", pending_sample)
+    assert 'class="sources-note"' in bare_note
+    assert not article_has_bare_url(f"<article>{bare_inbox}{bare_note}</article>")
+    changes_sample = {
+        "rows": [
+            {
+                "unit": "Boyz",
+                "faction": "Orks",
+                "patch_at": "2026-12-01",
+                "verdict": "buff",
+                "summary": "See https://example.com/unit-source.",
+                "source": "https://example.com/unit-source",
+            }
+        ],
+        "third_party": [
+            {
+                "source_name": "Example Tier",
+                "url": "https://example.com/tier",
+                "opened": "2026-12-01",
+                "note": "Named list.",
+            }
+        ],
+        "counters": [
+            {"note": "Shoots back.", "url": "https://example.com/counter"},
+        ],
+    }
+    comp_html, comp_note = render_competitive("zh-Hant", changes_sample)
+    comp_page = f"<article>{comp_html}{comp_note}</article>"
+    comp_cites = cite_re.findall(comp_html)
+    assert len(comp_cites) >= 4, comp_cites
+    assert 'id="cite-1"' in comp_html and 'id="cite-1-2"' in comp_html
+    assert comp_note.count('id="src-1"') == 1
+    assert "https://example.com/unit-source." not in comp_note
+    assert re.search(r"</a>\.", comp_html)
+    for url in (
+        "https://example.com/unit-source",
+        "https://example.com/tier",
+        "https://example.com/counter",
+    ):
+        assert url in comp_note, url
+        assert url not in comp_html, url
+    assert not article_has_bare_url(comp_page), comp_page
+    assert not unresolved(comp_page), unresolved(comp_page)
+    assert not duplicate_ids(comp_page), duplicate_ids(comp_page)
+    assert "尚未有已核實資料" in render_competitive("zh-Hant", {"rows": []})[0]
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
 
 

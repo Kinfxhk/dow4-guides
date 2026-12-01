@@ -33,7 +33,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 
 ## Adeptus Mechanicus
 
-公式および Steam 紹介：シリーズ初登場。Steam は繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카ニ쿠스」。序盤に Noosphere Network を築き、重要な資源点へ伸ばす。Noosphere Level が研究と強化を解放。Cogitator Relays を守れ、とあります。公式は「生産量で勝てない」と注意します。
+公式および Steam 紹介：シリーズ初登場。Steam は繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카니쿠스」。序盤に Noosphere Network を築き、重要な資源点へ伸ばす。Noosphere Level が研究と強化を解放。Cogitator Relays を守れ、とあります。公式は「生産量で勝てない」と注意します。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://store.steampowered.com/app/2272360/?l=japanese
@@ -71,7 +71,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ### Space Marines（公式の深掘り）
 
-**【公式】** Blood Ravens は旧来の募集世界に戻り、戦力が足りない。任務は小さめの衝突、敵後の偵察、精密打撃に寄る。Dark Angels はなお「終末級」の火力を持ち、任務もそれを反映する。指揮官は4人（他勢力より多い）：Cyrus は潜伏／遠隔、Jonah はサイキックス、Ezrael は Raider-pattern bike、Astoran は遅めの Terminator 一人軍隊。Infiltrators と Eliminators は距離を保てば隱形でき、一方は確保、一方は狙撃。ユニットは軌道上の予備から Drop Pod で展開し、Thunderhawk Relay で再配置できる（大きな地図で特に有用）。各指揮官に固有の Stratagem があり、記事は Orbital Strike をゲーム中でも屈指の強さかもしれないとし、Thunderhawk Bombing Run にも触れる。
+**【公式】** Blood Ravens は旧来の募集世界に戻り、戦力が足りない。任務は小さめの衝突、敵後の偵察、精密打撃に寄る。Dark Angels はなお「終末級」の火力を持ち、任務もそれを反映する。指揮官は4人（他勢力より多い）：Cyrus は潜伏／遠隔、Jonah はサイキックス、Ezrael は Raider-pattern bike、Astoran は遅めの Terminator 一人軍隊。Infiltrators と Eliminators は距離を保てばステルス状態になれる、一方は確保、一方は狙撃。ユニットは軌道上の予備から Drop Pod で展開し、Thunderhawk Relay で再配置できる（大きな地図で特に有用）。各指揮官に固有の Stratagem があり、記事は Orbital Strike をゲーム中でも屈指の強さかもしれないとし、Thunderhawk Bombing Run にも触れる。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
