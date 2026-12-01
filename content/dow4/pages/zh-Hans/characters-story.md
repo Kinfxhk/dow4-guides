@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-本页只写官方已公开、而且不涉及结局的设定。社交媒体上流传的结局／Boss 剧透，本包不收录。
+本页只写官方已公开、而且不涉及结局的设定。社交媒体上流传的结局或 Boss 剧透，本页不收录。
 
 ## 时间和动机
 
@@ -41,9 +41,9 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 进阶：局外 lore 对本作成游故事
 
-**【尚未确认／未独立核对】** 本包把以上时间和动机视为**本作成游官方故事**（KING Art／Deep Silver 公开页）。尚未另对照 Games Workshop／Warhammer Community／Black Library 的独立时间线正本，去核对 Great Rift、Kronus、Dark Crusade 与“约 200 年／数十年”在桌面 lore 是否一致。不要用粉丝 wiki 充当官方 lore。
+以上时间和动机是**本作成游官方故事**用字，出自已引用的 KING Art／Deep Silver 页。这不是另外的 Games Workshop 桌面 lore 核对。不要用粉丝 wiki 充当官方 lore。
 
-社交媒体上流传的结局／Boss 剧透，本包不收录。
+社交媒体上流传的结局或 Boss 剧透，本页不收录。
 
 ## 开发者 AMA：Lion、Guilliman、Angelos（官方陈述，第三方转写）
 

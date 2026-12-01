@@ -9,13 +9,13 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-**Status: official.** Prices and Steam labels change. Figures below are as of the the Steam store page on 2026-12-01 (Hong Kong time).
+**Status: official.** Prices and Steam labels change. Figures below are what the Steam store page showed on 2026-12-01 (Hong Kong time).
 
 ## Dates
 
 - Worldwide launch: 3 December 2026.
 - Commander Edition: a 3-day early unlock from 30 November 2026.
-- Pre-load: from 27 November 2026 (official text says pre-load timing follows regional unlock times). Exact local clock times were only in a graphic; **the full timetable was not recovered from the text extract**.
+- Pre-load: from 27 November 2026 (official text says pre-load timing follows regional unlock times). Exact local clock times are on the official chart. The full timetable is not yet confirmed.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times 
 https://www.deepsilver.com/games/dawn-of-war-iv

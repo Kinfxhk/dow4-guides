@@ -11,7 +11,7 @@
 
 Fandom「https://dow.fandom.com/wiki/Soulstorm/Stronghold」是 Space Marine **總部建築**數據（起 HQ、Monastery 升級、可起的單位與熱鍵），**不是**「攻打敵方大本營」關卡攻略。
 
-八個敵對 Stronghold 的逐關打法**薄**：已下載部分 Kaurava 領地頁（Kaurava、Kaurav City、Nan Yanoi、Dussala Precinct 等），未寫成逐關筆記。優先補各族家鄉關。
+這一頁是戰役總覽，不是各族家鄉關的逐關攻略。
 
 來源：
 

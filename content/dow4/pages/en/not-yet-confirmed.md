@@ -9,17 +9,17 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-The site and commentary should show a clear “not yet confirmed” state for the items below, rather than inventing walkthroughs. Update only after in-game checks or official documents.
+The items below are not yet confirmed. This site will not fill them in without a source.
 
 - An official complete campaign mission list, per-campaign counts, optimal routes, and any star / bonus-objective system.
-- Full endings and complete branch consequences (also withheld here to avoid spoilers).
+- Full endings and complete branch outcomes are not listed here, to avoid spoilers.
 - The named “legendary commander/hero” in the Blood Ravens Story Prologue; the Aftermath fifth faction and its release date.
 - Whether Crusade Mode is already in the 30 November 2026 early unlock or the 3 December base game (newer official copy places it in Year One free updates).
 - An official full hotkey list, and whether beta complaints about missing modern RTS keys were addressed at launch.
-- Official real names for the five launch Last Stand Commanders, plus a verified wave / map / build guide.
+- Official real names for the five launch Last Stand Commanders are not yet confirmed. A wave, map, and build guide is not yet available.
 - Complete unit, wargear and multiplayer balance tables, and a full map list.
-- A verified easter-egg list (none was found in official, review or major wiki published pages).
-- Exact global unlock clock times (official text pointed to a graphic not fully extracted).
+- A confirmed easter-egg list is not yet available.
+- The official release-time page shows a chart. A full text timetable is not yet confirmed.
 - A Metacritic score: not yet confirmed.
 
 Official wordings kept side by side. The story post says about 200 years later: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION copy says decades later: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: newer official copy places it in Year One free updates; an earlier article said it was in at launch: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: official copy says up to 4 companions: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . A third-party page says a trailer showed 3 slots: https://game.wiki/dawn-of-war-4/last-stand .

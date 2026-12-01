@@ -16,4 +16,4 @@ Feral 手冊：獨立擴充；單人戰役可指揮該扇區**六個勢力之一
 - 關卡名單：Ladon Swamplands、Ladon Temple Ruins、Argus Settlement、Blood River、Minos Iceworks、Chapter Keep Selenon、Capitol Gardens、Typhon Arena。
 - 該頁寫：《Warhammer 40,000: Space Marine》確認 SM 戰役是 canon（有 Blood Ravens 協助 Ultramarine Captain Titus）。這句是 Wiki 引用另一隻遊戲，解說 canon 時請標明來源層級。
 
-其他五族戰役頁未逐關翻譯，狀態薄–中。
+其他五族沒有逐關攻略。

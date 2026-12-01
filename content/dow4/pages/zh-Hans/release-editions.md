@@ -9,18 +9,18 @@ updated: 2026-12-01
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-**状态：官方。** 价格和 Steam 标签会变化，以下为 2026-12-01（香港时间）所示的记录。
+**状态：官方。** 价格和 Steam 标签会变。以下为 2026-12-01（香港时间）Steam 商店页所示。
 
 ## 档期
 
 - 全球上市：2026 年 12 月 3 日。
 - Commander Edition：提前 3 天解锁，自 2026 年 11 月 30 日起。
-- 预载：2026 年 11 月 27 日起（官方称预载时刻对应各地区解锁时间）。各地精确钟点在官方图表中，文本提取**未得到完整时刻表**。
+- 预载：2026 年 11 月 27 日起（官方称预载时刻对应各地区解锁时间）。各地精确钟点在官方图表。完整时刻表尚未确认。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times 
 https://www.deepsilver.com/games/dawn-of-war-iv
 
-截至 2026-12-01 打开 Steam 时，页面仍写发行日 Dec 3, 2026、约两日后解锁（coming soon）。同时 PLAION（2026-11-30）和 Deep Silver「Commander Edition Out Now」宣布 Commander Edition 已可在 Steam 游玩。请同时写出这两点，不要简化成“已全面上市”或“完全未卖”。
+2026-12-01 的 Steam 商店页仍写发行日 Dec 3, 2026、约两日后解锁（coming soon）。同时 PLAION（2026-11-30）和 Deep Silver「Commander Edition Out Now」宣布 Commander Edition 已可在 Steam 游玩。两边并列，不要简化成“已全面上市”或“完全未卖”。
 
 来源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/ 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 

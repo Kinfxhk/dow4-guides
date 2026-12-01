@@ -13,7 +13,7 @@ This page covers officially published setup only, with no endings. Ending or bos
 
 ## Time and motive
 
-**Official vs Official wording conflict.** An official story post places events some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Keep both; do not pick one as correct. These are official *game-story* phrases; this pack did not open a separate Games Workshop / tabletop timeline primary text for a lore audit.
+**Official vs Official wording conflict.** An official story post places events some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Keep both; do not pick one as correct. These are the game’s official story wording from the cited KING Art / Deep Silver pages. This is not a separate Games Workshop tabletop-lore check.
 
  After the Great Rift, Kronus and part of the Blood Ravens are cut off. Cyrus and Jonah travel to Kronus: one official post says they are recruiting new aspirants to rebuild the Chapter; another says they hope to find their old chapter. Report both wordings. They discover a threat to the whole sub-sector.
 
@@ -43,7 +43,7 @@ Besides the opening relationships, official deep dives also confirm Potentia Del
 
 **[Unconfirmed / not independently audited]** The time and motive above are treated as **official game-story** wording from KING Art / Deep Silver pages. This pack did not separately open a Games Workshop / Warhammer Community / Black Library primary timeline text to check whether the Great Rift, Kronus, Dark Crusade, and “about 200 years / decades later” match tabletop lore. Do not treat a fan wiki as official lore.
 
-Ending or boss spoilers circulating on social media are not repeated in this pack.
+Ending or boss spoilers circulating on social media are not included on this page.
 
 ## Developer AMA: the Lion, Guilliman, and Angelos (official statements, third-party transcription)
 

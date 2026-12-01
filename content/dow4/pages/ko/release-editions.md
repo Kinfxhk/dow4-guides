@@ -9,18 +9,18 @@ updated: 2026-12-01
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [badge-legend.md](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
 
-**상태: 공식.** 가격과 Steam 표시는 변합니다. 아래는 2026-12-01（홍콩 시간）에 연 시점의 기록입니다.
+**상태: 공식.** 가격과 Steam 표시는 변합니다. 아래는 2026-12-01（홍콩 시간）Steam 상점 페이지에 표시된 내용입니다.
 
 ## 일정
 
 - 전 세계 출시: 2026년 12월 3일.
 - Commander Edition: 3일 조기 해금, 2026년 11월 30일부터.
-- 사전 다운로드: 2026년 11월 27일부터（공식은 사전 다운로드 시각이 지역별 해금 시각에 맞다고 설명）. 지역별 정확한 시각은 공식 그래픽에 있으며, 이번 라운드 텍스트 추출에서는**완전한 시각표를 얻지 못했습니다**.
+- 사전 다운로드: 2026년 11월 27일부터（공식은 사전 다운로드 시각이 지역별 해금 시각에 맞다고 설명）. 지역별 정확한 시각은 공식 도표에 있습니다. 완전한 시각표는 아직 확인되지 않았습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times 
 https://www.deepsilver.com/games/dawn-of-war-iv
 
-2026-12-01에 연 Steam 페이지는 출시일을 Dec 3, 2026, 약 이틀 후 해금（coming soon）으로 표시했습니다. 동시에 PLAION（2026-11-30）과 Deep Silver의 「Commander Edition Out Now」는 Commander Edition이 Steam에서 이미 플레이 가능하다고 발표했습니다. 두 사실을 함께 적고, 「완전 출시됨」 또는 「아직 판매 전」으로 줄이지 마세요.
+2026-12-01 Steam 상점 페이지는 출시일을 Dec 3, 2026, 약 이틀 후 해금（coming soon）으로 표시했습니다. 동시에 PLAION（2026-11-30）과 Deep Silver의 「Commander Edition Out Now」는 Commander Edition이 Steam에서 이미 플레이 가능하다고 발표했습니다. 두 사실을 함께 적고, 「완전 출시됨」 또는 「아직 판매 전」으로 줄이지 마세요.
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/ 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 

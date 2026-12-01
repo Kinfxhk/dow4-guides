@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## 時代と動機
 
-**【公式】と【公式】の表現が食い違います。** 公式ストーリー記事は、出来事を *Dawn of War: Dark Crusade* の約200年後とします。PLAION の宣伝文は「数十年後」（decades later）と書きます。両方を残し、一方を正しいと選ばないでください。これは本作の公式ゲームストーリー表現です。本パックは GW／卓上年表の一次資料を別途開いて lore を検証していません。
+**【公式】と【公式】の表現が食い違います。** 公式ストーリー記事は、出来事を *Dawn of War: Dark Crusade* の約200年後とします。PLAION の宣伝文は「数十年後」（decades later）と書きます。両方を残し、一方を正しいと選ばないでください。これは、引用した KING Art／Deep Silver のページにある、本作の公式ストーリーの文言です。別に Games Workshop の卓上 lore を照合したものではありません。
 
 Great Rift の後、Kronus と一部の Blood Ravens は隔てられます。Cyrus と Jonah は Kronus へ向かいます。公式の一文は新 aspirants を募って戦団を再建すると書き、別の一文は旧来の戦団を探す希望と書きます。両方を並記してください。二人はサブセクター全体を脅かす危険に気づきます。
 
@@ -43,7 +43,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 **【未確認／独自照合なし】** 上記の時代と動機は、KING Art／Deep Silver ページによる**本作の公式ゲームストーリー**として扱います。Great Rift、Kronus、Dark Crusade、「約200年／数十年後」が卓上 lore と一致するかは、Games Workshop／Warhammer Community／Black Library の年表一次資料を別途開いて検証していません。ファン wiki を公式 lore にしないでください。
 
-ソーシャルメディアで流れる結末／ボスのネタバレは、本パックでは繰り返しません。
+ソーシャルメディアで流れる結末やボスのネタバレは、このページには書きません。
 
 ## 開発者 AMA：Lion、Guilliman、Angelos（公式発言、第三者の書き起こし）
 

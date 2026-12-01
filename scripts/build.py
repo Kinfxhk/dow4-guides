@@ -204,7 +204,7 @@ UI = {
             "site": "網站",
         },
         "all_pages": "全部頁面（原清單）",
-        "archive_note": "舊作筆記目前只以繁體中文收錄，沒有改寫，也沒有機器翻譯未核對的遊戲內容。",
+        "archive_note": "經典系列目前只有繁體中文。",
         "archive_banner": "這些頁面寫經典系列，不是 Dawn of War IV。",
         "research_banner": "這份索引屬於舊作研究庫。Dawn of War IV 以本站主欄為準；索引裡若寫當時未核對 DoW IV，不要蓋過主欄。",
         "spoiler_summary": "舊作情節（含可能的結局）— 預設摺起",
@@ -248,7 +248,7 @@ UI = {
             "site": "网站",
         },
         "all_pages": "全部页面（原清单）",
-        "archive_note": "系列档案目前只有繁体中文研究笔记。这里不机器翻译未核对的游戏内容。",
+        "archive_note": "经典系列目前只有繁体中文。",
         "archive_banner": "这些页面写经典系列，不是 Dawn of War IV。",
         "research_banner": "这份索引属于旧作研究库。Dawn of War IV 以本站主栏为准。",
         "spoiler_summary": "旧作情节（含可能的结局）— 默认折叠",
@@ -292,7 +292,7 @@ UI = {
             "site": "Site",
         },
         "all_pages": "All pages (source list)",
-        "archive_note": "The classic-series archive is currently Traditional Chinese research notes only. Those game facts are not machine-translated.",
+        "archive_note": "The classic series is currently in Traditional Chinese only.",
         "archive_banner": "These pages cover the classic series, not Dawn of War IV.",
         "research_banner": "This index belongs to the classic-series research set. Dawn of War IV lives in the main guide.",
         "spoiler_summary": "Classic-series plot (may include endings) — collapsed",
@@ -336,7 +336,7 @@ UI = {
             "site": "サイト",
         },
         "all_pages": "全ページ（元の一覧）",
-        "archive_note": "シリーズ資料庫は現在、繁体字中国語の調査ノートのみです。未照合のゲーム内容は機械翻訳していません。",
+        "archive_note": "旧作シリーズは現在、繁体字中国語のみです。",
         "archive_banner": "これらのページは旧作シリーズであり、Dawn of War IV ではありません。",
         "research_banner": "この索引は旧作の調査庫です。Dawn of War IV は主ガイドを見てください。",
         "spoiler_summary": "旧作の筋（結末を含む場合あり）— 折りたたみ",
@@ -380,7 +380,7 @@ UI = {
             "site": "사이트",
         },
         "all_pages": "전체 페이지（원 목록）",
-        "archive_note": "시리즈 자료는 현재 번체 중국어 연구 노트만 있습니다. 대조하지 않은 게임 내용은 기계 번역하지 않았습니다.",
+        "archive_note": "구작 시리즈는 현재 번체 중국어만 있습니다.",
         "archive_banner": "이 페이지는 구작 시리즈이며, Dawn of War IV가 아닙니다.",
         "research_banner": "이 색인은 구작 연구 목록입니다. Dawn of War IV 는 본 가이드를 보세요.",
         "spoiler_summary": "구작 줄거리（결말이 있을 수 있음）— 접힘",
@@ -1105,20 +1105,28 @@ def claim_flow(locale: str) -> str:
         "ko": ("주장을 읽는 법", "공식", "제3자", "미확인", "조사 대기", "확인 대기", "정리 대기", "조사 대기, 확인 대기, 정리 대기는 주장의 상태이며, 공식도 제3자도 아닙니다."),
     }
     title, official, third, unconfirmed, research, verify, organize, note = labels[locale]
-    claim_steps = [official, third, unconfirmed]
-    inbox_steps = [research, verify, organize]
-    inbox_label = {
-        "zh-Hant": "尚未確認的主張（不是已核實的正文）",
-        "zh-Hans": "尚未确认的主张（不是已核实的正文）",
-        "en": "Unconfirmed claims (not verified guide text)",
-        "ja": "未確認の主張（確認済み本文ではない）",
-        "ko": "미확인 주장（확인된 본문 아님）",
+    roots = {
+        "zh-Hant": "一條主張",
+        "zh-Hans": "一条主张",
+        "en": "A claim",
+        "ja": "一つの主張",
+        "ko": "하나의 주장",
     }[locale]
+    arrow = '<span class="chart-arrow" aria-hidden="true"></span>'
+    statuses = "".join(
+        f'<div class="class-row">{arrow}<span class="chart-box">{esc(name)}</span></div>'
+        for name in (research, verify, organize)
+    )
+    branches = (
+        f'<div class="class-row">{arrow}<span class="chart-box">{esc(official)}</span></div>'
+        f'<div class="class-row">{arrow}<span class="chart-box">{esc(third)}</span></div>'
+        f'<div class="class-row">{arrow}<span class="chart-box">{esc(unconfirmed)}</span>'
+        f'<div class="class-split">{statuses}</div>'
+    )
     return (
-        f'<div class="flow-wrap"><p class="flow-title">{esc(title)}</p>'
-        f"{chart_row([esc(step) for step in claim_steps], arrows=False)}"
-        f'<p class="flow-title">{esc(inbox_label)}</p>'
-        f"{chart_row([esc(step) for step in inbox_steps], arrows=False)}"
+        f'<div class="flow-wrap class-flow"><p class="flow-title">{esc(title)}</p>'
+        f'<div class="class-tree"><div class="class-row"><span class="chart-box">{esc(roots)}</span></div>'
+        f'<div class="class-branches">{branches}</div></div>'
         f'<p class="flow-note">{esc(note)}</p></div>'
     )
 
@@ -2374,7 +2382,7 @@ def self_check(pages: dict, archive: dict) -> None:
     assert (DIST / "zh-Hant" / "archive" / "dow1" / "index.html").exists()
     assert "spoiler-gate" in (DIST / "zh-Hant" / "archive" / "series-characters" / "index.html").read_text(encoding="utf-8")
     en_arch = (DIST / "en" / "archive" / "index.html").read_text(encoding="utf-8")
-    assert "not machine-translated" in en_arch
+    assert "Traditional Chinese only" in en_arch
     legend_title = PAGE_TITLES["zh-Hant"]["badge-legend"]
     assert legend_title == "資料標籤"
     assert ">badge-legend.md<" not in home
@@ -2573,6 +2581,25 @@ def self_check(pages: dict, archive: dict) -> None:
         "準備解說",
         "解說必讀",
         "解說用",
+        "解說資料",
+        "本包",
+        "研究筆記",
+        "研究笔记",
+        "研究ノート",
+        "연구 노트",
+        "research notes",
+        "機器翻譯",
+        "机器翻译",
+        "機械翻訳",
+        "기계 번역",
+        "打開 Steam",
+        "文本抽出",
+        "文字擷取",
+        "未完整抽出",
+        "網站與解說",
+        "解說必讀",
+        "優先補",
+        "薄–中",
         "為什麼算新",
         "講的系",
         "这些系",

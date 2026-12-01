@@ -321,30 +321,63 @@
     current = null;
   }
 
+  function overlaps(top, left, width, height, zone) {
+    if (!zone || zone.width < 1 || zone.height < 1) return false;
+    var right = left + width;
+    var bottom = top + height;
+    return !(right <= zone.left || left >= zone.right || bottom <= zone.top || top >= zone.bottom);
+  }
+
   function place() {
     if (!current || pop.hidden) return;
     var rect = current.getBoundingClientRect();
-    var gap = 8;
+    var blockEl = current.closest("p, li, h1, h2, h3, h4, blockquote, td") || current;
+    var block = blockEl.getBoundingClientRect();
+    var next = blockEl.nextElementSibling;
+    var heading = next && /^H[1-6]$/.test(next.tagName) ? next.getBoundingClientRect() : null;
+    var gap = 10;
     var width = pop.offsetWidth;
     var height = pop.offsetHeight;
     var sidebar = document.querySelector(".sidebar");
     var side = null;
     if (sidebar) {
-      var s = sidebar.getBoundingClientRect();
-      if (s.width > 24 && s.height > 24) side = s;
+      var box = sidebar.getBoundingClientRect();
+      if (box.width > 24 && box.height > 24) side = box;
     }
-    var inSide = side && rect.left < side.right && rect.right > side.left;
-    var left = rect.left;
-    if (side && !inSide) left = Math.max(left, side.right + gap);
-    if (left + width > window.innerWidth - 8) left = window.innerWidth - width - 8;
-    if (left < 8) left = 8;
-    var below = rect.bottom + gap;
-    var above = rect.top - height - gap;
-    var top = (below + height <= window.innerHeight - 8) ? below : Math.max(8, above);
-    var covers = top < rect.bottom && top + height > rect.top;
-    if (covers) top = Math.min(below, window.innerHeight - height - 8);
-    pop.style.top = Math.max(8, top) + "px";
-    pop.style.left = left + "px";
+    var minLeft = side ? side.right + gap : 8;
+    var maxLeft = Math.max(minLeft, window.innerWidth - width - 8);
+    var zones = [rect, block];
+    if (heading) zones.push(heading);
+    function clearOf(top, left) {
+      if (top < 8 || top + height > window.innerHeight - 8) return false;
+      if (left < minLeft - 1 || left > maxLeft + 1) return false;
+      if (side && overlaps(top, left, width, height, side)) return false;
+      for (var i = 0; i < zones.length; i++) {
+        if (overlaps(top, left, width, height, zones[i])) return false;
+      }
+      return true;
+    }
+    var left = Math.min(Math.max(rect.left, minLeft), maxLeft);
+    var candidates = [
+      { top: block.bottom + gap, left: left },
+      { top: block.top - height - gap, left: left },
+      { top: Math.max(8, rect.top), left: Math.min(maxLeft, block.right + gap) },
+      { top: block.bottom + gap, left: minLeft }
+    ];
+    var chosen = null;
+    for (var c = 0; c < candidates.length; c++) {
+      if (clearOf(candidates[c].top, candidates[c].left)) {
+        chosen = candidates[c];
+        break;
+      }
+    }
+    if (!chosen) {
+      var top = block.bottom + gap;
+      if (top + height > window.innerHeight - 8) top = Math.max(8, block.top - height - gap);
+      chosen = { top: top, left: minLeft };
+    }
+    pop.style.top = Math.max(8, chosen.top) + "px";
+    pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
   }
 
   function openPop(term) {

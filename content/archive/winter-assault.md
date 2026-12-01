@@ -38,7 +38,7 @@
 
 ## 補充
 
-覆蓋：Order 五關（含兩個結局）與 Disorder 五關（含兩個結局）都有筆記。Trophies（Ork 結局）原文本身是短頁，只有開場，狀態仍是薄。其餘以社區 Insane walkthrough 為準。
+Order 五關（含兩個結局）與 Disorder 五關（含兩個結局）都列在上面。Trophies（Ork 結局）原文很短，只有開場。其餘以社區 Insane walkthrough 為準。
 
 DE 錄影特別注意（官方補丁，詳見 definitive-edition.md）：
 
