@@ -21,33 +21,47 @@
     var el = summary.parentElement;
     var panel = el.querySelector(":scope > .acc-panel");
     if (!panel) return;
+    var closeTimer = 0;
+    var openTimer = 0;
+    function finishClose() {
+      window.clearTimeout(closeTimer);
+      panel.removeEventListener("transitionend", onEnd);
+      el.open = false;
+      panel.style.maxHeight = "";
+    }
+    function onEnd(ev) {
+      if (ev.propertyName !== "max-height") return;
+      finishClose();
+    }
+    function finishOpen() {
+      window.clearTimeout(openTimer);
+      panel.removeEventListener("transitionend", onOpen);
+      panel.style.maxHeight = "none";
+    }
+    function onOpen(ev) {
+      if (ev.propertyName !== "max-height") return;
+      finishOpen();
+    }
     summary.addEventListener("click", function (e) {
       if (reduce) return;
       e.preventDefault();
+      window.clearTimeout(closeTimer);
+      window.clearTimeout(openTimer);
+      panel.removeEventListener("transitionend", onEnd);
+      panel.removeEventListener("transitionend", onOpen);
       if (el.open) {
         panel.style.maxHeight = panel.scrollHeight + "px";
-        requestAnimationFrame(function () {
-          panel.style.maxHeight = "0px";
-        });
-        var onEnd = function (ev) {
-          if (ev.propertyName !== "max-height") return;
-          el.open = false;
-          panel.style.maxHeight = "";
-          panel.removeEventListener("transitionend", onEnd);
-        };
+        void panel.offsetHeight;
+        panel.style.maxHeight = "0px";
         panel.addEventListener("transitionend", onEnd);
+        closeTimer = window.setTimeout(finishClose, 500);
       } else {
         el.open = true;
         panel.style.maxHeight = "0px";
-        requestAnimationFrame(function () {
-          panel.style.maxHeight = panel.scrollHeight + "px";
-        });
-        var onOpen = function (ev) {
-          if (ev.propertyName !== "max-height") return;
-          panel.style.maxHeight = "none";
-          panel.removeEventListener("transitionend", onOpen);
-        };
+        void panel.offsetHeight;
+        panel.style.maxHeight = panel.scrollHeight + "px";
         panel.addEventListener("transitionend", onOpen);
+        openTimer = window.setTimeout(finishOpen, 500);
       }
     });
   });
@@ -100,8 +114,18 @@
     if (index) return Promise.resolve(index);
     if (loading) return loading;
     loading = fetch(BASE + "/assets/search-index.json")
-      .then(function (r) { return r.json(); })
-      .then(function (data) { index = data; return data; });
+      .then(function (r) {
+        if (!r.ok) throw new Error("search");
+        return r.json();
+      })
+      .then(function (data) {
+        index = data;
+        return data;
+      })
+      .catch(function (err) {
+        loading = null;
+        throw err;
+      });
     return loading;
   }
 
