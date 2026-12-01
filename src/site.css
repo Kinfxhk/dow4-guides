@@ -1563,3 +1563,135 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   opacity: 0.9;
   word-break: break-word;
 }
+
+/* Upgraded Warhammer 40K Unit Codex Cards (Portraits, Mode Badges, Stat Bar) */
+.codex-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23.5rem), 1fr));
+  gap: 1rem;
+}
+.codex-card {
+  background: linear-gradient(165deg, #1b0c0e 0%, #110607 100%);
+  border: 1px solid rgba(255, 251, 242, 0.18);
+  border-top: 3px solid var(--steel);
+  border-left: 4px solid var(--steel);
+  border-radius: 4px;
+  padding: 0.95rem 1.05rem 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.codex-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+  border-color: rgba(255, 251, 242, 0.34);
+}
+.codex-card.faction-space-marines { border-top-color: #4f83bd; border-left-color: #4f83bd; }
+.codex-card.faction-orks { border-top-color: #5b9a5b; border-left-color: #5b9a5b; }
+.codex-card.faction-adeptus-mechanicus { border-top-color: #ff2031; border-left-color: #ff2031; }
+.codex-card.faction-necrons { border-top-color: #49b397; border-left-color: #49b397; }
+.codex-card.faction-astra-militarum { border-top-color: #d9a441; border-left-color: #d9a441; }
+
+.codex-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 0.7rem;
+}
+.codex-portrait-wrap {
+  flex: 0 0 88px;
+  width: 88px;
+  height: 88px;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 251, 242, 0.28);
+  background: #0d0405;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+}
+.codex-portrait {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.22s ease;
+}
+.codex-card:hover .codex-portrait {
+  transform: scale(1.06);
+}
+.codex-head-meta {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.codex-head-meta .codex-pills {
+  margin: 0 0 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.32rem;
+  align-items: center;
+}
+.codex-head-meta .codex-name {
+  margin: 0 0 0.2rem;
+  font-size: 1.12rem;
+  line-height: 1.28;
+}
+.codex-head-meta .codex-sub {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #d9a441;
+  font-weight: 600;
+}
+.codex-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.48rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border-radius: 3px;
+  border: 1px solid transparent;
+}
+.codex-mode-pill.mode-skirmish {
+  background: rgba(73, 179, 151, 0.16);
+  border-color: rgba(73, 179, 151, 0.55);
+  color: #a8f0dc;
+}
+.codex-mode-pill.mode-campaign-only {
+  background: rgba(217, 164, 65, 0.18);
+  border-color: rgba(217, 164, 65, 0.65);
+  color: #ffe29e;
+}
+.codex-mode-pill.mode-last-stand {
+  background: rgba(255, 32, 49, 0.18);
+  border-color: rgba(255, 32, 49, 0.6);
+  color: #ffb8be;
+}
+.codex-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: 0 0 0.75rem;
+  padding: 0.55rem 0.65rem;
+  background: rgba(10, 3, 4, 0.68);
+  border: 1px solid rgba(255, 251, 242, 0.14);
+  border-radius: 3px;
+}
+.codex-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+.codex-stat-k {
+  font-size: 0.68rem;
+  color: var(--muted, #a89f96);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.codex-stat-v {
+  font-size: 0.82rem;
+  color: #fffbf2;
+  line-height: 1.25;
+  word-break: break-word;
+}
+@media (max-width: 520px) {
+  .codex-stats { grid-template-columns: 1fr; }
+  .codex-portrait-wrap { flex: 0 0 72px; width: 72px; height: 72px; }
+}

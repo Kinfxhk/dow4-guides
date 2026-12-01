@@ -2776,8 +2776,9 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
     return html_body, sources_note_html(ledger["sources"], locale)
 
 
-FACTION_ORDER = ("space-marines", "orks", "adeptus-mechanicus", "necrons")
+FACTION_ORDER = ("space-marines", "orks", "adeptus-mechanicus", "necrons", "astra-militarum")
 KIND_ORDER = ("commander", "unit", "mechanic")
+MODE_ORDER = ("skirmish", "campaign-only", "last-stand")
 GROUP_HUBS = {
     "start": "overview",
     "play": "gameplay-basics",
@@ -2791,6 +2792,7 @@ FACTION_LABEL = {
     "orks": "Orks",
     "adeptus-mechanicus": "Adeptus Mechanicus",
     "necrons": "Necrons",
+    "astra-militarum": "Astra Militarum",
 }
 GUIDE_LINK = {
     "zh-Hant": "查看攻略頁",
@@ -2844,11 +2846,12 @@ PATH_UI = {
 CODEX_UI = {
     "zh-Hant": {
         "title": "單位圖鑑",
-        "intro": "指揮官、單位與機制的對照。可按派系、種類篩選，或搜尋名稱。",
+        "intro": "收錄四大派系全 64 個對戰單位與指揮官、戰役限定角色（獅王與帝國衛隊）及核心機制。可按派系、種類、模式（對戰可用／戰役限定／背水一戰）篩選或搜尋。",
         "filter_label": "篩選圖鑑",
         "faction_filter": "派系",
         "kind_filter": "種類",
-        "search": "搜尋名稱或能力",
+        "mode_filter": "模式",
+        "search": "搜尋名稱、建築或能力",
         "count": "顯示 {n} 項",
         "all": "全部",
         "empty": "沒有符合的條目。",
@@ -2857,16 +2860,21 @@ CODEX_UI = {
         "counter": "應對",
         "appears": "出現於",
         "related": "相關",
+        "stat_building": "生產建築",
+        "stat_hp": "人數 / 血量",
+        "stat_cost": "造價",
         "kinds": {"commander": "指揮官", "unit": "單位", "mechanic": "機制"},
+        "modes": {"skirmish": "對戰／小規模衝突", "campaign-only": "戰役限定", "last-stand": "背水一戰首發"},
         "mixed": "官方與第三方",
     },
     "zh-Hans": {
         "title": "单位图鉴",
-        "intro": "指挥官、单位与机制的对照。可按阵营、种类筛选，或搜索名称。",
+        "intro": "收录四大阵营全 64 个对战单位与指挥官、战役限定角色（狮王与帝国卫队）及核心机制。可按阵营、种类、模式（对战可用／战役限定／背水一战）筛选或搜索。",
         "filter_label": "筛选图鉴",
         "faction_filter": "阵营",
         "kind_filter": "种类",
-        "search": "搜索名称或能力",
+        "mode_filter": "模式",
+        "search": "搜索名称、建筑或能力",
         "count": "显示 {n} 项",
         "all": "全部",
         "empty": "没有符合的条目。",
@@ -2875,16 +2883,21 @@ CODEX_UI = {
         "counter": "应对",
         "appears": "出现于",
         "related": "相关",
+        "stat_building": "生产建筑",
+        "stat_hp": "人数 / 血量",
+        "stat_cost": "造价",
         "kinds": {"commander": "指挥官", "unit": "单位", "mechanic": "机制"},
+        "modes": {"skirmish": "对战／小规模冲突", "campaign-only": "战役限定", "last-stand": "背水一战首发"},
         "mixed": "官方与第三方",
     },
     "en": {
         "title": "Unit codex",
-        "intro": "Commanders, units, and mechanics. Filter by faction or kind, or search by name.",
+        "intro": "Full roster of 64 Skirmish/Multiplayer units & commanders, Campaign-only units (Lion El'Jonson & Astra Militarum), and faction mechanics. Filter by faction, kind, or mode.",
         "filter_label": "Filter the codex",
         "faction_filter": "Faction",
         "kind_filter": "Kind",
-        "search": "Search name or ability",
+        "mode_filter": "Mode",
+        "search": "Search name, building, or ability",
         "count": "Showing {n}",
         "all": "All",
         "empty": "No matching entries.",
@@ -2893,16 +2906,21 @@ CODEX_UI = {
         "counter": "Counterplay",
         "appears": "Appears in",
         "related": "Related",
+        "stat_building": "Building",
+        "stat_hp": "Models / HP",
+        "stat_cost": "Cost",
         "kinds": {"commander": "Commander", "unit": "Unit", "mechanic": "Mechanic"},
+        "modes": {"skirmish": "Skirmish / MP", "campaign-only": "Campaign Only", "last-stand": "Last Stand"},
         "mixed": "Official and third-party",
     },
     "ja": {
         "title": "ユニット図鑑",
-        "intro": "指揮官、ユニット、仕組みの対照。勢力や種類で絞るか、名前で検索できます。",
+        "intro": "対戦用 64 ユニット＆指揮官、キャンペーン限定（ライオン・エル＝ジョンソン／帝国防衛軍）、主要システムを収録。勢力・種類・モードで絞り込み可能。",
         "filter_label": "図鑑を絞り込む",
         "faction_filter": "勢力",
         "kind_filter": "種類",
-        "search": "名前や能力を検索",
+        "mode_filter": "モード",
+        "search": "名前・建物・能力を検索",
         "count": "{n} 件",
         "all": "すべて",
         "empty": "一致する項目がありません。",
@@ -2911,16 +2929,21 @@ CODEX_UI = {
         "counter": "対処",
         "appears": "登場",
         "related": "関連",
+        "stat_building": "生産建物",
+        "stat_hp": "人数 / HP",
+        "stat_cost": "コスト",
         "kinds": {"commander": "指揮官", "unit": "ユニット", "mechanic": "仕組み"},
+        "modes": {"skirmish": "対戦・スカーミッシュ", "campaign-only": "キャンペーン限定", "last-stand": "ラストスタンド"},
         "mixed": "公式と第三者",
     },
     "ko": {
         "title": "유닛 도감",
-        "intro": "지휘관, 유닛, 메커니즘 대조. 진영이나 종류로 거르거나 이름으로 검색할 수 있습니다.",
+        "intro": "대전용 64개 유닛·지휘관, 캠페인 전용(라이온 엘존슨·아스트라 밀리타룸), 핵심 메커니즘 수록. 진영·종류·모드별로 필터링할 수 있습니다.",
         "filter_label": "도감 거르기",
         "faction_filter": "진영",
         "kind_filter": "종류",
-        "search": "이름이나 능력 검색",
+        "mode_filter": "모드",
+        "search": "이름, 건물, 능력 검색",
         "count": "{n}개",
         "all": "전체",
         "empty": "맞는 항목이 없습니다.",
@@ -2929,7 +2952,11 @@ CODEX_UI = {
         "counter": "대응",
         "appears": "등장",
         "related": "관련",
+        "stat_building": "생산 건물",
+        "stat_hp": "모델 / HP",
+        "stat_cost": "비용",
         "kinds": {"commander": "지휘관", "unit": "유닛", "mechanic": "메커니즘"},
+        "modes": {"skirmish": "대전 / 스커미시", "campaign-only": "캠페인 전용", "last-stand": "라스트 스탠드"},
         "mixed": "공식과 제3자",
     },
 }
@@ -3167,18 +3194,46 @@ def render_codex(
             query_parts.append(text)
             ability_html.append(f"<li>{cite_inline(text, ledger)}</li>")
         badge_text, badge_kind = badge_bits(locale, str(entry.get("badge") or ""))
+        modes = [str(m) for m in (entry.get("modes") or []) if str(m)]
+        mode_labels = ui.get("modes") or {}
+        mode_pills = ""
+        for m in MODE_ORDER:
+            if m in modes and m in mode_labels:
+                mode_pills += f'<span class="codex-mode-pill mode-{esc(m)}">{esc(mode_labels[m])}</span>'
+                query_parts.append(mode_labels[m])
         pills = (
-            f'<span class="codex-pill">{esc(faction_label(locale, faction))}</span>'
             f'<span class="codex-pill">{esc(kind_label(locale, kind))}</span>'
+            + mode_pills
         )
         if badge_text:
             pills += badge_span(badge_text, badge_kind)
-        blocks = [
-            f'<p class="codex-pills">{pills}</p>',
-            f'<h3 class="codex-name">{cite_inline(name, ledger) if name else esc(eid)}{borrowed_tag(locale, name_borrowed)}</h3>',
-        ]
-        if sub:
-            blocks.append(f'<p class="codex-sub">{cite_inline(sub, ledger)}{borrowed_tag(locale, sub_borrowed)}</p>')
+        img_rel = str(entry.get("image") or "").strip()
+        portrait_html = ""
+        if img_rel:
+            portrait_html = (
+                f'<div class="codex-portrait-wrap">'
+                f'<img class="codex-portrait" src="{BASE}/{esc(img_rel.lstrip("/"))}" '
+                f'alt="{esc(name or eid)}" loading="lazy" width="88" height="88"></div>'
+            )
+        sub_html = f'<p class="codex-sub">{cite_inline(sub, ledger)}{borrowed_tag(locale, sub_borrowed)}</p>' if sub else ""
+        head_meta = (
+            f'<div class="codex-head-meta">'
+            f'<p class="codex-pills">{pills}</p>'
+            f'<h3 class="codex-name">{cite_inline(name, ledger) if name else esc(eid)}{borrowed_tag(locale, name_borrowed)}</h3>'
+            f'{sub_html}'
+            f'</div>'
+        )
+        blocks = [f'<div class="codex-hero{" has-portrait" if portrait_html else ""}">{portrait_html}{head_meta}</div>']
+        stats = entry.get("stats") if isinstance(entry.get("stats"), dict) else None
+        if stats:
+            s_cells = []
+            for skey, ukey in (("building", "stat_building"), ("hp", "stat_hp"), ("cost", "stat_cost")):
+                val = str(stats.get(skey) or "").strip()
+                if val:
+                    query_parts.append(val)
+                    s_cells.append(f'<div class="codex-stat"><span class="codex-stat-k">{esc(ui[ukey])}</span><strong class="codex-stat-v">{esc(val)}</strong></div>')
+            if s_cells:
+                blocks.append(f'<div class="codex-stats">{"".join(s_cells)}</div>')
         if role:
             blocks.append(
                 f'<p class="codex-role"><span class="codex-k">{esc(ui["role"])}</span> '
@@ -3254,7 +3309,7 @@ def render_codex(
             blocks.append(f'<p class="codex-cites">{" ".join(cites)}</p>')
         return (
             f'<article class="codex-card faction-{esc(faction)}" id="unit-{esc(eid)}" data-faction="{esc(faction)}" '
-            f'data-kind="{esc(kind)}" data-badge="{esc(str(entry.get("badge") or ""))}" '
+            f'data-kind="{esc(kind)}" data-modes="{esc(" ".join(modes))}" data-badge="{esc(str(entry.get("badge") or ""))}" '
             f'data-search="{esc(fold_query(*query_parts))}">'
             + "".join(blocks)
             + "</article>"
@@ -3286,6 +3341,15 @@ def render_codex(
         )
         return "".join(buttons)
 
+    present_modes = [m for m in MODE_ORDER if any(m in (entry.get("modes") or []) for entry in entries)]
+    mode_row = ""
+    if present_modes:
+        mode_labels = ui.get("modes") or {}
+        mode_row = (
+            f'<div class="codex-filter-row" role="group" aria-label="{esc(ui["mode_filter"])}">'
+            + filter_buttons("filter-mode", [(m, mode_labels.get(m, m)) for m in present_modes])
+            + "</div>"
+        )
     total = sum(len(rows) for rows in grouped.values())
     count_text = ui["count"].replace("{n}", str(total)).replace("{total}", str(total))
     filters = (
@@ -3296,7 +3360,8 @@ def render_codex(
         f'<div class="codex-filter-row" role="group" aria-label="{esc(ui["kind_filter"])}">'
         + filter_buttons("filter-kind", [(kind, kind_label(locale, kind)) for kind in present_kinds])
         + "</div>"
-        f'<label class="vh" for="codex-filter-q">{esc(ui["search"])}</label>'
+        + mode_row
+        + f'<label class="vh" for="codex-filter-q">{esc(ui["search"])}</label>'
         f'<input id="codex-filter-q" type="search" name="codex-q" autocomplete="off" enterkeyhint="search" '
         f'placeholder="{esc(ui["search"])}" aria-label="{esc(ui["search"])}">'
         f'<p class="codex-count" id="codex-count" data-codex-count data-template="{esc(ui["count"])}" '

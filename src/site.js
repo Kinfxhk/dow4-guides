@@ -683,6 +683,7 @@
     var input = root.querySelector("#codex-filter-q") || document.getElementById("codex-filter-q");
     var faction = "all";
     var kind = "all";
+    var mode = "all";
 
     function readPressed(attr) {
       var active = root.querySelector("[" + attr + "].is-active") || root.querySelector("[" + attr + "][aria-pressed='true']");
@@ -690,6 +691,7 @@
     }
     faction = readPressed("data-filter-faction");
     kind = readPressed("data-filter-kind");
+    mode = readPressed("data-filter-mode");
 
     function setGroup(attr, value) {
       root.querySelectorAll("[" + attr + "]").forEach(function (btn) {
@@ -705,9 +707,11 @@
       cards.forEach(function (card) {
         var okFaction = faction === "all" || card.getAttribute("data-faction") === faction;
         var okKind = kind === "all" || card.getAttribute("data-kind") === kind;
+        var cardModes = (card.getAttribute("data-modes") || "").split(/\s+/).filter(Boolean);
+        var okMode = mode === "all" || cardModes.indexOf(mode) !== -1;
         var hay = (card.getAttribute("data-search") || "").toLowerCase();
         var okQuery = !q || hay.indexOf(q) !== -1;
-        var hide = !(okFaction && okKind && okQuery);
+        var hide = !(okFaction && okKind && okMode && okQuery);
         if (hide) card.setAttribute("hidden", "");
         else {
           card.removeAttribute("hidden");
@@ -739,6 +743,10 @@
       } else if (btn.hasAttribute("data-filter-kind")) {
         kind = btn.getAttribute("data-filter-kind") || "all";
         setGroup("data-filter-kind", kind);
+        apply();
+      } else if (btn.hasAttribute("data-filter-mode")) {
+        mode = btn.getAttribute("data-filter-mode") || "all";
+        setGroup("data-filter-mode", mode);
         apply();
       }
     });
