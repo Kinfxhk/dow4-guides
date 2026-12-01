@@ -1,0 +1,277 @@
+{
+  "entries": [
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "play",
+      "slug": "gameplay-basics",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "play",
+      "slug": "controls",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "story",
+      "slug": "characters-story",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "story",
+      "slug": "campaign",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "story",
+      "slug": "developer-ama",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "factions",
+      "slug": "factions",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "factions",
+      "slug": "commanders-equipment",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "modes",
+      "slug": "skirmish-multiplayer",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "modes",
+      "slug": "army-painter",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "dow1",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "winter-assault",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "dark-crusade",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "soulstorm",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "definitive-edition",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "dow2",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "chaos-rising",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "retribution",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "last-stand-classic",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "dow3",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "series-modes",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "series-characters",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "series-reviews",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "controls-hotkeys",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "equipment",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "archive",
+      "slug": "research-index",
+      "scope": "page",
+      "note_key": "first",
+      "kind": "archive"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "overview",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "release-editions",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "system-reqs",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "disclaimer",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "badge-legend",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "sources",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:25:00+08:00",
+      "category": "reference",
+      "slug": "site-notes",
+      "scope": "page",
+      "note_key": "first"
+    },
+    {
+      "at": "2026-12-01T11:45:00+08:00",
+      "category": "site",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "中文改為書面語、配色改為紅酒黑與血紅、頁腳加入 KinGor RTS YouTube。",
+        "zh-Hans": "中文改为书面语、配色改为红酒黑与血红、页脚加入 KinGor RTS YouTube。",
+        "en": "Chinese copy moved to standard written Chinese, colours changed to wine black and blood red, and a KinGor RTS YouTube credit added in the footer.",
+        "ja": "中国語を書き言葉に改め、配色をワインブラックとブラッドレッドにし、フッターに KinGor RTS の YouTube を加えた。",
+        "ko": "중국어를 문어체로 바꾸고, 색을 와인 블랙과 블러드 레드로 바꾸며, 바닥글에 KinGor RTS YouTube를 넣었다."
+      }
+    }
+  ]
+}

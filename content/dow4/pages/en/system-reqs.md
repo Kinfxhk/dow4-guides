@@ -13,9 +13,16 @@ updated: 2026-12-01
 
 ## Steam-listed requirements
 
-**Minimum:** 64-bit OS; Windows 11; CPU Intel Core i5-10600K or AMD Ryzen 5 2600X; 16 GB RAM; GPU Nvidia GeForce GTX 1660 or AMD Radeon RX 5700; 125 GB storage.
+The table only lists the minimum and recommended figures Steam stated. A recommended cell stays empty when Steam did not state it. No numbers are added.
 
-**Recommended:** Windows 11; CPU Intel Core i7-12700 or AMD Ryzen 5 7600X; 32 GB RAM; GPU Nvidia GeForce RTX 3060 Ti or AMD Radeon RX 9060 8GB; 125 GB storage.
+| Item | Minimum | Recommended |
+|---|---|---|
+| System | 64-bit OS | |
+| Operating system | Windows 11 | Windows 11 |
+| CPU | Intel Core i5-10600K or AMD Ryzen 5 2600X | Intel Core i7-12700 or AMD Ryzen 5 7600X |
+| RAM | 16 GB | 32 GB |
+| GPU | Nvidia GeForce GTX 1660 or AMD Radeon RX 5700 | Nvidia GeForce RTX 3060 Ti or AMD Radeon RX 9060 8GB |
+| Storage | 125 GB | 125 GB |
 
 Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 

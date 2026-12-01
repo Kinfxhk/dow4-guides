@@ -228,3 +228,221 @@
     }
   });
 })();
+
+(function () {
+  "use strict";
+  var dataEl = document.getElementById("term-glossary");
+  if (!dataEl) return;
+  var locale = document.documentElement.getAttribute("data-locale") || "";
+  if (locale === "en") return;
+  var data;
+  try { data = JSON.parse(dataEl.textContent || ""); } catch (err) { return; }
+  var terms = (data.terms || []).slice().sort(function (a, b) { return b.en.length - a.en.length; });
+  var content = document.getElementById("content");
+  if (!content || !terms.length) return;
+  var coarse = window.matchMedia("(hover: none), (pointer: coarse)").matches;
+  var pop = document.createElement("div");
+  pop.className = "term-pop";
+  pop.hidden = true;
+  pop.setAttribute("role", "dialog");
+  document.body.appendChild(pop);
+  var current = null;
+  var closeTimer = 0;
+
+  function skip(el) {
+    if (!el || el.nodeType !== 1) return false;
+    var tag = el.tagName;
+    if (tag === "A" || tag === "CODE" || tag === "PRE" || tag === "SCRIPT" || tag === "STYLE" || tag === "BUTTON" || tag === "INPUT" || tag === "TEXTAREA") return true;
+    return el.classList.contains("sources-note") || el.classList.contains("cite") || el.classList.contains("term") || el.classList.contains("src-list") || el.classList.contains("term-pop");
+  }
+
+  function boundary(text, index, length) {
+    var before = index > 0 ? text.charAt(index - 1) : "";
+    var after = text.charAt(index + length) || "";
+    return !/[A-Za-z0-9]/.test(before) && !/[A-Za-z0-9]/.test(after);
+  }
+
+  function nextMatch(text) {
+    var found = null;
+    terms.forEach(function (term) {
+      var from = 0;
+      while (from < text.length) {
+        var idx = text.indexOf(term.en, from);
+        if (idx < 0) return;
+        if (boundary(text, idx, term.en.length)) {
+          if (!found || idx < found.idx || (idx === found.idx && term.en.length > found.term.en.length)) {
+            found = { idx: idx, term: term };
+          }
+          return;
+        }
+        from = idx + 1;
+      }
+    });
+    return found;
+  }
+
+  function wrapText(node) {
+    var found = nextMatch(node.nodeValue || "");
+    if (!found) return;
+    var rest = found.idx > 0 ? node.splitText(found.idx) : node;
+    var tail = rest.splitText(found.term.en.length);
+    if (found.term.mark && found.term.forms && found.term.forms.length) {
+      var span = document.createElement("span");
+      span.className = "term";
+      span.tabIndex = 0;
+      span.setAttribute("role", "button");
+      span.setAttribute("aria-expanded", "false");
+      span.setAttribute("aria-haspopup", "dialog");
+      span.dataset.en = found.term.en;
+      span.textContent = found.term.en;
+      rest.parentNode.replaceChild(span, rest);
+    }
+    if (tail && tail.nodeValue) wrapText(tail);
+  }
+
+  function walk(el) {
+    Array.prototype.slice.call(el.childNodes).forEach(function (kid) {
+      if (kid.nodeType === 3) wrapText(kid);
+      else if (kid.nodeType === 1 && !skip(kid)) walk(kid);
+    });
+  }
+  walk(content);
+
+  function termData(en) {
+    for (var i = 0; i < terms.length; i++) if (terms[i].en === en) return terms[i];
+    return null;
+  }
+
+  function closePop() {
+    window.clearTimeout(closeTimer);
+    pop.hidden = true;
+    pop.textContent = "";
+    if (current) current.setAttribute("aria-expanded", "false");
+    current = null;
+  }
+
+  function place() {
+    if (!current || pop.hidden) return;
+    var rect = current.getBoundingClientRect();
+    var gap = 8;
+    var width = pop.offsetWidth;
+    var height = pop.offsetHeight;
+    var spaceBelow = window.innerHeight - rect.bottom;
+    var top = spaceBelow >= height + gap || spaceBelow >= rect.top
+      ? rect.bottom + gap
+      : Math.max(8, rect.top - height - gap);
+    var left = Math.min(Math.max(8, rect.left), Math.max(8, window.innerWidth - width - 8));
+    pop.style.top = top + "px";
+    pop.style.left = left + "px";
+  }
+
+  function openPop(term) {
+    var info = termData(term.dataset.en || "");
+    if (!info || !info.forms || !info.forms.length) return;
+    var box = term.getBoundingClientRect();
+    if (box.width < 1 || box.height < 1) return;
+    window.clearTimeout(closeTimer);
+    current = term;
+    term.setAttribute("aria-expanded", "true");
+    pop.textContent = "";
+    var bar = document.createElement("div");
+    bar.className = "term-pop-bar";
+    var en = document.createElement("p");
+    en.className = "term-en";
+    en.textContent = data.english + "：" + info.en;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "term-close";
+    btn.textContent = data.close;
+    btn.addEventListener("click", function () {
+      closePop();
+      term.focus();
+    });
+    bar.appendChild(en);
+    bar.appendChild(btn);
+    pop.appendChild(bar);
+    var forms = document.createElement("div");
+    forms.className = "term-forms";
+    info.forms.forEach(function (form) {
+      var card = document.createElement("div");
+      card.className = "term-form";
+      var name = document.createElement("p");
+      name.className = "term-official";
+      name.textContent = form.official;
+      card.appendChild(name);
+      if (form.explanation) {
+        var exp = document.createElement("p");
+        exp.className = "term-exp";
+        exp.textContent = form.explanation;
+        card.appendChild(exp);
+      }
+      var src = document.createElement("a");
+      src.href = form.source;
+      src.target = "_blank";
+      src.rel = "noopener noreferrer";
+      src.textContent = data.official + "：" + form.source_label;
+      card.appendChild(src);
+      var when = document.createElement("p");
+      when.className = "term-when";
+      when.textContent = form.opened + " " + data.hk;
+      card.appendChild(when);
+      forms.appendChild(card);
+    });
+    pop.appendChild(forms);
+    pop.hidden = false;
+    place();
+  }
+
+  content.addEventListener("mouseover", function (e) {
+    if (coarse) return;
+    var term = e.target.closest ? e.target.closest(".term") : null;
+    if (term) openPop(term);
+  });
+  content.addEventListener("mouseout", function (e) {
+    if (coarse) return;
+    var term = e.target.closest ? e.target.closest(".term") : null;
+    if (!term) return;
+    var to = e.relatedTarget;
+    if (to && ((term.contains && term.contains(to)) || pop.contains(to))) return;
+    closeTimer = window.setTimeout(closePop, 180);
+  });
+  pop.addEventListener("mouseenter", function () { window.clearTimeout(closeTimer); });
+  pop.addEventListener("mouseleave", function () { closeTimer = window.setTimeout(closePop, 180); });
+  content.addEventListener("click", function (e) {
+    var term = e.target.closest ? e.target.closest(".term") : null;
+    if (!term || !coarse) return;
+    e.preventDefault();
+    if (current === term && !pop.hidden) closePop();
+    else openPop(term);
+  });
+  content.addEventListener("focusin", function (e) {
+    var term = e.target.closest ? e.target.closest(".term") : null;
+    if (term) openPop(term);
+  });
+  document.addEventListener("focusin", function (e) {
+    if (pop.hidden) return;
+    if (e.target.closest && (e.target.closest(".term") || pop.contains(e.target))) return;
+    closePop();
+  });
+  document.addEventListener("click", function (e) {
+    if (pop.hidden) return;
+    if (e.target.closest && (e.target.closest(".term") || pop.contains(e.target))) return;
+    closePop();
+  });
+  document.addEventListener("keydown", function (e) {
+    var term = e.target.closest ? e.target.closest(".term") : null;
+    if (term && (e.key === "Enter" || e.key === " ")) {
+      e.preventDefault();
+      if (current === term && !pop.hidden) closePop();
+      else openPop(term);
+      return;
+    }
+    if (e.key === "Escape" && !pop.hidden) {
+      var back = current;
+      closePop();
+      if (back) back.focus();
+    }
+  });
+  window.addEventListener("resize", place);
+  window.addEventListener("scroll", place, true);
+})();

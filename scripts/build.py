@@ -13,6 +13,7 @@ import json
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import urlparse
 
 import markdown
 
@@ -157,6 +158,19 @@ EXACT = {
     "공식": "official",
     "제3자": "third",
     "미확인": "unconfirmed",
+    "待研究": "inbox-research",
+    "待核實": "inbox-verify",
+    "待核实": "inbox-verify",
+    "待整理": "inbox-organize",
+    "To research": "inbox-research",
+    "To verify": "inbox-verify",
+    "To file": "inbox-organize",
+    "調査待ち": "inbox-research",
+    "照合待ち": "inbox-verify",
+    "整理待ち": "inbox-organize",
+    "조사 대기": "inbox-research",
+    "확인 대기": "inbox-verify",
+    "정리 대기": "inbox-organize",
 }
 
 UI = {
@@ -175,6 +189,11 @@ UI = {
         "site_notes_label": "建站說明",
         "chip": "非官方",
         "credit": "本站由 KinGor RTS 製作。YouTube 頻道：",
+        "updates_title": "最近更新",
+        "where": "位置",
+        "whole_page": "全頁",
+        "first_publish": "首次公開",
+        "hk_time": "香港時間",
         "groups": {
             "start": "從這裡開始",
             "play": "玩法",
@@ -183,6 +202,7 @@ UI = {
             "modes": "模式",
             "archive": "系列檔案",
             "reference": "參考與標籤",
+            "site": "網站",
         },
         "all_pages": "全部頁面（原清單）",
         "archive_note": "舊作筆記目前只以繁體中文收錄，沒有改寫，也沒有機器翻譯未核對的遊戲內容。",
@@ -213,6 +233,11 @@ UI = {
         "site_notes_label": "建站说明",
         "chip": "非官方",
         "credit": "本站由 KinGor RTS 制作。YouTube 频道：",
+        "updates_title": "最近更新",
+        "where": "位置",
+        "whole_page": "全页",
+        "first_publish": "首次公开",
+        "hk_time": "香港时间",
         "groups": {
             "start": "从这里开始",
             "play": "玩法",
@@ -221,6 +246,7 @@ UI = {
             "modes": "模式",
             "archive": "系列档案",
             "reference": "参考与标签",
+            "site": "网站",
         },
         "all_pages": "全部页面（原清单）",
         "archive_note": "系列档案目前只有繁体中文研究笔记。这里不机器翻译未核对的游戏内容。",
@@ -251,6 +277,11 @@ UI = {
         "site_notes_label": "Site notes",
         "chip": "Unofficial",
         "credit": "Made by KinGor RTS. YouTube:",
+        "updates_title": "Recent updates",
+        "where": "Where",
+        "whole_page": "Whole page",
+        "first_publish": "First publication",
+        "hk_time": "Hong Kong time",
         "groups": {
             "start": "Start here",
             "play": "How to play",
@@ -259,6 +290,7 @@ UI = {
             "modes": "Modes",
             "archive": "Series archive",
             "reference": "Reference and labels",
+            "site": "Site",
         },
         "all_pages": "All pages (source list)",
         "archive_note": "The classic-series archive is currently Traditional Chinese research notes only. Those game facts are not machine-translated.",
@@ -289,6 +321,11 @@ UI = {
         "site_notes_label": "サイト構成",
         "chip": "非公式",
         "credit": "制作：KinGor RTS。YouTube：",
+        "updates_title": "最近の更新",
+        "where": "位置",
+        "whole_page": "ページ全体",
+        "first_publish": "初公開",
+        "hk_time": "香港時間",
         "groups": {
             "start": "ここから始める",
             "play": "遊び方",
@@ -297,6 +334,7 @@ UI = {
             "modes": "モード",
             "archive": "シリーズ資料庫",
             "reference": "参照とラベル",
+            "site": "サイト",
         },
         "all_pages": "全ページ（元の一覧）",
         "archive_note": "シリーズ資料庫は現在、繁体字中国語の調査ノートのみです。未照合のゲーム内容は機械翻訳していません。",
@@ -327,6 +365,11 @@ UI = {
         "site_notes_label": "사이트 구성",
         "chip": "비공식",
         "credit": "제작: KinGor RTS. YouTube:",
+        "updates_title": "최근 업데이트",
+        "where": "위치",
+        "whole_page": "페이지 전체",
+        "first_publish": "첫 공개",
+        "hk_time": "홍콩 시간",
         "groups": {
             "start": "여기서 시작",
             "play": "플레이",
@@ -335,6 +378,7 @@ UI = {
             "modes": "모드",
             "archive": "시리즈 자료",
             "reference": "참고와 라벨",
+            "site": "사이트",
         },
         "all_pages": "전체 페이지（원 목록）",
         "archive_note": "시리즈 자료는 현재 번체 중국어 연구 노트만 있습니다. 대조하지 않은 게임 내용은 기계 번역하지 않았습니다.",
@@ -477,6 +521,22 @@ def archive_url(slug: str) -> str:
     return f"{BASE}/zh-Hant/archive/{slug}/"
 
 
+def abs_url(path: str) -> str:
+    """Absolute URL for a path that already includes BASE.
+
+    ORIGIN is the project-Pages root and already ends with /dow4-guides.
+    page_url() also starts with /dow4-guides, so the two must not be concatenated.
+    """
+    if path in ("", "/"):
+        return ORIGIN + "/"
+    if not path.startswith("/"):
+        path = "/" + path
+    if path == BASE or path.startswith(BASE + "/"):
+        host = ORIGIN[: -len(BASE)] if ORIGIN.endswith(BASE) else ORIGIN
+        return host + path
+    return ORIGIN + path
+
+
 def resolve(href: str, locale: str) -> str:
     if href.startswith(("http://", "https://", "mailto:", "#", BASE + "/")):
         return href
@@ -549,7 +609,255 @@ def externalize(doc: str) -> str:
 
 
 def wrap_tables(doc: str) -> str:
-    return doc.replace("<table", '<div class="table-wrap"><table').replace("</table>", "</table></div>")
+    def mark(table_match: re.Match[str]) -> str:
+        table = table_match.group(0)
+
+        def cell(match: re.Match[str]) -> str:
+            tag, inner = match.group(1), match.group(2)
+            text = re.sub(r"<[^>]+>", "", inner)
+            text = html.unescape(text).strip()
+            numeric = bool(
+                re.search(r"USD|HKD|港幣|港币|香港ドル|홍콩 달러", text)
+                or (len(text) <= 48 and re.search(r"(?:HK)?\$\s*\d|\d+(?:\.\d+)?\s*GB\b", text))
+            )
+            if not numeric or "class=" in match.group(0):
+                return match.group(0)
+            return f'<{tag} class="num">{inner}</{tag}>'
+
+        table = re.sub(r"<(th|td)>(.*?)</\1>", cell, table, flags=re.S)
+        return f'<div class="table-wrap">{table}</div>'
+
+    return re.sub(r"<table\b.*?</table>", mark, doc, flags=re.S)
+
+
+SRC_UI = {
+    "zh-Hant": {
+        "heading": "來源",
+        "method": "核實方法",
+        "standing": "已打開來源；官方／第三方／尚未確認。",
+        "legend": "資料標籤",
+    },
+    "zh-Hans": {
+        "heading": "来源",
+        "method": "核实方法",
+        "standing": "已打开来源；官方／第三方／尚未确认。",
+        "legend": "资料标签",
+    },
+    "en": {
+        "heading": "Sources",
+        "method": "How it was checked",
+        "standing": "Opened source; Official / Third-party / Unconfirmed.",
+        "legend": "Source labels",
+    },
+    "ja": {
+        "heading": "出典",
+        "method": "確認の仕方",
+        "standing": "開いた出典。公式／第三者／未確認。",
+        "legend": "資料ラベル",
+    },
+    "ko": {
+        "heading": "출처",
+        "method": "확인 방법",
+        "standing": "연 출처. 공식／제3자／미확인.",
+        "legend": "자료 라벨",
+    },
+}
+HOST_LABELS = {
+    "store.steampowered.com": "Steam",
+    "api.steampowered.com": "Steam API",
+    "cdn.akamai.steamstatic.com": "Steam manual",
+    "www.deepsilver.com": "Deep Silver",
+    "deepsilver.com": "Deep Silver",
+    "presse.plaion.com": "PLAION",
+    "press.plaion.com": "PLAION",
+    "dawnofwar4.com": "dawnofwar4.com",
+    "www.dawnofwar4.com": "dawnofwar4.com",
+    "www.warhammer-community.com": "Warhammer Community",
+    "dow.fandom.com": "Fandom",
+    "dow4.wiki": "dow4.wiki",
+    "game.wiki": "game.wiki",
+    "www.pcgames.de": "PC Games",
+    "www.gamesradar.com": "GamesRadar+",
+    "www.techradar.com": "TechRadar",
+    "www.pcgamer.com": "PC Gamer",
+    "www.reddit.com": "Reddit",
+    "help.relic.com": "Relic Help",
+    "wh40k.lexicanum.com": "Lexicanum",
+    "en.wikipedia.org": "Wikipedia",
+    "segaretro.org": "Sega Retro",
+    "www.feralinteractive.com": "Feral",
+    "dawnofwar2.wiki.gg": "Dawn of War II wiki",
+    "strategywiki.org": "StrategyWiki",
+    "www.ign.com": "IGN",
+    "www.gamespot.com": "GameSpot",
+    "www.metacritic.com": "Metacritic",
+}
+SRC_LABEL = re.compile(r"^(來源|来源|Source|出典|출처)\s*[:：]\s*(.*)$", re.I)
+URL_FIND = re.compile(r"https?://[A-Za-z0-9\-._~:/?#\[\]@!$&'*+,;=%]+")
+
+
+def clean_url(url: str) -> str:
+    return url.rstrip(".,;:，。、)")
+
+
+def url_key(url: str) -> str:
+    url = clean_url(url)
+    if url.endswith("/"):
+        url = url[:-1]
+    return url
+
+
+def host_label(url: str) -> str:
+    host = urlparse(clean_url(url)).netloc.lower()
+    if host in HOST_LABELS:
+        return HOST_LABELS[host]
+    if host.startswith("www."):
+        host = host[4:]
+    return host or url
+
+
+def line_urls(text: str) -> list[str]:
+    return [clean_url(item) for item in URL_FIND.findall(text)]
+
+
+def is_bare_url_line(line: str) -> bool:
+    stripped = line.strip()
+    if not stripped or stripped.startswith(("|", "#", ">", "```")):
+        return False
+    body = stripped[2:].strip() if stripped.startswith("- ") else stripped
+    if not body.startswith(("http://", "https://")):
+        return False
+    return bool(line_urls(body))
+
+
+def opened_time(text: str) -> str:
+    match = re.search(
+        r"(?:打開|打开|opened|開いた|연)\s*(20\d\d-\d\d-\d\d(?:\s+\d{1,2}:\d{2})?(?:\s*上午|\s*下午)?)",
+        text,
+        re.I,
+    )
+    if not match:
+        return ""
+    when = match.group(1).strip()
+    if "香港" in text or "HKT" in text or "홍콩" in text:
+        if "香港" not in when and "HKT" not in when and "홍콩" not in when:
+            when += " 香港時間" if re.search(r"[\u4e00-\u9fff]", text) else " HKT"
+    return when
+
+
+def cite_html(number: int, label: str, cite_id: str) -> str:
+    return (
+        f'<a class="cite" href="#src-{number}" id="{cite_id}" '
+        f'aria-label="{esc(label)}">({number})</a>'
+    )
+
+
+def lift_sources(body: str, locale: str) -> tuple[str, str]:
+    """Move source-URL lines out of the prose and into a bottom note."""
+    lines = body.splitlines()
+    kept: list[str] = []
+    sources: list[dict] = []
+    by_key: dict[str, int] = {}
+    cite_counts: dict[int, int] = {}
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        if not (SRC_LABEL.match(line.strip()) or is_bare_url_line(line)):
+            kept.append(line)
+            index += 1
+            continue
+        block = [line]
+        index += 1
+        while index < len(lines):
+            nxt = lines[index]
+            if nxt.strip() == "":
+                look = index + 1
+                while look < len(lines) and lines[look].strip() == "":
+                    look += 1
+                if look < len(lines) and (
+                    is_bare_url_line(lines[look]) or (lines[look].strip().startswith("- ") and line_urls(lines[look]))
+                ):
+                    block.append(nxt)
+                    index += 1
+                    continue
+                break
+            if is_bare_url_line(nxt) or (nxt.strip().startswith("- ") and line_urls(nxt)):
+                block.append(nxt)
+                index += 1
+                continue
+            break
+        block_text = "\n".join(block)
+        urls = line_urls(block_text)
+        rest = URL_FIND.sub(" ", block_text)
+        rest = re.sub(r"(?m)^(?:來源|来源|Source|出典|출처)\s*[:：]\s*", " ", rest, flags=re.I)
+        rest = re.sub(r"(?m)^\s*-\s*", " ", rest)
+        rest = re.sub(r"\s+", " ", rest).strip(" -—–:：,，。;；")
+        if not urls:
+            if rest in {"同上", "同上。", "同 上"} and sources:
+                number = sources[-1]["n"]
+                marks = " " + cite_html(number, sources[number - 1]["label"], f"cite-{number}-{cite_counts.get(number, 1)}")
+                cite_counts[number] = cite_counts.get(number, 1) + 1
+                _attach_cites(kept, marks)
+            else:
+                kept.extend(block)
+            continue
+        marks = ""
+        for url in urls:
+            key = url_key(url)
+            if key in by_key:
+                number = by_key[key]
+            else:
+                number = len(sources) + 1
+                by_key[key] = number
+                sources.append(
+                    {
+                        "n": number,
+                        "url": url,
+                        "label": host_label(url),
+                        "when": opened_time(block_text),
+                        "note": rest,
+                    }
+                )
+                cite_counts[number] = 0
+            count = cite_counts.get(number, 0)
+            cite_id = f"cite-{number}" if count == 0 else f"cite-{number}-{count + 1}"
+            cite_counts[number] = count + 1
+            marks += cite_html(number, host_label(url), cite_id)
+        _attach_cites(kept, " " + marks)
+    ui = SRC_UI[locale]
+    items = []
+    for source in sources:
+        note = source["note"] or ui["standing"]
+        when = f'<span class="src-when">{esc(source["when"])}</span>' if source["when"] else ""
+        items.append(
+            f'<li id="src-{source["n"]}">'
+            f'<a class="src-back" href="#cite-{source["n"]}" aria-label="{esc(source["label"])}">({source["n"]})</a> '
+            f'<span class="src-label">{esc(source["label"])}</span> '
+            f'<a class="src-url" href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">{esc(source["url"])}</a> '
+            f"{when}"
+            f'<span class="src-method">{esc(note)}</span>'
+            f"</li>"
+        )
+    listing = f'<ol class="src-list">{"".join(items)}</ol>' if items else ""
+    note = (
+        f'<section class="sources-note" aria-labelledby="page-sources">'
+        f'<h2 id="page-sources">{esc(ui["heading"])}</h2>'
+        f"{listing}"
+        f'<h3>{esc(ui["method"])}</h3>'
+        f'<p>{esc(ui["standing"])} <a href="{page_url(locale, "badge-legend")}">{esc(ui["legend"])}</a></p>'
+        f"</section>"
+    )
+    return "\n".join(kept).strip() + "\n", note
+
+
+def _attach_cites(kept: list[str], marks: str) -> None:
+    cursor = len(kept) - 1
+    while cursor >= 0 and kept[cursor].strip() == "":
+        cursor -= 1
+    if cursor >= 0 and not kept[cursor].lstrip().startswith(("|", "#")):
+        kept[cursor] = kept[cursor].rstrip() + marks
+        return
+    kept.append(marks.strip())
 
 
 def render_md(text: str, locale: str) -> str:
@@ -704,6 +1012,117 @@ def parse_front(text: str) -> tuple[dict[str, str], str]:
     return meta, body.lstrip("\n")
 
 
+def flow_block(title: str, steps: list[str], caption: str) -> str:
+    items = "".join(f"<li>{step}</li>" for step in steps)
+    return (
+        f'<div class="flow-wrap"><p class="flow-title">{esc(title)}</p>'
+        f'<ol class="flow">{items}</ol><p class="flow-note">{caption}</p></div>'
+    )
+
+
+def reading_flow(rendered: str, locale: str) -> str:
+    match = re.search(r"<ol>(.*?)</ol>", rendered, re.S)
+    if not match:
+        return ""
+    steps = []
+    for item in re.findall(r"<li>(.*?)</li>", match.group(1), re.S):
+        label = html.unescape(re.sub(r"<[^>]+>", "", item))
+        label = re.split(r"\s+[—–]\s+", label, maxsplit=1)[0].strip()
+        if label:
+            steps.append(esc(label))
+    titles = {
+        "zh-Hant": "閱讀順序",
+        "zh-Hans": "阅读顺序",
+        "en": "Reading order",
+        "ja": "読む順",
+        "ko": "읽는 순서",
+    }
+    notes = {
+        "zh-Hant": "與下面的編號清單相同。",
+        "zh-Hans": "与下面的编号清单相同。",
+        "en": "The same order as the numbered list below.",
+        "ja": "下の番号リストと同じ順です。",
+        "ko": "아래 번호 목록과 같은 순서입니다.",
+    }
+    return flow_block(titles[locale], steps, esc(notes[locale]))
+
+
+def claim_flow(locale: str) -> str:
+    labels = {
+        "zh-Hant": ("如何讀一條主張", "官方", "第三方", "尚未確認", "待研究", "待核實", "待整理", "收件匣三項不是官方或第三方。定義見本頁。"),
+        "zh-Hans": ("如何读一条主张", "官方", "第三方", "尚未确认", "待研究", "待核实", "待整理", "收件匣三项不是官方或第三方。定义见本页。"),
+        "en": ("How to read a claim", "Official", "Third-party", "Unconfirmed", "To research", "To verify", "To file", "The inbox three are not Official or Third-party. Defined on this page."),
+        "ja": ("主張の読み方", "公式", "第三者", "未確認", "調査待ち", "照合待ち", "整理待ち", "受信箱の三つは公式でも第三者でもありません。定義はこのページにあります。"),
+        "ko": ("주장을 읽는 법", "공식", "제3자", "미확인", "조사 대기", "확인 대기", "정리 대기", "보관함의 셋은 공식도 제3자도 아닙니다. 정의는 이 페이지에 있습니다."),
+    }
+    title, official, third, unconfirmed, research, verify, organize, note = labels[locale]
+    kinds = ("official", "third", "unconfirmed", "inbox-research", "inbox-verify", "inbox-organize")
+    names = (official, third, unconfirmed, research, verify, organize)
+    steps = [badge_span(name, kind) for name, kind in zip(names, kinds)]
+    return flow_block(title, steps, esc(note))
+
+
+def resource_flow(locale: str) -> str:
+    steps = {
+        "zh-Hant": ("佔領", "控制", "升級資源點"),
+        "zh-Hans": ("占领", "控制", "升级资源点"),
+        "en": ("Capture", "Control", "Upgrade resource points"),
+        "ja": ("確保", "支配", "強化"),
+        "ko": ("점령", "장악", "강화"),
+    }
+    notes = {
+        "zh-Hant": "官方。本頁已寫勝利靠這三步。這不是建造順序。",
+        "zh-Hans": "官方。本页已写胜利靠这三步。这不是建造顺序。",
+        "en": "Official. This page already says victory comes from these three steps. This is not a build order.",
+        "ja": "公式。このページにある三段階です。建設順ではありません。",
+        "ko": "공식. 이 페이지에 적힌 세 단계입니다. 건설 순서가 아닙니다.",
+    }
+    titles = {
+        "zh-Hant": "資源點",
+        "zh-Hans": "资源点",
+        "en": "Resource points",
+        "ja": "資源ポイント",
+        "ko": "자원 지점",
+    }
+    official = {"zh-Hant": "官方", "zh-Hans": "官方", "en": "Official", "ja": "公式", "ko": "공식"}[locale]
+    return flow_block(titles[locale], [esc(step) for step in steps[locale]], badge_span(official, "official") + " " + esc(notes[locale]))
+
+
+def campaign_flow(locale: str) -> str:
+    steps = ["Astra Militarum", "Orks", "Adeptus Mechanicus", "Necrons", "Space Marines"]
+    notes = {
+        "zh-Hant": "第三方。PC Games 寫開發者建議此順序，並寫可按任意順序。不是官方強制路線。序章是教學兩關。",
+        "zh-Hans": "第三方。PC Games 写开发者建议此顺序，并写可按任意顺序。不是官方强制路线。序章是教学两关。",
+        "en": "Third-party. PC Games reports this developer-suggested order and says any order is allowed. Not an official mandate. The prologue is two teaching missions.",
+        "ja": "第三者。PC Games がこの開発者推奨順と、任意の順でよいと書いています。公式の強制ルートではありません。序章は導入の2関です。",
+        "ko": "제3자. PC Games가 이 개발자 권장 순서와, 아무 순서로도 가능하다고 적습니다. 공식 필수 루트가 아닙니다. 프롤로그는 학습용 두 임무입니다.",
+    }
+    titles = {
+        "zh-Hant": "第三方建議順序",
+        "zh-Hans": "第三方建议顺序",
+        "en": "Third-party suggested order",
+        "ja": "第三者の推奨順",
+        "ko": "제3자 권장 순서",
+    }
+    return flow_block(titles[locale], [esc(step) for step in steps], badge_span({"zh-Hant": "第三方", "zh-Hans": "第三方", "en": "Third-party", "ja": "第三者", "ko": "제3자"}[locale], "third") + " " + esc(notes[locale]))
+
+
+def series_flow() -> str:
+    rows = [
+        ["Dawn of War（2004）", "Winter Assault", "Dark Crusade", "Soulstorm"],
+        ["Dawn of War II", "Chaos Rising", "Retribution"],
+        ["Dawn of War III"],
+    ]
+    blocks = "".join(
+        '<ol class="flow">' + "".join(f"<li>{esc(name)}</li>" for name in row) + "</ol>" for row in rows
+    )
+    return (
+        '<div class="flow-wrap"><p class="flow-title">系列順序</p>'
+        f"{blocks}"
+        f'<p class="flow-note">{esc("順序依本頁總覽表。年份只標本頁已寫的 2004。Definitive Edition 與 Dawn of War IV 不在這張表。")}</p></div>'
+    )
+
+
 def load_dow4() -> tuple[dict, dict]:
     pages: dict[str, dict] = {loc: {} for loc in LOCALES}
     index_bits: dict[str, dict] = {}
@@ -712,6 +1131,7 @@ def load_dow4() -> tuple[dict, dict]:
         slugs = sorted(p.stem for p in folder.glob("*.md"))
         for slug in slugs:
             meta, body = parse_front((folder / f"{slug}.md").read_text(encoding="utf-8"))
+            body, sources_note = lift_sources(body, locale)
             title = meta.get("title") or first_h1(body) or slug
             if slug == "index":
                 intro, sections = split_h2(body)
@@ -720,9 +1140,14 @@ def load_dow4() -> tuple[dict, dict]:
                     "updated": meta.get("updated", ""),
                     "intro": render_md(intro, locale),
                     "start_title": sections[0][0] if sections else "",
-                    "start_html": render_md(sections[0][1], locale) if sections else "",
+                    "start_html": (
+                        reading_flow(render_md(sections[0][1], locale), locale) + render_md(sections[0][1], locale)
+                        if sections
+                        else ""
+                    ),
                     "list_html": render_md(sections[1][1], locale) if len(sections) > 1 else "",
                     "sources_html": render_md(sections[2][1], locale) if len(sections) > 2 else "",
+                    "sources_note": sources_note,
                 }
                 pages[locale][slug] = {
                     "title": title,
@@ -733,6 +1158,12 @@ def load_dow4() -> tuple[dict, dict]:
                 }
                 continue
             article, h2s = render_article(body, locale)
+            if slug == "badge-legend":
+                article = claim_flow(locale) + article
+            elif slug == "gameplay-basics":
+                article = resource_flow(locale) + article
+            elif slug == "campaign":
+                article = campaign_flow(locale) + article
             if slug in STORY_SLUGS:
                 ui = UI[locale]
                 article = (
@@ -746,6 +1177,7 @@ def load_dow4() -> tuple[dict, dict]:
                 "html": article,
                 "h2s": h2s,
                 "plain": plain_text(article),
+                "sources_note": sources_note,
             }
     return pages, index_bits
 
@@ -754,12 +1186,15 @@ def load_archive() -> dict[str, dict]:
     found: dict[str, dict] = {}
     for slug, filename, spoil in ARCHIVE:
         text = (CONTENT / "archive" / filename).read_text(encoding="utf-8")
+        text, sources_note = lift_sources(text, "zh-Hant")
         title = first_h1(text) or slug
         article, h2s = render_article(text, "zh-Hant")
         ui = UI["zh-Hant"]
         banners = f'<p class="callout">{esc(ui["archive_banner"])}</p>'
         if slug == "research-index":
             banners += f'<p class="callout">{esc(ui["research_banner"])}</p>'
+        if slug == "series-modes":
+            banners += series_flow()
         if spoil:
             article = (
                 f'<details class="spoiler-gate"><summary>{esc(ui["spoiler_summary"])}</summary>'
@@ -772,6 +1207,7 @@ def load_archive() -> dict[str, dict]:
             "h2s": h2s,
             "plain": plain_text(article),
             "spoil": spoil,
+            "sources_note": sources_note,
         }
     return found
 
@@ -837,6 +1273,246 @@ def archive_items(locale: str, current: str, archive: dict, ui: dict) -> str:
     return f'<ul class="menu-list">{"".join(rows)}</ul>'
 
 
+ICON_PATHS = {
+    "start": '<circle cx="8" cy="8" r="5.2"/>',
+    "play": '<path d="M3 13 L8 3 L13 13"/><path d="M8 6 V13"/>',
+    "story": '<path d="M4 3 V13"/><path d="M12 3 V13"/>',
+    "factions": '<path d="M4 13 V7"/><path d="M8 13 V3"/><path d="M12 13 V8"/>',
+    "modes": '<path d="M4 13 V3"/><path d="M4 4 H11 L9 6.5 L11 9 H4"/>',
+    "archive": '<path d="M3 5 H13 V13 H3 Z"/><path d="M3 8 H13"/>',
+    "reference": '<path d="M5 2.5 H11 V13.5 L8 11 L5 13.5 Z"/>',
+    "site": '<path d="M3 3 H13 V13 H3 Z"/><path d="M3 6 H13"/>',
+}
+UPDATE_ORDER = ["play", "story", "factions", "modes", "archive", "reference", "site"]
+
+
+def icon(name: str) -> str:
+    path = ICON_PATHS.get(name, ICON_PATHS["site"])
+    return (
+        f'<svg class="ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">'
+        f"{path}</svg>"
+    )
+
+
+def load_updates() -> list[dict]:
+    path = CONTENT / "updates.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or not isinstance(data.get("entries"), list):
+        raise SystemExit("content/updates.json must be an object with an entries list")
+    return data["entries"]
+
+
+def format_hk(at: str, locale: str) -> str:
+    date, _, rest = at.partition("T")
+    clock = rest[:5]
+    return f"{date} {clock} {UI[locale]['hk_time']}"
+
+
+def update_target(entry: dict, locale: str, pages: dict, archive: dict, ui: dict) -> tuple[str, str]:
+    """Return (href, title). href may be empty for a site-chrome note."""
+    kind = entry.get("kind") or "dow4"
+    slug = entry.get("slug") or ""
+    if kind == "archive" and slug:
+        title = archive[slug]["title"]
+        return archive_url(slug), title
+    if slug == "sources":
+        return f"{BASE}/zh-Hant/sources/", ui["sources_label"]
+    if slug == "site-notes":
+        return f"{BASE}/zh-Hant/site-notes/", ui["site_notes_label"]
+    if slug:
+        return page_url(locale, slug), pages[locale][slug]["title"]
+    return "", ""
+
+
+def render_updates(locale: str, pages: dict, archive: dict) -> str:
+    ui = UI[locale]
+    entries = load_updates()
+    grouped: dict[str, list[dict]] = {key: [] for key in UPDATE_ORDER}
+    for entry in entries:
+        category = entry.get("category")
+        if category not in grouped:
+            raise SystemExit(f"Unknown update category: {category}")
+        grouped[category].append(entry)
+    for key in grouped:
+        grouped[key].sort(key=lambda item: item.get("at", ""), reverse=True)
+    blocks = []
+    for key in UPDATE_ORDER:
+        rows = grouped[key]
+        if not rows:
+            continue
+        buckets: list[tuple[str, list[dict]]] = []
+        for entry in rows:
+            if not buckets or buckets[-1][0] != entry.get("at", ""):
+                buckets.append((entry.get("at", ""), []))
+            buckets[-1][1].append(entry)
+        chunks = []
+        for at, group in buckets:
+            items = []
+            for entry in group:
+                href, title = update_target(entry, locale, pages, archive, ui)
+                tag = ""
+                if entry.get("kind") == "archive" and locale != "zh-Hant":
+                    tag = f' <span class="lang-tag">{esc(ui["zh_tag"])}</span>'
+                if href and title:
+                    page_html = f'<a href="{href}">{esc(title)}</a>{tag}'
+                else:
+                    page_html = ""
+                scope = entry.get("scope") or "page"
+                if scope == "section" and entry.get("section_id"):
+                    section = entry.get("section") or {}
+                    if isinstance(section, dict):
+                        section_label = section.get(locale) or section.get(DEFAULT) or ""
+                    else:
+                        section_label = str(section)
+                    where = esc(section_label)
+                    if href:
+                        where = f'<a href="{href}#{esc(entry["section_id"])}">{where}</a>'
+                else:
+                    where = esc(ui["whole_page"])
+                note = ""
+                if entry.get("note_key") == "first":
+                    note = esc(ui["first_publish"])
+                elif isinstance(entry.get("note"), dict):
+                    note = esc(entry["note"].get(locale) or entry["note"].get(DEFAULT) or "")
+                elif isinstance(entry.get("note"), str):
+                    note = esc(entry["note"])
+                note_html = f'<span class="update-note">{note}</span>' if note else ""
+                page_bit = f'<span class="update-page">{page_html}</span>' if page_html else ""
+                where_html = f'<span class="update-where">{esc(ui["where"])}: {where}</span>' if page_html else ""
+                items.append(
+                    "<li>"
+                    f'<span class="update-body">{page_bit}'
+                    f"{where_html}"
+                    f"{note_html}</span>"
+                    "</li>"
+                )
+            chunks.append(
+                f'<h4 class="update-when"><time datetime="{esc(at)}">{esc(format_hk(at, locale))}</time></h4>'
+                f'<ul class="update-list">{"".join(items)}</ul>'
+            )
+        blocks.append(
+            f'<section class="update-group">'
+            f'<h3>{icon(key)}<span>{esc(ui["groups"][key])}</span></h3>'
+            + "".join(chunks)
+            + "</section>"
+        )
+    return (
+        f'<section class="updates" aria-labelledby="recent-updates">'
+        f'<h2 id="recent-updates">{esc(ui["updates_title"])}</h2>'
+        + "".join(blocks)
+        + "</section>"
+    )
+
+
+INBOX_UI = {
+    "zh-Hant": {
+        "title": "待核實收件匣",
+        "lead": "此匣與攻略正文分開。每一條都是來源裡的主張，不是已核實的事實。沒有來源 URL 的材料不收。",
+        "empty": "目前沒有項目。",
+        "buckets": {
+            "research": ("待研究", "inbox-research", "有線索，尚未調查。"),
+            "verify": ("待核實", "inbox-verify", "已記下主張並打開來源，尚未經官方或第二個獨立來源確認。"),
+            "organize": ("待整理", "inbox-organize", "材料有用，尚未寫進對應的攻略節。"),
+        },
+    },
+    "zh-Hans": {
+        "title": "待核实收件匣",
+        "lead": "此匣与攻略正文分开。每一条都是来源里的主张，不是已核实的事实。没有来源 URL 的材料不收。",
+        "empty": "目前没有项目。",
+        "buckets": {
+            "research": ("待研究", "inbox-research", "有线索，尚未调查。"),
+            "verify": ("待核实", "inbox-verify", "已记下主张并打开来源，尚未经官方或第二个独立来源确认。"),
+            "organize": ("待整理", "inbox-organize", "材料有用，尚未写进对应的攻略节。"),
+        },
+    },
+    "en": {
+        "title": "Inbox",
+        "lead": "This inbox is separate from the guide. Each row is a claim from a source, not a confirmed fact. Items without a source URL are not listed.",
+        "empty": "No items.",
+        "buckets": {
+            "research": ("To research", "inbox-research", "A lead exists and has not been investigated."),
+            "verify": ("To verify", "inbox-verify", "The claim is recorded and the source was opened, and it is not confirmed by an official source or a second independent source."),
+            "organize": ("To file", "inbox-organize", "The material is useful and is not yet written into the right section."),
+        },
+    },
+    "ja": {
+        "title": "受信箱",
+        "lead": "この受信箱は攻略本文とは別です。各行は出典上の主張であり、確認済みの事実ではありません。出典 URL のない材料は載せません。",
+        "empty": "項目はありません。",
+        "buckets": {
+            "research": ("調査待ち", "inbox-research", "手がかりがあり、まだ調べていません。"),
+            "verify": ("照合待ち", "inbox-verify", "主張を記録し出典を開きましたが、公式か別の独立出典では確認していません。"),
+            "organize": ("整理待ち", "inbox-organize", "有用ですが、対応する節にまだ書いていません。"),
+        },
+    },
+    "ko": {
+        "title": "보관함",
+        "lead": "이 함은 공략 본문과 따로입니다. 각 줄은 출처의 주장이며, 확인된 사실이 아닙니다. 출처 URL이 없는 자료는 올리지 않습니다.",
+        "empty": "항목이 없습니다.",
+        "buckets": {
+            "research": ("조사 대기", "inbox-research", "단서가 있으나 아직 조사하지 않았습니다."),
+            "verify": ("확인 대기", "inbox-verify", "주장을 적고 출처를 열었으나, 공식이나 다른 독립 출처로 확인하지 않았습니다."),
+            "organize": ("정리 대기", "inbox-organize", "유용하지만 해당 절에 아직 쓰지 않았습니다."),
+        },
+    },
+}
+
+
+def render_inbox(locale: str) -> str:
+    ui = INBOX_UI[locale]
+    data = json.loads((CONTENT / "pending.json").read_text(encoding="utf-8"))
+    items = data.get("items") or []
+    if not isinstance(items, list):
+        raise SystemExit("content/pending.json items must be a list")
+    def field(value: object) -> str:
+        if isinstance(value, dict):
+            return str(value.get(locale) or value.get(DEFAULT) or "")
+        return str(value or "")
+
+    grouped = {key: [] for key in ("research", "verify", "organize")}
+    for item in items:
+        bucket = item.get("bucket")
+        if bucket not in grouped:
+            raise SystemExit(f"Unknown pending bucket: {bucket}")
+        if not item.get("urls") or not item.get("claim") or not item.get("at"):
+            raise SystemExit("Each pending item needs at, claim, and urls")
+        grouped[bucket].append(item)
+    blocks = []
+    for key, (label, kind, blurb) in ui["buckets"].items():
+        rows = sorted(grouped[key], key=lambda row: row.get("at", ""), reverse=True)
+        if rows:
+            lis = []
+            for row in rows:
+                urls = "".join(
+                    f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(url)}</a> '
+                    for url in row["urls"]
+                )
+                author = f'<span>{esc(field(row.get("author")))}</span>' if row.get("author") else ""
+                lis.append(
+                    "<li>"
+                    f'<time datetime="{esc(row["at"])}">{esc(format_hk(row["at"], locale))}</time> '
+                    f'<span>{esc(field(row.get("claim")))}</span> '
+                    f"{author}{urls}"
+                    f'<span>{esc(field(row.get("why")))}</span>'
+                    "</li>"
+                )
+            body = f'<ul class="inbox-list">{"".join(lis)}</ul>'
+        else:
+            body = f'<p class="inbox-empty">{esc(ui["empty"])}</p>'
+        blocks.append(
+            f'<section id="inbox-{key}">'
+            f'<h3>{badge_span(label, kind)}<span>{esc(label)}</span></h3>'
+            f'<p>{esc(blurb)}</p>{body}</section>'
+        )
+    return (
+        f'<section class="inbox" id="inbox" aria-labelledby="inbox-title">'
+        f'<h2 id="inbox-title">{esc(ui["title"])}</h2>'
+        f'<p>{esc(ui["lead"])}</p>'
+        + "".join(blocks)
+        + "</section>"
+    )
+
+
 def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, index_bits: dict, archive: dict) -> str:
     ui = UI[locale]
     bits = index_bits[locale]
@@ -861,6 +1537,15 @@ def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, in
     panels.append(("archive", archive_html))
 
     ref_links = "".join(f"<li>{page_anchor(locale, slug, current, pages)}</li>" for slug in REF)
+    inbox_ui = INBOX_UI[locale]
+    inbox_links = "".join(
+        f'<li><a href="{page_url(locale, "not-yet-confirmed")}#inbox-{key}">{esc(label)}</a></li>'
+        for key, (label, _kind, _blurb) in inbox_ui["buckets"].items()
+    )
+    ref_links += (
+        f'<li><a href="{page_url(locale, "not-yet-confirmed")}#inbox">{esc(inbox_ui["title"])}</a>'
+        f'<ul class="menu-list">{inbox_links}</ul></li>'
+    )
     ref_links += (
         f'<li><a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a>'
         + (f' <span class="lang-tag">{esc(ui["zh_tag"])}</span>' if locale != "zh-Hant" else "")
@@ -885,6 +1570,7 @@ def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, in
             f'<details class="acc" id="{prefix}-{gid}"{opened}>'
             f"<summary>"
             f'<span class="acc-no" aria-hidden="true">{ROMAN[index]}</span>'
+            f"{icon(gid)}"
             f'<span class="acc-title">{esc(label)}</span>'
             f'<span class="acc-chev" aria-hidden="true"></span>'
             f"</summary>"
@@ -924,16 +1610,16 @@ def alternates(locale: str, current: str, kind: str) -> str:
     if kind in ("dow4", "home"):
         slug = "index" if kind == "home" else current
         for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{ORIGIN}{page_url(loc, slug)}">')
-        tags.append(f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{page_url(DEFAULT, slug)}">')
+            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(page_url(loc, slug))}">')
+        tags.append(f'<link rel="alternate" hreflang="x-default" href="{abs_url(page_url(DEFAULT, slug))}">')
     elif kind == "archive-index":
         for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{ORIGIN}{BASE}/{loc}/archive/">')
+            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(f"{BASE}/{loc}/archive/")}">')
     elif kind in ("sources", "site-notes"):
         for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{ORIGIN}{BASE}/{loc}/{current}/">')
+            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(f"{BASE}/{loc}/{current}/")}">')
     else:
-        tags.append(f'<link rel="alternate" hreflang="zh-Hant" href="{ORIGIN}{archive_url(current)}">')
+        tags.append(f'<link rel="alternate" hreflang="zh-Hant" href="{abs_url(archive_url(current))}">')
     return "\n".join(tags)
 
 
@@ -950,6 +1636,29 @@ def toc_html(h2s: list[tuple[str, str]], locale: str) -> str:
 def first_paragraph(doc: str) -> str:
     match = re.search(r"<p>.*?</p>", doc, re.S)
     return match.group(0) if match else ""
+
+
+def glossary_tag(locale: str) -> str:
+    if locale == "en":
+        return ""
+    data = json.loads((CONTENT / "glossary.json").read_text(encoding="utf-8"))
+    terms = []
+    for entry in data["terms"]:
+        forms = [form for form in entry["forms"] if form["locale"] == locale]
+        distinct = [form for form in forms if form["official"].casefold() != entry["en"].casefold()]
+        mark = bool(distinct) or len(forms) > 1
+        terms.append({"en": entry["en"], "mark": mark, "forms": forms if mark else []})
+    if not any(term["mark"] for term in terms):
+        return ""
+    labels = {
+        "zh-Hant": {"close": "關閉", "official": "官方", "english": "英文", "hk": "香港時間"},
+        "zh-Hans": {"close": "关闭", "official": "官方", "english": "英文", "hk": "香港时间"},
+        "ja": {"close": "閉じる", "official": "公式", "english": "英語", "hk": "香港時間"},
+        "ko": {"close": "닫기", "official": "공식", "english": "영어", "hk": "홍콩 시간"},
+    }
+    payload = dict(labels[locale])
+    payload["terms"] = terms
+    return f'<script type="application/json" id="term-glossary">{json.dumps(payload, ensure_ascii=False)}</script>'
 
 
 def shell(
@@ -990,12 +1699,15 @@ def shell(
 <a class="skip" href="#content">{esc(ui["skip"])}</a>
 <div class="shell">
 <header class="site-header">
+  <div class="head-row">
+  <div class="head-main">
   <a class="brand" href="{page_url(locale, "index")}">
     <span class="mark" aria-hidden="true"></span>
     <span class="brand-text"><span class="wordmark">{esc(ui["wordmark"])}</span><span class="brand-sub">Dawn of War IV</span></span>
   </a>
   <a class="unofficial-chip" href="{chip}">{esc(ui["chip"])}</a>
   <a class="credit-mini" href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">KinGor RTS</a>
+  </div>
   {langs(locale, current, kind)}
   {menu_btn}
   <div class="search">
@@ -1003,11 +1715,13 @@ def shell(
     <input id="q" type="search" name="q" autocomplete="off" enterkeyhint="search" placeholder="{esc(ui["search"])}" aria-label="{esc(ui["search"])}" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
     <ul id="search-results" class="search-results" role="listbox" hidden></ul>
   </div>
+  </div>
 </header>
 <main id="content">
 {body}
 </main>
 </div>
+{glossary_tag(locale)}
 <script src="{BASE}/assets/site.js" defer></script>
 </body>
 </html>
@@ -1081,7 +1795,7 @@ def build() -> None:
                 "group": group,
             }
         )
-        sitemap.append(ORIGIN + url)
+        sitemap.append(abs_url(url))
 
     for locale in LOCALES:
         ui = UI[locale]
@@ -1098,14 +1812,16 @@ def build() -> None:
             + f'<p class="eyebrow">{esc(ui["wordmark"])}</p>'
             + f'<h1>{esc(bits["title"])}</h1>'
             + f'<div class="lede prose">{bits["intro"]}</div></header>'
+            + render_updates(locale, pages, archive)
             + menu
+            + bits.get("sources_note", "")
             + "</div>"
             + foot
         )
         doc_title = f'{ui["wordmark"]} · {bits["title"]}'
         write(
             f"{locale}/index.html",
-            shell(locale, doc_title, desc_from(bits["intro"]), ORIGIN + page_url(locale, "index"), home_body, "index", "home", True),
+            shell(locale, doc_title, desc_from(bits["intro"]), abs_url(page_url(locale, "index")), home_body, "index", "home", True),
         )
         remember(locale, bits["title"], page_url(locale, "index"), [], pages[locale]["index"]["plain"], ui["groups"]["start"])
 
@@ -1130,7 +1846,10 @@ def build() -> None:
                 f"<h1>{esc(page['title'])}</h1>"
                 + (f'<p class="updated">{esc(ui["updated"])} {esc(page["updated"])}</p>' if page["updated"] else "")
                 + toc_html(page["h2s"], locale)
-                + f'<div class="prose">{page["html"]}</div></article></div></div>'
+                + f'<div class="prose">{page["html"]}</div>'
+                + (render_inbox(locale) if slug == "not-yet-confirmed" else "")
+                + page.get("sources_note", "")
+                + "</article></div></div>"
             )
             body = top + article + foot + drawer
             write(
@@ -1139,7 +1858,7 @@ def build() -> None:
                     locale,
                     f'{page["title"]} · {ui["wordmark"]}',
                     desc_from(page["plain"]),
-                    ORIGIN + page_url(locale, slug),
+                    abs_url(page_url(locale, slug)),
                     body,
                     slug,
                     "dow4",
@@ -1179,7 +1898,7 @@ def build() -> None:
                 locale,
                 f'{ui["groups"]["archive"]} · {ui["wordmark"]}',
                 ui["archive_note"][:180],
-                ORIGIN + f"{BASE}/{locale}/archive/",
+                abs_url(f"{BASE}/{locale}/archive/"),
                 top + article + foot + drawer,
                 "archive",
                 "archive-index",
@@ -1211,7 +1930,7 @@ def build() -> None:
             )
             write(
                 f"{locale}/{stub_slug}/index.html",
-                shell(locale, f'{stub_slug} · {ui["wordmark"]}', ui[stub_key][:180], ORIGIN + f"{BASE}/{locale}/{stub_slug}/", top + article + foot + drawer, stub_slug, stub_slug, False),
+                shell(locale, f'{stub_slug} · {ui["wordmark"]}', ui[stub_key][:180], abs_url(f"{BASE}/{locale}/{stub_slug}/"), top + article + foot + drawer, stub_slug, stub_slug, False),
             )
 
     # zh-Hant archive articles + reference docs
@@ -1234,7 +1953,9 @@ def build() -> None:
             f'<article class="article-card"><p class="eyebrow">{esc(ui["groups"]["archive"])}</p>'
             f'<h1>{esc(page["title"])}</h1>'
             + toc_html(page["h2s"], "zh-Hant")
-            + f'<div class="prose">{page["html"]}</div></article></div></div>'
+            + f'<div class="prose">{page["html"]}</div>'
+            + page.get("sources_note", "")
+            + "</article></div></div>"
         )
         write(
             f"zh-Hant/archive/{slug}/index.html",
@@ -1242,7 +1963,7 @@ def build() -> None:
                 "zh-Hant",
                 f'{page["title"]} · {ui["wordmark"]}',
                 desc_from(page["plain"]),
-                ORIGIN + archive_url(slug),
+                abs_url(archive_url(slug)),
                 top + article + foot + drawer,
                 slug,
                 "archive",
@@ -1255,8 +1976,9 @@ def build() -> None:
         ("sources", CONTENT / "dow4" / "SOURCES.md", "SOURCES"),
         ("site-notes", CONTENT / "dow4" / "SITE-IA.md", "SITE-IA"),
     ):
-        article_html, h2s = render_article(filename.read_text(encoding="utf-8"), "zh-Hant")
-        title = first_h1(filename.read_text(encoding="utf-8")) or doc_title
+        raw_doc, sources_note = lift_sources(filename.read_text(encoding="utf-8"), "zh-Hant")
+        article_html, h2s = render_article(raw_doc, "zh-Hant")
+        title = first_h1(raw_doc) or doc_title
         side = accordion("zh-Hant", slug, slug, "side", pages, index_bits, archive)
         drawer = (
             f'<div id="drawer" class="drawer" hidden><div class="drawer-backdrop" data-close></div>'
@@ -1269,11 +1991,13 @@ def build() -> None:
             f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
             f'<article class="article-card"><h1>{esc(title)}</h1>'
             + toc_html(h2s, "zh-Hant")
-            + f'<div class="prose">{article_html}</div></article></div></div>'
+            + f'<div class="prose">{article_html}</div>'
+            + sources_note
+            + "</article></div></div>"
         )
         write(
             f"zh-Hant/{slug}/index.html",
-            shell("zh-Hant", f"{title} · {ui['wordmark']}", desc_from(article_html), ORIGIN + f"{BASE}/zh-Hant/{slug}/", top + article + foot + drawer, slug, slug, False),
+            shell("zh-Hant", f"{title} · {ui['wordmark']}", desc_from(article_html), abs_url(f"{BASE}/zh-Hant/{slug}/"), top + article + foot + drawer, slug, slug, False),
         )
         remember("zh-Hant", title, f"{BASE}/zh-Hant/{slug}/", [t for _, t in h2s], plain_text(article_html), ui["groups"]["reference"])
 
@@ -1333,7 +2057,7 @@ def build() -> None:
             "zh-Hant",
             "404 · 戰錄",
             UI["zh-Hant"]["not_found"],
-            ORIGIN + "/",
+            abs_url("/"),
             f'<div class="wrap"><h1>404</h1><ul>{"".join(missing_bits)}</ul></div>',
             "index",
             "home",
@@ -1428,6 +2152,98 @@ def self_check(pages: dict, archive: dict) -> None:
         assert "mailto:" not in page
         assert "donate" not in page.lower()
     assert "raw/" not in home
+    doubled = [
+        str(path.relative_to(DIST))
+        for pattern in ("*.html", "*.xml", "*.json")
+        for path in DIST.rglob(pattern)
+        if "/dow4-guides/dow4-guides" in path.read_text(encoding="utf-8")
+    ]
+    assert not doubled, doubled[:8]
+    emoji = re.compile(
+        "["
+        "\U0001F000-\U0001FAFF"
+        "\U00002600-\U000027BF"
+        "\U0001F1E6-\U0001F1FF"
+        "\u2460-\u24FF"
+        "\uFE0F"
+        "\u200D"
+        "]"
+    )
+    emoji_hits = []
+    for root, patterns in (
+        (DIST, ("*.html", "*.css", "*.js", "*.svg", "*.json", "*.xml")),
+        (CONTENT, ("*.md",)),
+    ):
+        for pattern in patterns:
+            for path in root.rglob(pattern):
+                text = path.read_text(encoding="utf-8")
+                if emoji.search(text):
+                    emoji_hits.append(str(path))
+    assert not emoji_hits, emoji_hits[:8]
+    assert "最近更新" in home
+    assert "中文改為書面語" in home
+    assert "從這裡開始" not in home.split('id="recent-updates"')[-1].split("<nav")[0]
+    src_prefix = re.compile(r"(?:來源|来源|Source|出典|출처)\s*[:：]\s*https?://", re.I)
+    leftover = [str(path.relative_to(DIST)) for path in DIST.rglob("*.html") if src_prefix.search(path.read_text(encoding="utf-8"))]
+    assert not leftover, leftover[:8]
+    cite_miss = []
+    for path in DIST.rglob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        ids = set(re.findall(r'id="(src-\d+)"', text))
+        for href in re.findall(r'href="#(src-\d+)"', text):
+            if href not in ids:
+                cite_miss.append((str(path.relative_to(DIST)), href))
+    assert not cite_miss, cite_miss[:8]
+    dropped = []
+    pages_root = CONTENT / "dow4" / "pages"
+    for path in list(pages_root.rglob("*.md")) + list((CONTENT / "archive").glob("*.md")):
+        original = path.read_text(encoding="utf-8")
+        wanted = {url_key(item) for item in URL_FIND.findall(original)}
+        if path.parent.name == "archive" or path.parent == CONTENT / "archive":
+            built = DIST / "zh-Hant" / "archive" / path.stem / "index.html"
+        elif path.stem == "index":
+            built = DIST / path.parent.name / "index.html"
+        else:
+            built = DIST / path.parent.name / path.stem / "index.html"
+        if not built.exists():
+            continue
+        found = {url_key(item) for item in URL_FIND.findall(html.unescape(built.read_text(encoding="utf-8")))}
+        missing = sorted(wanted - found)
+        if missing:
+            dropped.append((str(path.relative_to(CONTENT)), missing[:4]))
+    assert not dropped, dropped[:6]
+    inbox = (DIST / "zh-Hant" / "not-yet-confirmed" / "index.html").read_text(encoding="utf-8")
+    assert "待研究" in inbox and "待核實" in inbox and "待整理" in inbox
+    assert "目前沒有項目" in inbox
+    fav = (DIST / "assets" / "favicon.svg").read_text(encoding="utf-8")
+    assert "#170304" in fav and "rx=" not in fav
+    glossary = json.loads((CONTENT / "glossary.json").read_text(encoding="utf-8"))
+    blob = json.dumps(glossary, ensure_ascii=False)
+    for banned in ("星際戰士", "绿皮", "死灵", "港式", "台式"):
+        assert banned not in blob
+    ja_last = [form["official"] for term in glossary["terms"] if term["en"] == "Last Stand" for form in term["forms"] if form["locale"] == "ja"]
+    assert "Last Stand" in ja_last and "最後の抵抗、スカーミッシュなど" in ja_last
+    def official(term: str, loc: str) -> set[str]:
+        return {
+            form["official"]
+            for item in glossary["terms"]
+            if item["en"] == term
+            for form in item["forms"]
+            if form["locale"] == loc
+        }
+    assert official("Adeptus Mechanicus", "zh-Hant") == {"機械修會"}
+    assert official("Adeptus Mechanicus", "zh-Hans") == {"机械修会"}
+    assert official("factions", "zh-Hant") == {"派系"}
+    assert official("factions", "zh-Hans") == {"阵营"}
+    assert official("Advanced Painter", "zh-Hant") == {"進階塗裝工具"}
+    assert official("Advanced Painter", "zh-Hans") == {"高级涂装工具"}
+    assert "en" not in {form["locale"] for term in glossary["terms"] for form in term["forms"]}
+    assert "term-glossary" not in (DIST / "en" / "index.html").read_text(encoding="utf-8")
+    assert "機械修會" in (DIST / "zh-Hant" / "index.html").read_text(encoding="utf-8")
+    assert "官方目前只區分繁體中文與簡體中文" in (DIST / "zh-Hant" / "badge-legend" / "index.html").read_text(encoding="utf-8")
+    assert "官方目前只区分繁体中文与简体中文" in (DIST / "zh-Hans" / "badge-legend" / "index.html").read_text(encoding="utf-8")
+    css = (DIST / "assets" / "site.css").read_text(encoding="utf-8")
+    assert "rgba(230, 201, 138" not in css
     idx = json.loads((DIST / "assets" / "search-index.json").read_text(encoding="utf-8"))
     assert len(idx) > 80
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
