@@ -708,25 +708,38 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 .flow-note { margin: 0.25rem 0 0; color: var(--ink-dim); font-size: 0.92rem; }
 .cite {
-  font-size: 0.86em;
+  font-size: 0.76em;
+  color: #9c958e;
   text-decoration: none;
   padding: 0 0.12em;
+  vertical-align: 0.06em;
+}
+.cite:hover, .cite:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
 }
 .sources-note {
   margin: 1.5rem 0 0;
   padding: 0.75rem 0 0;
-  border-top: 1px solid rgba(255, 251, 242, 0.28);
-  color: #d9d3cb;
-  font-size: 0.92rem;
-  line-height: 1.5;
+  border-top: 1px solid rgba(255, 251, 242, 0.16);
+  color: #9c958e;
+  font-size: 0.78rem;
+  line-height: 1.45;
 }
-.sources-note h2, .sources-note h3 { font-size: 1rem; margin: 0.5rem 0 0.35rem; }
+.sources-note h2, .sources-note h3 {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0.4rem 0 0.3rem;
+}
+.sources-note a { color: #9c958e; text-decoration-color: rgba(156, 149, 142, 0.4); }
+.sources-note a:hover, .sources-note a:focus-visible { color: var(--ink-dim); text-decoration-color: var(--ink-dim); }
 .src-list { list-style: none; margin: 0; padding: 0; }
-.src-list li { padding: 0.35rem 0; border-bottom: 1px solid rgba(255, 251, 242, 0.12); }
+.src-list li { padding: 0.25rem 0; border-bottom: 1px solid rgba(255, 251, 242, 0.08); }
 .src-list li:target { background: rgba(255, 32, 49, 0.16); outline: 1px solid var(--accent); }
-.src-label { font-weight: 700; margin-right: 0.35rem; }
-.src-url { overflow-wrap: anywhere; }
-.src-when, .src-method { display: block; color: #c8c2ba; }
+.src-back { color: #9c958e; text-decoration: none; }
+.src-label { font-weight: 600; color: var(--muted); margin-right: 0.35rem; }
+.src-url { overflow-wrap: anywhere; font-size: 0.74rem; color: #8f8983; }
+.src-when, .src-method { display: block; color: #8a837d; font-size: 0.72rem; }
 .inbox {
   margin: 0 0 1rem;
   padding: 0.75rem;
@@ -1214,7 +1227,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   text-decoration: none;
 }
 .codex-chip:hover { background: #2a1214; border-color: var(--accent); color: var(--ink); }
-.codex-cites { margin-top: 0.55rem; color: var(--muted); font-size: 0.85rem; }
+.codex-cites { margin-top: 0.55rem; color: #8f8983; font-size: 0.76rem; }
 
 .term-pop a.term-guide-link {
   display: block;
