@@ -113,19 +113,28 @@
   function load() {
     if (index) return Promise.resolve(index);
     if (loading) return loading;
-    loading = fetch(BASE + "/assets/search-index.json")
-      .then(function (r) {
+    var primary = BASE + "/assets/search-index-" + locale + ".json";
+    var fallback = BASE + "/assets/search-index.json";
+    function pull(url) {
+      return fetch(url).then(function (r) {
+        if (r.status === 404) return null;
         if (!r.ok) throw new Error("search");
         return r.json();
-      })
-      .then(function (data) {
-        index = data;
-        return data;
-      })
-      .catch(function (err) {
-        loading = null;
-        throw err;
       });
+    }
+    loading = pull(primary).then(function (data) {
+      if (data) return data;
+      return pull(fallback).then(function (fb) {
+        if (!fb) throw new Error("search");
+        return fb;
+      });
+    }).then(function (data) {
+      index = data;
+      return data;
+    }).catch(function (err) {
+      loading = null;
+      throw err;
+    });
     return loading;
   }
 
@@ -257,7 +266,9 @@
   "use strict";
   var dataEl = document.getElementById("term-glossary");
   if (!dataEl) return;
-  var locale = document.documentElement.getAttribute("data-locale") || "";
+  var root = document.documentElement;
+  var BASE = root.getAttribute("data-base") || "";
+  var locale = root.getAttribute("data-locale") || "";
   if (locale === "en") return;
   var data;
   try { data = JSON.parse(dataEl.textContent || ""); } catch (err) { return; }
@@ -277,7 +288,7 @@
     if (!el || el.nodeType !== 1) return false;
     var tag = el.tagName;
     if (/^H[1-6]$/.test(tag) || tag === "A" || tag === "CODE" || tag === "PRE" || tag === "SCRIPT" || tag === "STYLE" || tag === "BUTTON" || tag === "INPUT" || tag === "TEXTAREA" || tag === "FOOTER" || tag === "HEADER" || tag === "SUMMARY") return true;
-    return el.classList.contains("sources-note") || el.classList.contains("cite") || el.classList.contains("term") || el.classList.contains("src-list") || el.classList.contains("term-pop") || el.classList.contains("banner") || el.classList.contains("flow-wrap") || el.classList.contains("chart") || el.classList.contains("official-panel") || el.classList.contains("site-footer") || el.classList.contains("sidebar") || el.classList.contains("drawer");
+    return el.classList.contains("sources-note") || el.classList.contains("cite") || el.classList.contains("term") || el.classList.contains("src-list") || el.classList.contains("term-pop") || el.classList.contains("banner") || el.classList.contains("flow-wrap") || el.classList.contains("chart") || el.classList.contains("official-panel") || el.classList.contains("site-footer") || el.classList.contains("sidebar") || el.classList.contains("drawer") || el.classList.contains("breadcrumbs") || el.classList.contains("related-block") || el.classList.contains("pager") || el.classList.contains("codex-filters");
   }
 
   function boundary(text, index, length) {
@@ -536,6 +547,13 @@
       forms.appendChild(card);
     });
     pop.appendChild(forms);
+    if (info.link && String(info.link).trim()) {
+      var guide = document.createElement("a");
+      guide.className = "term-guide-link";
+      guide.href = BASE + "/" + locale + "/" + String(info.link).replace(/^\/+/, "");
+      guide.textContent = data.guide_link || "";
+      pop.appendChild(guide);
+    }
     pop.hidden = false;
     place();
   }
@@ -603,4 +621,134 @@
   });
   window.addEventListener("resize", place);
   window.addEventListener("scroll", place, true);
+})();
+
+(function () {
+  "use strict";
+  var roots = document.querySelectorAll("[data-codex-filters]");
+  if (!roots.length) return;
+
+  function fillCount(el, shown, total) {
+    var template = el.getAttribute("data-template");
+    if (template == null || template === "") {
+      el.textContent = String(shown);
+      return;
+    }
+    var map = {
+      "{n}": shown,
+      "{shown}": shown,
+      "{count}": shown,
+      "{visible}": shown,
+      "{filtered}": shown,
+      "{matched}": shown,
+      "{total}": total,
+      "{all}": total,
+      "{N}": shown,
+      "{0}": shown,
+      "{1}": total
+    };
+    var text = template;
+    var hit = false;
+    var keys = Object.keys(map).sort(function (a, b) { return b.length - a.length; });
+    keys.forEach(function (key) {
+      if (text.indexOf(key) === -1) return;
+      hit = true;
+      text = text.split(key).join(String(map[key]));
+    });
+    if (!hit && (text.indexOf("%s") !== -1 || text.indexOf("%d") !== -1)) {
+      hit = true;
+      text = text.replace("%s", String(shown)).replace("%s", String(total));
+      text = text.replace("%d", String(shown)).replace("%d", String(total));
+    }
+    if (!hit) {
+      var n = 0;
+      text = template.replace(/\d+/g, function (num) {
+        n += 1;
+        if (n === 1) return String(shown);
+        if (n === 2) return String(total);
+        return num;
+      });
+      if (!n) text = String(shown);
+    }
+    el.textContent = text;
+  }
+
+  roots.forEach(function (root) {
+    var scope = root.closest("article") || root.parentElement || document;
+    var cards = Array.prototype.slice.call(scope.querySelectorAll(".codex-card"));
+    if (!cards.length) return;
+    var sections = Array.prototype.slice.call(scope.querySelectorAll(".codex-faction"));
+    var emptyEl = scope.querySelector(".codex-empty");
+    var countEl = root.querySelector("[data-codex-count]");
+    var input = root.querySelector("#codex-filter-q") || document.getElementById("codex-filter-q");
+    var faction = "all";
+    var kind = "all";
+
+    function readPressed(attr) {
+      var active = root.querySelector("[" + attr + "].is-active") || root.querySelector("[" + attr + "][aria-pressed='true']");
+      return active ? (active.getAttribute(attr) || "all") : "all";
+    }
+    faction = readPressed("data-filter-faction");
+    kind = readPressed("data-filter-kind");
+
+    function setGroup(attr, value) {
+      root.querySelectorAll("[" + attr + "]").forEach(function (btn) {
+        var on = btn.getAttribute(attr) === value;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function apply() {
+      var q = input ? input.value.trim().toLowerCase() : "";
+      var shown = 0;
+      cards.forEach(function (card) {
+        var okFaction = faction === "all" || card.getAttribute("data-faction") === faction;
+        var okKind = kind === "all" || card.getAttribute("data-kind") === kind;
+        var hay = (card.getAttribute("data-search") || "").toLowerCase();
+        var okQuery = !q || hay.indexOf(q) !== -1;
+        var hide = !(okFaction && okKind && okQuery);
+        if (hide) card.setAttribute("hidden", "");
+        else {
+          card.removeAttribute("hidden");
+          shown += 1;
+        }
+      });
+      sections.forEach(function (sec) {
+        var hasVisible = !!sec.querySelector(".codex-card:not([hidden])");
+        if (hasVisible) sec.removeAttribute("hidden");
+        else sec.setAttribute("hidden", "");
+      });
+      if (emptyEl) {
+        if (shown === 0) emptyEl.removeAttribute("hidden");
+        else emptyEl.setAttribute("hidden", "");
+      }
+      if (countEl) {
+        fillCount(countEl, shown, cards.length);
+        if (!countEl.hasAttribute("aria-live")) countEl.setAttribute("aria-live", "polite");
+      }
+    }
+
+    root.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest("button") : null;
+      if (!btn || !root.contains(btn)) return;
+      if (btn.hasAttribute("data-filter-faction")) {
+        faction = btn.getAttribute("data-filter-faction") || "all";
+        setGroup("data-filter-faction", faction);
+        apply();
+      } else if (btn.hasAttribute("data-filter-kind")) {
+        kind = btn.getAttribute("data-filter-kind") || "all";
+        setGroup("data-filter-kind", kind);
+        apply();
+      }
+    });
+
+    if (input) {
+      input.addEventListener("input", apply);
+      if (input.form) {
+        input.form.addEventListener("submit", function (e) { e.preventDefault(); });
+      }
+    }
+    apply();
+  });
 })();

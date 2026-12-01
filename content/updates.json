@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "at": "2026-12-01T17:15:00+08:00",
+      "category": "factions",
+      "slug": "units-codex",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "新增單位圖鑑，只收派系與指揮官頁已寫明的指揮官、單位與機制。",
+        "zh-Hans": "新增单位图鉴，只收阵营与指挥官页已写明的指挥官、单位与机制。",
+        "en": "Added a unit codex limited to commanders, units, and mechanics already written on the faction and commander pages.",
+        "ja": "勢力と指揮官のページに既にある指揮官、ユニット、仕組みだけを収めたユニット図鑑を追加した。",
+        "ko": "진영과 커맨더 페이지에 이미 적힌 커맨더, 유닛, 메커니즘만 담은 유닛 도감을 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-01T17:15:00+08:00",
+      "category": "site",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "攻略頁之間加上交叉連結，官方譯名連到對應頁，並把單位圖鑑限於已核實條目。",
+        "zh-Hans": "攻略页之间加上交叉链接，官方译名连到对应页，并把单位图鉴限于已核实条目。",
+        "en": "Added cross-links between guide pages, pointed official terms at their pages, and limited the unit codex to verified entries.",
+        "ja": "攻略ページ間の相互リンクを加え、公式訳語を対応ページへつなぎ、ユニット図鑑は確認済みの項目だけにした。",
+        "ko": "공략 페이지 사이에 교차 링크를 넣고, 공식 용어를 해당 페이지로 연결하며, 유닛 도감은 확인된 항목만 담았다."
+      }
+    },
+    {
       "at": "2026-12-01T16:30:00+08:00",
       "category": "story",
       "slug": "dev-diaries",

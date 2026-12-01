@@ -55,7 +55,7 @@ LANG_NAME = {
 
 PLAY = ["gameplay-basics", "controls"]
 STORY = ["characters-story", "campaign", "dev-diaries", "developer-ama"]
-FACTIONS = ["factions", "commanders-equipment"]
+FACTIONS = ["factions", "commanders-equipment", "units-codex"]
 MODES = ["last-stand", "skirmish-multiplayer", "army-painter"]
 REF = ["official-updates", "competitive", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
 GROUP_SLUGS = {
@@ -75,7 +75,23 @@ SUBLINKS = {
     "last-stand",
     "skirmish-multiplayer",
     "developer-ama",
+    "units-codex",
 }
+LEARNING_PATH = [
+    "overview",
+    "release-editions",
+    "system-reqs",
+    "gameplay-basics",
+    "controls",
+    "characters-story",
+    "campaign",
+    "factions",
+    "commanders-equipment",
+    "units-codex",
+    "last-stand",
+    "skirmish-multiplayer",
+    "army-painter",
+]
 STORY_SLUGS = {"characters-story", "campaign"}
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII"]
 
@@ -2010,17 +2026,23 @@ def glossary_tag(locale: str) -> str:
         for form in entry["forms"]:
             if form["locale"] != locale:
                 continue
-            forms.append(
-                {
-                    "official": form["official"],
-                    "source": public_steam_url(form["source"]),
-                    "source_label": form.get("source_label", ""),
-                    "explanation": form.get("explanation", ""),
-                }
-            )
+            item = {
+                "official": form["official"],
+                "source": public_steam_url(form["source"]),
+                "source_label": form.get("source_label", ""),
+                "explanation": form.get("explanation", ""),
+            }
+            form_link = form.get("link")
+            if isinstance(form_link, str) and form_link.strip():
+                item["link"] = form_link.strip()
+            forms.append(item)
         distinct = [form for form in forms if form["official"].casefold() != entry["en"].casefold()]
         mark = bool(distinct) or len(forms) > 1
-        terms.append({"en": entry["en"], "mark": mark, "forms": forms if mark else []})
+        term = {"en": entry["en"], "mark": mark, "forms": forms if mark else []}
+        entry_link = entry.get("link")
+        if isinstance(entry_link, str) and entry_link.strip():
+            term["link"] = entry_link.strip()
+        terms.append(term)
     if not any(term["mark"] for term in terms):
         return ""
     labels = {
@@ -2030,6 +2052,7 @@ def glossary_tag(locale: str) -> str:
         "ko": {"close": "닫기", "official": "공식", "english": "영어", "hk": "홍콩 시간"},
     }
     payload = dict(labels[locale])
+    payload["guide_link"] = GUIDE_LINK[locale]
     payload["terms"] = terms
     return f'<script type="application/json" id="term-glossary">{json.dumps(payload, ensure_ascii=False)}</script>'
 
@@ -2407,7 +2430,649 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
     return html_body, sources_note_html(ledger["sources"], locale)
 
 
-def attach_status_pages(pages: dict) -> None:
+FACTION_ORDER = ("space-marines", "orks", "adeptus-mechanicus", "necrons")
+KIND_ORDER = ("commander", "unit", "mechanic")
+GROUP_HUBS = {
+    "start": "overview",
+    "play": "gameplay-basics",
+    "story": "campaign",
+    "factions": "factions",
+    "modes": "last-stand",
+    "reference": "badge-legend",
+}
+FACTION_LABEL = {
+    "space-marines": "Space Marines",
+    "orks": "Orks",
+    "adeptus-mechanicus": "Adeptus Mechanicus",
+    "necrons": "Necrons",
+}
+GUIDE_LINK = {
+    "zh-Hant": "查看攻略頁",
+    "zh-Hans": "查看攻略页",
+    "en": "Open guide page",
+    "ja": "攻略ページを見る",
+    "ko": "공략 페이지 보기",
+}
+PATH_UI = {
+    "zh-Hant": {
+        "home": "首頁",
+        "crumbs": "頁面路徑",
+        "related": "相關頁面",
+        "pager": "閱讀順序",
+        "prev": "上一頁",
+        "next": "下一頁",
+    },
+    "zh-Hans": {
+        "home": "首页",
+        "crumbs": "页面路径",
+        "related": "相关页面",
+        "pager": "阅读顺序",
+        "prev": "上一页",
+        "next": "下一页",
+    },
+    "en": {
+        "home": "Home",
+        "crumbs": "Breadcrumb",
+        "related": "Related pages",
+        "pager": "Learning path",
+        "prev": "Previous",
+        "next": "Next",
+    },
+    "ja": {
+        "home": "ホーム",
+        "crumbs": "ページ経路",
+        "related": "関連ページ",
+        "pager": "読む順",
+        "prev": "前のページ",
+        "next": "次のページ",
+    },
+    "ko": {
+        "home": "홈",
+        "crumbs": "경로",
+        "related": "관련 페이지",
+        "pager": "읽는 순서",
+        "prev": "이전",
+        "next": "다음",
+    },
+}
+CODEX_UI = {
+    "zh-Hant": {
+        "title": "單位圖鑑",
+        "intro": "指揮官、單位與機制的對照。可按派系、種類篩選，或搜尋名稱。",
+        "filter_label": "篩選圖鑑",
+        "faction_filter": "派系",
+        "kind_filter": "種類",
+        "search": "搜尋名稱或能力",
+        "count": "顯示 {n} 項",
+        "all": "全部",
+        "empty": "沒有符合的條目。",
+        "role": "定位",
+        "abilities": "能力",
+        "counter": "應對",
+        "appears": "出現於",
+        "related": "相關",
+        "kinds": {"commander": "指揮官", "unit": "單位", "mechanic": "機制"},
+        "mixed": "官方與第三方",
+    },
+    "zh-Hans": {
+        "title": "单位图鉴",
+        "intro": "指挥官、单位与机制的对照。可按阵营、种类筛选，或搜索名称。",
+        "filter_label": "筛选图鉴",
+        "faction_filter": "阵营",
+        "kind_filter": "种类",
+        "search": "搜索名称或能力",
+        "count": "显示 {n} 项",
+        "all": "全部",
+        "empty": "没有符合的条目。",
+        "role": "定位",
+        "abilities": "能力",
+        "counter": "应对",
+        "appears": "出现于",
+        "related": "相关",
+        "kinds": {"commander": "指挥官", "unit": "单位", "mechanic": "机制"},
+        "mixed": "官方与第三方",
+    },
+    "en": {
+        "title": "Unit codex",
+        "intro": "Commanders, units, and mechanics. Filter by faction or kind, or search by name.",
+        "filter_label": "Filter the codex",
+        "faction_filter": "Faction",
+        "kind_filter": "Kind",
+        "search": "Search name or ability",
+        "count": "Showing {n}",
+        "all": "All",
+        "empty": "No matching entries.",
+        "role": "Role",
+        "abilities": "Abilities",
+        "counter": "Counterplay",
+        "appears": "Appears in",
+        "related": "Related",
+        "kinds": {"commander": "Commander", "unit": "Unit", "mechanic": "Mechanic"},
+        "mixed": "Official and third-party",
+    },
+    "ja": {
+        "title": "ユニット図鑑",
+        "intro": "指揮官、ユニット、仕組みの対照。勢力や種類で絞るか、名前で検索できます。",
+        "filter_label": "図鑑を絞り込む",
+        "faction_filter": "勢力",
+        "kind_filter": "種類",
+        "search": "名前や能力を検索",
+        "count": "{n} 件",
+        "all": "すべて",
+        "empty": "一致する項目がありません。",
+        "role": "役割",
+        "abilities": "能力",
+        "counter": "対処",
+        "appears": "登場",
+        "related": "関連",
+        "kinds": {"commander": "指揮官", "unit": "ユニット", "mechanic": "仕組み"},
+        "mixed": "公式と第三者",
+    },
+    "ko": {
+        "title": "유닛 도감",
+        "intro": "지휘관, 유닛, 메커니즘 대조. 진영이나 종류로 거르거나 이름으로 검색할 수 있습니다.",
+        "filter_label": "도감 거르기",
+        "faction_filter": "진영",
+        "kind_filter": "종류",
+        "search": "이름이나 능력 검색",
+        "count": "{n}개",
+        "all": "전체",
+        "empty": "맞는 항목이 없습니다.",
+        "role": "역할",
+        "abilities": "능력",
+        "counter": "대응",
+        "appears": "등장",
+        "related": "관련",
+        "kinds": {"commander": "지휘관", "unit": "유닛", "mechanic": "메커니즘"},
+        "mixed": "공식과 제3자",
+    },
+}
+_CODEX_PAYLOAD: dict | None = None
+_RELATIONS_CACHE: dict | None = None
+
+
+def codex_payload() -> dict:
+    global _CODEX_PAYLOAD
+    if _CODEX_PAYLOAD is None:
+        data = json.loads((CONTENT / "codex.json").read_text(encoding="utf-8"))
+        if not isinstance(data, dict) or not isinstance(data.get("entries"), list):
+            raise SystemExit("content/codex.json must be an object with an entries list")
+        _CODEX_PAYLOAD = data
+    return _CODEX_PAYLOAD
+
+
+def load_codex() -> list[dict]:
+    entries = codex_payload()["entries"]
+    seen: set[str] = set()
+    for entry in entries:
+        if not isinstance(entry, dict) or not entry.get("id") or not entry.get("name"):
+            raise SystemExit("codex entry needs id and name")
+        if not entry.get("kind") or not entry.get("faction"):
+            raise SystemExit(f"codex entry needs kind and faction: {entry.get('id')}")
+        eid = str(entry["id"])
+        if eid in seen:
+            raise SystemExit(f"duplicate codex id: {eid}")
+        seen.add(eid)
+    return entries
+
+
+def load_relations() -> dict:
+    global _RELATIONS_CACHE
+    if _RELATIONS_CACHE is None:
+        data = json.loads((CONTENT / "relations.json").read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise SystemExit("content/relations.json must be an object")
+        for key in ("dow4", "archive"):
+            table = data.get(key) or {}
+            if not isinstance(table, dict):
+                raise SystemExit(f"content/relations.json {key} must be an object")
+        _RELATIONS_CACHE = data
+    return _RELATIONS_CACHE
+
+
+def loc_field(value: object, locale: str) -> tuple[object, str]:
+    """Return (value, borrowed locale). borrowed is '' when the locale has its own text."""
+    if not isinstance(value, dict):
+        return value, ""
+    own = value.get(locale)
+    if own not in (None, "", []):
+        return own, ""
+    for loc in (DEFAULT, "en", *LOCALES):
+        fallback = value.get(loc)
+        if fallback not in (None, "", []):
+            return fallback, loc
+    return "", ""
+
+
+def text_bits(value: object, locale: str) -> tuple[str, str]:
+    found, borrowed = loc_field(value, locale)
+    if isinstance(found, list):
+        found = " ".join(str(part).strip() for part in found if str(part).strip())
+    return str(found or "").strip(), borrowed
+
+
+def borrowed_tag(locale: str, borrowed: str) -> str:
+    if borrowed == "zh-Hant" and locale != "zh-Hant":
+        return f' <span class="lang-tag">{esc(UI[locale]["zh_tag"])}</span>'
+    return ""
+
+
+def faction_label(locale: str, faction: str) -> str:
+    return FACTION_LABEL.get(faction) or faction
+
+
+def kind_label(locale: str, kind: str) -> str:
+    return CODEX_UI[locale]["kinds"].get(kind) or kind
+
+
+def badge_bits(locale: str, badge: str) -> tuple[str, str]:
+    if badge in KICK:
+        return KICK[badge][locale], badge
+    if badge == "mixed":
+        return CODEX_UI[locale]["mixed"], "mixed"
+    return badge, "note"
+
+
+def source_url(item: object) -> str:
+    if isinstance(item, str):
+        return item.strip()
+    if isinstance(item, dict):
+        return str(item.get("url") or item.get("href") or "").strip()
+    return ""
+
+
+def fold_query(*parts: str) -> str:
+    blob = URL_FIND.sub(" ", " ".join(part for part in parts if part))
+    return re.sub(r"\s+", " ", blob).strip().casefold()
+
+
+def search_blob(*parts: str) -> str:
+    blob = URL_FIND.sub(" ", " ".join(part for part in parts if part))
+    return re.sub(r"\s+", " ", blob).strip()
+
+
+def linked_href(locale: str, kind: str, slug: str, pages: dict, archive: dict) -> str:
+    page, _, frag = str(slug).partition("#")
+    suffix = f"#{frag}" if frag else ""
+    if kind == "archive":
+        if page not in archive:
+            raise SystemExit(f"missing archive target: {page}")
+        return archive_url(page) + suffix
+    if kind == "dow4":
+        if page not in pages.get(locale, {}) and page != "units-codex":
+            raise SystemExit(f"missing page target: {locale}:{page}")
+        return page_url(locale, page) + suffix
+    raise SystemExit(f"unknown link kind: {kind}")
+
+
+def chip_href(locale: str, raw: object, pages: dict, archive: dict, codex_ids: set[str]) -> str:
+    if isinstance(raw, dict):
+        kind = raw.get("kind")
+        slug = raw.get("slug") or raw.get("id") or ""
+        if kind in ("dow4", "archive"):
+            return linked_href(locale, str(kind), str(slug), pages, archive)
+        raw = slug
+    slug = str(raw or "")
+    page, _, frag = slug.partition("#")
+    suffix = f"#{frag}" if frag else ""
+    if not page:
+        raise SystemExit("codex related slug is empty")
+    if page in pages.get(locale, {}) or page == "units-codex":
+        return page_url(locale, page) + suffix
+    if page in archive:
+        return archive_url(page) + suffix
+    if page in codex_ids:
+        return page_url(locale, "units-codex") + "#unit-" + page
+    raise SystemExit(f"codex related slug not found: {slug}")
+
+
+def chip_label(locale: str, raw: object, pages: dict, archive: dict, entries_by_id: dict[str, dict]) -> str:
+    if isinstance(raw, dict) and raw.get("label"):
+        text, _borrowed = text_bits(raw.get("label"), locale)
+        if text:
+            return text
+        raw = raw.get("slug") or raw.get("id") or ""
+    elif isinstance(raw, dict):
+        raw = raw.get("slug") or raw.get("id") or ""
+    slug = str(raw or "").split("#", 1)[0]
+    page = pages.get(locale, {}).get(slug)
+    if page:
+        return str(page.get("title") or slug)
+    if slug == "units-codex":
+        return CODEX_UI[locale]["title"]
+    if slug in archive:
+        return str(archive[slug].get("title") or slug)
+    if slug in entries_by_id:
+        text, _borrowed = text_bits(entries_by_id[slug].get("name"), locale)
+        return text or slug
+    return slug
+
+
+def codex_record(entry: dict, locale: str) -> tuple[str, list[str], str]:
+    title, _borrowed = text_bits(entry.get("name"), locale)
+    title = title or str(entry.get("id") or "")
+    faction = faction_label(locale, str(entry.get("faction") or ""))
+    kind = kind_label(locale, str(entry.get("kind") or ""))
+    parts = [title, faction, kind, str(entry.get("id") or "")]
+    for key in ("subfaction", "role", "counterplay"):
+        text, _borrowed = text_bits(entry.get(key), locale)
+        if text:
+            parts.append(text)
+    abilities, _borrowed = loc_field(entry.get("abilities"), locale)
+    if isinstance(abilities, list):
+        for item in abilities:
+            text, _item_borrowed = text_bits(item, locale) if isinstance(item, dict) else (str(item).strip(), "")
+            if text:
+                parts.append(text)
+    elif abilities:
+        parts.append(str(abilities))
+    return title, [faction] if faction else [], search_blob(*parts)
+
+
+def render_codex(
+    locale: str,
+    pages: dict,
+    archive: dict,
+    data: list[dict] | None = None,
+) -> tuple[str, str, list[tuple[str, str]], str]:
+    """Localized codex page body, sources note, faction h2s, and plain text."""
+    ui = CODEX_UI[locale]
+    entries = data if data is not None else load_codex()
+    if not isinstance(entries, list):
+        raise SystemExit("codex entries must be a list")
+    seen: set[str] = set()
+    for entry in entries:
+        eid = str(entry.get("id") or "")
+        if not eid or eid in seen:
+            raise SystemExit(f"codex entry id missing or duplicate: {eid}")
+        seen.add(eid)
+    entries_by_id = {str(entry["id"]): entry for entry in entries}
+    ledger = new_source_ledger()
+
+    def sort_key(entry: dict) -> tuple:
+        kind = str(entry.get("kind") or "")
+        rank = KIND_ORDER.index(kind) if kind in KIND_ORDER else len(KIND_ORDER)
+        name, _borrowed = text_bits(entry.get("name"), locale)
+        return (rank, name.casefold(), str(entry["id"]))
+
+    grouped: dict[str, list[dict]] = {}
+    for entry in sorted(entries, key=sort_key):
+        grouped.setdefault(str(entry.get("faction") or "other"), []).append(entry)
+    order = [key for key in FACTION_ORDER if key in grouped]
+    order += sorted(key for key in grouped if key not in FACTION_ORDER)
+    h2s = [(key, faction_label(locale, key)) for key in order]
+
+    def card_html(entry: dict) -> str:
+        eid = str(entry["id"])
+        faction = str(entry.get("faction") or "")
+        kind = str(entry.get("kind") or "")
+        name, name_borrowed = text_bits(entry.get("name"), locale)
+        sub, sub_borrowed = text_bits(entry.get("subfaction"), locale)
+        role, role_borrowed = text_bits(entry.get("role"), locale)
+        counter, counter_borrowed = text_bits(entry.get("counterplay"), locale)
+        abilities, abilities_borrowed = loc_field(entry.get("abilities"), locale)
+        ability_items = abilities if isinstance(abilities, list) else ([abilities] if abilities else [])
+        query_parts = [eid, faction_label(locale, faction), kind_label(locale, kind), name, sub, role, counter]
+        ability_html = []
+        for item in ability_items:
+            text, _item_borrowed = text_bits(item, locale) if isinstance(item, dict) else (str(item).strip(), "")
+            if not text:
+                continue
+            query_parts.append(text)
+            ability_html.append(f"<li>{cite_inline(text, ledger)}</li>")
+        badge_text, badge_kind = badge_bits(locale, str(entry.get("badge") or ""))
+        pills = (
+            f'<span class="codex-pill">{esc(faction_label(locale, faction))}</span>'
+            f'<span class="codex-pill">{esc(kind_label(locale, kind))}</span>'
+        )
+        if badge_text:
+            pills += badge_span(badge_text, badge_kind)
+        blocks = [
+            f'<p class="codex-pills">{pills}</p>',
+            f'<h3 class="codex-name">{cite_inline(name, ledger) if name else esc(eid)}{borrowed_tag(locale, name_borrowed)}</h3>',
+        ]
+        if sub:
+            blocks.append(f'<p class="codex-sub">{cite_inline(sub, ledger)}{borrowed_tag(locale, sub_borrowed)}</p>')
+        if role:
+            blocks.append(
+                f'<p class="codex-role"><span class="codex-k">{esc(ui["role"])}</span> '
+                f'{cite_inline(role, ledger)}{borrowed_tag(locale, role_borrowed)}</p>'
+            )
+        if ability_html:
+            blocks.append(
+                f'<div class="codex-abilities"><p class="codex-k">{esc(ui["abilities"])}</p>'
+                f'<ul>{"".join(ability_html)}</ul>{borrowed_tag(locale, abilities_borrowed)}</div>'
+            )
+        if counter:
+            blocks.append(
+                f'<p class="codex-counter"><span class="codex-k">{esc(ui["counter"])}</span> '
+                f'{cite_inline(counter, ledger)}{borrowed_tag(locale, counter_borrowed)}</p>'
+            )
+        appearances = entry.get("appearances") or []
+        if appearances and not isinstance(appearances, list):
+            raise SystemExit(f"codex appearances must be a list: {eid}")
+        app_chips = []
+        for app in appearances:
+            if not isinstance(app, dict) or not app.get("slug") or app.get("kind") not in ("dow4", "archive"):
+                raise SystemExit(f"codex appearance needs kind and slug: {eid}")
+            label, label_borrowed = text_bits(app.get("label"), locale)
+            href = linked_href(locale, str(app["kind"]), str(app["slug"]), pages, archive)
+            extra = ""
+            if app["kind"] == "archive" and locale != "zh-Hant":
+                extra = f' <span class="lang-tag">{esc(UI[locale]["zh_tag"])}</span>'
+            else:
+                extra = borrowed_tag(locale, label_borrowed)
+            app_chips.append(
+                f'<li><a class="codex-chip" href="{esc(href)}">{esc(label or str(app["slug"]))}</a>{extra}</li>'
+            )
+            query_parts.append(label)
+        if app_chips:
+            blocks.append(
+                f'<div class="codex-appearances"><p class="codex-k">{esc(ui["appears"])}</p>'
+                f'<ul class="chip-row">{"".join(app_chips)}</ul></div>'
+            )
+        related = entry.get("related_slugs") or []
+        if related and not isinstance(related, list):
+            raise SystemExit(f"codex related_slugs must be a list: {eid}")
+        rel_chips = []
+        for raw in related:
+            href = chip_href(locale, raw, pages, archive, seen)
+            label = chip_label(locale, raw, pages, archive, entries_by_id)
+            rel_chips.append(f'<li><a class="codex-chip" href="{esc(href)}">{esc(label)}</a></li>')
+            query_parts.append(label)
+        if rel_chips:
+            blocks.append(
+                f'<div class="codex-links"><p class="codex-k">{esc(ui["related"])}</p>'
+                f'<ul class="chip-row">{"".join(rel_chips)}</ul></div>'
+            )
+        sources = entry.get("sources") or []
+        if sources and not isinstance(sources, list):
+            raise SystemExit(f"codex sources must be a list: {eid}")
+        cites = []
+        for item in sources:
+            url = source_url(item)
+            note, note_borrowed = ("", "")
+            if isinstance(item, dict):
+                note, note_borrowed = text_bits(item.get("note") or item.get("label") or "", locale)
+            piece = " ".join(
+                part
+                for part in (
+                    cite_inline(note, ledger) if note else "",
+                    ledger_cite(ledger, url) if url else "",
+                )
+                if part
+            )
+            if piece:
+                cites.append(piece + borrowed_tag(locale, note_borrowed))
+        if cites:
+            blocks.append(f'<p class="codex-cites">{" ".join(cites)}</p>')
+        return (
+            f'<article class="codex-card faction-{esc(faction)}" id="unit-{esc(eid)}" data-faction="{esc(faction)}" '
+            f'data-kind="{esc(kind)}" data-badge="{esc(str(entry.get("badge") or ""))}" '
+            f'data-search="{esc(fold_query(*query_parts))}">'
+            + "".join(blocks)
+            + "</article>"
+        )
+
+    sections = []
+    for faction in order:
+        cards = "".join(card_html(entry) for entry in grouped[faction])
+        sections.append(
+            f'<section class="codex-faction" id="{esc(faction)}" data-faction="{esc(faction)}">'
+            f"<h2>{esc(faction_label(locale, faction))}</h2>"
+            f'<div class="codex-grid">{cards}</div></section>'
+        )
+    if not sections:
+        sections.append('<div class="codex-grid"></div>')
+    present_kinds = [kind for kind in KIND_ORDER if any(entry.get("kind") == kind for entry in entries)]
+    for entry in entries:
+        kind = str(entry.get("kind") or "")
+        if kind and kind not in present_kinds:
+            present_kinds.append(kind)
+
+    def filter_buttons(attr: str, options: list[tuple[str, str]]) -> str:
+        buttons = [
+            f'<button type="button" class="filter-btn is-active" data-{attr}="all" aria-pressed="true">{esc(ui["all"])}</button>'
+        ]
+        buttons.extend(
+            f'<button type="button" class="filter-btn" data-{attr}="{esc(value)}" aria-pressed="false">{esc(label)}</button>'
+            for value, label in options
+        )
+        return "".join(buttons)
+
+    total = sum(len(rows) for rows in grouped.values())
+    count_text = ui["count"].replace("{n}", str(total)).replace("{total}", str(total))
+    filters = (
+        f'<div class="codex-filters" data-codex-filters aria-label="{esc(ui["filter_label"])}">'
+        f'<div class="codex-filter-row" role="group" aria-label="{esc(ui["faction_filter"])}">'
+        + filter_buttons("filter-faction", [(key, faction_label(locale, key)) for key in order])
+        + "</div>"
+        f'<div class="codex-filter-row" role="group" aria-label="{esc(ui["kind_filter"])}">'
+        + filter_buttons("filter-kind", [(kind, kind_label(locale, kind)) for kind in present_kinds])
+        + "</div>"
+        f'<label class="vh" for="codex-filter-q">{esc(ui["search"])}</label>'
+        f'<input id="codex-filter-q" type="search" name="codex-q" autocomplete="off" enterkeyhint="search" '
+        f'placeholder="{esc(ui["search"])}" aria-label="{esc(ui["search"])}">'
+        f'<p class="codex-count" id="codex-count" data-codex-count data-template="{esc(ui["count"])}" '
+        f'aria-live="polite">{esc(count_text)}</p></div>'
+    )
+    empty_hidden = " hidden" if total else ""
+    html_body = (
+        f'<p class="codex-intro">{esc(ui["intro"])}</p>'
+        + filters
+        + "".join(sections)
+        + f'<p class="codex-empty"{empty_hidden}>{esc(ui["empty"])}</p>'
+    )
+    note = sources_note_html(ledger["sources"], locale) if ledger["sources"] else ""
+    return html_body, note, h2s, plain_text(html_body)
+
+
+def breadcrumb_group_href(locale: str, kind: str, slug: str) -> str:
+    if kind in ("archive", "archive-index"):
+        return f"{BASE}/{locale}/archive/"
+    return page_url(locale, GROUP_HUBS.get(group_for(slug), "overview"))
+
+
+def breadcrumbs_html(locale: str, crumb: str, title: str, kind: str, slug: str) -> str:
+    ui = PATH_UI[locale]
+    parts = [f'<a href="{page_url(locale, "index")}">{esc(ui["home"])}</a>']
+    if crumb:
+        parts.append(f'<a href="{breadcrumb_group_href(locale, kind, slug)}">{esc(crumb)}</a>')
+    parts.append(f'<span aria-current="page">{esc(title)}</span>')
+    return (
+        f'<nav class="breadcrumbs" aria-label="{esc(ui["crumbs"])}">'
+        + "".join(parts)
+        + "</nav>"
+    )
+
+
+def related_html(
+    locale: str,
+    slug: str,
+    kind: str,
+    pages: dict,
+    archive: dict,
+    data: dict | None = None,
+) -> str:
+    if kind not in ("dow4", "archive"):
+        return ""
+    payload = data if data is not None else load_relations()
+    table = payload.get(kind) or {}
+    links = table.get(slug) or []
+    if not links:
+        return ""
+    if not isinstance(links, list):
+        raise SystemExit(f"relations {kind}:{slug} must be a list")
+    ui = PATH_UI[locale]
+    items = []
+    for link in links:
+        if not isinstance(link, dict) or link.get("kind") not in ("dow4", "archive") or not link.get("slug"):
+            raise SystemExit(f"relations link needs kind and slug: {kind}:{slug}")
+        href = linked_href(locale, str(link["kind"]), str(link["slug"]), pages, archive)
+        if link["kind"] == "archive":
+            title = archive[link["slug"]]["title"]
+            kicker = UI[locale]["groups"]["archive"]
+            tag = f' <span class="lang-tag">{esc(UI[locale]["zh_tag"])}</span>' if locale != "zh-Hant" else ""
+        else:
+            title = pages[locale][link["slug"]]["title"]
+            kicker = UI[locale]["groups"].get(group_for(link["slug"]), "")
+            tag = ""
+        items.append(
+            f'<a class="related-card" href="{esc(href)}">'
+            f'<span class="related-group">{esc(kicker)}</span>'
+            f'<span class="related-title">{esc(title)}</span>{tag}</a>'
+        )
+    return (
+        f'<section class="related-block" aria-labelledby="related-pages">'
+        f'<h2 id="related-pages">{esc(ui["related"])}</h2>'
+        f'<div class="related-grid">{"".join(items)}</div></section>'
+    )
+
+
+def pager_html(locale: str, slug: str, pages: dict) -> str:
+    if slug not in LEARNING_PATH:
+        return ""
+    index = LEARNING_PATH.index(slug)
+    ui = PATH_UI[locale]
+    parts = []
+    if index:
+        prev_slug = LEARNING_PATH[index - 1]
+        parts.append(
+            f'<a class="pager-prev" href="{page_url(locale, prev_slug)}" rel="prev">'
+            f'<span class="pager-dir">{esc(ui["prev"])}</span>'
+            f'<span class="pager-title">{esc(pages[locale][prev_slug]["title"])}</span></a>'
+        )
+    if index + 1 < len(LEARNING_PATH):
+        next_slug = LEARNING_PATH[index + 1]
+        parts.append(
+            f'<a class="pager-next" href="{page_url(locale, next_slug)}" rel="next">'
+            f'<span class="pager-dir">{esc(ui["next"])}</span>'
+            f'<span class="pager-title">{esc(pages[locale][next_slug]["title"])}</span></a>'
+        )
+    if not parts:
+        return ""
+    return f'<nav class="pager" aria-label="{esc(ui["pager"])}">{"".join(parts)}</nav>'
+
+
+def article_end(locale: str, slug: str, kind: str, pages: dict, archive: dict, sources_note: str) -> str:
+    """Related cards sit immediately before the sources note. The pager follows that block."""
+    related = related_html(locale, slug, kind, pages, archive)
+    note = sources_note or ""
+    pager = pager_html(locale, slug, pages)
+    if note:
+        return related + note + pager
+    return related + pager
+
+
+def codex_stamp() -> str:
+    raw = str(codex_payload().get("updated") or codex_payload().get("opened") or "")
+    return raw[:10] or "2026-12-01"
+
+
+def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
+    if archive is None:
+        archive = load_archive()
+    stamp = codex_stamp()
     for locale in LOCALES:
         updates_html, updates_note = render_official_updates(locale)
         comp_html, comp_note = render_competitive(locale)
@@ -2427,6 +3092,15 @@ def attach_status_pages(pages: dict) -> None:
             "plain": plain_text(comp_html),
             "sources_note": comp_note,
         }
+        codex_html, codex_note, codex_h2s, codex_plain = render_codex(locale, pages, archive)
+        pages[locale]["units-codex"] = {
+            "title": CODEX_UI[locale]["title"],
+            "updated": stamp,
+            "html": codex_html,
+            "h2s": codex_h2s,
+            "plain": codex_plain,
+            "sources_note": codex_note,
+        }
 
 
 QUICK = {
@@ -2435,6 +3109,7 @@ QUICK = {
         "cards": [
             ("gameplay-basics", "核心玩法", "資源點、佔領與基本節奏。"),
             ("factions", "派系", "各派系怎麼玩、差在哪。"),
+            ("units-codex", "單位圖鑑", "指揮官、單位與機制。"),
             ("campaign", "戰役", "推薦順序與關卡安排。"),
             ("last-stand", "背水一戰", "合作生存模式。"),
             ("official-updates", "官方更新", "Steam 公告與版本日誌。"),
@@ -2446,6 +3121,7 @@ QUICK = {
         "cards": [
             ("gameplay-basics", "核心玩法", "资源点、占领与基本节奏。"),
             ("factions", "阵营", "各阵营怎么玩、差在哪。"),
+            ("units-codex", "单位图鉴", "指挥官、单位与机制。"),
             ("campaign", "战役", "推荐顺序与关卡安排。"),
             ("last-stand", "背水一战", "合作生存模式。"),
             ("official-updates", "官方更新", "Steam 公告与版本日志。"),
@@ -2457,6 +3133,7 @@ QUICK = {
         "cards": [
             ("gameplay-basics", "How to play", "Resource points, capture, and the basic loop."),
             ("factions", "Factions", "What each faction plays like."),
+            ("units-codex", "Unit codex", "Commanders, units, and mechanics."),
             ("campaign", "Campaign", "Suggested order and how missions are set up."),
             ("last-stand", "Last Stand", "The co-op survival mode."),
             ("official-updates", "Official updates", "Steam news and patch notes."),
@@ -2468,6 +3145,7 @@ QUICK = {
         "cards": [
             ("gameplay-basics", "遊び方", "資源ポイント、確保、基本の流れ。"),
             ("factions", "勢力", "各勢力の違い。"),
+            ("units-codex", "ユニット図鑑", "指揮官、ユニット、仕組み。"),
             ("campaign", "キャンペーン", "推奨順とミッション構成。"),
             ("last-stand", "Last Stand", "協力サバイバル。"),
             ("official-updates", "公式更新", "Steam の発表と更新ログ。"),
@@ -2479,6 +3157,7 @@ QUICK = {
         "cards": [
             ("gameplay-basics", "플레이", "자원 지점, 점령, 기본 흐름."),
             ("factions", "진영", "진영별 차이."),
+            ("units-codex", "유닛 도감", "지휘관, 유닛, 메커니즘."),
             ("campaign", "캠페인", "권장 순서와 임무 구성."),
             ("last-stand", "라스트 스탠드", "협동 생존 모드."),
             ("official-updates", "공식 업데이트", "Steam 공지와 패치 노트."),
@@ -2513,7 +3192,7 @@ def build() -> None:
     PAGE_TITLES = load_page_titles()
     pages, index_bits = load_dow4()
     archive = load_archive()
-    attach_status_pages(pages)
+    attach_status_pages(pages, archive)
     for locale in LOCALES:
         slugs = set(pages[locale])
         if slugs != set(pages[DEFAULT]):
@@ -2521,20 +3200,22 @@ def build() -> None:
             raise SystemExit(f"Locale {locale} slug mismatch: {missing}")
 
     records: list[dict] = []
+    by_locale: dict[str, list[dict]] = {loc: [] for loc in LOCALES}
     sitemap: list[str] = []
 
-    def remember(locale: str, title: str, url: str, headings: list[str], text: str, group: str) -> None:
-        records.append(
-            {
-                "locale": locale,
-                "title": title,
-                "url": url,
-                "headings": headings,
-                "text": text[:12000],
-                "group": group,
-            }
-        )
-        sitemap.append(abs_url(url))
+    def remember(locale: str, title: str, url: str, headings: list[str], text: str, group: str, index_only: bool = False) -> None:
+        record = {
+            "locale": locale,
+            "title": title,
+            "url": url,
+            "headings": headings,
+            "text": text[:12000],
+            "group": group,
+        }
+        records.append(record)
+        by_locale[locale].append(record)
+        if not index_only:
+            sitemap.append(abs_url(url.split("#", 1)[0]))
 
     for locale in LOCALES:
         ui = UI[locale]
@@ -2587,13 +3268,14 @@ def build() -> None:
             article = (
                 f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
                 f'<article class="article-card">'
+                f'{breadcrumbs_html(locale, crumb, page["title"], "dow4", slug)}'
                 f'<p class="eyebrow">{esc(crumb)}</p>'
                 f"<h1>{esc(page['title'])}</h1>"
                 + (f'<p class="updated">{esc(ui["updated"])} {esc(page["updated"])}</p>' if page["updated"] else "")
                 + toc_html(page["h2s"], locale)
                 + f'<div class="prose">{page["html"]}</div>'
                 + inbox_html
-                + sources_note
+                + article_end(locale, slug, "dow4", pages, archive, sources_note)
                 + "</article></div></div>"
             )
             body = top + article + foot + drawer
@@ -2632,10 +3314,15 @@ def build() -> None:
             + accordion(locale, "archive", "archive-index", "draw", pages, index_bits, archive)
             + "</div></div>"
         )
+        archive_title = ui["groups"]["archive"]
         article = (
             f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
-            f'<article class="article-card"><p class="eyebrow">{esc(ui["groups"]["archive"])}</p>'
-            f'<h1>{esc(ui["groups"]["archive"])}</h1><div class="prose">{hub_html}</div></article></div></div>'
+            f'<article class="article-card">'
+            f'{breadcrumbs_html(locale, archive_title, archive_title, "archive-index", "archive")}'
+            f'<p class="eyebrow">{esc(archive_title)}</p>'
+            f'<h1>{esc(archive_title)}</h1><div class="prose">{hub_html}</div>'
+            f'{article_end(locale, "archive", "archive-index", pages, archive, "")}'
+            f'</article></div></div>'
         )
         write(
             f"{locale}/archive/index.html",
@@ -2651,6 +3338,17 @@ def build() -> None:
             ),
         )
         remember(locale, ui["groups"]["archive"], f"{BASE}/{locale}/archive/", [], hub_plain, ui["groups"]["archive"])
+        for entry in load_codex():
+            card_title, card_heads, card_text = codex_record(entry, locale)
+            remember(
+                locale,
+                card_title,
+                page_url(locale, "units-codex") + "#unit-" + str(entry["id"]),
+                card_heads,
+                card_text,
+                ui["groups"]["factions"],
+                True,
+            )
 
     # zh-Hant archive articles
     ui = UI["zh-Hant"]
@@ -2669,11 +3367,13 @@ def build() -> None:
         )
         article = (
             f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
-            f'<article class="article-card"><p class="eyebrow">{esc(ui["groups"]["archive"])}</p>'
+            f'<article class="article-card">'
+            f'{breadcrumbs_html("zh-Hant", ui["groups"]["archive"], page["title"], "archive", slug)}'
+            f'<p class="eyebrow">{esc(ui["groups"]["archive"])}</p>'
             f'<h1>{esc(page["title"])}</h1>'
             + toc_html(page["h2s"], "zh-Hant")
             + f'<div class="prose">{page["html"]}</div>'
-            + page.get("sources_note", "")
+            + article_end("zh-Hant", slug, "archive", pages, archive, page.get("sources_note", ""))
             + "</article></div></div>"
         )
         write(
@@ -2692,6 +3392,11 @@ def build() -> None:
         remember("zh-Hant", page["title"], archive_url(slug), [t for _, t in page["h2s"]], page["plain"], ui["groups"]["archive"])
 
     write("assets/search-index.json", json.dumps(records, ensure_ascii=False, separators=(",", ":")))
+    for loc in LOCALES:
+        write(
+            f"assets/search-index-{loc}.json",
+            json.dumps(by_locale[loc], ensure_ascii=False, separators=(",", ":")),
+        )
     urlset = "\n".join(f"  <url><loc>{esc(u)}</loc></url>" for u in sitemap)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urlset}\n</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n")
@@ -2875,6 +3580,99 @@ def check_built_links() -> None:
     assert not failures, failures[:12]
 
 
+
+def check_codex_nav(pages: dict, archive: dict) -> None:
+    """Units codex, breadcrumbs, related cards, learning-path pager, and per-locale search."""
+    relations = load_relations()
+    for bucket in ("dow4", "archive"):
+        table = relations.get(bucket) or {}
+        if not isinstance(table, dict):
+            raise AssertionError(bucket)
+        for slug, links in table.items():
+            if bucket == "dow4":
+                assert slug in pages[DEFAULT], slug
+            else:
+                assert slug in archive, slug
+            assert isinstance(links, list), (bucket, slug)
+            for link in links:
+                assert link.get("kind") in ("dow4", "archive"), link
+                target = link.get("slug")
+                if link["kind"] == "dow4":
+                    assert target in pages[DEFAULT], target
+                else:
+                    assert target in archive, target
+    entries = load_codex()
+    for locale in LOCALES:
+        text = (DIST / locale / "units-codex" / "index.html").read_text(encoding="utf-8")
+        assert 'class="codex-filters"' in text and 'id="codex-filter-q"' in text, locale
+        assert 'class="codex-grid"' in text and 'class="codex-count"' in text, locale
+        assert 'class="breadcrumbs"' in text and 'class="pager"' in text, locale
+        assert not article_has_bare_url(text), locale
+        ids = set(re.findall(r'id="(src-\d+)"', text))
+        for href in re.findall(r'href="#(src-\d+)"', text):
+            assert href in ids, (locale, href)
+        for entry in entries:
+            assert f'id="unit-{esc(str(entry["id"]))}"' in text, (locale, entry["id"])
+        factions = (DIST / locale / "factions" / "index.html").read_text(encoding="utf-8")
+        assert 'class="breadcrumbs"' in factions and 'class="pager"' in factions, locale
+        assert f'class="pager-prev" href="{page_url(locale, "campaign")}"' in factions, locale
+        assert f'class="pager-next" href="{page_url(locale, "commanders-equipment")}"' in factions, locale
+        for slug, links in (relations.get("dow4") or {}).items():
+            page = (DIST / locale / slug / "index.html").read_text(encoding="utf-8")
+            assert 'class="breadcrumbs"' in page, (locale, slug)
+            if links:
+                assert 'class="related-block"' in page, (locale, slug)
+            for link in links:
+                href = page_url(locale, link["slug"]) if link["kind"] == "dow4" else archive_url(link["slug"])
+                assert href in page, (locale, slug, href)
+        for index, slug in enumerate(LEARNING_PATH):
+            page = (DIST / locale / slug / "index.html").read_text(encoding="utf-8")
+            assert 'class="pager"' in page, (locale, slug)
+            assert 'class="breadcrumbs"' in page, (locale, slug)
+            if index:
+                assert page_url(locale, LEARNING_PATH[index - 1]) in page, (locale, slug)
+            if index + 1 < len(LEARNING_PATH):
+                assert page_url(locale, LEARNING_PATH[index + 1]) in page, (locale, slug)
+    for slug, links in (relations.get("archive") or {}).items():
+        page = (DIST / "zh-Hant" / "archive" / slug / "index.html").read_text(encoding="utf-8")
+        assert 'class="breadcrumbs"' in page, slug
+        if links:
+            assert 'class="related-block"' in page, slug
+        for link in links:
+            href = page_url("zh-Hant", link["slug"]) if link["kind"] == "dow4" else archive_url(link["slug"])
+            assert href in page, (slug, href)
+    arch = (DIST / "zh-Hant" / "archive" / "dow1" / "index.html").read_text(encoding="utf-8")
+    assert 'class="breadcrumbs"' in arch
+    sample = [
+        {
+            "id": "sample-boyz",
+            "name": {"zh-Hant": "Boyz"},
+            "kind": "unit",
+            "faction": "orks",
+            "subfaction": "Goffs",
+            "badge": "third",
+            "role": {"zh-Hant": "前線見 https://example.com/boyz-role 。"},
+            "abilities": {"zh-Hant": ["Choppas"]},
+            "counterplay": {"zh-Hant": "集火。"},
+            "appearances": [{"label": {"zh-Hant": "派系頁"}, "kind": "dow4", "slug": "factions"}],
+            "related_slugs": ["factions", "sample-boyz"],
+            "sources": ["https://example.com/boyz-src"],
+        }
+    ]
+    sample_html, sample_note, sample_h2s, _plain = render_codex("zh-Hant", pages, archive, sample)
+    sample_page = f"<article>{sample_html}{sample_note}</article>"
+    assert 'id="unit-sample-boyz"' in sample_html and 'id="orks"' in sample_html
+    assert sample_h2s and sample_h2s[0][0] == "orks"
+    assert "https://example.com/boyz-src" in sample_note and "https://example.com/boyz-src" not in sample_html
+    assert "https://example.com/boyz-role" in sample_note and "https://example.com/boyz-role" not in sample_html
+    assert not article_has_bare_url(sample_page)
+    ids = set(re.findall(r'id="(src-\d+)"', sample_page))
+    assert ids and all(href in ids for href in re.findall(r'href="#(src-\d+)"', sample_page))
+    crumbs = breadcrumbs_html("en", "Factions", "Unit codex", "dow4", "units-codex")
+    assert "Home" in crumbs and page_url("en", "factions") in crumbs and "Open guide page" == GUIDE_LINK["en"]
+    assert pager_html("zh-Hant", "disclaimer", pages) == ""
+
+
 def self_check(pages: dict, archive: dict) -> None:
     home = (DIST / "zh-Hant" / "index.html").read_text(encoding="utf-8")
     assert "從這裡開始" in home
@@ -3056,6 +3854,18 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "rgba(230, 201, 138" not in css
     idx = json.loads((DIST / "assets" / "search-index.json").read_text(encoding="utf-8"))
     assert len(idx) > 80
+    for loc in LOCALES:
+        loc_idx = json.loads((DIST / "assets" / f"search-index-{loc}.json").read_text(encoding="utf-8"))
+        assert loc_idx, loc
+        assert all(row.get("locale") == loc for row in loc_idx), loc
+        assert all(str(row.get("url") or "").startswith(f"{BASE}/{loc}/") for row in loc_idx), loc
+        if loc == "zh-Hant":
+            assert any("/archive/" in str(row.get("url") or "") and not str(row.get("url")).rstrip("/").endswith("/archive") for row in loc_idx)
+        else:
+            assert all("/zh-Hant/archive/" not in str(row.get("url") or "") for row in loc_idx), loc
+        for entry in load_codex():
+            anchor = "#unit-" + str(entry["id"])
+            assert any(str(row.get("url") or "").endswith(anchor) for row in loc_idx), (loc, entry["id"])
     source_line = re.compile(
         r"(?<![A-Za-z])(?:來源|来源|Sources?|出典|출처)\s*(?:（[^）]{0,16}）|\([^)]{0,16}\))?\s*[:：]",
         re.I,
@@ -3095,7 +3905,7 @@ def self_check(pages: dict, archive: dict) -> None:
         assert positions == sorted(positions), (locale, positions)
         assert 'class="updates-fold" open' not in page
         grid = page.split('class="quick-grid"', 1)[1].split('class="official-panel"', 1)[0]
-        for slug in ("gameplay-basics", "factions", "campaign", "last-stand", "official-updates", "system-reqs"):
+        for slug in ("gameplay-basics", "factions", "units-codex", "campaign", "last-stand", "official-updates", "system-reqs"):
             assert f"{BASE}/{locale}/{slug}/" in grid, (locale, slug)
     assert home_zh.find('class="quick-grid"') < home_zh.find('id="recent-updates"')
     assert home_zh.find('class="codex"') < home_zh.find('id="recent-updates"')
@@ -3224,7 +4034,9 @@ def self_check(pages: dict, archive: dict) -> None:
         "gid=",
     )
     leaked = []
-    for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.xml")) + list(DIST.rglob("*.json")):
+    index_files = [DIST / "assets" / f"search-index-{loc}.json" for loc in LOCALES]
+    assert all(path.is_file() for path in index_files), [path.name for path in index_files if not path.is_file()]
+    for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.xml")) + list(DIST.rglob("*.json")) + index_files:
         text = path.read_text(encoding="utf-8")
         for needle in forbidden:
             if needle in text:
@@ -3321,10 +4133,13 @@ def self_check(pages: dict, archive: dict) -> None:
     process_needles = ("Firecrawl", "pdftotext", "指南正文", "打開 20", "打开 20", "— 修訂 20", "— 修订 20", "– 修訂 20", "– 修订 20")
     body_needles = ("頁末", "页末", "指南 id=", "Firecrawl", "用來警示", "目錄列出同樣關卡順序")
     editor_needles = ("Games Press 要登入", "搜尋曾見", "未作為公開正本", "標：升級政策")
-    index_text = (DIST / "assets" / "search-index.json").read_text(encoding="utf-8")
-    for needle in process_needles + editor_needles:
-        if needle in index_text:
-            process_hits.append(f"search-index.json:{needle}")
+    index_paths = sorted((DIST / "assets").glob("search-index*.json"))
+    assert {f"search-index-{loc}.json" for loc in LOCALES} <= {path.name for path in index_paths}
+    for path in index_paths:
+        index_text = path.read_text(encoding="utf-8")
+        for needle in process_needles + editor_needles:
+            if needle in index_text:
+                process_hits.append(f"{path.name}:{needle}")
     for path in DIST.rglob("*.html"):
         text = path.read_text(encoding="utf-8")
         if "<article" not in text:
@@ -3467,6 +4282,7 @@ def self_check(pages: dict, archive: dict) -> None:
     assert not unresolved(comp_page), unresolved(comp_page)
     assert not duplicate_ids(comp_page), duplicate_ids(comp_page)
     assert "暫未有實裝的單位平衡改動記錄" in render_competitive("zh-Hant", {"rows": []})[0]
+    check_codex_nav(pages, archive)
     check_built_links()
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
 

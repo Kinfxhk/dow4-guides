@@ -7,171 +7,560 @@
   "terms": [
     {
       "en": "Adeptus Mechanicus",
+      "link": "factions/#adeptus-mechanicus",
       "forms": [
-        {"locale": "zh-Hant", "official": "機械修會", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "机械修会", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "帝国技術局（アデプトゥス・メカニカス）", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "帝国技術局", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "아뎁투스 메카니쿠스", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "機械修會",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "机械修会",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "帝国技術局（アデプトゥス・メカニカス）",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "帝国技術局",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "아뎁투스 메카니쿠스",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Last Stand",
+      "link": "last-stand/",
       "forms": [
-        {"locale": "zh-Hant", "official": "背水一戰", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "背水一战", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "Last Stand", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "最後の抵抗、スカーミッシュなど", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "라스트 스탠드", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "背水一戰",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "背水一战",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "Last Stand",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "最後の抵抗、スカーミッシュなど",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "라스트 스탠드",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Skirmish",
+      "link": "skirmish-multiplayer/",
       "forms": [
-        {"locale": "zh-Hant", "official": "小規模衝突", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "小规模冲突", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "Skirmish", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "最後の抵抗、スカーミッシュなど", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "스커미시", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "小規模衝突",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "小规模冲突",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "Skirmish",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "最後の抵抗、スカーミッシュなど",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "스커미시",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Painter Demo",
+      "link": "army-painter/",
       "forms": [
-        {"locale": "zh-Hant", "official": "塗裝工具展示版", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "涂装工具展示版", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "ペインター無料体験版", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "塗裝工具展示版",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "涂装工具展示版",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "ペインター無料体験版",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Advanced Painter",
+      "link": "army-painter/",
       "forms": [
-        {"locale": "zh-Hant", "official": "進階塗裝工具", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01", "explanation": "精細自訂個別護甲與身體部位，直至最小的細節。"},
-        {"locale": "zh-Hans", "official": "高级涂装工具", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01", "explanation": "精细自定义个别护甲与身体部位，直至最小的细节。"},
-        {"locale": "ja", "official": "詳細ペインター", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01", "explanation": "アーマーやボディパーツを部位ごとに細かくカスタマイズする。"},
-        {"locale": "ko", "official": "고급 페인터", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01", "explanation": "각각의 갑옷과 신체 부위를 아주 세세한 부분까지 맞춤 설정하십시오."}
+        {
+          "locale": "zh-Hant",
+          "official": "進階塗裝工具",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "精細自訂個別護甲與身體部位，直至最小的細節。"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "高级涂装工具",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "精细自定义个别护甲与身体部位，直至最小的细节。"
+        },
+        {
+          "locale": "ja",
+          "official": "詳細ペインター",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "アーマーやボディパーツを部位ごとに細かくカスタマイズする。"
+        },
+        {
+          "locale": "ko",
+          "official": "고급 페인터",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "각각의 갑옷과 신체 부위를 아주 세세한 부분까지 맞춤 설정하십시오."
+        }
       ]
     },
     {
       "en": "Basic Painter",
+      "link": "army-painter/",
       "forms": [
-        {"locale": "zh-Hant", "official": "基本塗裝工具", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01", "explanation": "快速為整支軍隊打造獨特的配色方案。"},
-        {"locale": "zh-Hans", "official": "基本涂装工具", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01", "explanation": "快速为整支军队打造独特的配色方案。"},
-        {"locale": "ja", "official": "標準ペインター", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01", "explanation": "独自のカラースキームを手早く作り、軍全体に適用する。"},
-        {"locale": "ko", "official": "기본 페인터", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01", "explanation": "전 병력에 적용될 고유한 색상 조합을 빠르게 생성하거나."}
+        {
+          "locale": "zh-Hant",
+          "official": "基本塗裝工具",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "快速為整支軍隊打造獨特的配色方案。"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "基本涂装工具",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "快速为整支军队打造独特的配色方案。"
+        },
+        {
+          "locale": "ja",
+          "official": "標準ペインター",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "独自のカラースキームを手早く作り、軍全体に適用する。"
+        },
+        {
+          "locale": "ko",
+          "official": "기본 페인터",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01",
+          "explanation": "전 병력에 적용될 고유한 색상 조합을 빠르게 생성하거나."
+        }
       ]
     },
     {
       "en": "Painter",
+      "link": "army-painter/",
       "forms": [
-        {"locale": "zh-Hant", "official": "塗裝工具", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "涂装工具", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "ペインター", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "페인터", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "塗裝工具",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "涂装工具",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "ペインター",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "페인터",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "sharing codes",
+      "link": "army-painter/",
       "forms": [
-        {"locale": "zh-Hant", "official": "分享碼", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "分享码", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "共有コード", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "공유 코드", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "分享碼",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "分享码",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "共有コード",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "공유 코드",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "wargear",
+      "link": "commanders-equipment/",
       "forms": [
-        {"locale": "ja", "official": "ウォーギア", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "워기어", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "ja",
+          "official": "ウォーギア",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "워기어",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "factions",
+      "link": "factions/",
       "forms": [
-        {"locale": "zh-Hant", "official": "派系", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "阵营", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "勢力", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "진영", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "派系",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "阵营",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "勢力",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "진영",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "multiplayer",
+      "link": "skirmish-multiplayer/",
       "forms": [
-        {"locale": "zh-Hant", "official": "多人模式", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "多人模式", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "マルチプレイヤーモード", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "멀티플레이어 모드", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "多人模式",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "多人模式",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "マルチプレイヤーモード",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "멀티플레이어 모드",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "epic campaign missions",
+      "link": "campaign/",
       "forms": [
-        {"locale": "zh-Hant", "official": "史詩戰役任務", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "史诗战役任务", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ja", "official": "キャンペーンミッション", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "ko", "official": "캠페인 임무", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "史詩戰役任務",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "史诗战役任务",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ja",
+          "official": "キャンペーンミッション",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "ko",
+          "official": "캠페인 임무",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "RTS",
+      "link": "gameplay-basics/",
       "forms": [
-        {"locale": "zh-Hant", "official": "即時戰略", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese", "source_label": "Steam", "opened": "2026-12-01"},
-        {"locale": "zh-Hans", "official": "即时战略", "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese", "source_label": "Steam", "opened": "2026-12-01"}
+        {
+          "locale": "zh-Hant",
+          "official": "即時戰略",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        },
+        {
+          "locale": "zh-Hans",
+          "official": "即时战略",
+          "source": "https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese",
+          "source_label": "Steam",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Space Marines",
+      "link": "factions/",
       "forms": [
-        {"locale": "ja", "official": "スペースマリーン", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01", "explanation": "スペースマリーンはおそらく他の何よりも『Warhammer 40,000』を象徴する勢力と言え、歴代のどの『Dawn of War』シリーズでも主要な勢力として活躍してきた。"}
+        {
+          "locale": "ja",
+          "official": "スペースマリーン",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01",
+          "explanation": "スペースマリーンはおそらく他の何よりも『Warhammer 40,000』を象徴する勢力と言え、歴代のどの『Dawn of War』シリーズでも主要な勢力として活躍してきた。"
+        }
       ]
     },
     {
       "en": "Space Marine",
+      "link": "factions/",
       "forms": [
-        {"locale": "ja", "official": "スペースマリーン", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"}
+        {
+          "locale": "ja",
+          "official": "スペースマリーン",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Necrons",
+      "link": "factions/#necrons",
       "forms": [
-        {"locale": "ja", "official": "ネクロン", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01", "explanation": "古代から存在する不死のネクロンは、命に限りある肉体を捨て、その魂を代償に、生身では到達しえない機械の身体を手に入れた。"}
+        {
+          "locale": "ja",
+          "official": "ネクロン",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01",
+          "explanation": "古代から存在する不死のネクロンは、命に限りある肉体を捨て、その魂を代償に、生身では到達しえない機械の身体を手に入れた。"
+        }
       ]
     },
     {
       "en": "Necron",
+      "link": "factions/#necrons",
       "forms": [
-        {"locale": "ja", "official": "ネクロン", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"}
+        {
+          "locale": "ja",
+          "official": "ネクロン",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "Dark Angels",
+      "link": "factions/",
       "forms": [
-        {"locale": "ja", "official": "ダークエンジェル", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01", "explanation": "古くからその名を馳せるダークエンジェルは、独立性の高い強力なスペースマリーンの戦団であり、『Dawn of War IV』では彼ら自身がプレイ可能な下位勢力として登場する。"}
+        {
+          "locale": "ja",
+          "official": "ダークエンジェル",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01",
+          "explanation": "古くからその名を馳せるダークエンジェルは、独立性の高い強力なスペースマリーンの戦団であり、『Dawn of War IV』では彼ら自身がプレイ可能な下位勢力として登場する。"
+        }
       ]
     },
     {
       "en": "Blood Ravens",
+      "link": "factions/",
       "forms": [
-        {"locale": "ja", "official": "ブラッド・レイヴン", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01", "explanation": "スペースマリーンのキャンペーンでは、プレイヤーはブラッド・レイヴンとダークエンジェルの両方を指揮してミッションに挑むことになる。"}
+        {
+          "locale": "ja",
+          "official": "ブラッド・レイヴン",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01",
+          "explanation": "スペースマリーンのキャンペーンでは、プレイヤーはブラッド・レイヴンとダークエンジェルの両方を指揮してミッションに挑むことになる。"
+        }
       ]
     },
     {
       "en": "Orks",
+      "link": "factions/#orks",
       "forms": [
-        {"locale": "ja", "official": "オルク", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01", "explanation": "戦いに飢えた残忍な種族であるオルクは、どこよりも戦場で力を発揮し、その圧倒的な“数の力”で容赦なく敵をねじ伏せる。"}
+        {
+          "locale": "ja",
+          "official": "オルク",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01",
+          "explanation": "戦いに飢えた残忍な種族であるオルクは、どこよりも戦場で力を発揮し、その圧倒的な“数の力”で容赦なく敵をねじ伏せる。"
+        }
       ]
     },
     {
       "en": "Ork",
+      "link": "factions/#orks",
       "forms": [
-        {"locale": "ja", "official": "オルク", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"}
+        {
+          "locale": "ja",
+          "official": "オルク",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        }
       ]
     },
     {
       "en": "sub-faction",
+      "link": "factions/",
       "forms": [
-        {"locale": "ja", "official": "下位勢力", "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv", "source_label": "Deep Silver", "opened": "2026-12-01"}
+        {
+          "locale": "ja",
+          "official": "下位勢力",
+          "source": "https://www.deepsilver.com/ja/games/dawn-of-war-iv",
+          "source_label": "Deep Silver",
+          "opened": "2026-12-01"
+        }
       ]
     }
   ]
