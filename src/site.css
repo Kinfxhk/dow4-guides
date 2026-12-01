@@ -355,11 +355,82 @@ details[open] > summary .acc-chev { transform: rotate(45deg); }
   color: var(--brass);
   font-size: 0.85rem;
 }
-.acc-panel a { text-decoration-thickness: 1px; }
-a.is-here, a[aria-current="page"] { color: #fff; font-weight: 700; }
-.sublinks { list-style: none; padding: 0.15rem 0 0.2rem 0.2rem; margin: 0; }
+.acc-panel a {
+  text-decoration-thickness: 1px;
+  transition: color 0.14s ease, background-color 0.14s ease, border-color 0.14s ease, padding-left 0.14s ease;
+}
+.acc-panel a:hover:not(.is-here):not([aria-current="page"]) {
+  color: #fffbf2;
+}
+details.acc:has([aria-current="page"]) > summary {
+  background: linear-gradient(90deg, rgba(255, 32, 49, 0.24) 0%, rgba(255, 32, 49, 0.05) 68%), #1d0c0e;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+details.acc:has([aria-current="page"]) > summary .acc-title {
+  color: #fffbf2;
+  font-weight: 700;
+}
+.acc-panel a.is-here,
+.acc-panel a[aria-current="page"],
+.menu-list a.is-here,
+.menu-list a[aria-current="page"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0.12rem 0 0.12rem -0.55rem;
+  padding: 0.42rem 0.65rem 0.42rem 0.72rem;
+  color: #fffbf2;
+  font-weight: 800;
+  text-decoration: none;
+  background: linear-gradient(90deg, rgba(255, 32, 49, 0.32) 0%, rgba(255, 32, 49, 0.08) 100%);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+  box-shadow: inset 0 0 0 1px rgba(255, 32, 49, 0.34), 0 0 14px rgba(255, 32, 49, 0.18);
+}
+.acc-panel a.is-here::after,
+.acc-panel a[aria-current="page"]::after,
+.menu-list a.is-here::after,
+.menu-list a[aria-current="page"]::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.sublinks { list-style: none; padding: 0.18rem 0 0.22rem 0.35rem; margin: 0.15rem 0 0; }
+.menu-list > li > a:not(.is-here):not([aria-current="page"]) + .sublinks {
+  opacity: 0.62;
+}
+.menu-list > li > a.is-here + .sublinks,
+.menu-list > li > a[aria-current="page"] + .sublinks {
+  margin-top: 0.35rem;
+  margin-left: -0.15rem;
+  padding-left: 0.65rem;
+  border-left: 1.5px solid rgba(255, 32, 49, 0.35);
+}
 .sublinks li { margin: 0; padding: 0.12rem 0; border: 0; }
-.sublinks a { color: var(--ink-dim); font-size: 0.95rem; }
+.sublinks a {
+  display: block;
+  padding: 0.16rem 0.4rem;
+  border-left: 2px solid transparent;
+  color: var(--ink-dim);
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+.sublinks a:hover {
+  color: #fffbf2;
+  background: rgba(255, 251, 242, 0.05);
+}
+.sublinks a.is-active-sec {
+  color: #ffe29e;
+  font-weight: 700;
+  border-left-color: #d9a441;
+  background: rgba(217, 164, 65, 0.12);
+  border-radius: 0 3px 3px 0;
+}
 .lang-tag {
   display: inline-block;
   margin-left: 0.35rem;

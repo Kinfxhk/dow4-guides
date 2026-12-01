@@ -879,3 +879,70 @@
     apply();
   });
 })();
+(function () {
+  "use strict";
+  var sidebars = document.querySelectorAll(".sidebar, .drawer-panel");
+  if (!sidebars.length) return;
+
+  // Keep active sidebar link visible ONLY inside a scrollable sidebar (never scroll the main window)
+  var sidebarEl = document.querySelector(".sidebar");
+  var activeMain = sidebarEl ? sidebarEl.querySelector("a[aria-current='page']") : null;
+  if (sidebarEl && activeMain && sidebarEl.scrollHeight > sidebarEl.clientHeight + 8) {
+    var sRect = sidebarEl.getBoundingClientRect();
+    var aRect = activeMain.getBoundingClientRect();
+    if (aRect.top < sRect.top + 24 || aRect.bottom > sRect.bottom - 24) {
+      sidebarEl.scrollTop += (aRect.top - sRect.top) - Math.max(40, sidebarEl.clientHeight * 0.35);
+    }
+  }
+
+  // Real-time Scroll-Spy for the current page's H2 sublinks
+  var activeSubLists = document.querySelectorAll("a[aria-current='page'] + .sublinks");
+  if (!activeSubLists.length) return;
+  var subLinks = [];
+  activeSubLists.forEach(function (ul) {
+    ul.querySelectorAll("a[href*='#']").forEach(function (a) {
+      var hash = a.getAttribute("href").split("#")[1];
+      if (!hash) return;
+      var target = document.getElementById(hash);
+      if (target) subLinks.push({ el: a, id: hash, target: target });
+    });
+  });
+  if (!subLinks.length) return;
+
+  var uniqueIds = [];
+  var targets = [];
+  subLinks.forEach(function (item) {
+    if (uniqueIds.indexOf(item.id) === -1) {
+      uniqueIds.push(item.id);
+      targets.push({ id: item.id, el: item.target });
+    }
+  });
+
+  function setActive(id) {
+    subLinks.forEach(function (item) {
+      item.el.classList.toggle("is-active-sec", item.id === id);
+    });
+  }
+
+  function update() {
+    var offset = 140;
+    var currentId = targets[0].id;
+    for (var i = 0; i < targets.length; i++) {
+      var top = targets[i].el.getBoundingClientRect().top;
+      if (top <= offset) currentId = targets[i].id;
+      else break;
+    }
+    setActive(currentId);
+  }
+
+  var ticking = false;
+  window.addEventListener("scroll", function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      update();
+      ticking = false;
+    });
+  }, { passive: true });
+  update();
+})();
