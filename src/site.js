@@ -946,3 +946,101 @@
   }, { passive: true });
   update();
 })();
+(function () {
+  "use strict";
+  // Native PVP Faction Opening Filter Tabs
+  document.querySelectorAll("[data-pvp-ftabs]").forEach(function (bar) {
+    var btns = Array.prototype.slice.call(bar.querySelectorAll("[data-pvp-f]"));
+    var cards = Array.prototype.slice.call(document.querySelectorAll("[data-pvp-fcard]"));
+    bar.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest("[data-pvp-f]") : null;
+      if (!btn || !bar.contains(btn)) return;
+      var val = btn.getAttribute("data-pvp-f") || "all";
+      btns.forEach(function (b) {
+        var on = b.getAttribute("data-pvp-f") === val;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      cards.forEach(function (c) {
+        if (val === "all" || c.getAttribute("data-pvp-fcard") === val) c.removeAttribute("hidden");
+        else c.setAttribute("hidden", "");
+      });
+    });
+  });
+
+  // Native Interactive 12-Matchup Picker + Full Table Toggle
+  document.querySelectorAll("[data-pvp-matchups]").forEach(function (root) {
+    var data = [];
+    try { data = JSON.parse(root.getAttribute("data-matchups") || "[]"); } catch (e) {}
+    if (!data.length) return;
+    var me = "spm", vs = "ork";
+    var stage = root.querySelector("[data-m-stage]");
+    var lblBeta = root.getAttribute("data-lbl-beta") || "Beta Plan";
+    var lblOff = root.getAttribute("data-lbl-off") || "Official Principle";
+    var lblUnits = root.getAttribute("data-lbl-units") || "Key Units";
+
+    function escH(s) {
+      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function setMode(mode) {
+      root.querySelectorAll("[data-m-mode]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-m-mode") === mode);
+      });
+      root.querySelectorAll("[data-m-pane]").forEach(function (p) {
+        if (p.getAttribute("data-m-pane") === mode) p.removeAttribute("hidden");
+        else p.setAttribute("hidden", "");
+      });
+    }
+
+    function render() {
+      root.querySelectorAll("[data-m-me]").forEach(function (b) {
+        b.classList.toggle("is-active", b.getAttribute("data-m-me") === me);
+      });
+      root.querySelectorAll("[data-m-vs]").forEach(function (b) {
+        var f = b.getAttribute("data-m-vs");
+        b.disabled = (f === me);
+        b.classList.toggle("is-active", f === vs);
+      });
+      var m = data.find(function (x) { return x.me === me && x.vs === vs; }) || data[0];
+      if (!stage || !m) return;
+      var uHtml = (m.units || []).map(function (u) {
+        return '<div class="pvp-unit"><img src="' + escH(u.img) + '" alt="' + escH(u.name) + '" width="48" height="48" loading="lazy">'
+          + '<div class="pvp-unit-meta"><strong>' + escH(u.name) + '</strong><span class="pvp-unit-st">' + escH(u.stat) + '</span></div></div>';
+      }).join("");
+      stage.innerHTML =
+        '<div class="pvp-vs-banner"><span class="pvp-vs-side"><img src="' + escH(m.meCrest) + '" alt="" width="36" height="36">' + escH(m.meName) + '</span>'
+        + '<strong class="pvp-vs-bolt">VS</strong>'
+        + '<span class="pvp-vs-side">' + escH(m.vsName) + '<img src="' + escH(m.vsCrest) + '" alt="" width="36" height="36"></span></div>'
+        + '<div class="pvp-vs-cols">'
+        + '<div class="pvp-vs-box is-beta"><h4>' + escH(lblBeta) + '</h4><p>' + escH(m.beta) + '</p></div>'
+        + '<div class="pvp-vs-box is-off"><h4>' + escH(lblOff) + '</h4><p>' + escH(m.official) + '</p></div>'
+        + '</div>'
+        + '<div class="pvp-vs-uhead">' + escH(lblUnits) + '</div>'
+        + '<div class="pvp-vs-units">' + uHtml + '</div>';
+    }
+
+    root.addEventListener("click", function (e) {
+      var modeBtn = e.target.closest ? e.target.closest("[data-m-mode]") : null;
+      if (modeBtn) { setMode(modeBtn.getAttribute("data-m-mode")); return; }
+      var meBtn = e.target.closest ? e.target.closest("[data-m-me]") : null;
+      if (meBtn) {
+        me = meBtn.getAttribute("data-m-me");
+        if (vs === me) vs = ["spm", "ork", "nec", "adm"].find(function (x) { return x !== me; });
+        render();
+        return;
+      }
+      var vsBtn = e.target.closest ? e.target.closest("[data-m-vs]") : null;
+      if (vsBtn && !vsBtn.disabled) {
+        vs = vsBtn.getAttribute("data-m-vs");
+        render();
+        return;
+      }
+      var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
+      if (row) {
+        var parts = (row.getAttribute("data-m-pick") || "").split(":");
+        if (parts.length === 2) { me = parts[0]; vs = parts[1]; render(); setMode("card"); }
+      }
+    });
+  });
+})();

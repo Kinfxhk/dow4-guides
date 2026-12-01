@@ -59,6 +59,16 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
+## 1v1 / 2v2 / 3v3 模式差異與分工（對戰必讀）
+
+**【官方與實測】** 不同人數的對局節奏與人口上限明顯不同，完整開局思路與 12 組對位見 [競技：單位強度與克制](competitive.md)。
+
+| 人數模式 | 人口上限 | 對局節奏與核心重點 |
+|---|---|---|
+| **1v1 單挑** | 預設 200 | 封測多在 10 至 15 分鐘內分勝負；核心在頭 5 分鐘單人搶點、早出指揮官與斷敵方 Power 節點。 |
+| **2v2 雙人** | 預設 200 | 隊友可互補前期與後期派系（例如 Orks／Necrons 早期搶壓，配合 Space Marines／AdMech 守 Power 升科技）。 |
+| **3v3 團戰** | 六人局收緊至 **180** | 單人兵力上限略降，但戰線更廣、重型載具與範圍策略（Orbital Strike、大範圍 Waaagh!）影響力大增，須明確分工側翼切電與正面抗線。 |
+
 ## 尚未確認
 
 **【尚未確認】**

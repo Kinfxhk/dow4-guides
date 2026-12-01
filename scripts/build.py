@@ -53,10 +53,10 @@ LANG_NAME = {
     "ko": "한국어",
 }
 
-PLAY = ["gameplay-basics", "controls"]
+PLAY = ["gameplay-basics", "controls", "competitive", "skirmish-multiplayer"]
 STORY = ["characters-story", "campaign"]
-FACTIONS = ["factions", "commanders-equipment", "units-codex", "competitive"]
-MODES = ["last-stand", "skirmish-multiplayer", "army-painter"]
+FACTIONS = ["factions", "commanders-equipment", "units-codex"]
+MODES = ["last-stand", "army-painter"]
 REF = ["achievements-database", "official-updates", "dev-diaries", "developer-ama", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
 GROUP_SLUGS = {
     "play": PLAY,
@@ -85,14 +85,14 @@ LEARNING_PATH = [
     "system-reqs",
     "gameplay-basics",
     "controls",
+    "competitive",
+    "skirmish-multiplayer",
     "characters-story",
     "campaign",
     "factions",
     "commanders-equipment",
     "units-codex",
-    "competitive",
     "last-stand",
-    "skirmish-multiplayer",
     "army-painter",
 ]
 STORY_SLUGS = {"characters-story", "campaign"}
@@ -216,10 +216,10 @@ UI = {
         "hk_time": "香港時間",
         "groups": {
             "start": "從這裡開始",
-            "play": "玩法",
+            "play": "PVP 與競技",
             "story": "戰役與劇情",
-            "factions": "派系",
-            "modes": "模式",
+            "factions": "派系與圖鑑",
+            "modes": "背水一戰與塗裝",
             "archive": "系列檔案",
             "reference": "參考與標籤",
             "site": "網站",
@@ -306,10 +306,10 @@ UI = {
         "hk_time": "Hong Kong time",
         "groups": {
             "start": "Start here",
-            "play": "How to play",
+            "play": "PVP & Competitive",
             "story": "Campaign and story",
-            "factions": "Factions",
-            "modes": "Modes",
+            "factions": "Factions & Codex",
+            "modes": "Last Stand & Painter",
             "archive": "Series archive",
             "reference": "Reference and labels",
             "site": "Site",
@@ -351,10 +351,10 @@ UI = {
         "hk_time": "香港時間",
         "groups": {
             "start": "ここから始める",
-            "play": "遊び方",
+            "play": "PVP・対戦",
             "story": "キャンペーンと物語",
-            "factions": "勢力",
-            "modes": "モード",
+            "factions": "勢力・図鑑",
+            "modes": "ラストスタンド・塗装",
             "archive": "シリーズ資料庫",
             "reference": "参照とラベル",
             "site": "サイト",
@@ -3027,58 +3027,290 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
         return html_body, sources_note_html(ledger["sources"], locale)
 
     g = PVP_GUIDE.get(locale, PVP_GUIDE["en"])
-    deck_cta_copy = {
-        "zh-Hant": ("互動簡報模式（16:9 全螢幕）", "開啟《破曉之戰 IV》PVP 互動教學簡報（含 3D 頭像・12 組互動對決・造價差異動畫）", "開啟簡報"),
-        "zh-Hans": ("互动简报模式（16:9 全屏）", "开启《破晓之战 IV》PVP 互动教学简报（含 3D 头像・12 组互动对决・造价差异动画）", "开启简报"),
-        "en": ("Interactive 16:9 Broadcast Deck", "Launch the interactive DoW IV PVP Deck (3D unit portraits, 12-matchup picker, animated cost deltas)", "Open Deck"),
-        "ja": ("16:9 インタラクティブ解説スライド", "DoW IV PVP インタラクティブ解説スライドを開く（3D ポートレート・12 対面ピッカー付き）", "スライドを開く"),
-        "ko": ("16:9 인터랙티브 PVP 덱", "DoW IV PVP 인터랙티브 브리핑 덱 열기 (3D 유닛 초상화・12 매치업 피커 포함)", "덱 열기"),
-    }
-    d_kicker, d_title, d_btn = deck_cta_copy.get(locale, deck_cta_copy["en"])
-    deck_cta = (
-        f'<div class="pvp-deck-cta">'
-        f'<div><span class="pvp-deck-k">{esc(d_kicker)}</span>'
-        f'<p class="pvp-deck-t">{esc(d_title)}</p></div>'
-        f'<a class="pvp-deck-btn" href="{BASE}/pvp-deck/">{esc(d_btn)} &rarr;</a>'
-        f"</div>"
-    )
+    ib = f"{BASE}/assets/icons"
+    crests = {k: f"{ib}/pvp/crest_{k}.png" for k in ("spm", "ork", "nec", "adm")}
+    bldgs = {k: f"{ib}/pvp/bldg_{k}.png" for k in ("spm_barracks", "spm_relay", "ork_fort", "ork_snagga", "nec_buoy", "nec_gallery", "adm_shield", "adm_prod1")}
+    is_zh = locale in ("zh-Hant", "zh-Hans")
+
+    def t_zh(hant: str, hans: str, en_s: str) -> str:
+        if locale == "zh-Hant": return hant
+        if locale == "zh-Hans": return hans
+        return en_s
+
     banner = (
-        f"{deck_cta}"
         f'<div class="pvp-banner">'
         f'<p class="pvp-banner-title">{esc(g["banner_title"])}</p>'
         f'<p>{esc(g["banner_body"])}</p>'
         f"</div>"
     )
-    macro_html = "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in g["macro"]) + "</ul>"
+
+    # 1. Macro Rules + 11/30 Economy Dashboard + Visual Keycap Hotkeys
+    macro_items = "".join(
+        f'<div class="pvp-rule"><span class="pvp-rule-no">{i:02d}</span><div>{esc(x)}</div></div>'
+        for i, x in enumerate(g["macro"], 1)
+    )
+    eco_cells = [
+        (t_zh("初始徵用 / 能源", "初始征用 / 能源", "Start Req / Power"), "400 Req / 10 P"),
+        (t_zh("初始 Waaagh! / Dom", "初始 Waaagh! / Dom", "Start Waaagh! / Dom"), "10 W / 20 Dom"),
+        (t_zh("基礎每秒收入", "基础每秒收入", "Base Income / sec"), "5.17 Req · 0.25 P"),
+        (t_zh("聽點 I / II / III", "听点 I / II / III", "Outpost I / II / III"), "2.17 / 3.25 / 4.33/s"),
+        (t_zh("單一 Power Node", "单一 Power Node", "Single Power Node"), "+0.25 Power / s"),
+        (t_zh("人口上限（預設/6人）", "人口上限（默认/6人）", "Pop Cap (Std / 6P)"), "200 / 180 Pop"),
+    ]
+    eco_html = (
+        f'<div class="pvp-subhead">{esc(t_zh("11/30 Skirmish / 多人標準開局經濟與人口", "11/30 Skirmish / 多人标准开局经济与人口", "Nov 30 Skirmish / MP Standard Economy & Pop Cap"))}</div>'
+        f'<div class="pvp-eco-grid">'
+        + "".join(f'<div class="pvp-eco-cell"><span>{esc(k)}</span><strong>{esc(v)}</strong></div>' for k, v in eco_cells)
+        + "</div>"
+    )
+    kbd_html = (
+        f'<div class="pvp-kbd-grid">'
+        f'<div class="pvp-kbd-card"><kbd>R</kbd><div><strong>{esc(t_zh("撤退 Retreat", "撤退 Retreat", "Retreat"))}</strong><span>{esc(t_zh("連按兩次啟動衝刺加速", "连按两次启动冲刺加速", "Double-tap to sprint"))}</span></div></div>'
+        f'<div class="pvp-kbd-card"><kbd>Backspace</kbd><div><strong>{esc(t_zh("瞬返基地 HQ", "瞬返基地 HQ", "Jump to HQ"))}</strong><span>{esc(t_zh("鏡頭一秒拉回主堡", "镜头一秒拉回主堡", "Snap camera back to HQ"))}</span></div></div>'
+        f'<div class="pvp-kbd-card"><kbd>Y</kbd><div><strong>{esc(t_zh("攻擊移動 Attack-Move", "攻击移动 Attack-Move", "Attack-Move"))}</strong><span>{esc(t_zh("行軍自動接戰防白跑", "行军自动接战防白跑", "Auto-engage while moving"))}</span></div></div>'
+        f"</div>"
+    )
+    macro_section = f'<div class="pvp-rule-grid">{macro_items}</div>{eco_html}{kbd_html}'
+
+    # 2. Interactive 4-Faction Panels (Crests + Building Icons + AdMech Efficiency Box + 6x 3D Unit Portraits each!)
+    F_META = {
+        "space-marines": {
+            "short": "spm",
+            "bldgs": [
+                ("spm_barracks", t_zh("戰團聖堂兵營 Chapel Barracks", "战团圣堂兵营 Chapel Barracks", "Chapel Barracks"), t_zh("300 Req · 解鎖主力步兵與佔點科技", "300 Req · 解锁主力步兵与占点科技", "300 Req · Unlocks core infantry & cap tech")),
+                ("spm_relay", t_zh("雷鷹中繼站 Thunderhawk Relay", "雷鹰中继站 Thunderhawk Relay", "Thunderhawk Relay"), t_zh("免費補滿小隊並保留老兵經驗核心", "免费补满小队并保留老兵经验核心", "Free squad refill & veteran preservation")),
+            ],
+            "units": [
+                ("ezrael", t_zh("牧師伊茲瑞爾", "牧师伊兹瑞尔", "Chaplain Ezrael"), "Chaplain Ezrael", "1600 HP · 550R 40P", "S"),
+                ("spm-infiltrator", t_zh("潛行者小隊", "潜行者小队", "Infiltrators"), "Infiltrators", "5 / 1100 HP · 350R", "BI: S / F: A"),
+                ("spm-outrider", t_zh("先遣摩托", "先遣摩托", "Outriders"), "Outriders", "3 / 1950 HP · 450R 15P", "BI: S"),
+                ("spm-eradicator", t_zh("殲滅者小隊", "歼灭者小队", "Eradicators"), "Eradicators", "3 / 1800 HP · 450R 30P", "BI: S / F: B"),
+                ("spm-bladeguard", t_zh("劍衛老兵", "剑卫老兵", "Bladeguard Veterans"), "Bladeguard Veterans", "3 / 2400 HP · 500R 20P", "Faraam: SSS"),
+                ("spm-repulsor", t_zh("反重力處決者", "反重力处决者", "Repulsor Executioner"), "Repulsor Executioner", "9500 HP · 1000R 200P", "Faraam: S"),
+            ],
+        },
+        "orks": {
+            "short": "ork",
+            "bldgs": [
+                ("ork_snagga", t_zh("野獸獵手小屋 Beast Snagga Hut", "野兽猎手小屋 Beast Snagga Hut", "Beast Snagga Hut"), t_zh("免費 'Ard 護甲升級罩全步兵", "免费 'Ard 护甲升级罩全步兵", "Free 'Ard armour upgrade for all Boyz")),
+                ("ork_fort", t_zh("小子堡壘 Boyz Fort", "小子堡垒 Boyz Fort", "Boyz Fort"), t_zh("研 Dead 'Ard 與 More Dakka", "研 Dead 'Ard 与 More Dakka", "Dead 'Ard & More Dakka tech")),
+            ],
+            "units": [
+                ("ork-beastboss-squigosaur", t_zh("騎乘野獸老大", "骑乘野兽老大", "Beastboss (Squigosaur)"), "Beastboss on Squigosaur", "2800 HP · 550R 40P 18W", "S"),
+                ("gorgutz", t_zh("戰爭老大戈古茲", "战争老大戈古兹", "Warboss Gorgutz"), "Warboss Gorgutz", "3500 HP · 400R 30P 18W", "B"),
+                ("ork-beast-snagga-boyz", t_zh("野獸獵手小子", "野兽猎手小子", "Beast Snagga Boyz"), "Beast Snagga Boyz", "10 / 3000 HP · 150R 15P", "S (+15P)"),
+                ("ork-squighog-boyz", t_zh("史奎格野豬騎兵", "史奎格野猪骑兵", "Squighog Riders"), "Squighog Riders", "3 / 1500 HP · 250R 20P", "S (+39%)"),
+                ("ork-gunwagon", t_zh("重型砲車", "重型炮车", "Gunwagon"), "Gunwagon", "6500 HP · 500R 70P 40W", "S"),
+                ("ork-wurrboy", t_zh("古怪小子", "古怪小子", "Weirdboy / Wurrboy"), "Weirdboy", "~200 Req · AoE Burst", "S"),
+            ],
+        },
+        "necrons": {
+            "short": "nec",
+            "bldgs": [
+                ("nec_buoy", t_zh("支配匯流塔 Convergence", "支配汇流塔 Convergence", "Convergence of the Dominion"), t_zh("不重疊向外鋪設 Power Matrix", "不重叠向外铺设 Power Matrix", "Expand non-overlapping Power Matrix")),
+                ("nec_gallery", t_zh("復活廊 Resurrection Gallery", "复活廊 Resurrection Gallery", "Resurrection Gallery"), t_zh("務必置於主堡後方（被拆不退費）", "务必置于主堡后方（被拆不退费）", "Keep at base (no refund if destroyed)")),
+            ],
+            "units": [
+                ("thothmek", t_zh("時空法師托斯梅克", "时空法师托斯梅克", "Chronomancer Thothmek"), "Chronomancer Thothmek", "2000 HP · 45 Dom", "A (40% Invuln)"),
+                ("nec-wraiths", t_zh("冥工幽靈", "冥工幽灵", "Canoptek Wraiths"), "Canoptek Wraiths", "3 / 2400 HP · 55 Dom", "Consensus S"),
+                ("nec-immortals", t_zh("不朽者小隊", "不朽者小队", "Immortals"), "Immortals", "5 / 2000 HP · 20 Dom", "S"),
+                ("canoptek-spyders", t_zh("冥工蜘蛛", "冥工蜘蛛", "Canoptek Spyders"), "Canoptek Spyders", "1500 HP · 25 Dom", "S (Pylon)"),
+                ("scarabs", t_zh("冥工聖甲蟲", "冥工圣甲虫", "Canoptek Scarabs"), "Canoptek Scarabs", "3 / 1050 HP · 6 Dom", "6-10 Squads"),
+                ("nec-lychguards", t_zh("王朝近衛", "王朝近卫", "Lychguard"), "Lychguard", "5 / 2750 HP · 50 Dom", "Frontline"),
+            ],
+        },
+        "adeptus-mechanicus": {
+            "short": "adm",
+            "bldgs": [
+                ("adm_shield", t_zh("靈能場發電機 Emanatus", "灵能场发电机 Emanatus", "Emanatus Field Generator"), t_zh("45R+10P · +2 網絡兼可駐守護教軍", "45R+10P · +2 网络兼可驻守护教军", "45R+10P · +2 Network + Skitarii bunker")),
+                ("adm_prod1", t_zh("歐姆彌賽亞教派 Omnissian Cult", "欧姆弥赛亚教派 Omnissian Cult", "Omnissian Cult"), t_zh("3 分鐘內落位解鎖毀滅者與機器人", "3 分钟内落位解锁毁灭者与机器人", "Unlocks Destroyers & Kastelan Robots")),
+            ],
+            "units": [
+                ("sek-ix-23", t_zh("護教軍元帥", "护教军元帅", "Marshal Sek-Ix-23"), "Marshal Sek-Ix-23", "3 / 1970 HP · 370R 30P", "S"),
+                ("adm-kastelan", t_zh("卡斯特蘭機器人", "卡斯特兰机器人", "Kastelan Robot Maniple"), "Kastelan Robots", "2 / 2200 HP · 400R 50P", "S (Net 5)"),
+                ("adm-skorpius", t_zh("蠍獅解離者", "蝎狮解离者", "Skorpius Disintegrator"), "Skorpius Disintegrator", "4200 HP · 620R 110P", "S (Net 7)"),
+                ("adm-skitarii-rangers", t_zh("護教軍遊俠", "护教军游侠", "Skitarii Rangers"), "Skitarii Rangers", "10 / 1100 HP · 100R", "Bunker Core"),
+                ("adm-kataphron-destroyers", t_zh("卡塔弗隆毀滅者", "卡塔弗隆毁灭者", "Kataphron Destroyers"), "Kataphron Destroyers", "3 / 1800 HP · 190R 15P", "T2 Core"),
+                ("adm-electropriest", t_zh("電能祭司", "电能祭司", "Electro-Priests"), "Electro-Priests", "5 / 1500 HP · 250R 20P", "Anti-Necron"),
+            ],
+        },
+    }
+
+    f_tabs = (
+        f'<div class="pvp-ftabs" data-pvp-ftabs role="group" aria-label="{esc(t_zh("篩選派系開局", "筛选阵营开局", "Filter faction openings"))}">'
+        f'<button type="button" class="pvp-ftab is-active" data-pvp-f="all" aria-pressed="true">{esc(t_zh("全部 4 派系", "全部 4 阵营", "All 4 Factions"))}</button>'
+    )
     cards = []
     for fslug, fname, f_open, f_trap, f_picks in g["factions"]:
+        fm = F_META[fslug]
+        sh = fm["short"]
+        f_tabs += f'<button type="button" class="pvp-ftab" data-pvp-f="{esc(fslug)}" aria-pressed="false"><img src="{crests[sh]}" alt="" width="20" height="20">{esc(fname)}</button>'
+        b_strip = "".join(
+            f'<div class="pvp-bldg"><img src="{bldgs[bk]}" alt="" width="34" height="34" loading="lazy"><div><strong>{esc(bt)}</strong><span>{esc(bd)}</span></div></div>'
+            for bk, bt, bd in fm["bldgs"]
+        )
+        eff_html = ""
+        if fslug == "adeptus-mechanicus":
+            eff_html = (
+                f'<div class="pvp-eff-box">'
+                f'<div class="pvp-eff-bad"><strong>{esc(t_zh("低效：Cogitator Relay（認知中繼器）", "低效：Cogitator Relay（认知中继器）", "Inefficient: Cogitator Relay"))}</strong><span>{esc(t_zh("50 Req 僅 +1 網絡、建築脆弱，僅用於拉線。", "50 Req 仅 +1 网络、建筑脆弱，仅用于拉线。", "50 Req for +1 network only—use solely to bridge gaps."))}</span></div>'
+                f'<div class="pvp-eff-good"><strong>{esc(t_zh("高效：Emanatus Field Generator（靈能場發電機）", "高效：Emanatus Field Generator（灵能场发电机）", "Optimal: Emanatus Field Generator"))}</strong><span>{esc(t_zh("45 Req + 10 Power = +2 網絡＋可駐軍堡壘，效率超過 2 倍！", "45 Req + 10 Power = +2 网络＋可驻军堡垒，效率超过 2 倍！", "45 Req + 10 Power = +2 network + Skitarii bunker (>2x efficiency)."))}</span></div>'
+                f"</div>"
+            )
+        u_grid = "".join(
+            f'<div class="pvp-unit"><img src="{ib}/units/{uk}.jpg" alt="{esc(uen)}" width="56" height="56" loading="lazy">'
+            f'<div class="pvp-unit-meta"><div class="pvp-unit-top"><strong>{esc(ucn)}</strong><span class="pvp-ubadge">{esc(utag)}</span></div>'
+            f'<span class="pvp-unit-en">{esc(uen)}</span><span class="pvp-unit-st">{esc(ust)}</span></div></div>'
+            for uk, ucn, uen, ust, utag in fm["units"]
+        )
         cards.append(
-            f'<article class="pvp-card faction-{esc(fslug)}">'
-            f'<h3>{esc(fname)}</h3>'
+            f'<article class="pvp-card faction-{esc(fslug)}" data-pvp-fcard="{esc(fslug)}">'
+            f'<div class="pvp-card-head"><img src="{crests[sh]}" alt="" width="38" height="38"><h3>{esc(fname)}</h3></div>'
             f'<p><span class="pvp-tag tag-open">{esc(g["lbl_open"])}</span> {esc(f_open)}</p>'
-            f'<p><span class="pvp-tag tag-trap">{esc(g["lbl_trap"])}</span> {esc(f_trap)}</p>'
+            f'<div class="pvp-bldg-row">{b_strip}</div>'
+            f'{eff_html}'
+            f'<p class="pvp-trap-line"><span class="pvp-tag tag-trap">{esc(g["lbl_trap"])}</span> {esc(f_trap)}</p>'
             f'<p><span class="pvp-tag tag-pick">{esc(g["lbl_picks"])}</span> {esc(f_picks)}</p>'
+            f'<div class="pvp-unit-grid">{u_grid}</div>'
             f"</article>"
         )
-    openings_html = f'<div class="pvp-grid">{"".join(cards)}</div>'
+    f_tabs += "</div>"
+    openings_html = f'{f_tabs}<div class="pvp-stack">{"".join(cards)}</div>'
+
+    # 3. Interactive 12-Matchup Picker + 12-Row Table Toggle!
+    SHORT_BY_PREFIX = {"SM": "spm", "Orks": "ork", "Necrons": "nec", "AdMech": "adm"}
+    F_NAME_SHORT = {
+        "spm": t_zh("星際戰士 Space Marines", "星际战士 Space Marines", "Space Marines"),
+        "ork": t_zh("歐克獸人 Orks", "欧克兽人 Orks", "Orks"),
+        "nec": t_zh("太空死靈 Necrons", "太空死灵 Necrons", "Necrons"),
+        "adm": t_zh("機械修會 AdMech", "机械修会 AdMech", "Adeptus Mechanicus"),
+    }
+    KEY_UNITS = {
+        ("spm", "ork"): [("spm-infiltrator", "Infiltrators", "350R · 1100 HP"), ("spm-outrider", "Outriders", "450R 15P · 1950 HP"), ("ezrael", "Chaplain Ezrael", "550R 40P · 1600 HP")],
+        ("spm", "nec"): [("spm-bladeguard", "Bladeguard", "500R 20P · 2400 HP"), ("spm-terminator", "Terminators", "Assault Cannon"), ("spm-eradicator", "Eradicators", "450R 30P · 1800 HP")],
+        ("spm", "adm"): [("spm-outrider", "Outriders", "450R 15P · Raid"), ("spm-infiltrator", "Infiltrators", "350R · Stealth"), ("spm-bladeguard", "Bladeguard", "500R 20P · Breach")],
+        ("ork", "spm"): [("ork-squighog-boyz", "Squighog Riders", "250R 20P · 1500 HP"), ("ork-beast-snagga-boyz", "Beast Snagga Boyz", "150R 15P · 3000 HP"), ("ork-beastboss-squigosaur", "Beastboss (Squig)", "550R 40P 18W")],
+        ("ork", "nec"): [("ork-bomb-squig", "Bomb Squigs", "50R 25P · Anti-Blob"), ("ork-beast-snagga-boyz", "Beast Snagga Boyz", "150R 15P · 3000 HP"), ("ork-gunwagon", "Gunwagon", "500R 70P 40W")],
+        ("ork", "adm"): [("ork-stormboyz", "Stormboyz", "210R 5P · 2500 HP"), ("ork-squighog-boyz", "Squighog Riders", "250R 20P · 1500 HP"), ("ork-wurrboy", "Weirdboy", "~200R · AoE")],
+        ("nec", "spm"): [("scarabs", "Scarabs", "6 Dom · Tie-up"), ("nec-immortals", "Immortals", "20 Dom · 2000 HP"), ("deathmarks", "Deathmarks", "30 Dom · Sniper")],
+        ("nec", "ork"): [("nec-lychguards", "Lychguard", "50 Dom · 2750 HP"), ("nec-wraiths", "Canoptek Wraiths", "55 Dom · 2400 HP"), ("thothmek", "Chronomancer", "45 Dom · 2000 HP")],
+        ("nec", "adm"): [("nec-wraiths", "Canoptek Wraiths", "55 Dom · Dive"), ("canoptek-spyders", "Canoptek Spyders", "25 Dom · Pylon"), ("nec-immortals", "Immortals", "20 Dom · Push")],
+        ("adm", "spm"): [("sek-ix-23", "Marshal Sek-Ix-23", "370R 30P · 1970 HP"), ("adm-skitarii-rangers", "Skitarii Rangers", "100R · Bunker"), ("adm-skorpius", "Skorpius", "620R 110P · 4200 HP")],
+        ("adm", "ork"): [("adm-kastelan", "Kastelan Robots", "400R 50P · 2200 HP"), ("adm-kataphron-destroyers", "Destroyers", "190R 15P · 1800 HP"), ("sek-ix-23", "Marshal Sek-Ix-23", "370R 30P · Turret")],
+        ("adm", "nec"): [("adm-electropriest", "Electro-Priests", "250R 20P · Burst"), ("adm-skorpius", "Skorpius", "620R 110P · 4200 HP"), ("adm-kastelan", "Kastelan Robots", "400R 50P · 2200 HP")],
+    }
+    m_payload = []
+    m_rows_list = []
+    for pair_str, beta_txt, off_txt in g["matchups"]:
+        lhs, rhs = [s.strip() for s in pair_str.split("vs")]
+        me_k, vs_k = SHORT_BY_PREFIX[lhs], SHORT_BY_PREFIX[rhs]
+        ku = [{"img": f"{ib}/units/{uk}.jpg", "name": un, "stat": us} for uk, un, us in KEY_UNITS[(me_k, vs_k)]]
+        m_payload.append({
+            "me": me_k, "vs": vs_k,
+            "meName": F_NAME_SHORT[me_k], "vsName": F_NAME_SHORT[vs_k],
+            "meCrest": crests[me_k], "vsCrest": crests[vs_k],
+            "beta": beta_txt, "official": off_txt, "units": ku,
+        })
+        m_rows_list.append(
+            f'<tr data-m-pick="{me_k}:{vs_k}"><td><strong>{esc(pair_str)}</strong></td><td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>'
+        )
     m_head = "".join(f"<th>{esc(c)}</th>" for c in g["m_cols"])
-    m_rows = "".join(
-        f"<tr><td><strong>{esc(a)}</strong></td><td>{esc(b)}</td><td>{esc(c)}</td></tr>"
-        for a, b, c in g["matchups"]
+    m_json = esc(json.dumps(m_payload, ensure_ascii=False))
+    btn_me = "".join(
+        f'<button type="button" class="pvp-mpick{" is-active" if k=="spm" else ""}" data-m-me="{k}"><img src="{crests[k]}" alt="" width="22" height="22">{esc(F_NAME_SHORT[k].split()[0])}</button>'
+        for k in ("spm", "ork", "nec", "adm")
     )
-    matchups_html = f'<div class="table-wrap"><table><thead><tr>{m_head}</tr></thead><tbody>{m_rows}</tbody></table></div>'
-    d_head = "".join(f"<th>{esc(c)}</th>" for c in g["d_cols"])
-    d_rows = "".join(
-        f"<tr><td><strong>{esc(a)}</strong></td><td>{esc(b)}</td><td>{esc(c)}</td></tr>"
-        for a, b, c in g["diffs"]
+    btn_vs = "".join(
+        f'<button type="button" class="pvp-mpick{" is-active" if k=="ork" else ""}" data-m-vs="{k}"{" disabled" if k=="spm" else ""}><img src="{crests[k]}" alt="" width="22" height="22">{esc(F_NAME_SHORT[k].split()[0])}</button>'
+        for k in ("spm", "ork", "nec", "adm")
     )
-    diffs_html = f'<div class="table-wrap"><table><thead><tr>{d_head}</tr></thead><tbody>{d_rows}</tbody></table></div>'
+    first_m = m_payload[0]
+    first_u = "".join(
+        f'<div class="pvp-unit"><img src="{u["img"]}" alt="{esc(u["name"])}" width="48" height="48" loading="lazy"><div class="pvp-unit-meta"><strong>{esc(u["name"])}</strong><span class="pvp-unit-st">{esc(u["stat"])}</span></div></div>'
+        for u in first_m["units"]
+    )
+    matchups_html = (
+        f'<div class="pvp-matchup-widget" data-pvp-matchups data-matchups="{m_json}" '
+        f'data-lbl-beta="{esc(t_zh("2026 年 10 月封測對局起步計劃", "2026 年 10 月封测对局起步计划", "Oct 2026 Closed Beta Plan"))}" '
+        f'data-lbl-off="{esc(t_zh("官方開發者對敵核心原則", "官方开发者对敌核心原则", "Official Developer Counterplay"))}" '
+        f'data-lbl-units="{esc(t_zh("本組對位關鍵單位（11/30 實測數據）", "本组对位关键单位（11/30 实测数据）", "Key Matchup Units (Nov 30 Stats)"))}">'
+        f'<div class="pvp-m-bar">'
+        f'<button type="button" class="pvp-mtab is-active" data-m-mode="card">{esc(t_zh("互動對決選取器", "互动对决选取器", "Interactive Matchup Picker"))}</button>'
+        f'<button type="button" class="pvp-mtab" data-m-mode="table">{esc(t_zh("12 組總覽表", "12 组总览表", "Full 12-Matchup Table"))}</button>'
+        f"</div>"
+        f'<div class="pvp-m-card-pane" data-m-pane="card">'
+        f'<div class="pvp-m-controls">'
+        f'<div class="pvp-m-group"><span class="pvp-m-k">{esc(t_zh("我方陣營", "我方阵营", "My Faction"))}</span><div class="pvp-m-btns">{btn_me}</div></div>'
+        f'<div class="pvp-m-group"><span class="pvp-m-k">{esc(t_zh("敵方陣營", "敌方阵营", "Enemy Faction"))}</span><div class="pvp-m-btns">{btn_vs}</div></div>'
+        f"</div>"
+        f'<div class="pvp-vs-stage" data-m-stage>'
+        f'<div class="pvp-vs-banner"><span class="pvp-vs-side"><img src="{first_m["meCrest"]}" alt="" width="36" height="36">{esc(first_m["meName"])}</span><strong class="pvp-vs-bolt">VS</strong><span class="pvp-vs-side">{esc(first_m["vsName"])}<img src="{first_m["vsCrest"]}" alt="" width="36" height="36"></span></div>'
+        f'<div class="pvp-vs-cols">'
+        f'<div class="pvp-vs-box is-beta"><h4>{esc(t_zh("2026 年 10 月封測對局起步計劃", "2026 年 10 月封测对局起步计划", "Oct 2026 Closed Beta Plan"))}</h4><p>{esc(first_m["beta"])}</p></div>'
+        f'<div class="pvp-vs-box is-off"><h4>{esc(t_zh("官方開發者對敵核心原則", "官方开发者对敌核心原则", "Official Developer Counterplay"))}</h4><p>{esc(first_m["official"])}</p></div>'
+        f"</div>"
+        f'<div class="pvp-vs-uhead">{esc(t_zh("本組對位關鍵單位（11/30 實測數據）", "本组对位关键单位（11/30 实测数据）", "Key Matchup Units (Nov 30 Stats)"))}</div>'
+        f'<div class="pvp-vs-units">{first_u}</div>'
+        f"</div></div>"
+        f'<div class="pvp-m-table-pane" data-m-pane="table" hidden>'
+        f'<div class="table-wrap"><table><thead><tr>{m_head}</tr></thead><tbody>{"".join(m_rows_list)}</tbody></table></div>'
+        f"</div></div>"
+    )
+
+    # 4. Visual Beta vs 11/30 Cost Delta Bars with 3D Unit Portraits
+    DIFF_VISUAL = [
+        ("ork-squighog-boyz", t_zh("史奎格野豬騎兵", "史奎格野猪骑兵", "Squighog Riders"), "Squighog Riders", "~180R + 20P", "250R + 20P (1500 HP)", 62, 92, "+39% Req", "nerf"),
+        ("ork-beast-snagga-boyz", t_zh("野獸獵手小子", "野兽猎手小子", "Beast Snagga Boyz"), "Beast Snagga Boyz", "150 Req", "150R + 15P (3000 HP)", 55, 84, "+15 Power", "nerf"),
+        ("spm-repulsor", t_zh("反重力處決者", "反重力处决者", "Repulsor Executioner"), "Repulsor Executioner", "8,000 HP", "9,500 HP (1000R/200P)", 76, 96, "+1,500 HP", "buff"),
+        ("gorgutz", t_zh("戰爭老大戈古茲", "战争老大戈古兹", "Warboss Gorgutz"), "Warboss Gorgutz", "3,850 HP", "3,500 HP (400R/30P)", 92, 82, "-350 HP", "nerf"),
+        ("ezrael", t_zh("牧師伊茲瑞爾", "牧师伊兹瑞尔", "Chaplain Ezrael"), "Chaplain Ezrael", "~550R + 45P", "550R + 40P (1600 HP)", 84, 74, "-5 Power", "buff"),
+        ("sek-ix-23", t_zh("元帥 / 蜘蛛＆幽靈", "元帅 / 蜘蛛与幽灵", "Marshal & Spyders/Wraiths"), "Sek-Ix-23 · Necrons", "1970 HP · 25/55 Dom", "1970 HP · 25/55 Dom", 86, 86, t_zh("一致", "一致", "Matches"), "same"),
+    ]
+    diff_cards = []
+    for uk, ucn, uen, bval, lval, bw, lw, delta, dcls in DIFF_VISUAL:
+        diff_cards.append(
+            f'<div class="pvp-diff-row">'
+            f'<div class="pvp-diff-u"><img src="{ib}/units/{uk}.jpg" alt="{esc(uen)}" width="48" height="48" loading="lazy"><div><strong>{esc(ucn)}</strong><span>{esc(uen)}</span></div></div>'
+            f'<div class="pvp-diff-bars">'
+            f'<div class="pvp-dline"><span>{esc(t_zh("10月封測", "10月封测", "Oct Beta"))}</span><div class="pvp-dtrack"><div class="pvp-dfill is-beta" style="width:{bw}%"></div></div><b>{esc(bval)}</b></div>'
+            f'<div class="pvp-dline"><span>{esc(t_zh("11/30實測", "11/30实测", "Nov 30"))}</span><div class="pvp-dtrack"><div class="pvp-dfill is-{dcls}" style="width:{lw}%"></div></div><b>{esc(lval)}</b></div>'
+            f"</div>"
+            f'<span class="pvp-dpill is-{dcls}">{esc(delta)}</span>'
+            f"</div>"
+        )
+    diffs_html = f'<div class="pvp-diff-list">{"".join(diff_cards)}</div>'
+
+    # 5. Veteran Impressions & Disagreement Grid
+    h_tiers = t_zh("四族老手分級總覽與爭議焦點", "四阵营老手分级总览与争议焦点", "Closed Beta Veteran Impressions & Debates")
+    TIERS = [
+        ("space-marines", "spm", "Space Marines", "ezrael", "Chaplain Ezrael (S)",
+         t_zh("BI 評 S：Outriders、Infiltrators、Eradicators、雷鷹中繼站。", "BI 评 S：Outriders、Infiltrators、Eradicators、雷鹰中继站。", "BI S-tier: Outriders, Infiltrators, Eradicators, Relay."),
+         t_zh("分歧最大：Faraam 把 Bladeguard 評「Triple S」＋ Repulsor S，兩位老手無一個 SM 單位同時 S。", "分歧最大：Faraam 把 Bladeguard 评「Triple S」＋ Repulsor S，两位老手无一个 SM 单位同时 S。", "Major split: Faraam rates Bladeguard ('Triple S') & Repulsor S—zero shared SM S-tier.")),
+        ("orks", "ork", "Orks", "ork-beastboss-squigosaur", "Beastboss on Squigosaur (S)",
+         t_zh("BI 評 S：Squighog、Gunwagon、Beast Snagga Boyz、Weirdboy。", "BI 评 S：Squighog、Gunwagon、Beast Snagga Boyz、Weirdboy。", "BI S-tier: Squighog, Gunwagon, Beast Snagga Boyz, Weirdboy."),
+         t_zh("爭議點：FluxyBOYS 質疑獸人步兵易崩；11/30 正式版野豬與野獸獵手雙雙加價，上市後待實測。", "争议点：FluxyBOYS 质疑兽人步兵易崩；11/30 正式版野猪与野兽猎手双双加价，上市后待实测。", "Debate: FluxyBOYS questioned Ork infantry durability; Nov 30 raised Squighog & Snagga costs.")),
+        ("necrons", "nec", "Necrons", "thothmek", "Chronomancer Thothmek (A)",
+         t_zh("BI 評 S：Wraith、Immortal、Spyder、Tomb Pylon、復活廊。", "BI 评 S：Wraith、Immortal、Spyder、Tomb Pylon、复活廊。", "BI S-tier: Wraith, Immortal, Spyder, Tomb Pylon, Gallery."),
+         t_zh("全場唯一共識 S：Canoptek Wraiths 是 BlueInferno 與 Faraam 唯一共同評 S 的單位。", "全场唯一共识 S：Canoptek Wraiths 是 BlueInferno 与 Faraam 唯一共同评 S 的单位。", "Only consensus S-tier: Canoptek Wraiths is the sole unit both veterans rated S.")),
+        ("adeptus-mechanicus", "adm", "Adeptus Mechanicus", "sek-ix-23", "Marshal Sek-Ix-23 (S)",
+         t_zh("BI 評 S：Kastelan Robot、Skorpius Disintegrator、Emanatus 堡壘。", "BI 评 S：Kastelan Robot、Skorpius Disintegrator、Emanatus 堡垒。", "BI S-tier: Kastelan Robot, Skorpius Disintegrator, Emanatus."),
+         t_zh("四族操作最複雜：掌握「用 Emanatus 堡壘取代白板 Relay 鋪網」後強度大幅提升。", "四阵营操作最复杂：掌握「用 Emanatus 堡垒取代白板 Relay 铺网」后强度大幅提升。", "Highest complexity: replacing bare Relay spam with Emanatus bunkers transforms economy.")),
+    ]
+    tiers_html = '<div class="pvp-tier-grid">' + "".join(
+        f'<div class="pvp-tier-card faction-{fs}">'
+        f'<div class="pvp-tier-head"><img src="{crests[sh]}" alt="" width="28" height="28"><h3>{esc(fn)}</h3></div>'
+        f'<div class="pvp-tier-cmd"><img src="{ib}/units/{ck}.jpg" alt="{esc(cn)}" width="42" height="42" loading="lazy"><strong>{esc(cn)}</strong></div>'
+        f'<p>{esc(sp)}</p><p class="pvp-tier-note">{esc(dn)}</p></div>'
+        for fs, sh, fn, ck, cn, sp, dn in TIERS
+    ) + "</div>"
+
     html_body = (
         f"{banner}"
-        f'<h2 id="pvp-macro">{esc(g["h_macro"])}</h2>{macro_html}'
+        f'<h2 id="pvp-macro">{esc(g["h_macro"])}</h2>{macro_section}'
         f'<h2 id="pvp-openings">{esc(g["h_openings"])}</h2>{openings_html}'
         f'<h2 id="pvp-matchups">{esc(g["h_matchups"])}</h2>{matchups_html}'
         f'<h2 id="pvp-cost-diff">{esc(g["h_diff"])}</h2>{diffs_html}'
+        f'<h2 id="pvp-tiers">{esc(h_tiers)}</h2>{tiers_html}'
         f'<h2 id="pvp-patches">{esc(g["h_patch"])}</h2>{table}'
         f'<h2 id="pvp-sources">{esc(copy["third"])}</h2>{third_html}'
         f'<h2 id="pvp-notes">{esc(copy["counter"])}</h2>{counter_html}'
@@ -3815,6 +4047,7 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
                 ("pvp-openings", g["h_openings"]),
                 ("pvp-matchups", g["h_matchups"]),
                 ("pvp-cost-diff", g["h_diff"]),
+                ("pvp-tiers", "老手分級與爭議" if locale == "zh-Hant" else ("老手分级与争议" if locale == "zh-Hans" else "Veteran Tiers & Debates")),
                 ("pvp-patches", g["h_patch"]),
             ],
             "plain": plain_text(comp_html),
@@ -3923,8 +4156,6 @@ def build() -> None:
         shutil.copytree(SRC / "painter", DIST / "assets" / "painter")
     if (SRC / "icons").exists():
         shutil.copytree(SRC / "icons", DIST / "assets" / "icons")
-    if (SRC / "pvp-deck").exists():
-        shutil.copytree(SRC / "pvp-deck", DIST / "pvp-deck")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     global PAGE_TITLES

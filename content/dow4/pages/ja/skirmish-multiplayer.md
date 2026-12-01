@@ -59,6 +59,16 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
+## 1v1 / 2v2 / 3v3 の違いと役割分担
+
+**【公式・実測】** 対戦人数により人口上限と試合テンポが変化します。序盤プランと 12 対面は [対戦・バランス](competitive.md) を参照してください。
+
+| 形式 | 人口上限 | 試合テンポと要点 |
+|---|---|---|
+| **1v1** | 200（標準） | ベータでは 10〜15 分決着が多く、序盤 5 分の拠点確保・指揮官早期投入・Power 妨害が鍵。 |
+| **2v2** | 200（標準） | 序盤型と後半型の勢力補完（Orks/Necrons の圧＋SM/AdMech の技術展開など）が有効。 |
+| **3v3** | **180**（6 人戦） | 1 人あたり上限が下がる一方、側面 Power 襲撃や広範囲ストラタジェムの比重が上昇。 |
+
 ## 未確認
 
 **【未確認】**
