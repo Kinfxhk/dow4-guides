@@ -19,11 +19,11 @@
 
 Fandom 寫：Normal 以一般 RTS 標準偏易；真正困難的是 Insane。
 
-來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31
 
 ## 關卡順序（已交叉核實）
 
-網上搜尋摘要曾經把名單顯示成倒序或亂序。以下三處已打開原文**一致**：
+網上搜尋摘要曾經把名單顯示成倒序或亂序。以下三處原文**一致**：
 
 1. Planet Fall
 2. Infiltration

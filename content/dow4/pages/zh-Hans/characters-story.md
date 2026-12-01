@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## 时间和动机
 
-**【官方】与【官方】用字冲突。** 官方故事文写约 200 年后于 *Dawn of War: Dark Crusade*。PLAION 营销稿写“数十年后”（decades later）。两边并列，不要自行选哪句正确。以上是本作成游官方故事用字；本包未打开独立 GW／桌面时间线正本去做 lore 核对。
+**【官方】与【官方】用字冲突。** 官方故事文写约 200 年后于 *Dawn of War: Dark Crusade*。PLAION 营销稿写“数十年后”（decades later）。两边并列，不要自行选哪句正确。以上是本作成游官方故事用字；尚未另对照独立 GW／桌面时间线正本去做 lore 核对。
 
 Great Rift 之后，Kronus 和部分 Blood Ravens 被隔开。Cyrus 和 Jonah 前往 Kronus：一篇官方文写招募新 aspirants 以重建战团，另一篇写希望找到旧部。两边并列。他们发现威胁整个子扇区的危险。
 
@@ -41,7 +41,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 进阶：局外 lore 对本作成游故事
 
-**【尚未确认／未独立核对】** 本包把以上时间和动机视为**本作成游官方故事**（KING Art／Deep Silver 已打开页）。未另外打开 Games Workshop／Warhammer Community／Black Library 的独立时间线正本，去核对 Great Rift、Kronus、Dark Crusade 与“约 200 年／数十年”在桌面 lore 是否一致。不要用粉丝 wiki 充当官方 lore。
+**【尚未确认／未独立核对】** 本包把以上时间和动机视为**本作成游官方故事**（KING Art／Deep Silver 公开页）。尚未另对照 Games Workshop／Warhammer Community／Black Library 的独立时间线正本，去核对 Great Rift、Kronus、Dark Crusade 与“约 200 年／数十年”在桌面 lore 是否一致。不要用粉丝 wiki 充当官方 lore。
 
 社交媒体上流传的结局／Boss 剧透，本包不收录。
 

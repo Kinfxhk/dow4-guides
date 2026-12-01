@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 第三方（社区）／尚未确认
 
-dow4.wiki 和 game.wiki 列出战役标题、分支规则，甚至完整任务表和数量。这些**未经进游戏核对**，不要当成官方攻略。wiki 提到的 Manufactorum Complex／Hive City 取舍，该站称为官方例子，但已打开的官方正文未找到原句，标“未独立核实”。官方未公布每条战役的准确关数和总游玩时数。最优路线：**尚未确认**。
+dow4.wiki 和 game.wiki 列出战役标题、分支规则，甚至完整任务表和数量。这些**未经进游戏核对**，不要当成官方攻略。wiki 提到的 Manufactorum Complex／Hive City 取舍，该站称为官方例子，但官方正文未找到原句，标“未独立核实”。官方未公布每条战役的准确关数和总游玩时数。最优路线：**尚未确认**。
 
 来源：https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 推荐顺序：第三方，不是官方强制
 
-**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可按任意顺序。**【第三方】** GamesRadar+（2026-11-30 评测）写“游戏建议由 Orks 开始”——这句是评测所见，本代理人未打开官方页或自行截到游戏内画面去核对。两边并列；**不要升成官方强制路线**。完整清单见上面“第三方（具名预览／评测）”一节。
+**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可按任意顺序。**【第三方】** GamesRadar+（2026-11-30 评测）写“游戏建议由 Orks 开始”——这句是评测所见，本代理人尚未公开官方页或自行截到游戏内画面去核对。两边并列；**不要升成官方强制路线**。完整清单见上面“第三方（具名预览／评测）”一节。
 
 **【尚未确认】** 最优路线、每条战役的官方准确关数与总时数。
 

@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
 
-本頁只摘錄已打開來源。遊戲標題在各語系 Steam 店頁都保留英文原名。
+本頁只摘錄公開記載。遊戲標題在各語系 Steam 店頁都保留英文原名。
 
 **狀態：以官方來源為主，每條主張另標官方／第三方／尚未確認。** 截至 2026-12-01（香港時間），Commander Edition 已由發行商宣布早解鎖；Steam 標準版仍顯示將於 2026-12-03 解鎖。
 
@@ -32,7 +32,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 Dark Angels 是 Space Marines 的可玩子派系（Chapter），不要當成第五個對等派系。Astra Militarum 出現在序章，亦不屬上市四派系。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese
+https://store.steampowered.com/app/2272360/?l=tchinese
 
 ## 模式（官方已公布）
 
@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## 故事背景（無結局）
 
-**【官方】與【官方】用字衝突，兩邊都保留，不要自行選一個「正確」版本。** 一篇官方故事文寫：約 200 年後於 *Dawn of War: Dark Crusade*，地點重返 Kronus。PLAION 行銷稿寫「數十年後」（decades later）。兩者都是官方。故事有 Black Library 作者 John French 參與。本包未另外核對桌面規則時間線是否一致；以上視為本作成遊官方故事用字，不是已打開的獨立 GW lore 核對。
+**【官方】與【官方】用字衝突，兩邊都保留，不要自行選一個「正確」版本。** 一篇官方故事文寫：約 200 年後於 *Dawn of War: Dark Crusade*，地點重返 Kronus。PLAION 行銷稿寫「數十年後」（decades later）。兩者都是官方。故事有 Black Library 作者 John French 參與。本包未另外核對桌面規則時間線是否一致；以上視為本作成遊官方故事用字，不是獨立 GW lore 核對。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

@@ -36,7 +36,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 進階／深度，以及衝突
 
-**【官方】** 經驗解鎖 wargear、能力與單位，重點是擴充配裝選擇而非只加基礎數值。單場 Commander 最多升到 30 級。上市有 5 位 Commander，代表四個派系並包括 Blood Ravens 與 Dark Angels；更多以免費更新加入。已打開官方頁**未**公布五位真名對照。
+**【官方】** 經驗解鎖 wargear、能力與單位，重點是擴充配裝選擇而非只加基礎數值。單場 Commander 最多升到 30 級。上市有 5 位 Commander，代表四個派系並包括 Blood Ravens 與 Dark Angels；更多以免費更新加入。官方頁**尚未**公布五位真名對照。
 
 **【官方】對【第三方】衝突：** 官方寫每個 Commander 最多 4 個 companion units。**【第三方】** game.wiki 指預告片配裝畫面見到 3 個單位欄，並與官方「最多 4」並存。兩邊保留，各附 URL；未在遊戲內核對，不要自行選一個「正確」數字。
 

@@ -1,6 +1,6 @@
 # 操作與熱鍵（Controls / Hotkeys）
 
-社區改鍵（AutoHotkey 等）只當「有人這樣做」的紀錄，不當官方建議；涉及多人時，已見社群自己提醒可能觸發反作弊——未打開官方反作弊政策原文，故只轉述已見討論，不作保證。
+社區改鍵（AutoHotkey 等）只當「有人這樣做」的紀錄，不當官方建議；涉及多人時，已見社群自己提醒可能觸發反作弊——尚未公開官方反作弊政策原文，故只轉述已見討論，不作保證。
 
 ---
 
@@ -16,7 +16,7 @@ StrategyWiki：
 
 官方 Soulstorm 說明書封面熱鍵表**無單獨列出** Ctrl+1–0 這句（至少在抽出的 HOT KEYS 頁未見）。控制組這一條以 StrategyWiki 為準。Wiki **沒有寫**「連按兩次該數字會跳鏡」——不要自行補這個常見 RTS 習慣，除非之後打開官方或遊戲內說明證實。
 
-來源：https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls — 打開 2026-12-01 香港時間
+來源：https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls
 
 ### 鏡頭（Camera）
 
@@ -153,19 +153,19 @@ camera_defaultcam = "Backspace",
 - 可以將 lua 放進 Profile 底下的模組／戰役子資料夾（DoWDE、W40K、WXP、DXP2、DXP3 分別對應 DE／原版／Winter Assault／Dark Crusade／Soulstorm），只對該模組生效。
 - 載入順序靠 `bindings_version`：同名檔取**版本號較高**；版本相同則優先模組資料夾，然後 Profile，最後遊戲封包。所以直接改預設檔名而不改名，將來官方更新較新版本之後，你的改動可能不會被載入。
 
-來源：https://help.relic.com/hc/en-us/articles/44152746678803-Customizing-Hotkeys-in-Warhammer-40-000-Dawn-of-War-Definitive-Edition — Relic Staff，更新 2025-08-28 — 打開 2026-12-01 香港時間
+來源：https://help.relic.com/hc/en-us/articles/44152746678803-Customizing-Hotkeys-in-Warhammer-40-000-Dawn-of-War-Definitive-Edition — Relic Staff，更新 2025-08-28
 
 Steam 商店頁亦寫 DE 有「improved gameplay camera」、支援 4K、HUD 為寬螢幕優化。來源：https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 
 ### 社區常見改鍵（未當官方）
 
-搜尋可見有人用 AutoHotkey 把 WASD 映射成方向鍵，並建議改用 Grid 預設以免與 Attack Move（經典 A）衝突；亦有人提醒多人模式可能有反作弊疑慮。**未把這些 Reddit／指南全文當已核實操作教程**，亦未打開官方反作弊說明。解說可以講：「DE 官方已提供 Shift+WASD 作為第二組鏡頭鍵；完整 WASD 單鍵鏡頭要自己改 lua 或用第三方工具，官方文件只保證 Shift+WASD 與方向鍵。」
+搜尋可見有人用 AutoHotkey 把 WASD 映射成方向鍵，並建議改用 Grid 預設以免與 Attack Move（經典 A）衝突；亦有人提醒多人模式可能有反作弊疑慮。**未把這些 Reddit／指南全文當已核實操作教程**，亦尚未公開官方反作弊說明。解說可以講：「DE 官方已提供 Shift+WASD 作為第二組鏡頭鍵；完整 WASD 單鍵鏡頭要自己改 lua 或用第三方工具，官方文件只保證 Shift+WASD 與方向鍵。」
 
 ---
 
 ## Dawn of War II（單機熱鍵）
 
-來源：https://segaretro.org/images/8/8c/DoWII_Steam_hotkeys.pdf — 打開 2026-12-01 香港時間（pdftotext）。下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。
+來源：https://segaretro.org/images/8/8c/DoWII_Steam_hotkeys.pdf（pdftotext）。下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。
 
 **全局／單位（PDF 左欄）**：
 
@@ -188,7 +188,7 @@ Steam 商店頁亦寫 DE 有「improved gameplay camera」、支援 4K、HUD 為
 
 PDF 其餘大部分是各英雄／wargear／戰略能力熱鍵（例如 Thaddeus Assault Jump 為 Q，Frag Grenade 為 G 等）。完整表好長，錄某英雄前請直接對 PDF，不要憑記憶。
 
-Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角度）、Unit Selection、Hotkeys、Using your Units。已打開手冊頁面，細項鍵位以 PDF 與手冊畫面為準；若要逐字抄 Extra 鏡頭鍵，可再擷取手冊該節全文。
+Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角度）、Unit Selection、Hotkeys、Using your Units。手冊頁面，細項鍵位以 PDF 與手冊畫面為準；若要逐字抄 Extra 鏡頭鍵，可再擷取手冊該節全文。
 
 來源：上述 PDF；https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/linux/
 
@@ -196,11 +196,11 @@ Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角�
 
 ## Last Stand
 
-操作沿用 DoW2 戰役／多人機制（wiki.gg Introduction）。每人只控制一個英雄，熱鍵即該英雄技能／wargear 鍵，見 DoW2 PDF 與各 LS wargear 頁。無獨立「LS 專用鍵位表」在已打開來源裡面（Feral 有 LS 模式說明，但不是另一套鍵盤）。
+操作沿用 DoW2 戰役／多人機制（wiki.gg Introduction）。每人只控制一個英雄，熱鍵即該英雄技能／wargear 鍵，見 DoW2 PDF 與各 LS wargear 頁。無獨立「LS 專用鍵位表」在公開記載裡面（Feral 有 LS 模式說明，但不是另一套鍵盤）。
 
 來源：https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction
 
-## 後續補充（2026-12-01 10:40 香港時間）
+## 補充
 
 來源：https://store.steampowered.com/news/app/3556750/view/498330460301034045 https://help.relic.com/hc/en-us/articles/44152746678803-Customizing-Hotkeys-in-Warhammer-40-000-Dawn-of-War-Definitive-Edition
 

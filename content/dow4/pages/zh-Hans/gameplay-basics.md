@@ -26,9 +26,9 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ### 怎样开始
 
-1. 先用战役序章或 Skirmish 对 AI 学占领点，不要一开始就跳到多人。**【第三方】** GamesRadar+ 评测写标准难度 AI 已相当积极；官方未在已打开页写“建议先打哪个模式”。
+1. 先用战役序章或 Skirmish 对 AI 学占领点，不要一开始就跳到多人。**【第三方】** GamesRadar+ 评测写标准难度 AI 已相当积极；官方未在公开页写“建议先打哪个模式”。
 2. **【官方】** 寻找掩体、需要时进驻建筑，保住部队。
-3. **【第三方（评测／预览）】** PC Games 同 GamesRadar+／TechRadar 写：技能可右键设自动施放；框选敌人时单位会打适性目标；Space Marines 有撤退指令，可自动撤回最近据点；可开自动补充损失成员，但大军会很快耗资源。这些是评测／预览所见，不是已打开的官方说明书条目。
+3. **【第三方（评测／预览）】** PC Games 同 GamesRadar+／TechRadar 写：技能可右键设自动施放；框选敌人时单位会打适性目标；Space Marines 有撤退指令，可自动撤回最近据点；可开自动补充损失成员，但大军会很快耗资源。这些是评测／预览所见，不是官方说明书条目。
 4. 完整预设热键：**【尚未确认】** 未找到官方完整热键说明书。第三方表见 [controls.md](controls.md)。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv 
@@ -68,7 +68,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 尚未确认
 
-官方未在已打开页公布完整开局 build order、完整单位克制表，或完整热键说明书。本页不会编造“最优开局”。
+官方未在公开页公布完整开局 build order、完整单位克制表，或完整热键说明书。本页不会编造“最优开局”。
 
 ## 开发者 AMA 补充（官方陈述，第三方转写）
 

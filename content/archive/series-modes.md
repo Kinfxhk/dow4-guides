@@ -27,7 +27,7 @@
 - 戰場機制大致與多人一樣，但開場條件不同：玩家通常從小基地甚至沒有基地開始，敵人往往已經建好。前幾關會鎖高級單位，並有腳本事件。
 - 單人難度三檔，Fandom 寫明實際效果是敵人生命：Normal 50%、Hard 100%、Insane 150%。Wiki 評論 Normal 以一般 RTS 標準其實偏易，真正困難的是 Insane。
 
-來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31
 
 勝利條件視關卡而定（摧毀基地、護航指揮官、佔領 Relic、殺 BOSS 等），見各關檔。
 
@@ -43,8 +43,8 @@
 
 來源：
 
-- https://dow.fandom.com/wiki/Winter_Assault — 修訂 2021-06-10 — 打開 2026-12-01 香港時間
-- https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls （目錄列出同樣關卡順序）— 打開 2026-12-01 香港時間
+- https://dow.fandom.com/wiki/Winter_Assault — 修訂 2021-06-10
+- https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls （目錄列出同樣關卡順序）
 - https://dow.fandom.com/wiki/Warhammer_40,000:_Dawn_of_War_-_Definitive_Edition — 修訂 2025-08-20
 - https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 
@@ -66,7 +66,7 @@
 
 可玩種族（Steam／Fandom DE）：Space Marines、Imperial Guard、Eldar、Orks、Chaos、Tau、Necrons。
 
-來源：https://dow.fandom.com/wiki/Dark_Crusade/Campaign — 修訂 2025-01-15 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dark_Crusade/Campaign — 修訂 2025-01-15
 
 勝利條件（戰役層）：攻下全部敵對種族的 Stronghold／排除其他勢力（具體終勝條件以遊戲內與領地頁為準；以「必須攻下敵方家鄉」為社區與 Wiki 通行寫法，詳細終局句若要一字不差，再對官方手冊）。
 
@@ -116,9 +116,9 @@ Fandom Campaign overview：單人關卡用的機制大致與多人一樣（單�
 - 任務類型：Scripted（主線、紫色 special）、Assassinate（殺 BOSS）、Defend（守資產）。
 - 難度四檔，**只改敵人傷害、不改雙方生命、亦不改敵人人數種類**：Recruit ×0.66、Sergeant ×1.0、Captain ×3.0、Primarch ×4.5。
 
-來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12
 
-Feral 手冊另有 Co-op Campaign 與 Last Stand 章節（已打開手冊頁）。
+Feral 手冊另有 Co-op Campaign 與 Last Stand 章節（手冊頁）。
 
 ---
 
@@ -160,7 +160,7 @@ Fandom Space Marine Campaign：SM 戰役由 Diomedes 視角，時間是 Chaos Ri
 
 地圖：Bloodied Colosseum（原版就有）；Anvil of Khorne（Retribution／Standalone 先有，舊版 TLS 無）。
 
-來源：https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction — 打開 2026-12-01 香港時間
+來源：https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction
 
 ---
 

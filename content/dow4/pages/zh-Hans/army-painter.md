@@ -16,7 +16,7 @@ updated: 2026-12-01
 Warhammer Community 补充：可由大量预设开始，或逐件涂装甲和装备（包括 wargear）。官方概览预告文同样提到对装甲、颜色、decals 和 wargear 的控制。
 
 来源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
-https://store.steampowered.com/api/appdetails?appids=5596210&l=english
+https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 

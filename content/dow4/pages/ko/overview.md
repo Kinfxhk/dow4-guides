@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [badge-legend.md](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
 
-이 페이지는 직접 연 출처만 요약합니다. 확인한 모든 언어의 Steam 상점 페이지에서 게임 제목은 영어 그대로입니다.
+이 페이지는 아래에 적은 공개 출처만 요약합니다. 확인한 모든 언어의 Steam 상점 페이지에서 게임 제목은 영어 그대로입니다.
 
 **상태: 주로 공식 출처. 각 주장은 공식／제3자／미확인으로 표시합니다.** 2026-12-01（홍콩 시간） 기준, 퍼블리셔는 Commander Edition 조기 해금이 시작됐다고 발표했습니다. Steam 일반판 페이지는 여전히 2026-12-03 해금 예정이었습니다.
 
@@ -32,7 +32,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 Dark Angels는 Space Marines의 플레이 가능한 하위 세력（Chapter）이며, 동급의 다섯 번째 진영이 아닙니다. Astra Militarum은 프롤로그에 등장하며 출시 네 진영에 포함되지 않습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana
+https://store.steampowered.com/app/2272360/?l=koreana
 
 ## 모드（공식 발표）
 

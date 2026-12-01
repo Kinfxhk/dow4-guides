@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 제3자（커뮤니티）／미확인
 
-dow4.wiki와 game.wiki는 캠페인 제목, 분기 규칙, 심지어 전체 임무표와 개수까지 적습니다. **이번 라운드에서는 게임 안에서 대조하지 않았으므로** 공식 공략으로 다루면 안 됩니다. 이들 사이트가 공식 사례라고 하는 Manufactorum Complex／Hive City 선택은, 이번 라운드에서 연 공식 본문에서 해당 문장을 찾지 못해 「독립 검증 없음」으로 표시합니다. 공식은 캠페인별 정확한 임무 수와 총 플레이 시간을 공개하지 않았습니다. 최적 경로:**아직 확인되지 않음**.
+dow4.wiki와 game.wiki는 캠페인 제목, 분기 규칙, 심지어 전체 임무표와 개수까지 적습니다. **이번 라운드에서는 게임 안에서 대조하지 않았으므로** 공식 공략으로 다루면 안 됩니다. 이들 사이트가 공식 사례라고 하는 Manufactorum Complex／Hive City 선택은, 공식 본문에서 해당 문장을 찾지 못해 「독립 검증 없음」으로 표시합니다. 공식은 캠페인별 정확한 임무 수와 총 플레이 시간을 공개하지 않았습니다. 최적 경로:**아직 확인되지 않음**.
 
 출처: https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign

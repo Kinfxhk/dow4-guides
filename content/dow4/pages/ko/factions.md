@@ -36,7 +36,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 공식과 Steam 소개: 시리즈 첫 등장. Steam은 번체 「機械修會」, 간체 「机械修会」, 일본어 「帝国技術局（アデプトゥス・メカニカス）」, 한국어 「아뎁투스 메카니쿠스」. 초반에 Noosphere Network를 탄탄히 짓고 핵심 자원 지점으로 확장하세요. Noosphere Level이 연구와 업그레이드를 엽니다. Cogitator Relays를 지키세요. 공식은 생산량으로 이들을 이길 수 없다고 경고합니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=koreana
+https://store.steampowered.com/app/2272360/?l=koreana
 
 ## Necrons
 

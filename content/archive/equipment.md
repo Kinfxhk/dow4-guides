@@ -34,7 +34,7 @@
   - 守成功 3 次
   - 守成功 5 次
 
-頁面接著按指揮官列出每件裝備效果（已打開全文，例如 Eliphas 的 Plasma Pistol／Melta Gun／Manreaper 等有具體傷害加減）。完整表見原文：https://dow.fandom.com/wiki/Dark_Crusade/Wargear — 修訂 2026-02-02 — 打開 2026-12-01 香港時間。解說某族指揮官前，直接對該段，不要憑記憶背傷害數字。
+頁面接著按指揮官列出每件裝備效果（全文，例如 Eliphas 的 Plasma Pistol／Melta Gun／Manreaper 等有具體傷害加減）。完整表見原文：https://dow.fandom.com/wiki/Dark_Crusade/Wargear — 修訂 2026-02-02。解說某族指揮官前，直接對該段，不要憑記憶背傷害數字。
 
 ### Honour Guard
 
@@ -44,17 +44,17 @@ Fandom Honor Guard：
 - Honour Guard **與種族指揮官一起開局**，對擋開場攻擊好重要。
 - 頁面按領地列出各族得到什麼單位（例如 Agamar Desert：Tau 得 Fire Warrior Bodyguard、SM 得 Dreadnought、Orks 得 'Eavy Shoota Boyz Squad 等）。
 
-來源：https://dow.fandom.com/wiki/Dark_Crusade/Honor_Guard — 修訂 2015-10-29 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dark_Crusade/Honor_Guard — 修訂 2015-10-29
 
 解說建議：打 DC 前可以開本頁對住地圖，決定「為了哪個 Honour Guard 先擴哪一邊」。
 
-Soulstorm 亦有 Honor Guard／領地加成（Bonuses 頁已打開）；SS 的 Honour Guard 專頁檔案好短，可能是 stub，詳表再核。
+Soulstorm 亦有 Honor Guard／領地加成（Bonuses 頁）；SS 的 Honour Guard 專頁檔案好短，可能是 stub，詳表再核。
 
 ---
 
 ## Dawn of War II 戰役裝備
 
-wiki.gg Wargear（已打開）：
+wiki.gg Wargear：
 
 - Wargear 來自完成任務與打敗敵人；掉落與任務獎勵**多數是隨機**。
 - 不要的可以在物品欄拖去 Librarium **拆掉換 XP**。
@@ -68,7 +68,7 @@ Fandom Campaign 補充：不是每個單位都可以用每一類裝備；Force C
 
 來源：
 
-- https://dawnofwar2.wiki.gg/wiki/Dawn_of_War_II/Wargear — 修訂 2021-03-13 — 打開 2026-12-01 香港時間
+- https://dawnofwar2.wiki.gg/wiki/Dawn_of_War_II/Wargear — 修訂 2021-03-13
 - https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12
 
 Chaos Rising：等級上限 30、可繼承 DoW2 裝備；Terminator armour 會再壞要修。腐化會改能力（見 `chaos-rising/`）。
@@ -81,7 +81,7 @@ wiki.gg Introduction：英雄靠升級解鎖 wargear；同一英雄可以用裝�
 
 Feral 手冊：每個 LS 英雄的 wargear 提供他們可以用的能力、特質與屬性；升級先得到新 wargear，從而有新能力。
 
-Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁未作為已打開正本**；英雄定位以 wiki.gg 與已打開的 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是已打開指南段落裡面**明確寫出**的例子，當社區意見：
+Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁未作為公開正本**；英雄定位以 wiki.gg 與 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是指南段落裡面**明確寫出**的例子，當社區意見：
 
 ### Captain（Steam 指南 id=326401673）
 
@@ -91,7 +91,7 @@ Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁
 - **The Tankmarine**：Master-Crafted Chainsword 或 Power Axe 或 Lightning Claw、Armour of Resilience 或 Armour of Vengeance、Jump Pack、Rite of Fortitude 等。指南話 Resilience 護甲較低但有 unshakable，對新手較穩；有信心抗擊倒可以改 Vengeance（原文拼寫為 Venegnce／Vengence，引用時可知是指南筆誤）。
 - 另外還有 Regenmarine、Lazermarine、Plasmamarine 等；Plasmamarine 指南寫「主要在 Anvil 先好用，因為建築位置比 Colosseum 好」。
 
-來源：https://steamcommunity.com/sharedfiles/filedetails/?id=326401673 — 打開 2026-12-01 香港時間（指南正文）
+來源：https://steamcommunity.com/sharedfiles/filedetails/?id=326401673（指南正文）
 
 ### Farseer（指南 id=323773690）
 

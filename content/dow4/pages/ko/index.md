@@ -6,7 +6,7 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-2026-12-01（홍콩 시간）에 연 출처 기준. 각 주장은 **공식**／**제3자**／**미확인**으로 표시합니다. 정의는 [badge-legend.md](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
+각 주장은 **공식**／**제3자**／**미확인**으로 표시합니다. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
 
 ## 초보자는 여기에서 시작
 
@@ -38,8 +38,3 @@ updated: 2026-12-01
 - [Army Painter](army-painter.md)
 - [리뷰와 평가](reviews.md)
 - [아직 확인되지 않은 항목](not-yet-confirmed.md)
-
-## Sources
-
-- [SOURCES.md](../../SOURCES.md)
-- [SITE-IA.md](../../SITE-IA.md)

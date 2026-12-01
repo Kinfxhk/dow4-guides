@@ -18,11 +18,11 @@ updated: 2026-12-01
 - 공식 전체 단축키 표, 그리고 베타에서 제기된 현대 RTS 단축키 부족이 출시 빌드에서 보완됐는지.
 - 출시 Last Stand Commander 5명의 공식 실명, 검증된 웨이브／맵／빌드 안내.
 - 완전한 유닛, wargear, 멀티 밸런스 표와 맵 목록.
-- 검증된 이스터에그 목록（이번 라운드에서 연 공식, 리뷰, 주요 위키에서 찾지 못함）.
+- 검증된 이스터에그 목록（공식, 리뷰, 주요 위키에서 찾지 못함）.
 - 세계 각 지역 정확한 해금 시각（공식은 그래픽을 가리켰고 텍스트로는 완전히 추출하지 못함）.
-- Metacritic 점수（이번 라운드에 해당 페이지를 열지 않음）.
+- Metacritic 점수（아직 확인하지 못함）.
 
-`SOURCES.md`의 충돌도 보세요. 약 200년 대 「수십 년」, Crusade 시기, Last Stand companion 칸 수.
+공식 문장은 나란히 둡니다. 이야기 글은 약 200년 후: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION 글은 수십 년 후: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: 더 새로운 공식 안내는 Year One 무료 업데이트, 이른 글은 출시 때 포함: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: 공식은 companion 최대 4: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . 제3자는 예고편의 3칸: https://game.wiki/dawn-of-war-4/last-stand .
 
 ## 2025년 말 AMA에서 아직 미결인 항목
 

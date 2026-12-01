@@ -6,7 +6,7 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-截至 2026-12-01（香港時間）已打開來源。每條主張都標 **官方**／**第三方**／**尚未確認**。標籤定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
+每條主張都標 **官方**／**第三方**／**尚未確認**。標籤定義見 [資料標籤](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
 
 ## 新手從這裡開始
 
@@ -38,8 +38,3 @@ updated: 2026-12-01
 - [Army Painter](army-painter.md)
 - [評測與評價](reviews.md)
 - [尚未確認](not-yet-confirmed.md)
-
-## Sources
-
-- [SOURCES.md](../../SOURCES.md)
-- [SITE-IA.md](../../SITE-IA.md)

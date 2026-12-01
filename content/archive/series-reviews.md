@@ -1,6 +1,6 @@
 # 評測與媒體反應（彙總）
 
-**方法說明**：下列分數來自已打開的 **Wikipedia 條目內引用表**。多數 IGN／GameSpot／Eurogamer **原評文章未逐一打開**，所以這些數字要標「據 Wikipedia 引用；原評未獨立核實」。Metacritic／GameRankings 是彙總站，同樣以 Wiki 表為準。
+**方法說明**：下列分數來自 **Wikipedia 條目內引用表**。多數 IGN／GameSpot／Eurogamer **原評文章未逐一打開**，所以這些數字要標「據 Wikipedia 引用；原評未獨立核實」。Metacritic／GameRankings 是彙總站，同樣以 Wiki 表為準。
 
 - https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War
 - https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_–_Winter_Assault
@@ -24,6 +24,6 @@ Steam **Definitive Edition** 用戶評（直接打開商店頁，as_of 2026-12-0
 
 來源：https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 
-發行日等歷史（原版 NA 2004-09-20、PAL 2004-09-24；Anniversary Edition 2024-09-19 等）見 Wikipedia DoW 條目「Release」段，已打開。
+發行日等歷史（原版 NA 2004-09-20、PAL 2004-09-24；Anniversary Edition 2024-09-19 等）見 Wikipedia DoW 條目「Release」段，已見於公開頁。
 
 解說建議：系列口碑高峰多落在原版與 Dark Crusade；Soulstorm 與 DoW III 的彙總分明顯較低——但這句只是分數比較，詳細批評要等打開原評先好引用評論者原話。

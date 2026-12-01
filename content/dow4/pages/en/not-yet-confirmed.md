@@ -18,11 +18,11 @@ The site and commentary should show a clear “not yet confirmed” state for th
 - An official full hotkey list, and whether beta complaints about missing modern RTS keys were addressed at launch.
 - Official real names for the five launch Last Stand Commanders, plus a verified wave / map / build guide.
 - Complete unit, wargear and multiplayer balance tables, and a full map list.
-- A verified easter-egg list (none was found in official, review or major wiki pages opened).
+- A verified easter-egg list (none was found in official, review or major wiki published pages).
 - Exact global unlock clock times (official text pointed to a graphic not fully extracted).
-- A Metacritic score (page not opened).
+- A Metacritic score: not yet confirmed.
 
-See also the conflicts in `SOURCES.md`: “about 200 years” versus “decades”; Crusade timing; Last Stand companion slot counts.
+Official wordings kept side by side. The story post says about 200 years later: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe . PLAION copy says decades later: https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW . Crusade: newer official copy places it in Year One free updates; an earlier article said it was in at launch: https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv . Last Stand: official copy says up to 4 companions: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand . A third-party page says a trailer showed 3 slots: https://game.wiki/dawn-of-war-4/last-stand .
 
 ## Still open in the late-2025 AMAs
 

@@ -16,7 +16,7 @@ A free Painter Demo (Steam demo app 5596210) released on 26 November 2026. You c
 Warhammer Community adds that you can start from dozens of presets or paint armour and equipment piece by piece, including wargear. The official overview trailer post likewise mentions control over armour, colours, decals and wargear.
 
 Sources: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
-https://store.steampowered.com/api/appdetails?appids=5596210&l=english
+https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 

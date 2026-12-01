@@ -16,7 +16,7 @@ updated: 2026-12-01
 Warhammer Community는 수많은 프리셋에서 시작하거나, 장갑과 장비（wargear 포함）를 부품 단위로 칠할 수 있다고 보완합니다. 공식 개요 예고 글도 장갑, 색, 데칼, wargear 제어를 언급합니다.
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
-https://store.steampowered.com/api/appdetails?appids=5596210&l=english
+https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 

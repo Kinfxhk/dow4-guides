@@ -23,7 +23,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三方（具名評測）
 
-GamesRadar+（2026-11-30）點名四種類型：Annihilation（摧毀敵方 HQ）、Maelstrom（搶刷新目標；評測認為是亮點）、Domination（佔戰略點）、Defense（守家擋波）。並提到地圖名 Lost Plateau。官方「四種類型」未在已打開官方正文逐一命名，名稱以評測為準並標明。
+GamesRadar+（2026-11-30）點名四種類型：Annihilation（摧毀敵方 HQ）、Maelstrom（搶刷新目標；評測認為是亮點）、Domination（佔戰略點）、Defense（守家擋波）。並提到地圖名 Lost Plateau。官方「四種類型」未在公開的官方正文逐一命名，名稱以評測為準並標明。
 
 來源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -49,7 +49,7 @@ GamesRadar+（2026-11-30）點名四種類型：Annihilation（摧毀敵方 HQ�
 **【官方】** 2v2 Maelstrom PvE（Hard AI）：官方寫隊伍要「收集並摧毀場上出現的目標」（collect and destroy objectives as they appear）。 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**【第三方】** GamesRadar+ 點名四種類型：Annihilation（摧毀敵方 HQ）、Maelstrom（搶刷新目標；評測認為是亮點）、Domination（佔戰略點）、Defense（守家擋波），並提到地圖名 Lost Plateau。官方「四種類型」未在已打開官方正文逐一用同一套短名定義。**【官方】對【第三方】：** 官方 Maelstrom 用「收集並摧毀出現的目標」；評測側重「要比對手先佔」。兩邊並列，不要用評測句取代官方句。
+**【第三方】** GamesRadar+ 點名四種類型：Annihilation（摧毀敵方 HQ）、Maelstrom（搶刷新目標；評測認為是亮點）、Domination（佔戰略點）、Defense（守家擋波），並提到地圖名 Lost Plateau。官方「四種類型」未在公開的官方正文逐一用同一套短名定義。**【官方】對【第三方】：** 官方 Maelstrom 用「收集並摧毀出現的目標」；評測側重「要比對手先佔」。兩邊並列，不要用評測句取代官方句。
 
 來源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

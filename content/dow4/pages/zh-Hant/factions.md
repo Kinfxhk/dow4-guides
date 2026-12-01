@@ -36,7 +36,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 官方與 Steam 短介：系列首次可玩。Steam 繁中譯「機械修會」，日文店頁「帝国技術局（アデプトゥス・メカニカス）」，韓文「아뎁투스 메카니쿠스」。早建 Noosphere Network 並延伸到關鍵資源點；Noosphere Level 解鎖研究與升級。保護 Cogitator Relays。官方警告：不要企圖在產能上壓過他們。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese
+https://store.steampowered.com/app/2272360/?l=tchinese
 
 ## Necrons
 

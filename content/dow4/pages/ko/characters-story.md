@@ -37,7 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 초보자 안내: 공식이 이름을 밝힌 인물（결말 없음）
 
-개막 관계 외에, 공식 심층은 Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, Ahmnok, 그리고 Ork 선 시작부터 Gorgutz와 Guzcutta가 대립한다는 점도 확인합니다. 커맨더 목록과 표기 충돌은 [커맨더와 장비](commanders-equipment.md). Blood Ravens Story Prologue의 「전설적 커맨더／영웅」은 이번 라운드에서 연 공식 페이지에서 **이름이 없습니다**. Gabriel Angelos를 임의로 넣지 마세요.
+개막 관계 외에, 공식 심층은 Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, Ahmnok, 그리고 Ork 선 시작부터 Gorgutz와 Guzcutta가 대립한다는 점도 확인합니다. 커맨더 목록과 표기 충돌은 [커맨더와 장비](commanders-equipment.md). Blood Ravens Story Prologue의 「전설적 커맨더／영웅」은 공식 페이지에서 **이름이 없습니다**. Gabriel Angelos를 임의로 넣지 마세요.
 
 ## 고급: 더 넓은 lore와 이 작품의 게임 스토리
 

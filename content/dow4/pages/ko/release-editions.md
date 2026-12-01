@@ -40,8 +40,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update
 | 일반판 | $59.99, 10% 할인 후 $53.99 | HK$449, 10% 할인 후 HK$404.10 |
 | Commander Edition | $89.99, 10% 할인 후 $80.99 | HK$678, 10% 할인 후 HK$610.20 |
 
-출처: https://store.steampowered.com/api/appdetails?appids=2272360&l=english 
-https://store.steampowered.com/api/appdetails?appids=2272360&cc=hk&l=english
+출처: https://store.steampowered.com/app/2272360/?l=english 
+https://store.steampowered.com/app/2272360/?l=english
 
 ## Commander Edition과 Year One
 
@@ -51,7 +51,7 @@ Aftermath는 본편 이후 Kronus 이야기를 이어갑니다. Warhammer Commun
 
 더 새로운 공식 안내는 **Crusade Mode**, 새 맵, 새 모드, Last Stand 새 Commanders, Mission Editor를 Year One **무료 업데이트**로 일관되게 적습니다. 더 이른 Crusade 기사는 규칙을 자세히 설명하지만, 글 끝은 9월 일정을 쓰고 출시 때 Crusade가 있다고 합니다. **11월 30일 조기 해금판 또는 12월 3일 본편에 Crusade가 이미 들어 있는지는 아직 확인되지 않았습니다.** 규칙은 해당 기사, 시기는 새 Year One 문구를 우선하세요.
 
-출처: https://store.steampowered.com/api/packagedetails?packageids=1624417&l=english 
+출처: https://store.steampowered.com/sub/1624417/?l=english 
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/ 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
@@ -61,4 +61,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-war
 공식 FAQ: 풀 보이스는 영어만. 인터페이스와 자막: English, French, Italian, German, Spanish, Japanese, Traditional and simplified Chinese, Polish, Korean, Russian, Brazilian Portuguese. Steam은 Turkish도 적습니다. FAQ에는 터키어가 없고 Steam에는 있습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=4759250&l=english
+https://store.steampowered.com/app/4759250/?l=english

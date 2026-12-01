@@ -23,7 +23,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 제3자（기자 명의 리뷰）
 
-GamesRadar+（2026-11-30）는 네 유형을 지목합니다. Annihilation（적 HQ 파괴）, Maelstrom（생성되는 목표를 상대보다 먼저 차지. 리뷰의 하이라이트）, Domination（전략 지점 점령과 유지）, Defense（기지를 웨이브로부터 방어）. 맵 이름 Lost Plateau도 나옵니다. 공식의 「네 가지 게임 유형」은 이번 라운드에서 연 공식 본문에서 개별 명칭이 없어, 유형 이름은 리뷰에 귀속합니다.
+GamesRadar+（2026-11-30）는 네 유형을 지목합니다. Annihilation（적 HQ 파괴）, Maelstrom（생성되는 목표를 상대보다 먼저 차지. 리뷰의 하이라이트）, Domination（전략 지점 점령과 유지）, Defense（기지를 웨이브로부터 방어）. 맵 이름 Lost Plateau도 나옵니다. 공식의 「네 가지 게임 유형」은 공식 본문에서 개별 명칭이 없어, 유형 이름은 리뷰에 귀속합니다.
 
 출처: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -49,7 +49,7 @@ GamesRadar+（2026-11-30）는 네 유형을 지목합니다. Annihilation（적
 **【공식】** 2v2 Maelstrom PvE（Hard AI）: 공식 문장은 팀이 「나타나는 목표를 수집하고 파괴한다」（collect and destroy objectives as they appear）는 것입니다. 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**【제3자】** GamesRadar+는 네 유형을 Annihilation（적 HQ 파괴）, Maelstrom（새로 뜨는 목표 선점. 리뷰는 하이라이트로 봄）, Domination（전략 지점 장악）, Defense（기지 방어）로 적고, 맵 이름 Lost Plateau도 언급합니다. 공식의 「네 가지 게임 유형」은 이번 라운드에서 연 공식 본문에서 같은 짧은 이름 목록으로 정의되지 않았습니다. **【공식】 대 【제3자】:** 공식 Maelstrom은 「나타나는 목표를 수집하고 파괴」; 리뷰는 「상대보다 먼저 점령」에 기울입니다. 양쪽을 남기고 공식 문장을 리뷰 문장으로 바꾸지 마세요.
+**【제3자】** GamesRadar+는 네 유형을 Annihilation（적 HQ 파괴）, Maelstrom（새로 뜨는 목표 선점. 리뷰는 하이라이트로 봄）, Domination（전략 지점 장악）, Defense（기지 방어）로 적고, 맵 이름 Lost Plateau도 언급합니다. 공식의 「네 가지 게임 유형」은 공식 본문에서 같은 짧은 이름 목록으로 정의되지 않았습니다. **【공식】 대 【제3자】:** 공식 Maelstrom은 「나타나는 목표를 수집하고 파괴」; 리뷰는 「상대보다 먼저 점령」에 기울입니다. 양쪽을 남기고 공식 문장을 리뷰 문장으로 바꾸지 마세요.
 
 출처: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

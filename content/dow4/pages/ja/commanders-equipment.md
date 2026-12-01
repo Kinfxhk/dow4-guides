@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
 
-キャンペーンの分隊武器／能力強化と、Last Stand の Commander 編成は分けて書いてください。完全な公式 wargear 表、強化ツリー、マルチ用指揮官一覧は、本ラウンドで開いたページにはありませんでした。
+キャンペーンの分隊武器／能力強化と、Last Stand の Commander 編成は分けて書いてください。完全な公式 wargear 表、強化ツリー、マルチ用指揮官一覧は、公開のページにはありませんでした。
 
 ## 公式が名前を出した（キャンペーン／物語）
 
@@ -17,7 +17,7 @@ updated: 2026-12-01
 - Orks：Warboss Gorgutz（Mega Armour；能力「I'm Out of Here」）、Beastboss Guzcutta（公式：実質的に2ユニット一体。キャンペーン後半で乗れる Squigosaur が解除）。
 - Dark Angels：Company Master Astoran（Terminator／Deathwing）、Chaplain Ezrael（Ravenwing；Raider-pattern bike）。
 - Lion El'Jonson：小さく重要な操作可能な役割。すべてのミッションではない。
-- Adeptus Mechanicus（公式の深掘り）：Potentia Delta-9（Technoarcheologist。公式表記は間にスペース。サーボスカルで偵察でき、近接にも遠隔にも振れる）、Sek-Ix-23（Skitarii Marshal。付随および付近のユニットを強化。公式は「複数モデルで構成される唯一の Commander」とする）。キャンペーンでは Magos Dominus 側に付くか、Potentia と決裂するかを選ぶ。開いた公式本文はその Magos の個人名を出していない。
+- Adeptus Mechanicus（公式の深掘り）：Potentia Delta-9（Technoarcheologist。公式表記は間にスペース。サーボスカルで偵察でき、近接にも遠隔にも振れる）、Sek-Ix-23（Skitarii Marshal。付随および付近のユニットを強化。公式は「複数モデルで構成される唯一の Commander」とする）。キャンペーンでは Magos Dominus 側に付くか、Potentia と決裂するかを選ぶ。公開の公式本文はその Magos の個人名を出していない。
 - Necrons（公式の深掘り）：Chronomancer Thothmek（時間能力。王朝のために権力を求める）、Ahmnok（近接の鉤爪。遠距離操作は少ない）。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
@@ -34,7 +34,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 第三者（コミュニティ）／未確認
 
-**【第三者／未確認】** コミュニティ wiki によく出るが、本ラウンドで開いた公式本文では確認できなかった名前には、Magos Dominus Nulpherus-1、プロローグの Lieutenant Dansk、Commander Cassius があります。発売時 Last Stand の5人についても、公式は実名対応を示していません。完全な wargear 表、強化ツリー、マルチ用指揮官一覧は未確認です。
+**【第三者／未確認】** コミュニティ wiki によく出るが、公開の公式本文では確認できなかった名前には、Magos Dominus Nulpherus-1、プロローグの Lieutenant Dansk、Commander Cassius があります。発売時 Last Stand の5人についても、公式は実名対応を示していません。完全な wargear 表、強化ツリー、マルチ用指揮官一覧は未確認です。
 
 出典：https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/

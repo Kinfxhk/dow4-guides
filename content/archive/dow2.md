@@ -1,4 +1,4 @@
-# Dawn of War II — 戰役結構（解說必讀）
+# Dawn of War II — 戰役結構
 
 來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12 — 打開 2026-12-01 上午（香港時間）
 

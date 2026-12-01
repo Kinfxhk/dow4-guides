@@ -36,7 +36,7 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv
 Official and the Steam blurb: their series debut. Steam localisations include 機械修會 / 机械修会 (Chinese), 帝国技術局（アデプトゥス・メカニカス） (Japanese), and 아뎁투스 메카니쿠스 (Korean). Build a strong Noosphere Network early and extend it to key resource points; Noosphere Level unlocks research and upgrades. Protect Cogitator Relays. Official advice: you cannot outproduce them.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=english
+https://store.steampowered.com/app/2272360/?l=english
 
 ## Necrons
 

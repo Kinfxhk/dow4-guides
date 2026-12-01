@@ -17,7 +17,7 @@ updated: 2026-12-01
 - Orks：Warboss Gorgutz（Mega Armour；能力 “I'm Out of Here”）、Beastboss Guzcutta（官方：本质上两单位合一，战役后段解锁可骑 Squigosaur）。
 - Dark Angels：Company Master Astoran（Terminator／Deathwing）、Chaplain Ezrael（Ravenwing；Raider-pattern bike）。
 - Lion El'Jonson：小而关键的可玩角色，非每关。
-- Adeptus Mechanicus（官方深访）：Potentia Delta-9（Technoarcheologist；官方拼法中间是空格；可派伺服头骨侦查，可走近战或远程）、Sek-Ix-23（Skitarii Marshal；增益依附单位与范围内单位；官方称是唯一由多个模型组成的 Commander）。战役要选择站 Magos Dominus 一边，或是跟 Potentia 决裂。该文未在已打开官方正文点出 Magos 的真名。
+- Adeptus Mechanicus（官方深访）：Potentia Delta-9（Technoarcheologist；官方拼法中间是空格；可派伺服头骨侦查，可走近战或远程）、Sek-Ix-23（Skitarii Marshal；增益依附单位与范围内单位；官方称是唯一由多个模型组成的 Commander）。战役要选择站 Magos Dominus 一边，或是跟 Potentia 决裂。该文未在公开的官方正文点出 Magos 的真名。
 - Necrons（官方深访）：Chronomancer Thothmek（时间能力；想为王朝夺权）、Ahmnok（近战利爪，少远距离操纵）。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
@@ -34,7 +34,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 第三方（社区）／尚未确认
 
-**【第三方／尚未确认】** 社区 wiki 仍常列、但已打开官方正文未点名的名字包括：Magos Dominus Nulpherus-1、序章 Lieutenant Dansk、Commander Cassius。Last Stand 上市 5 位 Commander 官方未公布真名对照。完整 wargear 表、升级树、多人可选指挥官组合：尚未确认。
+**【第三方／尚未确认】** 社区 wiki 仍常列、但公开的官方正文未点名的名字包括：Magos Dominus Nulpherus-1、序章 Lieutenant Dansk、Commander Cassius。Last Stand 上市 5 位 Commander 官方未公布真名对照。完整 wargear 表、升级树、多人可选指挥官组合：尚未确认。
 
 来源：https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/

@@ -37,11 +37,11 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 初心者向け：公式が名前を出した人物（結末なし）
 
-開幕の関係に加え、公式の深掘りは Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok、および Ork 線の冒頭から Gorgutz と Guzcutta が対立していることも確認します。指揮官の一覧と表記の食い違いは [指揮官と装備](commanders-equipment.md)。Blood Ravens Story Prologue の「伝説の指揮官／英雄」は、本ラウンドで開いた公式ページでは**無名**です。Gabriel Angelos を勝手に当てはめないでください。
+開幕の関係に加え、公式の深掘りは Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok、および Ork 線の冒頭から Gorgutz と Guzcutta が対立していることも確認します。指揮官の一覧と表記の食い違いは [指揮官と装備](commanders-equipment.md)。Blood Ravens Story Prologue の「伝説の指揮官／英雄」は、公開の公式ページでは**無名**です。Gabriel Angelos を勝手に当てはめないでください。
 
 ## 上級：広い lore と本作のゲームストーリー
 
-**【未確認／独自照合なし】** 上記の時代と動機は、開いた KING Art／Deep Silver ページによる**本作の公式ゲームストーリー**として扱います。Great Rift、Kronus、Dark Crusade、「約200年／数十年後」が卓上 lore と一致するかは、Games Workshop／Warhammer Community／Black Library の年表一次資料を別途開いて検証していません。ファン wiki を公式 lore にしないでください。
+**【未確認／独自照合なし】** 上記の時代と動機は、KING Art／Deep Silver ページによる**本作の公式ゲームストーリー**として扱います。Great Rift、Kronus、Dark Crusade、「約200年／数十年後」が卓上 lore と一致するかは、Games Workshop／Warhammer Community／Black Library の年表一次資料を別途開いて検証していません。ファン wiki を公式 lore にしないでください。
 
 ソーシャルメディアで流れる結末／ボスのネタバレは、本パックでは繰り返しません。
 

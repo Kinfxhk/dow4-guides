@@ -10,7 +10,7 @@ Fandom 專頁 infobox 亦寫 **14th August, 2025**，並寫 2025-05-22 在 Warha
 
 來源：
 
-- https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/ — 打開 2026-12-01 香港時間
+- https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 - https://dow.fandom.com/wiki/Warhammer_40,000:_Dawn_of_War_-_Definitive_Edition — 修訂 2025-08-20
 - https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War
 
@@ -42,9 +42,9 @@ Steam 用戶評（as_of 打開商店頁）：英文 87% of 7,102 Very Positive�
 
 ## 與 Anniversary Edition 的關係
 
-Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collection，原版持有者免費升級。DE 與 Anniversary 的價錢／升級折扣，在商店頁未完整摘錄（搜尋曾見新聞稿數字，但 Games Press 要登入、新聞頁未作為已打開正本）。標：升級政策細節未能由已打開頁完整核實。
+Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collection，原版持有者免費升級。DE 與 Anniversary 的價錢／升級折扣，在商店頁未完整摘錄（搜尋曾見新聞稿數字，但 Games Press 要登入、新聞頁未作為公開正本）。標：升級政策細節未能由公開頁完整核實。
 
-## 後續補充（2026-12-01 10:40 香港時間）
+## 補充
 
 來源：https://store.steampowered.com/news/app/3556750/view/498330460301034045 https://store.steampowered.com/news/app/3556750
 

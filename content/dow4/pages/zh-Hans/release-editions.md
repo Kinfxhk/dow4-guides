@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-**状态：官方。** 价格和 Steam 标签会变化，以下为 2026-12-01（香港时间）打开时的记录。
+**状态：官方。** 价格和 Steam 标签会变化，以下为 2026-12-01（香港时间）所示的记录。
 
 ## 档期
 
@@ -40,8 +40,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update
 | 标准版 | $59.99，10% 后 $53.99 | HK$449，10% 后 HK$404.10 |
 | Commander Edition | $89.99，10% 后 $80.99 | HK$678，10% 后 HK$610.20 |
 
-来源：https://store.steampowered.com/api/appdetails?appids=2272360&l=english 
-https://store.steampowered.com/api/appdetails?appids=2272360&cc=hk&l=english
+来源：https://store.steampowered.com/app/2272360/?l=english 
+https://store.steampowered.com/app/2272360/?l=english
 
 ## Commander Edition 与 Year One
 
@@ -51,7 +51,7 @@ Aftermath 延续主线之后的 Kronus 故事。Warhammer Community 写第五阵
 
 较新官方一致将 **Crusade Mode**、新地图、新模式、Last Stand 新 Commanders、Mission Editor 写成 Year One **免费更新**。较早一篇 Crusade 专文详细讲规则，但文末仍用 9 月档期，并写上市时已有 Crusade。**12 月 3 日／早解锁版是否已内建 Crusade：尚未确认。** 规则描述可引用该文，日程以较新的 Year One 表述为准。
 
-来源：https://store.steampowered.com/api/packagedetails?packageids=1624417&l=english 
+来源：https://store.steampowered.com/sub/1624417/?l=english 
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/ 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
@@ -61,4 +61,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-war
 官方 FAQ：完整语音只有英语。界面和字幕：English, French, Italian, German, Spanish, Japanese, Traditional and simplified Chinese, Polish, Korean, Russian, Brazilian Portuguese。Steam 另列 Turkish。FAQ 未列土耳其语，Steam 有列。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=4759250&l=english
+https://store.steampowered.com/app/4759250/?l=english

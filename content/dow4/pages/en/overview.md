@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page summarises sources that were opened directly. The game’s title is kept in English on every Steam store language checked.
+This page summarises the public pages cited below. The game’s title is kept in English on every Steam store language checked.
 
 **Status: mainly official sources; every claim is still labelled Official / Third-party / Unconfirmed.** As of 2026-12-01 (Hong Kong time), the publisher had announced that the Commander Edition early unlock was live; the Steam standard listing still showed an unlock on 2026-12-03.
 
@@ -32,7 +32,7 @@ Official materials describe four mechanically distinct factions, each with its o
 The Dark Angels are a playable Space Marines sub-faction (Chapter), not a fifth peer faction. The Astra Militarum appear in the prologue and are not one of the four launch factions.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=english
+https://store.steampowered.com/app/2272360/?l=english
 
 ## Modes (officially announced)
 
@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## Story setting (no endings)
 
-**Official vs Official wording conflict — keep both; do not silently pick one as correct.** An official story post places the game on Kronus, some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Both are official. Black Library author John French worked on the story. This pack did not independently audit the tabletop timeline; treat both phrases as official *game-story* wording, not as a separately opened Games Workshop lore check.
+**Official vs Official wording conflict — keep both; do not silently pick one as correct.** An official story post places the game on Kronus, some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Both are official. Black Library author John French worked on the story. This pack did not independently audit the tabletop timeline; treat both phrases as official *game-story* wording, not as a separate Games Workshop lore check.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

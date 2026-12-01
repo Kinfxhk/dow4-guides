@@ -253,7 +253,7 @@
     if (!el || el.nodeType !== 1) return false;
     var tag = el.tagName;
     if (/^H[1-6]$/.test(tag) || tag === "A" || tag === "CODE" || tag === "PRE" || tag === "SCRIPT" || tag === "STYLE" || tag === "BUTTON" || tag === "INPUT" || tag === "TEXTAREA" || tag === "FOOTER" || tag === "HEADER") return true;
-    return el.classList.contains("sources-note") || el.classList.contains("cite") || el.classList.contains("term") || el.classList.contains("src-list") || el.classList.contains("term-pop") || el.classList.contains("banner") || el.classList.contains("flow-wrap") || el.classList.contains("chart") || el.classList.contains("official-panel") || el.classList.contains("site-footer");
+    return el.classList.contains("sources-note") || el.classList.contains("cite") || el.classList.contains("term") || el.classList.contains("src-list") || el.classList.contains("term-pop") || el.classList.contains("banner") || el.classList.contains("flow-wrap") || el.classList.contains("chart") || el.classList.contains("official-panel") || el.classList.contains("site-footer") || el.classList.contains("sidebar") || el.classList.contains("drawer");
   }
 
   function boundary(text, index, length) {
@@ -395,10 +395,6 @@
       src.rel = "noopener noreferrer";
       src.textContent = data.official + "：" + form.source_label;
       card.appendChild(src);
-      var when = document.createElement("p");
-      when.className = "term-when";
-      when.textContent = form.opened + " " + data.hk;
-      card.appendChild(when);
       forms.appendChild(card);
     });
     pop.appendChild(forms);

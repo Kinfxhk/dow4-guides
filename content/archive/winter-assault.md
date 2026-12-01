@@ -26,17 +26,17 @@
 
 以上與 StrategyWiki 目錄一致：https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls
 
-## 解說／路線提示（有來源先寫）
+## 路線提示
 
 - 社區與目錄都強調：**同一關經常要指揮兩族**，或者中途換手。換手之前應把留下的軍隊擺在相對安全位置（這句常見於二手 walkthrough；以各關 Fandom 原文為準，逐關細節請打開對應 各關頁面 頁，例如 https://dow.fandom.com/wiki/Winter_Assault/Final_Journey ）。
 - Final Journey 是決定結局種族的關鍵關（名單結構已核實；「哪一方做得較好就鎖定哪個結局」是 StrategyWiki／Fandom 結局二擇一的含意，具體計分方式若要一字不差，請對 Final Journey 原文）。
 - 人物：Order 側常見 General 勢力與 Eldar Farseer **Taldeer**；Disorder 有 Orks 與 Khorne Chaos。Taldeer、Gorgutz 後續會在 Dark Crusade 再出現（人物檔）。
 
-## 覆蓋
+## 關卡範圍
 
 關卡名單、模式定位：實。每關逐步打法：中（原文已存，筆記未逐關寫滿）。
 
-## 後續補充（2026-12-01 10:40 香港時間）
+## 補充
 
 覆蓋：Order 五關（含兩個結局）與 Disorder 五關（含兩個結局）都有筆記。Trophies（Ork 結局）原文本身是短頁，只有開場，狀態仍是薄。其餘以社區 Insane walkthrough 為準。
 

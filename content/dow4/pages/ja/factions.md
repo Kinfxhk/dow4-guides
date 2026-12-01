@@ -36,7 +36,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 公式および Steam 紹介：シリーズ初登場。Steam は繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카ニ쿠스」。序盤に Noosphere Network を築き、重要な資源点へ伸ばす。Noosphere Level が研究と強化を解放。Cogitator Relays を守れ、とあります。公式は「生産量で勝てない」と注意します。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv 
-https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese
+https://store.steampowered.com/app/2272360/?l=japanese
 
 ## Necrons
 

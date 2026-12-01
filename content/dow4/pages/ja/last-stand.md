@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三者（コミュニティ）／未確認
 
-本ラウンドで開いた公式ページは、発売時5人の Commander の実名対応を示していません。game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という総称で列挙し、波、編成枠、地図名 Crucible of Blood を整理しています。同wikiは公式の「最大4 companion」と、予告編の編成画面に見える3つのユニット枠の併存も指摘します。**これらの詳細は本ラウンドでゲーム内照合しておらず**、検証済み攻略として扱ってはいけません。
+公開の公式ページは、発売時5人の Commander の実名対応を示していません。game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という総称で列挙し、波、編成枠、地図名 Crucible of Blood を整理しています。同wikiは公式の「最大4 companion」と、予告編の編成画面に見える3つのユニット枠の併存も指摘します。**これらの詳細はでゲーム内照合しておらず**、検証済み攻略として扱ってはいけません。
 
 出典：https://game.wiki/dawn-of-war-4/last-stand
 
@@ -36,7 +36,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 上級／深入り、および食い違い
 
-**【公式】** 経験で wargear、能力、ユニットが解除され、基礎値を上げるだけでなく編成の選択肢を広げます。1セッションで Commander は最大30レベル。発売時は5人の Commander で、4勢力をカバーし Blood Ravens と Dark Angels の両方を含みます。追加は無料更新で入ります。本ラウンドで開いた公式ページは、その5人の**実名対応を示していません**。
+**【公式】** 経験で wargear、能力、ユニットが解除され、基礎値を上げるだけでなく編成の選択肢を広げます。1セッションで Commander は最大30レベル。発売時は5人の Commander で、4勢力をカバーし Blood Ravens と Dark Angels の両方を含みます。追加は無料更新で入ります。公開の公式ページは、その5人の**実名対応を示していません**。
 
 **【公式】対【第三者】の食い違い：** 公式は Commander ごとに最大4体の companion units と書きます。**【第三者】** game.wiki は予告編の編成画面に3つのユニット欄が見えるとし、公式の「最大4」と併記します。両方を URL 付きで残してください。本パックはゲーム内で数字を照合しておらず、一方を「正しい」と黙って選びません。
 

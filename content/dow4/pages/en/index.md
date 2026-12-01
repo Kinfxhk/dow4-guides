@@ -6,7 +6,7 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-Sources opened as of 2026-12-01 (Hong Kong time). Every claim is marked **Official**, **Third-party**, or **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
+Every claim is marked **Official**, **Third-party**, or **Unconfirmed**. See [Source labels](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
 ## Start here if you are new
 
@@ -38,8 +38,3 @@ After that, go to Last Stand, Skirmish / multiplayer, and the Painter. Hardcore 
 - [Army Painter](army-painter.md)
 - [Reviews](reviews.md)
 - [Not yet confirmed](not-yet-confirmed.md)
-
-## Sources
-
-- [SOURCES.md](../../SOURCES.md)
-- [SITE-IA.md](../../SITE-IA.md)

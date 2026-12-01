@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 - Skirmish：マップ、勢力、難易度などを選び、練習やカスタム対戦に使います。
 - 発売時のマルチは 1v1、2v2、3v3 に対応。
-- 公式はキャンペーン、Last Stand、Skirmish、マルチがいずれも協力に対応すると述べています（概括的な説明。本ラウンドでは完全なルールブックを確認していません）。
+- 公式はキャンペーン、Last Stand、Skirmish、マルチがいずれも協力に対応すると述べています（概括的な説明。完全なルールブックを確認していません）。
 - オンライン対戦はマルチ用マップ 30 枚。
 - Warhammer Community：Skirmish には多数の設定、**4つのゲームタイプ**、最大5体の AI 対戦相手があります。
 
@@ -23,13 +23,13 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三者（記名レビュー）
 
-GamesRadar+（2026-11-30）は4タイプを挙げます。Annihilation（敵 HQ の破壊）、Maelstrom（出現する目標を先に確保。レビューの目玉）、Domination（戦略地点の確保と維持）、Defense（拠点を波から守る）。地図名 Lost Plateau も出てきます。公式の「4つのゲームタイプ」は、本ラウンドで開いた公式本文では個別に命名されておらず、タイプ名はレビューに帰します。
+GamesRadar+（2026-11-30）は4タイプを挙げます。Annihilation（敵 HQ の破壊）、Maelstrom（出現する目標を先に確保。レビューの目玉）、Domination（戦略地点の確保と維持）、Defense（拠点を波から守る）。地図名 Lost Plateau も出てきます。公式の「4つのゲームタイプ」は、公開の公式本文では個別に命名されておらず、タイプ名はレビューに帰します。
 
 出典：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 未確認
 
-完全なマップ一覧、対戦メタ、バランス更新表は、本ラウンドで公式資料から検証できていません。PC Games のレビューは、テストでは小規模な対戦しかできず最終判断は保留としています。ベータや Reddit の印象はすでに古い可能性があります。
+完全なマップ一覧、対戦メタ、バランス更新表は、で公式資料から検証できていません。PC Games のレビューは、テストでは小規模な対戦しかできず最終判断は保留としています。ベータや Reddit の印象はすでに古い可能性があります。
 
 ## 初心者向け
 
@@ -49,7 +49,7 @@ GamesRadar+（2026-11-30）は4タイプを挙げます。Annihilation（敵 HQ 
 **【公式】** 2v2 Maelstrom PvE（Hard AI）：公式の文言は、チームが「出現する目標を収集して破壊する」（collect and destroy objectives as they appear）というものです。 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**【第三者】** GamesRadar+ は4タイプを Annihilation（敵 HQ 破壊）、Maelstrom（出現目標の先取り。レビューは目玉とする）、Domination（戦略地点の確保）、Defense（本拠の防衛）と名付け、地図名 Lost Plateau にも触れます。公式の「4つのゲームタイプ」は、本ラウンドで開いた公式本文では同じ短い名称一覧としては定義されていません。**【公式】対【第三者】：** 公式の Maelstrom は「出現する目標を収集して破壊」；レビューは「相手より先に確保」に寄ります。両方を残し、公式文をレビュー文で置き換えないでください。
+**【第三者】** GamesRadar+ は4タイプを Annihilation（敵 HQ 破壊）、Maelstrom（出現目標の先取り。レビューは目玉とする）、Domination（戦略地点の確保）、Defense（本拠の防衛）と名付け、地図名 Lost Plateau にも触れます。公式の「4つのゲームタイプ」は、公開の公式本文では同じ短い名称一覧としては定義されていません。**【公式】対【第三者】：** 公式の Maelstrom は「出現する目標を収集して破壊」；レビューは「相手より先に確保」に寄ります。両方を残し、公式文をレビュー文で置き換えないでください。
 
 出典：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

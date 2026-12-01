@@ -1,7 +1,7 @@
 # Chaos Rising — 戰役增量
 
 來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign （頁末 Chaos Rising 段）— 修訂 2024-03-12  
-https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits — 打開 2026-12-01 香港時間  
+https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits  
 任務例：https://dow.fandom.com/wiki/A_Brother%27s_Return
 
 ## 模式變化

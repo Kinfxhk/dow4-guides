@@ -1,6 +1,6 @@
 # The Last Stand — 模式總覽
 
-來源（兩邊已打開，內容一致）：  
+來源（兩邊內容一致）：  
 https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction  
 https://dow.fandom.com/wiki/The_Last_Stand/Introduction  
 

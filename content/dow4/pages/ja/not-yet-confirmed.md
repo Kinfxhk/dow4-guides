@@ -18,11 +18,11 @@ updated: 2026-12-01
 - 公式の完全なホットキー表、およびベータで指摘された現代 RTS 用キー不足が発売版で解消されたか。
 - 発売時 Last Stand の5人の公式実名、検証済みの波／マップ／ビルド案内。
 - 完全なユニット、wargear、マルチバランス表とマップ一覧。
-- 検証済みのイースターエッグ一覧（本ラウンドで開いた公式、レビュー、主要 wiki には見つからず）。
+- 検証済みのイースターエッグ一覧（公開の公式、レビュー、主要 wiki には見つからず）。
 - 世界各地域の正確な解除時刻（公式はグラフィックを示し、テキストでは完全抽出できず）。
-- Metacritic の点数（本ラウンド未確認）。
+- Metacritic の点数（未確認）。
 
-`SOURCES.md` の衝突も参照：約200年と「数十年」、Crusade の時期、Last Stand の companion 枠数。
+公式の文言は並べたままです。物語記事は約200年後：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 。PLAION は数十年後：https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 。Crusade：新しい公式案内は Year One の無料更新、早い記事は発売時からと書きます：https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv 。Last Stand：公式は companion 最大4：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand 。第三者は予告の3枠：https://game.wiki/dawn-of-war-4/last-stand 。
 
 ## 2025年末の AMA では未決のままの項目
 

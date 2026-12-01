@@ -205,7 +205,7 @@ UI = {
         },
         "all_pages": "全部頁面（原清單）",
         "archive_note": "舊作筆記目前只以繁體中文收錄，沒有改寫，也沒有機器翻譯未核對的遊戲內容。",
-        "archive_banner": "這是舊作研究筆記，不是 Dawn of War IV 主欄。主張維持筆記原文與其中的來源 URL。",
+        "archive_banner": "這些頁面寫經典系列，不是 Dawn of War IV。",
         "research_banner": "這份索引屬於舊作研究庫。Dawn of War IV 以本站主欄為準；索引裡若寫當時未核對 DoW IV，不要蓋過主欄。",
         "spoiler_summary": "舊作情節（含可能的結局）— 預設摺起",
         "ending_summary": "結局與 Boss 劇透",
@@ -214,7 +214,7 @@ UI = {
         "notes_stub": "建站說明（資訊架構）目前只有繁體中文。",
         "open_zh": "打開繁中原文",
         "zh_tag": "繁中",
-        "footer_note": "獨立粉絲攻略，供查閱與準備解說。不是官方網站。",
+        "footer_note": "獨立粉絲攻略。不是官方網站。",
         "not_found": "這頁不在戰錄裡。",
     },
     "zh-Hans": {
@@ -249,7 +249,7 @@ UI = {
         },
         "all_pages": "全部页面（原清单）",
         "archive_note": "系列档案目前只有繁体中文研究笔记。这里不机器翻译未核对的游戏内容。",
-        "archive_banner": "这是繁体中文旧作研究笔记，不是 Dawn of War IV 主栏。",
+        "archive_banner": "这些页面写经典系列，不是 Dawn of War IV。",
         "research_banner": "这份索引属于旧作研究库。Dawn of War IV 以本站主栏为准。",
         "spoiler_summary": "旧作情节（含可能的结局）— 默认折叠",
         "ending_summary": "结局与 Boss 剧透",
@@ -258,7 +258,7 @@ UI = {
         "notes_stub": "建站说明（信息架构）目前只有繁体中文。",
         "open_zh": "打开繁中原文",
         "zh_tag": "繁中",
-        "footer_note": "独立粉丝攻略，供查阅和准备解说。不是官方网站。",
+        "footer_note": "独立粉丝攻略。不是官方网站。",
         "not_found": "这一页不在战录里。",
     },
     "en": {
@@ -293,7 +293,7 @@ UI = {
         },
         "all_pages": "All pages (source list)",
         "archive_note": "The classic-series archive is currently Traditional Chinese research notes only. Those game facts are not machine-translated.",
-        "archive_banner": "Traditional Chinese research note from the classic-series archive, not a Dawn of War IV page.",
+        "archive_banner": "These pages cover the classic series, not Dawn of War IV.",
         "research_banner": "This index belongs to the classic-series research set. Dawn of War IV lives in the main guide.",
         "spoiler_summary": "Classic-series plot (may include endings) — collapsed",
         "ending_summary": "Endings and boss spoilers",
@@ -302,7 +302,7 @@ UI = {
         "notes_stub": "The site-structure notes are currently Traditional Chinese.",
         "open_zh": "Open the Traditional Chinese original",
         "zh_tag": "繁中",
-        "footer_note": "An independent fan guide for lookup and commentary prep. Not an official site.",
+        "footer_note": "An independent fan guide. Not an official site.",
         "not_found": "That page is not in the ledger.",
     },
     "ja": {
@@ -337,7 +337,7 @@ UI = {
         },
         "all_pages": "全ページ（元の一覧）",
         "archive_note": "シリーズ資料庫は現在、繁体字中国語の調査ノートのみです。未照合のゲーム内容は機械翻訳していません。",
-        "archive_banner": "これは繁体字中国語の旧作調査ノートであり、Dawn of War IV の主ページではありません。",
+        "archive_banner": "これらのページは旧作シリーズであり、Dawn of War IV ではありません。",
         "research_banner": "この索引は旧作の調査庫です。Dawn of War IV は主ガイドを見てください。",
         "spoiler_summary": "旧作の筋（結末を含む場合あり）— 折りたたみ",
         "ending_summary": "結末とボスのネタバレ",
@@ -346,7 +346,7 @@ UI = {
         "notes_stub": "サイト構成メモは現在、繁体字中国語のみです。",
         "open_zh": "繁体字の原文を開く",
         "zh_tag": "繁中",
-        "footer_note": "調べものと解説の下準備のための、独立したファンガイドです。公式サイトではありません。",
+        "footer_note": "独立したファンガイドです。公式サイトではありません。",
         "not_found": "そのページは戦録にありません。",
     },
     "ko": {
@@ -381,7 +381,7 @@ UI = {
         },
         "all_pages": "전체 페이지（원 목록）",
         "archive_note": "시리즈 자료는 현재 번체 중국어 연구 노트만 있습니다. 대조하지 않은 게임 내용은 기계 번역하지 않았습니다.",
-        "archive_banner": "번체 중국어 구작 연구 노트이며, Dawn of War IV 본문이 아닙니다.",
+        "archive_banner": "이 페이지는 구작 시리즈이며, Dawn of War IV가 아닙니다.",
         "research_banner": "이 색인은 구작 연구 목록입니다. Dawn of War IV 는 본 가이드를 보세요.",
         "spoiler_summary": "구작 줄거리（결말이 있을 수 있음）— 접힘",
         "ending_summary": "결말과 보스 스포일러",
@@ -390,7 +390,7 @@ UI = {
         "notes_stub": "사이트 구성 메모는 현재 번체 중국어만 있습니다.",
         "open_zh": "번체 원문 열기",
         "zh_tag": "繁中",
-        "footer_note": "찾아보고 해설을 준비하는 독립 팬 가이드입니다. 공식 사이트가 아닙니다.",
+        "footer_note": "독립 팬 가이드입니다. 공식 사이트가 아닙니다.",
         "not_found": "그 페이지는 전록에 없습니다.",
     },
 }
@@ -1062,19 +1062,18 @@ def parse_front(text: str) -> tuple[dict[str, str], str]:
     return meta, body.lstrip("\n")
 
 
-def chart_row(steps: list[str]) -> str:
+def chart_row(steps: list[str], arrows: bool = True) -> str:
     items = []
     for index, step in enumerate(steps):
-        arrow = '<span class="chart-arrow" aria-hidden="true"></span>' if index < len(steps) - 1 else ""
+        arrow = '<span class="chart-arrow" aria-hidden="true"></span>' if arrows and index < len(steps) - 1 else ""
         items.append(f'<li><span class="chart-box">{step}</span>{arrow}</li>')
-    return f'<ol class="chart">{"".join(items)}</ol>'
+    kind = "chart" if arrows else "chart chart-choices"
+    return f'<ol class="{kind}">{"".join(items)}</ol>'
 
 
 def flow_block(title: str, steps: list[str], caption: str) -> str:
-    return (
-        f'<div class="flow-wrap"><p class="flow-title">{esc(title)}</p>'
-        f"{chart_row(steps)}<p class=\"flow-note\">{caption}</p></div>"
-    )
+    note = f'<p class="flow-note">{caption}</p>' if caption else ""
+    return f'<div class="flow-wrap"><p class="flow-title">{esc(title)}</p>{chart_row(steps)}{note}</div>'
 
 
 def reading_flow(rendered: str, locale: str) -> str:
@@ -1094,39 +1093,20 @@ def reading_flow(rendered: str, locale: str) -> str:
         "ja": "読む順",
         "ko": "읽는 순서",
     }
-    notes = {
-        "zh-Hant": "與下面的編號清單相同。",
-        "zh-Hans": "与下面的编号清单相同。",
-        "en": "The same order as the numbered list below.",
-        "ja": "下の番号リストと同じ順です。",
-        "ko": "아래 번호 목록과 같은 순서입니다.",
-    }
-    return flow_block(titles[locale], steps, esc(notes[locale]))
+    return flow_block(titles[locale], steps, "")
 
 
 def claim_flow(locale: str) -> str:
     labels = {
-        "zh-Hant": ("如何讀一條主張", "官方", "第三方", "尚未確認", "待研究", "待核實", "待整理", "收件匣三項不是官方或第三方。定義見本頁。"),
-        "zh-Hans": ("如何读一条主张", "官方", "第三方", "尚未确认", "待研究", "待核实", "待整理", "收件匣三项不是官方或第三方。定义见本页。"),
-        "en": ("How to read a claim", "Official", "Third-party", "Unconfirmed", "To research", "To verify", "To file", "The inbox three are not Official or Third-party. Defined on this page."),
-        "ja": ("主張の読み方", "公式", "第三者", "未確認", "調査待ち", "照合待ち", "整理待ち", "受信箱の三つは公式でも第三者でもありません。定義はこのページにあります。"),
-        "ko": ("주장을 읽는 법", "공식", "제3자", "미확인", "조사 대기", "확인 대기", "정리 대기", "보관함의 셋은 공식도 제3자도 아닙니다. 정의는 이 페이지에 있습니다."),
+        "zh-Hant": ("如何讀一條主張", "官方", "第三方", "尚未確認", "待研究", "待核實", "待整理", "待研究、待核實、待整理是主張的狀態，不是官方或第三方。"),
+        "zh-Hans": ("如何读一条主张", "官方", "第三方", "尚未确认", "待研究", "待核实", "待整理", "待研究、待核实、待整理是主张的状态，不是官方或第三方。"),
+        "en": ("How to read a claim", "Official", "Third-party", "Unconfirmed", "To research", "To verify", "To file", "To research, to verify, and to file are statuses of claims. They are not Official or Third-party."),
+        "ja": ("主張の読み方", "公式", "第三者", "未確認", "調査待ち", "照合待ち", "整理待ち", "調査待ち、照合待ち、整理待ちは主張の状態であり、公式でも第三者でもありません。"),
+        "ko": ("주장을 읽는 법", "공식", "제3자", "미확인", "조사 대기", "확인 대기", "정리 대기", "조사 대기, 확인 대기, 정리 대기는 주장의 상태이며, 공식도 제3자도 아닙니다."),
     }
     title, official, third, unconfirmed, research, verify, organize, note = labels[locale]
-    claim_steps = {
-        "zh-Hant": [f"已打開官方頁 → {official}", f"媒體、wiki、Reddit 或 X → {third}", f"未在已打開來源，或未在遊戲內核對 → {unconfirmed}"],
-        "zh-Hans": [f"已打开官方页 → {official}", f"媒体、wiki、Reddit 或 X → {third}", f"未在已打开来源，或未进游戏核对 → {unconfirmed}"],
-        "en": [f"Opened official page → {official}", f"Press, wiki, Reddit, or X → {third}", f"Not in an opened source, or not checked in-game → {unconfirmed}"],
-        "ja": [f"公式ページを開いた → {official}", f"媒体、wiki、Reddit、X → {third}", f"開いた出典にない、またはゲーム内未照合 → {unconfirmed}"],
-        "ko": [f"공식 페이지를 열음 → {official}", f"언론, 위키, Reddit, X → {third}", f"연 출처에 없거나 게임 안 미대조 → {unconfirmed}"],
-    }[locale]
-    inbox_steps = {
-        "zh-Hant": [f"有線索，尚未調查 → {research}", f"已打開來源，尚未確認 → {verify}", f"有用，尚未寫進章節 → {organize}"],
-        "zh-Hans": [f"有线索，尚未调查 → {research}", f"已打开来源，尚未确认 → {verify}", f"有用，尚未写进章节 → {organize}"],
-        "en": [f"A lead, not yet investigated → {research}", f"Source opened, not confirmed → {verify}", f"Useful, not yet filed → {organize}"],
-        "ja": [f"手がかりがあり未調査 → {research}", f"出典は開いたが未確認 → {verify}", f"有用だが節に未記載 → {organize}"],
-        "ko": [f"단서가 있으나 미조사 → {research}", f"출처는 열었으나 미확인 → {verify}", f"유용하지만 절에 없음 → {organize}"],
-    }[locale]
+    claim_steps = [official, third, unconfirmed]
+    inbox_steps = [research, verify, organize]
     inbox_label = {
         "zh-Hant": "尚未確認的主張（不是已核實的正文）",
         "zh-Hans": "尚未确认的主张（不是已核实的正文）",
@@ -1136,9 +1116,9 @@ def claim_flow(locale: str) -> str:
     }[locale]
     return (
         f'<div class="flow-wrap"><p class="flow-title">{esc(title)}</p>'
-        f"{chart_row([esc(step) for step in claim_steps])}"
+        f"{chart_row([esc(step) for step in claim_steps], arrows=False)}"
         f'<p class="flow-title">{esc(inbox_label)}</p>'
-        f"{chart_row([esc(step) for step in inbox_steps])}"
+        f"{chart_row([esc(step) for step in inbox_steps], arrows=False)}"
         f'<p class="flow-note">{esc(note)}</p></div>'
     )
 
@@ -1605,10 +1585,13 @@ def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, in
     panels: list[tuple[str, str]] = []
 
     start_chart = reading_flow(bits["start_html"], locale) if prefix == "home" else ""
+    start_rest = bits["start_html"]
+    if start_chart:
+        start_rest = re.sub(r"<ol>.*?</ol>", "", start_rest, count=1, flags=re.S)
     start = (
         f'<p class="acc-source">{esc(bits["start_title"])}</p>'
         f"{start_chart}"
-        f'<div class="prose">{bits["start_html"]}</div>'
+        f'<div class="prose">{start_rest}</div>'
     )
     panels.append(("start", start))
 
@@ -1718,7 +1701,18 @@ def glossary_tag(locale: str) -> str:
     data = json.loads((CONTENT / "glossary.json").read_text(encoding="utf-8"))
     terms = []
     for entry in data["terms"]:
-        forms = [form for form in entry["forms"] if form["locale"] == locale]
+        forms = []
+        for form in entry["forms"]:
+            if form["locale"] != locale:
+                continue
+            forms.append(
+                {
+                    "official": form["official"],
+                    "source": public_steam_url(form["source"]),
+                    "source_label": form.get("source_label", ""),
+                    "explanation": form.get("explanation", ""),
+                }
+            )
         distinct = [form for form in forms if form["official"].casefold() != entry["en"].casefold()]
         mark = bool(distinct) or len(forms) > 1
         terms.append({"en": entry["en"], "mark": mark, "forms": forms if mark else []})
@@ -1851,7 +1845,7 @@ OFFICIAL_COPY = {
         "comp": "競技：單位強度與克制",
         "announce": "其他官方公告",
         "patch_word": "更新說明",
-        "empty_patch": "目前尚未核實到官方遊戲更新說明。下面只列已打開的官方公告。",
+        "empty_patch": "目前尚未核實到官方遊戲更新說明。下面只列其他官方公告。",
         "empty_units": "尚未有已核實資料。",
         "unit_cols": ("單位", "派系", "最近官方更新", "判定", "原文要旨", "來源"),
         "third": "第三方強度／梯隊",
@@ -1868,7 +1862,7 @@ OFFICIAL_COPY = {
         "comp": "竞技：单位强度与克制",
         "announce": "其他官方公告",
         "patch_word": "更新说明",
-        "empty_patch": "目前尚未核实到官方游戏更新说明。下面只列已打开的官方公告。",
+        "empty_patch": "目前尚未核实到官方游戏更新说明。下面只列其他官方公告。",
         "empty_units": "尚未有已核实资料。",
         "unit_cols": ("单位", "阵营", "最近官方更新", "判定", "原文要旨", "来源"),
         "third": "第三方强度／梯队",
@@ -1885,7 +1879,7 @@ OFFICIAL_COPY = {
         "comp": "Competitive: unit strength and counters",
         "announce": "Other official announcement",
         "patch_word": "Update note",
-        "empty_patch": "No official game update note has been verified yet. The list below is opened official announcements only.",
+        "empty_patch": "No official game update note has been verified yet. The list below is other official announcements.",
         "empty_units": "No verified data yet.",
         "unit_cols": ("Unit", "Faction", "Latest official update", "Reading", "What the note says", "Source"),
         "third": "Third-party strength / tier",
@@ -1902,7 +1896,7 @@ OFFICIAL_COPY = {
         "comp": "対戦：ユニットの強さと相性",
         "announce": "その他の公式告知",
         "patch_word": "更新説明",
-        "empty_patch": "公式のゲーム更新説明は、まだ確認できていません。下は開いた公式告知だけです。",
+        "empty_patch": "公式のゲーム更新説明は、まだ確認できていません。下はその他の公式告知です。",
         "empty_units": "確認できた資料はまだありません。",
         "unit_cols": ("ユニット", "勢力", "最近の公式更新", "判定", "原文の要旨", "出典"),
         "third": "第三者の強度／ティア",
@@ -1919,7 +1913,7 @@ OFFICIAL_COPY = {
         "comp": "경쟁: 유닛 강도와 상성",
         "announce": "다른 공식 공지",
         "patch_word": "업데이트 설명",
-        "empty_patch": "공식 게임 업데이트 설명은 아직 확인하지 못했습니다. 아래는 연 공식 공지만입니다.",
+        "empty_patch": "공식 게임 업데이트 설명은 아직 확인하지 못했습니다. 아래는 다른 공식 공지입니다.",
         "empty_units": "확인된 자료가 아직 없습니다.",
         "unit_cols": ("유닛", "진영", "최근 공식 업데이트", "판정", "원문 요지", "출처"),
         "third": "제3자 강도／티어",
@@ -1933,6 +1927,34 @@ OFFICIAL_COPY = {
 
 def steam_news_url(gid: str) -> str:
     return f"https://store.steampowered.com/news/app/2272360/view/{gid}"
+
+
+def public_steam_url(url: str) -> str:
+    text = url.strip()
+    app = re.search(r"https://store\.steampowered\.com/api/appdetails\?(\S+)", text)
+    if app:
+        query = app.group(1)
+        appid = re.search(r"appids=(\d+)", query)
+        lang = re.search(r"(?:^|&)l=([A-Za-z]+)", query)
+        if appid:
+            page = f"https://store.steampowered.com/app/{appid.group(1)}/"
+            return page + (f"?l={lang.group(1)}" if lang else "")
+    package = re.search(r"https://store\.steampowered\.com/api/packagedetails\?(\S+)", text)
+    if package:
+        query = package.group(1)
+        package_id = re.search(r"packageids=(\d+)", query)
+        lang = re.search(r"(?:^|&)l=([A-Za-z]+)", query)
+        if package_id:
+            page = f"https://store.steampowered.com/sub/{package_id.group(1)}/"
+            return page + (f"?l={lang.group(1)}" if lang else "")
+    return text
+
+
+def entry_url(item: dict) -> str:
+    url = str(item.get("url") or "").strip()
+    if url:
+        return url
+    return steam_news_url(str(item.get("gid") or ""))
 
 
 def load_patch_entries() -> list[dict]:
@@ -1962,7 +1984,7 @@ def official_panel(locale: str) -> str:
         f'<p class="official-when"><time datetime="{esc(shown["at"])}">{esc(when)}</time></p>'
         f'<h2>{esc(shown["title"])}</h2>'
         f"{kind_line}"
-        f'<p><a href="{steam_news_url(shown["gid"])}">Steam</a> '
+        f'<p><a href="{esc(entry_url(shown))}">Steam</a> '
         f'<a href="{page_url(locale, "official-updates")}">{esc(copy["page"])}</a></p>'
         f"</section>"
     )
@@ -1982,7 +2004,7 @@ def render_official_updates(locale: str) -> tuple[str, str]:
     for item in entries:
         kind = copy["patch_word"] if item.get("kind") == "patch" else copy["announce"]
         lines.append(f'- {format_hk(item["at"], locale)}{sep}{item["title"]}{sep}{kind}')
-        lines.append(f'  {source_label}{colon}{steam_news_url(item["gid"])}')
+        lines.append(f'  {source_label}{colon}{entry_url(item)}')
         lines.append("")
     body, note = lift_sources("\n".join(lines), locale)
     return render_md(body, locale), note
@@ -2019,7 +2041,7 @@ def render_competitive(locale: str) -> tuple[str, str]:
         third_html = "<ul>" + "".join(
             f'<li>{esc(str(row.get("source_name", "")))} '
             f'<a href="{esc(str(row.get("url", "")))}">{esc(str(row.get("url", "")))}</a> '
-            f'{esc(str(row.get("opened", "")))} {esc(str(row.get("note", "")))}</li>'
+            f'{esc(str(row.get("note", "")))}</li>'
             for row in third_rows
         ) + "</ul>"
     else:
@@ -2032,9 +2054,8 @@ def render_competitive(locale: str) -> tuple[str, str]:
         ) + "</ul>"
     else:
         counter_html = f"<p>{esc(copy['counter_note'])}</p>"
-    lead = "" if rows else f"<p>{esc(copy['empty_units'])}</p>"
     html_body = (
-        f"{lead}{table}"
+        f"{table}"
         f"<h2>{esc(copy['third'])}</h2>{third_html}"
         f"<h2>{esc(copy['counter'])}</h2>{counter_html}"
     )
@@ -2520,7 +2541,17 @@ def self_check(pages: dict, archive: dict) -> None:
     assert 'class="chart"' not in (DIST / "zh-Hant" / "commanders-equipment" / "index.html").read_text(encoding="utf-8")
     assert (DIST / "zh-Hant" / "official-updates" / "index.html").exists()
     assert (DIST / "zh-Hant" / "competitive" / "index.html").exists()
-    assert "尚未有已核實資料" in (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
+    comp = (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
+    article = comp.split("<article", 1)[-1]
+    assert article.count("尚未有已核實資料") == 1
+    for loc in ("zh-Hant", "zh-Hans"):
+        page = (DIST / loc).rglob("*.html")
+        colloquial = []
+        for path in page:
+            text = path.read_text(encoding="utf-8")
+            if re.search(r"[嘅咗冇唔]|(?<!關)係|讲的系|講的系|这些系|這些系", text):
+                colloquial.append(str(path.relative_to(DIST)))
+        assert not colloquial, colloquial[:8]
     forbidden = (
         "/workspace",
         "raw/fandom",
@@ -2528,10 +2559,23 @@ def self_check(pages: dict, archive: dict) -> None:
         "ISteamNews",
         "PullPush",
         "本輪打開",
+        "打開時",
+        "已打開來源",
         "核實方法",
         "建站說明",
         "研究庫索引",
         "全部頁面（原清單）",
+        "收件匣",
+        "SOURCES.md",
+        "SITE-IA",
+        "api/appdetails",
+        "appids=",
+        "準備解說",
+        "解說必讀",
+        "解說用",
+        "為什麼算新",
+        "講的系",
+        "这些系",
         "appid=",
         "gid=",
     )

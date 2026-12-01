@@ -37,11 +37,11 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## Beginner: officially named characters (no endings)
 
-Besides the opening relationships, official deep dives also confirm Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, and Ahmnok, and that Gorgutz and Guzcutta are already in conflict at the start of the Ork campaign. For the full commander list and the spelling conflict, see [Commanders and equipment](commanders-equipment.md). The “legendary commander / hero” of the Blood Ravens Story Prologue is **not named** on official pages opened; do not fill in Gabriel Angelos.
+Besides the opening relationships, official deep dives also confirm Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, and Ahmnok, and that Gorgutz and Guzcutta are already in conflict at the start of the Ork campaign. For the full commander list and the spelling conflict, see [Commanders and equipment](commanders-equipment.md). The “legendary commander / hero” of the Blood Ravens Story Prologue is **not named** on official published pages; do not fill in Gabriel Angelos.
 
 ## Advanced: wider lore versus this game’s story
 
-**[Unconfirmed / not independently audited]** The time and motive above are treated as **official game-story** wording from opened KING Art / Deep Silver pages. This pack did not separately open a Games Workshop / Warhammer Community / Black Library primary timeline text to check whether the Great Rift, Kronus, Dark Crusade, and “about 200 years / decades later” match tabletop lore. Do not treat a fan wiki as official lore.
+**[Unconfirmed / not independently audited]** The time and motive above are treated as **official game-story** wording from KING Art / Deep Silver pages. This pack did not separately open a Games Workshop / Warhammer Community / Black Library primary timeline text to check whether the Great Rift, Kronus, Dark Crusade, and “about 200 years / decades later” match tabletop lore. Do not treat a fan wiki as official lore.
 
 Ending or boss spoilers circulating on social media are not repeated in this pack.
 
