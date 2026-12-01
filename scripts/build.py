@@ -1115,15 +1115,15 @@ def claim_flow(locale: str) -> str:
         "ko": "하나의 주장",
     }[locale]
     arrow = '<span class="chart-arrow" aria-hidden="true"></span>'
-    statuses = "".join(
-        f'<div class="class-row">{arrow}<span class="chart-box">{esc(name)}</span></div>'
-        for name in (research, verify, organize)
-    )
+
+    def branch_row(name: str) -> str:
+        return f'<div class="class-row">{arrow}<span class="chart-box">{esc(name)}</span></div>'
+
+    statuses = "".join(branch_row(name) for name in (research, verify, organize))
     branches = (
-        f'<div class="class-row">{arrow}<span class="chart-box">{esc(official)}</span></div>'
-        f'<div class="class-row">{arrow}<span class="chart-box">{esc(third)}</span></div>'
-        f'<div class="class-row">{arrow}<span class="chart-box">{esc(unconfirmed)}</span>'
-        f'<div class="class-split">{statuses}</div>'
+        f'<div class="class-branch">{branch_row(official)}</div>'
+        f'<div class="class-branch">{branch_row(third)}</div>'
+        f'<div class="class-branch">{branch_row(unconfirmed)}<div class="class-split">{statuses}</div></div>'
     )
     return (
         f'<div class="flow-wrap class-flow"><p class="flow-title">{esc(title)}</p>'

@@ -389,10 +389,23 @@
       }
     }
     if (!chosen) {
-      chosen = { top: block.top - height - gap, left: left };
+      var above = { top: block.top - height - gap, left: left };
+      chosen = hits(above.top, above.left) ? { top: 8, left: minLeft } : above;
+      if (hits(chosen.top, chosen.left)) chosen = above;
     }
     pop.style.top = chosen.top + "px";
     pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
+  }
+
+  function inBridge(x, y) {
+    if (!current || pop.hidden) return false;
+    var termBox = current.getBoundingClientRect();
+    var popBox = pop.getBoundingClientRect();
+    var left = Math.min(termBox.left, popBox.left) - 16;
+    var right = Math.max(termBox.right, popBox.right) + 16;
+    var top = Math.min(termBox.top, popBox.top) - 16;
+    var bottom = Math.max(termBox.bottom, popBox.bottom) + 16;
+    return x >= left && x <= right && y >= top && y <= bottom;
   }
 
   function openPop(term) {
@@ -461,7 +474,18 @@
     if (!term) return;
     var to = e.relatedTarget;
     if (to && ((term.contains && term.contains(to)) || pop.contains(to))) return;
-    closeTimer = window.setTimeout(closePop, 180);
+    closeTimer = window.setTimeout(closePop, 420);
+  });
+  document.addEventListener("mousemove", function (e) {
+    if (coarse || pop.hidden || !current) return;
+    var onTerm = current.contains && current.contains(e.target);
+    var onPop = pop.contains(e.target);
+    if (onTerm || onPop || inBridge(e.clientX, e.clientY)) {
+      window.clearTimeout(closeTimer);
+      closeTimer = 0;
+      return;
+    }
+    if (!closeTimer) closeTimer = window.setTimeout(closePop, 180);
   });
   pop.addEventListener("mouseenter", function () { window.clearTimeout(closeTimer); });
   pop.addEventListener("mouseleave", function () { closeTimer = window.setTimeout(closePop, 180); });
