@@ -752,3 +752,122 @@
     apply();
   });
 })();
+
+(function () {
+  "use strict";
+
+  function painterCount(el, shown, total) {
+    var template = el.getAttribute("data-template") || "{shown} / {total}";
+    el.textContent = template
+      .replace(/\{shown\}/g, String(shown))
+      .replace(/\{total\}/g, String(total));
+  }
+
+  // Army Painter: Copy Share Code / Hex, Community Faction Filter, and Lightbox
+  document.addEventListener("click", function (e) {
+    var copyBtn = e.target.closest ? e.target.closest("[data-copy-text]") : null;
+    if (copyBtn) {
+      var val = copyBtn.getAttribute("data-copy-text") || "";
+      var labelEl = copyBtn.querySelector("[data-copy-label]");
+      var orig = labelEl ? labelEl.textContent : copyBtn.textContent;
+      var doneText = copyBtn.getAttribute("data-copied-label") || "Copied";
+      function markCopied() {
+        copyBtn.classList.add("is-copied");
+        if (labelEl) labelEl.textContent = doneText;
+        else copyBtn.textContent = doneText;
+        window.setTimeout(function () {
+          copyBtn.classList.remove("is-copied");
+          if (labelEl) labelEl.textContent = orig;
+          else copyBtn.textContent = orig;
+        }, 1400);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(markCopied).catch(markCopied);
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = val;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (err) {}
+        document.body.removeChild(ta);
+        markCopied();
+      }
+      return;
+    }
+
+    var shotBtn = e.target.closest ? e.target.closest("[data-painter-shot]") : null;
+    if (shotBtn) {
+      var dlg = document.getElementById("painter-lightbox");
+      var img = dlg ? dlg.querySelector("img") : null;
+      var cap = dlg ? dlg.querySelector("[data-lightbox-cap]") : null;
+      if (dlg && img) {
+        img.src = shotBtn.getAttribute("data-painter-shot") || "";
+        img.alt = shotBtn.getAttribute("data-painter-cap") || "";
+        if (cap) cap.textContent = shotBtn.getAttribute("data-painter-cap") || "";
+        if (typeof dlg.showModal === "function") dlg.showModal();
+      }
+    }
+  });
+
+  var pDlg = document.getElementById("painter-lightbox");
+  if (pDlg) {
+    pDlg.addEventListener("click", function (e) {
+      if (e.target === pDlg || (e.target.closest && e.target.closest("[data-lightbox-close]"))) {
+        pDlg.close();
+      }
+    });
+  }
+
+  document.querySelectorAll("[data-painter-filters]").forEach(function (root) {
+    var scope = root.closest("section") || document;
+    var cards = Array.prototype.slice.call(scope.querySelectorAll(".community-card"));
+    if (!cards.length) return;
+    var emptyEl = scope.querySelector("[data-painter-empty]");
+    var countEl = root.querySelector("[data-painter-count]");
+    var input = root.querySelector("#painter-filter-q");
+    var faction = "all";
+
+    function setActive(val) {
+      root.querySelectorAll("[data-pf-faction]").forEach(function (btn) {
+        var on = btn.getAttribute("data-pf-faction") === val;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function apply() {
+      var q = input ? input.value.trim().toLowerCase() : "";
+      var shown = 0;
+      cards.forEach(function (card) {
+        var okF = faction === "all" || card.getAttribute("data-faction") === faction;
+        var hay = (card.getAttribute("data-search") || "").toLowerCase();
+        var okQ = !q || hay.indexOf(q) !== -1;
+        if (okF && okQ) {
+          card.removeAttribute("hidden");
+          shown += 1;
+        } else {
+          card.setAttribute("hidden", "");
+        }
+      });
+      if (emptyEl) {
+        if (shown === 0) emptyEl.removeAttribute("hidden");
+        else emptyEl.setAttribute("hidden", "");
+      }
+      if (countEl) {
+        painterCount(countEl, shown, cards.length);
+      }
+    }
+
+    root.addEventListener("click", function (e) {
+      var btn = e.target.closest ? e.target.closest("[data-pf-faction]") : null;
+      if (!btn || !root.contains(btn)) return;
+      faction = btn.getAttribute("data-pf-faction") || "all";
+      setActive(faction);
+      apply();
+    });
+    if (input) input.addEventListener("input", apply);
+    apply();
+  });
+})();

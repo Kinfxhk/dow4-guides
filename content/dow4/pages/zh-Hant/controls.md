@@ -9,49 +9,100 @@ updated: 2026-12-01
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。站點說明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-完整的官方熱鍵表尚未公開。上市更新說明已確認一批新熱鍵；其餘按鍵仍來自評測、預覽與社區整理。
+**【官方】** 上市版遊戲內「設定 → 控制」提供三套預設配置：**標準**（《Dawn of War IV》標準配置）、**經典**（承襲經典即時戰略遊戲配置）及**自訂**。以下整理自上市版實機「標準」預設介面。
+
+## 遊戲內「標準」預設快速鍵總覽
+
+**【官方】** 以下按遊戲內「控制」分頁原分類列出預設按鍵（括號內為次要／副鍵）：
+
+### 攝影機
+
+| 功能 | 預設按鍵 |
+|---|---|
+| 逆時針旋轉鏡頭 | `E` |
+| 順時針旋轉鏡頭 | `Q` |
+| 向上／向左／向下／向右捲動鏡頭 | `W`／`A`／`S`／`D`（副鍵：`上`／`左`／`下`／`右`） |
+| 鏡頭自由視角 | `Alt` |
+| 放大／縮小 | `Page Up`／`Page Down` |
+
+### 遊戲與使用者介面
+
+| 功能 | 預設按鍵 |
+|---|---|
+| 選取總部 | `F6` |
+| 選取生產建築 1／2／3 | `F7`／`F8`／`F11` |
+| 選取研究建築 | `F12` |
+| 暫停 | `Pause/Break` |
+| 指令佇列輔助鍵 | `Shift` |
+| 循環切換所選單位 | `Tab` |
+| 建造選單 | `B` |
+| 快速儲存／快速載入 | `F5`／`F9` |
+| 使用策略 1–4（Stratagems） | `F1`、`F2`、`F3`、`F4`（策略 5 預設未綁定） |
+| 後備軍選單 | `X` |
+| 捲動至通知處 | `Space`（空格） |
+
+### 單位快速鍵
+
+| 功能 | 預設按鍵 |
+|---|---|
+| 附編單位 | `V` |
+| 切換單位態勢／戰鬥偏好 | `M`／`N` |
+| 切換戰甲選單 | `U` |
+| 撤退／增援／攻擊移動／停止 | `R`／`T`／`Y`／`C` |
+| 使用能力 1–5 | `F`、`G`、`H`、`J`、`K` |
+| 使用附編能力 1–5 | `Ctrl+F`、`Ctrl+G`、`Ctrl+H`、`Ctrl+J`、`Ctrl+K` |
+
+### 建造、戰甲、建築與後備軍
+
+| 分類 | 功能與預設按鍵 |
+|---|---|
+| 建造選單（建造建築 1–10） | `I`、`O`、`P`、`[`、`]`、`L`、`;`、`'`、`,`、`.` |
+| 戰甲（購買戰甲 1–10） | `I`、`O`、`P`、`[`、`]`、`L`、`;`、`'`、`,`、`.` |
+| 戰甲（購買附編戰甲 1–10） | `Ctrl +` 上述十鍵（`Ctrl+I` 至 `Ctrl+.`） |
+| 建築（生產單位 1–10） | `F`、`G`、`H`、`J`、`K`、`I`、`O`、`P`、`[`、`]` |
+| 建築（開始研究 1–5） | `L`、`;`、`'`、`,`、`.` |
+| 建築（設定集合點／拆除） | `R`／`T` |
+| 建築能力 1–4 | `U`、`I`、`O`、`P` |
+| 後備軍（生產後備軍單位 1–10） | `F`、`G`、`H`、`J`、`K`、`I`、`O`、`P`、`[`、`]` |
 
 ## 上市更新說明
 
-**【官方】** Steam 的 Launch Changelog（2026-12-01，香港時間）確認新增生產（建築、單位）、升級、研究與 Stratagem 熱鍵，並可用 Tab 鍵選擇單位。這不是完整的官方熱鍵手冊或對照表。
+**【官方】** Steam 的 Launch Changelog（2026-12-01，香港時間）確認新增生產（建築、單位）、升級、研究與 Stratagem 熱鍵，並可用 Tab 鍵選擇單位。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
-## 官方概念，以及第三方預覽與評測
+## 官方概念與第三方評測補充
 
 **【官方】** 官網提到掩體、進駐建築、佔領與升級資源點。
 
 **【第三方】** 評測與預覽另外寫到：
 
-| 操作 | 怎麼寫 |
+| 操作 | 評測與預覽記載 |
 |---|---|
-| 技能自動施放 | TechRadar、GamesRadar+：右鍵技能設自動 |
-| 框選敵人 | 單位優先打適性目標（同上） |
-| 人口／補給 | 上限跟供給走，不是固定人數（PC Gamer） |
-| 暫停 | 可以暫停。GamesRadar+ 寫，暫停期間不能下指令或建造 |
-| 跳過任務 | 戰役選單有 Skip Mission。GamesRadar+ 稱沒有後果 |
-| 建造選單 | 該評測寫按 B 打開 |
-| 教程旁白 | GamesRadar+ 寫是 Black Library 的 Jonathan Keeble |
+| 技能自動施放 | TechRadar、GamesRadar+：右鍵點擊技能設為自動施放 |
+| 框選敵人 | 單位優先攻擊適性目標（同上） |
+| 人口／補給 | 上限隨供給資源變動，而非固定人數（PC Gamer） |
+| 暫停限制 | GamesRadar+ 指出暫停期間不能下達指令或建造 |
+| 跳過任務 | 戰役選單設有 Skip Mission（GamesRadar+） |
+| 教程旁白 | GamesRadar+ 記為 Black Library 的 Jonathan Keeble |
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## 第三方整理，上市版尚未確認
+## 測試期與早期整理對照
 
-**【第三方】** allthings.how（更新 2026-11-30）列出 Standard／Classic／Custom 預設，以及 WASD 鏡頭、Ctrl+1–0 編組、F／G／H 技能。
+**【第三方】** allthings.how（2026-11-30）亦列出 `Standard`／`Classic`／`Custom` 配置、WASD 鏡頭與 `Ctrl+1–0` 編組。
 
-**【尚未確認】** Reddit（約 2026-10-30）有玩家依 **Beta** 畫面，質疑缺少鏡頭位置熱鍵、升級子選單熱鍵、全軍選擇。那是測試期的討論，上市版未必相同。
+**【尚未確認】** Reddit（約 2026-10-30）曾有玩家依 **Beta** 畫面質疑缺少鏡頭位置熱鍵或全軍選取；上市版已透過更新補入生產、戰甲、策略與 `Tab` 切換鍵，部分進階編組鍵位仍視實際實裝為準。
 
 來源：https://allthings.how/dawn-of-war-4-controls/
 https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_modern_rts_hotkey/
 
 ## 開發者 AMA 補充
 
-**【官方陳述，第三方轉寫】** AMA 1，Jan：右鍵把技能設成 Auto，以及攻擊矩形。說明見 [如何玩（核心規則）](gameplay-basics.md)。Retreat 即時脫離，但暫時失去控制。
-
-AMA 2，Jan：2025 年 12 月正在做可自訂熱鍵。完整的官方預設表仍未公開。詳見 [開發者 AMA](developer-ama.md)。
+**【官方陳述，第三方轉寫】** AMA 1（Jan）：右鍵設定技能 Auto 與攻擊矩形，說明見 [如何玩（核心規則）](gameplay-basics.md)；Retreat 為即時脫離，但暫時失去控制。AMA 2（Jan）：2025 年 12 月起製作可自訂熱鍵，現已於上市版控制選單實裝。詳見 [開發者 AMA](developer-ama.md)。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

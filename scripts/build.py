@@ -1905,6 +1905,350 @@ def render_inbox(locale: str, sources_note: str = "", data: dict | None = None) 
     return html_body, extend_sources_note(sources_note, ledger["sources"], locale)
 
 
+PAINTER_UI = {
+    "zh-Hant": {
+        "featured_id": "featured-schemes",
+        "featured_h2": "實測配色方案與部位對照（非官方範例）",
+        "featured_note": (
+            "以下 3 套太空死靈配色為玩家於免費塗裝展示版實測整理（非官方設定）。"
+            "注意：基本塗裝面板會隨母方案而異，例如薩雷赫提供 10 個色格（不含護甲 2），"
+            "諾沃赫則提供 11 個色格（含護甲 2）。基本面板提供 50 格預設色盤，而調色盤／進階介面亦支援色輪、HSB 及 Hex 色碼參考。"
+        ),
+        "community_id": "community-codes",
+        "community_h2": "社群分享代碼庫（非官方第三方整理）",
+        "community_note": (
+            "於免費塗裝展示版或正式版選擇派系後，點擊右下角輸入分享代碼（Share Code）即可直接套用以下社群配色。"
+            "下列代碼均整理自公開社群網站與論壇，非官方內建預設。"
+        ),
+        "badge_test": "玩家實測（非官方）",
+        "badge_third": "第三方",
+        "parent": "母方案",
+        "code": "分享代碼",
+        "no_code": "尚未產生分享代碼（依下方色票手動選色）",
+        "copy": "複製",
+        "copied": "已複製",
+        "metallic": "金屬感",
+        "smoothness": "平滑度",
+        "emission": "自發光",
+        "slots_btn": "展開部位色票與 Hex 參考（點擊複製色碼）",
+        "alt_label": "備選",
+        "all": "全部",
+        "search": "搜尋戰團、配色名稱或代碼（例如 x-iIN8、Orks）",
+        "count": "顯示 {shown} / {total} 組",
+        "empty": "沒有符合篩選條件的分享代碼。",
+        "close": "關閉",
+        "cats": {"canon": "正統戰團／王朝", "heresy": "30K／叛變風格", "custom": "原創設計", "parody": "趣味惡搞"},
+    },
+    "zh-Hans": {
+        "featured_id": "featured-schemes",
+        "featured_h2": "实测配色方案与部位对照（非官方示例）",
+        "featured_note": (
+            "以下 3 套太空死灵配色为玩家在免费涂装展示版实测整理（非官方设定）。"
+            "注意：基本涂装面板会随母方案而变化，例如萨雷赫提供 10 个色格（不含护甲 2），"
+            "诺沃赫则提供 11 个色格（含护甲 2）。基本面板提供 50 格预设色盘，调色盘／进阶界面也支持色轮、HSB 及 Hex 色码参考。"
+        ),
+        "community_id": "community-codes",
+        "community_h2": "社区分享代码库（非官方第三方整理）",
+        "community_note": (
+            "在免费涂装展示版或正式版选择阵营后，点击右下角输入分享代码（Share Code）即可直接套用以下社区配色。"
+            "下列代码均整理自公开社区网站与论坛，非官方内置预设。"
+        ),
+        "badge_test": "玩家实测（非官方）",
+        "badge_third": "第三方",
+        "parent": "母方案",
+        "code": "分享代码",
+        "no_code": "尚未生成分享代码（可依下方色票手动选色）",
+        "copy": "复制",
+        "copied": "已复制",
+        "metallic": "金属感",
+        "smoothness": "平滑度",
+        "emission": "自发光",
+        "slots_btn": "展开部位色票与 Hex 参考（点击复制色码）",
+        "alt_label": "备选",
+        "all": "全部",
+        "search": "搜索战团、配色名称或代码（例如 x-iIN8、Orks）",
+        "count": "显示 {shown} / {total} 组",
+        "empty": "没有符合筛选条件的分享代码。",
+        "close": "关闭",
+        "cats": {"canon": "正统战团／王朝", "heresy": "30K／叛变风格", "custom": "原创设计", "parody": "趣味恶搞"},
+    },
+    "en": {
+        "featured_id": "featured-schemes",
+        "featured_h2": "Test colour schemes and zone breakdown (unofficial)",
+        "featured_note": (
+            "These three Necron test schemes were built in the free Painter Demo (unofficial examples). "
+            "Note that Basic Painter slot counts depend on the parent scheme: Szarekhan exposes 10 slots "
+            "(without Armour 2), while Novokh exposes 11 slots (including Armour 2). Basic mode starts from "
+            "a 50-swatch grid, and the colour picker also accepts HSB and Hex values."
+        ),
+        "community_id": "community-codes",
+        "community_h2": "Community share code directory (third-party)",
+        "community_note": (
+            "Pick a faction in the Painter Demo or full game and redeem any code below to load the scheme. "
+            "All codes here are player-shared examples from community databases and forums, not official presets."
+        ),
+        "badge_test": "Player test (unofficial)",
+        "badge_third": "Third-party",
+        "parent": "Parent",
+        "code": "Share code",
+        "no_code": "No code generated yet (apply colours from the swatch list below)",
+        "copy": "Copy",
+        "copied": "Copied",
+        "metallic": "Metallic",
+        "smoothness": "Smoothness",
+        "emission": "Emission",
+        "slots_btn": "Show zone swatches & Hex targets (click to copy)",
+        "alt_label": "Alt",
+        "all": "All",
+        "search": "Filter by chapter, scheme name, or code (e.g. x-iIN8, Orks)",
+        "count": "Showing {shown} / {total} schemes",
+        "empty": "No share codes match the current filter.",
+        "close": "Close",
+        "cats": {"canon": "Canon", "heresy": "30K / Fallen", "custom": "Custom", "parody": "Parody"},
+    },
+    "ja": {
+        "featured_id": "featured-schemes",
+        "featured_h2": "実機テスト配色と部位ガイド（非公式サンプル）",
+        "featured_note": (
+            "以下のネクロン配色 3 例は無料体験版で作成した非公式テスト例です。"
+            "基本ペインターの色枠数は母案により異なり、Szarekhan は 10 枠（装甲 2 なし）、"
+            "Novokh は 11 枠（装甲 2 あり）を表示します。50 色の標準パレットに加え、カラーピッカーで HSB・Hex 指定も参考になります。"
+        ),
+        "community_id": "community-codes",
+        "community_h2": "コミュニティ共有コード集（第三者まとめ）",
+        "community_note": (
+            "体験版または製品版で勢力を選んだ後、右下のコード入力からそのまま読み込めます。"
+            "各コードは海外コミュニティサイトやフォーラムで共有された非公式プリセットです。"
+        ),
+        "badge_test": "実機テスト（非公式）",
+        "badge_third": "第三者",
+        "parent": "母案",
+        "code": "共有コード",
+        "no_code": "共有コード未発行（下のカラー目標を参照）",
+        "copy": "コピー",
+        "copied": "コピー済",
+        "metallic": "金属感",
+        "smoothness": "滑らかさ",
+        "emission": "発光",
+        "slots_btn": "部位スウォッチと Hex 目標を表示（クリックでコピー）",
+        "alt_label": "別案",
+        "all": "すべて",
+        "search": "戦団・配色名・コードで検索（例：x-iIN8、Orks）",
+        "count": "{shown} / {total} 件を表示",
+        "empty": "条件に一致する共有コードはありません。",
+        "close": "閉じる",
+        "cats": {"canon": "正統・王朝", "heresy": "30K・反逆系", "custom": "オリジナル", "parody": "ネタ配色"},
+    },
+    "ko": {
+        "featured_id": "featured-schemes",
+        "featured_h2": "실기 테스트 배색 및 부위 가이드 (비공식 예시)",
+        "featured_note": (
+            "아래 네크론 배색 3종은 무료 체험판에서 테스트한 비공식 예시입니다. "
+            "기본 페인터 슬롯 수는 기준 프리셋에 따라 다르며, Szarekhan은 10칸(장갑 2 없음), "
+            "Novokh는 11칸(장갑 2 포함)을 표시합니다. 50색 기본 팔레트 외에 색상 선택기에서 HSB 및 Hex 참고값을 활용할 수 있습니다."
+        ),
+        "community_id": "community-codes",
+        "community_h2": "커뮤니티 공유 코드 모음 (제3자 정리)",
+        "community_note": (
+            "무료 페인터 체험판이나 정식판에서 진영을 고른 뒤 공유 코드를 입력하면 바로 불러올 수 있습니다. "
+            "아래 코드는 공개 커뮤니티와 포럼에서 공유된 비공식 프리셋입니다."
+        ),
+        "badge_test": "유저 실측(비공식)",
+        "badge_third": "제3자",
+        "parent": "기준 프리셋",
+        "code": "공유 코드",
+        "no_code": "공유 코드 미발급(아래 색상 표 참조)",
+        "copy": "복사",
+        "copied": "복사됨",
+        "metallic": "금속성",
+        "smoothness": "매끄러움",
+        "emission": "자체 발광",
+        "slots_btn": "부위별 색상 표 및 Hex 보기(클릭하여 복사)",
+        "alt_label": "대안",
+        "all": "전체",
+        "search": "챕터, 배색 이름 또는 코드 검색(예: x-iIN8, Orks)",
+        "count": "{shown} / {total}개 표시",
+        "empty": "조건에 맞는 공유 코드가 없습니다.",
+        "close": "닫기",
+        "cats": {"canon": "정통 챕터/왕조", "heresy": "30K/반역풍", "custom": "자작", "parody": "패러디"},
+    },
+}
+
+
+def load_painter_schemes() -> dict:
+    path = CONTENT / "painter-schemes.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or not isinstance(data.get("featured"), list) or not isinstance(data.get("community"), list):
+        raise SystemExit("content/painter-schemes.json must contain featured and community lists")
+    return data
+
+
+def render_painter_gallery(locale: str, sources_note: str = "") -> tuple[str, str, list[tuple[str, str]], str]:
+    ui = PAINTER_UI[locale]
+    data = load_painter_schemes()
+    ledger = new_source_ledger(max_src_number(sources_note))
+
+    def loc(val: object) -> str:
+        if isinstance(val, dict):
+            return str(val.get(locale) or val.get(DEFAULT) or val.get("en") or "")
+        return str(val or "")
+
+    featured_cards = []
+    plain_parts = [ui["featured_h2"], ui["featured_note"], ui["community_h2"], ui["community_note"]]
+    for item in data["featured"]:
+        title = loc(item.get("title"))
+        summary = loc(item.get("summary"))
+        mat_note = loc(item.get("material_note"))
+        parent = loc(item.get("parent_scheme"))
+        code = str(item.get("code") or "").strip()
+        plain_parts.extend([title, summary, mat_note, parent, code])
+
+        if code:
+            code_html = (
+                f'<button type="button" class="code-copy-btn" '
+                f'data-copy-text="{esc(code)}" data-copied-label="{esc(ui["copied"])}">'
+                f'<span>{esc(ui["code"])}: <strong>{esc(code)}</strong></span> '
+                f'<span data-copy-label>{esc(ui["copy"])}</span></button>'
+            )
+        else:
+            code_html = f'<span class="codex-pill">{esc(ui["no_code"])}</span>'
+
+        shots_html = []
+        for img in item.get("images") or []:
+            fname = str(img.get("file") or "")
+            cap = loc(img.get("caption"))
+            src = f"{BASE}/assets/painter/{esc(fname)}"
+            shots_html.append(
+                f'<figure class="scheme-shot">'
+                f'<button type="button" class="scheme-shot-btn" data-painter-shot="{src}" data-painter-cap="{esc(cap)}">'
+                f'<img src="{src}" alt="{esc(cap)}" width="1280" height="720"></button>'
+                f'<figcaption>{esc(cap)}</figcaption></figure>'
+            )
+
+        sliders_html = []
+        for mat in item.get("materials") or []:
+            mlabel = loc(mat.get("label"))
+            m_val = int(mat.get("metallic", 0))
+            s_val = int(mat.get("smoothness", 0))
+            e_val = int(mat.get("emission", 0))
+            sliders_html.append(
+                f'<div class="slider-card"><strong>{esc(mlabel)}</strong>'
+                f'<div class="slider-row"><span>{esc(ui["metallic"])}</span><span class="slider-bar"><i style="width:{m_val}%"></i></span><span class="slider-val">{m_val}%</span></div>'
+                f'<div class="slider-row"><span>{esc(ui["smoothness"])}</span><span class="slider-bar"><i style="width:{s_val}%"></i></span><span class="slider-val">{s_val}%</span></div>'
+                f'<div class="slider-row"><span>{esc(ui["emission"])}</span><span class="slider-bar"><i style="width:{e_val}%"></i></span><span class="slider-val">{e_val}%</span></div>'
+                f'</div>'
+            )
+
+        slots_html = []
+        for sl in item.get("slots") or []:
+            sname = loc(sl.get("slot"))
+            hx = str(sl.get("hex") or "#111111")
+            alt = str(sl.get("alt_hex") or "")
+            snote = loc(sl.get("note"))
+            plain_parts.extend([sname, hx, snote])
+            alt_btn = (
+                f'<button type="button" class="code-copy-btn" data-copy-text="{esc(alt)}" data-copied-label="{esc(ui["copied"])}">'
+                f'<span data-copy-label>{esc(ui["alt_label"])} {esc(alt)}</span></button>'
+                if alt else ""
+            )
+            slots_html.append(
+                f'<div class="slot-item">'
+                f'<span class="slot-swatch" style="background:{esc(hx)}" aria-hidden="true"></span>'
+                f'<div class="slot-info"><div class="slot-top">'
+                f'<span class="slot-name">{esc(sname)}</span>'
+                f'<button type="button" class="code-copy-btn" data-copy-text="{esc(hx)}" data-copied-label="{esc(ui["copied"])}">'
+                f'<span data-copy-label>{esc(hx)}</span></button>{alt_btn}</div>'
+                f'<p class="slot-note">{esc(snote)}</p></div></div>'
+            )
+
+        featured_cards.append(
+            f'<article class="scheme-card" id="scheme-{esc(str(item["id"]))}">'
+            f'<div class="scheme-head"><div>'
+            f'<div class="scheme-meta">'
+            f'{badge_span(ui["badge_test"], "third")}'
+            f'<span class="codex-pill">{esc(faction_label(locale, str(item["faction"])))}</span>'
+            f'<span class="codex-pill">{esc(ui["parent"])}: {esc(parent)}</span>'
+            f'</div><h3>{esc(title)}</h3></div>'
+            f'<div>{code_html}</div></div>'
+            f'<p class="scheme-summary">{esc(summary)}</p>'
+            f'<div class="scheme-shots">{"".join(shots_html)}</div>'
+            f'<p class="painter-note">{esc(mat_note)}</p>'
+            f'<div class="scheme-sliders">{"".join(sliders_html)}</div>'
+            f'<details class="scheme-slots-fold"><summary>{esc(ui["slots_btn"])}</summary>'
+            f'<div class="slot-grid">{"".join(slots_html)}</div></details>'
+            f'</article>'
+        )
+
+    factions_order = ["space-marines", "necrons", "orks", "adeptus-mechanicus"]
+    filter_btns = [f'<button type="button" class="codex-btn is-active" data-pf-faction="all" aria-pressed="true">{esc(ui["all"])}</button>']
+    for fkey in factions_order:
+        filter_btns.append(
+            f'<button type="button" class="codex-btn" data-pf-faction="{esc(fkey)}" aria-pressed="false">{esc(faction_label(locale, fkey))}</button>'
+        )
+
+    comm_items = data["community"]
+    comm_cards = []
+    for row in comm_items:
+        fkey = str(row.get("faction") or "space-marines")
+        cname = loc(row.get("name"))
+        cnote = loc(row.get("note"))
+        ccode = str(row.get("code") or "")
+        cat = str(row.get("category") or "custom")
+        cat_label = ui["cats"].get(cat, cat)
+        credit = str(row.get("credit") or "")
+        url = str(row.get("url") or "")
+        cite = ledger_cite(ledger, url) if url else ""
+        hay = " ".join([cname, cnote, ccode, faction_label(locale, fkey), cat_label, credit])
+        plain_parts.extend([cname, cnote, ccode, credit])
+        comm_cards.append(
+            f'<article class="community-card" data-faction="{esc(fkey)}" data-search="{esc(hay)}">'
+            f'<div><div class="community-top"><h3>{esc(cname)}</h3>'
+            f'<button type="button" class="code-copy-btn" data-copy-text="{esc(ccode)}" data-copied-label="{esc(ui["copied"])}">'
+            f'<strong data-copy-label>{esc(ccode)}</strong></button></div>'
+            f'<p class="codex-pills"><span class="codex-pill">{esc(faction_label(locale, fkey))}</span>'
+            f'<span class="codex-pill">{esc(cat_label)}</span>{badge_span(ui["badge_third"], "third")}</p>'
+            f'<p class="community-note">{esc(cnote)}</p></div>'
+            f'<div class="community-foot"><span>{esc(credit)}</span><span>{cite}</span></div>'
+            f'</article>'
+        )
+
+    count_text = ui["count"].format(shown=len(comm_items), total=len(comm_items))
+    filters_html = (
+        f'<div class="codex-filters" data-painter-filters>'
+        f'<div class="codex-filter-row" role="group">{"".join(filter_btns)}</div>'
+        f'<label class="vh" for="painter-filter-q">{esc(ui["search"])}</label>'
+        f'<input id="painter-filter-q" type="search" autocomplete="off" placeholder="{esc(ui["search"])}">'
+        f'<p class="codex-count" data-painter-count data-template="{esc(ui["count"])}" aria-live="polite">{esc(count_text)}</p>'
+        f'</div>'
+    )
+
+    lightbox = (
+        f'<dialog id="painter-lightbox" class="painter-dialog">'
+        f'<img src="" alt="">'
+        f'<div class="painter-dialog-bar"><span data-lightbox-cap></span>'
+        f'<button type="button" class="painter-dialog-close" data-lightbox-close>{esc(ui["close"])}</button></div>'
+        f'</dialog>'
+    )
+
+    body = (
+        f'<section class="painter-section" id="{ui["featured_id"]}">'
+        f'<h2>{esc(ui["featured_h2"])}</h2>'
+        f'<p class="painter-note">{esc(ui["featured_note"])}</p>'
+        f'<div class="scheme-list">{"".join(featured_cards)}</div>'
+        f'</section>'
+        f'<section class="painter-section" id="{ui["community_id"]}">'
+        f'<h2>{esc(ui["community_h2"])}</h2>'
+        f'<p class="painter-note">{esc(ui["community_note"])}</p>'
+        + filters_html
+        + f'<div class="community-grid">{"".join(comm_cards)}</div>'
+        + f'<p class="codex-empty" data-painter-empty hidden>{esc(ui["empty"])}</p>'
+        + lightbox
+        + "</section>"
+    )
+    h2s = [(ui["featured_id"], ui["featured_h2"]), (ui["community_id"], ui["community_h2"])]
+    return body, extend_sources_note(sources_note, ledger["sources"], locale), h2s, " ".join(plain_parts)
+
+
 def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, index_bits: dict, archive: dict) -> str:
     ui = UI[locale]
     bits = index_bits[locale]
@@ -3191,6 +3535,8 @@ def build() -> None:
     shutil.copy(SRC / "site.css", DIST / "assets" / "site.css")
     shutil.copy(SRC / "site.js", DIST / "assets" / "site.js")
     shutil.copy(SRC / "favicon.svg", DIST / "assets" / "favicon.svg")
+    if (SRC / "painter").exists():
+        shutil.copytree(SRC / "painter", DIST / "assets" / "painter")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     global PAGE_TITLES
@@ -3267,9 +3613,16 @@ def build() -> None:
             )
             crumb = ui["groups"].get(group, "")
             inbox_html = ""
+            painter_html = ""
+            page_h2s = list(page["h2s"])
+            page_plain = page["plain"]
             sources_note = page.get("sources_note", "")
             if slug == "not-yet-confirmed":
                 inbox_html, sources_note = render_inbox(locale, sources_note)
+            elif slug == "army-painter":
+                painter_html, sources_note, p_h2s, p_plain = render_painter_gallery(locale, sources_note)
+                page_h2s.extend(p_h2s)
+                page_plain = f"{page_plain} {p_plain}".strip()
             article = (
                 f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
                 f'<article class="article-card">'
@@ -3277,9 +3630,10 @@ def build() -> None:
                 f'<p class="eyebrow">{esc(crumb)}</p>'
                 f"<h1>{esc(page['title'])}</h1>"
                 + (f'<p class="updated">{esc(ui["updated"])} {esc(page["updated"])}</p>' if page["updated"] else "")
-                + toc_html(page["h2s"], locale)
+                + toc_html(page_h2s, locale)
                 + f'<div class="prose">{page["html"]}</div>'
                 + inbox_html
+                + painter_html
                 + article_end(locale, slug, "dow4", pages, archive, sources_note)
                 + "</article></div></div>"
             )
@@ -3289,7 +3643,7 @@ def build() -> None:
                 shell(
                     locale,
                     f'{page["title"]} · {ui["wordmark"]}',
-                    desc_from(page["plain"]),
+                    desc_from(page_plain),
                     abs_url(page_url(locale, slug)),
                     body,
                     slug,
@@ -3297,7 +3651,7 @@ def build() -> None:
                     False,
                 ),
             )
-            remember(locale, page["title"], page_url(locale, slug), [t for _, t in page["h2s"]], page["plain"], ui["groups"].get(group, group))
+            remember(locale, page["title"], page_url(locale, slug), [t for _, t in page_h2s], page_plain, ui["groups"].get(group, group))
 
         # Archive index (full list in zh-Hant, notice + links elsewhere)
         if locale == "zh-Hant":
@@ -3917,6 +4271,11 @@ def self_check(pages: dict, archive: dict) -> None:
     assert 'class="chart"' in home_zh
     assert 'class="chart"' not in (DIST / "zh-Hant" / "commanders-equipment" / "index.html").read_text(encoding="utf-8")
     assert (DIST / "zh-Hant" / "official-updates" / "index.html").exists()
+    assert (DIST / "assets" / "painter" / "necrons-starfleet-navy-destroyer.jpg").exists()
+    for loc in LOCALES:
+        painter_html = (DIST / loc / "army-painter" / "index.html").read_text(encoding="utf-8")
+        assert "x-iIN8" in painter_html and "sqrUq8" in painter_html, loc
+        assert "featured-schemes" in painter_html and "community-codes" in painter_html, loc
     assert (DIST / "zh-Hant" / "competitive" / "index.html").exists()
     comp = (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
     article = comp.split("<article", 1)[-1]
