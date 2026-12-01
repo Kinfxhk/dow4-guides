@@ -13,6 +13,8 @@ updated: 2026-12-01
 
 兩場都在 2025 年末，距離 2026-12-03 上市約一年。小節裡標了「當時」的，是那天的說法。較後官方頁用字不同時，下面並排寫出，並標日期。
 
+2026 年的 Steam 更新日誌、官方戰場報告與媒體專訪，見 [開發者日誌與專訪](dev-diaries.md)。本頁仍是 2025 年兩場 AMA。
+
 ## 兩場 AMA
 
 - AMA 1：「Dawn of War IV AMA. The developers answer your questions」。轉寫帖標為 2025-10-02 02:40（香港時間）。講者：Grant（Deep Silver 社區團隊）、Jan Theysen（KING Art Creative Director，兼 DoW IV Game Director）、Elliott（KING Art 高級設計師，曾參與 Iron Harvest）。

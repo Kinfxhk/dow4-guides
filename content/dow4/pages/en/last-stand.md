@@ -43,6 +43,12 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 Source: https://game.wiki/dawn-of-war-4/last-stand
 
+## Solo and duo
+
+**[Third-party]** In a post-beta interview, Creative Director Jan Theysen said KING Art is considering adding solo and duo Last Stand play in a future update, possibly with AI teammates. No timeline is promised.
+
+Source: https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
 ## Developer AMA addendum (official statements, third-party transcription)
 
 **[Official statement, third-party transcription]** AMA 2, Elliott: Last Stand would then have fewer playable commanders than the two to four per faction in skirmish / multiplayer, with more of the existing commanders planned after launch. Jan: Last Stand does not have to match lore the way campaigns do.

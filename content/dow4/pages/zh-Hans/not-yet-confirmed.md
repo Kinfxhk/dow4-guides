@@ -18,7 +18,11 @@ updated: 2026-12-01
 - 官方完整战役任务名单、每条线的关数、最优路线，以及有没有星级或额外目标。
 - 完整结局和所有分支后果不写在这里，以免剧透。
 - Blood Ravens Story Prologue 里“传奇指挥官／英雄”的真名。
-- Aftermath 第五阵营的名称和推出日。
+- Aftermath 第五阵营的名称。
+
+**【官方】** Commander Edition 预告已写明档期：Prologue 于 2027 年春季回到 Aurelia（Blood Ravens 失落的母星）；Aftermath 于 2027 年夏季引入一个新的可玩阵营。名称与英雄真名仍见上方。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
 ## 模式
 
@@ -31,7 +35,12 @@ updated: 2026-12-01
 
 **【尚未确认】**
 
-- 官方完整热键表。Beta 里谈过的现代即时战略热键缺口，上市版有没有补上。
+- 官方完整热键手册与对照表。
+
+**【官方】** 上市更新说明已加入生产（建筑、单位）、升级、研究与 Stratagem 热键，以及 Tab 选择单位。完整对照表仍未公开。Beta 里谈过的镜头位置热键、全军选择，该说明没有逐项对应。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
 - 完整单位表、wargear 表、多人平衡表和地图清单。
 - 已确认的彩蛋清单。
 
@@ -40,7 +49,10 @@ updated: 2026-12-01
 **【尚未确认】**
 
 - 官方开卖时间目前是图表，还没有完整的文字时刻表。
-- Metacritic 分数。
+
+**【第三方】** Metacritic PC 评论页已公开。分数见 [评测与评价](reviews.md)。
+
+来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
 
 ## 来源冲突
 

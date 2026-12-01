@@ -67,6 +67,10 @@ Aftermath continues the Kronus story after the main campaign. Warhammer Communit
 Sources: https://store.steampowered.com/sub/1624417/?l=english
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
+**[Official]** The Commander Edition trailer (2026-11-23, Hong Kong time) gives the schedule: the Blood Ravens Story Prologue arrives in **Spring 2027**, and returns to Aurelia, the Blood Ravens' lost homeworld. Aftermath arrives in **Summer 2027**, and introduces a new playable faction. The fifth faction's name, and the Prologue's legendary commander or hero, are still unpublished.
+
+Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
+
 Newer official materials list the following as Year One **free updates**:
 
 - **Crusade Mode**
@@ -89,3 +93,10 @@ Steam also lists Turkish. The FAQ does not.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://store.steampowered.com/app/4759250/?l=english
+
+## Player support
+
+**[Official]** For in-game issues, bugs, crashes, or other technical problems, contact official player support. The launch changelog publishes that link.
+
+Sources: https://to.plaion.com/DOWIVSupport
+https://store.steampowered.com/news/app/2272360/view/1850460852999539

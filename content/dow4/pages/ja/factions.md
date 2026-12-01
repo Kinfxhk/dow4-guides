@@ -18,6 +18,17 @@ updated: 2026-12-01
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
+## 4勢力の対照
+
+下の表は、各勢力の節にすでに書いてある公式の設計意図だけを圧縮したものです。出典は各節に残します。Armor of Contempt は取材であり、「公式の対処方」には入れません。
+
+| 勢力 | 役割 | 中核の仕組み | 公式の対処方 |
+|---|---|---|---|
+| Space Marines | 精鋭で高価。一対一では有利になりやすい | 軌道上の予備から Drop Pod で展開。Thunderhawk Relay で再び動かす | 複数の交戦に分散させ、効率よく消耗させ、資源点、特に Power を奪う |
+| Orks | 物量と、絶え間ない攻勢 | Waaagh! メーター（場の Ork 数と撃破で溜まり、自分で発動）。Waaagh! Banners を多く建てる | 個々のユニット、とくに射撃は強みではない。建物は武装しているが、比較的壊しやすい |
+| Adeptus Mechanicus | 比較的速く、遠距離に強い | Noosphere Network。レベルが高いほど、範囲内のユニットは強く、安くなる | 生産量で勝とうとしない |
+| Necrons | 耐久。戦闘から離れると回復する | Power Matrix と Resurrection Galleries。建物が Matrix を広げ、Dominion が増える | 集中砲火で撃破する。傷つけるだけでは足りない |
+
 ## Space Marines（Blood Ravens と Dark Angels）
 
 精鋭で高価。一対一では有利になりやすい。二つの Chapter は多くのユニットを共有し、差は主に指揮官です。
@@ -38,6 +49,17 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 ### 対するとき
 
 複数の交戦に分散させ、効率よく消耗させ、資源点、特に Power を奪います。
+
+### Armor of Contempt
+
+**【第三者（メディア取材）】** TechRadar によるクリエイティブディレクターへのインタビューです。公式深掘りの対処方ではありません。
+
+- Space Marines が敵を倒すか、分隊員を失うと、Armor of Contempt の Contempt が溜まる。
+- 受けるダメージは、HP の前に Contempt を削る。
+
+出典：https://www.techradar.com/gaming/warhammer-40-000-dawn-of-war-4-creative-director-explains-how-core-40k-tabletop-features-like-armor-of-contempt-were-adapted-to-the-rts-its-not-the-same-mechanic-but-it-does-kind-of-the-same-thing
+
+取材の全文は [開発者日誌・インタビュー](dev-diaries.md)。
 
 ### 二つの Chapter
 
@@ -134,6 +156,17 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
+
+## 発売時にない勢力
+
+**【第三者（メディア取材）】** IGN の Gamescom インタビュー：Chaos は発売時には見送られ、理由は “story reasons”。後のほうが合う。インタビューは Chaos を第五勢力とはしていない。
+
+**【第三者（メディア取材）】** IGN の Year 1 インタビュー：Space Marine の Chapter と Ork の Clan はサブ勢力であり、対等な新勢力ではない。Aftermath の5つ目のプレイアブル勢力は完全な新しい勢力で、インタビューは “big new thing” と呼ぶ。名前は出ていない。同じインタビューは、Year 1 のロードマップが発売後の最初の9か月を覆うと書いている。
+
+出典：https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-year-1-roadmap-new-playable-factions-and-more
+
+取材のメモは [開発者日誌・インタビュー](dev-diaries.md)。
 
 ## 初心者向け
 

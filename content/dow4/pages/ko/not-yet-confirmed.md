@@ -18,7 +18,11 @@ updated: 2026-12-01
 - 공식 전체 임무 목록, 캠페인별 개수, 최적 경로, 별이나 추가 목표의 유무.
 - 결말과 모든 분기 결과는 스포일러를 피하려고 여기 적지 않습니다.
 - Blood Ravens Story Prologue의 「전설적인 커맨더／영웅」 실명.
-- Aftermath 다섯 번째 진영의 이름과 출시일.
+- Aftermath 다섯 번째 진영의 이름.
+
+**【공식】** Commander Edition 예고는 일정을 적었습니다. Prologue는 2027년 봄에 Blood Ravens의 잃어버린 모성 Aurelia로 돌아갑니다. Aftermath는 2027년 여름에 새 플레이 가능 진영을 도입합니다. 이름과 영웅의 실명은 위의 미확인 항목입니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
 ## 모드
 
@@ -31,7 +35,12 @@ updated: 2026-12-01
 
 **【미확인】**
 
-- 공식 전체 단축키 표. 베타에서 나온 현대 RTS 단축키 빈칸이 출시 빌드에서 채워졌는지.
+- 공식 전체 단축키 표.
+
+**【공식】** 출시 변경 기록은 이미 생산（건물, 유닛）, 업그레이드, 연구, Stratagem 단축키와 Tab 유닛 선택을 넣었습니다. 완전한 공식 대조표는 아직 공개되지 않았습니다. 베타에서 나온 카메라 위치 단축키와 전군 선택은, 그 기록이 항목별로 맞추지 않습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
 - 완전한 유닛 표, wargear 표, 멀티 밸런스 표, 맵 목록.
 - 확인된 이스터에그 목록.
 
@@ -40,7 +49,10 @@ updated: 2026-12-01
 **【미확인】**
 
 - 공식 출시 시각은 도표입니다. 완전한 문자 시각표는 아직 없습니다.
-- Metacritic 점수.
+
+**【제3자】** Metacritic PC 평론 페이지가 공개되었습니다. 점수는 [리뷰와 평가](reviews.md).
+
+출처: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
 
 ## 출처가 어긋나는 곳
 

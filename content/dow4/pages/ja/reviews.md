@@ -20,6 +20,7 @@ updated: 2026-12-01
 | GamesRadar+ | 定性。OpenCritic は 4.5／5 | 2026-11-30 |
 | PC Games | 同誌にとって今年最高の RTS。数字の点数なし | 2026-11-30 |
 | OpenCritic | Top Critic Average 84。推薦 96% | 2026-12-01 |
+| Metacritic | Metascore 82（Generally Favorable）。21件：17 好評／85%、3 混合／15%、0 否定 | 2026-12-01 |
 
 ## Steam（ストア表示）
 
@@ -46,6 +47,10 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 集計サイト
 
-**【第三者】** OpenCritic：Top Critic Average **84**、Critics Recommend **96%**。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。プレイヤー評価は20件未満のため非表示（当時 3／20）。Metacritic は公開されていませんでした。
+**【第三者】** OpenCritic：Top Critic Average **84**、Critics Recommend **96%**。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。プレイヤー評価は20件未満のため非表示（当時 3／20）。
 
 出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+
+**【第三者】** Metacritic の PC 批評ページは公開されています。**Metascore 82**（Generally Favorable）。掲載は 21 件：17 件が好評／85%、3 件が混合／15%、否定は 0 件。PC Gamer 93、GamesRadar+ 90、Indigo GEEK 90、GameWatcher 85 を含みます。
+
+出典：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc

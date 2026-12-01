@@ -19,11 +19,13 @@ No mission-by-mission walkthrough, and no endings. The four campaigns are four v
 - Each campaign opens with CGI, backed by in-engine scenes. World-map conversations explain what a choice changes. Units and commanders talk during missions.
 - Official text calls Lion El'Jonson the first playable Warhammer 40,000 Primarch in any video game. The role is small but pivotal, and he is not playable in every mission.
 - In October 2026 the publisher described a preview build: the Astra Militarum / Space Marine prologue, the full Ork and Adeptus Mechanicus campaigns, 30+ missions across branches, and 1v1 Skirmish. That is the preview, not a launch mission list.
+- **[Official]** The Steam launch changelog: a campaign mission unlocks in "Play Mission" once it is available on the Worldmap.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
+https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 ## Third-party (named previews / reviews)
 
@@ -43,6 +45,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 
 Sources: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+
+### IGN interview: Dark Crusade canon
+
+**[Third-party (press interview)]** The IGN Gamescom interview says the Space Marine victory in Dark Crusade is canon. That sentence is from the interview, not from the official section above.
+
+Source: https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+
+The rest of the interview is on [Dev Diaries & Interviews](dev-diaries.md).
 
 ## Third-party (community) / Unconfirmed
 

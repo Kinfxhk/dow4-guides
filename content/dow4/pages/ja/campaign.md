@@ -19,11 +19,13 @@ updated: 2026-12-01
 - 各キャンペーンは CGI で始まり、エンジン内のカットシーンが続きます。ワールドマップの会話が選択の影響を説明し、ミッション中もユニットと指揮官が話します。
 - 公式は Lion El'Jonson を「あらゆるビデオゲームで初めて操作できる Warhammer 40,000 の Primarch」としています。役割は小さいが重要で、すべてのミッションで操作できるわけではありません。
 - 2026年10月の公式説明にあるプレビュー版の範囲は、Astra Militarum／Space Marine のプロローグ、Ork と Adeptus Mechanicus のキャンペーン全編、分岐を合わせて 30+ ミッション、Skirmish の 1v1 です。これはプレビューの範囲であり、発売時の全任務表ではありません。
+- **【公式】** Steam の発売時更新ログ：キャンペーンミッションは、ワールドマップで使えるようになると「Play Mission」でも解除される。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
+https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 ## 第三者（記名プレビュー／レビュー）
 
@@ -43,6 +45,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 
 出典：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+
+### IGN インタビュー：Dark Crusade の正史
+
+**【第三者（メディア取材）】** IGN の Gamescom インタビューは、Dark Crusade における Space Marine の勝利を正史としています。この文は取材のもので、上の公式の節ではありません。
+
+出典：https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+
+取材の残りの文は [開発者日誌・インタビュー](dev-diaries.md)。
 
 ## 第三者（コミュニティ）／未確認
 

@@ -43,6 +43,12 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 出典：https://game.wiki/dawn-of-war-4/last-stand
 
+## ソロと2人
+
+**【第三者】** ベータ後のインタビューで、クリエイティブディレクターの Jan Theysen は、KING Art が将来のアップデートでソロと2人の Last Stand を加えることを検討している、と述べました。AI の味方も一つの可能性です。時期は約束されていません。
+
+出典：https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 
 **【公式発言、第三者の書き起こし】** AMA 2、Elliott：当時の Last Stand で操作できる指揮官は、Skirmish／マルチの勢力あたり2〜4人より少ない予定で、発売後に既存の指揮官を追加するつもりだった。Jan：Last Stand はキャンペーンほど lore に沿う必要はない。

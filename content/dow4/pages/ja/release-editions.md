@@ -67,6 +67,10 @@ Aftermath は本編のあとの Kronus を続けます。Warhammer Community は
 出典：https://store.steampowered.com/sub/1624417/?l=english
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
+**【公式】** Commander Edition 予告（2026-11-23、香港時間）は日程を書いています。Blood Ravens Story Prologue は **2027年春** に届き、Blood Ravens の失われた母星 Aurelia に戻ります。Aftermath は **2027年夏** に届き、新しいプレイ可能な勢力を導入します。第5勢力の名前と、Prologue の伝説的な指揮官／英雄の名前は、まだ公表されていません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1849827110442186
+
 新しい公式案内は、次を Year One の**無料アップデート**として挙げています。
 
 - **Crusade Mode**
@@ -89,3 +93,10 @@ Steam は Turkish も列記します。FAQ にはその行がありません。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://store.steampowered.com/app/4759250/?l=english
+
+## プレイヤーサポート
+
+**【公式】** ゲーム内の問題、不具合、クラッシュ、その他の技術的な問題は、公式プレイヤーサポートへ連絡できます。そのリンクは発売時の更新履歴に載っています。
+
+出典：https://to.plaion.com/DOWIVSupport
+https://store.steampowered.com/news/app/2272360/view/1850460852999539

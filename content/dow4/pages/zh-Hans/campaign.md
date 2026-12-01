@@ -19,11 +19,13 @@ updated: 2026-12-01
 - 各战役以 CGI 开场，辅以游戏引擎过场。世界地图上的对话解释选择后果。任务中，单位与指挥官会说话。
 - Lion El'Jonson 是官方所称「任何电子游戏中首位可玩的 Warhammer 40,000 Primarch」。角色小，但是关键，不是每关可玩。
 - 2026 年 10 月官方说明的预览版范围：Astra Militarum／Space Marine 序章、完整 Ork 与 Adeptus Mechanicus 战役、分支合共 30+ 任务，以及 Skirmish 1v1。这是预览范围，不是上市任务总表。
+- **【官方】** Steam 上市更新日志：战役任务一旦在世界地图上可用，就会在「Play Mission」解锁。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
+https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 ## 第三方（具名预览／评测）
 
@@ -43,6 +45,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 
 来源：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+
+### IGN 专访：Dark Crusade 正史
+
+**【第三方（媒体专访）】** IGN Gamescom 专访称，Dark Crusade 里 Space Marine 的胜利是正史。这句来自专访，不是上面官方段落。
+
+来源：https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+
+专访的其余句子见 [开发者日志与专访](dev-diaries.md)。
 
 ## 第三方（社区）／尚未确认
 

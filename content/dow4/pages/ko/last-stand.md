@@ -43,6 +43,12 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 출처: https://game.wiki/dawn-of-war-4/last-stand
 
+## 솔로와 2인
+
+**【제3자】** 베타 이후 인터뷰에서 크리에이티브 디렉터 Jan Theysen은, KING Art가 이후 업데이트에서 솔로와 2인 Last Stand를 더하는 방안을 검토 중이라고 했습니다. AI 팀원도 하나의 가능성입니다. 일정은 약속되지 않았습니다.
+
+출처: https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 
 **【공식 발언, 제3자 전사】** AMA 2, Elliott: 당시 Last Stand에서 조작할 수 있는 커맨더는 스커미시／멀티의 진영당 2~4명보다 적을 예정이었고, 출시 후 기존 커맨더를 더할 계획이었음. Jan: Last Stand는 캠페인만큼 lore에 맞출 필요가 없음.

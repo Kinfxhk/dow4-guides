@@ -20,6 +20,7 @@ Figures change. The notes below are what the pages showed on 2026-12-01 (Hong Ko
 | GamesRadar+ | Qualitative; OpenCritic lists 4.5/5 | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
 | OpenCritic | Top Critic Average 84; 96% recommend | 2026-12-01 |
+| Metacritic | Metascore 82 (Generally Favorable); 21 reviews: 17 positive / 85%, 3 mixed / 15%, 0 negative | 2026-12-01 |
 
 ## Steam (store display)
 
@@ -46,6 +47,10 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 
 ## Aggregator
 
-**[Third-party]** OpenCritic: Top Critic Average **84**, Critics Recommend **96%**. The page header still shows the wrong release date, Sep 17, 2026. The player score stays hidden until 20 ratings (then 3 / 20). Metacritic was not public.
+**[Third-party]** OpenCritic: Top Critic Average **84**, Critics Recommend **96%**. The page header still shows the wrong release date, Sep 17, 2026. The player score stays hidden until 20 ratings (then 3 / 20).
 
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+
+**[Third-party]** The Metacritic PC critic-reviews page is live: **Metascore 82** (Generally Favorable). It lists 21 critic reviews: 17 positive / 85%, 3 mixed / 15%, 0 negative. Those include PC Gamer 93, GamesRadar+ 90, Indigo GEEK 90, and GameWatcher 85.
+
+Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc

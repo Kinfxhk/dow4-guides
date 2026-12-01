@@ -30,6 +30,12 @@ https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 
+## 上市更新說明
+
+**【官方】** Launch Changelog（2026-12-01，香港時間）新增 Ctrl+C 與 Ctrl+V，用來把所選 3D 模型部件的樣式複製到另一個部件，並改進部件選擇與視覺一致性。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 
 **【官方陳述，第三方轉寫】** AMA 2（2025-12-11 香港時間），Jan：原則上遊戲內所有單位都會在塗裝工具可用，包括 Dark Angels 專屬單位。Elliott：亦計劃自訂個人資料與軍隊。這是上市前的計劃。後來公開的展示版已經有基本與進階兩種工具，以及儲存和分享碼。細節見 [開發者 AMA（官方 Discord，Reddit 轉寫）](developer-ama.md)。

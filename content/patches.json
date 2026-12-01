@@ -5,7 +5,50 @@
       "kind": "announcement",
       "title": "Warhammer 40,000: Dawn of War IV – Commander Edition Out Now",
       "gid": "1850460852999539",
-      "url": "https://store.steampowered.com/news/app/2272360/view/1850460852999539"
+      "url": "https://store.steampowered.com/news/app/2272360/view/1850460852999539",
+      "support_url": "https://to.plaion.com/DOWIVSupport",
+      "highlights": {
+        "zh-Hant": [
+          "生產（建築與單位）、升級、研究與 Stratagems 新增更多熱鍵。",
+          "可用 Tab 鍵選擇單位。",
+          "Skirmish 與多人大廳在 game modifier 變更時會提出警告，房主所作的變更會向所有玩家標示。",
+          "Army Painter 可用 Ctrl+C 與 Ctrl+V，把所選部件的樣式貼到另一部件。",
+          "戰役任務在世界地圖（Worldmap）上可用後，即於 Play Mission 解鎖，不必等完成。",
+          "改善近戰與多人對戰的效能，以及連線不穩時的合作穩定性、讀取存檔後的 AI 行為。"
+        ],
+        "zh-Hans": [
+          "生产（建筑与单位）、升级、研究与 Stratagems 新增更多热键。",
+          "可用 Tab 键选择单位。",
+          "Skirmish 与多人大厅在 game modifier 变更时会提出警告，房主所作的变更会向所有玩家标示。",
+          "Army Painter 可用 Ctrl+C 与 Ctrl+V，把所选部件的样式贴到另一部件。",
+          "战役任务在世界地图（Worldmap）上可用后，即于 Play Mission 解锁，不必等完成。",
+          "改善近战与多人对战的性能，以及连接不稳时的合作稳定性、读取存档后的 AI 行为。"
+        ],
+        "en": [
+          "More hotkeys for production (buildings and units), upgrades, research, and Stratagems.",
+          "Tab selects units.",
+          "Skirmish and multiplayer lobbies warn when a game modifier changes, and the host's changes are highlighted for every player.",
+          "Army Painter can copy a selected part's style onto another part with Ctrl+C and Ctrl+V.",
+          "Campaign missions unlock in Play Mission once they are available on the Worldmap, rather than only after completion.",
+          "Melee and multiplayer performance improved, as did co-op stability on weaker connections and AI behaviour when resuming a save."
+        ],
+        "ja": [
+          "生産（建物とユニット）、アップグレード、研究、Stratagems のホットキーを追加した。",
+          "Tab キーでユニットを選択できる。",
+          "Skirmish とマルチのロビーは、game modifier の変更時に警告し、ホストの変更を全プレイヤーへ強調表示する。",
+          "Army Painter は Ctrl+C と Ctrl+V で、選択したパーツのスタイルを別のパーツへ貼り付けできる。",
+          "キャンペーン任務は、Worldmap で利用可能になった時点で Play Mission に解禁され、完了を待たない。",
+          "近接戦とマルチの性能、不安定な回線での協力の安定性、セーブ再開時の AI 行動を改善した。"
+        ],
+        "ko": [
+          "생산(건물과 유닛), 업그레이드, 연구, Stratagems 단축키를 추가했다.",
+          "Tab 키로 유닛을 선택할 수 있다.",
+          "Skirmish와 멀티 로비는 game modifier가 바뀌면 경고하고, 호스트의 변경을 모든 플레이어에게 강조 표시한다.",
+          "Army Painter는 Ctrl+C와 Ctrl+V로 선택한 파츠의 스타일을 다른 파츠에 붙여 넣을 수 있다.",
+          "캠페인 임무는 Worldmap에서 사용 가능해지면 완료 전에 Play Mission에서 잠금 해제된다.",
+          "근접전과 멀티 성능, 불안정한 연결에서의 협동 안정성, 세이브 재개 시 AI 행동을 개선했다."
+        ]
+      }
     },
     {
       "at": "2026-11-27T00:04:00+08:00",
@@ -48,6 +91,13 @@
       "title": "Prepare Your Systems for Warhammer 40,000: Dawn of War IV",
       "gid": "1849192144183765",
       "url": "https://store.steampowered.com/news/app/2272360/view/1849192144183765"
+    },
+    {
+      "at": "2026-11-02T00:00:00+08:00",
+      "kind": "announcement",
+      "title": "Closed Beta – Developer Message",
+      "gid": "1847920302247757",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1847920302247757"
     }
   ]
 }

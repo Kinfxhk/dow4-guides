@@ -19,11 +19,13 @@ updated: 2026-12-01
 - 각 캠페인은 CGI로 시작하고, 인엔진 컷신이 이어집니다. 월드맵 대화가 선택의 결과를 설명하고, 임무 중에도 유닛과 커맨더가 말합니다.
 - 공식은 Lion El'Jonson을 「어떤 비디오 게임에서든 처음으로 조작할 수 있는 Warhammer 40,000 Primarch」라고 합니다. 역할은 작지만 중요하며, 모든 임무에서 조작할 수 있는 것은 아닙니다.
 - 2026년 10월 공식 설명이 밝힌 프리뷰 범위는 Astra Militarum／Space Marine 프롤로그, Ork와 Adeptus Mechanicus 캠페인 전체, 분기를 합쳐 30+ 임무, Skirmish 1v1입니다. 프리뷰 범위이며, 출시 임무 총표가 아닙니다.
+- **【공식】** Steam 출시 변경 로그: 캠페인 임무는 월드맵에서 쓸 수 있게 되면 「Play Mission」에서도 잠금이 풀립니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
+https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 ## 제3자（기자 명의 프리뷰／리뷰）
 
@@ -43,6 +45,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 
 출처: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+
+### IGN 인터뷰: Dark Crusade 정사
+
+**【제3자（언론 인터뷰）】** IGN Gamescom 인터뷰는 Dark Crusade에서 Space Marine의 승리를 정사라고 합니다. 이 문장은 인터뷰의 것이며, 위의 공식 절이 아닙니다.
+
+출처: https://www.ign.com/articles/the-big-dawn-of-war-4-interview-how-a-new-developer-took-on-warhammer-40000s-flagship-rts-why-it-returns-to-kronus-and-why-chaos-isnt-here-yet
+
+인터뷰의 나머지 문장은 [개발자 일지 및 인터뷰](dev-diaries.md).
 
 ## 제3자（커뮤니티）／미확인
 

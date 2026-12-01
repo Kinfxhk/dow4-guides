@@ -13,6 +13,8 @@ Both AMAs were held on the official Dawn of War IV Discord. The wording below is
 
 Both sessions are from late 2025, about a year before the 2026-12-03 launch. A line marked "at that time" is what was said that day. Where a later official page uses different wording, the two lines sit together, with dates.
 
+Steam changelogs, official battlefield reports, and 2026 press interviews are on [Dev Diaries & Interviews](dev-diaries.md). This page stays with the two 2025 AMAs.
+
 ## The two sessions
 
 - AMA 1: "Dawn of War IV AMA. The developers answer your questions." The transcription is stamped 2025-10-02 02:40 (Hong Kong time). Speakers: Grant (Deep Silver community team), Jan Theysen (KING Art Creative Director and DoW IV Game Director), Elliott (KING Art senior designer, previously on Iron Harvest).
