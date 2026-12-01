@@ -15,7 +15,7 @@ updated: 2026-12-01
 
 **【公式】と【公式】の表現が食い違います。** 公式ストーリー記事は、出来事を *Dawn of War: Dark Crusade* の約200年後とします。PLAION の宣伝文は「数十年後」（decades later）と書きます。両方を残し、一方を正しいと選ばないでください。これは、引用した KING Art／Deep Silver のページにある、本作の公式ストーリーの文言です。これは引用したページにある、本作の公式ストーリーの文言です。
 
-Great Rift の後、Kronus と一部の Blood Ravens は隔てられます。Cyrus と Jonah は Kronus へ向かいます。公式の一文は新 aspirants を募って戦団を再建すると書き、別の一文は旧来の戦団を探す希望と書きます。両方を並記してください。二人はサブセクター全体を脅かす危険に気づきます。
+Great Rift の後、Kronus と一部の Blood Ravens は隔てられます。Cyrus と Jonah は Kronus へ向かいます。公式の一文は新 aspirants を募って戦団を再建すると書き、別の一文は旧来の戦団を探す希望と書きます。両方を記します。二人はサブセクター全体を脅かす危険に気づきます。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv

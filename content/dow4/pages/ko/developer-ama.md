@@ -16,7 +16,7 @@ updated: 2026-12-01
 - AMA 2 — “Dawn of War 4 second Developer AMA”. 전사 게시 시각은 2025-12-11 05:36（홍콩 시간）. 저장된 본문은 Jan Theysen과 Elliott를 게스트로 두고, 끝에 “From Dawn of War 4 official Discord.”라고 적습니다. 서두에서는 진행자 이름이 분명하지 않습니다.
 출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-두 AMA는 2025년 말이며 2026-12-03 출시보다 약 1년 앞섭니다. 이후 공식 페이지（Deep Silver／Warhammer Community／Steam）의 표현이 다르면 **날짜와 URL을 붙여 양쪽을 남깁니다**. 「당시」（at this time）답을 출시 현황으로 바꾸지 않습니다.
+두 AMA는 2025년 말이며 2026-12-03 출시보다 약 1년 앞섭니다. 이후 공식 페이지（Deep Silver／Warhammer Community／Steam）의 표현이 다르면 **표현이 다를 때는 양쪽을 적고, 각각 날짜를 붙입니다**. 「당시」（at this time）답을 출시 현황으로 바꾸지 않습니다.
 
 ## 초보자 안내
 

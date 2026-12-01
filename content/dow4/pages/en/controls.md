@@ -28,7 +28,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## Third-party (community, unverified)
+## Third-party (community) / Unconfirmed
 
 allthings.how (updated 30 November 2026) lists Standard / Classic / Custom presets, WASD camera movement, Ctrl+1–0 control groups, and F / G / H ability slots. This is unofficial.
 

@@ -28,7 +28,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## 第三方（社區，待核）
+## 第三方（社區）／尚未確認
 
 allthings.how（更新 2026-11-30）列出 Standard／Classic／Custom 預設，以及 WASD 鏡頭、Ctrl+1–0 編組、F／G／H 技能等。屬非官方整理。
 

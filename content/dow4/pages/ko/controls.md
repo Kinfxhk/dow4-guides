@@ -28,7 +28,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## 제3자（커뮤니티, 미검증）
+## 제3자（커뮤니티）／미확인
 
 allthings.how（2026-11-30 갱신）는 Standard／Classic／Custom 프리셋, WASD 카메라, Ctrl+1–0 그룹, F／G／H 기술 칸을 적습니다. 비공식 정리입니다.
 

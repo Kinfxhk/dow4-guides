@@ -16,7 +16,7 @@ updated: 2026-12-01
 - AMA 2：“Dawn of War 4 second Developer AMA”，转写帖标为 2025-12-11 05:36（香港时间）。保存正文以 Jan Theysen 同 Elliott 为嘉宾，结尾写 “From Dawn of War 4 official Discord.” 开场没有清楚点出主持人名。
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-两场 AMA 都在 2025 年末，距离 2026-12-03 上市约一年。若较后官方页（Deep Silver／Warhammer Community／Steam）用字不同，**两边保留，并注日期与 URL**。“当时”（at this time）的答案仍是当时的说法。
+两场 AMA 都在 2025 年末，距离 2026-12-03 上市约一年。若较后官方页（Deep Silver／Warhammer Community／Steam）用字不同，**若用字不同，两边都列出，各自带日期**。“当时”（at this time）的答案仍是当时的说法。
 
 ## 新手入门
 
@@ -52,7 +52,7 @@ updated: 2026-12-01
 
 **【官方陈述，第三方转写】** Jan（AMA 1）：新手和中阶玩家可以右键把技能设成 “Auto”，单位会在合适时机使用。亦可以框选多支己方单位，再在多个敌人上面画“攻击矩形”，单位会从被选敌人中自行选对手。较强玩家仍然可以手动操作，效果可以更好。**【第三方】** 之后的预览／评测（PC Games、TechRadar、GamesRadar+）都写过自动施放与适性集火。官方陈述是这场 AMA；评测只是第三方旁证，不是第二份官方说明书。
 
-**【官方陈述，第三方转写】** Jan（AMA 1）讲近战与 Retreat：近战单位平均伤害较高，以弥补要先靠近；并且可以在近战“绑住”敌人，令较弱远程单位不能随便走开。Combat Director 会尽量让你尽快离开战斗，有大量动画 early-out，但近战绑定仍可能留住模型。**Retreat 会强制即时脱离，但一段时间内你会失去对这些单位的控制。** **【第三方】** GamesRadar+／PC Games 另外写 Space Marines 撤退会返回最近据点。两边保留，不要用评测句取代 AMA 对 Retreat 取舍的说法。
+**【官方陈述，第三方转写】** Jan（AMA 1）讲近战与 Retreat：近战单位平均伤害较高，以弥补要先靠近；并且可以在近战“绑住”敌人，令较弱远程单位不能随便走开。Combat Director 会尽量让你尽快离开战斗，有大量动画 early-out，但近战绑定仍可能留住模型。**Retreat 会强制即时脱离，但一段时间内你会失去对这些单位的控制。** **【第三方】** GamesRadar+／PC Games 另外写 Space Marines 撤退会返回最近据点。两边都列出。评测那句不是 AMA 这句的替代。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
@@ -96,7 +96,7 @@ Necron 深访：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 ### 近战绑定、运输、单位数量、武器
 
-**【官方陈述，第三方转写】** Jan（AMA 1）近战绑定见上面 Retreat。Elliott：当时没有计划可建造的运输单位；各派会有自己独特的快速调动方式。较后官方深访写 Space Marines 的 Drop Pod 同 Thunderhawk Relay——把这些官方页同 AMA“当时无可建造运输”并列。
+**【官方陈述，第三方转写】** Jan（AMA 1）近战绑定见上面 Retreat。Elliott：当时没有计划可建造的运输单位；各派会有自己独特的快速调动方式。较后官方深访写 Space Marines 的 Drop Pod 同 Thunderhawk Relay——这些官方页与 AMA“当时无可建造运输”都列出。
 
 **【官方陈述，第三方转写】** Elliott（AMA 1）：武器配装／选项不计入当时预期上市“超过 100 个单位与建筑”的总数。Jan 补充：若把那些也算进去，大约是 400。这个 400 是转写里的旁白，不是第二个官方单位数。
 

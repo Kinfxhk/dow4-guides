@@ -200,7 +200,7 @@ Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角�
 
 來源：https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction
 
-## 補充
+## 官方熱鍵更新
 
 來源：https://store.steampowered.com/news/app/3556750/view/498330460301034045 https://help.relic.com/hc/en-us/articles/44152746678803-Customizing-Hotkeys-in-Warhammer-40-000-Dawn-of-War-Definitive-Edition
 

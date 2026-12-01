@@ -44,7 +44,7 @@ Steam 商店頁於 2026-12-01（香港時間）所示的用戶評：英文 87% o
 
 Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collection，原版持有者免費升級。DE 與 Anniversary 的價錢／升級折扣，在商店頁未完整摘錄（搜尋曾見新聞稿數字，但 Games Press 要登入、新聞頁未作為公開正本）。標：升級政策細節未能由公開頁完整核實。
 
-## 補充
+## 官方更新說明
 
 來源：https://store.steampowered.com/news/app/3556750/view/498330460301034045 https://store.steampowered.com/news/app/3556750
 

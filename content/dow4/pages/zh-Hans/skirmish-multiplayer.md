@@ -49,7 +49,7 @@ GamesRadar+（2026-11-30）点名四种类型：Annihilation（摧毁敌方 HQ�
 **【官方】** 2v2 Maelstrom PvE（Hard AI）：官方写队伍要“收集并摧毁场上出现的目标”（collect and destroy objectives as they appear）。 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
 
-**【第三方】** GamesRadar+ 点名四种类型：Annihilation（摧毁敌方 HQ）、Maelstrom（抢刷新目标；评测认为是亮点）、Domination（占战略点）、Defense（守家挡波），并提到地图名 Lost Plateau。官方“四种类型”未在公开的官方正文逐一用同一套短名定义。**【官方】对【第三方】：** 官方 Maelstrom 用“收集并摧毁出现的目标”；评测侧重“要比对手先占”。两边并列，不要用评测句取代官方句。
+**【第三方】** GamesRadar+ 点名四种类型：Annihilation（摧毁敌方 HQ）、Maelstrom（抢刷新目标；评测认为是亮点）、Domination（占战略点）、Defense（守家挡波），并提到地图名 Lost Plateau。官方“四种类型”未在公开的官方正文逐一用同一套短名定义。**【官方】对【第三方】：** 官方 Maelstrom 用“收集并摧毁出现的目标”；评测侧重“要比对手先占”。官方 Maelstrom 的说法与评测的说法都列出。
 
 来源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 

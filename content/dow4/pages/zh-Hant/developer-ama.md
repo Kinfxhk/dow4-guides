@@ -16,7 +16,7 @@ updated: 2026-12-01
 - AMA 2：「Dawn of War 4 second Developer AMA」，轉寫帖標為 2025-12-11 05:36（香港時間）。保存正文以 Jan Theysen 與 Elliott 為嘉賓，結尾寫 “From Dawn of War 4 official Discord.” 開場沒有清楚點出主持人名。
 來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**兩邊保留，並註日期與 URL**。「當時」（at this time）的答案仍是當時的說法。
+兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**若用字不同，兩邊都列出，各自帶日期**。「當時」（at this time）的答案仍是當時的說法。
 
 ## 新手入門
 
@@ -52,7 +52,7 @@ updated: 2026-12-01
 
 **【官方陳述，第三方轉寫】** Jan（AMA 1）：新手與中階玩家可以右鍵把技能設成 “Auto”，單位會在合適時機使用。亦可以框選多支己方單位，再在多個敵人上面畫「攻擊矩形」，單位會從被選敵人中自行選對手。較強玩家仍然可以手動操作，效果可以更好。**【第三方】** 之後的預覽／評測（PC Games、TechRadar、GamesRadar+）都寫過自動施放與適性集火。官方陳述是這場 AMA；評測只是第三方旁證，不是第二份官方說明書。
 
-**【官方陳述，第三方轉寫】** Jan（AMA 1）講近戰與 Retreat：近戰單位平均傷害較高，以彌補要先靠近；並且可以在近戰「綁住」敵人，令較弱遠程單位不能隨便走開。Combat Director 會盡量讓你盡快離開戰鬥，有大量動畫 early-out，但近戰綁定仍可能留住模型。**Retreat 會強制即時脫離，但一段時間內你會失去對那些單位的控制。** **【第三方】** GamesRadar+／PC Games 另外寫 Space Marines 撤退會返回最近據點。兩邊保留，不要用評測句取代 AMA 對 Retreat 取捨的講法。
+**【官方陳述，第三方轉寫】** Jan（AMA 1）講近戰與 Retreat：近戰單位平均傷害較高，以彌補要先靠近；並且可以在近戰「綁住」敵人，令較弱遠程單位不能隨便走開。Combat Director 會盡量讓你盡快離開戰鬥，有大量動畫 early-out，但近戰綁定仍可能留住模型。**Retreat 會強制即時脫離，但一段時間內你會失去對那些單位的控制。** **【第三方】** GamesRadar+／PC Games 另外寫 Space Marines 撤退會返回最近據點。兩邊都列出。評測那句不是 AMA 這句的替代。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
@@ -96,7 +96,7 @@ Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-dee
 
 ### 近戰綁定、運輸、單位數量、武器
 
-**【官方陳述，第三方轉寫】** Jan（AMA 1）近戰綁定見上面 Retreat。Elliott：當時沒有計劃可建造的運輸單位；各派會有自己獨特的快速調動方式。較後官方深訪寫 Space Marines 的 Drop Pod 與 Thunderhawk Relay——把這些官方頁與 AMA「當時無可建造運輸」並列。
+**【官方陳述，第三方轉寫】** Jan（AMA 1）近戰綁定見上面 Retreat。Elliott：當時沒有計劃可建造的運輸單位；各派會有自己獨特的快速調動方式。較後官方深訪寫 Space Marines 的 Drop Pod 與 Thunderhawk Relay——這些官方頁與 AMA「當時無可建造運輸」都列出。
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 1）：武器配裝／選項不計入當時預期上市「超過 100 個單位與建築」的總數。Jan 補充：若把那些也算進去，大約是 400。這個 400 是轉寫裡的旁白，不是第二個官方單位數。
 

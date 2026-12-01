@@ -545,10 +545,9 @@ def resolve(href: str, locale: str) -> str:
         return href
     path, _, frag = href.partition("#")
     suffix = f"#{frag}" if frag else ""
-    if path.endswith("SOURCES.md"):
-        return f"{BASE}/zh-Hant/sources/{suffix}"
-    if path.endswith("SITE-IA.md"):
-        return f"{BASE}/zh-Hant/site-notes/{suffix}"
+    name = path.split("/")[-1]
+    if name in ("SOURCES.md", "SITE-IA.md", "research-index.md"):
+        return ""
     if path.endswith(".md"):
         slug = path.split("/")[-1][:-3]
         if slug in {item[0] for item in ARCHIVE}:
@@ -598,9 +597,17 @@ def retitle_filename_links(doc: str, locale: str) -> str:
 
 def rewrite_hrefs(doc: str, locale: str) -> str:
     def repl(match: re.Match[str]) -> str:
-        return f'href="{esc(resolve(html.unescape(match.group(1)), locale))}"'
+        raw = html.unescape(match.group(1))
+        name = raw.split("#", 1)[0].split("?")[0].split("/")[-1]
+        if name in ("SOURCES.md", "SITE-IA.md", "research-index.md"):
+            return 'data-private-link="1"'
+        target = resolve(raw, locale)
+        if not target:
+            return 'data-private-link="1"'
+        return f'href="{esc(target)}"'
 
-    return re.sub(r'href="([^"]+)"', repl, doc)
+    doc = re.sub(r'href="([^"]+)"', repl, doc)
+    return re.sub(r'<a data-private-link="1">([^<]*)</a>', r"\1", doc)
 
 
 def externalize(doc: str) -> str:
@@ -1289,8 +1296,6 @@ def load_archive() -> dict[str, dict]:
         article, h2s = render_article(text, "zh-Hant")
         ui = UI["zh-Hant"]
         banners = f'<p class="callout">{esc(ui["archive_banner"])}</p>'
-        if slug == "research-index":
-            banners += f'<p class="callout">{esc(ui["research_banner"])}</p>'
         if slug == "series-modes":
             banners += series_flow()
         if spoil:
@@ -1317,8 +1322,6 @@ def group_for(slug: str) -> str:
             return gid
     if slug in ("overview", "release-editions", "system-reqs", "index"):
         return "start"
-    if slug in ("sources", "site-notes"):
-        return "reference"
     return "reference"
 
 
@@ -1331,7 +1334,7 @@ def is_open(gid: str, current: str, kind: str) -> bool:
         return True
     if kind == "archive-index" and gid == "archive":
         return True
-    if gid == "reference" and current in ("sources", "site-notes", *REF):
+    if gid == "reference" and current in REF:
         return True
     if current in GROUP_SLUGS.get(gid, []):
         return True
@@ -1414,10 +1417,6 @@ def update_target(entry: dict, locale: str, pages: dict, archive: dict, ui: dict
     if kind == "archive" and slug:
         title = archive[slug]["title"]
         return archive_url(slug), title
-    if slug == "sources":
-        return f"{BASE}/zh-Hant/sources/", ui["sources_label"]
-    if slug == "site-notes":
-        return f"{BASE}/zh-Hant/site-notes/", ui["site_notes_label"]
     if slug:
         return page_url(locale, slug), pages[locale][slug]["title"]
     return "", ""
@@ -1695,8 +1694,6 @@ def langs(locale: str, current: str, kind: str) -> str:
             href = archive_url(current)
         elif kind in ("archive", "archive-index"):
             href = f"{BASE}/{loc}/archive/"
-        elif kind in ("sources", "site-notes"):
-            href = f"{BASE}/{loc}/{current}/"
         else:
             href = page_url(loc, "index")
         cur = ' aria-current="true"' if loc == locale else ""
@@ -1716,9 +1713,6 @@ def alternates(locale: str, current: str, kind: str) -> str:
     elif kind == "archive-index":
         for loc in LOCALES:
             tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(f"{BASE}/{loc}/archive/")}">')
-    elif kind in ("sources", "site-notes"):
-        for loc in LOCALES:
-            tags.append(f'<link rel="alternate" hreflang="{loc}" href="{abs_url(f"{BASE}/{loc}/{current}/")}">')
     else:
         tags.append(f'<link rel="alternate" hreflang="zh-Hant" href="{abs_url(archive_url(current))}">')
     return "\n".join(tags)
@@ -2688,6 +2682,14 @@ def self_check(pages: dict, archive: dict) -> None:
         "마세요",
         "據 Wikipedia 表整理",
         "本頁沒有該評",
+        "不要用",
+        "keep that",
+        "Keep that",
+        "照合してください",
+        "Opened official",
+        "社區，待核",
+        "并注日期与 URL",
+        "並註日期與 URL",
         "為什麼算新",
         "講的系",
         "这些系",
@@ -2711,6 +2713,15 @@ def self_check(pages: dict, archive: dict) -> None:
         if re.search(r"https?://", article):
             bare_urls.append(str(path.relative_to(DIST)))
     assert not bare_urls, bare_urls[:8]
+    dead = []
+    for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.xml")) + list(DIST.rglob("*.json")):
+        text = path.read_text(encoding="utf-8")
+        for needle in ("/sources/", "/site-notes/", "/research-index/"):
+            if needle in text:
+                dead.append(f"{path.relative_to(DIST)}:{needle}")
+    assert not dead, dead[:8]
+    assert not (DIST / "dow4" / "manifest.json").exists()
+    assert "manifest.json" not in "\n".join(str(p.relative_to(DIST)) for p in DIST.rglob("*"))
     published = "\n".join(
         path.read_text(encoding="utf-8")
         for path in list(DIST.rglob("*.html")) + list(DIST.rglob("*.json"))

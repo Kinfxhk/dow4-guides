@@ -32,7 +32,7 @@ Lexicanum 指出 Tartarus 條目含 **Dawn of War 小說系列**劇透。這些�
 - **Martellus**：CR 任務「A Brother's Return」顯示他在 Tyranid 之戰後生還，在 Typhon 陣列求救；Retribution 再作為 Techmarine 英雄。
 - **Indrick Boreale**：Soulstorm 的 Blood Ravens 指揮官。本頁沒有更完整的人物條目。
 
-## 補充
+## 其他人物
 
 - Force Commander Boreale：https://dow.fandom.com/wiki/Lands_of_Solitude 寫他曾受教於 Commander Angelos，並把連隊留在軌道艦隊做 deep strike。
 - Governor-General Vance Stubbs：https://dow.fandom.com/wiki/Dussala_Precinct

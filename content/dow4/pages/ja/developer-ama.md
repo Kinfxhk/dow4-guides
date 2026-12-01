@@ -16,7 +16,7 @@ updated: 2026-12-01
 - AMA 2 — “Dawn of War 4 second Developer AMA”。書き起こし投稿は 2025-12-11 05:36（香港時間）。保存本文は Jan Theysen と Elliott をゲストとし、末尾に “From Dawn of War 4 official Discord.” とあります。冒頭では司会者名が明確ではありません。
 出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-両 AMA は 2025 年末で、2026-12-03 発売の約1年前です。後の公式ページ（Deep Silver／Warhammer Community／Steam）の表現が異なる場合は、**両方を日付と URL 付きで残します**。「当時」（at this time）の回答を、発売時点の事実へ書き換えません。
+両 AMA は 2025 年末で、2026-12-03 発売の約1年前です。後の公式ページ（Deep Silver／Warhammer Community／Steam）の表現が異なる場合は、**用字が異なるときは両方を記し、それぞれ日付を付けます**。「当時」（at this time）の回答を、発売時点の事実へ書き換えません。
 
 ## 初心者向け
 
@@ -52,7 +52,7 @@ updated: 2026-12-01
 
 **【公式発言、第三者の書き起こし】** Jan（AMA 1）：初心者や中級者は能力を右クリックして “Auto” にでき、ユニットは適切なときに使う。複数の自軍を選び、複数の敵の上に「攻撃矩形」を描くと、ユニットはその選択から相手を選ぶ。上手いプレイヤーは手動の方が良い結果を出せる。**【第三者】** 後のプレビュー／レビュー（PC Games、TechRadar、GamesRadar+）も自動発動と適性集中攻撃を報告しています。公式発言はこの AMA であり、報道は第三者の傍証であって、第二の公式マニュアルではありません。
 
-**【公式発言、第三者の書き起こし】** Jan（AMA 1）の近接と Retreat：近接ユニットは平均ダメージが高め（接近の不利を補う）で、近接で敵を「拘束」でき、弱い遠隔ユニットは簡単に離れられない。Combat Director は戦闘離脱をなるべく早くできるよう、多くのアニメーション早期終了を入れているが、拘束でモデルが残る場合もある。**Retreat は即座の離脱を強制するが、しばらくそのユニットの操作を失う。** **【第三者】** GamesRadar+／PC Games は、Space Marines の撤退が最寄りの拠点へ戻ると別に書いています。両方を残し、AMA の Retreat の取捨をレビュー文で置き換えないでください。
+**【公式発言、第三者の書き起こし】** Jan（AMA 1）の近接と Retreat：近接ユニットは平均ダメージが高め（接近の不利を補う）で、近接で敵を「拘束」でき、弱い遠隔ユニットは簡単に離れられない。Combat Director は戦闘離脱をなるべく早くできるよう、多くのアニメーション早期終了を入れているが、拘束でモデルが残る場合もある。**Retreat は即座の離脱を強制するが、しばらくそのユニットの操作を失う。** **【第三者】** GamesRadar+／PC Games は、Space Marines の撤退が最寄りの拠点へ戻ると別に書いています。両方を記します。レビューの文は AMA の Retreat の代わりではありません。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 

@@ -405,111 +405,68 @@
       }
       return rightEdge;
     }
-    var zones = [rect];
-    var lineRight = pushLines(blockEl, true) || rect.right;
-    var follow = blockEl.nextElementSibling;
-    while (follow && follow.getBoundingClientRect().height < 2) follow = follow.nextElementSibling;
-    var followBottom = follow && !/^H[1-6]$/.test(follow.tagName) ? follow.getBoundingClientRect().bottom : block.bottom;
-    var followBox = follow && !/^H[1-6]$/.test(follow.tagName) ? follow.getBoundingClientRect() : null;
-    var sentenceBox = block;
-    var article = blockEl.closest("article") || document.getElementById("content");
-    if (article) {
-      var walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT, null);
-      var textNode;
-      var textRange = document.createRange();
-      while ((textNode = walker.nextNode())) {
-        if (!textNode.nodeValue || !textNode.nodeValue.trim()) continue;
-        if (pop.contains(textNode)) continue;
-        textRange.selectNodeContents(textNode);
-        var textRects = textRange.getClientRects();
-        for (var ti = 0; ti < textRects.length; ti++) {
-          if (textRects[ti].width < 1 || textRects[ti].height < 1) continue;
-          if (textRects[ti].bottom < 0 || textRects[ti].top > window.innerHeight) continue;
-          zones.push(textRects[ti]);
+    var zones = [];
+    var lineRight = rect.right;
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(blockEl);
+      var lines = range.getClientRects();
+      for (var li = 0; li < lines.length; li++) {
+        if (lines[li].width < 1 || lines[li].height < 1) continue;
+        zones.push(lines[li]);
+        if (lines[li].bottom > rect.top - 1 && lines[li].top < rect.bottom + 1) {
+          lineRight = Math.max(lineRight, lines[li].right);
         }
       }
+    } catch (err) {
+      zones.push(block);
     }
+    var follow = blockEl.nextElementSibling;
+    while (follow && follow.getBoundingClientRect().height < 2) follow = follow.nextElementSibling;
+    if (follow && !/^H[1-6]$/.test(follow.tagName)) pushLines(follow, false);
     if (nextHead) zones.push(nextHead.getBoundingClientRect());
     if (prevHead) zones.push(prevHead.getBoundingClientRect());
-    var chrome = document.querySelectorAll("h1, .toc-fold, blockquote.callout, .callout, .site-header");
+    var chrome = document.querySelectorAll(".toc-fold, blockquote.callout, .callout");
     for (var i = 0; i < chrome.length; i++) {
       var chromeBox = chrome[i].getBoundingClientRect();
       if (chromeBox.width > 8 && chromeBox.height > 8) zones.push(chromeBox);
     }
     var edge = 8;
     var maxTop = Math.max(edge, window.innerHeight - height - edge);
-    function fits(top, left) {
-      return top >= edge && top + height <= window.innerHeight - edge && left >= minLeft - 1 && left + width <= window.innerWidth - edge;
-    }
-    function overlapsZones(top, left) {
+    function blocked(top, left) {
+      if (top < edge || top + height > window.innerHeight - edge) return true;
+      if (left < minLeft - 1 || left > window.innerWidth - 48) return true;
       if (side && overlaps(top, left, width, height, side)) return true;
       for (var z = 0; z < zones.length; z++) {
         if (overlaps(top, left, width, height, zones[z])) return true;
       }
       return false;
     }
-    function hits(top, left) {
-      if (!fits(top, left)) return true;
-      return overlapsZones(top, left);
+    function bandRight(top) {
+      var edgeR = lineRight;
+      var bottom = top + height;
+      for (var z = 0; z < zones.length; z++) {
+        var zone = zones[z];
+        if (zone.bottom > top + 1 && zone.top < bottom - 1) edgeR = Math.max(edgeR, zone.right);
+      }
+      return edgeR;
     }
-    var align = Math.min(Math.max(rect.left, minLeft), maxLeft);
-    var preferred = [
-      { top: rect.top, left: lineRight + gap },
-      { top: block.top - height - gap, left: align },
-      { top: followBottom + gap, left: align },
-      { top: followBottom + gap, left: maxLeft }
-    ];
+    var top = Math.max(edge, Math.min(rect.top, maxTop));
+    var beside = { top: top, left: bandRight(top) + gap };
     var chosen = null;
-    for (var c = 0; c < preferred.length; c++) {
-      if (!hits(preferred[c].top, preferred[c].left)) {
-        chosen = preferred[c];
-        break;
-      }
-    }
+    if (!blocked(beside.top, beside.left)) chosen = beside;
     if (!chosen) {
-      var best = null;
-      var bestDist = Infinity;
-      var partial = null;
-      var partialArea = Infinity;
-      var partialDist = Infinity;
-      for (var top = edge; top <= maxTop; top += 16) {
-        for (var left = minLeft; left <= maxLeft; left += 16) {
-          if (!fits(top, left)) continue;
-          var area = 0;
-          var spot = { left: left, right: left + width, top: top, bottom: top + height };
-          for (var z = 0; z < zones.length; z++) {
-            var zone = zones[z];
-            var overlapW = Math.min(spot.right, zone.right) - Math.max(spot.left, zone.left);
-            var overlapH = Math.min(spot.bottom, zone.bottom) - Math.max(spot.top, zone.top);
-            if (overlapW > 0 && overlapH > 0) {
-              var onSentence = zone.top < sentenceBox.bottom && zone.bottom > sentenceBox.top && zone.left < sentenceBox.right && zone.right > sentenceBox.left;
-              var onFollow = followBox && zone.top < followBox.bottom && zone.bottom > followBox.top && zone.left < followBox.right && zone.right > followBox.left;
-              var weight = onSentence || onFollow ? 1e9 : 1;
-              area += overlapW * overlapH * weight;
-            }
-          }
-          if (side && overlaps(top, left, width, height, side)) area += 100000;
-          var dist = Math.abs(top - rect.top) + Math.abs(left - rect.left);
-          if (area === 0 && dist < bestDist) {
-            bestDist = dist;
-            best = { top: top, left: left };
-          }
-          if (area < partialArea || (area === partialArea && dist < partialDist)) {
-            partialArea = area;
-            partialDist = dist;
-            partial = { top: top, left: left };
-          }
-        }
-      }
-      chosen = best || null;
-      if (!chosen) {
-        var beside = { top: rect.top, left: lineRight + gap };
-        if (beside.left < window.innerWidth - 48 && beside.left >= minLeft && beside.top >= edge && beside.top + height <= window.innerHeight - edge && !overlapsZones(beside.top, beside.left)) {
-          chosen = beside;
-        }
-      }
-      chosen = chosen || partial || { top: Math.max(edge, Math.min(rect.top, maxTop)), left: maxLeft };
+      var above = { top: block.top - height - gap, left: Math.min(Math.max(rect.left, minLeft), maxLeft) };
+      if (!blocked(above.top, above.left)) chosen = above;
     }
+    if (!chosen && follow && !/^H[1-6]$/.test(follow.tagName)) {
+      var belowTop = follow.getBoundingClientRect().bottom + gap;
+      var below = { top: belowTop, left: Math.min(Math.max(rect.left, minLeft), maxLeft) };
+      if (!blocked(below.top, below.left) && !(nextHead && overlaps(below.top, below.left, width, height, nextHead.getBoundingClientRect()))) {
+        chosen = below;
+      }
+    }
+    if (!chosen) chosen = beside;
     pop.style.top = Math.max(edge, Math.min(chosen.top, maxTop)) + "px";
     pop.style.left = Math.max(chosen.left, minLeft) + "px";
   }

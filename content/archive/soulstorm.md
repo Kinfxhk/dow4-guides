@@ -19,7 +19,7 @@ Fandom「https://dow.fandom.com/wiki/Soulstorm/Stronghold」是 Space Marine **�
 - https://dow.fandom.com/wiki/Warhammer_40,000:_Dawn_of_War_-_Definitive_Edition — 修訂 2025-08-20
 - https://dow.fandom.com/wiki/Soulstorm/Bonuses
 
-## 補充
+## Boreale 與決定版修補
 
 Lands of Solitude 頁把戰役裡的 Blood Ravens 指揮官寫作 Force Commander Boreale（曾受教於 Angelos）。本頁沒有更完整的人物條目。
 

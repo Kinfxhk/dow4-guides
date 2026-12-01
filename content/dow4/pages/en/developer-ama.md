@@ -16,7 +16,7 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_t
 - AMA 2 — “Dawn of War 4 second Developer AMA”, transcribed as posted 2025-12-11 05:36 (Hong Kong time). The saved selftext presents Jan Theysen and Elliott as the guests and ends “From Dawn of War 4 official Discord.” The host is not clearly named in the opening of that selftext.
 Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **keep both, with dates and URLs**. “At this time” answers are not rewritten as launch facts.
+These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **both wordings are shown, each with its date**. “At this time” answers are not rewritten as launch facts.
 
 ## Beginner
 
@@ -96,7 +96,7 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_t
 
 ### Melee bind, transports, unit count, weapons
 
-**[Official statement, third-party transcription]** Jan (AMA 1): see Retreat above for melee binding. Elliott: no buildable transport units were planned at that time; each faction would have its own unique ways to move units quickly. Later official deep dives describe Space Marine Drop Pods and the Thunderhawk Relay — keep those official pages beside this “no buildable transports at that time” AMA line.
+**[Official statement, third-party transcription]** Jan (AMA 1): see Retreat above for melee binding. Elliott: no buildable transport units were planned at that time; each faction would have its own unique ways to move units quickly. Later official deep dives describe Space Marine Drop Pods and the Thunderhawk Relay — those official pages and this “no buildable transports at that time” AMA line are both shown.
 
 **[Official statement, third-party transcription]** Elliott (AMA 1): weapon loadouts / options do not count toward the “over 100 units and structures” they expected to have in total at launch. Jan added that if those are counted it might be about 400. That 400 is an aside in the transcription, not a second official unit count.
 
