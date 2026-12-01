@@ -1821,3 +1821,52 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   white-space: normal;
   word-break: keep-all;
 }
+
+.pvp-deck-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  margin: 0.6rem 0 1rem;
+  padding: 1rem 1.2rem;
+  background: linear-gradient(120deg, rgba(255, 32, 49, 0.22) 0%, rgba(26, 10, 12, 0.96) 62%, rgba(217, 164, 65, 0.14) 100%);
+  border: 1px solid rgba(255, 32, 49, 0.52);
+  border-left: 4px solid var(--accent);
+  border-radius: 5px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+}
+.pvp-deck-k {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #ffe29e;
+  text-transform: uppercase;
+  margin-bottom: 0.22rem;
+}
+.pvp-deck-t {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #fffbf2;
+}
+.pvp-deck-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1.05rem;
+  background: var(--accent);
+  color: #fffbf2 !important;
+  font-weight: 800;
+  font-size: 0.92rem;
+  text-decoration: none;
+  border-radius: 4px;
+  white-space: nowrap;
+  box-shadow: 0 4px 16px rgba(255, 32, 49, 0.42);
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+.pvp-deck-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.12);
+}

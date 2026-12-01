@@ -3025,7 +3025,23 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
         return html_body, sources_note_html(ledger["sources"], locale)
 
     g = PVP_GUIDE.get(locale, PVP_GUIDE["en"])
+    deck_cta_copy = {
+        "zh-Hant": ("互動簡報模式（16:9 全螢幕）", "開啟《破曉之戰 IV》PVP 互動教學簡報（含 3D 頭像・12 組互動對決・造價差異動畫）", "開啟簡報"),
+        "zh-Hans": ("互动简报模式（16:9 全屏）", "开启《破晓之战 IV》PVP 互动教学简报（含 3D 头像・12 组互动对决・造价差异动画）", "开启简报"),
+        "en": ("Interactive 16:9 Broadcast Deck", "Launch the interactive DoW IV PVP Deck (3D unit portraits, 12-matchup picker, animated cost deltas)", "Open Deck"),
+        "ja": ("16:9 インタラクティブ解説スライド", "DoW IV PVP インタラクティブ解説スライドを開く（3D ポートレート・12 対面ピッカー付き）", "スライドを開く"),
+        "ko": ("16:9 인터랙티브 PVP 덱", "DoW IV PVP 인터랙티브 브리핑 덱 열기 (3D 유닛 초상화・12 매치업 피커 포함)", "덱 열기"),
+    }
+    d_kicker, d_title, d_btn = deck_cta_copy.get(locale, deck_cta_copy["en"])
+    deck_cta = (
+        f'<div class="pvp-deck-cta">'
+        f'<div><span class="pvp-deck-k">{esc(d_kicker)}</span>'
+        f'<p class="pvp-deck-t">{esc(d_title)}</p></div>'
+        f'<a class="pvp-deck-btn" href="{BASE}/pvp-deck/">{esc(d_btn)} &rarr;</a>'
+        f"</div>"
+    )
     banner = (
+        f"{deck_cta}"
         f'<div class="pvp-banner">'
         f'<p class="pvp-banner-title">{esc(g["banner_title"])}</p>'
         f'<p>{esc(g["banner_body"])}</p>'
@@ -3905,6 +3921,8 @@ def build() -> None:
         shutil.copytree(SRC / "painter", DIST / "assets" / "painter")
     if (SRC / "icons").exists():
         shutil.copytree(SRC / "icons", DIST / "assets" / "icons")
+    if (SRC / "pvp-deck").exists():
+        shutil.copytree(SRC / "pvp-deck", DIST / "pvp-deck")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     global PAGE_TITLES
