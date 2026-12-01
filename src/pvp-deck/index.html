@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SC2NOHOPE｜《破曉之戰 IV》PVP 開局・避坑・12 組對位 YouTube 教學簡報</title>
+<style>
+:root {
+  --bg: #0c0405;
+  --bg-panel: rgba(24, 10, 12, 0.88);
+  --bg-card: rgba(31, 13, 16, 0.92);
+  --bg-deep: rgba(14, 5, 6, 0.92);
+  --ink: #fffbf2;
+  --ink-dim: #e2dbd0;
+  --muted: #a69c92;
+  --crimson: #ff2031;
+  --gold: #d9a441;
+  --spm: #4f83bd;
+  --ork: #5b9a5b;
+  --nec: #49b397;
+  --adm: #ff2031;
+  --theme: #ff2031;
+  --line: rgba(255, 251, 242, 0.16);
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-serif: "Noto Serif TC", "Songti TC", Georgia, serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+* { box-sizing: border-box; user-select: none; }
+html, body {
+  margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+/* Ambient Faction-Reactive Glow & Ember Canvas */
+#ember-canvas {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 1; opacity: 0.72;
+}
+.ambient-glow {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(900px 500px at 18% 0%, color-mix(in srgb, var(--theme) 22%, transparent), transparent 65%),
+    radial-gradient(760px 460px at 88% 100%, rgba(217, 164, 65, 0.12), transparent 62%),
+    linear-gradient(180deg, #110506 0%, #090304 100%);
+  transition: background 0.7s ease;
+}
+
+/* Top Broadcast Dock */
+.topbar {
+  position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 0 22px;
+  background: rgba(12, 4, 5, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1.5px solid color-mix(in srgb, var(--theme) 55%, rgba(255,251,242,0.18));
+  transition: transform 0.3s ease, border-color 0.5s ease;
+}
+body.clean-hud .topbar { transform: translateY(-100%); }
+body.clean-hud .edge-nav { opacity: 0.12; }
+body.clean-hud .edge-nav:hover { opacity: 0.92; }
+
+.brand {
+  display: flex; align-items: center; gap: 10px; flex: 0 0 auto;
+  font-weight: 800; font-size: 14px; letter-spacing: 0.08em;
+}
+.brand-bar {
+  width: 5px; height: 22px; background: var(--theme);
+  box-shadow: 0 0 12px var(--theme); transition: background 0.4s ease;
+}
+.brand-sub { color: var(--gold); font-weight: 600; font-size: 12px; opacity: 0.9; }
+
+.nav-pills {
+  display: flex; align-items: center; gap: 5px; overflow-x: auto; scrollbar-width: none;
+}
+.nav-pills::-webkit-scrollbar { display: none; }
+.nav-pill {
+  appearance: none; border: 1px solid rgba(255,251,242,0.16);
+  background: rgba(255,251,242,0.03); color: var(--muted);
+  font-family: var(--font-sans); font-size: 12px; font-weight: 700;
+  padding: 5px 10px; border-radius: 3px; cursor: pointer; white-space: nowrap;
+  transition: all 0.18s ease;
+}
+.nav-pill:hover { color: var(--ink); border-color: rgba(255,251,242,0.4); background: rgba(255,251,242,0.08); }
+.nav-pill.active {
+  color: #fffbf2; border-color: var(--theme);
+  background: color-mix(in srgb, var(--theme) 28%, rgba(18,6,7,0.9));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--theme) 38%, transparent);
+}
+.nav-pill .n-idx { font-family: var(--font-mono); color: var(--gold); margin-right: 4px; }
+
+.top-tools { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.tool-btn {
+  appearance: none; border: 1px solid rgba(255,251,242,0.22);
+  background: rgba(255,251,242,0.05); color: var(--ink-dim);
+  font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 3px; cursor: pointer;
+  transition: all 0.16s ease;
+}
+.tool-btn:hover { background: rgba(255,32,49,0.24); border-color: var(--crimson); color: #fff; }
+.slide-counter {
+  font-family: var(--font-mono); font-size: 12px; color: var(--gold);
+  padding: 4px 9px; border: 1px solid rgba(217,164,65,0.4); border-radius: 3px;
+  background: rgba(217,164,65,0.08);
+}
+
+/* Floating Clean-HUD Restore Button */
+.hud-restore {
+  position: fixed; top: 10px; right: 14px; z-index: 60;
+  opacity: 0; pointer-events: none; transition: opacity 0.25s ease;
+}
+body.clean-hud .hud-restore { opacity: 0.35; pointer-events: auto; }
+body.clean-hud .hud-restore:hover { opacity: 1; }
+
+/* Stage & Slides */
+.stage {
+  position: fixed; inset: 56px 0 18px 0; z-index: 10;
+  transition: inset 0.3s ease;
+}
+body.clean-hud .stage { inset: 0 0 10px 0; }
+
+.slide {
+  position: absolute; inset: 0;
+  padding: 22px 58px 20px;
+  display: flex; flex-direction: column;
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transform: translate3d(42px, 0, 0) scale(0.985);
+  transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.38s;
+  overflow: hidden;
+}
+.slide.prev { transform: translate3d(-42px, 0, 0) scale(0.985); }
+.slide.active {
+  opacity: 1; visibility: visible; pointer-events: auto;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1), transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+}
+body.no-anim .slide, body.no-anim .reveal, body.no-anim .bar-fill { transition: none !important; }
+
+/* Staggered Reveal */
+.slide .reveal {
+  opacity: 0; transform: translateY(14px);
+  transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.slide.active .reveal { opacity: 1; transform: translateY(0); }
+.slide.active .reveal.d1 { transition-delay: 0.06s; }
+.slide.active .reveal.d2 { transition-delay: 0.13s; }
+.slide.active .reveal.d3 { transition-delay: 0.20s; }
+.slide.active .reveal.d4 { transition-delay: 0.27s; }
+
+/* Edge Prev/Next Mouse Arrows */
+.edge-nav {
+  position: fixed; top: 50%; transform: translateY(-50%); z-index: 40;
+  width: 42px; height: 84px; border: 1px solid rgba(255,251,242,0.18);
+  background: rgba(15, 6, 7, 0.72); color: var(--ink);
+  font-size: 22px; cursor: pointer; display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(6px); transition: all 0.2s ease;
+}
+.edge-nav:hover {
+  background: color-mix(in srgb, var(--theme) 38%, rgba(15,6,7,0.9));
+  border-color: var(--theme); transform: translateY(-50%) scale(1.06);
+}
+.edge-prev { left: 8px; border-radius: 4px; }
+.edge-next { right: 8px; border-radius: 4px; }
+
+/* Bottom Progress Rail */
+.progress-rail {
+  position: fixed; left: 0; right: 0; bottom: 0; height: 14px; z-index: 45;
+  background: rgba(12, 4, 5, 0.9); border-top: 1px solid rgba(255,251,242,0.12);
+  display: flex; align-items: stretch; gap: 2px; padding: 3px 10px;
+}
+.prog-seg {
+  flex: 1; background: rgba(255,251,242,0.12); border-radius: 2px; cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+.prog-seg:hover { background: rgba(255,251,242,0.36); transform: scaleY(1.3); }
+.prog-seg.done { background: rgba(217,164,65,0.48); }
+.prog-seg.active { background: var(--theme); box-shadow: 0 0 10px var(--theme); }
+
+/* Spotlight Focus Mode */
+.spotlightable { cursor: pointer; transition: transform 0.18s ease, box-shadow 0.22s ease, opacity 0.25s ease, border-color 0.22s ease; }
+.has-spotlight .spotlightable { opacity: 0.34; filter: saturate(0.75); }
+.has-spotlight .spotlightable.is-spot {
+  opacity: 1 !important; filter: none !important;
+  border-color: #ffe29e !important;
+  box-shadow: 0 0 0 2px #d9a441, 0 0 32px rgba(217,164,65,0.45) !important;
+  transform: scale(1.018);
+  z-index: 20; position: relative;
+}
+
+/* Slide Header */
+.s-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding-bottom: 12px; margin-bottom: 14px;
+  border-bottom: 1.5px solid rgba(255,251,242,0.16);
+  flex: 0 0 auto;
+}
+.s-head-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.s-crest {
+  width: 50px; height: 50px; object-fit: contain;
+  filter: drop-shadow(0 0 12px color-mix(in srgb, var(--theme) 60%, transparent));
+}
+.s-kicker {
+  font-family: var(--font-mono); font-size: 12px; font-weight: 700;
+  color: var(--theme); letter-spacing: 0.14em; text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.s-title {
+  margin: 0; font-family: var(--font-serif);
+  font-size: clamp(22px, 2.2vw, 32px); line-height: 1.18; font-weight: 900;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.7);
+}
+.s-badge {
+  flex: 0 0 auto; padding: 6px 12px; border-radius: 3px;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+  background: rgba(217,164,65,0.14); border: 1px solid rgba(217,164,65,0.55); color: #ffe29e;
+}
+
+/* Common Grid & Panels */
+.grid-2 { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 18px; flex: 1; min-height: 0; }
+.grid-2-eq { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; flex: 1; min-height: 0; }
+.col-stack { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--theme);
+  border-radius: 5px;
+  padding: 14px 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+  position: relative; overflow: hidden;
+}
+.panel.gold-top { border-top-color: var(--gold); }
+.panel.trap-panel {
+  border-top-color: var(--crimson);
+  background: linear-gradient(155deg, rgba(48, 12, 16, 0.92), rgba(20, 7, 9, 0.94));
+}
+.p-title {
+  margin: 0 0 10px; font-size: 15px; font-weight: 800; color: #fffbf2;
+  display: flex; align-items: center; gap: 8px; letter-spacing: 0.03em;
+}
+.p-tag {
+  font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 2px;
+  background: color-mix(in srgb, var(--theme) 25%, #19090b);
+  border: 1px solid color-mix(in srgb, var(--theme) 65%, transparent);
+  color: #fffbf2;
+}
+.p-tag.trap { background: rgba(255,32,49,0.22); border-color: rgba(255,32,49,0.7); color: #ffb8be; }
+.p-tag.gold { background: rgba(217,164,65,0.2); border-color: rgba(217,164,65,0.65); color: #ffe29e; }
+.p-tag.teal { background: rgba(73,179,151,0.2); border-color: rgba(73,179,151,0.65); color: #a8f0dc; }
+
+/* SLIDE 1 HERO */
+.hero-bg {
+  position: absolute; inset: 0; z-index: -1;
+  background: url("/dow4-guides/assets/icons/pvp/hero.jpg") center/cover no-repeat;
+  filter: brightness(0.56) saturate(1.12);
+}
+.hero-scrim {
+  position: absolute; inset: 0; z-index: -1;
+  background:
+    radial-gradient(circle at 50% 36%, rgba(255,32,49,0.14), rgba(10,3,4,0.82) 74%),
+    linear-gradient(180deg, rgba(10,3,4,0.45) 0%, rgba(10,3,4,0.88) 100%);
+}
+.hero-center {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; gap: 14px; max-width: 1220px; margin: 0 auto; width: 100%;
+}
+.hero-logo {
+  height: clamp(84px, 12.5vh, 132px); width: auto; object-fit: contain;
+  filter: drop-shadow(0 6px 26px rgba(0,0,0,0.95)) drop-shadow(0 0 22px rgba(255,32,49,0.4));
+}
+.hero-h1 {
+  margin: 0; font-family: var(--font-serif);
+  font-size: clamp(32px, 3.8vw, 54px); font-weight: 900; line-height: 1.15;
+  letter-spacing: 0.03em; text-shadow: 0 4px 24px rgba(0,0,0,0.95);
+}
+.hero-h1 span { color: var(--gold); }
+.hero-sub {
+  margin: 0; font-size: clamp(14px, 1.3vw, 19px); color: var(--ink-dim);
+  max-width: 880px; line-height: 1.55;
+}
+.crest-row {
+  display: flex; align-items: center; justify-content: center; gap: 22px; margin: 4px 0;
+}
+.crest-btn {
+  display: flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 4px;
+  background: rgba(18, 7, 8, 0.85); border: 1px solid rgba(255,251,242,0.22);
+  color: var(--ink); cursor: pointer; font-weight: 800; font-size: 13px;
+  transition: all 0.2s ease;
+}
+.crest-btn img { width: 32px; height: 32px; object-fit: contain; }
+.crest-btn:hover { transform: translateY(-3px); border-color: var(--c, var(--gold)); box-shadow: 0 8px 22px rgba(0,0,0,0.6), 0 0 16px color-mix(in srgb, var(--c) 45%, transparent); }
+.hero-verify {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: 100%; margin-top: 8px;
+}
+.v-box {
+  background: rgba(16, 6, 7, 0.88); border: 1px solid rgba(255,251,242,0.18);
+  border-left: 3px solid var(--gold); padding: 10px 14px; text-align: left; border-radius: 3px;
+}
+.v-k { font-family: var(--font-mono); font-size: 11px; color: var(--gold); font-weight: 700; }
+.v-v { font-size: 13px; color: var(--ink); margin-top: 3px; line-height: 1.4; }
+
+/* Bullet Cards & Macro List */
+.rule-list { display: flex; flex-direction: column; gap: 9px; }
+.rule-item {
+  display: flex; gap: 11px; align-items: flex-start;
+  padding: 9px 12px; background: rgba(255,251,242,0.035);
+  border: 1px solid rgba(255,251,242,0.11); border-left: 3px solid var(--theme);
+  border-radius: 3px; font-size: 14px; line-height: 1.48;
+}
+.rule-num {
+  font-family: var(--font-mono); font-size: 12px; font-weight: 900;
+  color: #0c0405; background: var(--gold); padding: 2px 6px; border-radius: 2px; flex: 0 0 auto; margin-top: 1px;
+}
+.rule-item strong { color: #ffe29e; }
+
+/* Keycaps & Economy Grid */
+.eco-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+.eco-cell {
+  background: rgba(10,3,4,0.72); border: 1px solid rgba(255,251,242,0.14);
+  padding: 8px 10px; border-radius: 3px;
+}
+.eco-k { font-size: 11px; color: var(--muted); }
+.eco-v { font-family: var(--font-mono); font-size: 15px; font-weight: 800; color: #fffbf2; margin-top: 2px; }
+
+.kbd-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.kbd-card {
+  display: flex; align-items: center; gap: 10px; padding: 9px 11px;
+  background: rgba(10,3,4,0.75); border: 1px solid rgba(255,251,242,0.18); border-radius: 4px;
+}
+.keycap {
+  font-family: var(--font-mono); font-size: 14px; font-weight: 900; color: #fffbf2;
+  background: linear-gradient(180deg, #33181b, #1a0b0d);
+  border: 1px solid rgba(255,251,242,0.4); border-bottom-width: 3px;
+  padding: 4px 10px; border-radius: 4px; flex: 0 0 auto;
+}
+.kbd-desc { font-size: 12.5px; line-height: 1.35; color: var(--ink-dim); }
+.kbd-desc strong { display: block; color: var(--gold); font-size: 13px; }
+
+/* Unit Portrait Cards */
+.unit-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; align-content: start;
+}
+.u-card {
+  display: flex; gap: 12px; align-items: center;
+  padding: 12px 13px; background: var(--bg-card);
+  border: 1px solid rgba(255,251,242,0.16); border-left: 3px solid var(--theme);
+  border-radius: 4px; transform-style: preserve-3d;
+}
+.u-card:hover { border-color: rgba(255,251,242,0.42); background: rgba(42, 18, 21, 0.95); }
+.u-thumb {
+  width: 76px; height: 76px; flex: 0 0 76px; border-radius: 4px; overflow: hidden;
+  border: 1.5px solid rgba(255,251,242,0.3); background: #0c0405;
+}
+.u-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.u-info { min-width: 0; flex: 1; }
+.u-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.u-cn { font-size: 16px; font-weight: 800; color: #fffbf2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.u-en { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin: 2px 0 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.u-stat { font-size: 13px; color: #a8f0dc; font-weight: 700; line-height: 1.35; }
+.u-badge {
+  font-size: 10.5px; font-weight: 800; padding: 1px 6px; border-radius: 2px; flex: 0 0 auto;
+}
+.u-badge.gold { background: rgba(217,164,65,0.22); border: 1px solid #d9a441; color: #ffe29e; }
+.u-badge.red { background: rgba(255,32,49,0.24); border: 1px solid #ff2031; color: #ffb8be; }
+.u-badge.teal { background: rgba(73,179,151,0.22); border: 1px solid #49b397; color: #a8f0dc; }
+.u-badge.blue { background: rgba(79,131,189,0.25); border: 1px solid #4f83bd; color: #bddbff; }
+
+/* Building Mini Strip */
+.bldg-strip { display: flex; gap: 10px; margin-top: 8px; }
+.bldg-pill {
+  flex: 1; display: flex; align-items: center; gap: 8px;
+  padding: 7px 9px; background: rgba(10,3,4,0.75);
+  border: 1px solid rgba(255,251,242,0.16); border-radius: 4px;
+}
+.bldg-pill img { width: 34px; height: 34px; object-fit: contain; flex: 0 0 34px; }
+.bldg-pill div { font-size: 12px; line-height: 1.3; color: var(--ink-dim); }
+.bldg-pill strong { display: block; color: #fffbf2; font-size: 12.5px; }
+
+/* Opening Flow Steps */
+.flow-steps { display: flex; flex-direction: column; gap: 8px; }
+.flow-step {
+  padding: 9px 11px; background: rgba(12,4,5,0.72);
+  border: 1px solid rgba(255,251,242,0.12); border-left: 3px solid var(--theme);
+  border-radius: 3px; font-size: 13.5px; line-height: 1.48; color: var(--ink-dim);
+}
+.flow-step strong { color: #fffbf2; }
+.flow-step .en-sm { font-family: var(--font-mono); font-size: 11.5px; color: var(--gold); }
+
+/* AdMech Efficiency Comparison Widget */
+.eff-vs { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; margin-top: 4px; }
+.eff-box { padding: 10px 12px; border-radius: 4px; font-size: 13px; line-height: 1.42; }
+.eff-bad { background: rgba(255,32,49,0.12); border: 1px solid rgba(255,32,49,0.45); }
+.eff-good { background: rgba(73,179,151,0.14); border: 1px solid rgba(73,179,151,0.65); }
+.eff-vs-mid { font-family: var(--font-mono); font-weight: 900; color: var(--gold); font-size: 15px; }
+
+/* SLIDE 7: Interactive Matchup Explorer */
+.mode-switch { display: flex; gap: 6px; }
+.m-tab {
+  appearance: none; padding: 6px 14px; border-radius: 3px; cursor: pointer;
+  font-size: 12.5px; font-weight: 800; font-family: var(--font-sans);
+  border: 1px solid rgba(255,251,242,0.22); background: rgba(255,251,242,0.05); color: var(--ink-dim);
+}
+.m-tab.active { background: var(--crimson); border-color: var(--crimson); color: #fff; box-shadow: 0 0 14px rgba(255,32,49,0.45); }
+
+.m-picker-wrap { display: grid; grid-template-columns: 330px 1fr; gap: 18px; flex: 1; min-height: 0; }
+.m-sel-box { display: flex; flex-direction: column; gap: 12px; }
+.f-btn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.f-pick {
+  display: flex; align-items: center; gap: 8px; padding: 9px 10px; border-radius: 4px;
+  border: 1.5px solid rgba(255,251,242,0.18); background: rgba(18,7,8,0.85);
+  color: var(--ink-dim); cursor: pointer; font-weight: 800; font-size: 13px;
+  transition: all 0.16s ease;
+}
+.f-pick img { width: 28px; height: 28px; object-fit: contain; }
+.f-pick:hover { border-color: rgba(255,251,242,0.5); color: #fff; }
+.f-pick.active { border-color: var(--fc); background: color-mix(in srgb, var(--fc) 26%, #140608); color: #fff; box-shadow: 0 0 14px color-mix(in srgb, var(--fc) 36%, transparent); }
+.f-pick:disabled { opacity: 0.25; cursor: not-allowed; }
+
+.vs-stage {
+  background: var(--bg-panel); border: 1px solid rgba(255,251,242,0.18); border-top: 3px solid var(--gold);
+  border-radius: 6px; padding: 24px 28px; display: flex; flex-direction: column; justify-content: center; gap: 24px;
+}
+.vs-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  padding: 18px 26px; background: linear-gradient(90deg, rgba(255,32,49,0.12), rgba(10,3,4,0.88) 50%, rgba(217,164,65,0.12));
+  border: 1px solid rgba(255,251,242,0.18); border-radius: 6px;
+}
+.vs-side { display: flex; align-items: center; gap: 14px; font-size: 22px; font-weight: 900; }
+.vs-side img { width: 62px; height: 62px; object-fit: contain; filter: drop-shadow(0 0 12px rgba(255,251,242,0.22)); }
+.vs-bolt { font-family: var(--font-mono); font-size: 34px; font-weight: 900; color: var(--crimson); text-shadow: 0 0 22px rgba(255,32,49,0.75); }
+.vs-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.vs-box { padding: 20px 22px; border-radius: 5px; background: rgba(16,6,8,0.88); border: 1px solid rgba(255,251,242,0.16); }
+.vs-box h4 { margin: 0 0 10px; font-size: 14.5px; letter-spacing: 0.06em; }
+.vs-box p { margin: 0; font-size: 18px; line-height: 1.62; color: #fffbf2; }
+.vs-units { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+
+/* 12-Row Table Mode */
+.m-table-wrap { flex: 1; overflow-y: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--bg-panel); }
+table.b-tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.b-tbl th {
+  position: sticky; top: 0; background: #2c0a0d; color: #ffe29e;
+  padding: 9px 11px; text-align: left; border-bottom: 1.5px solid var(--crimson); font-weight: 800;
+}
+table.b-tbl td { padding: 7px 11px; border-bottom: 1px solid rgba(255,251,242,0.1); vertical-align: middle; line-height: 1.42; }
+table.b-tbl tr:hover td { background: rgba(255,32,49,0.11); }
+.m-pair { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.m-pair img { width: 20px; height: 20px; object-fit: contain; }
+.vs-sep { color: var(--crimson); font-family: var(--font-mono); font-size: 11px; font-weight: 900; }
+.m-off { color: var(--ink-dim); }
+
+/* SLIDE 8: Animated Cost Diff Bars */
+.diff-list { display: flex; flex-direction: column; gap: 13px; }
+.diff-row {
+  display: grid; grid-template-columns: 230px 1fr 130px; gap: 16px; align-items: center;
+  padding: 13px 14px; background: rgba(14,5,6,0.86); border: 1px solid rgba(255,251,242,0.16); border-radius: 4px;
+}
+.diff-u { display: flex; align-items: center; gap: 11px; }
+.diff-u img { width: 52px; height: 52px; border-radius: 4px; object-fit: cover; border: 1px solid rgba(255,251,242,0.3); }
+.diff-u strong { display: block; font-size: 14.5px; color: #fffbf2; }
+.diff-u span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+.bar-pair { display: flex; flex-direction: column; gap: 5px; }
+.bar-line { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.bar-lbl { width: 72px; color: var(--muted); font-size: 11px; flex: 0 0 72px; }
+.bar-track { flex: 1; height: 10px; background: rgba(255,251,242,0.08); border-radius: 2px; overflow: hidden; }
+.bar-fill { height: 100%; width: 0; border-radius: 2px; transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1); }
+.bar-fill.beta { background: #8ea4ba; }
+.bar-fill.live-up { background: linear-gradient(90deg, #ff2031, #ff6b6b); }
+.bar-fill.live-good { background: linear-gradient(90deg, #49b397, #7ef2cf); }
+.bar-fill.live-same { background: linear-gradient(90deg, #d9a441, #ffe29e); }
+.slide.active .bar-fill { width: var(--w); }
+.bar-val { width: 145px; font-family: var(--font-mono); font-size: 11.5px; color: #fffbf2; text-align: right; flex: 0 0 145px; }
+.delta-pill {
+  text-align: center; padding: 5px 8px; border-radius: 3px; font-family: var(--font-mono);
+  font-size: 12px; font-weight: 900;
+}
+.delta-nerf { background: rgba(255,32,49,0.22); border: 1px solid #ff2031; color: #ffb8be; }
+.delta-buff { background: rgba(73,179,151,0.22); border: 1px solid #49b397; color: #a8f0dc; }
+.delta-same { background: rgba(217,164,65,0.18); border: 1px solid #d9a441; color: #ffe29e; }
+
+/* SLIDE 9: 4-Column Tier & Disagreement Grid */
+.tier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; flex: 1; min-height: 0; }
+.tier-col {
+  background: var(--bg-panel); border: 1px solid var(--line); border-top: 4px solid var(--fc);
+  border-radius: 5px; padding: 14px; display: flex; flex-direction: column; gap: 10px;
+}
+.tier-head { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(255,251,242,0.12); padding-bottom: 9px; }
+.tier-head img { width: 34px; height: 34px; object-fit: contain; }
+.tier-head h3 { margin: 0; font-size: 16px; }
+.tier-sec { padding: 9px 10px; background: rgba(12,4,5,0.74); border-radius: 4px; border: 1px solid rgba(255,251,242,0.1); font-size: 13px; line-height: 1.48; color: var(--ink-dim); }
+.tier-sec strong { display: block; color: var(--gold); font-size: 11.5px; letter-spacing: 0.05em; margin-bottom: 4px; }
+.tier-hero-u { display: flex; align-items: center; gap: 9px; margin-top: 4px; }
+.tier-hero-u img { width: 42px; height: 42px; border-radius: 4px; object-fit: cover; border: 1px solid rgba(255,251,242,0.3); }
+
+/* SLIDE 10: Citations */
+.cite-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; flex: 1; align-content: start; }
+.cite-card {
+  padding: 12px 14px; background: var(--bg-panel); border: 1px solid var(--line);
+  border-left: 3px solid var(--gold); border-radius: 4px; font-size: 13px; line-height: 1.48;
+}
+.cite-card strong { display: block; font-size: 14px; color: #fffbf2; margin-bottom: 3px; }
+.cite-card .c-meta { font-family: var(--font-mono); font-size: 11px; color: var(--nec); margin-bottom: 4px; }
+.cite-card a { color: #ffe29e; font-family: var(--font-mono); font-size: 11.5px; word-break: break-all; text-decoration: none; }
+.cite-card a:hover { text-decoration: underline; color: #fff; }
+.cta-bar {
+  margin-top: 10px; padding: 12px 18px; border-radius: 5px;
+  background: linear-gradient(90deg, rgba(255,32,49,0.22), rgba(217,164,65,0.14));
+  border: 1px solid rgba(255,32,49,0.55);
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+
+.hidden { display: none !important; }
+@media (max-width: 1024px) {
+  .slide { overflow-y: auto; padding: 16px 20px 24px; }
+  .grid-2, .grid-2-eq, .m-picker-wrap, .vs-cards, .vs-units, .tier-grid, .cite-grid, .hero-verify { grid-template-columns: 1fr; }
+  .unit-grid, .eco-grid, .kbd-row { grid-template-columns: 1fr; }
+  .diff-row { grid-template-columns: 1fr; gap: 8px; }
+  .edge-nav { width: 32px; height: 56px; font-size: 16px; }
+  .brand-sub { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="ambient-glow"></div>
+<canvas id="ember-canvas"></canvas>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-bar"></span>
+    <span>SC2NOHOPE <span class="brand-sub">// KinGor RTS · DoW IV PVP 實戰教學</span></span>
+  </div>
+  <nav class="nav-pills" id="nav-pills"></nav>
+  <div class="top-tools">
+    <a class="tool-btn" href="/dow4-guides/zh-Hant/competitive/" style="text-decoration:none;border-color:rgba(217,164,65,0.55);color:#ffe29e;">&larr; 返回攻略站</a>
+    <span class="slide-counter" id="slide-counter">01 / 10</span>
+    <button class="tool-btn" onclick="clearSpotlight()" title="清除聚光燈 (Esc)">清除聚焦</button>
+    <button class="tool-btn" onclick="toggleCleanHud()" title="隱藏頂欄專心錄影 (H)">錄影純淨 (H)</button>
+    <button class="tool-btn" onclick="toggleFull()" title="全螢幕 (F)">全螢幕 (F)</button>
+  </div>
+</header>
+
+<button class="tool-btn hud-restore" onclick="toggleCleanHud()">顯示導覽列 (H)</button>
+<button class="edge-nav edge-prev" onclick="step(-1)" aria-label="上一頁">&lt;</button>
+<button class="edge-nav edge-next" onclick="step(1)" aria-label="下一頁">&gt;</button>
+
+<main class="stage" id="stage">
+
+  <!-- SLIDE 01: HERO -->
+  <section class="slide active" data-title="開場封面" data-theme="#ff2031">
+    <div class="hero-bg"></div>
+    <div class="hero-scrim"></div>
+    <div class="hero-center">
+      <img class="hero-logo reveal d1" src="/dow4-guides/assets/icons/pvp/logo.png" alt="Dawn of War IV">
+      <h1 class="hero-h1 reveal d2">PVP 開局思路・新手避坑・<span>12 組陣營對位</span></h1>
+      <p class="hero-sub reveal d2">
+        本機正式版（6938.118397）核對 × 11/30 Steam Skirmish 實測數值 × 2026 年 10 月封測老手實戰<br>
+        全篇中英單位／建築對照 · 點擊任何卡片觸發<strong>聚光燈聚焦特效</strong> · 專為 OBS 16:9 錄影打造
+      </p>
+      <div class="crest-row reveal d3">
+        <button class="crest-btn" style="--c:#4f83bd" onclick="goTo(2)"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt="">星際戰士 Space Marines</button>
+        <button class="crest-btn" style="--c:#5b9a5b" onclick="goTo(3)"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt="">歐克獸人 Orks</button>
+        <button class="crest-btn" style="--c:#49b397" onclick="goTo(4)"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt="">太空死靈 Necrons</button>
+        <button class="crest-btn" style="--c:#ff2031" onclick="goTo(5)"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt="">機械修會 AdMech</button>
+      </div>
+      <div class="hero-verify reveal d4">
+        <div class="v-box">
+          <div class="v-k">DATA INTEGRITY // 資料誠信說明</div>
+          <div class="v-v">12/3 正式版前尚無天梯分鐘級 BO；絕不引用無實戰出處的 AI 假時間軸，全部標註 10 月封測實戰來源。</div>
+        </div>
+        <div class="v-box">
+          <div class="v-k">LAUNCH CROSS-CHECK // 11/30 數值校正</div>
+          <div class="v-v">已抓出 5 項封測 vs 11/30 實測造價與血量變動（野豬騎兵 +39%、野獸獵手加能源、處決者 +1500 HP）。</div>
+        </div>
+        <div class="v-box">
+          <div class="v-k">PRESENTER CONTROLS // 錄影操作</div>
+          <div class="v-v">滑鼠點左右箭頭／頂欄切頁；點卡片＝聚光燈高亮；鍵盤 <strong>&larr;/&rarr;</strong> 換頁、<strong>H</strong> 純淨錄影、<strong>F</strong> 全螢幕。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 02: MACRO, ECONOMY & HOTKEYS -->
+  <section class="slide" data-title="通用營運" data-theme="#d9a441">
+    <div class="s-head">
+      <div class="s-head-left">
+        <div>
+          <div class="s-kicker">SECTION 01 · UNIVERSAL PVP FUNDAMENTALS</div>
+          <h2 class="s-title">通用 PVP 營運心法・經濟基準・熱鍵速查</h2>
+        </div>
+      </div>
+      <span class="s-badge">10 月封測實戰 × 11/30 Skirmish 標準經濟</span>
+    </div>
+    <div class="grid-2">
+      <div class="panel gold-top reveal d1">
+        <div class="p-title"><span class="p-tag gold">6 大鐵則</span>開局頭 5 分鐘至終盤必背營運</div>
+        <div class="rule-list">
+          <div class="rule-item spotlightable"><span class="rule-num">01</span><div><strong>頭 5 分鐘核心抉擇：出兵 vs 升級資源點</strong>——只升級你守得住的點位，先偵察再決定貪經濟或出兵防守（DOWC）。</div></div>
+          <div class="rule-item spotlightable"><span class="rule-num">02</span><div><strong>600 Power 警戒線：切勿囤積能源</strong>——升級徵用點（Requisition）要花 Power，手上囤到 ~600 Power 代表營運已嚴重落後。</div></div>
+          <div class="rule-item spotlightable"><span class="rule-num">03</span><div><strong>指揮官必須早出</strong>——BlueInferno（66h 封測）實測每場早出指揮官後，勝率直接暴升 <strong>2 至 3 倍</strong>！</div></div>
+          <div class="rule-item spotlightable"><span class="rule-num">04</span><div><strong>切忌裸衝後期坦克</strong>——高階單位並非前期兵的無腦上位替代；封測裸衝坦克的星際戰士幾乎次次落敗，線上局多數 <strong>10–15 分鐘</strong> 結束。</div></div>
+          <div class="rule-item spotlightable"><span class="rule-num">05</span><div><strong>獸人策略（Stratagems）完全免 Command Point</strong>——跟 Waaagh! 等級免費解鎖、冷卻好即放；其餘三派系才消耗 Command Points。</div></div>
+          <div class="rule-item spotlightable"><span class="rule-num">06</span><div><strong>四族掩體規則大不同</strong>——Orks 可自建掩體；AdMech 有可駐守堡壘；<strong>Necrons 完全不用掩體</strong>；噴火、手榴彈與近戰可拆掩體。</div></div>
+        </div>
+      </div>
+      <div class="col-stack">
+        <div class="panel reveal d2">
+          <div class="p-title"><span class="p-tag teal">11/30 實測</span>Skirmish / MP 開局標準經濟與人口</div>
+          <div class="eco-grid">
+            <div class="eco-cell spotlightable"><div class="eco-k">初始徵用 / 能源</div><div class="eco-v">400 Req / 10 P</div></div>
+            <div class="eco-cell spotlightable"><div class="eco-k">初始 Waaagh! / Dom</div><div class="eco-v">10 W / 20 Dom</div></div>
+            <div class="eco-cell spotlightable"><div class="eco-k">基礎每秒收入</div><div class="eco-v">5.17 Req · 0.25 P</div></div>
+            <div class="eco-cell spotlightable"><div class="eco-k">聽點 I / II / III 收入</div><div class="eco-v">2.17 / 3.25 / 4.33/s</div></div>
+            <div class="eco-cell spotlightable"><div class="eco-k">單一 Power Node</div><div class="eco-v">+0.25 Power / 秒</div></div>
+            <div class="eco-cell spotlightable"><div class="eco-k">人口上限（預設/6人）</div><div class="eco-v">200 / 180 Pop</div></div>
+          </div>
+          <table class="b-tbl" style="font-size:12px;">
+            <thead><tr><th>派系</th><th>前哨站（中英）</th><th>升級回本與營運差異（DB）</th></tr></thead>
+            <tbody>
+              <tr class="spotlightable"><td><strong>SM</strong></td><td>偵察聖壇 Auspex Shrine</td><td>Lv1 約 50s 回本；前線散 Lv1，滿電後升 Lv3</td></tr>
+              <tr class="spotlightable"><td><strong>Orks</strong></td><td>監聽棚屋 Listening Shack</td><td>+65 Req/分；前線散 Lv1（Lv2 約 200R+10P）</td></tr>
+              <tr class="spotlightable"><td><strong>Necrons</strong></td><td>協議中繼器 Protocol Relay</td><td>15 Dom/級；核心作用為大幅加快產兵速度</td></tr>
+              <tr class="spotlightable"><td><strong>AdMech</strong></td><td>感測聖壇 Sensorium</td><td>優先把最近 2 點升至 Lv3，被拆會令全軍變貴</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel gold-top reveal d3">
+          <div class="p-title"><span class="p-tag gold">實戰必背</span>關鍵操作熱鍵（DawnOfWar4DB）</div>
+          <div class="kbd-row">
+            <div class="kbd-card spotlightable"><span class="keycap">R</span><div class="kbd-desc"><strong>撤退 Retreat</strong>再按一次啟動衝刺加速</div></div>
+            <div class="kbd-card spotlightable"><span class="keycap">Bksp</span><div class="kbd-desc"><strong>瞬返基地 HQ</strong>鏡頭一秒切回主堡</div></div>
+            <div class="kbd-card spotlightable"><span class="keycap">Y</span><div class="kbd-desc"><strong>攻擊移動</strong>Attack-Move 防止白跑</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 03: SPACE MARINES -->
+  <section class="slide" data-title="星際戰士" data-theme="#4f83bd">
+    <div class="s-head">
+      <div class="s-head-left">
+        <img class="s-crest" src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt="">
+        <div>
+          <div class="s-kicker">FACTION 01 · SPACE MARINES</div>
+          <h2 class="s-title">星際戰士（Space Marines）開局雙分支・避坑・老手分歧</h2>
+        </div>
+      </div>
+      <span class="s-badge">封測高爆發精銳 · 渴 Power 派系</span>
+    </div>
+    <div class="grid-2">
+      <div class="col-stack">
+        <div class="panel reveal d1">
+          <div class="p-title"><span class="p-tag">開局思路</span>DOWC 頭 5 分鐘雙分支流程</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>Step 1｜雙潛行者開場：</strong>起始 1 隊 <strong>潛行者 Infiltrators</strong> <span class="en-sm">(350 Req)</span> 1v1 勝過除死靈甲蟲外所有開局兵 → 第一時間補第 2 隊分頭搶點（大圖才出第 3 隊）。</div>
+            <div class="flow-step spotlightable"><strong>Step 2｜雙分支抉擇：</strong><br>(1) <strong>早兵營線：</strong>起 <strong>戰團聖堂兵營 Chapel Barracks</strong> <span class="en-sm">(300 Req)</span> → 先研 <strong>佔領堅守 Take and Hold</strong>（步兵佔點 +100%），搶點完改研 <strong>強化生理 Enhanced Physiology</strong> 加甲。<br>(2) <strong>遲兵營線：</strong>Power 優先升 <strong>偵察聖壇 Auspex Shrine Lv2</strong> 架砲防守。</div>
+            <div class="flow-step spotlightable"><strong>Step 3｜補給分歧（重要！）：</strong>DOWC 傾向開自動補員；BlueInferno 則<strong>關閉自動補員</strong>，改建 <strong>雷鷹中繼站 Thunderhawk Relay</strong> <span class="en-sm">(封測 ~150R+40P)</span> 免費補滿小隊並保住老兵經驗！</div>
+          </div>
+          <div class="bldg-strip">
+            <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_spm_barracks.png" alt=""><div><strong>戰團聖堂兵營 Chapel Barracks</strong>300 Req · 解鎖星際戰士主力</div></div>
+            <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_spm_relay.png" alt=""><div><strong>雷鷹中繼站 Thunderhawk Relay</strong>免費補滿小隊＋保老兵核心</div></div>
+          </div>
+        </div>
+        <div class="panel trap-panel reveal d2">
+          <div class="p-title"><span class="p-tag trap">新手 3 大避坑</span>切忌犯下這些致命錯誤！</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>坑 1｜裸衝坦克次次輸：</strong>劍鬥士收割者（Gladiator Reaper）只打輕步；對方 3 隊反載具就能攔死坦克 Rush。</div>
+            <div class="flow-step spotlightable"><strong>坑 2｜濫建狼蛛砲塔（Tarantula）：</strong>兩座砲塔價錢等於一隊 <strong>星際戰士 Intercessors</strong>，只在關鍵必守要點放 1–2 座。</div>
+            <div class="flow-step spotlightable"><strong>坑 3｜先遣摩托（Outriders）不能進中繼站：</strong>無法進 Reserve／Thunderhawk Relay，必須手動撤退補強！</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel reveal d3">
+        <div class="p-title"><span class="p-tag gold">3D 圖鑑＋分歧</span>核心單位實測數值（BlueInferno vs Faraam）</div>
+        <div class="unit-grid">
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/ezrael.jpg" alt="Chaplain Ezrael"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">牧師伊茲瑞爾</span><span class="u-badge gold">首選 S</span></div>
+        <div class="u-en">Chaplain Ezrael</div>
+        <div class="u-stat">1600 HP · 550R 40P (減5P)</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/spm-infiltrator.jpg" alt="Infiltrators"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">潛行者小隊</span><span class="u-badge blue">BI: S / F: A</span></div>
+        <div class="u-en">Infiltrators</div>
+        <div class="u-stat">5人 1100 HP · 350 Req</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/spm-outrider.jpg" alt="Outriders"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">先遣摩托</span><span class="u-badge blue">BI: S / 視圖</span></div>
+        <div class="u-en">Outriders</div>
+        <div class="u-stat">3人 1950 HP · 450R 15P</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/spm-eradicator.jpg" alt="Eradicators"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">殲滅者小隊</span><span class="u-badge blue">BI: S / F: B</span></div>
+        <div class="u-en">Eradicators</div>
+        <div class="u-stat">3人 1800 HP · 450R 30P</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/spm-bladeguard.jpg" alt="Bladeguard Veterans"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">劍衛老兵</span><span class="u-badge red">Faraam: SSS</span></div>
+        <div class="u-en">Bladeguard Veterans</div>
+        <div class="u-stat">3人 2400 HP · 500R 20P</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/spm-repulsor.jpg" alt="Repulsor Executioner"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">反重力處決者</span><span class="u-badge teal">Faraam: S</span></div>
+        <div class="u-en">Repulsor Executioner</div>
+        <div class="u-stat">9500 HP (+1500!) · 1000R 200P</div>
+      </div>
+    </div>
+        </div>
+        <div class="flow-step" style="margin-top:10px; border-left-color:#d9a441;">
+          <strong>老手分歧看點：</strong>BlueInferno（SM 僅約 4h PVP）同前 DoW2 冠軍 Faraam（40h 封測）竟然<strong>沒有一個 SM 單位同時獲評 S 級</strong>！另外戰團長 Astoran (A) / 賽勒斯 Cyrus (A) / 智庫長 Jonah Orion (C，切忌當近戰用)。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 04: ORKS -->
+  <section class="slide" data-title="歐克獸人" data-theme="#5b9a5b">
+    <div class="s-head">
+      <div class="s-head-left">
+        <img class="s-crest" src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt="">
+        <div>
+          <div class="s-kicker">FACTION 02 · ORKS</div>
+          <h2 class="s-title">歐克獸人（Orks）雙開局路線・砲灰陷阱・Waaagh! 一波流</h2>
+        </div>
+      </div>
+      <span class="s-badge">免費策略爆發派系 · 滿 Waaagh! 2–4 分鐘決勝</span>
+    </div>
+    <div class="grid-2">
+      <div class="col-stack">
+        <div class="panel reveal d1">
+          <div class="p-title"><span class="p-tag">雙路線比較</span>DOWC 平衡線 vs DB 野獸獵手衝擊線</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>路線 A（DOWC 穩健線）：</strong>起始 <strong>屁精 Gretchin</strong> <span class="en-sm">(50 Req)</span> 先佔 1 個徵用點再起樓；主堡 <strong>超級老大堡壘 Mega Bossbunka</strong> 直出 <strong>近戰小子 Slugga</strong> 纏遠程、<strong>射擊小子 Shoota</strong> 輸出，5 分鐘前衝 Waaagh! 解鎖 <strong>風暴小子 Stormboyz</strong> 與 <strong>裝甲老大 Meganobz</strong>。</div>
+            <div class="flow-step spotlightable"><strong>路線 B（DawnOfWar4DB 實戰快線）：</strong>3–4 隊 <strong>屁精</strong> 散開搶圖 → 1 座發電機 → 存約 10 Power 直衝 <strong>野獸獵手小屋 Beast Snagga Hut</strong> 出 2–3 隊 <strong>野獸獵手小子 Beast Snagga Boyz</strong>（3000 HP，坦度為 Slugga 兩倍以上！）再補 <strong>小子堡壘 Boyz Fort</strong>。</div>
+            <div class="flow-step spotlightable"><strong>決勝節奏：</strong>Waaagh! 滿槽前預留約 <strong>1,000 Req</strong>；一旦引爆 Waaagh!，線上局多在 <strong>2 至 4 分鐘內</strong> 結束！全局技能有冷卻即用，只留 Waaagh! 本體計時。</div>
+          </div>
+          <div class="bldg-strip">
+            <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_ork_snagga.png" alt=""><div><strong>野獸獵手小屋 Beast Snagga Hut</strong>免費 'Ard 護甲升級罩全步兵</div></div>
+            <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_ork_fort.png" alt=""><div><strong>小子堡壘 Boyz Fort</strong>研 Dead 'Ard / More Dakka</div></div>
+          </div>
+        </div>
+        <div class="panel trap-panel reveal d2">
+          <div class="p-title"><span class="p-tag trap">新手 2 大避坑</span>獸人最容易敗在這兩點</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>坑 1｜把 Slugga / Shoota 當主力輸出：</strong>傷害偏低且維持費高（封測計 ~28 Req/分），又慢儲 Waaagh!（靠造成傷害累積）——只用來推點送死拉扯，輸出靠 <strong>野獸獵手／野豬／砲車</strong>！</div>
+            <div class="flow-step spotlightable"><strong>坑 2｜前期出死亡無畏（Deff Dread）：</strong>封測走上去未輸出就先蒸發，430R+45P+28W 投資回報低；先出 <strong>技師小子 Mekboy</strong> 配載具！</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel reveal d3">
+        <div class="p-title"><span class="p-tag gold">3D 圖鑑＋11/30 校正</span>核心單位實測（注意正式版漲價！）</div>
+        <div class="unit-grid">
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/ork-beastboss-squigosaur.jpg" alt="Beastboss on Squigosaur"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">騎乘野獸老大</span><span class="u-badge gold">首選 S</span></div>
+        <div class="u-en">Beastboss on Squigosaur</div>
+        <div class="u-stat">2800 HP · 550R 40P 18W</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/gorgutz.jpg" alt="Warboss Gorgutz"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">戰爭老大戈古茲</span><span class="u-badge red">B · 勿硬衝</span></div>
+        <div class="u-en">Warboss Gorgutz</div>
+        <div class="u-stat">3500 HP (-350!) · 400R 30P 18W</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/ork-beast-snagga-boyz.jpg" alt="Beast Snagga Boyz"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">野獸獵手小子</span><span class="u-badge teal">封測 S</span></div>
+        <div class="u-en">Beast Snagga Boyz</div>
+        <div class="u-stat">10人 3000 HP · 150R +15P!</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/ork-squighog-boyz.jpg" alt="Squighog Riders"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">史奎格野豬騎兵</span><span class="u-badge red">封測 S</span></div>
+        <div class="u-en">Squighog Riders</div>
+        <div class="u-stat">3人 1500 HP · 250R (+70!) 20P</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/ork-gunwagon.jpg" alt="Gunwagon"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">重型砲車</span><span class="u-badge gold">封測 S</span></div>
+        <div class="u-en">Gunwagon</div>
+        <div class="u-stat">6500 HP · 500R 70P 40W</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/ork-wurrboy.jpg" alt="Weirdboy / Wurrboy"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">古怪小子</span><span class="u-badge teal">封測 S</span></div>
+        <div class="u-en">Weirdboy / Wurrboy</div>
+        <div class="u-stat">約 200 Req · 兩發轟殘步兵</div>
+      </div>
+    </div>
+        </div>
+        <div class="flow-step" style="margin-top:10px; border-left-color:#ff2031;">
+          <strong>11/30 正式版重大調整提醒：</strong>封測最強兩隻野獸系單位雙雙加價——<strong>野豬騎兵由 ~180 漲至 250 Req (+39%)</strong>、<strong>野獸獵手小子新增 15 Power</strong>，開局 Power 節奏要比封測影片更早規劃！
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 05: NECRONS -->
+  <section class="slide" data-title="太空死靈" data-theme="#49b397">
+    <div class="s-head">
+      <div class="s-head-left">
+        <img class="s-crest" src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt="">
+        <div>
+          <div class="s-kicker">FACTION 03 · NECRONS</div>
+          <h2 class="s-title">太空死靈（Necrons）矩陣三階段擴張・復活廊陷阱・死亡球</h2>
+        </div>
+      </div>
+      <span class="s-badge">BlueInferno 評為最新手友好 · 單一資源 Dominion</span>
+    </div>
+    <div class="grid-2">
+      <div class="col-stack">
+        <div class="panel reveal d1">
+          <div class="p-title"><span class="p-tag">矩陣 3 階段</span>不重疊鋪網 → 降價熔爐 → 免費復活海</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>階段 1｜甲蟲騷擾＋鋪設矩陣：</strong>起始 <strong>冥工聖甲蟲 Canoptek Scarabs</strong> <span class="en-sm">(6 Dom)</span> 近身纏死敵方遠程＋阻礙佔點（出夠 <strong>6–10 隊</strong>）；同時以<strong>不重疊</strong>方式於現有矩陣邊緣向外起 <strong>支配匯流塔 Convergence of the Dominion</strong>。</div>
+            <div class="flow-step spotlightable"><strong>階段 2｜熔爐降價＋蜘蛛變塔：</strong>湊齊 4–5 個 Dominion 來源後，先建 1–2 座 <strong>能量熔爐 Power Crucible</strong>（降低全高階單位造價），再補 <strong>協議中繼器 Protocol Relay</strong> 縮短產兵時間；<strong>冥工蜘蛛 Canoptek Spyder</strong> 去新地變方尖塔約 <strong>3 分鐘回本</strong>！</div>
+            <div class="flow-step spotlightable"><strong>階段 3｜矩陣內死亡球消耗：</strong>死靈最怕瞬間集火秒隊，只要拖入長戰靠矩陣回復＋免費復活，對手經濟必先崩盤。</div>
+          </div>
+          <div class="bldg-strip">
+            <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_nec_buoy.png" alt=""><div><strong>支配匯流塔 Convergence</strong>向外延伸 Power Matrix 核心</div></div>
+            <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_nec_gallery.png" alt=""><div><strong>復活廊 Resurrection Gallery</strong>務必放主堡後方！爆了不退費</div></div>
+          </div>
+        </div>
+        <div class="panel trap-panel reveal d2">
+          <div class="p-title"><span class="p-tag trap">新手 3 大避坑</span>別白白浪費 Dominion 與老兵</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>坑 1｜復活廊放前線：</strong>放前線無任何好處，被拆<strong>完全不退費</strong>（相反陣亡單位會退回一半資源）。</div>
+            <div class="flow-step spotlightable"><strong>坑 2｜幫炮灰隊伍買升級：</strong>經復活廊召回的隊伍會<strong>清空所有升級同老兵等級</strong>，打算送死換血的兵切勿升級！</div>
+            <div class="flow-step spotlightable"><strong>坑 3｜三聖追蹤者（Triarch Stalker）硬衝前排：</strong>除非升了反載具光束擺後排，否則切勿當衝城槌；武士亦忌離開矩陣慢行。</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel reveal d3">
+        <div class="p-title"><span class="p-tag gold">3D 圖鑑＋全場唯一共識 S</span>核心單位實測（Dominion 制）</div>
+        <div class="unit-grid">
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/thothmek.jpg" alt="Chronomancer Thothmek"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">時空法師托斯梅克</span><span class="u-badge gold">首選 A</span></div>
+        <div class="u-en">Chronomancer Thothmek</div>
+        <div class="u-stat">2000 HP · 45 Dom · 40%無敵</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/nec-wraiths.jpg" alt="Canoptek Wraiths"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">冥工幽靈</span><span class="u-badge teal">雙老手共識 S</span></div>
+        <div class="u-en">Canoptek Wraiths</div>
+        <div class="u-stat">3人 2400 HP · 55 Dom</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/nec-immortals.jpg" alt="Immortals"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">不朽者小隊</span><span class="u-badge teal">封測 S · 低估</span></div>
+        <div class="u-en">Immortals</div>
+        <div class="u-stat">5人 2000 HP · 20 Dom</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/canoptek-spyders.jpg" alt="Canoptek Spyders"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">冥工蜘蛛</span><span class="u-badge teal">封測 S · 變塔</span></div>
+        <div class="u-en">Canoptek Spyders</div>
+        <div class="u-stat">1500 HP · 25 Dom</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/scarabs.jpg" alt="Canoptek Scarabs"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">冥工聖甲蟲</span><span class="u-badge gold">必出 6–10 隊</span></div>
+        <div class="u-en">Canoptek Scarabs</div>
+        <div class="u-stat">3群 1050 HP · 6 Dom</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/nec-lychguards.jpg" alt="Lychguard"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">王朝近衛</span><span class="u-badge blue">矩陣前排盾</span></div>
+        <div class="u-en">Lychguard</div>
+        <div class="u-stat">5人 2750 HP · 50 Dom</div>
+      </div>
+    </div>
+        </div>
+        <div class="flow-step" style="margin-top:10px; border-left-color:#49b397;">
+          <strong>Turin 實測神技：</strong>時空法師 Thothmek 的 6 CP 策略 <strong>Remastered Efficiency</strong> 可將建造時間由 ~13.5 秒直接砍半至 <strong>~6.5 秒</strong>！封測 S 級建築仲包括 <strong>古墓方尖塔 Tomb Pylon</strong> 與 <strong>復活廊</strong>。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 06: ADEPTUS MECHANICUS -->
+  <section class="slide" data-title="機械修會" data-theme="#ff2031">
+    <div class="s-head">
+      <div class="s-head-left">
+        <img class="s-crest" src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt="">
+        <div>
+          <div class="s-kicker">FACTION 04 · ADEPTUS MECHANICUS</div>
+          <h2 class="s-title">機械修會（AdMech）心智網絡效率陷阱・堡壘駐軍神技</h2>
+        </div>
+      </div>
+      <span class="s-badge">四族操作最複雜 · 暫無 DOWC 5 分鐘開局片</span>
+    </div>
+    <div class="grid-2">
+      <div class="col-stack">
+        <div class="panel reveal d1">
+          <div class="p-title"><span class="p-tag">心智網絡開局</span>最快鋪網進 T2 重火力</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>Step 1｜必研兩項神科技：</strong>由主堡 <strong>領主鑄造聖殿 Dominus Forgeshrine</strong> 優先研究 <strong>優化製造 Optimized Fabrication</strong>（令中繼器半價）與 <strong>戰鬥編碼器 I Battle Codifier I</strong>（場上 ≤2 隻 <strong>數據鐵匠 Datasmith</strong> 時建造免費且加速）。</div>
+            <div class="flow-step spotlightable"><strong>Step 2｜反搶防騷擾＋速上 T2：</strong>前期派高機動 <strong>護教軍遊俠 Skitarii Rangers</strong> <span class="en-sm">(100 Req)</span> 保護感測聖壇與反搶點（Jeficus 實測教訓：無派遊俠反搶會送晒全圖），3 分鐘內起 <strong>歐姆彌賽亞教派 Omnissian Cult</strong> 轉 <strong>卡塔弗隆毀滅者</strong>。</div>
+          </div>
+          <div class="p-title" style="margin-top:10px;"><span class="p-tag trap">全場最大建築陷阱</span>中繼器 vs 靈能場發電機效率對比（BlueInferno）</div>
+          <div class="eff-vs">
+            <div class="eff-box eff-bad spotlightable">
+              <strong style="color:#ffb8be;">錯誤：狂插認知中繼器 Cogitator Relay</strong><br>
+              造價 <strong>50 Req</strong> → 僅 <strong>+1 網絡點</strong>，建築脆無輸出（只應拿來拉線接發電機與前哨站）。
+            </div>
+            <div class="eff-vs-mid">VS</div>
+            <div class="eff-box eff-good spotlightable">
+              <strong style="color:#a8f0dc;">正解：靈能場發電機 Emanatus Field Generator</strong><br>
+              造價 <strong>45 Req + 10 Power</strong> → <strong>+2 網絡點＋可駐守護教軍堡壘</strong>！每百 Req 效率高出 <strong>2 倍以上</strong>！
+            </div>
+          </div>
+        </div>
+        <div class="panel trap-panel reveal d2">
+          <div class="p-title"><span class="p-tag trap">新手 2 大避坑</span>別再量產 Breachers！</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>坑 1｜狂出卡塔弗隆突擊者（Kataphron Breachers）：</strong>生存好令新手誤以為是主力，實際樣樣效率偏低，只用來補缺口。</div>
+            <div class="flow-step spotlightable"><strong>坑 2｜技術考古學家（Potentia Delta-9）太自私：</strong>輸出雖高但不幫軍隊（評 C），遠不如元帥 Sek-Ix-23（評 S）全面！</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel reveal d3">
+        <div class="p-title"><span class="p-tag gold">3D 圖鑑＋11/30 實測</span>核心單位（網絡越深越平！）</div>
+        <div class="unit-grid">
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/sek-ix-23.jpg" alt="Marshal Sek-Ix-23"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">護教軍元帥</span><span class="u-badge gold">首選 S</span></div>
+        <div class="u-en">Marshal Sek-Ix-23</div>
+        <div class="u-stat">3人 1970 HP · 370R 30P</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/adm-kastelan.jpg" alt="Kastelan Robot Maniple"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">卡斯特蘭機器人</span><span class="u-badge red">封測 S</span></div>
+        <div class="u-en">Kastelan Robot Maniple</div>
+        <div class="u-stat">2人 2200 HP · 400R 50P (網5)</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/adm-skorpius.jpg" alt="Skorpius Disintegrator"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">蠍獅解離者</span><span class="u-badge red">封測 S</span></div>
+        <div class="u-en">Skorpius Disintegrator</div>
+        <div class="u-stat">4200 HP · 620R 110P (網7)</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/adm-skitarii-rangers.jpg" alt="Skitarii Rangers"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">護教軍遊俠</span><span class="u-badge teal">駐堡壘必出</span></div>
+        <div class="u-en">Skitarii Rangers</div>
+        <div class="u-stat">10人 1100 HP · 100 Req</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/adm-kataphron-destroyers.jpg" alt="Kataphron Destroyers"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">卡塔弗隆毀滅者</span><span class="u-badge gold">T2 重火主力</span></div>
+        <div class="u-en">Kataphron Destroyers</div>
+        <div class="u-stat">3人 1800 HP · 190R 15P</div>
+      </div>
+    </div>
+          
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="/dow4-guides/assets/icons/units/adm-electropriest.jpg" alt="Electro-Priests"></div>
+      <div class="u-info">
+        <div class="u-top"><span class="u-cn">電能祭司</span><span class="u-badge blue">打死靈窄路神</span></div>
+        <div class="u-en">Electro-Priests</div>
+        <div class="u-stat">5人 1500 HP · 250R 20P</div>
+      </div>
+    </div>
+        </div>
+        <div class="bldg-strip">
+          <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_adm_shield.png" alt=""><div><strong>靈能場發電機 Emanatus Generator</strong>+2 網絡＋駐軍 Skitarii＝全場神建築</div></div>
+          <div class="bldg-pill spotlightable"><img src="/dow4-guides/assets/icons/pvp/bldg_adm_prod1.png" alt=""><div><strong>歐姆彌賽亞教派 Omnissian Cult</strong>3 分鐘內落位解鎖毀滅者與機器人</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 07: INTERACTIVE 12-MATCHUP MATRIX -->
+  <section class="slide" data-title="12組對位" data-theme="#d9a441">
+    <div class="s-head">
+      <div class="s-head-left">
+        <div>
+          <div class="s-kicker">SECTION 06 · INTERACTIVE 12-MATCHUP TACTICAL BOARD</div>
+          <h2 class="s-title">12 組陣營對位起步表（封測實戰計劃 vs 官方原則）</h2>
+        </div>
+      </div>
+      <div class="mode-switch">
+        <button class="m-tab active" id="btn-m-card" onclick="setMatchupMode('card')">互動對決抽卡（推薦錄影）</button>
+        <button class="m-tab" id="btn-m-table" onclick="setMatchupMode('table')">12 組一屏總表</button>
+      </div>
+    </div>
+
+    <!-- Mode A: Interactive Matchup Picker -->
+    <div class="m-picker-wrap reveal d1" id="matchup-card-view">
+      <div class="m-sel-box">
+        <div class="panel">
+          <div class="p-title"><span class="p-tag gold">STEP 1</span>選擇我方陣營（My Faction）</div>
+          <div class="f-btn-grid" id="me-btns">
+            <button class="f-pick active" style="--fc:#4f83bd" data-f="spm" onclick="pickMe('spm')"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt="">星際戰士</button>
+            <button class="f-pick" style="--fc:#5b9a5b" data-f="ork" onclick="pickMe('ork')"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt="">歐克獸人</button>
+            <button class="f-pick" style="--fc:#49b397" data-f="nec" onclick="pickMe('nec')"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt="">太空死靈</button>
+            <button class="f-pick" style="--fc:#ff2031" data-f="adm" onclick="pickMe('adm')"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt="">機械修會</button>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="p-title"><span class="p-tag trap">STEP 2</span>選擇敵方陣營（Enemy）</div>
+          <div class="f-btn-grid" id="vs-btns">
+            <button class="f-pick" style="--fc:#4f83bd" data-f="spm" onclick="pickVs('spm')"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt="">星際戰士</button>
+            <button class="f-pick active" style="--fc:#5b9a5b" data-f="ork" onclick="pickVs('ork')"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt="">歐克獸人</button>
+            <button class="f-pick" style="--fc:#49b397" data-f="nec" onclick="pickVs('nec')"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt="">太空死靈</button>
+            <button class="f-pick" style="--fc:#ff2031" data-f="adm" onclick="pickVs('adm')"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt="">機械修會</button>
+          </div>
+        </div>
+        <div class="panel gold-top" style="font-size:12.5px; color:var(--ink-dim); line-height:1.5;">
+          <strong style="color:#ffe29e;">錄影提示：</strong>講解完一組對位後，直接點擊左邊陣營掣無縫切換下一組對決；或者按右上角切去「12 組總表」一次總結！
+        </div>
+      </div>
+      <div class="vs-stage" id="vs-stage"></div>
+    </div>
+
+    <!-- Mode B: Full 12-Row Table -->
+    <div class="m-table-wrap hidden" id="matchup-table-view">
+      <table class="b-tbl">
+        <thead><tr><th style="width:210px;">對位組合（點擊切去大卡）</th><th>2026 年 10 月封測對局起步計劃（DawnOfWar4DB）</th><th style="width:31%;">官方開發者對敵原則（DoW4.wiki）</th></tr></thead>
+        <tbody>
+    <tr class="spotlightable" onclick="pickMatchup('spm','ork', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><strong>星際戰士</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><strong>歐克獸人</strong></span></td>
+      <td>短打即撤，切忌長纏替對手白白灌滿 Waaagh! 能量槽；利用射程與掩體白嫖血量。</td>
+      <td class="m-off">磨耗對方廉價建築、懲罰孤軍深入與無序衝鋒。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('spm','nec', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><strong>星際戰士</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><strong>太空死靈</strong></span></td>
+      <td>前期持續施壓打斷矩陣擴張；中後期以劍衛老兵（Bladeguard）配突擊砲終結者（Terminators）處理毀滅者。</td>
+      <td class="m-off">迫使死靈在 Power Matrix 外交戰，務必集火確實擊殺小隊而非打傷。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('spm','adm', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><strong>星際戰士</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><strong>機械修會</strong></span></td>
+      <td>提早直拆對方發電機（Power Generator）與感測聖壇（Sensorium），不要只顧著佔點！</td>
+      <td class="m-off">優先拆除認知中繼器（Cogitator Relays）削弱心智網絡並貼近射程線。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('ork','spm', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><strong>歐克獸人</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><strong>星際戰士</strong></span></td>
+      <td>避開對方重防堡壘（Hammerfall Bunker）正面硬撞，派史奎格野豬騎兵（Squighog）專切 Power 點斷其高階兵。</td>
+      <td class="m-off">多線拉扯分散星際戰士精銳、打消耗戰並切斷 Power 供應。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('ork','nec', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><strong>歐克獸人</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><strong>太空死靈</strong></span></td>
+      <td>務必在死靈後期死亡球成型前搶先完場；用爆彈史奎格（Bomb Squigs）懲罰密集推進的死靈武士。</td>
+      <td class="m-off">切忌拖入後期 Power Matrix 回復消耗戰，滿 Waaagh! 即刻一波終結。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('ork','adm', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><strong>歐克獸人</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><strong>機械修會</strong></span></td>
+      <td>直接用風暴小子（Stormboyz）跳躍鑽進機械修會遠程步兵陣中，同步引爆 Waaagh! 瓦解防線。</td>
+      <td class="m-off">貼身瓦解射程優勢並快速掃平外圍中繼建築。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('nec','spm', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><strong>太空死靈</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><strong>星際戰士</strong></span></td>
+      <td>用大量冥工聖甲蟲（Scarabs，6–10 隊）近身釘死少數昂貴精銳，後排由不朽者（Immortals）與死亡印記（Deathmarks）安全輸出。</td>
+      <td class="m-off">拖入多線長期消耗戰並設法切斷星際戰士 Power 來源。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('nec','ork', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><strong>太空死靈</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><strong>歐克獸人</strong></span></td>
+      <td>以王朝近衛（Lychguard）死守矩陣邊界防突臉，並提防直升機（Deffkoptas）打散後排武士隊形。</td>
+      <td class="m-off">利用 Power Matrix 坦度與免費復活優勢，耗乾獸人廉價人海。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('nec','adm', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><strong>太空死靈</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><strong>機械修會</strong></span></td>
+      <td>避免跟機械修會打無意義的拉鋸換血（對手高心智網重建極便宜），改以高機動單位直拆關鍵網絡節點。</td>
+      <td class="m-off">拔除中繼建築令其全軍造價暴漲，切斷前線強化增益。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('adm','spm', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><strong>機械修會</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><strong>星際戰士</strong></span></td>
+      <td>開場優先重兵保護感測聖壇（Sensorium）與發電機免遭星際戰士早拆，穩步過渡至 T2 重火。</td>
+      <td class="m-off">憑藉心智網絡（Noosphere）減費產能與長程火力打贏消耗。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('adm','ork', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><strong>機械修會</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><strong>歐克獸人</strong></span></td>
+      <td>接戰第一秒先集火秒殺史奎格野豬騎兵（Squighogs）與跳臉突進單位，切勿讓遠程隊被貼身綁死。</td>
+      <td class="m-off">善用靈能場發電機堡壘（Emanatus）駐軍護教軍懲罰獸人衝鋒。</td>
+    </tr>
+    <tr class="spotlightable" onclick="pickMatchup('adm','nec', true)">
+      <td><span class="m-pair"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><strong>機械修會</strong> <span class="vs-sep">vs</span> <img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><strong>太空死靈</strong></span></td>
+      <td>利用電能祭司（Electro-Priests）在狹窄通道打出毀滅性範圍爆發清場，配合遠程徹底消滅殘血小隊。</td>
+      <td class="m-off">切斷 Power Matrix 延伸並確實擊殺（防止免費復活滾雪球）。</td>
+    </tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SLIDE 08: BETA VS LAUNCH COST DIFF & LOCAL AUDIT -->
+  <section class="slide" data-title="造價差異" data-theme="#ff2031">
+    <div class="s-head">
+      <div class="s-head-left">
+        <div>
+          <div class="s-kicker">SECTION 07 · BETA MEMORY VS 11/30 RELEASE VERIFICATION</div>
+          <h2 class="s-title">封測記憶 vs 11/30 正式版實測造價差異＋本機檔案核對</h2>
+        </div>
+      </div>
+      <span class="s-badge">切忌直接照抄 10 月封測影片舊數值！</span>
+    </div>
+    <div class="grid-2">
+      <div class="panel reveal d1">
+        <div class="p-title"><span class="p-tag trap">6 項實測對照</span>10 月封測紀錄 vs 11/30 Steam Skirmish 表</div>
+        <div class="diff-list">
+          <div class="diff-row spotlightable">
+            <div class="diff-u"><img src="/dow4-guides/assets/icons/units/ork-squighog-boyz.jpg" alt=""><div><strong>史奎格野豬騎兵</strong><span>Squighog Riders</span></div></div>
+            <div class="bar-pair">
+              <div class="bar-line"><span class="bar-lbl">10月封測</span><div class="bar-track"><div class="bar-fill beta" style="--w:64%"></div></div><span class="bar-val">~180 Req + 20P</span></div>
+              <div class="bar-line"><span class="bar-lbl">11/30正式</span><div class="bar-track"><div class="bar-fill live-up" style="--w:92%"></div></div><span class="bar-val">250 Req + 20P</span></div>
+            </div>
+            <div class="delta-pill delta-nerf">+70 Req (+39%)</div>
+          </div>
+          <div class="diff-row spotlightable">
+            <div class="diff-u"><img src="/dow4-guides/assets/icons/units/ork-beast-snagga-boyz.jpg" alt=""><div><strong>野獸獵手小子</strong><span>Beast Snagga Boyz</span></div></div>
+            <div class="bar-pair">
+              <div class="bar-line"><span class="bar-lbl">10月封測</span><div class="bar-track"><div class="bar-fill beta" style="--w:55%"></div></div><span class="bar-val">150 Req (0 P)</span></div>
+              <div class="bar-line"><span class="bar-lbl">11/30正式</span><div class="bar-track"><div class="bar-fill live-up" style="--w:82%"></div></div><span class="bar-val">150 Req + 15 Power</span></div>
+            </div>
+            <div class="delta-pill delta-nerf">新增 +15 Power</div>
+          </div>
+          <div class="diff-row spotlightable">
+            <div class="diff-u"><img src="/dow4-guides/assets/icons/units/spm-repulsor.jpg" alt=""><div><strong>反重力處決者</strong><span>Repulsor Executioner</span></div></div>
+            <div class="bar-pair">
+              <div class="bar-line"><span class="bar-lbl">10月封測</span><div class="bar-track"><div class="bar-fill beta" style="--w:78%"></div></div><span class="bar-val">8,000 HP (Faraam)</span></div>
+              <div class="bar-line"><span class="bar-lbl">11/30正式</span><div class="bar-track"><div class="bar-fill live-good" style="--w:96%"></div></div><span class="bar-val">9,500 HP (1000R/200P)</span></div>
+            </div>
+            <div class="delta-pill delta-buff">+1,500 HP Buff</div>
+          </div>
+          <div class="diff-row spotlightable">
+            <div class="diff-u"><img src="/dow4-guides/assets/icons/units/gorgutz.jpg" alt=""><div><strong>戰爭老大戈古茲</strong><span>Warboss Gorgutz</span></div></div>
+            <div class="bar-pair">
+              <div class="bar-line"><span class="bar-lbl">10月封測</span><div class="bar-track"><div class="bar-fill beta" style="--w:92%"></div></div><span class="bar-val">3,850 HP (全場最高)</span></div>
+              <div class="bar-line"><span class="bar-lbl">11/30正式</span><div class="bar-track"><div class="bar-fill live-up" style="--w:82%"></div></div><span class="bar-val">3,500 HP (400R/30P)</span></div>
+            </div>
+            <div class="delta-pill delta-nerf">-350 HP Nerf</div>
+          </div>
+          <div class="diff-row spotlightable">
+            <div class="diff-u"><img src="/dow4-guides/assets/icons/units/ezrael.jpg" alt=""><div><strong>牧師伊茲瑞爾</strong><span>Chaplain Ezrael</span></div></div>
+            <div class="bar-pair">
+              <div class="bar-line"><span class="bar-lbl">10月封測</span><div class="bar-track"><div class="bar-fill beta" style="--w:84%"></div></div><span class="bar-val">~550 Req + 45 Power</span></div>
+              <div class="bar-line"><span class="bar-lbl">11/30正式</span><div class="bar-track"><div class="bar-fill live-good" style="--w:74%"></div></div><span class="bar-val">550 Req + 40 Power</span></div>
+            </div>
+            <div class="delta-pill delta-buff">-5 Power 減價</div>
+          </div>
+          <div class="diff-row spotlightable">
+            <div class="diff-u"><img src="/dow4-guides/assets/icons/units/sek-ix-23.jpg" alt=""><div><strong>元帥 / 蜘蛛＆幽靈</strong><span>Sek-Ix-23 &amp; Necrons</span></div></div>
+            <div class="bar-pair">
+              <div class="bar-line"><span class="bar-lbl">實測核對</span><div class="bar-track"><div class="bar-fill live-same" style="--w:88%"></div></div><span class="bar-val">1970 HP · 25/55 Dom</span></div>
+            </div>
+            <div class="delta-pill delta-same">完全一致</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-stack">
+        <div class="panel gold-top reveal d2">
+          <div class="p-title"><span class="p-tag gold">本機正式版核對報告</span>Steam Build 6938.118397（2026-11-27）</div>
+          <div class="flow-steps">
+            <div class="flow-step spotlightable"><strong>1. 本機直接驗證到的官方素材：</strong>從本機未加密 UnityFS 資源包（492 個 bundle）確認全 4 派系實戰單位頭像、29 個建築解鎖圖示、68 關戰役索引與 43 項官方 Steam 成就（本簡報所有 3D 單位圖與派系徽章全數直接來自本機正式版！）。</div>
+            <div class="flow-step spotlightable"><strong>2. 數值檔加密透明度：</strong>本機 <code>Config/config.dat</code>（4,857 檔）與 <code>Lang/*.lang</code> 為加密 ZIP，無法直接明文讀取；故所有 HP 與造價均嚴格對照 <strong>11/30 Steam 搶先體驗實測表</strong> 並與 10 月封測記憶交叉標註差異。</div>
+            <div class="flow-step spotlightable"><strong>3. 未列入 11/30 表之封測記憶項：</strong>Thunderhawk Relay (150R+40P)、Hammerfall Bunker (450R+80P)、Slugga 維持費 (~28R/分)、600 Power 警號屬封測老手記憶，12/3 正式版後需實機再核。</div>
+          </div>
+        </div>
+        <div class="panel trap-panel reveal d3">
+          <div class="p-title"><span class="p-tag trap">重要提醒</span>戰役／Last Stand 數值切忌混入 PVP</div>
+          <div class="flow-step">Steam 11/30 指南明確註明：戰役任務（例如 allthings.how 的獸人戰役）與背水一戰模式使用獨立數值平衡；此外<strong>獅王 Lion El'Jonson</strong> 與<strong>帝國衛隊 5 個單位</strong>均屬戰役限定，不可用於多人 PVP。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 09: VETERAN TIER IMPRESSIONS & DEBATES -->
+  <section class="slide" data-title="老手分歧" data-theme="#d9a441">
+    <div class="s-head">
+      <div class="s-head-left">
+        <div>
+          <div class="s-kicker">SECTION 08 · CLOSED BETA VETERAN IMPRESSIONS (NOT DEC 3 META)</div>
+          <h2 class="s-title">四族老手分級總覽＆最大爭議焦點（帶動觀眾留言位！）</h2>
+        </div>
+      </div>
+      <span class="s-badge">BlueInferno (66h) vs Faraam (40h) vs FluxyBOYS</span>
+    </div>
+    <div class="tier-grid reveal d1">
+      <div class="tier-col spotlightable" style="--fc:#4f83bd">
+        <div class="tier-head"><img src="/dow4-guides/assets/icons/pvp/crest_spm.png" alt=""><h3>星際戰士 SM</h3></div>
+        <div class="tier-sec"><strong>首選指揮官（BlueInferno）</strong>
+          <div class="tier-hero-u"><img src="/dow4-guides/assets/icons/units/ezrael.jpg" alt=""><div>Chaplain Ezrael (S)<br><span style="color:#a8f0dc;font-size:11.5px;">搭 Outriders · 全圖減傷</span></div></div>
+        </div>
+        <div class="tier-sec"><strong>封測 S 級單位（BI）</strong>Outriders 先遣摩托、Infiltrators 潛行者、Eradicators 殲滅者、雷鷹中繼站、Hammerfall 堡壘。</div>
+        <div class="tier-sec" style="border-left:3px solid #ff2031;"><strong>最大分歧點（Faraam / Fluxy）</strong>前 DoW2 冠軍 Faraam 把 Bladeguard 評「Triple S」＋ Repulsor S；<strong>兩人無一個單位同時 S！</strong>Fluxy 亦認為後期坦克強，同 BI 完全相反。</div>
+      </div>
+      <div class="tier-col spotlightable" style="--fc:#5b9a5b">
+        <div class="tier-head"><img src="/dow4-guides/assets/icons/pvp/crest_ork.png" alt=""><h3>歐克獸人 Orks</h3></div>
+        <div class="tier-sec"><strong>首選指揮官（BlueInferno）</strong>
+          <div class="tier-hero-u"><img src="/dow4-guides/assets/icons/units/ork-beastboss-squigosaur.jpg" alt=""><div>騎乘野獸老大 (S)<br><span style="color:#a8f0dc;font-size:11.5px;">高 APM · 全圖掉野豬</span></div></div>
+        </div>
+        <div class="tier-sec"><strong>封測 S 級單位（BI）</strong>Squighog 野豬騎兵、Gunwagon 砲車、Beast Snagga 野獸獵手、Weirdboy 古怪小子（無 S 級建築）。</div>
+        <div class="tier-sec" style="border-left:3px solid #ff2031;"><strong>最大爭議點</strong>FluxyBOYS 與部分封測片質疑「獸人是否四族最弱、步兵易崩？」——再加上 11/30 正式版野豬與野獸獵手雙雙加價，12/3 表現最值得實測！</div>
+      </div>
+      <div class="tier-col spotlightable" style="--fc:#49b397">
+        <div class="tier-head"><img src="/dow4-guides/assets/icons/pvp/crest_nec.png" alt=""><h3>太空死靈 Necrons</h3></div>
+        <div class="tier-sec"><strong>首選指揮官（無 S 級）</strong>
+          <div class="tier-hero-u"><img src="/dow4-guides/assets/icons/units/thothmek.jpg" alt=""><div>Chronomancer (A)<br><span style="color:#a8f0dc;font-size:11.5px;">40%無敵 · 建速砍半</span></div></div>
+        </div>
+        <div class="tier-sec"><strong>封測 S 級單位（BI）</strong>Wraith 冥工幽靈、Immortal 不朽者（被嚴重低估）、Spyder 蜘蛛、古墓方尖塔、復活廊。</div>
+        <div class="tier-sec" style="border-left:3px solid #49b397;"><strong>全場唯一共識 S！</strong><strong>冥工幽靈 Canoptek Wraiths</strong> 是 BlueInferno 同 Faraam 唯一共同評 S 的單位！起步慢痛，成型後死亡球極難拆。</div>
+      </div>
+      <div class="tier-col spotlightable" style="--fc:#ff2031">
+        <div class="tier-head"><img src="/dow4-guides/assets/icons/pvp/crest_adm.png" alt=""><h3>機械修會 AdMech</h3></div>
+        <div class="tier-sec"><strong>首選指揮官（BlueInferno）</strong>
+          <div class="tier-hero-u"><img src="/dow4-guides/assets/icons/units/sek-ix-23.jpg" alt=""><div>Marshal Sek-Ix-23 (S)<br><span style="color:#a8f0dc;font-size:11.5px;">雙電漿保鑣 · 空投擴網</span></div></div>
+        </div>
+        <div class="tier-sec"><strong>封測 S 級單位（BI）</strong>Kastelan 卡斯特蘭機器人、Skorpius 蠍獅解離者、Emanatus 靈能場發電機堡壘。</div>
+        <div class="tier-sec" style="border-left:3px solid #d9a441;"><strong>上手門檻最高</strong>四族機制最深；先懂「用 Emanatus 堡壘代替白板 Relay 鋪網」戰力立刻脫胎換骨。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 10: CITATIONS & CTA -->
+  <section class="slide" data-title="實戰來源" data-theme="#ff2031">
+    <div class="s-head">
+      <div class="s-head-left">
+        <div>
+          <div class="s-kicker">SECTION 09 · VERIFIED SOURCES &amp; CHANNEL GUIDE</div>
+          <h2 class="s-title">全部具名實戰來源註腳（絕不混用 AI 假攻略網）</h2>
+        </div>
+      </div>
+      <span class="s-badge">全網逐頁核實 · 截至 2026-12-01</span>
+    </div>
+    <div class="cite-grid reveal d1">
+      <div class="cite-card spotlightable">
+        <strong>1. Dawn of War Central — 封測頭 5 分鐘開局實戰（SM / Orks / Necrons）</strong>
+        <div class="c-meta">2026-11-13 ~ 11-19 · YouTube 封測實打（暫無 AdMech 5 分鐘片）</div>
+        <a href="https://dawnofwar4.evergamer.com/opening-build-order-for-each-faction" target="_blank">dawnofwar4.evergamer.com/opening-build-order-for-each-faction</a>
+      </div>
+      <div class="cite-card spotlightable">
+        <strong>2. BlueInferno — 66 小時封測（~20h PVP）新手陷阱＆指揮官分級</strong>
+        <div class="c-meta">2026-11-15 ~ 11-23 · YouTube（另含 Turin 11-19 策略計時實測）</div>
+        <a href="https://www.youtube.com/watch?v=nPOCJUreOJg" target="_blank">youtube.com/watch?v=nPOCJUreOJg</a> · <a href="https://dawnofwar4.evergamer.com/best-commander-for-each-faction" target="_blank">evergamer/best-commander</a>
+      </div>
+      <div class="cite-card spotlightable">
+        <strong>3. Faraam（前 DoW2 冠軍）vs BlueInferno — 封測單位分級分歧對照</strong>
+        <div class="c-meta">2026-10-27 ~ 11-21 · 40h vs 66h 封測老手交叉對照</div>
+        <a href="https://dawnofwar4.evergamer.com/best-units" target="_blank">dawnofwar4.evergamer.com/best-units</a>
+      </div>
+      <div class="cite-card spotlightable">
+        <strong>4. DawnOfWar4DB — 封測 12 組對位起步表、熱鍵與前哨站經濟</strong>
+        <div class="c-meta">2026 年 10–11 月封測預覽平衡整理（含 Orks 野獸線與死靈三階段）</div>
+        <a href="https://www.dawnofwar4db.com/factions" target="_blank">dawnofwar4db.com/factions</a> · <a href="https://www.dawnofwar4db.com/beginners-guide" target="_blank">beginners-guide</a>
+      </div>
+      <div class="cite-card spotlightable">
+        <strong>5. Steam Community 11/30 Skirmish &amp; MP 造價與血量資料庫（rick）</strong>
+        <div class="c-meta">2026-11-30 更新 · 搶先體驗標準經濟、64 單位造價與血量校正依據</div>
+        <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848665974" target="_blank">steamcommunity.com/sharedfiles/filedetails/?id=3848665974</a>
+      </div>
+      <div class="cite-card spotlightable" style="border-left-color:#ff2031;">
+        <strong>6. 官方機制參考 &amp; 已主動排除之低質站點</strong>
+        <div class="c-meta">官方機制：dow4.wiki/guides/multiplayer-guide/ · Reddit r/dawnofwar</div>
+        <span style="color:#ffb8be;font-size:12px;">已過濾無實戰出處之 AI 假時間軸站（xmodhub / pixelnitro / dawnofwargu.wiki 推測表）。</span>
+      </div>
+    </div>
+    <div class="cta-bar reveal d2">
+      <div>
+        <div style="font-size:12px;color:#ffe29e;font-weight:800;letter-spacing:0.08em;">SC2NOHOPE · 繁中《破曉之戰 IV》完整攻略網站（75 單位圖鑑＋實時 PVP 對位）</div>
+        <div style="font-family:var(--font-mono);font-size:18px;font-weight:900;color:#fffbf2;margin-top:2px;">kinfxhk.github.io/dow4-guides/zh-Hant/competitive/</div>
+      </div>
+      <div style="text-align:right;font-size:13px;color:var(--ink-dim);">
+        12/3 正式版天梯實測開打後即刻更新！<br><strong style="color:#ffe29e;">留言分享你首發邊個派系＆實戰心得！</strong>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="progress-rail" id="progress-rail"></div>
+
+<script>
+const CRESTS = {"spm": "/dow4-guides/assets/icons/pvp/crest_spm.png", "ork": "/dow4-guides/assets/icons/pvp/crest_ork.png", "nec": "/dow4-guides/assets/icons/pvp/crest_nec.png", "adm": "/dow4-guides/assets/icons/pvp/crest_adm.png"};
+const MATCHUPS = [{"me": "spm", "vs": "ork", "me_n": "星際戰士 Space Marines", "vs_n": "歐克獸人 Orks", "beta": "短打即撤，切忌長纏替對手白白灌滿 Waaagh! 能量槽；利用射程與掩體白嫖血量。", "official": "磨耗對方廉價建築、懲罰孤軍深入與無序衝鋒。", "keys": [{"img": "/dow4-guides/assets/icons/units/spm-infiltrator.jpg", "cn": "潛行者", "en": "Infiltrators", "stat": "350 Req · 1100 HP"}, {"img": "/dow4-guides/assets/icons/units/spm-outrider.jpg", "cn": "先遣摩托", "en": "Outriders", "stat": "450 Req 15P · 1950 HP"}, {"img": "/dow4-guides/assets/icons/units/ezrael.jpg", "cn": "牧師伊茲瑞爾", "en": "Chaplain Ezrael", "stat": "550 Req 40P · 1600 HP"}]}, {"me": "spm", "vs": "nec", "me_n": "星際戰士 Space Marines", "vs_n": "太空死靈 Necrons", "beta": "前期持續施壓打斷矩陣擴張；中後期以劍衛老兵（Bladeguard）配突擊砲終結者（Terminators）處理毀滅者。", "official": "迫使死靈在 Power Matrix 外交戰，務必集火確實擊殺小隊而非打傷。", "keys": [{"img": "/dow4-guides/assets/icons/units/spm-bladeguard.jpg", "cn": "劍衛老兵", "en": "Bladeguard Veterans", "stat": "500 Req 20P · 2400 HP"}, {"img": "/dow4-guides/assets/icons/units/spm-terminator.jpg", "cn": "終結者小隊", "en": "Terminators", "stat": "重裝突擊砲主力"}, {"img": "/dow4-guides/assets/icons/units/spm-eradicator.jpg", "cn": "殲滅者", "en": "Eradicators", "stat": "450 Req 30P · 1800 HP"}]}, {"me": "spm", "vs": "adm", "me_n": "星際戰士 Space Marines", "vs_n": "機械修會 Adeptus Mechanicus", "beta": "提早直拆對方發電機（Power Generator）與感測聖壇（Sensorium），不要只顧著佔點！", "official": "優先拆除認知中繼器（Cogitator Relays）削弱心智網絡並貼近射程線。", "keys": [{"img": "/dow4-guides/assets/icons/units/spm-outrider.jpg", "cn": "先遣摩托", "en": "Outriders", "stat": "高機動切點拆電"}, {"img": "/dow4-guides/assets/icons/units/spm-infiltrator.jpg", "cn": "潛行者", "en": "Infiltrators", "stat": "潛行滲透切線"}, {"img": "/dow4-guides/assets/icons/units/spm-bladeguard.jpg", "cn": "劍衛老兵", "en": "Bladeguard Veterans", "stat": "破陣貼身近戰"}]}, {"me": "ork", "vs": "spm", "me_n": "歐克獸人 Orks", "vs_n": "星際戰士 Space Marines", "beta": "避開對方重防堡壘（Hammerfall Bunker）正面硬撞，派史奎格野豬騎兵（Squighog）專切 Power 點斷其高階兵。", "official": "多線拉扯分散星際戰士精銳、打消耗戰並切斷 Power 供應。", "keys": [{"img": "/dow4-guides/assets/icons/units/ork-squighog-boyz.jpg", "cn": "史奎格野豬騎兵", "en": "Squighog Riders", "stat": "250 Req 20P · 1500 HP"}, {"img": "/dow4-guides/assets/icons/units/ork-beast-snagga-boyz.jpg", "cn": "野獸獵手小子", "en": "Beast Snagga Boyz", "stat": "150 Req 15P · 3000 HP"}, {"img": "/dow4-guides/assets/icons/units/ork-beastboss-squigosaur.jpg", "cn": "騎乘野獸老大", "en": "Beastboss on Squigosaur", "stat": "550 Req 40P 18W · 2800 HP"}]}, {"me": "ork", "vs": "nec", "me_n": "歐克獸人 Orks", "vs_n": "太空死靈 Necrons", "beta": "務必在死靈後期死亡球成型前搶先完場；用爆彈史奎格（Bomb Squigs）懲罰密集推進的死靈武士。", "official": "切忌拖入後期 Power Matrix 回復消耗戰，滿 Waaagh! 即刻一波終結。", "keys": [{"img": "/dow4-guides/assets/icons/units/ork-bomb-squig.jpg", "cn": "爆彈史奎格", "en": "Bomb Squigs", "stat": "50 Req 25P · 炸散堆兵"}, {"img": "/dow4-guides/assets/icons/units/ork-beast-snagga-boyz.jpg", "cn": "野獸獵手小子", "en": "Beast Snagga Boyz", "stat": "150 Req 15P · 3000 HP"}, {"img": "/dow4-guides/assets/icons/units/ork-gunwagon.jpg", "cn": "砲車", "en": "Gunwagon", "stat": "500 Req 70P 40W · 6500 HP"}]}, {"me": "ork", "vs": "adm", "me_n": "歐克獸人 Orks", "vs_n": "機械修會 Adeptus Mechanicus", "beta": "直接用風暴小子（Stormboyz）跳躍鑽進機械修會遠程步兵陣中，同步引爆 Waaagh! 瓦解防線。", "official": "貼身瓦解射程優勢並快速掃平外圍中繼建築。", "keys": [{"img": "/dow4-guides/assets/icons/units/ork-stormboyz.jpg", "cn": "風暴小子", "en": "Stormboyz", "stat": "210 Req 5P · 2500 HP"}, {"img": "/dow4-guides/assets/icons/units/ork-squighog-boyz.jpg", "cn": "史奎格野豬騎兵", "en": "Squighog Riders", "stat": "250 Req 20P · 1500 HP"}, {"img": "/dow4-guides/assets/icons/units/ork-wurrboy.jpg", "cn": "古怪小子", "en": "Weirdboy / Wurrboy", "stat": "200 Req · 範圍爆發"}]}, {"me": "nec", "vs": "spm", "me_n": "太空死靈 Necrons", "vs_n": "星際戰士 Space Marines", "beta": "用大量冥工聖甲蟲（Scarabs，6–10 隊）近身釘死少數昂貴精銳，後排由不朽者（Immortals）與死亡印記（Deathmarks）安全輸出。", "official": "拖入多線長期消耗戰並設法切斷星際戰士 Power 來源。", "keys": [{"img": "/dow4-guides/assets/icons/units/scarabs.jpg", "cn": "冥工聖甲蟲", "en": "Canoptek Scarabs", "stat": "6 Dom · 1050 HP"}, {"img": "/dow4-guides/assets/icons/units/nec-immortals.jpg", "cn": "不朽者", "en": "Immortals", "stat": "20 Dom · 2000 HP"}, {"img": "/dow4-guides/assets/icons/units/deathmarks.jpg", "cn": "死亡印記", "en": "Deathmarks", "stat": "30 Dom · 1000 HP"}]}, {"me": "nec", "vs": "ork", "me_n": "太空死靈 Necrons", "vs_n": "歐克獸人 Orks", "beta": "以王朝近衛（Lychguard）死守矩陣邊界防突臉，並提防直升機（Deffkoptas）打散後排武士隊形。", "official": "利用 Power Matrix 坦度與免費復活優勢，耗乾獸人廉價人海。", "keys": [{"img": "/dow4-guides/assets/icons/units/nec-lychguards.jpg", "cn": "王朝近衛", "en": "Lychguard", "stat": "50 Dom · 2750 HP"}, {"img": "/dow4-guides/assets/icons/units/nec-wraiths.jpg", "cn": "冥工幽靈", "en": "Canoptek Wraiths", "stat": "55 Dom · 2400 HP"}, {"img": "/dow4-guides/assets/icons/units/thothmek.jpg", "cn": "時空法師托斯梅克", "en": "Chronomancer Thothmek", "stat": "45 Dom · 2000 HP"}]}, {"me": "nec", "vs": "adm", "me_n": "太空死靈 Necrons", "vs_n": "機械修會 Adeptus Mechanicus", "beta": "避免跟機械修會打無意義的拉鋸換血（對手高心智網重建極便宜），改以高機動單位直拆關鍵網絡節點。", "official": "拔除中繼建築令其全軍造價暴漲，切斷前線強化增益。", "keys": [{"img": "/dow4-guides/assets/icons/units/nec-wraiths.jpg", "cn": "冥工幽靈", "en": "Canoptek Wraiths", "stat": "55 Dom · 穿線切節點"}, {"img": "/dow4-guides/assets/icons/units/canoptek-spyders.jpg", "cn": "冥工蜘蛛", "en": "Canoptek Spyders", "stat": "25 Dom · 擴網變塔"}, {"img": "/dow4-guides/assets/icons/units/nec-immortals.jpg", "cn": "不朽者", "en": "Immortals", "stat": "20 Dom · 中程推進"}]}, {"me": "adm", "vs": "spm", "me_n": "機械修會 Adeptus Mechanicus", "vs_n": "星際戰士 Space Marines", "beta": "開場優先重兵保護感測聖壇（Sensorium）與發電機免遭星際戰士早拆，穩步過渡至 T2 重火。", "official": "憑藉心智網絡（Noosphere）減費產能與長程火力打贏消耗。", "keys": [{"img": "/dow4-guides/assets/icons/units/sek-ix-23.jpg", "cn": "護教軍元帥", "en": "Marshal Sek-Ix-23", "stat": "370 Req 30P · 1970 HP"}, {"img": "/dow4-guides/assets/icons/units/adm-skitarii-rangers.jpg", "cn": "護教軍遊俠", "en": "Skitarii Rangers", "stat": "100 Req · 1100 HP"}, {"img": "/dow4-guides/assets/icons/units/adm-skorpius.jpg", "cn": "蠍獅解離者", "en": "Skorpius Disintegrator", "stat": "620 Req 110P · 4200 HP"}]}, {"me": "adm", "vs": "ork", "me_n": "機械修會 Adeptus Mechanicus", "vs_n": "歐克獸人 Orks", "beta": "接戰第一秒先集火秒殺史奎格野豬騎兵（Squighogs）與跳臉突進單位，切勿讓遠程隊被貼身綁死。", "official": "善用靈能場發電機堡壘（Emanatus）駐軍護教軍懲罰獸人衝鋒。", "keys": [{"img": "/dow4-guides/assets/icons/units/adm-kastelan.jpg", "cn": "卡斯特蘭機器人", "en": "Kastelan Robot Maniple", "stat": "400 Req 50P · 2200 HP"}, {"img": "/dow4-guides/assets/icons/units/adm-kataphron-destroyers.jpg", "cn": "卡塔弗隆毀滅者", "en": "Kataphron Destroyers", "stat": "190 Req 15P · 1800 HP"}, {"img": "/dow4-guides/assets/icons/units/sek-ix-23.jpg", "cn": "護教軍元帥", "en": "Marshal Sek-Ix-23", "stat": "空投砲台＋雙電漿保鑣"}]}, {"me": "adm", "vs": "nec", "me_n": "機械修會 Adeptus Mechanicus", "vs_n": "太空死靈 Necrons", "beta": "利用電能祭司（Electro-Priests）在狹窄通道打出毀滅性範圍爆發清場，配合遠程徹底消滅殘血小隊。", "official": "切斷 Power Matrix 延伸並確實擊殺（防止免費復活滾雪球）。", "keys": [{"img": "/dow4-guides/assets/icons/units/adm-electropriest.jpg", "cn": "電能祭司", "en": "Electro-Priests", "stat": "250 Req 20P · 1500 HP"}, {"img": "/dow4-guides/assets/icons/units/adm-skorpius.jpg", "cn": "蠍獅解離者", "en": "Skorpius Disintegrator", "stat": "620 Req 110P · 反載具/建築"}, {"img": "/dow4-guides/assets/icons/units/adm-kastelan.jpg", "cn": "卡斯特蘭機器人", "en": "Kastelan Robot Maniple", "stat": "400 Req 50P · 協議切換"}]}];
+
+const slides = Array.from(document.querySelectorAll(".slide"));
+const navPills = document.getElementById("nav-pills");
+const progRail = document.getElementById("progress-rail");
+const counterEl = document.getElementById("slide-counter");
+let cur = 0;
+
+// Build top pills & bottom rail
+slides.forEach((s, i) => {
+  const title = s.dataset.title || `頁 ${i+1}`;
+  const btn = document.createElement("button");
+  btn.className = "nav-pill" + (i === 0 ? " active" : "");
+  btn.innerHTML = `<span class="n-idx">${String(i+1).padStart(2,"0")}</span>${title}`;
+  btn.onclick = () => goTo(i);
+  navPills.appendChild(btn);
+
+  const seg = document.createElement("div");
+  seg.className = "prog-seg" + (i === 0 ? " active" : "");
+  seg.title = `${String(i+1).padStart(2,"0")} · ${title}`;
+  seg.onclick = () => goTo(i);
+  progRail.appendChild(seg);
+});
+
+function updateTheme(color) {
+  document.documentElement.style.setProperty("--theme", color || "#ff2031");
+  window._emberColor = color || "#ff2031";
+}
+
+function goTo(idx) {
+  idx = Math.max(0, Math.min(slides.length - 1, idx));
+  if (idx === cur && slides[cur].classList.contains("active")) return;
+  clearSpotlight();
+  slides.forEach((s, i) => {
+    s.classList.remove("active", "prev");
+    if (i < idx) s.classList.add("prev");
+  });
+  slides[idx].classList.add("active");
+  cur = idx;
+  updateTheme(slides[idx].dataset.theme);
+  counterEl.textContent = `${String(idx+1).padStart(2,"0")} / ${String(slides.length).padStart(2,"0")}`;
+  Array.from(navPills.children).forEach((b, i) => b.classList.toggle("active", i === idx));
+  Array.from(progRail.children).forEach((seg, i) => {
+    seg.classList.toggle("active", i === idx);
+    seg.classList.toggle("done", i < idx);
+  });
+}
+function step(d) { goTo(cur + d); }
+
+// Hash jump support (#s1 .. #s10) for direct OBS/bookmark/testing
+function syncHash(instant) {
+  const m = location.hash.match(/^#s(\d+)$/i);
+  if (m) {
+    const n = parseInt(m[1], 10) - 1;
+    if (n >= 0 && n < slides.length) {
+      if (instant) document.body.classList.add("no-anim");
+      goTo(n);
+      if (instant) {
+        void document.body.offsetHeight;
+        requestAnimationFrame(() => document.body.classList.remove("no-anim"));
+      }
+    }
+  }
+}
+window.addEventListener("hashchange", () => syncHash(false));
+
+// Keyboard controls
+window.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") { e.preventDefault(); step(1); }
+  else if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); step(-1); }
+  else if (e.key === "Escape") clearSpotlight();
+  else if (e.key.toLowerCase() === "h") toggleCleanHud();
+  else if (e.key.toLowerCase() === "f") toggleFull();
+  else if (/^[1-9]$/.test(e.key)) goTo(parseInt(e.key, 10) - 1);
+  else if (e.key === "0") goTo(9);
+});
+
+// Click-to-Spotlight FX
+document.addEventListener("click", e => {
+  const card = e.target.closest(".spotlightable");
+  if (!card) return;
+  if (e.target.closest("a, button")) return;
+  const slide = card.closest(".slide");
+  if (!slide) return;
+  const already = card.classList.contains("is-spot");
+  slide.querySelectorAll(".spotlightable.is-spot").forEach(el => el.classList.remove("is-spot"));
+  if (already) {
+    slide.classList.remove("has-spotlight");
+  } else {
+    card.classList.add("is-spot");
+    slide.classList.add("has-spotlight");
+  }
+});
+function clearSpotlight() {
+  document.querySelectorAll(".slide.has-spotlight").forEach(s => s.classList.remove("has-spotlight"));
+  document.querySelectorAll(".spotlightable.is-spot").forEach(el => el.classList.remove("is-spot"));
+}
+
+// Clean HUD & Fullscreen
+function toggleCleanHud() { document.body.classList.toggle("clean-hud"); }
+function toggleFull() {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+  else document.exitFullscreen().catch(() => {});
+}
+
+// 3D Tilt FX on unit cards
+document.addEventListener("mousemove", e => {
+  const card = e.target.closest("[data-tilt]");
+  if (!card) return;
+  const r = card.getBoundingClientRect();
+  const x = (e.clientX - r.left) / r.width - 0.5;
+  const y = (e.clientY - r.top) / r.height - 0.5;
+  card.style.transform = `perspective(600px) rotateY(${(x*9).toFixed(2)}deg) rotateX(${(-y*9).toFixed(2)}deg) translateY(-2px)`;
+});
+document.addEventListener("mouseout", e => {
+  const card = e.target.closest("[data-tilt]");
+  if (card && !card.classList.contains("is-spot")) card.style.transform = "";
+});
+
+// Slide 7 Interactive Matchup Picker
+let mMe = "spm", mVs = "ork";
+function pickMe(f) {
+  mMe = f;
+  if (mVs === f) mVs = ["spm","ork","nec","adm"].find(x => x !== f);
+  renderMatchup();
+}
+function pickVs(f) {
+  if (f === mMe) return;
+  mVs = f;
+  renderMatchup();
+}
+function pickMatchup(me, vs, toCard) {
+  mMe = me; mVs = vs;
+  renderMatchup();
+  if (toCard) setMatchupMode("card");
+}
+function setMatchupMode(mode) {
+  document.getElementById("btn-m-card").classList.toggle("active", mode === "card");
+  document.getElementById("btn-m-table").classList.toggle("active", mode === "table");
+  document.getElementById("matchup-card-view").classList.toggle("hidden", mode !== "card");
+  document.getElementById("matchup-table-view").classList.toggle("hidden", mode !== "table");
+}
+function renderMatchup() {
+  document.querySelectorAll("#me-btns .f-pick").forEach(b => b.classList.toggle("active", b.dataset.f === mMe));
+  document.querySelectorAll("#vs-btns .f-pick").forEach(b => {
+    b.disabled = b.dataset.f === mMe;
+    b.classList.toggle("active", b.dataset.f === mVs);
+  });
+  const m = MATCHUPS.find(x => x.me === mMe && x.vs === mVs) || MATCHUPS[0];
+  const stage = document.getElementById("vs-stage");
+  const uHtml = m.keys.map(k => `
+    <div class="u-card spotlightable" data-tilt>
+      <div class="u-thumb"><img src="${k.img}" alt="${k.en}"></div>
+      <div class="u-info">
+        <div class="u-cn">${k.cn}</div>
+        <div class="u-en">${k.en}</div>
+        <div class="u-stat">${k.stat}</div>
+      </div>
+    </div>`).join("");
+  stage.innerHTML = `
+    <div class="vs-banner">
+      <div class="vs-side"><img src="${CRESTS[m.me]}" alt=""><span>${m.me_n}</span></div>
+      <div class="vs-bolt">VS</div>
+      <div class="vs-side"><span>${m.vs_n}</span><img src="${CRESTS[m.vs]}" alt=""></div>
+    </div>
+    <div class="vs-cards">
+      <div class="vs-box spotlightable" style="border-left:4px solid #ff2031;">
+        <h4 style="color:#ffb8be;">2026 年 10 月封測對局起步計劃（DawnOfWar4DB）</h4>
+        <p>${m.beta}</p>
+      </div>
+      <div class="vs-box spotlightable" style="border-left:4px solid #49b397;">
+        <h4 style="color:#a8f0dc;">官方開發者對敵核心原則（DoW4.wiki）</h4>
+        <p>${m.official}</p>
+      </div>
+    </div>
+    <div>
+      <div style="font-size:12px;font-weight:800;color:#ffe29e;letter-spacing:0.06em;margin-bottom:8px;">本組對位關鍵單位（中英對照 × 11/30 實測數據）</div>
+      <div class="vs-units">${uHtml}</div>
+    </div>`;
+}
+renderMatchup();
+syncHash(true);
+
+// Atmospheric Warhammer 40K Ember Particle Field (GPU Canvas, silky 60fps)
+(function initEmbers() {
+  const c = document.getElementById("ember-canvas");
+  const ctx = c.getContext("2d");
+  let w = 0, h = 0;
+  function resize() { w = c.width = window.innerWidth; h = c.height = window.innerHeight; }
+  window.addEventListener("resize", resize);
+  resize();
+  const N = 42;
+  const pts = Array.from({length: N}, () => ({
+    x: Math.random() * w, y: Math.random() * h,
+    r: 0.9 + Math.random() * 2.1,
+    vx: (Math.random() - 0.5) * 0.35,
+    vy: -0.25 - Math.random() * 0.65,
+    a: 0.15 + Math.random() * 0.55,
+    phase: Math.random() * Math.PI * 2
+  }));
+  window._emberColor = "#ff2031";
+  function frame(t) {
+    ctx.clearRect(0, 0, w, h);
+    for (const p of pts) {
+      p.x += p.vx + Math.sin(t * 0.0008 + p.phase) * 0.22;
+      p.y += p.vy;
+      if (p.y < -10) { p.y = h + 10; p.x = Math.random() * w; }
+      if (p.x < -10) p.x = w + 10;
+      if (p.x > w + 10) p.x = -10;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = window._emberColor;
+      ctx.globalAlpha = p.a * (0.65 + 0.35 * Math.sin(t * 0.002 + p.phase));
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
