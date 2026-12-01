@@ -156,19 +156,18 @@ h1, h2, h3, .block { scroll-margin-top: var(--header-offset); }
 .credit-mini:hover { color: var(--ink); border-bottom-color: var(--accent); }
 .brand-sub { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.04em; }
 .unofficial-chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-  font-size: 0.78rem;
-  color: var(--ink);
-  background: transparent;
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-dim);
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-family: var(--ui), var(--sans-cjk);
   text-decoration: underline;
   text-underline-offset: 0.18em;
-  padding: 0 0.15rem;
-  font-weight: 600;
-  font-family: var(--ui), var(--sans-cjk);
-  border: 1px solid rgba(255, 251, 242, 0.45);
-  border-radius: 0;
+  line-height: 1.4;
 }
 .search { position: relative; flex: 1 1 12rem; min-width: 0; }
 .search input {
@@ -587,6 +586,29 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   font-size: 0.92rem;
   line-height: 1.45;
 }
+.chart { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.2rem; list-style: none; margin: 0 0 0.5rem; padding: 0; }
+.chart li { display: flex; align-items: center; gap: 0.35rem; max-width: 100%; }
+.chart-box { display: inline-block; border: 1px solid rgba(255, 251, 242, 0.4); padding: 0.35rem 0.5rem; line-height: 1.45; }
+.chart-arrow {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  flex: 0 0 auto;
+}
+@media (max-width: 700px) {
+  .chart { flex-direction: column; align-items: flex-start; }
+  .chart-arrow { transform: rotate(45deg); }
+}
+.official-panel {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid rgba(255, 251, 242, 0.28);
+  border-left: 2px solid var(--accent);
+  background: #12080a;
+}
+.official-panel h2 { font-size: 1.25rem; margin: 0.25rem 0; }
 .flow-wrap { margin: 0 0 1rem; }
 .flow-title { margin: 0 0 0.35rem; color: var(--accent); font-family: var(--kicker), var(--sans-cjk); letter-spacing: 0.08em; }
 .flow { display: flex; flex-wrap: wrap; gap: 0.35rem; list-style: none; margin: 0 0 0.35rem; padding: 0; }
@@ -648,7 +670,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .term-pop {
   position: fixed;
   z-index: 70;
-  width: min(22rem, calc(100vw - 1rem));
+  width: min(16rem, calc(100vw - 1rem));
   background: #170304;
   color: #fffbf2;
   border: 1px solid rgba(255, 251, 242, 0.45);
@@ -663,12 +685,14 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .term-en { margin: 0; color: #d9d3cb; }
 .term-close {
   font: inherit;
+  font-size: 0.78rem;
   color: #fffbf2;
   background: transparent;
-  border: 1px solid rgba(255, 251, 242, 0.45);
+  border: 0;
+  border-bottom: 1px solid rgba(255, 251, 242, 0.45);
   border-radius: 0;
   min-height: 2.75rem;
-  padding: 0 0.6rem;
+  padding: 0 0.2rem;
   cursor: pointer;
 }
 .term-forms { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.35rem; }

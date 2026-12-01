@@ -327,12 +327,23 @@
     var gap = 8;
     var width = pop.offsetWidth;
     var height = pop.offsetHeight;
-    var spaceBelow = window.innerHeight - rect.bottom;
-    var top = spaceBelow >= height + gap || spaceBelow >= rect.top
-      ? rect.bottom + gap
-      : Math.max(8, rect.top - height - gap);
-    var left = Math.min(Math.max(8, rect.left), Math.max(8, window.innerWidth - width - 8));
-    pop.style.top = top + "px";
+    var sidebar = document.querySelector(".sidebar");
+    var side = null;
+    if (sidebar) {
+      var s = sidebar.getBoundingClientRect();
+      if (s.width > 24 && s.height > 24) side = s;
+    }
+    var inSide = side && rect.left < side.right && rect.right > side.left;
+    var left = rect.left;
+    if (side && !inSide) left = Math.max(left, side.right + gap);
+    if (left + width > window.innerWidth - 8) left = window.innerWidth - width - 8;
+    if (left < 8) left = 8;
+    var below = rect.bottom + gap;
+    var above = rect.top - height - gap;
+    var top = (below + height <= window.innerHeight - 8) ? below : Math.max(8, above);
+    var covers = top < rect.bottom && top + height > rect.top;
+    if (covers) top = Math.min(below, window.innerHeight - height - 8);
+    pop.style.top = Math.max(8, top) + "px";
     pop.style.left = left + "px";
   }
 
@@ -350,16 +361,18 @@
     var en = document.createElement("p");
     en.className = "term-en";
     en.textContent = data.english + "：" + info.en;
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "term-close";
-    btn.textContent = data.close;
-    btn.addEventListener("click", function () {
-      closePop();
-      term.focus();
-    });
     bar.appendChild(en);
-    bar.appendChild(btn);
+    if (coarse) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "term-close";
+      btn.textContent = data.close;
+      btn.addEventListener("click", function () {
+        closePop();
+        term.focus();
+      });
+      bar.appendChild(btn);
+    }
     pop.appendChild(bar);
     var forms = document.createElement("div");
     forms.className = "term-forms";

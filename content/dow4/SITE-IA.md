@@ -183,3 +183,22 @@
 2026-12-01 核對 Steam API（app 2272360）：`l=tchinese` 在 `cc=hk`、`cc=tw`、`cc=cn` 的短介相同；`l=schinese` 亦不隨國家代碼改變。官方目前只區分繁體中文與簡體中文，未見分開的港／台譯名。繁體與簡體用字不同（例如派系／阵营、進階／高级、登場／登场），不要只靠轉換字形互代。日文 Last Stand／Skirmish：Steam 短介保留英文，Deep Silver 日文頁標題是「最後の抵抗、スカーミッシュなど」，兩邊並列，不要只收其中一邊。
 
 每一筆 `forms`：`locale`、`official`（頁上原文）、`source`、`source_label`（Steam 或 Deep Silver）、`opened`（香港時間的日期）。`explanation` 只可引用同一官方頁的短句，沒有就不填。兩條官方原文不同就各留一筆，不要合併成一個譯名。日後若有港或台專用官方字符串，加一筆並附 URL 與日期，放在 Steam 那筆旁邊，不要取代。
+
+## 官方更新與單位變化（content/patches.json、content/unit-changes.json）
+
+`content/patches.json` 的 `entries` 由建站腳本讀出，生成首頁「最新官方更新」與「官方更新說明」頁。不要手改那兩頁的模板來加一筆。
+
+每一筆：
+
+| 欄 | 意思 |
+|---|---|
+| at | 香港時間，ISO 8601。較新的排前面。 |
+| kind | `announcement` 是其他官方公告。`patch` 才是更新說明（補丁、熱修、平衡或更新說明）。官方新聞若不是更新說明，不要標 `patch`。 |
+| title | 官方標題原文。 |
+| gid | Steam 公告 gid。頁面連結用 `https://store.steampowered.com/news/app/2272360/view/` 加這個 gid。 |
+| version | 只有原文寫了版本號才填。 |
+| changes | 只有 `kind` 為 `patch` 才填。每行：`unit`、`faction`、`verdict`（`buff` 加強、`nerf` 削弱、`mixed` 有改而強弱未定、`unchanged` 無改）、`summary`（緊貼原文的要旨）、`source`（該則 URL）。沒有寫到的單位不要補。 |
+
+加一則 `patch` 時，同時在 `content/updates.json` 加一筆最近更新（日期、類別、頁面 slug `official-updates`、位置用該則標題）。首頁面板會改顯示最新一則 `patch`。目前沒有已核實的更新說明，面板必須寫明這一點，並指向最新官方公告。
+
+`content/unit-changes.json` 的 `rows` 是競技頁的表。沒有已核實資料就留空陣列。每一行：`unit`、`faction`、`patch_at`、`verdict`、`summary`、`source`。第三方梯隊另用 `third_party`：`source_name`、`url`、`opened`、`note`。沒有具名來源與日期就不要填。克制只在 `counters` 有來源 URL 時記入。不要把社區梯隊寫進已核實的表。

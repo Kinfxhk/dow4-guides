@@ -21,7 +21,7 @@ updated: 2026-12-01
 | 운영체제 | Windows 11 | Windows 11 |
 | CPU | Intel Core i5-10600K 또는 AMD Ryzen 5 2600X | Intel Core i7-12700 또는 AMD Ryzen 5 7600X |
 | RAM | 16 GB | 32 GB |
-| GPU | Nvidia GeForce GTX 1660 또는 AMD Radeon RX 5700 | Nvidia GeForce RTX 3060 Ti 또는 AMD Radeon RX 9060 8GB |
+| GPU | Nvidia GeForce GTX 1660, AMD RadeonRX 5700 | Nvidia GeForce RTX 3060 Ti, AMD Radeon RX 9060 8GB |
 | 저장 공간 | 125 GB | 125 GB |
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
