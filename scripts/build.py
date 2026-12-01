@@ -26,13 +26,16 @@ LOCALES = ["zh-Hant", "zh-Hans", "en", "ja", "ko"]
 DEFAULT = "zh-Hant"
 
 FONTS = (
-    "https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700"
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700"
+    "&family=Barlow:wght@400;600;700"
+    "&family=Libre+Baskerville:wght@400;700"
     "&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700"
     "&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+TC:wght@400;700"
     "&family=Noto+Serif+JP:wght@600;700&family=Noto+Serif+KR:wght@600;700"
     "&family=Noto+Serif+SC:wght@600;700&family=Noto+Serif+TC:wght@600;700"
     "&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
 )
+YOUTUBE = "https://www.youtube.com/@sc2nohope"
 
 LANG_SHORT = {
     "zh-Hant": "繁",
@@ -168,9 +171,12 @@ UI = {
         "toc": "本頁目錄",
         "updated": "資料日期",
         "more": "聲明全文",
+        "sources_label": "來源表",
+        "site_notes_label": "建站說明",
         "chip": "非官方",
+        "credit": "本站由 KinGor RTS 製作。YouTube 頻道：",
         "groups": {
-            "start": "從呢度開始",
+            "start": "從這裡開始",
             "play": "玩法",
             "story": "戰役與劇情",
             "factions": "派系",
@@ -180,7 +186,7 @@ UI = {
         },
         "all_pages": "全部頁面（原清單）",
         "archive_note": "舊作筆記目前只以繁體中文收錄，沒有改寫，也沒有機器翻譯未核對的遊戲內容。",
-        "archive_banner": "這是舊作研究筆記，不是 Dawn of War IV 主欄。主張維持筆記原文同其中的來源 URL。",
+        "archive_banner": "這是舊作研究筆記，不是 Dawn of War IV 主欄。主張維持筆記原文與其中的來源 URL。",
         "research_banner": "這份索引屬於舊作研究庫。Dawn of War IV 以本站主欄為準；索引裡若寫當時未核對 DoW IV，不要蓋過主欄。",
         "spoiler_summary": "舊作情節（含可能的結局）— 預設摺起",
         "ending_summary": "結局與 Boss 劇透",
@@ -189,7 +195,7 @@ UI = {
         "notes_stub": "建站說明（資訊架構）目前只有繁體中文。",
         "open_zh": "打開繁中原文",
         "zh_tag": "繁中",
-        "footer_note": "獨立粉絲攻略，供查閱同準備解說。不是官方網站。",
+        "footer_note": "獨立粉絲攻略，供查閱與準備解說。不是官方網站。",
         "not_found": "這頁不在戰錄裡。",
     },
     "zh-Hans": {
@@ -203,7 +209,10 @@ UI = {
         "toc": "本页目录",
         "updated": "资料日期",
         "more": "声明全文",
+        "sources_label": "来源表",
+        "site_notes_label": "建站说明",
         "chip": "非官方",
+        "credit": "本站由 KinGor RTS 制作。YouTube 频道：",
         "groups": {
             "start": "从这里开始",
             "play": "玩法",
@@ -238,7 +247,10 @@ UI = {
         "toc": "On this page",
         "updated": "Dated",
         "more": "Full disclaimer",
+        "sources_label": "Source table",
+        "site_notes_label": "Site notes",
         "chip": "Unofficial",
+        "credit": "Made by KinGor RTS. YouTube:",
         "groups": {
             "start": "Start here",
             "play": "How to play",
@@ -273,7 +285,10 @@ UI = {
         "toc": "このページ",
         "updated": "日付",
         "more": "免責全文",
+        "sources_label": "出典表",
+        "site_notes_label": "サイト構成",
         "chip": "非公式",
+        "credit": "制作：KinGor RTS。YouTube：",
         "groups": {
             "start": "ここから始める",
             "play": "遊び方",
@@ -308,7 +323,10 @@ UI = {
         "toc": "이 페이지",
         "updated": "날짜",
         "more": "고지 전문",
+        "sources_label": "출처표",
+        "site_notes_label": "사이트 구성",
         "chip": "비공식",
+        "credit": "제작: KinGor RTS. YouTube:",
         "groups": {
             "start": "여기서 시작",
             "play": "플레이",
@@ -474,6 +492,45 @@ def resolve(href: str, locale: str) -> str:
     return href
 
 
+PAGE_TITLES: dict[str, dict[str, str]] = {}
+
+
+def load_page_titles() -> dict[str, dict[str, str]]:
+    """Titles taken from each page's front matter, else that file's own H1."""
+    found: dict[str, dict[str, str]] = {loc: {} for loc in LOCALES}
+    for locale in LOCALES:
+        folder = CONTENT / "dow4" / "pages" / locale
+        for path in folder.glob("*.md"):
+            meta, body = parse_front(path.read_text(encoding="utf-8"))
+            title = meta.get("title") or first_h1(body)
+            if title:
+                found[locale][path.stem] = title
+    return found
+
+
+def label_for_filename(text: str, locale: str) -> str | None:
+    name = text.strip().split("/")[-1]
+    key = name.lower()
+    if key == "sources.md":
+        return UI[locale]["sources_label"]
+    if key == "site-ia.md":
+        return UI[locale]["site_notes_label"]
+    if not key.endswith(".md"):
+        return None
+    return PAGE_TITLES.get(locale, {}).get(name[:-3])
+
+
+def retitle_filename_links(doc: str, locale: str) -> str:
+    def repl(match: re.Match[str]) -> str:
+        visible = html.unescape(match.group(2))
+        label = label_for_filename(visible, locale)
+        if not label:
+            return match.group(0)
+        return match.group(1) + esc(label) + match.group(3)
+
+    return re.sub(r"(<a\b[^>]*>)([^<]+)(</a>)", repl, doc)
+
+
 def rewrite_hrefs(doc: str, locale: str) -> str:
     def repl(match: re.Match[str]) -> str:
         return f'href="{esc(resolve(html.unescape(match.group(1)), locale))}"'
@@ -503,6 +560,7 @@ def render_md(text: str, locale: str) -> str:
     doc = doc.replace("<blockquote>", '<blockquote class="callout">')
     doc = rewrite_hrefs(doc, locale)
     doc = externalize(doc)
+    doc = retitle_filename_links(doc, locale)
     return wrap_tables(doc)
 
 
@@ -804,10 +862,10 @@ def accordion(locale: str, current: str, kind: str, prefix: str, pages: dict, in
 
     ref_links = "".join(f"<li>{page_anchor(locale, slug, current, pages)}</li>" for slug in REF)
     ref_links += (
-        f'<li><a href="{BASE}/zh-Hant/sources/">SOURCES.md</a>'
+        f'<li><a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a>'
         + (f' <span class="lang-tag">{esc(ui["zh_tag"])}</span>' if locale != "zh-Hant" else "")
         + "</li>"
-        f'<li><a href="{BASE}/zh-Hant/site-notes/">SITE-IA.md</a>'
+        f'<li><a href="{BASE}/zh-Hant/site-notes/">{esc(ui["site_notes_label"])}</a>'
         + (f' <span class="lang-tag">{esc(ui["zh_tag"])}</span>' if locale != "zh-Hant" else "")
         + "</li>"
     )
@@ -937,6 +995,7 @@ def shell(
     <span class="brand-text"><span class="wordmark">{esc(ui["wordmark"])}</span><span class="brand-sub">Dawn of War IV</span></span>
   </a>
   <a class="unofficial-chip" href="{chip}">{esc(ui["chip"])}</a>
+  <a class="credit-mini" href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">KinGor RTS</a>
   {langs(locale, current, kind)}
   {menu_btn}
   <div class="search">
@@ -961,7 +1020,9 @@ def footer(locale: str, disclaimer_html: str) -> str:
         f'<footer class="site-footer"><div class="disclaimer prose">{disclaimer_html}</div>'
         f'<p class="foot-links"><a href="{page_url(locale, "disclaimer")}">{esc(ui["more"])}</a>'
         f'<a href="{page_url(locale, "badge-legend")}">{esc(UI[locale]["groups"]["reference"])}</a>'
-        f'<a href="{BASE}/zh-Hant/sources/">SOURCES</a></p>'
+        f'<a href="{BASE}/zh-Hant/sources/">{esc(ui["sources_label"])}</a></p>'
+        f'<p class="credit">{esc(ui["credit"])}'
+        f'<a href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">@sc2nohope</a></p>'
         f'<p class="foot-small">{esc(ui["footer_note"])}</p></footer>'
     )
 
@@ -996,6 +1057,8 @@ def build() -> None:
     shutil.copy(SRC / "favicon.svg", DIST / "assets" / "favicon.svg")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
+    global PAGE_TITLES
+    PAGE_TITLES = load_page_titles()
     pages, index_bits = load_dow4()
     archive = load_archive()
     for locale in LOCALES:
@@ -1283,7 +1346,7 @@ def build() -> None:
 
 def self_check(pages: dict, archive: dict) -> None:
     home = (DIST / "zh-Hant" / "index.html").read_text(encoding="utf-8")
-    assert "從呢度開始" in home
+    assert "從這裡開始" in home
     assert "玩法" in home and "戰役與劇情" in home and "派系" in home and "模式" in home and "系列檔案" in home
     assert "<details" in home and "<summary" in home
     assert "並非" in home
@@ -1317,6 +1380,53 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "spoiler-gate" in (DIST / "zh-Hant" / "archive" / "series-characters" / "index.html").read_text(encoding="utf-8")
     en_arch = (DIST / "en" / "archive" / "index.html").read_text(encoding="utf-8")
     assert "not machine-translated" in en_arch
+    legend_title = PAGE_TITLES["zh-Hant"]["badge-legend"]
+    assert legend_title == "資料標籤"
+    assert ">badge-legend.md<" not in home
+    assert f">{legend_title}<" in home
+    filename_links = []
+    for path in DIST.rglob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        filename_links.extend(
+            (str(path.relative_to(DIST)), hit)
+            for hit in re.findall(r"<a\b[^>]*>([^<]*\.md)\s*</a>", text, flags=re.I)
+        )
+    assert not filename_links, filename_links[:8]
+    for locale in LOCALES:
+        page = (DIST / locale / "index.html").read_text(encoding="utf-8")
+        title = PAGE_TITLES[locale]["badge-legend"]
+        assert f">{title}<" in page, (locale, title)
+        assert "badge-legend.md" not in re.findall(r"<a\b[^>]*>([^<]*)</a>", page)
+        play = (DIST / locale / "gameplay-basics" / "index.html").read_text(encoding="utf-8")
+        controls_title = PAGE_TITLES[locale]["controls"]
+        assert f">{controls_title}<" in play, (locale, controls_title)
+    particle = re.compile(r"係(?!關)|[唔嘅咗喺]|呢度|冇|睇下|佢哋|點解|咁|嚟|冇")
+    # 關係 contains 係; only flag 係 that is not the second character of 關係/関係
+    hits = []
+    for path in list((DIST / "zh-Hant").rglob("*.html")) + list((DIST / "zh-Hans").rglob("*.html")):
+        text = path.read_text(encoding="utf-8")
+        # strip tags for a rough visible-text scan, but keep line numbers from raw
+        for i, line in enumerate(text.splitlines(), 1):
+            visible = re.sub(r"<[^>]+>", "", line)
+            if re.search(r"[唔嘅咗喺]|呢度|冇|睇下|佢哋|點解|咁|嚟", visible):
+                hits.append(f"{path.relative_to(DIST)}:{i}")
+            if re.search(r"(?<![關])係", visible):
+                hits.append(f"{path.relative_to(DIST)}:{i}:係")
+    assert not hits, hits[:12]
+    banned = ("不必用", "不必解包", "打完先解鎖", "由細基地", "未解釋到", "打完一關先", "與等", "（與上）", "與 S08")
+    for path in list((DIST / "zh-Hant").rglob("*.html")) + list((DIST / "zh-Hans").rglob("*.html")):
+        visible = re.sub(r"<[^>]+>", "", path.read_text(encoding="utf-8"))
+        for phrase in banned:
+            assert phrase not in visible, (path, phrase)
+    disc = (DIST / "zh-Hant" / "disclaimer" / "index.html").read_text(encoding="utf-8")
+    assert "本站不使用官方標誌" in disc
+    assert "則不必" in (DIST / "zh-Hant" / "commanders-equipment" / "index.html").read_text(encoding="utf-8")
+    for locale in LOCALES:
+        page = (DIST / locale / "index.html").read_text(encoding="utf-8")
+        assert "KinGor RTS" in page
+        assert 'href="https://www.youtube.com/@sc2nohope"' in page
+        assert "mailto:" not in page
+        assert "donate" not in page.lower()
     assert "raw/" not in home
     idx = json.loads((DIST / "assets" / "search-index.json").read_text(encoding="utf-8"))
     assert len(idx) > 80

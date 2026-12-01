@@ -71,7 +71,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ### Space Marines（官方深访）
 
-**【官方】** Blood Ravens 返旧招募世界、人手不足，任务偏小冲突、敌后侦察、精确打击。Dark Angels 仍有完整“末日级”火力，任务反映这一点。四位指挥官（比其他阵营多）：Cyrus 潜行／远程；Jonah 灵能；Ezrael 骑 Raider-pattern bike；Astoran Terminator 单人军队、较慢。Infiltrators 与 Eliminators 保持距离时可隐形，一个占点一个狙击。单位先在轨道预备，用 Drop Pod 部署；Thunderhawk Relay 可把单位调到其他位置，大图尤其有用。每位指挥官有独特 Stratagem；文称 Orbital Strike 可能是全游戏最强之一；另有 Thunderhawk Bombing Run。
+**【官方】** Blood Ravens 返回旧招募世界、人手不足，任务偏小冲突、敌后侦察、精确打击。Dark Angels 仍有完整“末日级”火力，任务反映这一点。四位指挥官（比其他阵营多）：Cyrus 潜行／远程；Jonah 灵能；Ezrael 骑 Raider-pattern bike；Astoran Terminator 单人军队、较慢。Infiltrators 与 Eliminators 保持距离时可隐形，一个占点一个狙击。单位先在轨道预备，用 Drop Pod 部署；Thunderhawk Relay 可把单位调到其他位置，大图尤其有用。每位指挥官有独特 Stratagem；文称 Orbital Strike 可能是全游戏最强之一；另有 Thunderhawk Bombing Run。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 

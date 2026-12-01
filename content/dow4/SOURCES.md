@@ -5,7 +5,7 @@
 - 方法：只引用本輪已打開原文；搜尋摘要只作線索。每條主張附 URL。未能核實或來源衝突會分開標明。
 - 本輪打開時間：約 2026-12-01 10:37–11:20（香港時間）
 
-圖例：**官方**＝Steam／Deep Silver／dawnofwar4.com／PLAION 新聞稿／Warhammer Community／KING Art 具名說明。**具名預覽／評測**＝已打開、具記者名或媒體名嘅預覽或評測。**社區**＝wiki、非官方攻略站、Reddit、X 討論。
+圖例：**官方**＝Steam／Deep Silver／dawnofwar4.com／PLAION 新聞稿／Warhammer Community／KING Art 具名說明。**具名預覽／評測**＝已打開、具記者名或媒體名的預覽或評測。**社區**＝wiki、非官方攻略站、Reddit、X 討論。
 
 | ID | 等級 | 打開 | 頁內可見日期 | 本輪打開（香港時間） | URL | 備註 |
 |---|---|---|---|---|---|---|
@@ -13,65 +13,65 @@
 | S02 | 官方 | 是 | coming_soon: true；date Dec 3, 2026 | 2026-12-01 上午 | https://store.steampowered.com/api/appdetails?appids=2272360&l=english | Steam API。價錢（USD 包）、語系列表、分類、DLC 4759250、Demo 5596210、recommendations.total=1255。 |
 | S03 | 官方 | 是 | 同上；cc=hk | 2026-12-01 上午 | https://store.steampowered.com/api/appdetails?appids=2272360&cc=hk&l=english | 港幣標價：標準版 HK$449／折扣 HK$404.10；Commander Edition HK$678／HK$610.20；均 10% off。 |
 | S04 | 官方 | 是 | — | 2026-12-01 上午 | https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese（及 schinese / japanese / koreana） | 官方店頁譯名。遊戲標題各語都保留英文原題。機械修會／背水一戰／小規模衝突等用語見短介。 |
-| S05 | 官方 | 是 | 短介「A year of free updates and additonal content」（原文有拼寫 additonal） | 2026-12-01 上午 | https://store.steampowered.com/api/appdetails?appids=4759250&l=english | Year 1 Expansion DLC。免費更新（新模式、地圖包、Commanders、Mission Editor）＋ Blood Ravens Story Prologue 同 Aftermath（新可玩派系）。語系列表：English* 為完整語音。 |
+| S05 | 官方 | 是 | 短介「A year of free updates and additonal content」（原文有拼寫 additonal） | 2026-12-01 上午 | https://store.steampowered.com/api/appdetails?appids=4759250&l=english | Year 1 Expansion DLC。免費更新（新模式、地圖包、Commanders、Mission Editor）＋ Blood Ravens Story Prologue 與 Aftermath（新可玩派系）。語系列表：English* 為完整語音。 |
 | S06 | 官方 | 是 | coming_soon: true；date 空 | 2026-12-01 上午 | https://store.steampowered.com/api/packagedetails?packageids=1624417&l=english | Commander Edition 套裝說明：早 3 日解鎖、Year One 內容、Prologue、Aftermath、數碼原聲帶。 |
 | S07 | 官方 | 是 | 免費 Demo；發行 26 Nov, 2026 | 2026-12-01 上午 | https://store.steampowered.com/api/appdetails?appids=5596210&l=english | Painter Demo。可儲存、分享碼、匯入正式版。 |
-| S08 | 官方 | 是 | FAQ 仍寫 "currently in development"（文案可能過時） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv | 官方網站（dawnofwar4.com 會轉來呢度）。四個機械相異派系、70+ 任務、模式、FAQ、語言、派系對戰提示、版本內容表。 |
+| S08 | 官方 | 是 | FAQ 仍寫 "currently in development"（文案可能過時） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv | 官方網站（dawnofwar4.com 會轉來這裡）。四個機械相異派系、70+ 任務、模式、FAQ、語言、派系對戰提示、版本內容表。 |
 | S09 | 官方 | 是 | 同 S08 | 2026-12-01 上午 | https://dawnofwar4.com/ | 官方域名，內容與 Deep Silver 頁相同。 |
 | S10 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times | 預載 11 月 27 日；Commander Edition 11 月 30 日起早玩 3 日；全球 12 月 3 日。精確時區表在圖片，文字版未抽出。 |
 | S11 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand | Last Stand：3 人、20 波、最多 4 名 companion、分數三要素、部署點、經驗解鎖裝備而非只加基礎數值。 |
-| S12 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer | 人物：Cyrus、Jonah Orion、Gorgutz、Guzcutta、Astoran、Ezrael、Lion El'Jonson（首次可玩 Primarch；角色細但關鍵，唔係每關可玩）。兩個 Space Marine Chapter。敘事手法。 |
+| S12 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer | 人物：Cyrus、Jonah Orion、Gorgutz、Guzcutta、Astoran、Ezrael、Lion El'Jonson（首次可玩 Primarch；角色細但關鍵，不是每關可玩）。兩個 Space Marine Chapter。敘事手法。 |
 | S13 | 官方 | 是 | 文內「launches next year」（舊稿） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe | 約 200 年後 Dark Crusade；Great Rift；John French；Necron 複合體先當墓再當監獄；戰役與多人分開平衡。 |
-| S14 | 官方 | 是 | 文內「launches next year」（舊稿） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv | Combat Director；Last Stand／Skirmish／多人 1v1 2v2 3v3；各模式支援合作；Painter。Cyrus 同 Jonah Orion 返 Kronus。 |
-| S15 | 官方 | 是 | 對應 2026-10-21 概覽預告週 | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer | 四派系、四戰役、70+ 任務、分支同合作；Skirmish；30 張多人地圖；Last Stand；Painter；Year One 含 Crusade、新地圖／模式／Commanders、Mission Editor，以及兩個重大劇情資料片同新可玩派系。 |
-| S16 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-out-now | Commander Edition 已在 Steam 推出嘅官方宣告（短頁）。 |
-| S17 | 官方 | 是 | 頁面日期 30 Nov 26 | 2026-12-01 上午 | https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/ | Commander Edition 已可早玩；Aftermath 引入「尚未公布」嘅第五派系；Year One 含 Crusade、新地圖任務、Last Stand 新指揮官。Prologue「傳奇英雄歸來」未點名。 |
-| S18 | 官方 | 是 | 頁面日期 21 Oct 26 | 2026-12-01 上午 | https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/ | Skirmish：大量自訂、四種遊戲類型、最多五個 AI；30 張多人地圖；Last Stand 五位英雄；Painter 預設同逐件上色。 |
+| S14 | 官方 | 是 | 文內「launches next year」（舊稿） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv | Combat Director；Last Stand／Skirmish／多人 1v1 2v2 3v3；各模式支援合作；Painter。Cyrus 與 Jonah Orion 返回 Kronus。 |
+| S15 | 官方 | 是 | 對應 2026-10-21 概覽預告週 | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer | 四派系、四戰役、70+ 任務、分支與合作；Skirmish；30 張多人地圖；Last Stand；Painter；Year One 含 Crusade、新地圖／模式／Commanders、Mission Editor，以及兩個重大劇情資料片與新可玩派系。 |
+| S16 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-out-now | Commander Edition 已在 Steam 推出的官方宣告（短頁）。 |
+| S17 | 官方 | 是 | 頁面日期 30 Nov 26 | 2026-12-01 上午 | https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/ | Commander Edition 已可早玩；Aftermath 引入「尚未公布」的第五派系；Year One 含 Crusade、新地圖任務、Last Stand 新指揮官。Prologue「傳奇英雄歸來」未點名。 |
+| S18 | 官方 | 是 | 頁面日期 21 Oct 26 | 2026-12-01 上午 | https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/ | Skirmish：大量自訂、四種遊戲類型、最多五個 AI；30 張多人地圖；Last Stand 五位英雄；Painter 預設與逐件上色。 |
 | S19 | 官方 | 是 | 30/11/2026 | 2026-12-01 上午 | https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW | Commander Edition Early Unlock 已上線；全球 12 月 3 日。Kronus「Dark Crusade 之後數十年」（與 S13「約 200 年」措辭不同）。Year One 內容。 |
-| S20 | 官方 | 是 | 05/11/2026 | 2026-12-01 上午 | https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV | Last Stand：3 人、20 波、單場最多 30 級、最多 4 companion；上市 5 位 Commander（涵蓋四派系，包括 Blood Ravens 同 Dark Angels）；更多作免費更新。Year One 含 Crusade 等。 |
+| S20 | 官方 | 是 | 05/11/2026 | 2026-12-01 上午 | https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV | Last Stand：3 人、20 波、單場最多 30 級、最多 4 companion；上市 5 位 Commander（涵蓋四派系，包括 Blood Ravens 與 Dark Angels）；更多作免費更新。Year One 含 Crusade 等。 |
 | S21 | 官方 | 是 | 12/08/2026，18:00 CEST | 2026-12-01 上午 | https://press.plaion.com/DAWN-OF-WAR-IV-NOW-LAUNCHES-ON-DECEMBER-3 | 由原定檔期改到 12 月 3 日／早解鎖 11 月 30 日。原因：效能、修 bug、打磨、採納測試意見。Year One 含 Crusade（作為推出後免費更新表述）。 |
 | S22 | 官方 | 是 | 未在正文標日期；文末仍寫 9 月 17／14 日（過時） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv | Crusade 規則詳述（回合地圖、行動點、8–10 小時、上市時五位 Commander 各有 Crusade 等）。**發行日同「是否上市即有」與後續 Year One 表述衝突，見筆記。** |
 | S23 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update | 改期官方短訊；導向 Game Director Jan Theysen 影片。 |
-| S24 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta | 預覽版範圍：Astra Militarum／Space Marine 序章、完整 Ork 同 Adeptus Mechanicus 戰役、分支共 30+ 任務、Skirmish 1v1。Closed Beta。轉述媒體引言。 |
+| S24 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta | 預覽版範圍：Astra Militarum／Space Marine 序章、完整 Ork 與 Adeptus Mechanicus 戰役、分支共 30+ 任務、Skirmish 1v1。Closed Beta。轉述媒體引言。 |
 | S25 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv | 系統需求說明：Windows 10 可運行但非正式支援；Linux 有 Beta 報告但不保證；列出 125 GB 是預留更新；實際安裝約 100 GB（含約 25 GB 過場）；GeForce NOW。 |
-| S26 | 具名預覽 | 是 | 21.10.2026 14:25 | 2026-12-01 上午 | https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ | PC Games 預覽（約 20 小時）。開發者建議順序 Orks→AdMech→Necrons→SM；任意順序可玩；2 關 Astra Militarum 序章；40+ 分鐘過場＋4 段預渲染；70+ 任務唔會一次玩晒；錯過任務可從戰役總覽補。第 2 頁：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/ |
-| S27 | 具名評測 | 是 | 30.11.2026 17:01 | 2026-12-01 上午 | https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/ 及 /2/ | PC Games 評測（Commander Edition 當日）。稱讚回歸經典、批評載入同幀率。正文抽出未見數字分數（可能在圖表元件）。提到 Story 難度、Skip 未在此頁強調、Last Stand、Painter、無德文語音、字幕偏細。 |
-| S28 | 具名預覽 | 是 | 21 October 2026 | 2026-12-01 上午 | https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026 | TechRadar（Rob Dwiar）預覽。分支敘事；任務類型含 gauntlet／defence；自動攻擊適配同右鍵自動技能。 |
-| S29 | 具名評測 | 是 | 30 November 2026 | 2026-12-01 上午 | https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/ | PC Gamer，Fraser Brown，**93**。標題稱 "The best RTS since StarCraft 2"。測試機 RTX 4090／i9-13900k／32GB。抱怨極端大軍效能同 UI 配色可讀性。 |
-| S30 | 具名評測 | 是 | 30 November 2026 | 2026-12-01 上午 | https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/ | GamesRadar+，Joe Chivers。遊戲內建議由 Orks 開始；任務類型 Annihilation、Maelstrom、Domination、Defense；暫停不能下指令或建造；可 Skip Mission 且文稱無後果；B 鍵建造選單；教程旁白 Jonathan Keeble。數字分數喺頁面文本抽出中未見。 |
+| S26 | 具名預覽 | 是 | 21.10.2026 14:25 | 2026-12-01 上午 | https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ | PC Games 預覽（約 20 小時）。開發者建議順序 Orks→AdMech→Necrons→SM；任意順序可玩；2 關 Astra Militarum 序章；40+ 分鐘過場＋4 段預渲染；70+ 任務不會一次玩完；錯過任務可從戰役總覽補。第 2 頁：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/ |
+| S27 | 具名評測 | 是 | 30.11.2026 17:01 | 2026-12-01 上午 | https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/ 及 /2/ | PC Games 評測（Commander Edition 當日）。稱讚回歸經典、批評載入與幀率。正文抽出未見數字分數（可能在圖表元件）。提到 Story 難度、Skip 未在此頁強調、Last Stand、Painter、無德文語音、字幕偏細。 |
+| S28 | 具名預覽 | 是 | 21 October 2026 | 2026-12-01 上午 | https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026 | TechRadar（Rob Dwiar）預覽。分支敘事；任務類型含 gauntlet／defence；自動攻擊適配與右鍵自動技能。 |
+| S29 | 具名評測 | 是 | 30 November 2026 | 2026-12-01 上午 | https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/ | PC Gamer，Fraser Brown，**93**。標題稱 "The best RTS since StarCraft 2"。測試機 RTX 4090／i9-13900k／32GB。抱怨極端大軍效能與 UI 配色可讀性。 |
+| S30 | 具名評測 | 是 | 30 November 2026 | 2026-12-01 上午 | https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/ | GamesRadar+，Joe Chivers。遊戲內建議由 Orks 開始；任務類型 Annihilation、Maelstrom、Domination、Defense；暫停不能下指令或建造；可 Skip Mission 且文稱無後果；B 鍵建造選單；教程旁白 Jonathan Keeble。數字分數在頁面文本抽出中未見。 |
 | S31 | 彙整 | 是 | 頁首仍寫 Release Date Sep 17, 2026（過時） | 2026-12-01 上午 | https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv | OpenCritic：Top Critic Average **84**；Critics Recommend **96%**。列出 PC Gamer 93、GamesRadar+ 4.5/5 等。玩家分未滿 20 則不顯示。as_of 本輪打開時。 |
 | S32 | 社區 | 是 | Updated 2026-11-15（指南頁） | 2026-12-01 上午 | https://dow4.wiki/campaign/ 及 https://dow4.wiki/guides/campaign-guide/ | 社區攻略網。大量轉述官方；推薦順序來自預覽版；點名任務與完整路線自稱未齊。Manufactorum／Hive City 例子該站稱為官方，本輪未在已打開官方正文找到原文，暫標未獨立核實。 |
-| S33 | 社區 | 是 | 本輪打開時已有完整任務表 | 2026-12-01 上午 | https://game.wiki/dawn-of-war-4/campaign | 社區 wiki。戰役標題、指揮官表、逐關名單同類型、任務數量。**未經本輪入機核對**，與預覽期「約 18 關 Ork」表述可能因早解鎖而更新，一律當社區／未官方確認。 |
+| S33 | 社區 | 是 | 本輪打開時已有完整任務表 | 2026-12-01 上午 | https://game.wiki/dawn-of-war-4/campaign | 社區 wiki。戰役標題、指揮官表、逐關名單與類型、任務數量。**未經本輪在遊戲內核對**，與預覽期「約 18 關 Ork」表述可能因早解鎖而更新，一律當社區／未官方確認。 |
 | S34 | 社區 | 是 | — | 2026-12-01 上午 | https://game.wiki/dawn-of-war-4/last-stand | 社區 wiki。五位 Commander 通用職稱、配裝欄位、波次表、地圖名 Crucible of Blood。官方文案「最多 4 companion」與該站所稱預告片配裝畫面 3 個單位欄並存。波次細節未獨立核實。 |
-| S35 | 社區 | 是 | Updated Nov 26, 2026 | 2026-12-01 上午 | https://www.dawnofwar4db.com/factions/space-marines | 單位／配音等社區資料庫。配音名單同部分數值屬社區整理，未見官方演職員表核對。 |
+| S35 | 社區 | 是 | Updated Nov 26, 2026 | 2026-12-01 上午 | https://www.dawnofwar4db.com/factions/space-marines | 單位／配音等社區資料庫。配音名單與部分數值屬社區整理，未見官方演職員表核對。 |
 | S36 | 社區 | 是 | Updated Nov 30, 2026 | 2026-12-01 上午 | https://allthings.how/dawn-of-war-4-controls/ | 非官方熱鍵表，聲稱 Standard 預設。非官方說明書。 |
 | S37 | 社區 | 是 | 透過 MediaWiki API 打開 wikitext（HTML 403） | 2026-12-01 上午 | https://dow.fandom.com/wiki/Warhammer_40,000:_Dawn_of_War_IV | Fandom 簡頁。宣稱 2025-08-19 Gamescom ONL 公布；頁面仍寫 upcoming；Crusade 寫法可能未更新 Year One 時程。 |
 | S38 | 社區 | 是 | 頁內 Steam 取用 19/8/2025；發行仍寫 TBA（過時） | 2026-12-01 上午 | https://catalogue.lexicanum.com/wiki/Warhammer_40,000:_Dawn_of_War_IV | Lexicanum catalogue 簡頁，資料偏舊。 |
-| S39 | 社區 | 是 | 帖文約 2026-10-30（頁面顯示 1mo ago） | 2026-12-01 上午 | https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_modern_rts_hotkey/ | Reddit 討論 Beta 熱鍵缺口。評論區因頁面擷取不完整，唔引用個別留言為證據。 |
+| S39 | 社區 | 是 | 帖文約 2026-10-30（頁面顯示 1mo ago） | 2026-12-01 上午 | https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_modern_rts_hotkey/ | Reddit 討論 Beta 熱鍵缺口。評論區因頁面擷取不完整，不引用個別留言為證據。 |
 | S40 | 社區（X） | 是 | 帖文時間為 UTC，已換算 | 2026-12-01 上午 | X 搜尋（search_posts_all，query 自 2026-11-28T00:00:00Z） | 官號轉發、評測連結、Painter 分享碼、玩家觀感。含劇透帖，本包**不轉述結局劇透**。例子：https://x.com/PlayDoW4 官方轉發見 RT；評測聚合屬二手，分數以已打開評測頁為準。 |
 
 ## 本輪搜過但未作完整證據、或打不開／不完整
 
-- Steam `appreviews` JSON：被導向登入／年齡牆 HTML，未能用 API 核對 84%／1,255 以外嘅細項。商店頁正文已見 Very Positive 同 84% of 1,255。
+- Steam `appreviews` JSON：被導向登入／年齡牆 HTML，未能用 API 核對 84%／1,255 以外的細項。商店頁正文已見 Very Positive 同 84% of 1,255。
 - 全球解鎖時刻圖（S10）：文字擷取無具體時區鐘點。
 - Fandom 網頁 HTML 403；已改用 api.php 讀 wikitext。
-- Reddit JSON 403；只引用已打開嘅帖文頁可見正文。
-- 未打開／因而**不當證據**：Polygon、GameSpot 等 S24 轉述引言嘅原文；PC Games Hardware 效能專文；完整官方熱鍵說明書（未尋獲）。
+- Reddit JSON 403；只引用已打開的帖文頁可見正文。
+- 未打開／因而**不當證據**：Polygon、GameSpot 等 S24 轉述引言的原文；PC Games Hardware 效能專文；完整官方熱鍵說明書（未尋獲）。
 
 ## 重要衝突（寫稿必須並列）
 
-1. **時間跳**：S13 寫 Dark Crusade「約 200 年後」；S19／S17 行銷文寫「decades later／數十年後」。解說以較具體嘅「約 200 年」（官方故事文）為主，並註行銷措辭較寬。
-2. **Crusade 何時提供**：較早嘅 S22 詳細介紹 Crusade，文末仍用 9 月 17 日檔期，並寫上市時五位 Commander 各有 Crusade。之後 S15、S17、S19、S20、S21 同 S26 都將 Crusade Mode 寫入 Year One **免費更新**。本包預設：規則描述可引用 S22，但「12 月 3 日／Commander Edition 是否已內建 Crusade」**未確認**，以較新官方 Year One 表述為準。
-3. **語音**：官方 FAQ（S08）明確只有英文完整語音。Steam Year 1 頁（S05）語系標記同樣係 English*。S01 商店頁 HTML 較亂，唔另作土耳其語完整語音解讀。
-4. **Last Stand companion 欄數**：官方 S11／S20 寫最多 4 個 companion units；社區 S34 指預告片配裝畫面見到 3 個單位欄。並列，唔自行裁決。
+1. **時間跳**：S13 寫 Dark Crusade「約 200 年後」；S19／S17 行銷文寫「decades later／數十年後」。解說以較具體的「約 200 年」（官方故事文）為主，並註行銷措辭較寬。
+2. **Crusade 何時提供**：較早的 S22 詳細介紹 Crusade，文末仍用 9 月 17 日檔期，並寫上市時五位 Commander 各有 Crusade。之後 S15、S17、S19、S20、S21 與 S26 都將 Crusade Mode 寫入 Year One **免費更新**。本包預設：規則描述可引用 S22，但「12 月 3 日／Commander Edition 是否已內建 Crusade」**未確認**，以較新官方 Year One 表述為準。
+3. **語音**：官方 FAQ（S08）明確只有英文完整語音。Steam Year 1 頁（S05）語系標記同樣是 English*。S01 商店頁 HTML 較亂，不另作土耳其語完整語音解讀。
+4. **Last Stand companion 欄數**：官方 S11／S20 寫最多 4 個 companion units；社區 S34 指預告片配裝畫面見到 3 個單位欄。並列，不自行裁決。
 
 ## 本輪補充打開（教學向擴寫，2026-12-01 稍後）
 
 | ID | 等級 | 打開 | 頁內可見日期 | 本輪打開（香港時間） | URL | 備註 |
 |---|---|---|---|---|---|---|
 | S41 | 官方 | 是 | 文末仍可能帶舊檔期語氣 | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus | AdMech 設定、Noosphere、Void Shield、Auger Vision、單位組合、Knight Castellan／House Raven、指揮官 Potentia Delta-9 與 Sek-Ix-23、戰役選擇站 Magos Dominus 一方或決裂。 |
-| S42 | 官方 | 是 | 文內仍寫 September 17th（過時） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons | Tomb Citadel、Power Matrix、Dominion、Resurrection Galleries、Scarabs／Deathmarks／Doomstalkers、Tomb Pylons、Translocation Science、Monolith；指揮官 Thothmek、Ahmnok；Kronus 係休眠墓世界、神秘訊號。 |
-| S43 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks | Waaagh! 計量同觸發、平價擴張、Flash Gitz／Squighog／Meganobz 升級、獸性較快、Gorgutz 能力 I'm Out of Here、Guzcutta 後段解鎖可騎 Squigosaur。 |
+| S42 | 官方 | 是 | 文內仍寫 September 17th（過時） | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons | Tomb Citadel、Power Matrix、Dominion、Resurrection Galleries、Scarabs／Deathmarks／Doomstalkers、Tomb Pylons、Translocation Science、Monolith；指揮官 Thothmek、Ahmnok；Kronus 是休眠墓世界、神秘訊號。 |
+| S43 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks | Waaagh! 計量與觸發、平價擴張、Flash Gitz／Squighog／Meganobz 升級、獸性較快、Gorgutz 能力 I'm Out of Here、Guzcutta 後段解鎖可騎 Squigosaur。 |
 | S44 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines | Blood Ravens 缺員、任務偏小衝突／偵察／精確打擊；Dark Angels 仍有完整火力；四位指揮官角色定位；隱形 Infiltrators／Eliminators；Drop Pod 預備隊、Thunderhawk Relay；Stratagem（含 Orbital Strike）；Painter 方案可用於戰役以外模式。 |
 | S45 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-space-marines-vs-orks | 1v1：地圖控制與節奏；Space Marines 火力 vs Orks 數量滾雪球。 |
 | S46 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons | 1v1 Annihilation；對戰設定；Power Matrix 曾因社群意見調整。 |
@@ -79,10 +79,10 @@
 | S48 | 官方 | 是 | — | 2026-12-01 上午 | https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve | 2v2 Maelstrom PvE（Hard AI）；官方寫隊伍要收集並摧毀場上出現的目標。 |
 | S49 | 社區 | 是 | 註明來源為 2026-10 預覽版 tooltip | 2026-12-01 上午 | https://game.wiki/dawn-of-war-4/resources | 社區整理：Requisition／Power／Dominion、升級點、Supply Cost。非官方手冊；部分欄位該站自己標 ??。 |
 
-新增衝突／用字：S41 官方寫 Potentia Delta-9（中間空格）；部分評測／社區（第三方）寫 Potentia-Delta-9。兩邊並列、各附來源，唔好把第三方拼法升成官方，亦唔好默認邊個係「錯字」。S42 檔期仍寫 9 月 17 日，屬過時（機制描述仍按該官方文）。預覽／評測在徽章上屬 Third-party，唔屬 Official。
+新增衝突／用字：S41 官方寫 Potentia Delta-9（中間空格）；部分評測／社區（第三方）寫 Potentia-Delta-9。兩邊並列、各附來源，不要把第三方拼法升成官方，亦不要默認哪個是「錯字」。S42 檔期仍寫 9 月 17 日，屬過時（機制描述仍按該官方文）。預覽／評測在徽章上屬 Third-party，不屬 Official。
 
 
-| S50 | 官方陳述；第三方 Reddit 轉寫官方 Discord AMA | 是（PullPush 封存投稿正文；非 reddit.com 即時 API） | 轉寫帖 created_utc 1759344018＝2025-10-02 02:40 香港時間 | 2026-12-01 | https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/ | Reddit 用戶 `--Karma` 轉寫「Dawn of War IV AMA. The developers answer your questions」。講者：Grant（Deep Silver 社區）、Jan Theysen（KING Art Creative Director／DoW IV Game Director）、Elliott（KING Art 高級設計師）。本地檔：`/workspace/dow40k-research/raw/reddit-pullpush/submissions-...dow4....json` 及 `comments-1nvgm3z.json`（留言**不**當官方）。要點：戰役選擇與約 50／70 關、合作同一支軍隊、戰役配裝與 Stratagems、Auto／攻擊矩形／近戰綁定／Retreat、經濟與 upkeep、Ork Waaagh! 閾值同冷卻、Necron 領域、潛行偵測、獸性、無士氣、100+ 單位（武器選項不另計）。 |
-| S51 | 官方陳述；第三方 Reddit 轉寫官方 Discord AMA | 是（同上） | 轉寫帖 created_utc 1765402579＝2025-12-11 05:36 香港時間 | 2026-12-01 | https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/ | 同一用戶轉寫「Dawn of War 4 second Developer AMA」，正文結尾寫官方 Discord。嘉賓 Jan Theysen、Elliott。要點：Lion 對 Guilliman（Segmentum Nihilus）；Angelos／Lion 非常規 Commander；約 70 關、一次約 50、互斥任務；至少 30 張地圖；護甲／穿甲；2–4 名具名 Skirmish／MP 指揮官、Last Stand 當時較少；重播／觀察者將會有但當時未定檔期；自訂熱鍵「正在實作」；Painter 將含遊戲內單位。**與較後官方衝突要並列**：Ork Stratagems 免費（深訪）對 AMA 閾值／冷卻；上市 5 位 LS Commander 對 AMA「會少啲」。封存滯後：本包所用 PullPush 入面 r/dawnofwar 最新投稿為 2026-10-13（香港時間）。官方 reddit.com JSON／RSS 從此電腦為 403／429，無規避。 |
+| S50 | 官方陳述；第三方 Reddit 轉寫官方 Discord AMA | 是（PullPush 封存投稿正文；非 reddit.com 即時 API） | 轉寫帖 created_utc 1759344018＝2025-10-02 02:40 香港時間 | 2026-12-01 | https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/ | Reddit 用戶 `--Karma` 轉寫「Dawn of War IV AMA. The developers answer your questions」。講者：Grant（Deep Silver 社區）、Jan Theysen（KING Art Creative Director／DoW IV Game Director）、Elliott（KING Art 高級設計師）。本地檔：`/workspace/dow40k-research/raw/reddit-pullpush/submissions-...dow4....json` 及 `comments-1nvgm3z.json`（留言**不**當官方）。要點：戰役選擇與約 50／70 關、合作同一支軍隊、戰役配裝與 Stratagems、Auto／攻擊矩形／近戰綁定／Retreat、經濟與 upkeep、Ork Waaagh! 閾值與冷卻、Necron 領域、潛行偵測、獸性、無士氣、100+ 單位（武器選項不另計）。 |
+| S51 | 官方陳述；第三方 Reddit 轉寫官方 Discord AMA | 是（同上） | 轉寫帖 created_utc 1765402579＝2025-12-11 05:36 香港時間 | 2026-12-01 | https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/ | 同一用戶轉寫「Dawn of War 4 second Developer AMA」，正文結尾寫官方 Discord。嘉賓 Jan Theysen、Elliott。要點：Lion 對 Guilliman（Segmentum Nihilus）；Angelos／Lion 非常規 Commander；約 70 關、一次約 50、互斥任務；至少 30 張地圖；護甲／穿甲；2–4 名具名 Skirmish／MP 指揮官、Last Stand 當時較少；重播／觀察者將會有但當時未定檔期；自訂熱鍵「正在實作」；Painter 將含遊戲內單位。**與較後官方衝突要並列**：Ork Stratagems 免費（深訪）對 AMA 閾值／冷卻；上市 5 位 LS Commander 對 AMA「會少一些」。封存滯後：本包所用 PullPush 裡面 r/dawnofwar 最新投稿為 2026-10-13（香港時間）。官方 reddit.com JSON／RSS 從此電腦為 403／429，無規避。 |
 
-徽章備註：S50／S51 嘅**發言**屬官方（KING Art／Deep Silver 具名職員），**載體**係第三方 Reddit 轉寫。唔好把帖下其他留言升成官方。日期係 2025 年末，較後官方頁（例如 Year One Mission Editor、上市 5 位 LS Commander、Painter Demo）要用日期並列，唔好默更新 AMA。
+徽章備註：S50／S51 的**發言**屬官方（KING Art／Deep Silver 具名職員），**載體**是第三方 Reddit 轉寫。不要把帖下其他留言升成官方。日期是 2025 年末，較後官方頁（例如 Year One Mission Editor、上市 5 位 LS Commander、Painter Demo）要用日期並列，不要默更新 AMA。
