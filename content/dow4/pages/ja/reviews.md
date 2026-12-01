@@ -15,18 +15,23 @@ updated: 2026-12-01
 
 | 媒体 | 点数または評 | 日付 |
 |---|---|---|
-| Steam | Very Positive。1,255件中84%が好評 | 2026-12-01 |
+| Steam | Very Positive。1,255件中84%が好評（同日早めのストア記録）。Eurogamer は後に 2,401 件 Very Positive・最大同時接続 42,992 人と報道 | 2026-12-01 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性。OpenCritic は 4.5／5 | 2026-11-30 |
+| TechRadar | 定性。「華麗な復活」と評し、導入支援と戦闘を評価 | 2026-11-30 |
 | PC Games | 同誌にとって今年最高の RTS。数字の点数なし | 2026-11-30 |
-| OpenCritic | Top Critic Average 84。推薦 96% | 2026-12-01 |
-| Metacritic | Metascore 82（Generally Favorable）。21件：17 好評／85%、3 混合／15%、0 否定 | 2026-12-01 |
+| OpenCritic | Top Critic Average 84。推薦 96%。91 パーセンタイル | 2026-12-01 |
+| Metacritic | Metascore 83（Generally Favorable）。PC 33件：30 好評／91%、3 混合／9%、0 否定 | 2026-12-01 |
 
-## Steam（ストア表示）
+## Steam（ストア表示と早期アクセス記録）
 
-**【公式】** Very Positive。「84% of the 1,255 user reviews for this game are positive」。ページはまだ約2日後の解除と表示していました。
+**【公式】** Very Positive。「84% of the 1,255 user reviews for this game are positive」（2026-12-01 早めのストア記録）。ページはまだ約2日後の解除と表示していました。
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
+
+**【第三者】** Eurogamer（2026-12-01）は SteamDB を引用し、Commander Edition の先行アクセス開始から 24 時間未満で Steam 最大同時接続プレイヤー数が **42,992 人**に達し、Dawn of War シリーズの Steam 歴代最高を更新したと報じました（2017 年の Dawn of War III は 25,676 人、2025 年の Definitive Edition は 18,262 人）。記事執筆時点で Steam ユーザー評価は 2,401 件、総合評価は Very Positive でした。
+
+出典：https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest
 
 ## メディアレビュー
 
@@ -41,16 +46,20 @@ updated: 2026-12-01
 出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
+- TechRadar（Jules Gill、2026-11-30）：シリーズの「華麗な復活」と評し、勢力の個性、戦闘描写、任務の多様性、Last Stand、初心者向けの導入支援（Combat Director の右クリックドラッグによる自動相性ターゲット割り当てなど）を評価しています。一方、物語のテンポのばらつき、サイド任務の選択が本筋に与える影響の薄さ、Imperial Guard がプロローグに登場しつつ発売時のプレイ可能勢力ではない点を批判しています。
+
+出典：https://www.techradar.com/gaming/warhammer-40000-dawn-of-war-4-review
+
 - PC Games（Tanja Barth、2026-11-30）：シリーズの原点回帰であり、「自分たちにとって今年最高の RTS」と書いています。長いロードと大戦闘のフレーム低下も強く批判しています。ドイツ語音声がなく、ドイツ語字幕が小さい場合もあると指摘しています。
 
 出典：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/
 
 ## 集計サイト
 
-**【第三者】** OpenCritic：Top Critic Average **84**、Critics Recommend **96%**。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。プレイヤー評価は20件未満のため非表示（当時 3／20）。
+**【第三者】** OpenCritic：Top Critic Average **84**、Critics Recommend **96%**。OpenCritic 掲載タイトルの上位 **91 パーセンタイル**に位置しています。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。プレイヤー評価は20件未満のため非表示（当時 3／20）。
 
-出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三者】** Metacritic の PC 批評ページは公開されています。**Metascore 82**（Generally Favorable）。掲載は 21 件：17 件が好評／85%、3 件が混合／15%、否定は 0 件。PC Gamer 93、GamesRadar+ 90、Indigo GEEK 90、GameWatcher 85 を含みます。
+**【第三者】** Metacritic の PC 評価は **Metascore 83**（Generally Favorable。同日早めの 21 件時点の 82 から上昇）に更新されました。PC 批評は 33 件：30 件が好評／91%、3 件が混合／9%、否定は 0 件（全プラットフォーム表示は 34 件で同じく 83）。掲載スコアには PC Gamer 93、Uagna.it 90、Gamesurf 85、GameWatcher 85、Try Hard Guides 80、CD-Action 80、GRYOnline.pl 60 が含まれます。ユーザー評価はまだ未公開です。
 
-出典：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
+出典：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/

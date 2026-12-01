@@ -1,3 +1,70 @@
 {
-  "items": []
+  "items": [
+    {
+      "bucket": "verify",
+      "at": "2026-12-01T21:50:00+08:00",
+      "claim": {
+        "zh-Hant": "Commander Edition 早解鎖玩家在 Steam 討論區與 X 回報，Last Stand 模式出現頻繁斷線（Connection error 32）、不同步（desync）與遊戲崩潰。",
+        "zh-Hans": "Commander Edition 早解锁玩家在 Steam 讨论区与 X 回报，Last Stand 模式出现频繁断线（Connection error 32）、不同步（desync）与游戏崩溃。",
+        "en": "Commander Edition early-access players on Steam Discussions and X report frequent Last Stand disconnects (Connection error 32), desyncs, and crashes.",
+        "ja": "Commander Edition の早期アクセスプレイヤーが Steam 掲示板や X で、Last Stand の切断（Connection error 32）、同期ずれ、クラッシュを報告している。",
+        "ko": "Commander Edition 조기 해금 플레이어들이 Steam 토론장과 X에서 Last Stand 연결 끊김(Connection error 32), 비동기화, 크래시를 보고했다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808124719306986/",
+        "https://x.com/Tantroopa129917/status/2127760069874028620",
+        "https://x.com/ShibayanEnjoyer/status/2127583993394831832"
+      ],
+      "why": {
+        "zh-Hant": "目前僅見玩家回報，尚未有官方已知問題清單或熱修公告確認影響範圍。",
+        "zh-Hans": "目前仅见玩家回报，尚未有官方已知问题清单或热修公告确认影响范围。",
+        "en": "Player reports only so far; no official known-issues post or hotfix note has confirmed scope yet.",
+        "ja": "現時点ではプレイヤー報告のみで、公式の既知の問題一覧やホットフィックス告知はまだ出ていない。",
+        "ko": "현재는 플레이어 보고만 있으며, 공식 알려진 문제 목록이나 핫픽스 공지는 아직 나오지 않았다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-01T21:50:00+08:00",
+      "author": "@War0mmr",
+      "claim": {
+        "zh-Hant": "X 玩家貼文比較大型單位血量，稱 Knight Castellan 約 7,000 HP、Void Dragon 約 10,000 HP、Lion El'Jonson 約 35,000 HP。",
+        "zh-Hans": "X 玩家贴文比较大型单位血量，称 Knight Castellan 约 7,000 HP、Void Dragon 约 10,000 HP、Lion El'Jonson 约 35,000 HP。",
+        "en": "An X post compares super-unit HP values, claiming Knight Castellan around 7,000 HP, Void Dragon around 10,000 HP, and Lion El'Jonson around 35,000 HP.",
+        "ja": "X の投稿が大型ユニットの HP を比較し、Knight Castellan 約 7,000、Void Dragon 約 10,000、Lion El'Jonson 約 35,000 と挙げている。",
+        "ko": "X 게시물이 대형 유닛 체력을 비교하며 Knight Castellan 약 7,000, Void Dragon 약 10,000, Lion El'Jonson 약 35,000 HP라고 언급했다."
+      },
+      "urls": [
+        "https://x.com/War0mmr/status/2127760000366084310"
+      ],
+      "why": {
+        "zh-Hant": "貼文未說明模式、難度、戰役加成或自訂倍率，待實機進遊戲查證實際數值。",
+        "zh-Hans": "贴文未说明模式、难度、战役加成或自定义倍率，待实机进游戏查证实际数值。",
+        "en": "The post does not specify mode, difficulty, campaign buffs, or custom modifiers; needs live in-game check.",
+        "ja": "モード、難易度、キャンペーン補正、カスタム倍率の有無が不明なため、実機での確認待ち。",
+        "ko": "모드, 난이도, 캠페인 보정, 커스텀 배율 여부가 불분명해 실기 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "research",
+      "at": "2026-12-01T21:50:00+08:00",
+      "claim": {
+        "zh-Hant": "第三方站點 DoW4Stats 稱已依 1.0.0 實機介面與社區試算表，匯入 65 個上市單位與 158 項 Last Stand 裝備／指揮道具。",
+        "zh-Hans": "第三方站点 DoW4Stats 称已依 1.0.0 实机界面与社区试算表，导入 65 个上市单位与 158 项 Last Stand 装备／指挥道具。",
+        "en": "Third-party site DoW4Stats reports importing 65 launch-roster units and 158 Last Stand wargear/command items for Patch 1.0.0 from HUD captures and community spreadsheets.",
+        "ja": "第三者サイト DoW4Stats が、Patch 1.0.0 の画面とコミュニティ表をもとに 65 ユニットと Last Stand 装備・指揮アイテム 158 件を取り込んだと記載している。",
+        "ko": "제3자 사이트 DoW4Stats가 Patch 1.0.0 화면과 커뮤니티 시트를 바탕으로 출시 유닛 65종과 Last Stand 장비·지휘 아이템 158종을 반영했다고 밝혔다."
+      },
+      "urls": [
+        "https://dow4stats.com/guides/patch-notes-data-changelog"
+      ],
+      "why": {
+        "zh-Hant": "屬第三方社區彙整，待實機逐項查證後再決定是否納入圖鑑與攻略。",
+        "zh-Hans": "属第三方社区汇总，待实机逐项查证后再决定是否纳入图鉴与攻略。",
+        "en": "Third-party community compilation; needs independent live-game check before citing in the codex or guides.",
+        "ja": "第三者のコミュニティ集計のため、実機で独立確認してから図鑑や攻略への反映を判断する。",
+        "ko": "제3자 커뮤니티 정리 자료이므로 실기에서 독립 확인한 뒤 도감과 공략 반영 여부를 결정한다."
+      }
+    }
+  ]
 }
