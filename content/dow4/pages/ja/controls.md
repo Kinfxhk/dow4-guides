@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
 
-**公式の完全なホットキーマニュアルは見つかっていません。** 第三者の表を「公式デフォルト」として提示せず、後でゲーム内設定や公式資料と照合してください。
+**公式の完全なホットキーマニュアルは見つかっていません。** 第三者の表は公式のデフォルトとして示しません。
 
 ## 公式の概念と、第三者が記名プレビュー／レビューで報告した操作
 
@@ -28,7 +28,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## 第三者（コミュニティ、未検証）
+## 第三者（コミュニティ）／未確認
 
 allthings.how（2026-11-30 更新）は Standard／Classic／Custom プリセット、WASD カメラ、Ctrl+1–0 グループ、F／G／H 能力枠を列挙します。非公式の整理です。
 
@@ -39,7 +39,7 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 
-**【公式発言、第三者の書き起こし】** AMA 1、Jan：能力の右クリック Auto、「攻撃矩形」（[遊び方](gameplay-basics.md) を参照）。Retreat は即座の離脱だが、しばらく操作を失う。AMA 2、Jan：2025年12月時点でカスタム可能なホットキーを実装中。公式の完全なデフォルト表は本ラウンドでは未発見。第三者の表は第三者のまま。詳細は [開発者 AMA](developer-ama.md)。
+**【公式発言、第三者の書き起こし】** AMA 1、Jan：能力の右クリック Auto、「攻撃矩形」（[遊び方](gameplay-basics.md) を参照）。Retreat は即座の離脱だが、しばらく操作を失う。AMA 2、Jan：2025年12月時点でカスタム可能なホットキーを実装中。公式の完全なデフォルト表は未発見。第三者の表は第三者のまま。詳細は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

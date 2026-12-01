@@ -7,7 +7,7 @@ updated: 2026-12-01
 
 # Unofficial fan-guide disclaimer
 
-This site is an independently made fan guide and commentary resource. It is **not** an official website of Games Workshop, Relic Entertainment, KING Art Games, Deep Silver or PLAION, and it is not affiliated with, sponsored by, or endorsed by those companies.
+This site is an independently made fan guide. It is **not** an official website of Games Workshop, Relic Entertainment, KING Art Games, Deep Silver or PLAION, and it is not affiliated with, sponsored by, or endorsed by those companies.
 
 *Warhammer 40,000*, *Dawn of War*, and related names, characters, factions, logos and images are trademarks or copyrights of their respective owners. This site is for criticism, teaching and information only.
 

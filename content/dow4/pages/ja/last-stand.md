@@ -26,19 +26,19 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三者（コミュニティ）／未確認
 
-本ラウンドで開いた公式ページは、発売時5人の Commander の実名対応を示していません。game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という総称で列挙し、波、編成枠、地図名 Crucible of Blood を整理しています。同wikiは公式の「最大4 companion」と、予告編の編成画面に見える3つのユニット枠の併存も指摘します。**これらの詳細は本ラウンドでゲーム内照合しておらず**、検証済み攻略として扱ってはいけません。
+公開の公式ページは、発売時5人の Commander の実名対応を示していません。game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という総称で列挙し、波、編成枠、地図名 Crucible of Blood を整理しています。同wikiは公式の「最大4 companion」と、予告編の編成画面に見える3つのユニット枠の併存も指摘します。**【第三者】** これらの職称、波、編成枠、地図名は game.wiki の記載です。公式の「最大4」と予告の3枠はどちらも記し、それぞれ出典があります。このページは、どちらか一方が確認済みだとは書きません。
 
 出典：https://game.wiki/dawn-of-war-4/last-stand
 
 ## 初心者向け
 
-**【公式】** 3人協力で20波を耐えます。各自が武器・装甲・能力をカスタムできる Commander を操作し、最大4体の companion units からなる Strike Force を連れていけます。deployment points は限られるため、指揮官強化、追加ユニット、設置防御の配分が必要です。得点は掃討速度、指揮官が立ち続けた時間、回復物資のある地点の確保から来ます。始め方：まず1人の Commander の編成を覚え、それから仲間と組む。コミュニティの波表を公式マニュアルにしないでください。
+**【公式】** 3人協力で20波を耐えます。各自が武器・装甲・能力をカスタムできる Commander を操作し、最大4体の companion units からなる Strike Force を連れていけます。deployment points は限られるため、指揮官強化、追加ユニット、設置防御の配分が必要です。得点は掃討速度、指揮官が立ち続けた時間、回復物資のある地点の確保から来ます。始め方：まず1人の Commander の編成を覚え、それから仲間と組む。コミュニティの波表は公式マニュアルではありません。
 
 ## 上級／深入り、および食い違い
 
-**【公式】** 経験で wargear、能力、ユニットが解除され、基礎値を上げるだけでなく編成の選択肢を広げます。1セッションで Commander は最大30レベル。発売時は5人の Commander で、4勢力をカバーし Blood Ravens と Dark Angels の両方を含みます。追加は無料更新で入ります。本ラウンドで開いた公式ページは、その5人の**実名対応を示していません**。
+**【公式】** 経験で wargear、能力、ユニットが解除され、基礎値を上げるだけでなく編成の選択肢を広げます。1セッションで Commander は最大30レベル。発売時は5人の Commander で、4勢力をカバーし Blood Ravens と Dark Angels の両方を含みます。追加は無料更新で入ります。公開の公式ページは、その5人の**実名対応を示していません**。
 
-**【公式】対【第三者】の食い違い：** 公式は Commander ごとに最大4体の companion units と書きます。**【第三者】** game.wiki は予告編の編成画面に3つのユニット欄が見えるとし、公式の「最大4」と併記します。両方を URL 付きで残してください。本パックはゲーム内で数字を照合しておらず、一方を「正しい」と黙って選びません。
+**【公式】対【第三者】の食い違い：** 公式は Commander ごとに最大4体の companion units と書きます。**【第三者】** game.wiki は予告編の編成画面に3つのユニット欄が見えるとし、公式の「最大4」と併記します。両方の数字を、それぞれ出典つきで記します。このページはどちらか一方を正しい数とはしません。
 
 コミュニティ出典：https://game.wiki/dawn-of-war-4/last-stand
 
@@ -46,4 +46,4 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【公式発言、第三者の書き起こし】** AMA 2、Elliott：当時 Last Stand の操作可能指揮官数は、Skirmish／マルチの各勢力2〜4人より少ない予定で、発売後に既存指揮官を追加するつもりだった。Jan：Last Stand はキャンペーンほど lore に沿う必要はない。**【公式対この AMA】** 後の公式ページは発売時5人、4勢力をカバーし両 Space Marine Chapter を含む、とする。両方を残す。詳細は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

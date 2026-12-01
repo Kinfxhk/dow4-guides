@@ -6,7 +6,7 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-截至 2026-12-01（香港时间）已打开来源。每条主张都标 **官方**／**第三方**／**尚未确认**。标签定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
+每条主张都标 **官方**／**第三方**／**尚未确认**。标签定义见 [资料标签](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
 ## 新手从这里开始
 
@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [阵营](factions.md) — 先读新手入门，再跳进阶
 6. [操作与热键](controls.md)
 
-之后再进 Last Stand、Skirmish／多人、Painter。硬核玩家可直接用下面清单，或跳到各页「进阶／深度游玩」。
+之后再进 Last Stand、Skirmish／多人、Painter。其余页面在侧栏。
 
 ## DoW IV 页面
 
@@ -38,8 +38,3 @@ updated: 2026-12-01
 - [Army Painter](army-painter.md)
 - [评测与评价](reviews.md)
 - [尚未确认](not-yet-confirmed.md)
-
-## Sources
-
-- [SOURCES.md](../../SOURCES.md)
-- [SITE-IA.md](../../SITE-IA.md)

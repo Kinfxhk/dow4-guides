@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 公式の対等な勢力は4つです。Dark Angels は Space Marines のプレイ可能な下位勢力であり、第5の対等勢力ではありません。Astra Militarum はプロローグに登場します。キャンペーンとマルチは別にバランスされ、公式は物語上の理由でキャンペーンのユニットを強くできると述べています。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv  
+出典：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Space Marines（Blood Ravens と Dark Angels）
@@ -22,7 +22,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 公式ストーリー記事：柔軟な戦闘の Blood Ravens か、衝撃を重視し Deathwing（遅く重いが、パワーフィストで大型を解体）と Ravenwing（ヒットアンドラン）の精鋭を持つ Dark Angels を選べます。両 Chapter は多くのユニットを共有し、差は主に指揮官です。Astoran はターミネーター装甲で Deathwing を率い、Ezrael は Ravenwing のバイクで突撃します。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv  
+出典：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 
 ## Orks
@@ -33,16 +33,16 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 
 ## Adeptus Mechanicus
 
-公式および Steam 紹介：シリーズ初登場。Steam は繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카ニ쿠스」。序盤に Noosphere Network を築き、重要な資源点へ伸ばす。Noosphere Level が研究と強化を解放。Cogitator Relays を守れ、とあります。公式は「生産量で勝てない」と注意します。
+公式および Steam 紹介：シリーズ初登場。Steam は繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카니쿠스」。序盤に Noosphere Network を築き、重要な資源点へ伸ばす。Noosphere Level が研究と強化を解放。Cogitator Relays を守れ、とあります。公式は「生産量で勝てない」と注意します。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv  
-https://store.steampowered.com/api/appdetails?appids=2272360&l=japanese
+出典：https://www.deepsilver.com/games/dawn-of-war-iv 
+https://store.steampowered.com/app/2272360/?l=japanese
 
 ## Necrons
 
 公式：死すべき肉体を機械的優位と引き換えにし、約6,000万年の眠りから目覚めます。耐久と Resurrection Galleries で損失を回復。Power Matrix を進め、その中で戦う。中終盤は転位で遅さを補う。傷つけるだけでなく、集中砲火で撃破せよ、とあります。シリーズでは Dark Crusade 以来のプレイアブル復帰です。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv  
+出典：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## 初心者向け
@@ -71,7 +71,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ### Space Marines（公式の深掘り）
 
-**【公式】** Blood Ravens は旧来の募集世界に戻り、戦力が足りない。任務は小さめの衝突、敵後の偵察、精密打撃に寄る。Dark Angels はなお「終末級」の火力を持ち、任務もそれを反映する。指揮官は4人（他勢力より多い）：Cyrus は潜伏／遠隔、Jonah はサイキックス、Ezrael は Raider-pattern bike、Astoran は遅めの Terminator 一人軍隊。Infiltrators と Eliminators は距離を保てば隱形でき、一方は確保、一方は狙撃。ユニットは軌道上の予備から Drop Pod で展開し、Thunderhawk Relay で再配置できる（大きな地図で特に有用）。各指揮官に固有の Stratagem があり、記事は Orbital Strike をゲーム中でも屈指の強さかもしれないとし、Thunderhawk Bombing Run にも触れる。
+**【公式】** Blood Ravens は旧来の募集世界に戻り、戦力が足りない。任務は小さめの衝突、敵後の偵察、精密打撃に寄る。Dark Angels はなお「終末級」の火力を持ち、任務もそれを反映する。指揮官は4人（他勢力より多い）：Cyrus は潜伏／遠隔、Jonah はサイキックス、Ezrael は Raider-pattern bike、Astoran は遅めの Terminator 一人軍隊。Infiltrators と Eliminators は距離を保てばステルス状態になれる、一方は確保、一方は狙撃。ユニットは軌道上の予備から Drop Pod で展開し、Thunderhawk Relay で再配置できる（大きな地図で特に有用）。各指揮官に固有の Stratagem があり、記事は Orbital Strike をゲーム中でも屈指の強さかもしれないとし、Thunderhawk Bombing Run にも触れる。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
@@ -81,4 +81,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 
-経済、Waaagh! の閾値／クールダウン、Necron の領域、Armour 対 Armour Penetration、ステルス探知、士気なし、近接拘束、サブ勢力の非対称の程度、および後の公式深掘りとの並記は [開発者 AMA](developer-ama.md) にまとめてあります（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA で後の公式深掘りを置き換えず、その逆もしないでください。
+経済、Waaagh! の閾値／クールダウン、Necron の領域、Armour 対 Armour Penetration、ステルス探知、士気なし、近接拘束、サブ勢力の非対称の程度、および後の公式深掘りとの並記は [開発者 AMA](developer-ama.md) にまとめてあります（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA と後の公式深掘りは並べ、互いに置き換えません。

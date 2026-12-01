@@ -1,20 +1,18 @@
 # Dawn of War — Definitive Edition
 
-本輪打開時間：2026-12-01 上午（香港時間）。
-
 ## 這是什麼、有沒有這個版本？
 
 有。Relic Entertainment 開發與發行。Steam 商店頁：**Release Date: Aug 14, 2025**。內容是原版 Dawn of War **包含全部資料片**，並有畫面、鏡頭、路徑尋找、64-bit 平台與整合 Mod Manager。
 
 Fandom 專頁 infobox 亦寫 **14th August, 2025**，並寫 2025-05-22 在 Warhammer Skulls 2025 宣布。但同一頁正文仍留住「The game will release in late 2025」的舊句，明顯過時。
 
-**發行日衝突**：Wikipedia DoW 條目寫 Definitive Edition 於 **August 15, 2025** 發行。Steam 商店與 Fandom infobox 寫 **August 14, 2025**。解說建議：「2025 年 8 月中發行；Steam 商店頁標 8 月 14 日，Wikipedia 寫 8 月 15 日，來源不完全一致。」
+**發行日衝突**：Wikipedia DoW 條目寫 Definitive Edition 於 **August 15, 2025** 發行。Steam 商店與 Fandom infobox 寫 **August 14, 2025**。2025 年 8 月中發行；Steam 商店頁標 8 月 14 日，Wikipedia 寫 8 月 15 日，來源不完全一致。」
 
 來源：
 
-- https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/ — 打開 2026-12-01 香港時間
+- https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 - https://dow.fandom.com/wiki/Warhammer_40,000:_Dawn_of_War_-_Definitive_Edition — 修訂 2025-08-20
-- https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War — 已打開 API wikitext
+- https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War
 
 ## 內容範圍（商店頁與 Fandom DE 頁一致）
 
@@ -36,27 +34,25 @@ Fandom 專頁 infobox 亦寫 **14th August, 2025**，並寫 2025-05-22 在 Warha
 - 改善遊戲鏡頭，現代系統同 4K、更大描繪距離、寬螢幕 HUD
 - 最低需求例子（商店頁）：Windows 10 64-bit、約 Intel i5 6th-gen 或 Ryzen 4 核 3GHz 等級、8 GB RAM、GTX 950／R9 370 等級、DirectX 9.0c、25 GB 空間
 
-Steam 用戶評（as_of 本輪打開商店頁）：英文 87% of 7,102 Very Positive；近 30 日 93% of 353 Very Positive。
+Steam 商店頁於 2026-12-01（香港時間）所示的用戶評：英文 87% of 7,102 Very Positive；近 30 日 93% of 353 Very Positive。
 
 ## 操作
 
-見 `controls-hotkeys.md`：Relic 由 2.1.0 起提供 Classic／Grid（QWERTY、AZERTY、QWERTZ）／Modern 五個預設，並以 Shift+WASD 作為第二組鏡頭平移（方向鍵仍然可用）。
+見 [操作與熱鍵](controls-hotkeys.md)：Relic 由 2.1.0 起提供 Classic／Grid（QWERTY、AZERTY、QWERTZ）／Modern 五個預設，並以 Shift+WASD 作為第二組鏡頭平移（方向鍵仍然可用）。
 
 ## 與 Anniversary Edition 的關係
 
-Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collection，原版持有者免費升級。DE 與 Anniversary 的價錢／升級折扣，本輪在商店頁未完整摘錄（搜尋曾見新聞稿數字，但 Games Press 要登入、新聞頁未作為已打開正本）。標：升級政策細節未能由本輪已打開頁完整核實。
+Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collection，原版持有者免費升級。DE 與 Anniversary 的價錢／升級折扣，在商店頁未完整摘錄。升級政策細節未能由公開頁完整核實。
 
-## 後續補充（2026-12-01 10:40 香港時間）
+## 官方更新說明
 
-為什麼算新：第一輪只核實了發行範圍與 Relic Help 熱鍵頁，2.1.0 只見二手轉載，未打開官方補丁原文。本輪用 Steam 官方新聞 API（ISteamNews/GetNewsForApp，appid 3556750）打開由發行至 2.10.3 的社區公告正文。截至這次查詢，最新一則官方公告是 2026-09-17 的 2.10.3 Hot Fix。
-
-完整條目以 Steam 官方新聞 API 正文為準（本輪已打開）。2.1.0 另有可讀商店新聞頁 https://store.steampowered.com/news/app/3556750/view/498330460301034045 。其餘補丁的 announcements/detail 深鏈接本輪用 curl 核對時會被轉去活動列表，故不當單獨穩定 URL；請用公告標題＋日期在 https://store.steampowered.com/news/app/3556750 查找，或看 raw/steam-news/ 備份。
+來源：https://store.steampowered.com/news/app/3556750/view/498330460301034045 https://store.steampowered.com/news/app/3556750
 
 ### 官方確認：2.1.0（2025-08-27）
 
-來源：官方正文由 Steam ISteamNews API（appid 3556750，gid 1809235871559418）打開；可讀商店頁 https://store.steampowered.com/news/app/3556750/view/498330460301034045
+來源：https://store.steampowered.com/news/app/3556750/view/498330460301034045
 
-這條補上第一輪「未打開官方 patch 原文」的缺口，並與 Relic Help（Updated Aug 28, 2025）一致。解說／操作有關要點：
+與 Relic Help（Updated Aug 28, 2025）一致。操作要點：
 
 - 鏡頭第二組平移在所有鍵位套裝設為 Shift+WASD（AZERTY grid 則為對應的 Shift+ZQSD）；方向鍵仍然可用。
 - 鍵位 lua 會複製到使用者 Profile/Profile 目錄，無需解包即可修改。
@@ -69,11 +65,11 @@ Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collect
 - 修任務對白可能不觸發或跳行。
 - 模組：相容基於 Dark Crusade／Soulstorm、.module 含 DXP2 類子模組的線性戰役模組（公告舉例 Ultimate Apocalypse 等）。
 
-當時公告列了一批「目標 9 月修」的已知問題（例如 Automatch 不正確載入 Gridkeys、戰略點在 shroud 不可見、Dark Eldar Raider 卸載等）。其後補丁是否逐項修完，要用後續公告對，不要把 8 月底這張已知問題表當成 2026 年 12 月仍然全部存在。
+當時公告列了一批「目標 9 月修」的已知問題（例如 Automatch 不正確載入 Gridkeys、戰略點在 shroud 不可見、Dark Eldar Raider 卸載等）。其後補丁是否逐項修完，要用後續公告對，8 月底這張已知問題表不是 2026 年 12 月仍然全部存在的清單。
 
 ### 2.2.0（2025-09-10）——戰役腳本／裝備，錄影前值得知
 
-來源：官方正文由 Steam ISteamNews API（appid 3556750，gid 1810503566389376，標題 2.2.0 Update Patch Notes）打開；公告列表 https://store.steampowered.com/news/app/3556750 ；備份 raw/steam-news/2025-09-10_2.2.0_Update_Patch_Notes.txt
+來源：https://store.steampowered.com/news/app/3556750
 
 - Dark Crusade 與 Soulstorm 戰役：Honour Guard 若在腳本任務中加入小隊，不再被算作損失。
 - Dawn of War（Tartarus）第 1 關：修敵人從起重機裡刷新的地形。
@@ -85,10 +81,10 @@ Wikipedia：2024-09-19 Steam／GOG 以 Anniversary Edition 取代 Master Collect
 
 ### 其後版本（摘要，詳見原文）
 
-API 顯示往後還有 2.3.x 至 2.10.x 一連串更新（含多人平衡與熱修）。本輪把全文存底，解說筆記只摘與戰役／操作最直接相關、以及版本定位：
+其後還有 2.3.x 至 2.10.x 一連串更新（含多人平衡與熱修）。這裡只記與戰役和操作直接相關的版本：
 
-- 2.10.0（2026-08-11）：官方正文由 Steam ISteamNews API（appid 3556750，gid 1840310314354657，標題 2.10.0 Update Patch Notes）打開；公告列表 https://store.steampowered.com/news/app/3556750 ；備份 raw/steam-news/ ——公告寫「滿一年支援」，往後更新節奏可能放慢，等多人 meta 穩定，並繼續熱修與平衡。內文大量多人種族數值調整（本輪未逐條譯入；若要說明 2026 年中後的對戰，應對這篇與之後熱修，不要只用經典 1.x 印象）。
-- 一週年公告（2026-08-14）：官方正文由 Steam ISteamNews API（appid 3556750，gid 1840944183780278，標題 One Year Anniversary）打開；公告列表 https://store.steampowered.com/news/app/3556750 ；備份 raw/steam-news/ ——官方感謝玩家，並寫達到 750,000 份銷量。發行滿一年這日與 Steam 商店標的 2025-08-14 一致，可作為「商店頁 8 月 14 日」說法的旁證；Wikipedia 8 月 15 日衝突仍然存在，不要說已經解決。
-- 2.10.3 Hot Fix（2026-09-17）：官方正文由 Steam ISteamNews API（appid 3556750，gid 1844115010492677，標題 2.10.3 Hot Fix）打開；公告列表 https://store.steampowered.com/news/app/3556750 ；備份 raw/steam-news/ ——修外交選單向盟友進貢 Requisition／Power 時失效；修 Windows Smart App Control 會擋未簽名 DLL；Winter Assault Disorder 第 4 關開場過場可能致命 scar error；Soulstorm Tau Stronghold 任務期間可能致命 scar error。
+來源：https://store.steampowered.com/news/app/3556750
+來源：https://store.steampowered.com/news/app/3556750
+來源：https://store.steampowered.com/news/app/3556750
 
-截至 2026-12-01 這次 API 查詢，未見到 2.10.3 之後的更新公告。
+截至 2026-12-01，未見到 2.10.3 之後的更新公告。

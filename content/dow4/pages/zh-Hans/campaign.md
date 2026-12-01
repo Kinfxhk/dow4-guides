@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-本页不提供未核实的逐关 walkthrough，也不写结局。
+本页没有逐关攻略，也不写结局。
 
 ## 官方已确认
 
@@ -36,14 +36,14 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 第三方（社区）／尚未确认
 
-dow4.wiki 和 game.wiki 列出战役标题、分支规则，甚至完整任务表和数量。这些**未经本轮进游戏核对**，不要当成官方攻略。wiki 提到的 Manufactorum Complex／Hive City 取舍，该站称为官方例子，但本轮已打开的官方正文未找到原句，标“未独立核实”。官方未公布每条战役的准确关数和总游玩时数。最优路线：**尚未确认**。
+dow4.wiki 和 game.wiki 列出战役标题、分支规则，甚至完整任务表和数量。这些任务标题和数量来自具名 wiki，不是官方页，所以维持 **第三方／尚未确认**。Manufactorum Complex／Hive City 的取舍是该站称为官方例子的句子；已引用的官方正文没有这句。官方未公布每条战役的准确关数和总游玩时数。最优路线：**尚未确认**。
 
 来源：https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign
 
 ## 新手入门（剧透警告）
 
-本页**不写结局、不提供未核实逐关 walkthrough**。四条战役是同一场 Kronus 战争的四个视角；细节见下与 [人物与剧情关系](characters-story.md)。
+本页**不写结局，也没有逐关攻略**。四条战役是同一场 Kronus 战争的四个视角；细节见下与 [人物与剧情关系](characters-story.md)。
 
 **【官方】** 四个阵营各有战役，汇成一条总故事（multiple non-linear campaigns）；70+ 任务；单人或两人合作。写作有 John French。Lion El'Jonson 角色细但关键，不是每关可玩。
 
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 推荐顺序：第三方，不是官方强制
 
-**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可按任意顺序。**【第三方】** GamesRadar+（2026-11-30 评测）写“游戏建议由 Orks 开始”——这句是评测所见，本代理人未打开官方页或自行截到游戏内画面去核对。两边并列；**不要升成官方强制路线**。完整清单见上面“第三方（具名预览／评测）”一节。
+**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可按任意顺序。**【第三方】** GamesRadar+（2026-11-30 评测）写游戏建议由 Orks 开始。这是评测，不是官方必选顺序。与 PC Games 的预览顺序并列，两者都是第三方。完整清单见上面“第三方（具名预览／评测）”一节。
 
 **【尚未确认】** 最优路线、每条战役的官方准确关数与总时数。
 
@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【官方陈述，第三方 Reddit 转写官方 Discord AMA】** 2025-12-11（香港时间）AMA 2：约 70 关但一次通关不会全部玩到；有可选与互斥任务（例如选哪位 Commander、救哪块领地）；多数人一次完整通关约 50 关；有偏故事关，亦有开放的 skirmish-like 类型。Ork 战役可选两位 Waaagh! boss；Space Marine 战役往往可选 Blood Ravens 关或 Dark Angels 关。AMA 1：战役总体叙事线性，但选择影响关卡与叙事元素；合作是两人操控同一支军队（接近 StarCraft 2 Archon Mode）。详情、日期与较后官方／第三方并列见 [开发者 AMA](developer-ama.md)。
 
-永久连结：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

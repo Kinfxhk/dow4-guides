@@ -6,7 +6,7 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-2026-12-01（香港時間）時点で開いた一次情報。各主張は **公式**／**第三者**／**未確認** と記します。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
+各主張は **公式**／**第三者**／**未確認** と記します。定義は [資料ラベル](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
 
 ## 初心者はここから
 
@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [勢力](factions.md) — まず初心者向け、次に上級
 6. [操作とホットキー](controls.md)
 
-その後に Last Stand、Skirmish／マルチ、Painter へ。深入りしたい人は下の一覧か、各ページの「上級／深入り」へ跳んでください。
+その後に Last Stand、Skirmish／マルチ、Painter へ。ほかのページはサイドバーにあります。
 
 ## DoW IV ページ
 
@@ -38,8 +38,3 @@ updated: 2026-12-01
 - [Army Painter](army-painter.md)
 - [レビューと評価](reviews.md)
 - [未確認事項](not-yet-confirmed.md)
-
-## Sources
-
-- [SOURCES.md](../../SOURCES.md)
-- [SITE-IA.md](../../SITE-IA.md)

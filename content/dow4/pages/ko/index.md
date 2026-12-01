@@ -6,7 +6,7 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-2026-12-01（홍콩 시간）에 연 출처 기준. 각 주장은 **공식**／**제3자**／**미확인**으로 표시합니다. 정의는 [badge-legend.md](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
+각 주장은 **공식**／**제3자**／**미확인**으로 표시합니다. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
 
 ## 초보자는 여기에서 시작
 
@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [진영](factions.md) — 초보자 안내를 먼저 읽고 고급으로
 6. [조작과 단축키](controls.md)
 
-그다음 Last Stand, Skirmish／멀티, Painter로 가세요. 하드코어 플레이어는 아래 목록이나 각 페이지의 「고급／하드코어」로 바로 가도 됩니다.
+그다음 Last Stand, Skirmish／멀티, Painter로 가세요. 나머지 페이지는 사이드바에 있습니다.
 
 ## DoW IV 페이지
 
@@ -38,8 +38,3 @@ updated: 2026-12-01
 - [Army Painter](army-painter.md)
 - [리뷰와 평가](reviews.md)
 - [아직 확인되지 않은 항목](not-yet-confirmed.md)
-
-## Sources
-
-- [SOURCES.md](../../SOURCES.md)
-- [SITE-IA.md](../../SITE-IA.md)

@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 官方有四個機械上相異的派系。Dark Angels 是 Space Marines 的可玩子派系，不要數成第五個對等派系。Astra Militarum 出現在序章。戰役與多人分開平衡，官方講過劇情需要可以令單位在戰役更強。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Space Marines（含 Blood Ravens 與 Dark Angels）
@@ -22,7 +22,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 官方故事文：玩家可選較靈活的 Blood Ravens，或強調震撼打擊、擁有 Deathwing（慢但懲罰性高、Power Fist 打重單位）與 Ravenwing（打了就走）精英的 Dark Angels。兩個 Chapter 共用許多單位，差異主要在指揮官。Astoran 著 Terminator 甲帶領 Deathwing；Ezrael 與 Ravenwing 電單車一起突擊。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 
 ## Orks
@@ -35,14 +35,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 
 官方與 Steam 短介：系列首次可玩。Steam 繁中譯「機械修會」，日文店頁「帝国技術局（アデプトゥス・メカニカス）」，韓文「아뎁투스 메카니쿠스」。早建 Noosphere Network 並延伸到關鍵資源點；Noosphere Level 解鎖研究與升級。保護 Cogitator Relays。官方警告：不要企圖在產能上壓過他們。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
-https://store.steampowered.com/api/appdetails?appids=2272360&l=tchinese
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
+https://store.steampowered.com/app/2272360/?l=tchinese
 
 ## Necrons
 
 官方：以機械軀體換來至高，自約 6,000 萬年沉眠中醒來。靠韌性與 Resurrection Galleries 挽回損失；推進 Power Matrix 並盡量在其中作戰；中後期用位移補速度。建議集火擊殺而非只打傷。自 Dark Crusade 以來再次在系列可玩。
 
-來源：https://www.deepsilver.com/games/dawn-of-war-iv  
+來源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## 新手入門
@@ -81,4 +81,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 
-經濟、Waaagh! 閾值／冷卻、Necron 領域、護甲對穿甲、潛行偵測、無士氣、近戰綁定、子派系不對稱程度，以及與較後官方深訪的並列，見 [開發者 AMA](developer-ama.md)（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。不要用 AMA 擅自替換較後官方深訪，亦不要相反。
+經濟、Waaagh! 閾值／冷卻、Necron 領域、護甲對穿甲、潛行偵測、無士氣、近戰綁定、子派系不對稱程度，以及與較後官方深訪的並列，見 [開發者 AMA](developer-ama.md)（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA 與較後官方深訪並列，不互相取代。

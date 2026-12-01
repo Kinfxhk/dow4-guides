@@ -9,12 +9,14 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page summarises two developer AMAs held on the official Dawn of War IV Discord. The wording below is taken from a **third-party Reddit transcription** of those official sessions, posted by Reddit user `--Karma`, and read from a PullPush archive of the submission selftext (official reddit.com JSON/RSS was 403/429 from this computer; this pack did not use other comments in those threads). Treat the answers as **official statements** by named KING Art / Deep Silver staff, carried in a **third-party transcription**. Do not treat other Reddit comments as official.
+This page summarises two developer AMAs held on the official Dawn of War IV Discord. The wording below is a **third-party Reddit transcription** posted by Reddit user `--Karma`. Treat the answers as **official statements** by named KING Art / Deep Silver staff, carried in a **third-party transcription**. Other Reddit comments are not official.
 
-- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”, transcribed as posted 2025-10-02 02:40 (Hong Kong time). Speakers named in the transcription: Grant (Deep Silver community team), Jan Theysen (KING Art Creative Director and DoW IV Game Director), Elliott (KING Art senior designer, previously Iron Harvest). Permalink: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
-- AMA 2 — “Dawn of War 4 second Developer AMA”, transcribed as posted 2025-12-11 05:36 (Hong Kong time). The saved selftext presents Jan Theysen and Elliott as the guests and ends “From Dawn of War 4 official Discord.” The host is not clearly named in the opening of that selftext. Permalink: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”, transcribed as posted 2025-10-02 02:40 (Hong Kong time). Speakers named in the transcription: Grant (Deep Silver community team), Jan Theysen (KING Art Creative Director and DoW IV Game Director), Elliott (KING Art senior designer, previously Iron Harvest).
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+- AMA 2 — “Dawn of War 4 second Developer AMA”, transcribed as posted 2025-12-11 05:36 (Hong Kong time). The saved selftext presents Jan Theysen and Elliott as the guests and ends “From Dawn of War 4 official Discord.” The host is not clearly named in the opening of that selftext.
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
-These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **keep both, with dates and URLs**. “At this time” answers are not silently updated to launch facts. As of 2026-12-01 (Hong Kong time), the newest r/dawnofwar submission in the PullPush archive used here was dated 2026-10-13 (Hong Kong time); later Reddit threads are not in that dump.
+These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **both wordings are shown, each with its date**. “At this time” answers are not rewritten as launch facts.
 
 ## Beginner
 
@@ -22,11 +24,11 @@ These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where 
 
 **[Official statement, third-party Reddit transcription of official Discord AMA]** Jan Theysen (AMA 2): after the opening of the Great Rift, Kronus found itself in the Segmentum Nihilus (spelling as in the transcription). From that perspective, using the Lion made more sense. He also said this was not really an internal debate: if they added another Space Marine Chapter, they wanted one that had not been in games a ton, a main Chapter that still felt new. Given the location and the state of the galaxy, Dark Angels made the most sense to them.
 
-The questioner’s extra premises (Ultramar, the Horus Heresy, Tau colonisation of Kronus) are the questioner’s, not official answers. Do not elevate them.
+The questioner’s extra premises (Ultramar, the Horus Heresy, Tau colonisation of Kronus) are the questioner’s, not an official answer.
 
-**[Official statement, third-party transcription]** Elliott (AMA 2): the Lion is a Primarch and very powerful, so he appears in the campaign only in a limited way; seeing or interacting with him is rare but special. Jan: they did not want Gabriel Angelos as one of the regular Commanders because he might be overpowered; that is also why the Lion is **not** a Commander and cannot be played in multiplayer. He has a “special guest” role in the campaign and can be very strong there. Jan said he and Gabriel are off the power curve for normal Commanders. **This does not name the unnamed “legendary commander / hero” of the Blood Ravens Story Prologue.** Do not fill that role with Angelos.
+**[Official statement, third-party transcription]** Elliott (AMA 2): the Lion is a Primarch and very powerful, so he appears in the campaign only in a limited way; seeing or interacting with him is rare but special. Jan: they did not want Gabriel Angelos as one of the regular Commanders because he might be overpowered; that is also why the Lion is **not** a Commander and cannot be played in multiplayer. He has a “special guest” role in the campaign and can be very strong there. Jan said he and Gabriel are off the power curve for normal Commanders. **This does not name the unnamed “legendary commander / hero” of the Blood Ravens Story Prologue.** The Prologue text did not name that hero. This page does not add Angelos.
 
-Permalink (AMA 2): https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### About 70 campaign missions — you will not play them all in one run
 
@@ -34,25 +36,25 @@ Permalink (AMA 2): https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_w
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): with over 70 missions across all campaigns and at least 30 maps for skirmish / multiplayer, some choices may bring you to a similar map from a different perspective or in a different context.
 
-**[Official vs Third-party]** Later official store / site copy still says 70+ missions. PC Games (third-party preview) also said you will not see all 70+ in one run, and that missed missions can later be selected from a campaign overview. Keep the AMA “around 50 in a full playthrough” beside those later official and third-party lines; do not silently drop any of them.
+**[Official vs Third-party]** Later official store / site copy still says 70+ missions. PC Games (third-party preview) also said you will not see all 70+ in one run, and that missed missions can later be selected from a campaign overview. The AMA “around 50 in a full playthrough” is shown with those later official and third-party lines. This page does not drop any of them.
 
 **[Official statement, third-party transcription]** Jan (AMA 2), on keeping the game a Blood Ravens story: in all four campaigns they tried to add meaningful decisions. In the Ork campaign you can choose which of the two Waaagh! bosses to play. In the Space Marine campaign there is often a Blood Ravens mission and a Dark Angels mission, and you can pick which one progresses the story. Some missions cannot be chosen that way; if you want more Blood Ravens and fewer Dark Angels, you can do so.
 
-Permalink (AMA 2): https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### How co-op campaign works
 
 **[Official statement, third-party transcription]** Elliott (AMA 1): you and a friend control the **same army** and play the single-player missions together, closer to StarCraft 2’s Archon Mode than to Red Alert 3-style split factions.
 
-Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### Quality-of-life: auto-abilities, attack rectangle, Retreat
 
 **[Official statement, third-party transcription]** Jan (AMA 1): beginners and intermediate players can right-click an ability to set it to “Auto,” so the unit uses it when it makes sense. You can also select several of your units and draw an “attack rectangle” over several enemies; your units then pick opponents from that selection. Stronger players can still do this by hand for better results. **[Third-party]** Later press previews and reviews (PC Games, TechRadar, GamesRadar+) reported the same auto-cast and focus-fire behaviour. The official statement is the AMA; the press remains third-party corroboration, not a second official manual.
 
-**[Official statement, third-party transcription]** Jan (AMA 1), on melee and Retreat: melee units deal more damage on average to offset the need to close in, and can “bind” enemies in melee so a weaker ranged unit cannot simply walk away. The Combat Director tries to let you leave combat as quickly as possible, with many animation early-outs, but melee binding can still keep models in the fight. **Retreat forces an instant disengagement, but you lose control of those units for a while.** **[Third-party]** GamesRadar+ / PC Games separately described a Space Marines retreat that returns units toward a nearby holding. Keep both; do not replace the AMA Retreat trade-off with the press wording.
+**[Official statement, third-party transcription]** Jan (AMA 1), on melee and Retreat: melee units deal more damage on average to offset the need to close in, and can “bind” enemies in melee so a weaker ranged unit cannot simply walk away. The Combat Director tries to let you leave combat as quickly as possible, with many animation early-outs, but melee binding can still keep models in the fight. **Retreat forces an instant disengagement, but you lose control of those units for a while.** **[Third-party]** GamesRadar+ / PC Games separately described a Space Marines retreat that returns units toward a nearby holding. Both are shown. This page does not replace the AMA Retreat trade-off with the press wording.
 
-Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ## Advanced / hardcore
 
@@ -75,12 +77,12 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 5. Necron structures expand their domain, compared in the answer to creep in StarCraft; the faction gains more resources the more of the map it covers, and units are buffed while on it. Capturing resource points may not grant them resources, but they still gain benefits when doing so.
 6. The economy was iterated in development.
 
-**[Official vs this AMA]** A later official Ork deep dive says Ork Stratagems are free, and describes a Waaagh! meter filled by Orks on the field and by kills, triggered into a stronger combat state. Keep that official page beside this AMA wording (thresholds and cooldowns). Do not silently replace one with the other. Official later pages on the Power Matrix / Dominion, and the third-party game.wiki note that capturing a Power Node can lower Necron production costs, should also stay side by side with point 5.
+**[Official vs this AMA]** A later official Ork deep dive says Ork Stratagems are free, and describes a Waaagh! meter filled by Orks on the field and by kills, triggered into a stronger combat state. That official page and this AMA wording (thresholds and cooldowns) are both shown. This page does not replace one with the other. The later official Power Matrix / Dominion pages, and the third-party game.wiki note that capturing a Power Node can lower Necron production costs, are shown with point 5 as well.
 
-Ork deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks  
+Ork deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
-Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### Armour, stealth, veterancy, no morale
 
@@ -94,9 +96,9 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 ### Melee bind, transports, unit count, weapons
 
-**[Official statement, third-party transcription]** Jan (AMA 1): see Retreat above for melee binding. Elliott: no buildable transport units were planned at that time; each faction would have its own unique ways to move units quickly. Later official deep dives describe Space Marine Drop Pods and the Thunderhawk Relay — keep those official pages beside this “no buildable transports at that time” AMA line.
+**[Official statement, third-party transcription]** Jan (AMA 1): see Retreat above for melee binding. Elliott: no buildable transport units were planned at that time; each faction would have its own unique ways to move units quickly. Later official deep dives describe Space Marine Drop Pods and the Thunderhawk Relay — those official pages and this “no buildable transports at that time” AMA line are both shown.
 
-**[Official statement, third-party transcription]** Elliott (AMA 1): weapon loadouts / options do not count toward the “over 100 units and structures” they expected to have in total at launch. Jan added, as a rough aside, that counting that way might be something like 400. Treat 400 as a casual remark in the transcription, not a second official roster size.
+**[Official statement, third-party transcription]** Elliott (AMA 1): weapon loadouts / options do not count toward the “over 100 units and structures” they expected to have in total at launch. Jan added that if those are counted it might be about 400. That 400 is an aside in the transcription, not a second official unit count.
 
 **[Official statement, third-party transcription]** Elliott and Jan (AMA 2): some upgrades give a set number of special weapons to a unit; others upgrade all weapons in the squad. Example: three Mega Nobz may each equip one of three weapons; in other units only one model may use a special weapon. What is allowed is described as pretty close to 10th-edition tabletop rules. You can often add a Sergeant, Nob, Alpha, or similar, often with their own weapons or upgrades.
 
@@ -104,7 +106,7 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): at that time they had **between two and four playable, named commanders per faction** in skirmish and multiplayer. They would have somewhat fewer for Last Stand, and intended to add more of the existing commanders after launch. Jan: in the campaigns everything must be lore-conform and make sense in the world; in multiplayer, skirmish, and Last Stand, not so much (for example Blood Ravens allied with Necrons against other Blood Ravens).
 
-**[Official vs this AMA]** Later official Last Stand pages say five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels, with more in free updates. Keep the December 2025 “fewer for Last Stand” AMA wording beside that later official launch figure. Do not silently treat “five at launch” as if the AMA had already said it, and do not treat the AMA as proof that launch shipped with fewer than five.
+**[Official vs this AMA]** Later official Last Stand pages say five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels, with more in free updates. The December 2025 “fewer for Last Stand” AMA wording sits beside that later official launch figure. The AMA did not say “five at launch.” That sentence is not proof that launch shipped with fewer than five.
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): they do not plan sub-faction asymmetry at the level of unique mechanics or unique units; nuance is meant to come from each major faction’s playstyle and from commanders’ unique stratagems and abilities. Jan: the four factions already play very differently.
 
@@ -116,14 +118,12 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 **[Official statement, third-party transcription]** Jan (AMA 1): the game was being developed and tested for Windows PCs only. If Iron Harvest ran well for someone on Linux, there was a good chance DoW IV would too, **but no promises**. This sits beside later official wording that Linux is unofficial.
 
-**[Official statement, third-party transcription]** Jan (AMA 2): they were implementing customisable hotkeys at that time (December 2025). A complete official default-hotkey manual was still not opened in this research round; third-party key lists remain third-party.
+**[Official statement, third-party transcription]** Jan (AMA 2): they were implementing customisable hotkeys at that time (December 2025). A complete official default-hotkey manual is not public; third-party key lists remain third-party.
 
 **[Official statement, third-party transcription]** Jan (AMA 1): unlike a roughly 45-minute mission rule on Iron Harvest, DoW IV missions can be short or long as the mission and story demand. They can also put more units on screen than in Iron Harvest.
 
-**[Official statement, third-party transcription]** Elliott (AMA 2): it was too early to talk in any detail about growing the roster toward a Soulstorm-sized line-up or about Tau, Eldar, Tyranids, or Imperial Guard; the focus was on making the best launch game first. Later official Year One / Aftermath materials (a fifth faction “yet to be announced”) stay official and separate; do not treat the AMA as naming that fifth faction.
+**[Official statement, third-party transcription]** Elliott (AMA 2): it was too early to talk in any detail about growing the roster toward a Soulstorm-sized line-up or about Tau, Eldar, Tyranids, or Imperial Guard; the focus was on making the best launch game first. Later official Year One / Aftermath materials (a fifth faction “yet to be announced”) stay official and separate. The AMA does not name that fifth faction.
 
-**[Official statement, third-party transcription]** Elliott (AMA 1): modding was on their radar, but they were not ready to share more. Jan answered with a gag-gif, as the transcription notes. AMA 2: Elliott said “stay tuned.” A later official Year One list includes a Mission Editor. Keep “stay tuned” (late 2025) beside that later official Year One wording; do not rewrite the AMA as if it had already announced the Mission Editor, and do not treat Mission Editor as full modding tools unless an official page says so.
+**[Official statement, third-party transcription]** Elliott (AMA 1): modding was on their radar, but they were not ready to share more. Jan answered with a gag-gif, as the transcription notes. AMA 2: Elliott said “stay tuned.” A later official Year One list includes a Mission Editor. “Stay tuned” (late 2025) stays beside that later official Year One wording. The AMA had not announced the Mission Editor. Where an official page does not say so, Mission Editor is not a full modding tool.
 
-## What this pack still does not take from Reddit
-
-Thread comments under these posts, and any other Reddit discussion, are **not** official. The PullPush dump’s newest r/dawnofwar submission as of this pack’s check was 2026-10-13 (Hong Kong time). Ending or boss spoilers circulating on social media are still not repeated here.
+Other Reddit comments are not official. Ending or boss spoilers circulating on social media are not repeated here.

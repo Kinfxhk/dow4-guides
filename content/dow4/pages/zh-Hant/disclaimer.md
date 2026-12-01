@@ -7,7 +7,7 @@ updated: 2026-12-01
 
 # 非官方粉絲攻略聲明
 
-本站是獨立製作的粉絲攻略與解說資料，**並非** Games Workshop、Relic Entertainment、KING Art Games、Deep Silver 或 PLAION 的官方網站，亦沒有獲得上述公司的隸屬、贊助或認可。
+本站是獨立製作的粉絲攻略，**並非** Games Workshop、Relic Entertainment、KING Art Games、Deep Silver 或 PLAION 的官方網站，亦沒有獲得上述公司的隸屬、贊助或認可。
 
 *Warhammer 40,000*、*Dawn of War* 及相關名稱、角色、派系、標誌與圖像，均為各自權利人的商標或版權所有。本站只作評論、教學與資訊用途。
 

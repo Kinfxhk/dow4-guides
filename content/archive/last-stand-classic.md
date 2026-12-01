@@ -1,9 +1,8 @@
-# The Last Stand — 模式總覽（解說用）
+# The Last Stand — 模式總覽
 
-來源（兩邊已打開，內容一致）：  
+來源（兩邊內容一致）：  
 https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction  
 https://dow.fandom.com/wiki/The_Last_Stand/Introduction  
-打開時間：2026-12-01 上午（香港時間）
 
 Feral 手冊：https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/linux/
 
@@ -15,7 +14,7 @@ Feral 手冊：https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/lin
 
 分數全隊共用，完場時每人得到相同分數。**分數完全不會升級英雄能力**；升級與 wargear 是另一條經驗。
 
-## 歷史與版本（解說時要先說明玩家當時玩的是哪個 The Last Stand）
+## 歷史與版本
 
 - **2009-10-14**：隨 Dawn of War II **1.8** 免費推出。最初三個英雄：Farseer（Eldar）、Mekboy（Orks）、Captain（Space Marines）。
 - **2010-03-10**：2.1 更新（Chaos Rising 相容補丁）加 Hive Tyrant、Chaos Sorcerer。
@@ -36,4 +35,4 @@ Feral 手冊：https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/lin
 6. Lord General（Imperial Guard）— Retribution
 7. Shas'O Commander（Tau Empire）— 3.18
 
-裝備與社區 build 見 `heroes-builds.md` 與根目錄 `equipment.md`。
+裝備與社區 build 見 [裝備／Wargear](equipment.md)。

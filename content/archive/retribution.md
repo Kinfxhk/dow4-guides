@@ -1,14 +1,10 @@
 # Retribution — 六族戰役
 
-本輪打開時間：2026-12-01 上午（香港時間）。
-
 ## 模式
 
 Feral 手冊：獨立擴充；單人戰役可指揮該扇區**六個勢力之一**，經歷 Imperial **Exterminatus** 之前的日子。多人新增 Imperial Guard；Last Stand 新英雄；各族多人單位更新。
 
 來源：https://www.feralinteractive.com/en/manuals/dawnofwar2/latest/linux/
-
-Fandom 有六頁：Space Marine / Ork / Eldar / Imperial Guard / Chaos / Tyranid Campaign。SM 頁最完整；其餘偏短。原文：`raw/fandom/fandom_Retribution_*_Campaign.wiki.txt`
 
 ## Space Marine 戰役（較實）
 
@@ -18,6 +14,6 @@ Fandom 有六頁：Space Marine / Ork / Eldar / Imperial Guard / Chaos / Tyranid
 - 英雄：Diomedes；Techmarine **Martellus**；Veteran Sergeant **The Ancient**（Tarkus）；Scout Sergeant **Cyrus**。
 - Honour Guard 單位：Venerable Dreadnought、Sternguard Veteran Squad、Terminator Assault Squad。
 - 關卡名單：Ladon Swamplands、Ladon Temple Ruins、Argus Settlement、Blood River、Minos Iceworks、Chapter Keep Selenon、Capitol Gardens、Typhon Arena。
-- 該頁寫：《Warhammer 40,000: Space Marine》確認 SM 戰役是 canon（有 Blood Ravens 協助 Ultramarine Captain Titus）。這句是 Wiki 引用另一隻遊戲，解說 canon 時請標明來源層級。
+- 該頁寫：《Warhammer 40,000: Space Marine》確認 SM 戰役是 canon（有 Blood Ravens 協助 Ultramarine Captain Titus）。這句是 Wiki 引用另一隻遊戲，這是 Wiki 對另一隻遊戲的引用。
 
-其他五族戰役頁本輪未逐關翻譯，狀態薄–中。
+其他五族沒有逐關攻略。

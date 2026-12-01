@@ -1,12 +1,10 @@
-# 各遊戲模式有什麼特別（解說用）
-
-本輪打開時間：2026-12-01 上午（香港時間）。只寫已打開來源。
+# 各遊戲模式有什麼特別
 
 ---
 
 ## 總覽：三代戰役「完全不同種遊戲」
 
-解說時最值得一提的，是系列雖然都叫 Dawn of War，單人模式結構差很遠：
+系列雖然都叫 Dawn of War，單人模式結構差很遠：
 
 | 作品 | 戰役類型 | 進度會不會帶到下一場 | 玩家控制什麼 |
 |---|---|---|---|
@@ -29,7 +27,7 @@
 - 戰場機制大致與多人一樣，但開場條件不同：玩家通常從小基地甚至沒有基地開始，敵人往往已經建好。前幾關會鎖高級單位，並有腳本事件。
 - 單人難度三檔，Fandom 寫明實際效果是敵人生命：Normal 50%、Hard 100%、Insane 150%。Wiki 評論 Normal 以一般 RTS 標準其實偏易，真正困難的是 Insane。
 
-來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview — 修訂 2010-10-31
 
 勝利條件視關卡而定（摧毀基地、護航指揮官、佔領 Relic、殺 BOSS 等），見各關檔。
 
@@ -43,12 +41,10 @@
 - StrategyWiki 與 Fandom 名單一致。戰役只 Necrons 出現在戰役（portal 標 campaign only）。
 - 舞台／目標（商店與 Fandom DE 頁）：Lorn V，Order（禁衛軍＋Eldar）或 Disorder（Orks＋Chaos）搶一架巨型 Titan。
 
-解說提示：這個擴充最特別的不是「多一關」，而是**同一關裡面換手指揮盟友**，以及第 4 關哪一方打得較好會鎖定結局種族。詳細切換規則以各關 Fandom 頁為準（原文已備份在 `raw/fandom/`）。
-
 來源：
 
-- https://dow.fandom.com/wiki/Winter_Assault — 修訂 2021-06-10 — 打開 2026-12-01 香港時間
-- https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls （目錄列出同樣關卡順序）— 打開 2026-12-01 香港時間
+- https://dow.fandom.com/wiki/Winter_Assault — 修訂 2021-06-10
+- https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls （目錄列出同樣關卡順序）
 - https://dow.fandom.com/wiki/Warhammer_40,000:_Dawn_of_War_-_Definitive_Edition — 修訂 2025-08-20
 - https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 
@@ -65,14 +61,14 @@
   - Easy：玩家單位 250% 生命，敵人 25%，開局 600 planetary requisition
   - Normal：玩家 200%，敵人 100%，開局 400
   - Hard：玩家 100%，敵人 150%，開局 200
-- Province strength 1–9+ 決定敵人科技層、基地數量與兵種層次（詳見 `dark-crusade/campaign-overview.md`）。
+- Province strength 1–9+ 決定敵人科技層、基地數量與兵種層次（詳見 [Dark Crusade](dark-crusade.md)）。
 - 另：Fandom 指出實際打仗時，敵人常常以兩個基地、兩個電腦玩家對玩家較小的先遣隊，所以玩家生命加成會被開場劣勢抵銷一部分。
 
 可玩種族（Steam／Fandom DE）：Space Marines、Imperial Guard、Eldar、Orks、Chaos、Tau、Necrons。
 
-來源：https://dow.fandom.com/wiki/Dark_Crusade/Campaign — 修訂 2025-01-15 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dark_Crusade/Campaign — 修訂 2025-01-15
 
-勝利條件（戰役層）：攻下全部敵對種族的 Stronghold／排除其他勢力（具體終勝條件以遊戲內與領地頁為準；本輪以「必須攻下敵方家鄉」為社區與 Wiki 通行寫法，詳細終局句若要一字不差，下一輪再對官方手冊）。
+勝利條件（戰役層）：攻下全部敵對種族的 Stronghold／排除其他勢力。社區與 Wiki 的寫法是「必須攻下敵方家鄉」。
 
 ---
 
@@ -80,8 +76,8 @@
 
 - Steam／Fandom DE：第二個非線性戰役，舞台是 Kaurava 星系，九族都可玩（DC 七族再加 Dark Eldar 與 Sisters of Battle）。
 - **Ancient Gates**：佔領後可以在行星之間移動。Fandom Bonuses 寫：因為 Warp Storm，這些閘是跨星旅行的唯一方法；一般一扇閘連去另外兩扇指定閘（Lacunae 除外）。Dark Eldar 大本營 Lacunae 的「Ancient Gate Raiding」可以無視預設路徑、自由在所有閘之間走。
-- 其他領地提供各式戰役加成（見 Fandom Soulstorm/Bonuses 全文；已備份）。
-- **解說陷阱**：Fandom 頁「Soulstorm/Stronghold」講的是 Space Marine **總部建築**（起 HQ、加 Monastery 等），**不是**戰役大本營關卡。戰役 Stronghold 要看各族家鄉領地頁。
+- 其他領地提供各式戰役加成（見 Fandom Soulstorm/Bonuses 全文）。
+- **常見混淆**：Fandom 頁「Soulstorm/Stronghold」講的是 Space Marine **總部建築**（起 HQ、加 Monastery 等），**不是**戰役大本營關卡。戰役 Stronghold 要看各族家鄉領地頁。
 
 來源：
 
@@ -100,8 +96,6 @@ Steam DE 商店頁：
 - 功能標籤包括 Online PvP、Online Co-op、Cross-Platform Multiplayer、地圖編輯器
 
 Fandom Campaign overview：單人關卡用的機制大致與多人一樣（單位與開場條件有差異）。
-
-更細的勝負條件（例如標準 Annihilation、控制 Strategic Points 等）本輪未打開一份完整官方模式表；解說「消滅對手／控制關鍵點」前，下一輪應打開說明書對應章節或遊戲內說明。官方 Soulstorm 說明書 PDF 已下載在 `raw/manuals/DOW1SS_ESD_MANUAL_UK.pdf`，可補。
 
 來源：Steam DE 商店頁；https://dow.fandom.com/wiki/Dawn_of_War/Campaign_overview
 
@@ -122,9 +116,9 @@ Fandom Campaign overview：單人關卡用的機制大致與多人一樣（單�
 - 任務類型：Scripted（主線、紫色 special）、Assassinate（殺 BOSS）、Defend（守資產）。
 - 難度四檔，**只改敵人傷害、不改雙方生命、亦不改敵人人數種類**：Recruit ×0.66、Sergeant ×1.0、Captain ×3.0、Primarch ×4.5。
 
-來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12 — 打開 2026-12-01 香港時間
+來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12
 
-Feral 手冊另有 Co-op Campaign 與 Last Stand 章節（已打開手冊頁）。
+Feral 手冊另有 Co-op Campaign 與 Last Stand 章節（手冊頁）。
 
 ---
 
@@ -133,8 +127,8 @@ Feral 手冊另有 Co-op Campaign 與 Last Stand 章節（已打開手冊頁）�
 Fandom Campaign 續段（同一頁）：
 
 - 等級上限改 30，原班人馬技能樹擴大。
-- 若打過原版 DoW2：部隊由 20 級開始，並保留許多裝備（包括 Terminator armour）；但 Terminator armour 再次受損，要 Tech Priest 修理，戰役裡面不會好耐。
-- 新增 **Corruption（腐化）** 系統（詳見 `chaos-rising/campaign-overview.md` 與 Traits 頁）。
+- 若打過原版 DoW2：部隊由 20 級開始，並保留許多裝備（包括 Terminator armour）；但 Terminator armour 再次受損，要 Tech Priest 修理，在戰役裡不會很久。
+- 新增 **Corruption（腐化）** 系統（詳見 [Chaos Rising](chaos-rising.md) 與 Traits 頁）。
 
 來源：同上 Campaign 頁；https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits
 
@@ -144,7 +138,7 @@ Fandom Campaign 續段（同一頁）：
 
 Feral 手冊：Retribution 是獨立擴充，新單人戰役讓你指揮該扇區六個勢力之一，經歷 Imperial Exterminatus 之前的日子；多人新增 Imperial Guard；Last Stand 新英雄；各族多人單位更新。
 
-Fandom Space Marine Campaign：SM 戰役由 Diomedes 視角，時間是 Chaos Rising 十年後。英雄包括 Diomedes、Martellus、The Ancient（Tarkus）、Cyrus。關卡名單：Ladon Swamplands、Ladon Temple Ruins、Argus Settlement、Blood River、Minos Iceworks、Chapter Keep Selenon、Capitol Gardens、Typhon Arena。頁面並寫《Warhammer 40,000: Space Marine》確認 SM 線是 canon（有 Blood Ravens 協助 Titus）——這句是 Wiki 對另一隻遊戲的引用，解說 canon 時建議標明來源層級。
+Fandom Space Marine Campaign：SM 戰役由 Diomedes 視角，時間是 Chaos Rising 十年後。英雄包括 Diomedes、Martellus、The Ancient（Tarkus）、Cyrus。關卡名單：Ladon Swamplands、Ladon Temple Ruins、Argus Settlement、Blood River、Minos Iceworks、Chapter Keep Selenon、Capitol Gardens、Typhon Arena。頁面並寫《Warhammer 40,000: Space Marine》確認 SM 線是 canon（有 Blood Ravens 協助 Titus）——這句是 Wiki 對另一隻遊戲的引用，這是 Wiki 對另一隻遊戲的引用。
 
 來源：
 
@@ -166,10 +160,10 @@ Fandom Space Marine Campaign：SM 戰役由 Diomedes 視角，時間是 Chaos Ri
 
 地圖：Bloodied Colosseum（原版就有）；Anvil of Khorne（Retribution／Standalone 先有，舊版 TLS 無）。
 
-來源：https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction — 打開 2026-12-01 香港時間
+來源：https://dawnofwar2.wiki.gg/wiki/The_Last_Stand/Introduction
 
 ---
 
 ## Dawn of War III
 
-本輪只有 Wikipedia 概述與評測表，Fandom 戰役頁幾乎空白。模式細節（例如 Doctrine、精英單位等）標為未核實，不在這裡發明。見 `dow3/overview.md`。
+只有 Wikipedia 概述與評測表，Fandom 戰役頁幾乎空白。模式細節（例如 Doctrine、精英單位等）標為未核實，不在這裡發明。

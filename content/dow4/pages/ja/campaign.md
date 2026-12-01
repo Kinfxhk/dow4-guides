@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
 
-未検証のミッション攻略は掲載せず、結末も書きません。
+このページにミッションごとの攻略はなく、結末も書きません。
 
 ## 公式に確認できたこと
 
@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 第三者（コミュニティ）／未確認
 
-dow4.wiki と game.wiki はキャンペーン名、分岐、さらに任務の全表と数まで掲載しています。**本ラウンドではゲーム内照合をしておらず**、公式攻略として扱ってはいけません。これらのサイトが公式例とする Manufactorum Complex／Hive City の取捨は、本ラウンドで開いた公式本文には見当たらず、「独立検証なし」とします。公式はキャンペーンごとの正確なミッション数や総プレイ時間を公開していません。最適ルートは**未確認**です。
+dow4.wiki と game.wiki はキャンペーン名、分岐、さらに任務の全表と数まで掲載しています。これらの任務名と数は名前のある wiki の記載であり、公式ページのものではないので、**第三者／未確認**のままです。Manufactorum Complex／Hive City の取捨は、そのサイトが公式の例と呼ぶ文です。引用した公式本文にはその文がありません。公式はキャンペーンごとの正確なミッション数や総プレイ時間を公開していません。最適ルートは**未確認**です。
 
 出典：https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 推奨順：第三者であり、公式の強制ルートではない
 
-**【第三者】** PC Games（2026-10-21 プレビュー）は、開発者が Orks → Adeptus Mechanicus → Necrons → Space Marines を勧め、どの順でも遊べると書きます。**【第三者】** GamesRadar+（2026-11-30 レビュー）は「ゲームは Orks から始めるよう勧める」と書きます。これはレビューが見た内容であり、本エージェントは公式ページやゲーム内画面の独自スクリーンショットでそれを照合していません。両方を残し、**公式の必須ルートに昇格させないでください**。詳細は上の「第三者（記名プレビュー／レビュー）」にあります。
+**【第三者】** PC Games（2026-10-21 プレビュー）は、開発者が Orks → Adeptus Mechanicus → Necrons → Space Marines を勧め、どの順でも遊べると書きます。**【第三者】** GamesRadar+（2026-11-30 レビュー）は、ゲームが Orks から始めるよう勧めると書きます。これはレビューであり、公式の必須順ではありません。PC Games のプレビュー順と並べ、どちらも第三者です。詳細は上の「第三者（記名プレビュー／レビュー）」にあります。
 
 **【未確認】** 最適ルート、各キャンペーンの公式な正確なミッション数や総プレイ時間。
 
@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【公式発言、第三者による公式 Discord AMA の Reddit 書き起こし】** 2025-12-11（香港時間）AMA 2：約70ミッションだが一度のプレイスルーでは全部は遊べない。任意および排他ミッション（Commander や救う領土など）。多くの人は完全なプレイスルーで約50。物語比重の高いものと、開放的な skirmish-like タイプがある。Ork キャンペーンでは2人の Waaagh! ボスから選べ、Space Marine キャンペーンではしばしば Blood Ravens か Dark Angels のミッションを選べる。AMA 1：大きな物語は直線的だが、選択はミッションと物語要素に影響する。協力は2人で同じ軍を操作する（StarCraft 2 の Archon Mode に近い）。日付と、後の公式／第三者との並記は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

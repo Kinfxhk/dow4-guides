@@ -1,4 +1,4 @@
-# Dawn of War II — 戰役結構（解說必讀）
+# Dawn of War II — 戰役結構
 
 來源：https://dow.fandom.com/wiki/Dawn_of_War_II/Campaign — 修訂 2024-03-12 — 打開 2026-12-01 上午（香港時間）
 
@@ -11,7 +11,7 @@
 - 目標多數是殺指定 BOSS 或拆指定建築。
 - 減員可在特定地點補充；倒地小隊可由未倒地單位救回。**單位不會永久死亡。**
 - 可升到 20 級；每級 2 點，分 Stamina（生命／韌性）、Ranged、Strength（近戰）、Will（能量與配件）。點不夠全滿。
-- Wargear 多數隨機（任務獎勵＋掉落）；Force Commander 可用種類最廣。不要的拖去 Librarium 換少量全體 XP。綠色／藍色 unique 拆了就不會再執到（見 `equipment.md`）。
+- Wargear 多數隨機（任務獎勵＋掉落）；Force Commander 可用種類最廣。不要的拖去 Librarium 換少量全體 XP。綠色／藍色 unique 拆掉之後不會再取得（見 [裝備／Wargear](equipment.md)）。
 
 ## 難度（只改傷害）
 
@@ -51,8 +51,8 @@ Fandom 建議的循環（為求額外部署）：佔領 Calderis 全部 Foundry�
 - **Assassinate**：找與殺掉 BOSS；可選或強制
 - **Defend**：守一個戰略資產，擋一波波敵人；第一次防禦強制，之後多數可選
 
-星球方面（由戰略資產討論與社區指南可見，本輪已在 Campaign 頁見到 **Calderis** 作為 Foundry 最多的例子）：戰役在多個星球之間調動。完整星球／地圖表見 https://dow.fandom.com/wiki/Dawn_of_War_II/Locations （已下載，本輪未逐圖寫）。
+戰役在多個星球之間調動。Calderis 是 Automated Foundry 最多的例子。完整星球與地圖表見 https://dow.fandom.com/wiki/Dawn_of_War_II/Locations 。
 
-## 逐關最優路線：本輪狀態
+## 逐關
 
-結構規則：**實**。可選任務逐關（例如 The Killer Serpent、Hand of the Hive Mind、主線 Boss 關）有高質社區指南線索（Steam「Cracking open Primarch」、舊 blog walkthrough），本輪**未把那些指南全文打開寫成逐關檔**。標為薄–中，6 小時輪優先補。
+這一頁是戰役結構總覽，不是逐關攻略。

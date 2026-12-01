@@ -11,9 +11,9 @@ updated: 2026-12-01
 
 **状态：以官方为主。** 对战提示来自官方网站，属于设计意图而非保证的平衡补丁。
 
-官方有四个机制上相异的阵营。Dark Angels 是 Space Marines 的可玩子阵营，不要算成第五个对等阵营。Astra Militarum 出现在序章。战役与多人分开平衡，官方说过剧情需要可以让单位在战役中更强。
+官方有四个机制上相异的阵营。Dark Angels 是 Space Marines 的可玩子阵营，不是第五个对等阵营。Astra Militarum 出现在序章。战役与多人分开平衡，官方说过剧情需要可以让单位在战役中更强。
 
-来源：https://www.deepsilver.com/games/dawn-of-war-iv  
+来源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Space Marines（含 Blood Ravens 与 Dark Angels）
@@ -22,7 +22,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 官方故事文：玩家可选较灵活的 Blood Ravens，或强调震撼打击、拥有 Deathwing（慢但惩罚性高、Power Fist 打重单位）和 Ravenwing（打了就走）精英的 Dark Angels。两个 Chapter 共用许多单位，差异主要在指挥官。Astoran 穿 Terminator 甲带领 Deathwing；Ezrael 与 Ravenwing 摩托车一同突击。
 
-来源：https://www.deepsilver.com/games/dawn-of-war-iv  
+来源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 
 ## Orks
@@ -35,14 +35,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our
 
 官方和 Steam 短介：系列首次可玩。Steam 简中译“机械修会”，日文店页“帝国技術局（アデプトゥス・メカニカス）”，韩文“아뎁투스 메카니쿠스”。早建 Noosphere Network 并延伸到关键资源点；Noosphere Level 解锁研究与升级。保护 Cogitator Relays。官方警告：不要企图在产能上压过他们。
 
-来源：https://www.deepsilver.com/games/dawn-of-war-iv  
-https://store.steampowered.com/api/appdetails?appids=2272360&l=schinese
+来源：https://www.deepsilver.com/games/dawn-of-war-iv 
+https://store.steampowered.com/app/2272360/?l=schinese
 
 ## Necrons
 
 官方：以机械躯体换来至高，自约 6,000 万年沉眠中醒来。靠韧性和 Resurrection Galleries 挽回损失；推进 Power Matrix 并尽量在其中作战；中后期用位移补速度。建议集火击杀而非只打伤。自 Dark Crusade 以来再次在系列可玩。
 
-来源：https://www.deepsilver.com/games/dawn-of-war-iv  
+来源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## 新手入门
@@ -81,4 +81,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ## 开发者 AMA 补充（官方陈述，第三方转写）
 
-经济、Waaagh! 阈值／冷却、Necron 领域、护甲对穿甲、潜行侦测、无士气、近战绑定、子阵营不对称程度，以及同较后官方深访的并列，见 [开发者 AMA](developer-ama.md)（AMA 1：2025-10-02 香港时间；AMA 2：2025-12-11 香港时间）。不要用 AMA 默换较后官方深访，亦不要相反。
+经济、Waaagh! 阈值／冷却、Necron 领域、护甲对穿甲、潜行侦测、无士气、近战绑定、子阵营不对称程度，以及同较后官方深访的并列，见 [开发者 AMA](developer-ama.md)（AMA 1：2025-10-02 香港时间；AMA 2：2025-12-11 香港时间）。AMA 与较后官方深访都列出。本页不拿其中一边取代另一边。

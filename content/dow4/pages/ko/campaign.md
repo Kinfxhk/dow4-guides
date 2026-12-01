@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 제3자（커뮤니티）／미확인
 
-dow4.wiki와 game.wiki는 캠페인 제목, 분기 규칙, 심지어 전체 임무표와 개수까지 적습니다. **이번 라운드에서는 게임 안에서 대조하지 않았으므로** 공식 공략으로 다루면 안 됩니다. 이들 사이트가 공식 사례라고 하는 Manufactorum Complex／Hive City 선택은, 이번 라운드에서 연 공식 본문에서 해당 문장을 찾지 못해 「독립 검증 없음」으로 표시합니다. 공식은 캠페인별 정확한 임무 수와 총 플레이 시간을 공개하지 않았습니다. 최적 경로:**아직 확인되지 않음**.
+dow4.wiki와 game.wiki는 캠페인 제목, 분기 규칙, 심지어 전체 임무표와 개수까지 적습니다. 이 임무 제목과 개수는 이름이 있는 위키의 기록이며 공식 페이지의 것이 아니므로 **제3자／미확인**으로 둡니다. Manufactorum Complex／Hive City의 선택은 그 사이트가 공식 예라고 부른 문장입니다. 인용한 공식 본문에는 그 문장이 없습니다. 공식은 캠페인별 정확한 임무 수와 총 플레이 시간을 공개하지 않았습니다. 최적 경로:**아직 확인되지 않음**.
 
 출처: https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 권장 순서: 제3자이며 공식 필수 루트가 아님
 
-**【제3자】** PC Games（2026-10-21 프리뷰）는 개발자가 Orks → Adeptus Mechanicus → Necrons → Space Marines를 권하고, 어떤 순서든 가능하다고 적습니다. **【제3자】** GamesRadar+（2026-11-30 리뷰）는 「게임이 Orks부터 시작하라고 권한다」고 적습니다. 이는 리뷰가 본 내용이며, 이 에이전트는 공식 페이지나 게임 안 화면을 직접 찍어 대조하지 않았습니다. 양쪽을 남기고 **공식 필수 루트로 올리지 마세요**. 자세한 내용은 위의 「제3자（기자 명의 프리뷰／리뷰）」에 있습니다.
+**【제3자】** PC Games（2026-10-21 프리뷰）는 개발자가 Orks → Adeptus Mechanicus → Necrons → Space Marines를 권하고, 어떤 순서든 가능하다고 적습니다. **【제3자】** GamesRadar+（2026-11-30 리뷰）는 게임이 Orks부터 시작하라고 권한다고 적습니다. 이것은 리뷰이며, 공식 필수 순서가 아닙니다. PC Games 프리뷰 순서와 나란히 두며, 둘 다 제3자입니다. 자세한 내용은 위의 「제3자（기자 명의 프리뷰／리뷰）」에 있습니다.
 
 **【미확인】** 최적 루트, 각 캠페인의 공식 정확한 임무 수와 총 플레이 시간.
 
@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【공식 발언, 제3자의 공식 Discord AMA Reddit 전사】** 2025-12-11（홍콩 시간）AMA 2: 약 70개 임무지만 한 번의 플레이스루에서는 전부 하지 않음. 선택 및 배타 임무（Commander나 구하는 영토 등）. 많은 사람은 완전한 플레이스루에서 약 50개. 이야기 비중이 큰 임무와 개방형 skirmish-like 유형이 있음. Ork 캠페인에서는 Waaagh! 보스 둘 중 하나를 고를 수 있고, Space Marine 캠페인에서는 종종 Blood Ravens 또는 Dark Angels 임무를 고를 수 있음. AMA 1: 큰 서사는 선형이지만 선택은 임무와 서사 요소에 영향을 줌. 협동은 두 사람이 같은 군대를 조작（StarCraft 2 Archon Mode에 가까움）. 날짜와 이후 공식／제3자와의 병기는 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

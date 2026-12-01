@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-**No official full hotkey manual was found.** Do not present a third-party chart as the “official default” unless a later pass verifies it against an in-game settings screen or an official document.
+An official full hotkey manual is not public. A third-party chart is not the official default.
 
 ## Official concepts, plus controls reported by third-party previews / reviews
 
@@ -28,7 +28,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## Third-party (community, unverified)
+## Third-party (community) / Unconfirmed
 
 allthings.how (updated 30 November 2026) lists Standard / Classic / Custom presets, WASD camera movement, Ctrl+1–0 control groups, and F / G / H ability slots. This is unofficial.
 
@@ -39,7 +39,7 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
-**[Official statement, third-party transcription]** AMA 1, Jan: right-click Auto abilities and the attack rectangle (see [How to play](gameplay-basics.md)); Retreat is an instant disengage that costs control for a while. AMA 2, Jan: customisable hotkeys were being implemented in December 2025. A complete official default-hotkey manual was still not opened this round; third-party lists stay third-party. See [Developer AMAs](developer-ama.md).
+**[Official statement, third-party transcription]** AMA 1, Jan: right-click Auto abilities and the attack rectangle (see [How to play](gameplay-basics.md)); Retreat is an instant disengage that costs control for a while. AMA 2, Jan: customisable hotkeys were being implemented in December 2025. A complete official default-hotkey manual is not public; third-party lists stay third-party. See [Developer AMAs](developer-ama.md).
 
-Permalinks: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

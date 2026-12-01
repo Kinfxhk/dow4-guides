@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 There are four mechanically distinct factions. The Dark Angels are a playable Space Marines sub-faction, not a fifth peer faction. The Astra Militarum appear in the prologue. Campaign and multiplayer are balanced separately; official text says a unit can be stronger in the campaign for story reasons.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Space Marines (Blood Ravens and Dark Angels)
@@ -22,7 +22,7 @@ Official: elite, expensive, usually favoured in one-on-one fights; upgrade them,
 
 The official story post: you may command the more flexible Blood Ravens, or the Dark Angels, who favour shock and awe and have Deathwing (slow but punishing, using power fists against heavy units) and Ravenwing (hit-and-run) elites. The Chapters share many units; commanders make the largest difference. Astoran leads the Deathwing in Terminator armour; Ezrael strikes with Ravenwing bikes.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 
 ## Orks
@@ -35,14 +35,14 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv
 
 Official and the Steam blurb: their series debut. Steam localisations include 機械修會 / 机械修会 (Chinese), 帝国技術局（アデプトゥス・メカニカス） (Japanese), and 아뎁투스 메카니쿠스 (Korean). Build a strong Noosphere Network early and extend it to key resource points; Noosphere Level unlocks research and upgrades. Protect Cogitator Relays. Official advice: you cannot outproduce them.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
-https://store.steampowered.com/api/appdetails?appids=2272360&l=english
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
+https://store.steampowered.com/app/2272360/?l=english
 
 ## Necrons
 
 Official: they traded mortal bodies for mechanical supremacy and are waking from a slumber of some 60 million years. Outlast foes and recover losses through Resurrection Galleries; advance the Power Matrix and fight inside it; use translocation later to offset slow movement. Focus fire and kill units outright rather than merely wounding them. They have not been playable in the series since Dark Crusade.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv  
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Beginner
@@ -81,4 +81,4 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-s
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
-Economy, Waaagh! thresholds / cooldowns, the Necron domain, Armour versus Armour Penetration, stealth detection, the lack of morale, melee binding, and the planned limit on sub-faction asymmetry — plus conflicts with later official deep dives — are collected in [Developer AMAs](developer-ama.md) (AMA 1: 2025-10-02 Hong Kong time; AMA 2: 2025-12-11 Hong Kong time). Do not silently replace a later official deep dive with the AMA, or the other way around.
+Economy, Waaagh! thresholds / cooldowns, the Necron domain, Armour versus Armour Penetration, stealth detection, the lack of morale, melee binding, and the planned limit on sub-faction asymmetry — plus conflicts with later official deep dives — are collected in [Developer AMAs](developer-ama.md) (AMA 1: 2025-10-02 Hong Kong time; AMA 2: 2025-12-11 Hong Kong time). The AMA and the later official deep dives stay side by side. Neither replaces the other.

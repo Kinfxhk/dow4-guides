@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page does not offer unverified mission walkthroughs, and it does not describe endings.
+This page has no mission-by-mission walkthrough, and it does not describe endings.
 
 ## Officially confirmed
 
@@ -36,14 +36,14 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## Third-party (community) / Unconfirmed
 
-dow4.wiki and game.wiki list campaign titles, branching rules, and even a full mission table with counts. **Those lists were not checked in-game in this pass** and must not be treated as official guides. A Manufactorum Complex / Hive City trade-off is presented on those sites as an official example; the official prose opened this round did not contain that sentence, so it is marked unverified. Official sources have not published exact mission counts per campaign or a total playtime. Optimal routes: **not yet confirmed**.
+dow4.wiki and game.wiki list campaign titles, branching rules, and even a full mission table with counts. Those mission titles and counts come from the named wikis, not from an official page, so they stay **Third-party / Unconfirmed**. The Manufactorum Complex / Hive City trade-off is a sentence those sites call an official example; the cited official prose does not contain it. Official sources have not published exact mission counts per campaign or a total playtime. Optimal routes: **not yet confirmed**.
 
 Sources: https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign
 
 ## Beginner (spoiler warning)
 
-This page **does not cover endings and does not invent unverified mission walkthroughs**. The four campaigns are four viewpoints on the same war on Kronus; see below and [Characters and story](characters-story.md).
+This page **does not describe endings and has no mission-by-mission walkthrough**. The four campaigns are four viewpoints on the same war on Kronus; see below and [Characters and story](characters-story.md).
 
 **[Official]** Each of the four factions has a campaign, woven into one overall story (multiple non-linear campaigns); 70+ missions; solo or two-player co-op. John French worked on the writing. Lion El'Jonson is a small but pivotal playable role, not in every mission.
 
@@ -58,7 +58,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### Recommended order: third-party, not an official mandate
 
-**[Third-party]** PC Games (21 October 2026 preview) says the developers recommended Orks → Adeptus Mechanicus → Necrons → Space Marines, and that any order is allowed. **[Third-party]** GamesRadar+ (30 November 2026 review) says the game recommends starting with the Orks—that is what the review reported; this agent did not open an official page or capture an in-game screenshot of that prompt. Keep both reports; **do not elevate them to an official mandatory route**. The full preview notes are in the “Third-party (named previews / reviews)” section above.
+**[Third-party]** PC Games (21 October 2026 preview) says the developers recommended Orks → Adeptus Mechanicus → Necrons → Space Marines, and that any order is allowed. **[Third-party]** GamesRadar+ (30 November 2026 review) says the game recommends starting with the Orks. That is a review, not an official required order. It is shown beside the PC Games preview order. Both are third-party. The full preview notes are in the “Third-party (named previews / reviews)” section above.
 
 **[Unconfirmed]** An optimal route, and official exact mission counts or total playtime per campaign.
 
@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **[Official statement, third-party Reddit transcription of official Discord AMA]** AMA 2, 2025-12-11 (Hong Kong time): about 70 missions, but not all in one playthrough; optional and mutually exclusive missions (for example by Commander or territory saved); most people play around 50 in a full run; some missions are story-heavy, others open and skirmish-like. The Ork campaign lets you choose which of two Waaagh! bosses to play; the Space Marine campaign often lets you pick a Blood Ravens or Dark Angels mission. AMA 1: the overarching narrative is linear, but choices affect missions and narrative elements; co-op is two players sharing the same army (closer to StarCraft 2 Archon Mode). Dates, conflicts with later official or third-party lines, and permalinks: [Developer AMAs](developer-ama.md).
 
-Permalinks: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
