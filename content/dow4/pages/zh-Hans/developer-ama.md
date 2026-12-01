@@ -36,7 +36,7 @@ updated: 2026-12-01
 
 **【官方陈述，第三方转写】** Elliott（AMA 2）：全部战役加起来超过 70 关，小规模冲突／多人至少 30 张地图；有的选择可能带你到相似地图，但视角或情境不同。
 
-**【官方对第三方】** 较后官方店页／网站仍写 70+ 任务。PC Games（第三方预览）也写一次不会打完 70+，错过的关可从战役总览补选。AMA“一次完整通关约 50 关”要与这些较后官方与第三方并列，不要默删任何一边。
+**【官方对第三方】** 较后官方店页／网站仍写 70+ 任务。PC Games（第三方预览）也写一次不会打完 70+，错过的关可从战役总览补选。AMA“一次完整通关约 50 关”与这些较后官方与第三方并列，两边都保留。
 
 **【官方陈述，第三方转写】** Jan（AMA 2）回应“会不会变成 Dark Angels 游戏”：四条战役都尝试加入有意义的选择。Ork 战役可以选两位 Waaagh! boss 哪个玩。Space Marine 战役往往有 Blood Ravens 关与 Dark Angels 关，可以选哪条推进故事。有的关不能这样选；若想多打 Blood Ravens、少打 Dark Angels，可以做到。
 
@@ -77,7 +77,7 @@ updated: 2026-12-01
 5. Necron 建筑会扩张领域，答案拿来与 StarCraft 的 creep 比较；占地图愈多，资源愈多，单位在领域上亦有加成。占领资源点未必直接给他们资源，但仍有好处。
 6. 经济系统在开发中经过反复调整。
 
-**【官方对这场 AMA】** 较后官方 Ork 深访写 Ork Stratagems 免费，并描述按场上 Ork 数量与击杀填充、可主动触发的 Waaagh! 槽。把该官方页与这场 AMA（阈值与冷却）并列，不要默换。较后官方 Power Matrix／Dominion，以及第三方 game.wiki 所写“占领 Power Node 可降低 Necron 生产费”，也要与第 5 点并列。
+**【官方对这场 AMA】** 较后官方 Ork 深访写 Ork Stratagems 免费，并描述按场上 Ork 数量与击杀填充、可主动触发的 Waaagh! 槽。该官方页与这场 AMA（阈值与冷却）都列出。本页不拿其中一边取代另一边。较后官方 Power Matrix／Dominion，以及第三方 game.wiki 所写“占领 Power Node 可降低 Necron 生产费”，也与第 5 点一并列出。
 
 Ork 深访：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深访：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
