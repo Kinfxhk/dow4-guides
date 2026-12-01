@@ -746,48 +746,62 @@ def line_urls(text: str) -> list[str]:
     return [clean_url(item) for item in URL_FIND.findall(text)]
 
 
-_PROCESS_PARENS = re.compile(
-    r"[（(][^）)\n]*(?:pdftotext|指南正文|Firecrawl|打開|打开)[^）)\n]*[）)]",
-    re.I,
-)
-_PROCESS_WORDS = re.compile(r"pdftotext|指南正文|Firecrawl", re.I)
 _PROCESS_OPENED = re.compile(
-    r"(?:打開|打开)\s*20\d\d-\d\d-\d\d(?:\s+\d{1,2}:\d{2})?(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?"
+    r"(?:打開|打开)\s*20\d\d-\d\d-\d\d(?:\s+\d{1,2}:\d{2})?(?:\s*上午|\s*下午)?"
+    r"(?:\s*[（(]香港時間[）)]|\s*香港時間)?"
 )
 _PROCESS_REV = re.compile(
-    r"[—–\-]*\s*修[訂订]\s*20\d\d-\d\d-\d\d(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?"
+    r"[—–\-]*\s*修[訂订]\s*20\d\d-\d\d-\d\d(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)]|\s*香港時間)?"
+)
+_RELIC_STAFF = re.compile(r"[—–\-]*\s*Relic Staff[，,]\s*更新\s*20\d\d-\d\d-\d\d")
+_LABEL_ONLY = re.compile(
+    r"^(?:任務例|補充手冊|Feral 手冊|上述 PDF|上述|Steam DE 商店頁|同上 Campaign 頁|"
+    r"同上官方 PDF|StrategyWiki Controls|香港時間|HKT|各關\s*等)[：:。．]?$"
 )
 
 
-def drop_process_marks(text: str) -> str:
-    """Remove verification words. Leave list markers, table rules, and spacing."""
-    cleaned = _PROCESS_PARENS.sub("", text)
-    cleaned = _PROCESS_WORDS.sub("", cleaned)
-    cleaned = _PROCESS_OPENED.sub("", cleaned)
-    cleaned = _PROCESS_REV.sub("", cleaned)
-    if cleaned == text:
-        return text
-    cleaned = re.sub(r"[（(]\s*[）)]", "", cleaned)
-    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
-    cleaned = re.sub(r"：\s*。", "。", cleaned)
-    cleaned = re.sub(
-        r"([：:])\s*(<a class=\"cite\"[^>]*>\(\d+\)</a>)\s*。",
-        r" \2 ",
-        cleaned,
+def drop_source_annotations(text: str) -> str:
+    """Remove verification notes from a source remainder. Leave reader punctuation."""
+    text = re.sub(
+        r"\s*[（(][^）)\n]*(?:pdftotext|指南正文|Firecrawl)[^）)\n]*[）)]\s*。?",
+        "",
+        text,
+        flags=re.I,
     )
-    return cleaned
+    text = re.sub(r"\s*[（(][^）)\n]*(?:頁末|页末)[^）)\n]*[）)]", "", text)
+    text = re.sub(r"\s*[（(][^）)\n]*頁首\s*HOT KEYS[^）)\n]*[）)]", "", text, flags=re.I)
+    text = re.sub(r"\s*[（(][^）)\n]*用來警示[^）)\n]*[）)]", "", text)
+    text = re.sub(r"\s*[（(][^）)\n]*目錄列出同樣關卡順序[^）)\n]*[）)]", "", text)
+    text = re.sub(r"pdftotext|指南正文|Firecrawl", "", text, flags=re.I)
+    text = _PROCESS_OPENED.sub("", text)
+    text = _PROCESS_REV.sub("", text)
+    text = _RELIC_STAFF.sub("", text)
+    return re.sub(r"[（(]\s*[）)]", "", text)
 
 
 def reader_remainder(text: str) -> str:
-    """Source-note leftover. Empty when only a verification note was left."""
-    text = drop_process_marks(text)
-    text = re.sub(r"\s+", " ", text)
-    text = re.sub(r"\s*([；;])\s*", r"\1", text)
-    text = text.strip(" -—–:：;；,，")
-    text = text.lstrip("。．")
-    if not re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", text):
-        return ""
-    return text
+    """Reader words left on a source line. Empty when only a label or note was left."""
+    text = URL_FIND.sub(" ", text)
+    text = drop_source_annotations(text)
+    text = re.sub(
+        r"(?m)^(?:社區|社区|コミュニティ|커뮤니티)?\s*(?:來源|来源|Sources?|出典|출처)"
+        r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*",
+        " ",
+        text,
+        flags=re.I,
+    )
+    text = re.sub(r"(?m)^\s*[-*]\s*", " ", text)
+    text = re.sub(r"[ \t]+", " ", text)
+    kept: list[str] = []
+    for part in re.split(r"[\n；]+", text):
+        part = part.strip()
+        core = part.strip(" -—–、，,。．")
+        if not core or _LABEL_ONLY.match(core):
+            continue
+        if not re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", part):
+            continue
+        kept.append(part.strip(" -—–"))
+    return "；".join(kept)
 
 
 def has_reader_prose(text: str) -> bool:
@@ -798,12 +812,47 @@ def is_bare_url_line(line: str) -> bool:
     stripped = line.strip()
     if not stripped or stripped.startswith(("|", "#", ">", "```")):
         return False
-    body = stripped[2:].strip() if stripped.startswith("- ") else stripped
+    body = stripped[2:].strip() if stripped.startswith(("- ", "* ")) else stripped
     if not body.startswith(("http://", "https://")):
         return False
     if not URL_FIND.search(body):
         return False
-    return not has_reader_prose(URL_FIND.sub("", body))
+    return not has_reader_prose(URL_FIND.sub(" ", body))
+
+
+def is_label_only_url_line(line: str) -> bool:
+    stripped = line.strip()
+    if not stripped or stripped.startswith(("|", "#", ">", "```")) or source_line_match(line):
+        return False
+    body = stripped[2:].strip() if stripped.startswith(("- ", "* ")) else stripped
+    if not URL_FIND.search(body):
+        return False
+    return reader_remainder(body) == ""
+
+
+def continues_source_block(line: str) -> bool:
+    return is_bare_url_line(line) or is_label_only_url_line(line)
+
+
+def append_marks(line: str, pieces: list[str]) -> str:
+    marks = " " + " ".join(pieces)
+    stripped = line.rstrip()
+    if stripped.lstrip().startswith("|") and stripped.endswith("|"):
+        return stripped[:-1].rstrip() + marks + " |"
+    return stripped + marks
+
+
+def is_reader_line(line: str) -> bool:
+    stripped = line.strip()
+    if not stripped or stripped.startswith(("#", ">", "```")):
+        return False
+    if re.fullmatch(r"[-—–]{3,}", stripped):
+        return False
+    if stripped.startswith("|"):
+        return re.fullmatch(r"\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?", stripped) is None
+    plain = re.sub(r'<a class="cite"[^>]*>\(\d+\)</a>', "", stripped)
+    plain = re.sub(r"^[-*]\s+", "", plain)
+    return re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", plain) is not None
 
 
 def opened_time(text: str) -> str:
@@ -864,7 +913,41 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
     by_key: dict[str, int] = {}
     cite_counts: dict[int, int] = {}
     last_numbers: list[int] = []
+    pending: list[str] = []
     page_methods: list[str] = []
+
+    def take_pending(line: str) -> str:
+        if pending and is_reader_line(line):
+            line = append_marks(line, pending)
+            pending.clear()
+        return line
+
+    def keep_line(line: str) -> None:
+        kept.append(take_pending(line))
+
+    def hold_or_attach(pieces: list[str]) -> None:
+        if not pieces:
+            return
+        cursor = len(kept) - 1
+        fence = False
+        while cursor >= 0:
+            raw = kept[cursor]
+            stripped = raw.strip()
+            if stripped.startswith("```"):
+                fence = not fence
+                cursor -= 1
+                continue
+            if fence or stripped == "":
+                cursor -= 1
+                continue
+            if stripped.startswith("#"):
+                pending.extend(pieces)
+                return
+            if is_reader_line(raw):
+                kept[cursor] = append_marks(raw, pieces)
+                return
+            cursor -= 1
+        pending.extend(pieces)
     inline_source = re.compile(
         r"^(?P<before>.+?)(?<![A-Za-z])(?P<label>來源|来源|Sources?|出典|출처)"
         r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*(?P<rest>\S.*)$",
@@ -875,10 +958,10 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
         line = lines[index]
         inline = inline_source.match(line.strip()) if not source_line_match(line) else None
         if inline and inline.group("before").strip():
-            kept.append(inline.group("before").rstrip())
+            keep_line(inline.group("before").rstrip())
             line = f'{inline.group("label")}：{inline.group("rest")}'
-        if not (source_line_match(line) or is_bare_url_line(line)):
-            kept.append(line)
+        if not (source_line_match(line) or continues_source_block(line)):
+            keep_line(line)
             index += 1
             continue
         block = [line]
@@ -891,12 +974,12 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
                 look = index + 1
                 while look < len(lines) and lines[look].strip() == "":
                     look += 1
-                if look < len(lines) and is_bare_url_line(lines[look]):
+                if look < len(lines) and continues_source_block(lines[look]):
                     block.append(nxt)
                     index += 1
                     continue
                 break
-            if is_bare_url_line(nxt):
+            if continues_source_block(nxt):
                 block.append(nxt)
                 index += 1
                 continue
@@ -905,11 +988,12 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
         urls = line_urls(block_text)
         note = clean_source_note(block_text)
         if not urls and re.search(r"同上|上述", note) and last_numbers:
-            marks = " ".join(
-                cite_html(number, sources[number - 1]["label"], next_cite_id(number, cite_counts))
-                for number in last_numbers
+            hold_or_attach(
+                [
+                    cite_html(number, sources[number - 1]["label"], next_cite_id(number, cite_counts))
+                    for number in last_numbers
+                ]
             )
-            _attach_cites(kept, " " + marks)
             continue
         if not urls:
             for item in block:
@@ -917,9 +1001,9 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
                 if label and not URL_FIND.search(item):
                     rest = reader_remainder(label.group("rest") or "")
                     if rest:
-                        kept.append(rest)
+                        keep_line(rest)
                     continue
-                kept.append(item)
+                keep_line(item)
             continue
         numbers: list[int] = []
         pieces: list[str] = []
@@ -952,20 +1036,11 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             if number not in numbers:
                 numbers.append(number)
                 pieces.append(cite_html(number, host_label(url), next_cite_id(number, cite_counts)))
-        visible = URL_FIND.sub(" ", block_text)
-        visible = re.sub(
-            r"(?m)^(?:社區|社区|コミュニティ|커뮤니티)?\s*(?:來源|来源|Sources?|出典|출처)"
-            r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*",
-            " ",
-            visible,
-            flags=re.I,
-        )
-        visible = re.sub(r"(?m)^\s*-\s*", " ", visible)
-        visible = reader_remainder(visible)
+        visible = reader_remainder(block_text)
         if visible:
-            kept.append(visible + " " + " ".join(pieces))
+            keep_line(visible + " " + " ".join(pieces))
         else:
-            _attach_cites(kept, " " + " ".join(pieces))
+            hold_or_attach(pieces)
         last_numbers = numbers
 
     def remember(url: str) -> int:
@@ -991,10 +1066,18 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
         return cite_html(number, host_label(url), next_cite_id(number, cite_counts))
 
     def sweep(text: str) -> str:
+        if not URL_FIND.search(text) and not MD_LINK.search(text):
+            return text
+        original = text
         text = MD_LINK.sub(lambda match: cite_for(match.group(1)), text)
         text = URL_FIND.sub(lambda match: cite_for(match.group(0)), text)
-        if re.search(r"pdftotext|指南正文|Firecrawl|(?:打開|打开)\s*20|修[訂订]\s*20", text, re.I):
-            text = drop_process_marks(text)
+        if re.search(r"pdftotext|指南正文|Firecrawl|(?:打開|打开)\s*20|修[訂订]\s*20|頁末|页末|頁首\s*HOT KEYS|用來警示|目錄列出同樣關卡順序|Relic Staff", original, re.I):
+            text = drop_source_annotations(text)
+            text = re.sub(
+                r"([：:])\s*(<a class=\"cite\"[^>]*>\(\d+\)</a>)\s*。",
+                r" \2 ",
+                text,
+            )
         return text.replace('</a><a class="cite"', '</a> <a class="cite"')
 
     kept = [sweep(line) for line in kept]
@@ -2829,10 +2912,31 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "- 這是列表。" in kept_md
     assert "\n---\n" in f"\n{kept_md}\n"
     assert "Keep this; and that." in kept_md
+    colon_kept, _colon_note = lift_sources("評測與預覽另外寫到：\n\nOrk 深訪：https://example.com/ork\n", "zh-Hant")
+    assert "評測與預覽另外寫到：" in colon_kept
+    assert "Ork 深訪：" in colon_kept
+    forward_kept, _forward_note = lift_sources(
+        "# 標題\n\n來源：https://example.com/top\n\n## 第一節\n\n不再是線性腳本關。\n",
+        "zh-Hant",
+    )
+    assert "不再是線性腳本關。" in forward_kept
+    assert "(1)" in forward_kept.split("不再是線性腳本關。", 1)[-1][:80]
+    assert not re.search(r"(?m)^\(1\)$", re.sub(r"<[^>]+>", "", forward_kept))
+    campaign = (DIST / "en" / "campaign" / "index.html").read_text(encoding="utf-8")
+    assert "70+ epic missions; solo" in campaign
+    assert "in-engine scenes; world-map" in campaign
+    controls = (DIST / "zh-Hant" / "controls" / "index.html").read_text(encoding="utf-8")
+    assert "評測與預覽另外寫到：" in controls
+    ama = (DIST / "zh-Hant" / "developer-ama" / "index.html").read_text(encoding="utf-8")
+    assert "當時回答經濟問題：" in ama
+    assert "Ork 深訪：" in ama
+    reviews_hant = (DIST / "zh-Hant" / "reviews" / "index.html").read_text(encoding="utf-8")
+    assert "頁首發行日仍誤標" in reviews_hant
     equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
     assert "完整表見原文" in equip and "數字以該頁為準" in equip
     process_hits = []
     process_needles = ("Firecrawl", "pdftotext", "指南正文", "打開 20", "打开 20", "— 修訂 20", "— 修订 20", "– 修訂 20", "– 修订 20")
+    body_needles = ("頁末", "页末", "指南 id=", "Firecrawl", "用來警示", "目錄列出同樣關卡順序")
     index_text = (DIST / "assets" / "search-index.json").read_text(encoding="utf-8")
     for needle in process_needles:
         if needle in index_text:
@@ -2845,6 +2949,18 @@ def self_check(pages: dict, archive: dict) -> None:
         for needle in process_needles:
             if needle in article:
                 process_hits.append(f"{path.relative_to(DIST)}:{needle}")
+        body = re.sub(r'<section class="sources-note"[\s\S]*?</section>', "", article)
+        for needle in body_needles:
+            if needle in body:
+                process_hits.append(f"{path.relative_to(DIST)}:body:{needle}")
+        for para in re.findall(r"<p>.*?</p>", body, flags=re.S):
+            if 'class="cite"' not in para:
+                continue
+            plain = re.sub(r'<a class="cite"[^>]*>\(\d+\)</a>', "", para)
+            plain = re.sub(r"<[^>]+>", "", plain)
+            plain = re.sub(r"[\s：:；;、，,。．()（）]", "", plain)
+            if plain in {"", "香港時間", "任務例", "補充手冊", "Feral手冊", "上述PDF", "各關等", "SteamDE商店頁", "同上Campaign頁", "同上官方PDF", "StrategyWikiControls"}:
+                process_hits.append(f"{path.relative_to(DIST)}:cite-only:{plain or 'cites'}")
     assert not process_hits, process_hits[:8]
     reviews = (DIST / "zh-Hant" / "archive" / "series-reviews" / "index.html").read_text(encoding="utf-8")
     for wiki in (

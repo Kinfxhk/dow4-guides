@@ -83,7 +83,7 @@ Feral 手冊：每個 LS 英雄的 wargear 提供他們可以用的能力、特�
 
 Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁未作為公開正本**；英雄定位以 wiki.gg 與 Steam 指南為準）：指南作者會為每個英雄列「Tank／Support／傷害」等配裝。以下是指南段落裡面**明確寫出**的例子，當社區意見：
 
-### Captain（Steam 指南 id=326401673）
+### Captain（Steam 指南）
 
 指南列出多套，包括：
 
@@ -93,7 +93,7 @@ Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁
 
 來源：https://steamcommunity.com/sharedfiles/filedetails/?id=326401673（指南正文）
 
-### Farseer（指南 id=323773690）
+### Farseer（Steam 指南）
 
 - **Melee Tankseer**：偏肉與近戰；指南提醒就算再肉都不要 1v1 Carnifex。
 - **Support Seer**：Pistol of the Doomseer／Witchblade of Isha 或 Laughing Stave、Ghosthelm 或 Mantle of Malan'tai、Runes of the Harlequin／Warp／Deception、Spirit Stone of Vigor。重點用 Confuse 與 Warp／Conceal 保命與輔助。
@@ -101,7 +101,7 @@ Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁
 
 來源：https://steamcommunity.com/sharedfiles/filedetails/?id=323773690
 
-### Chaos Sorcerer（指南 id=347401305）
+### Chaos Sorcerer（Steam 指南）
 
 - **TeleWiz**：Staff of Tzeentch、Robes of Unholy Fortitude 或 Vestments of Power Undivided、Sigil of Greater Sorcery、Tome of Doom 等。用傳送疊地面燃燒、再配 Doombolts。
 - 另有 Undead Pyromaniac 等。

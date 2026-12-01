@@ -2,7 +2,7 @@
 
 ## 模式特別之處
 
-- 第二個非線性戰略戰役，舞台由一顆行星變成 **Kaurava 星系** 多個世界。九族都可玩（DC 七族再加 **Dark Eldar** 同 **Sisters of Battle**）。Blood Ravens 這裡由 Force Commander Boreale 帶領。本頁沒有更完整的人物條目。
+- 第二個非線性戰略戰役，舞台由一顆行星變成 **Kaurava 星系** 多個世界。九族都可玩（DC 七族再加 **Dark Eldar** 與 **Sisters of Battle**）。Blood Ravens 這裡由 Force Commander Boreale 帶領。本頁沒有更完整的人物條目。
 - Steam DE：2 至 8 人多人；戰役本身仍是單人戰略地圖。
 - **Ancient Gates**（https://dow.fandom.com/wiki/Soulstorm/Bonuses）：佔領後可以跨行星移動。因為 Warp Storm，這些閘是跨星旅行的**唯一方法**。通常一扇閘連去另外兩扇指定閘（Lacunae 除外）。Dark Eldar 大本營 **Lacunae** 的加成 **Ancient Gate Raiding** 可以無視預設路徑、在所有閘之間自由走。
 - 其他領地有各種戰役加成（收入、單位、特殊能力等），全文見 Bonuses 頁——物品多，以 Bonuses 頁原文為準。
