@@ -26,7 +26,7 @@ updated: 2026-12-01
 
 質問者側の追加前提（Ultramar、Horus Heresy、Tau による Kronus 植民）は質問者のものであり、公式回答ではありません。公式に昇格させないでください。
 
-**【公式発言、第三者の書き起こし】** Elliott（AMA 2）：Lion は Primarch であり非常に強いため、キャンペーンでは限定的にしか登場せず、目撃ややり取りは稀だが特別です。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性がある）。それが、Lion が Commander **ではなく**、マルチプレイでも使えない理由でもある。キャンペーンでは「特別ゲスト」として現れ、そこでは非常に強くなり得る。Jan は、彼と Gabriel は通常の Commander のパワーカーブから外れている、と述べます。**これは Blood Ravens Story Prologue の無名の「伝説的指揮官／英雄」を特定するものではありません。** Angelos をそこに当てはめないでください。
+**【公式発言、第三者の書き起こし】** Elliott（AMA 2）：Lion は Primarch であり非常に強いため、キャンペーンでは限定的にしか登場せず、目撃ややり取りは稀だが特別です。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性がある）。それが、Lion が Commander **ではなく**、マルチプレイでも使えない理由でもある。キャンペーンでは「特別ゲスト」として現れ、そこでは非常に強くなり得る。Jan は、彼と Gabriel は通常の Commander のパワーカーブから外れている、と述べます。**これは Blood Ravens Story Prologue の無名の「伝説的指揮官／英雄」を特定するものではありません。** 序章の文はその英雄の名を書いていません。このページは Angelos を補いません。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 

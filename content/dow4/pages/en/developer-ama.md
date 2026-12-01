@@ -26,7 +26,7 @@ These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where 
 
 The questioner’s extra premises (Ultramar, the Horus Heresy, Tau colonisation of Kronus) are the questioner’s, not official answers. Do not elevate them.
 
-**[Official statement, third-party transcription]** Elliott (AMA 2): the Lion is a Primarch and very powerful, so he appears in the campaign only in a limited way; seeing or interacting with him is rare but special. Jan: they did not want Gabriel Angelos as one of the regular Commanders because he might be overpowered; that is also why the Lion is **not** a Commander and cannot be played in multiplayer. He has a “special guest” role in the campaign and can be very strong there. Jan said he and Gabriel are off the power curve for normal Commanders. **This does not name the unnamed “legendary commander / hero” of the Blood Ravens Story Prologue.** Do not fill that role with Angelos.
+**[Official statement, third-party transcription]** Elliott (AMA 2): the Lion is a Primarch and very powerful, so he appears in the campaign only in a limited way; seeing or interacting with him is rare but special. Jan: they did not want Gabriel Angelos as one of the regular Commanders because he might be overpowered; that is also why the Lion is **not** a Commander and cannot be played in multiplayer. He has a “special guest” role in the campaign and can be very strong there. Jan said he and Gabriel are off the power curve for normal Commanders. **This does not name the unnamed “legendary commander / hero” of the Blood Ravens Story Prologue.** The Prologue text did not name that hero. This page does not add Angelos.
 
 Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 

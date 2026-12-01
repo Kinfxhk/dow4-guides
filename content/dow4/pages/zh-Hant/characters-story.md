@@ -41,12 +41,12 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 進階：局外 lore 對本作成遊故事
 
-以上時間與動機是**本作成遊官方故事**用字，出自已引用的 KING Art／Deep Silver 頁。這不是另外的 Games Workshop 桌面 lore 核對。不要用粉絲 wiki 充當官方 lore。
+以上時間與動機是**本作成遊官方故事**用字，出自已引用的 KING Art／Deep Silver 頁。這是已引用頁上的本作成遊官方故事用字。粉絲 wiki 不是官方 lore。
 
 社交媒體上流傳的結局或 Boss 劇透，本頁不收錄。
 
 ## 開發者 AMA：Lion、Guilliman、Angelos（官方陳述，第三方轉寫）
 
-**【官方陳述，第三方轉寫】** AMA 2，Jan Theysen：Great Rift 之後 Kronus 在 Segmentum Nihilus（轉寫原文拼法），從這個角度用 Lion 更合理；同時他們想選較少出現在遊戲的主要 Chapter，Dark Angels 最合理。提問者關於 Ultramar／Horus Heresy／Tau 殖民的前提**不是**官方答案。Elliott：Lion 只以有限、稀有方式出現。Jan：不想把 Gabriel Angelos 做成常規 Commander（可能過強）；Lion 同樣**不是** Commander，不能多人使用，只是戰役「特別嘉賓」，與 Gabriel 都超出普通 Commander 強度曲線。**仍然不要把 Angelos 填入 Prologue 未點名英雄。** 全文見 [開發者 AMA](developer-ama.md)。
+**【官方陳述，第三方轉寫】** AMA 2，Jan Theysen：Great Rift 之後 Kronus 在 Segmentum Nihilus（轉寫原文拼法），從這個角度用 Lion 更合理；同時他們想選較少出現在遊戲的主要 Chapter，Dark Angels 最合理。提問者關於 Ultramar／Horus Heresy／Tau 殖民的前提**不是**官方答案。Elliott：Lion 只以有限、稀有方式出現。Jan：不想把 Gabriel Angelos 做成常規 Commander（可能過強）；Lion 同樣**不是** Commander，不能多人使用，只是戰役「特別嘉賓」，與 Gabriel 都超出普通 Commander 強度曲線。**序章文本沒有寫出這位英雄的名字。本頁不補上 Angelos。** 全文見 [開發者 AMA](developer-ama.md)。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

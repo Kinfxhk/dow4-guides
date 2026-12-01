@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三者（コミュニティ）／未確認
 
-公開の公式ページは、発売時5人の Commander の実名対応を示していません。game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という総称で列挙し、波、編成枠、地図名 Crucible of Blood を整理しています。同wikiは公式の「最大4 companion」と、予告編の編成画面に見える3つのユニット枠の併存も指摘します。**これらの詳細はでゲーム内照合しておらず**、検証済み攻略として扱ってはいけません。
+公開の公式ページは、発売時5人の Commander の実名対応を示していません。game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という総称で列挙し、波、編成枠、地図名 Crucible of Blood を整理しています。同wikiは公式の「最大4 companion」と、予告編の編成画面に見える3つのユニット枠の併存も指摘します。**【第三者】** これらの職称、波、編成枠、地図名は game.wiki の記載です。公式の「最大4」と予告の3枠はどちらも記し、それぞれ出典があります。このページは、どちらか一方が確認済みだとは書きません。
 
 出典：https://game.wiki/dawn-of-war-4/last-stand
 

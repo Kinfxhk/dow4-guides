@@ -26,7 +26,7 @@ Official wordings kept side by side. The story post says about 200 years later: 
 
 ## Still open in the late-2025 AMAs
 
-These are official statements (third-party Reddit transcriptions) about plans or unsettled points **at that time**. Do not treat them as 2026-12-03 launch facts unless a later official page confirms them. See [Developer AMAs](developer-ama.md).
+These are official statements (third-party Reddit transcriptions) about plans or unsettled points **at that time**. They were plans or undecided items as of that AMA, not a statement of what shipped. See [Developer AMAs](developer-ama.md).
 
 - Replay and observer mode: coming, but launch versus post-launch was unset.
 - Ranked queues: asked, not clearly answered yes or no.

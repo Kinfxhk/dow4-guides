@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## Steam（상점 표시）
 
-Very Positive. 「84% of the 1,255 user reviews for this game are positive」. 당시 페이지는 여전히 약 이틀 후 해금으로 표시했습니다. 세부 내역은 아직 확인하지 못했습니다.
+Very Positive. 「84% of the 1,255 user reviews for this game are positive」. 당시 페이지는 여전히 약 이틀 후 해금으로 표시했습니다.
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 

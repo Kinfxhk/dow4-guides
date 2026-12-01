@@ -28,7 +28,9 @@
 
 ## 路線提示
 
-- 社區與目錄都強調：**同一關經常要指揮兩族**，或者中途換手。換手之前應把留下的軍隊擺在相對安全位置（這句常見於二手 walkthrough；以各關 Fandom 原文為準，逐關細節請打開對應 各關頁面 頁，例如 https://dow.fandom.com/wiki/Winter_Assault/Final_Journey ）。
+- 社區與目錄都強調：**同一關經常要指揮兩族**，或者中途換手。換手之前應把留下的軍隊擺在相對安全位置（這句常見於二手 walkthrough）。各關細節在該關的 Fandom 頁。
+
+來源：https://dow.fandom.com/wiki/Winter_Assault/Final_Journey
 - Final Journey 是決定結局種族的關鍵關（名單結構已核實；「哪一方做得較好就鎖定哪個結局」是 StrategyWiki／Fandom 結局二擇一的含意，具體計分方式若要一字不差，請對 Final Journey 原文）。
 - 人物：Order 側常見 General 勢力與 Eldar Farseer **Taldeer**；Disorder 有 Orks 與 Khorne Chaos。Taldeer、Gorgutz 後續會在 Dark Crusade 再出現（人物檔）。
 

@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 第三者（コミュニティ）／未確認
 
-dow4.wiki と game.wiki はキャンペーン名、分岐、さらに任務の全表と数まで掲載しています。**ゲーム内照合をしておらず**、公式攻略として扱ってはいけません。これらのサイトが公式例とする Manufactorum Complex／Hive City の取捨は、公開の公式本文には見当たらず、「独立検証なし」とします。公式はキャンペーンごとの正確なミッション数や総プレイ時間を公開していません。最適ルートは**未確認**です。
+dow4.wiki と game.wiki はキャンペーン名、分岐、さらに任務の全表と数まで掲載しています。これらの任務名と数は名前のある wiki の記載であり、公式ページのものではないので、**第三者／未確認**のままです。Manufactorum Complex／Hive City の取捨は、そのサイトが公式の例と呼ぶ文です。引用した公式本文にはその文がありません。公式はキャンペーンごとの正確なミッション数や総プレイ時間を公開していません。最適ルートは**未確認**です。
 
 出典：https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign

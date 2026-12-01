@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## Steam（ストア表示）
 
-Very Positive。「84% of the 1,255 user reviews for this game are positive」。ページはまだ約2日後の解除と表示していました。内訳は未確認です。
+Very Positive。「84% of the 1,255 user reviews for this game are positive」。ページはまだ約2日後の解除と表示していました。
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 

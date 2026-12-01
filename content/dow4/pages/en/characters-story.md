@@ -29,7 +29,7 @@ When the Space Marines and Astra Militarum are beset on all sides, the Dark Ange
 
 The developers say they are not simply continuing the first three games, but telling a new epic that happens to include familiar faces, linked to the older games but its own story.
 
-The Blood Ravens Story Prologue is officially described as featuring the return of a legendary commander/hero, **who is not named**. Do not fill in Gabriel Angelos or any other unverified name.
+The Blood Ravens Story Prologue is officially described as featuring the return of a legendary commander/hero, **who is not named**. The official text did not name him. This page does not add a name.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
@@ -41,12 +41,12 @@ Besides the opening relationships, official deep dives also confirm Potentia Del
 
 ## Advanced: wider lore versus this game’s story
 
-**[Unconfirmed / not independently audited]** The time and motive above are treated as **official game-story** wording from KING Art / Deep Silver pages. This is the game’s official story wording from the cited KING Art / Deep Silver pages. This page does not treat it as a separate Games Workshop lore check. A fan wiki is not official lore.
+The time and motive above are the game’s official story wording from the cited KING Art / Deep Silver pages. This is the game’s official story wording from the cited pages. A fan wiki is not official lore.
 
 Ending or boss spoilers circulating on social media are not included on this page.
 
 ## Developer AMA: the Lion, Guilliman, and Angelos (official statements, third-party transcription)
 
-**[Official statement, third-party transcription]** AMA 2, Jan Theysen: after the Great Rift, Kronus is in the Segmentum Nihilus (spelling as in the transcription), which made the Lion a better fit; they also wanted a main Chapter less used in games, and Dark Angels made the most sense. The questioner’s Ultramar / Horus Heresy / Tau-colonisation premises are **not** official answers. Elliott: the Lion appears only in a limited, rare way. Jan: they did not want Gabriel Angelos as a regular Commander (he might be overpowered); the Lion is likewise **not** a Commander and is not playable in multiplayer, only a campaign “special guest.” He and Gabriel are off the normal Commander power curve. **The sentence did not name him. This page does not add a name.** Full text: [Developer AMAs](developer-ama.md).
+**[Official statement, third-party transcription]** AMA 2, Jan Theysen: after the Great Rift, Kronus is in the Segmentum Nihilus (spelling as in the transcription), which made the Lion a better fit; they also wanted a main Chapter less used in games, and Dark Angels made the most sense. The questioner’s Ultramar / Horus Heresy / Tau-colonisation premises are **not** official answers. Elliott: the Lion appears only in a limited, rare way. Jan: they did not want Gabriel Angelos as a regular Commander (he might be overpowered); the Lion is likewise **not** a Commander and is not playable in multiplayer, only a campaign “special guest.” He and Gabriel are off the normal Commander power curve. **The Prologue text did not name that hero. This page does not add Angelos.** Full text: [Developer AMAs](developer-ama.md).
 
 Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

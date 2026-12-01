@@ -34,7 +34,7 @@ Fandom 專頁 infobox 亦寫 **14th August, 2025**，並寫 2025-05-22 在 Warha
 - 改善遊戲鏡頭，現代系統同 4K、更大描繪距離、寬螢幕 HUD
 - 最低需求例子（商店頁）：Windows 10 64-bit、約 Intel i5 6th-gen 或 Ryzen 4 核 3GHz 等級、8 GB RAM、GTX 950／R9 370 等級、DirectX 9.0c、25 GB 空間
 
-Steam 用戶評（as_of 打開商店頁）：英文 87% of 7,102 Very Positive；近 30 日 93% of 353 Very Positive。
+Steam 商店頁於 2026-12-01（香港時間）所示的用戶評：英文 87% of 7,102 Very Positive；近 30 日 93% of 353 Very Positive。
 
 ## 操作
 

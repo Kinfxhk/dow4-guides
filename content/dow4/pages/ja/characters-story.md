@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## 時代と動機
 
-**【公式】と【公式】の表現が食い違います。** 公式ストーリー記事は、出来事を *Dawn of War: Dark Crusade* の約200年後とします。PLAION の宣伝文は「数十年後」（decades later）と書きます。両方を残し、一方を正しいと選ばないでください。これは、引用した KING Art／Deep Silver のページにある、本作の公式ストーリーの文言です。別に Games Workshop の卓上 lore を照合したものではありません。
+**【公式】と【公式】の表現が食い違います。** 公式ストーリー記事は、出来事を *Dawn of War: Dark Crusade* の約200年後とします。PLAION の宣伝文は「数十年後」（decades later）と書きます。両方を残し、一方を正しいと選ばないでください。これは、引用した KING Art／Deep Silver のページにある、本作の公式ストーリーの文言です。これは引用したページにある、本作の公式ストーリーの文言です。
 
 Great Rift の後、Kronus と一部の Blood Ravens は隔てられます。Cyrus と Jonah は Kronus へ向かいます。公式の一文は新 aspirants を募って戦団を再建すると書き、別の一文は旧来の戦団を探す希望と書きます。両方を並記してください。二人はサブセクター全体を脅かす危険に気づきます。
 
@@ -41,12 +41,12 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 上級：広い lore と本作のゲームストーリー
 
-**【未確認／独自照合なし】** 上記の時代と動機は、KING Art／Deep Silver ページによる**本作の公式ゲームストーリー**として扱います。Great Rift、Kronus、Dark Crusade、「約200年／数十年後」が卓上 lore と一致するかは、Games Workshop／Warhammer Community／Black Library の年表一次資料を別途開いて検証していません。ファン wiki を公式 lore にしないでください。
+**【未確認／独自照合なし】** 上記の時代と動機は、KING Art／Deep Silver ページによる**本作の公式ゲームストーリー**として扱います。これは引用したページにある、本作の公式ストーリーの文言です。ファン wiki は公式 lore ではありません。
 
 ソーシャルメディアで流れる結末やボスのネタバレは、このページには書きません。
 
 ## 開発者 AMA：Lion、Guilliman、Angelos（公式発言、第三者の書き起こし）
 
-**【公式発言、第三者の書き起こし】** AMA 2、Jan Theysen：Great Rift の後、Kronus は Segmentum Nihilus（書き起こしの綴り）にあり、その観点では Lion がより妥当。同時に、ゲームにあまり出ていない主要 Chapter を望んだ結果、Dark Angels が最も妥当だった。質問者の Ultramar／Horus Heresy／Tau 植民の前提は**公式回答ではない**。Elliott：Lion の登場は限定的で稀。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性）。Lion も同様に Commander **ではなく**マルチでは使えず、キャンペーンの「特別ゲスト」に留まる。彼と Gabriel は通常の Commander のパワーカーブから外れる。**それでも Prologue の無名の英雄に Angelos を当てはめないでください。** 全文は [開発者 AMA](developer-ama.md)。
+**【公式発言、第三者の書き起こし】** AMA 2、Jan Theysen：Great Rift の後、Kronus は Segmentum Nihilus（書き起こしの綴り）にあり、その観点では Lion がより妥当。同時に、ゲームにあまり出ていない主要 Chapter を望んだ結果、Dark Angels が最も妥当だった。質問者の Ultramar／Horus Heresy／Tau 植民の前提は**公式回答ではない**。Elliott：Lion の登場は限定的で稀。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性）。Lion も同様に Commander **ではなく**マルチでは使えず、キャンペーンの「特別ゲスト」に留まる。彼と Gabriel は通常の Commander のパワーカーブから外れる。**序章の文はその英雄の名を書いていません。このページは Angelos を補いません。** 全文は [開発者 AMA](developer-ama.md)。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## Steam（官方商店顯示）
 
-Very Positive；「84% of the 1,255 user reviews for this game are positive」。當時頁面仍顯示即將在約兩日後解鎖。細項尚未核對。
+Very Positive；「84% of the 1,255 user reviews for this game are positive」。當時頁面仍顯示即將在約兩日後解鎖。
 
 來源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 

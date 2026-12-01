@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## Third-party (community) / Unconfirmed
 
-Official published pages did not name the five launch Commanders. game.wiki lists them under the generic titles Captain, Chaplain, Chronomancer, Technoarcheologist and Warboss, and compiles wave tables, loadout slots, and a map name, Crucible of Blood. That wiki also notes a tension between the official “up to four companion units” wording and three unit slots visible in a trailer loadout screen. **Those details were not checked in-game this pass** and should not be treated as a verified guide.
+Official published pages did not name the five launch Commanders. game.wiki lists them under the generic titles Captain, Chaplain, Chronomancer, Technoarcheologist and Warboss, and compiles wave tables, loadout slots, and a map name, Crucible of Blood. That wiki also notes a tension between the official “up to four companion units” wording and three unit slots visible in a trailer loadout screen. **[Third-party]** Those titles, waves, loadout slots, and the map name come from game.wiki. Both the official “up to four” and the trailer’s three slots are shown, each with its source. This page does not treat either as confirmed over the other.
 
 Source: https://game.wiki/dawn-of-war-4/last-stand
 

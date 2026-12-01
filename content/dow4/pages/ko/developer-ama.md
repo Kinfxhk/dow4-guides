@@ -26,7 +26,7 @@ updated: 2026-12-01
 
 질문자가 덧붙인 전제（Ultramar, Horus Heresy, Tau의 Kronus 식민）는 질문자의 것이며 공식 답이 아닙니다. 공식으로 올리지 마세요.
 
-**【공식 발언, 제3자 전사】** Elliott（AMA 2）: Lion은 Primarch라 매우 강하므로 캠페인에서는 제한적으로만 등장하고, 보거나 상호작용하는 일은 드물지만 특별합니다. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았습니다（너무 강할 수 있음）. 그것이 Lion이 Commander가 **아니며** 멀티에서도 쓸 수 없는 이유이기도 합니다. 캠페인에서는 「특별 게스트」로 등장하며 거기서 매우 강해질 수 있습니다. Jan은 그와 Gabriel이 일반 Commander의 파워 커브에서 벗어나 있다고 말합니다. **이는 Blood Ravens Story Prologue의 이름 없는 「전설적 커맨더／영웅」을 지목하지 않습니다.** 그 자리에 Angelos를 넣지 마세요.
+**【공식 발언, 제3자 전사】** Elliott（AMA 2）: Lion은 Primarch라 매우 강하므로 캠페인에서는 제한적으로만 등장하고, 보거나 상호작용하는 일은 드물지만 특별합니다. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았습니다（너무 강할 수 있음）. 그것이 Lion이 Commander가 **아니며** 멀티에서도 쓸 수 없는 이유이기도 합니다. 캠페인에서는 「특별 게스트」로 등장하며 거기서 매우 강해질 수 있습니다. Jan은 그와 Gabriel이 일반 Commander의 파워 커브에서 벗어나 있다고 말합니다. **이는 Blood Ravens Story Prologue의 이름 없는 「전설적 커맨더／영웅」을 지목하지 않습니다.** 프롤로그 문장은 그 영웅의 이름을 쓰지 않았습니다. 이 페이지는 Angelos를 보태지 않습니다.
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 

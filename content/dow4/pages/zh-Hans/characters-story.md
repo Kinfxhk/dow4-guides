@@ -37,16 +37,16 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 新手入门：官方已点名角色（无结局）
 
-除开场关系外，官方深访还确认：Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok，以及 Gorgutz／Guzcutta 在 Ork 线开首就对立。完整指挥官列表与拼法冲突见 [指挥官与装备](commanders-equipment.md)。Blood Ravens Story Prologue 的“传奇指挥官／英雄”**官方未点名**；官方文本沒有寫出他的名字。本頁不補上名字。
+除开场关系外，官方深访还确认：Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok，以及 Gorgutz／Guzcutta 在 Ork 线开首就对立。完整指挥官列表与拼法冲突见 [指挥官与装备](commanders-equipment.md)。Blood Ravens Story Prologue 的“传奇指挥官／英雄”**官方未点名**；官方文本没有写出他的名字。本页不补上名字。
 
 ## 进阶：局外 lore 对本作成游故事
 
-以上时间和动机是**本作成游官方故事**用字，出自已引用的 KING Art／Deep Silver 页。这不是另外的 Games Workshop 桌面 lore 核对。不要用粉丝 wiki 充当官方 lore。
+以上时间和动机是**本作成游官方故事**用字，出自已引用的 KING Art／Deep Silver 页。这是已引用页上的本作成游官方故事用字。粉丝 wiki 不是官方 lore。
 
 社交媒体上流传的结局或 Boss 剧透，本页不收录。
 
 ## 开发者 AMA：Lion、Guilliman、Angelos（官方陈述，第三方转写）
 
-**【官方陈述，第三方转写】** AMA 2，Jan Theysen：Great Rift 之后 Kronus 在 Segmentum Nihilus（转写原文拼法），从这个角度用 Lion 更合理；同时他们想选较少出现在游戏的主要 Chapter，Dark Angels 最合理。提问者关于 Ultramar／Horus Heresy／Tau 殖民的前提**不是**官方答案。Elliott：Lion 只以有限、稀有方式出现。Jan：不想把 Gabriel Angelos 做成常规 Commander（可能过强）；Lion 同样**不是** Commander，不能多人使用，只系战役“特别嘉宾”，与 Gabriel 都超出普通 Commander 强度曲线。**仍然不要把 Angelos 填入 Prologue 未点名英雄。** 全文见 [开发者 AMA](developer-ama.md)。
+**【官方陈述，第三方转写】** AMA 2，Jan Theysen：Great Rift 之后 Kronus 在 Segmentum Nihilus（转写原文拼法），从这个角度用 Lion 更合理；同时他们想选较少出现在游戏的主要 Chapter，Dark Angels 最合理。提问者关于 Ultramar／Horus Heresy／Tau 殖民的前提**不是**官方答案。Elliott：Lion 只以有限、稀有方式出现。Jan：不想把 Gabriel Angelos 做成常规 Commander（可能过强）；Lion 同样**不是** Commander，不能多人使用，只是战役“特别嘉宾”，与 Gabriel 都超出普通 Commander 强度曲线。**序章文本没有写出这位英雄的名字。本页不补上 Angelos。** 全文见 [开发者 AMA](developer-ama.md)。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

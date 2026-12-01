@@ -9,7 +9,7 @@ updated: 2026-12-01
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-本页只摘录来源。游戏标题在各语言 Steam 商店页均保留英文原名。
+本页只写已引用的公开页所说的内容。游戏标题在各语言 Steam 商店页均保留英文原名。
 
 **状态：以官方为主。** 截至 2026-12-01（香港时间），发行商已宣布 Commander Edition 提前解锁；Steam 标准版仍显示将于 2026-12-03 解锁。
 
@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## 故事背景（无结局）
 
-**【官方】与【官方】用字冲突，两边都保留，两种官方用字都保留。本页不选其中一句。** 一篇官方故事文写：约 200 年后于 *Dawn of War: Dark Crusade*，地点重返 Kronus。PLAION 营销稿写“数十年后”（decades later）。两者都是官方。故事有 Black Library 作者 John French 参与。以上是本作成游官方故事用字，不是另外的桌面 lore 核对。
+**【官方】与【官方】用字冲突，两边都保留，两种官方用字都保留。本页不选其中一句。** 一篇官方故事文写：约 200 年后于 *Dawn of War: Dark Crusade*，地点重返 Kronus。PLAION 营销稿写“数十年后”（decades later）。两者都是官方。故事有 Black Library 作者 John French 参与。以上是本作成游官方故事用字，这是已引用页上的本作成游官方故事用字。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

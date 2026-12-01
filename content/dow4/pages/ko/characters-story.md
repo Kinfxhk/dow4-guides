@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## 시기와 동기
 
-**【공식】과【공식】 표현이 다릅니다.** 공식 스토리 글은 사건을 *Dawn of War: Dark Crusade* 약 200년 후로 둡니다. PLAION 홍보문은 「수십 년 후」（decades later）라고 씁니다. 양쪽을 남기고 하나를 고르지 마세요. 이는 인용한 KING Art／Deep Silver 페이지에 있는 이 게임의 공식 스토리 문장입니다. 별도의 Games Workshop 탁상 lore 대조가 아닙니다.
+**【공식】과【공식】 표현이 다릅니다.** 공식 스토리 글은 사건을 *Dawn of War: Dark Crusade* 약 200년 후로 둡니다. PLAION 홍보문은 「수십 년 후」（decades later）라고 씁니다. 양쪽을 남기고 하나를 고르지 마세요. 이는 인용한 KING Art／Deep Silver 페이지에 있는 이 게임의 공식 스토리 문장입니다. 이는 인용한 페이지에 있는 이 게임의 공식 스토리 문장입니다.
 
  Great Rift 이후 Kronus와 일부 Blood Ravens는 격리됩니다. Cyrus와 Jonah는 Kronus로 향합니다. 공식 한 글은 새 aspirants를 모아 챕터를 재건한다고 하고, 다른 글은 옛 챕터를 찾으려 한다고 합니다. 두 표현을 나란히 적으세요. 그들은 하위 섹터 전체를 위협하는 위험을 발견합니다.
 
@@ -29,7 +29,7 @@ Space Marines와 Astra Militarum이 사방에서 포위되면 Dark Angels가 원
 
 개발진은 앞선 세 편의 단순한 속편이 아니라, 익숙한 얼굴이 나오는 새로운 서사이며, 구작과 연결되지만 독립된 이야기라고 강조합니다.
 
-Blood Ravens Story Prologue는 공식에 「전설적인 커맨더／영웅의 귀환」으로 나오지만, **이름은 없습니다**. Gabriel Angelos 등 미확인 이름을 채워 넣지 마세요.
+Blood Ravens Story Prologue는 공식에 「전설적인 커맨더／영웅의 귀환」으로 나오지만, **이름은 없습니다**. 공식 문장은 그의 이름을 쓰지 않았습니다. 이 페이지는 이름을 보태지 않습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
@@ -37,16 +37,16 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 초보자 안내: 공식이 이름을 밝힌 인물（결말 없음）
 
-개막 관계 외에, 공식 심층은 Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, Ahmnok, 그리고 Ork 선 시작부터 Gorgutz와 Guzcutta가 대립한다는 점도 확인합니다. 커맨더 목록과 표기 충돌은 [커맨더와 장비](commanders-equipment.md). Blood Ravens Story Prologue의 「전설적 커맨더／영웅」은 공식 페이지에서 **이름이 없습니다**. Gabriel Angelos를 임의로 넣지 마세요.
+개막 관계 외에, 공식 심층은 Potentia Delta-9, Sek-Ix-23, Chronomancer Thothmek, Ahmnok, 그리고 Ork 선 시작부터 Gorgutz와 Guzcutta가 대립한다는 점도 확인합니다. 커맨더 목록과 표기 충돌은 [커맨더와 장비](commanders-equipment.md). Blood Ravens Story Prologue의 「전설적 커맨더／영웅」은 공식 페이지에서 **이름이 없습니다**. 공식 문장은 그의 이름을 쓰지 않았습니다. 이 페이지는 이름을 보태지 않습니다.
 
 ## 고급: 더 넓은 lore와 이 작품의 게임 스토리
 
-**【미확인／단독 대조 없음】** 위의 시기와 동기는 연 KING Art／Deep Silver 페이지의 **이 작품 공식 게임 스토리**로 다룹니다. Great Rift, Kronus, Dark Crusade, 「약 200년／수십 년 후」가 탁상 lore와 일치하는지는 Games Workshop／Warhammer Community／Black Library 연표 일차 자료를 따로 열어 검증하지 않았습니다. 팬 위키를 공식 lore로 쓰지 마세요.
+**【미확인／단독 대조 없음】** 위의 시기와 동기는 연 KING Art／Deep Silver 페이지의 **이 작품 공식 게임 스토리**로 다룹니다. 이는 인용한 페이지에 있는 이 게임의 공식 스토리 문장입니다. 팬 위키는 공식 lore가 아닙니다.
 
 소셜 미디어에 도는 결말이나 보스 스포일러는 이 페이지에 적지 않습니다.
 
 ## 개발자 AMA: Lion, Guilliman, Angelos（공식 발언, 제3자 전사）
 
-**【공식 발언, 제3자 전사】** AMA 2, Jan Theysen: Great Rift 이후 Kronus는 Segmentum Nihilus（전사 철자）에 있으며, 그 관점에서는 Lion이 더 타당함. 동시에 게임에 덜 나온 주요 Chapter를 원했고 Dark Angels가 가장 타당했음. 질문자의 Ultramar／Horus Heresy／Tau 식민 전제는 **공식 답이 아님**. Elliott: Lion의 등장은 제한적이고 드뭄. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았음（너무 강할 수 있음）. Lion 역시 Commander가 **아니며** 멀티에서 쓸 수 없고, 캠페인 「특별 게스트」일 뿐. 그와 Gabriel은 일반 Commander 파워 커브에서 벗어남. **그래도 프롤로그의 이름 없는 영웅에 Angelos를 넣지 마세요.** 전문은 [개발자 AMA](developer-ama.md).
+**【공식 발언, 제3자 전사】** AMA 2, Jan Theysen: Great Rift 이후 Kronus는 Segmentum Nihilus（전사 철자）에 있으며, 그 관점에서는 Lion이 더 타당함. 동시에 게임에 덜 나온 주요 Chapter를 원했고 Dark Angels가 가장 타당했음. 질문자의 Ultramar／Horus Heresy／Tau 식민 전제는 **공식 답이 아님**. Elliott: Lion의 등장은 제한적이고 드뭄. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았음（너무 강할 수 있음）. Lion 역시 Commander가 **아니며** 멀티에서 쓸 수 없고, 캠페인 「특별 게스트」일 뿐. 그와 Gabriel은 일반 Commander 파워 커브에서 벗어남. **프롤로그 문장은 그 영웅의 이름을 쓰지 않았습니다. 이 페이지는 Angelos를 보태지 않습니다.** 전문은 [개발자 AMA](developer-ama.md).
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

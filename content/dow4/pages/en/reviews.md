@@ -13,7 +13,7 @@ Figures change. The notes below are as of the Steam store page on 2026-12-01 (Ho
 
 ## Steam (store display)
 
-Very Positive; “84% of the 1,255 user reviews for this game are positive.” The page still showed an unlock in about two days. Finer breakdowns are not confirmed.
+Very Positive; “84% of the 1,255 user reviews for this game are positive.” The page still showed an unlock in about two days.
 
 Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 

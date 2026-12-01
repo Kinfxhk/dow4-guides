@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 제3자（커뮤니티）／미확인
 
-공식 페이지는 출시 Commander 5명의 실명 대응을 밝히지 않았습니다. game.wiki는 Captain, Chaplain, Chronomancer, Technoarcheologist, Warboss라는 일반 직함으로 나열하고, 웨이브, 편성 칸, 맵 이름 Crucible of Blood를 정리합니다. 해당 위키는 공식의 「최대 4 companion」과 예고편 편성 화면의 유닛 칸 3개가 함께 보인다고도 적습니다. **이 세부 사항은 이번 라운드에서 게임 안 대조를 하지 않았으므로** 검증된 공략으로 다루면 안 됩니다.
+공식 페이지는 출시 Commander 5명의 실명 대응을 밝히지 않았습니다. game.wiki는 Captain, Chaplain, Chronomancer, Technoarcheologist, Warboss라는 일반 직함으로 나열하고, 웨이브, 편성 칸, 맵 이름 Crucible of Blood를 정리합니다. 해당 위키는 공식의 「최대 4 companion」과 예고편 편성 화면의 유닛 칸 3개가 함께 보인다고도 적습니다. **【제3자】** 이 직함, 웨이브, 편성 칸, 맵 이름은 game.wiki의 기록입니다. 공식의 「최대 4」와 예고편의 3칸을 모두 적고, 각각 출처가 있습니다. 이 페이지는 어느 한쪽이 더 확인됐다고 쓰지 않습니다.
 
 출처: https://game.wiki/dawn-of-war-4/last-stand
 

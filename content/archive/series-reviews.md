@@ -1,6 +1,6 @@
 # 評測與媒體反應（彙總）
 
-**方法說明**：下列分數來自 **Wikipedia 條目內引用表**。多數 IGN／GameSpot／Eurogamer **原評文章未逐一打開**，所以這些數字要標「據 Wikipedia 引用；原評未獨立核實」。Metacritic／GameRankings 是彙總站，同樣以 Wiki 表為準。
+下列分數是 Wikipedia 條目引用表所載。不是從 IGN、GameSpot、Eurogamer 原評頁抄來的分數。Metacritic 與 GameRankings 也以該 Wiki 表為準。
 
 - https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War
 - https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_–_Winter_Assault
@@ -10,7 +10,7 @@
 
 ## 據 Wikipedia 表整理
 
-| 作品 | Metacritic（Wiki） | IGN（Wiki） | 其他（Wiki 有列先寫） | Wiki 所引 IGN URL（未逐一打開） |
+| 作品 | Metacritic（Wikipedia 引用） | IGN（Wikipedia 引用） | 其他（Wikipedia 引用） | Wikipedia 所引 URL |
 |---|---|---|---|---|
 | Dawn of War（2004） | 86/100 | 8.8/10 | GameRankings 87%；Game Informer 9.25/10 | http://uk.pc.ign.com/articles/549/549795p3.html （Wiki 標 2004-09-21） |
 | Winter Assault | 85/100 | 8.5/10 | GameSpot 8.3/10；GameRankings 85.67%；Eurogamer 8/10 | Wiki 有列，未抄完整 URL |
@@ -20,7 +20,7 @@
 | Dawn of War III | 77（Wiki 寫 77%） | 7.6/10 | GameSpot 8/10 | 未抄完整引用 URL |
 | Chaos Rising | （條目有 IGN = 8.5/10） | 8.5/10 | | 未抄完整 |
 
-Steam **Definitive Edition** 用戶評（直接打開商店頁，as_of 2026-12-01 香港時間）：英文評論 Very Positive，**87% of 7,102**；近 30 日 Very Positive，**93% of 353**。這組數會變，引用時要說明摘錄時間。
+Steam **Definitive Edition** 商店頁於 2026-12-01（香港時間）所示的用戶評：英文評論 Very Positive，**87% of 7,102**；近 30 日 Very Positive，**93% of 353**。這組數會變，引用時要說明摘錄時間。
 
 來源：https://store.steampowered.com/app/3556750/Warhammer_40000_Dawn_of_War__Definitive_Edition/
 

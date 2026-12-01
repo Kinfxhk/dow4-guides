@@ -36,7 +36,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## Third-party (community) / Unconfirmed
 
-dow4.wiki and game.wiki list campaign titles, branching rules, and even a full mission table with counts. **Those lists were not checked in-game ** and must not be treated as official guides. A Manufactorum Complex / Hive City trade-off is presented on those sites as an official example; the published official prose did not contain that sentence, so it is marked unverified. Official sources have not published exact mission counts per campaign or a total playtime. Optimal routes: **not yet confirmed**.
+dow4.wiki and game.wiki list campaign titles, branching rules, and even a full mission table with counts. Those mission titles and counts come from the named wikis, not from an official page, so they stay **Third-party / Unconfirmed**. The Manufactorum Complex / Hive City trade-off is a sentence those sites call an official example; the cited official prose does not contain it. Official sources have not published exact mission counts per campaign or a total playtime. Optimal routes: **not yet confirmed**.
 
 Sources: https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign

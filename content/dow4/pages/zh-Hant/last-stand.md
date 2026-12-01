@@ -26,7 +26,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 第三方（社區）／尚未確認
 
-官方頁未在正文公布五位上市 Commander 的真名對照。game.wiki 用職稱列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss，並整理波次、配裝欄與地圖名 Crucible of Blood。該站亦指官方「最多 4 companion」與預告片配裝畫面見到 3 個單位欄並存。這些細節**未經在遊戲內核對**，不要當成已核實攻略。
+官方頁未在正文公布五位上市 Commander 的真名對照。game.wiki 用職稱列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss，並整理波次、配裝欄與地圖名 Crucible of Blood。該站亦指官方「最多 4 companion」與預告片配裝畫面見到 3 個單位欄並存。**【第三方】** 這些職稱、波次、配裝欄與地圖名來自 game.wiki。官方「最多 4」與預告片 3 欄都列出，各自附有來源。本頁不把其中一個當成已確認。
 
 來源：https://game.wiki/dawn-of-war-4/last-stand
 
