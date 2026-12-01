@@ -2,6 +2,49 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-02T04:02:00+08:00",
+      "author": "@_Wet_Dog_",
+      "claim": {
+        "zh-Hant": "X 玩家貼文指出，序章登場的帝國衛隊（Cadian Guardsmen）沿用了部分初代《Dawn of War》的經典語音台詞。",
+        "zh-Hans": "X 玩家贴文指出，序章登场的帝国卫队（Cadian Guardsmen）沿用了部分初代《Dawn of War》的经典语音台词。",
+        "en": "An X post claims that Imperial Guardsmen (Cadians) in the Dawn of War IV prologue reuse some classic voice lines from the original Dawn of War.",
+        "ja": "X の投稿で、序章に登場する帝国防衛軍（Cadian Guardsmen）が初代『Dawn of War』の音声セリフを一部再利用していると報告されている。",
+        "ko": "X 게시물에서 프롤로그에 등장하는 제국 방위군(Cadian Guardsmen)이 초대 『Dawn of War』의 클래식 대사를 일부 재사용한다고 언급했다."
+      },
+      "urls": [
+        "https://x.com/_Wet_Dog_/status/2127852927813665084"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報的系列致敬／彩蛋線索，待實機進入序章比對實際語音後再決定是否納入攻略。",
+        "zh-Hans": "属社区回报的系列致敬／彩蛋线索，待实机进入序章比对实际语音后再决定是否纳入攻略。",
+        "en": "Community-reported series callback / Easter egg lead; needs live-game audio verification in the prologue before adding to guides.",
+        "ja": "コミュニティ発のシリーズ小ネタ・イースターエッグ情報のため、序章の実機音声で確認してから攻略反映を判断する。",
+        "ko": "커뮤니티에서 제보된 시리즈 오마주·이스터에그 단서이므로 프롤로그 실기 음성 확인 후 공략 반영 여부를 결정한다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-02T04:02:00+08:00",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家留言指上市版可用 Ctrl+Shift+A 選取全部單位，並可在單位列點選首尾單位搭配 Shift 連選區間單位。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家留言指上市版可用 Ctrl+Shift+A 选取全部单位，并可在单位列点选首尾单位搭配 Shift 连选区间单位。",
+        "en": "Reddit r/dawnofwar commenters report that Ctrl+Shift+A selects all units in the launch build, and Shift+clicking between the first and last unit highlights the range in between.",
+        "ja": "Reddit r/dawnofwar のコメントで、製品版では Ctrl+Shift+A で全ユニット選択ができ、先頭と末尾を Shift クリックすると間のユニットを一括選択できると報告されている。",
+        "ko": "Reddit r/dawnofwar 댓글에서 출시 빌드 기준 Ctrl+Shift+A로 전체 유닛 선택이 가능하며, 첫 유닛과 마지막 유닛을 Shift+클릭해 구간 선택할 수 있다고 보고됐다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/"
+      ],
+      "why": {
+        "zh-Hant": "目前未見於遊戲內「標準」預設按鍵表與官方公告，待實機測試確認後再補充至操作與熱鍵頁。",
+        "zh-Hans": "目前未见于游戏内「标准」预设按键表与官方公告，待实机测试确认后再补充至操作与热键页。",
+        "en": "Not listed in the Standard preset control table or official patch notes; needs in-game testing before adding to Controls & Hotkeys.",
+        "ja": "ゲーム内の「標準」プリセット一覧や公式発表には記載がないため、実機検証後に操作・ホットキー頁への追記を判断する。",
+        "ko": "게임 내 '표준' 프리셋 목록이나 공식 공지에 기재되어 있지 않아 실기 테스트 후 조작 및 단축키 페이지 반영 여부를 결정한다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-01T21:50:00+08:00",
       "claim": {
         "zh-Hant": "Commander Edition 早解鎖玩家在 Steam 討論區與 X 回報，Last Stand 模式出現頻繁斷線（Connection error 32）、不同步（desync）與遊戲崩潰。",
