@@ -1,0 +1,54 @@
+{
+  "updated": "2026-12-01",
+  "primary_focus": "Warhammer 40,000: Dawn of War IV",
+  "locales": [
+    "zh-Hant",
+    "zh-Hans",
+    "en",
+    "ja",
+    "ko"
+  ],
+  "badge_system": [
+    "Official",
+    "Third-party",
+    "Unconfirmed"
+  ],
+  "files": {
+    "index": "INDEX.md",
+    "sources": "SOURCES.md",
+    "site_ia": "SITE-IA.md",
+    "author_notes_zh_Hant": "notes/AUTHOR-PACK.md",
+    "gameplay_story_expand_zh_Hant": "notes/GAMEPLAY-STORY-EXPAND.md",
+    "pages_root": "pages/",
+    "pages_json": "content/pages.json",
+    "ama_extract_zh_Hant": "notes/AMA-EXTRACT.md"
+  },
+  "slugs": [
+    "disclaimer",
+    "badge-legend",
+    "overview",
+    "release-editions",
+    "system-reqs",
+    "gameplay-basics",
+    "controls",
+    "characters-story",
+    "campaign",
+    "developer-ama",
+    "factions",
+    "commanders-equipment",
+    "last-stand",
+    "skirmish-multiplayer",
+    "army-painter",
+    "reviews",
+    "not-yet-confirmed"
+  ],
+  "index_pages": [
+    "pages/zh-Hant/index.md",
+    "pages/zh-Hans/index.md",
+    "pages/en/index.md",
+    "pages/ja/index.md",
+    "pages/ko/index.md"
+  ],
+  "archive_note": "Older Dawn of War series notes remain in /workspace/dow40k-research/ and were not rewritten this pass.",
+  "sources_s50_s51": "SOURCES.md S50–S51 (official Discord AMA / third-party Reddit transcription)"
+}
