@@ -14,6 +14,32 @@
       }
     },
     {
+      "at": "2026-12-01T21:55:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Metacritic 至 83 分（33 則 PC 評論），補上 TechRadar 評測與 Eurogamer 報導的 Steam 42,992 同時在線紀錄。",
+        "zh-Hans": "更新 Metacritic 至 83 分（33 则 PC 评论），补上 TechRadar 评测与 Eurogamer 报道的 Steam 42,992 同时在线纪录。",
+        "en": "Updated Metacritic to 83 (33 PC reviews), added the TechRadar review, and noted Eurogamer's report of the 42,992 Steam concurrent-player peak.",
+        "ja": "Metacritic を 83 点（PC 33 件）へ更新し、TechRadar レビューと Eurogamer が報じた Steam 同時接続 42,992 人の記録を追加した。",
+        "ko": "Metacritic을 83점(PC 33건)으로 갱신하고, TechRadar 리뷰와 Eurogamer가 보도한 Steam 동시 접속 42,992명 기록을 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-01T21:55:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增早解鎖玩家回報的 Last Stand 連線問題、大型單位血量比較與第三方 1.0.0 數據表線索。",
+        "zh-Hans": "待核实清单新增早解锁玩家回报的 Last Stand 连接问题、大型单位血量比较与第三方 1.0.0 数据表线索。",
+        "en": "Added early-access Last Stand connection reports, an unverified super-unit HP comparison, and a third-party 1.0.0 data table lead to the unconfirmed list.",
+        "ja": "未確認リストに、早期アクセスの Last Stand 接続報告、大型ユニット HP 比較、第三者 1.0.0 データ表の手掛かりを追加した。",
+        "ko": "미확인 목록에 조기 해금 Last Stand 연결 보고, 대형 유닛 체력 비교, 제3자 1.0.0 데이터 표 단서를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-01T17:15:00+08:00",
       "category": "factions",
       "slug": "units-codex",
