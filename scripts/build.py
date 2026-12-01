@@ -416,7 +416,11 @@ def classify(plain: str) -> str:
     if any(s in plain for s in ("轉寫", "转写", "書き起こし", "전사", "transcription")):
         if any(s in plain for s in ("陳述", "陈述", "発言", "발언", "statement", "Statement", "官方", "公式", "공식", "Official")):
             return "ama"
-    if re.search(r"\bvs\.?\b|(?<!核)(?:對|对|対|대)\s*(?:【|\[|官方|第三方|Third|AMA|公式|제3자)", plain, re.I):
+    if re.search(
+        r"\bvs\.?\b|(?<!核)(?:對|对|対|대)\s*(?:この|这场|這場|이\s*)?\s*(?:【|\[|官方|第三方|第三者|Third|AMA|公式|제3자)",
+        plain,
+        re.I,
+    ):
         return "conflict"
     has_off = bool(re.search(r"Official|官方|公式|공식", plain))
     has_third = bool(re.search(r"Third-party|第三方|第三者|제3자", plain))
@@ -2645,6 +2649,11 @@ def self_check(pages: dict, archive: dict) -> None:
     assert not leaked, leaked[:12]
     sample, sample_note = lift_sources("來源：https://en.wikipedia.org/wiki/Foo_(bar)\n", "zh-Hant")
     assert "Foo_(bar)" in sample_note
+    assert "badge-pair" in badge_from_plain("公式対この AMA")
+    assert "badge-ama" in badge_from_plain("公式対この AMA")
+    assert "badge-pair" in badge_from_plain("공식 대 이 AMA")
+    assert "badge-pair" in badge_from_plain("公式対第三者")
+    assert "badge-pair" not in badge_from_plain("第三方（wiki，預覽版 tooltip）")
     kept_bullet, _bullet_note = lift_sources(
         "來源：https://example.com/a\n\n- 這是攻略句，見 https://example.com/b 的說明。\n",
         "zh-Hant",

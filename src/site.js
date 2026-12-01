@@ -420,9 +420,10 @@
         }
         if (bestArea === 0) break;
       }
-      chosen = best || { top: rect.top - height - gap, left: maxLeft };
+      chosen = best || { top: 8, left: minLeft };
     }
-    pop.style.top = chosen.top + "px";
+    var maxTop = Math.max(8, window.innerHeight - height - 8);
+    pop.style.top = Math.max(8, Math.min(chosen.top, maxTop)) + "px";
     pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
   }
 
