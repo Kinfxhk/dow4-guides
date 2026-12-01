@@ -746,30 +746,43 @@ def line_urls(text: str) -> list[str]:
     return [clean_url(item) for item in URL_FIND.findall(text)]
 
 
-def strip_process(text: str) -> str:
-    """Drop verification notes. Keep the reader sentence."""
-    text = re.sub(
-        r"[（(][^）)]*(?:pdftotext|指南正文|Firecrawl|打開|打开)[^）)]*[）)]",
-        " ",
-        text,
-        flags=re.I,
+_PROCESS_PARENS = re.compile(
+    r"[（(][^）)\n]*(?:pdftotext|指南正文|Firecrawl|打開|打开)[^）)\n]*[）)]",
+    re.I,
+)
+_PROCESS_WORDS = re.compile(r"pdftotext|指南正文|Firecrawl", re.I)
+_PROCESS_OPENED = re.compile(
+    r"(?:打開|打开)\s*20\d\d-\d\d-\d\d(?:\s+\d{1,2}:\d{2})?(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?"
+)
+_PROCESS_REV = re.compile(
+    r"[—–\-]*\s*修[訂订]\s*20\d\d-\d\d-\d\d(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?"
+)
+
+
+def drop_process_marks(text: str) -> str:
+    """Remove verification words. Leave list markers, table rules, and spacing."""
+    cleaned = _PROCESS_PARENS.sub("", text)
+    cleaned = _PROCESS_WORDS.sub("", cleaned)
+    cleaned = _PROCESS_OPENED.sub("", cleaned)
+    cleaned = _PROCESS_REV.sub("", cleaned)
+    if cleaned == text:
+        return text
+    cleaned = re.sub(r"[（(]\s*[）)]", "", cleaned)
+    cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
+    cleaned = re.sub(r"：\s*。", "。", cleaned)
+    cleaned = re.sub(
+        r"([：:])\s*(<a class=\"cite\"[^>]*>\(\d+\)</a>)\s*。",
+        r" \2 ",
+        cleaned,
     )
-    text = re.sub(r"pdftotext|指南正文|Firecrawl", " ", text, flags=re.I)
-    text = re.sub(
-        r"(?:打開|打开)\s*20\d\d-\d\d-\d\d(?:\s+\d{1,2}:\d{2})?(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?",
-        " ",
-        text,
-    )
-    text = re.sub(
-        r"[—–\-]*\s*修[訂订]\s*20\d\d-\d\d-\d\d(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?",
-        " ",
-        text,
-    )
+    return cleaned
+
+
+def reader_remainder(text: str) -> str:
+    """Source-note leftover. Empty when only a verification note was left."""
+    text = drop_process_marks(text)
     text = re.sub(r"\s+", " ", text)
     text = re.sub(r"\s*([；;])\s*", r"\1", text)
-    text = re.sub(r"[（(]\s*[）)]", "", text)
-    text = re.sub(r"：\s*。", "。", text)
-    text = re.sub(r"。{2,}", "。", text)
     text = text.strip(" -—–:：;；,，")
     text = text.lstrip("。．")
     if not re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", text):
@@ -778,7 +791,7 @@ def strip_process(text: str) -> str:
 
 
 def has_reader_prose(text: str) -> bool:
-    return bool(strip_process(text))
+    return bool(reader_remainder(text))
 
 
 def is_bare_url_line(line: str) -> bool:
@@ -902,7 +915,7 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             for item in block:
                 label = source_line_match(item)
                 if label and not URL_FIND.search(item):
-                    rest = strip_process(label.group("rest") or "")
+                    rest = reader_remainder(label.group("rest") or "")
                     if rest:
                         kept.append(rest)
                     continue
@@ -948,7 +961,7 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             flags=re.I,
         )
         visible = re.sub(r"(?m)^\s*-\s*", " ", visible)
-        visible = strip_process(visible)
+        visible = reader_remainder(visible)
         if visible:
             kept.append(visible + " " + " ".join(pieces))
         else:
@@ -978,16 +991,11 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
         return cite_html(number, host_label(url), next_cite_id(number, cite_counts))
 
     def sweep(text: str) -> str:
-        text = MD_LINK.sub(lambda match: " " + cite_for(match.group(1)) + " ", text)
-        pieces: list[str] = []
-        cursor = 0
-        for match in URL_FIND.finditer(text):
-            pieces.append(strip_process(text[cursor:match.start()]))
-            pieces.append(cite_for(match.group(0)))
-            cursor = match.end()
-        pieces.append(strip_process(text[cursor:]))
-        text = " ".join(part for part in pieces if part)
-        return re.sub(r"\s+", " ", text).replace('</a><a class="cite"', '</a> <a class="cite"').strip()
+        text = MD_LINK.sub(lambda match: cite_for(match.group(1)), text)
+        text = URL_FIND.sub(lambda match: cite_for(match.group(0)), text)
+        if re.search(r"pdftotext|指南正文|Firecrawl|(?:打開|打开)\s*20|修[訂订]\s*20", text, re.I):
+            text = drop_process_marks(text)
+        return text.replace('</a><a class="cite"', '</a> <a class="cite"')
 
     kept = [sweep(line) for line in kept]
     ui = SRC_UI[locale]
@@ -2812,6 +2820,15 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "」是 Space Marine" in soul
     hot = (DIST / "zh-Hant" / "archive" / "controls-hotkeys" / "index.html").read_text(encoding="utf-8")
     assert "下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。" in hot
+    assert "<table" in hot and "Attack Move" in hot
+    kept_md, _md_note = lift_sources(
+        "| 按鍵 | 作用 |\n|---|---|\n| A | Attack |\n\n- 這是列表。\n\n---\n\nKeep this; and that.\n",
+        "zh-Hant",
+    )
+    assert "|---|---|" in kept_md
+    assert "- 這是列表。" in kept_md
+    assert "\n---\n" in f"\n{kept_md}\n"
+    assert "Keep this; and that." in kept_md
     equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
     assert "完整表見原文" in equip and "數字以該頁為準" in equip
     process_hits = []
