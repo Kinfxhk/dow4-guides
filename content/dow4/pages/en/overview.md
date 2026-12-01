@@ -5,46 +5,62 @@ title: Overview
 updated: 2026-12-01
 ---
 
-# Warhammer 40,000: Dawn of War IV — Overview
+# Warhammer 40,000: Dawn of War IV · Overview
 
-> Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
+> Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). See the [Unofficial fan-guide disclaimer](disclaimer.md).
 
-This page summarises the public pages cited below. The game’s title is kept in English on every Steam store language checked.
-
-**Status: mainly official sources; every claim is still labelled Official / Third-party / Unconfirmed.** As of 2026-12-01 (Hong Kong time), the publisher had announced that the Commander Edition early unlock was live; the Steam standard listing still showed an unlock on 2026-12-03.
+As of 2026-12-01 (Hong Kong time), the publisher had announced that the Commander Edition early unlock was playable. The Steam standard listing still showed an unlock on 2026-12-03. The game title stays in English on every Steam store language checked.
 
 ## Basics
 
-- Developer: KING Art (KING Art GmbH / KING Art Games). Publisher: Deep Silver (a PLAION label).
-- Platform: Steam, PC (Windows). App ID: 2272360. Official site (resolves to the Deep Silver page):
+| Item | Detail |
+|---|---|
+| Developer | KING Art (KING Art GmbH / KING Art Games) |
+| Publisher | Deep Silver (a PLAION label) |
+| Platform | Steam, PC (Windows). App ID: 2272360 |
+| Official site | dawnofwar4.com, which resolves to the Deep Silver page |
 
-https://dawnofwar4.com/
-- Official pitch: a return to classic Dawn of War real-time strategy, refined for modern players. That includes base building, capturing and upgrading resource points, cover and garrison buildings, squad specialisation, an expanded sync-kill system called the Combat Director, and Unit Veterancy.
+**[Official]** The pitch is a return to classic Dawn of War real-time strategy, adjusted for current players: base building, capturing and upgrading resource points, cover and garrison buildings, squad specialisation, an expanded sync-kill system called the Combat Director, and Unit Veterancy.
 
-Sources: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/ 
-https://www.deepsilver.com/games/dawn-of-war-iv 
+Sources: https://dawnofwar4.com/
+https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
+https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 
 ## Armies you command
 
-Official materials describe four mechanically distinct factions, each with its own campaign that feeds one overarching narrative: Space Marines, Orks, Necrons, and the Adeptus Mechanicus in their series debut.
+**[Official]** Four mechanically distinct factions, each with a campaign that feeds one overarching story.
 
-The Dark Angels are a playable Space Marines sub-faction (Chapter), not a fifth peer faction. The Astra Militarum appear in the prologue and are not one of the four launch factions.
+- Space Marines
+- Orks
+- Necrons
+- Adeptus Mechanicus, in their series debut
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
+The Dark Angels are a playable Space Marines sub-faction (a Chapter), not a fifth peer faction. The Astra Militarum appear in the prologue and are not one of the four launch factions.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://store.steampowered.com/app/2272360/?l=english
 
-## Modes (officially announced)
+## Modes
 
-Campaign (solo or co-op), Last Stand, Skirmish, and competitive multiplayer. Official copy says many of these modes support co-op as well as single-player. Online play is described as using 30 multiplayer maps, with 1v1, 2v2 and 3v3 support.
+**[Official]**
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
-https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer 
+- Campaign: solo or co-op
+- Last Stand
+- Skirmish
+- Competitive multiplayer: 1v1, 2v2, and 3v3, on 30 multiplayer maps
+
+Official copy says many of these modes support co-op as well as single-player.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv
+https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 
-## Story setting (no endings)
+## Story setting
 
-**Official vs Official wording conflict — keep both; Both official wordings are kept. This page does not choose one.** An official story post places the game on Kronus, some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Both are official. Black Library author John French worked on the story. Both phrases are the game’s official story wording. This is the game’s official story wording from the cited pages.
+Endings are not on this page. The setting returns to Kronus. Black Library author John French worked on the story.
 
-Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
+Timeline note: an official story post places the game about 200 years after *Dawn of War: Dark Crusade*. PLAION's press release says "decades later." Both wordings are still in print.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

@@ -1,4 +1,4 @@
-# 戰錄 · Dawn of War IV 攻略
+# 破曉之戰 IV 攻略網站 · Dawn of War IV Guide
 
 Unofficial fan guide for **Warhammer 40,000: Dawn of War IV**, with a smaller Traditional Chinese archive of the older games. Five locales share the same page slugs: `zh-Hant` (default), `zh-Hans`, `en`, `ja`, `ko`.
 

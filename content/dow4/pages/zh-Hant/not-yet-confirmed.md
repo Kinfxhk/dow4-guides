@@ -7,22 +7,50 @@ updated: 2026-12-01
 
 # 尚未確認
 
-> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
+> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是非官方粉絲攻略，聲明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-下列項目尚未確認。沒有來源時，本站不會把它們寫成攻略。
+下面是公開資料還不夠、暫時說不準的項目。出處互相矛盾的地方，集中在文末的對照表。
 
-- 官方完整戰役任務名單、每條線關數、最優路線，以及星級／額外目標系統（若有）。
-- 完整結局與所有分支後果不列在這裡，以免劇透。
-- Blood Ravens Story Prologue「傳奇指揮官／英雄」的真名；Aftermath 第五派系名稱與推出日。
-- Crusade Mode 是否已包含在 2026-11-30 早解鎖或 12 月 3 日基礎版（較新官方將其列入 Year One 免費更新）。
-- 官方完整熱鍵表，以及 Beta 所議的現代 RTS 熱鍵缺口是否已在上市版補齊。
-- Last Stand 五位上市 Commander 的官方真名尚未確認。波次、地圖與 build 指南尚未確認。
-- 完整單位、wargear、多人平衡表與地圖清單。
-- 已確認的彩蛋清單尚未提供。
-- 官方開賣時間是圖表。完整文字時刻表尚未確認。
-- Metacritic 分數（尚未確認）。
+## 戰役與劇情
 
-兩種官方用字都列出。本頁不把其中一句當成唯一寫法。故事文寫約 200 年後。PLAION 稿寫數十年後。Crusade：較新官方列入 Year One 免費更新，較早專文寫上市時已有。Last Stand：官方寫最多 4 個 companion。第三方寫預告片見到 3 欄。兩個數字都列出，本頁不把其中一個當成已確認。
+**【尚未確認】**
+
+- 官方完整戰役任務名單、每條線的關數、最優路線，以及有沒有星級或額外目標。
+- 完整結局與所有分支後果不寫在這裡，以免劇透。
+- Blood Ravens Story Prologue 裡「傳奇指揮官／英雄」的真名。
+- Aftermath 第五派系的名稱與推出日。
+
+## 模式
+
+**【尚未確認】**
+
+- Crusade Mode 有沒有已在 2026-11-30 早解鎖，或 12 月 3 日基礎版裡。較新的官方頁把它放進 Year One 免費更新。見下方對照。
+- [Last Stand（背水一戰）](last-stand.md) 五位上市指揮官的官方真名。波次、地圖與 build 指南也還沒有官方版。
+
+## 操作、單位與地圖
+
+**【尚未確認】**
+
+- 官方完整熱鍵表。Beta 裡談過的現代即時戰略熱鍵缺口，上市版有沒有補上。
+- 完整單位表、wargear 表、多人平衡表與地圖清單。
+- 已確認的彩蛋清單。
+
+## 發售與評分
+
+**【尚未確認】**
+
+- 官方開賣時間目前是圖表，還沒有完整的文字時刻表。
+- Metacritic 分數。
+
+## 來源衝突
+
+| 題目 | 一種說法 | 另一種說法 |
+|---|---|---|
+| 故事時間 | 故事文：約 200 年後 | PLAION：數十年後 |
+| Crusade | 較新官方頁：Year One 免費更新 | 較早專文：上市時已有 |
+| Last Stand 同伴單位 | 官方：每個指揮官最多 4 個 | game.wiki：預告片配裝畫面見 3 欄 |
+
+故事時間、Crusade 是否隨上市附上、Last Stand 同伴單位是 4 還是預告畫面的 3 欄，公開文字目前對不上。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
@@ -30,13 +58,15 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-war
 https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://game.wiki/dawn-of-war-4/last-stand
 
-## 開發者 AMA 仍標未決的項目（日期：2025 年末）
+## 2025 年末 AMA 當時還沒定的事
 
-這些是官方陳述（第三方 Reddit 轉寫），是該場 AMA 當時的計劃或未定事項，不是上市時出貨內容的說明。詳見 [開發者 AMA](developer-ama.md)。
+這些是該場 AMA 當時的計劃或未定事項，不是上市內容的說明。細節見 [開發者 AMA（官方 Discord，Reddit 轉寫）](developer-ama.md)。
 
-- 重播系統與觀察者模式：會有，但當時未定上市定上市後。
-- 排名隊列：提問有，保存答案沒有明確是或否。
-- 隨機派系：當時沒有，可能之後加。
-- 模組／地圖編輯：當時「敬請期待」；較後官方 Year One 有 Mission Editor，兩邊並列，AMA 當時沒有宣布 Mission Editor。
+**【官方陳述，第三方轉寫】**
+
+- 重播與觀察者模式：會做。當時還沒定是上市就有，還是上市之後。
+- 排名隊列：有人問了。保存下來的回答沒有明確說有或沒有。
+- 隨機派系：當時沒有，之後有可能加上。
+- 模組與地圖編輯：當時只說敬請期待，沒有宣布 Mission Editor。後來的官方 Year One 計劃列出了 Mission Editor。
 - 專職潛行偵測單位：當時沒有計劃。
-- 可建造運輸單位：當時沒有計劃（較後官方有 Drop Pod／Thunderhawk Relay 等獨特調動，並列）。
+- 可建造運輸單位：當時沒有計劃。後來的官方頁描述了 Drop Pod、Thunderhawk Relay 這類獨特調動。

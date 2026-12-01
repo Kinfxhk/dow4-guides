@@ -14,7 +14,7 @@ StrategyWiki：
 - **Ctrl + 1–0**：把現在的選擇指定到該熱鍵組。
 - **再按 1–0**：再選那一組。
 
-官方 Soulstorm 說明書封面熱鍵表沒有單獨列出 Ctrl+1–0。控制組這一條以 StrategyWiki 為準。Wiki 沒有寫連按兩次該數字會跳鏡。本頁不把這個常見 RTS 習慣寫成事實。
+官方 Soulstorm 說明書封面熱鍵表沒有單獨列出 Ctrl+1–0。控制組這一條以 StrategyWiki 為準。Wiki 未記載連按兩次控制組數字跳鏡的行為，需於遊戲內確認。
 
 來源：https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls
 

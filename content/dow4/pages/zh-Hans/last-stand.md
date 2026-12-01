@@ -7,43 +7,46 @@ updated: 2026-12-01
 
 # Last Stand（背水一战）
 
-> 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
+> 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是非官方粉丝攻略，声明见 [非官方粉丝攻略声明](disclaimer.md)。
 
-Steam 繁中短介译“背水一戰 (Last Stand)”。简中为“背水一战”，韩文店页为“라스트 스탠드”。
+Steam 繁中短介译作“背水一戰 (Last Stand)”。简中为“背水一战”，韩文商店页为“라스트 스탠드”。3 名玩家合作，撑过 20 波越来越强的敌人。
 
-## 官方已确认
+## 模式概览
 
-- 3 名玩家合作，撑过 20 波越来越强的敌人。
-- 每人操控可自定义武器、护甲和能力的 Commander。
-- 新机制：每个 Commander 可带一支 Strike Force，最多 4 个 companion units。有限 deployment points，要在强化指挥官、额外单位和可部署防御之间取舍。
-- 分数三要素：清波速度、指挥官保持站立的时间、控制战场战略地点。地点提供可用于治疗受损小队的物资。
-- 每场给经验，解锁 wargear、能力和单位；重点是扩充配装选择，而非只加基础数值。
-- PLAION（2026-11-05）：单场 Commander 最多升到 30 级；上市有 5 位 Commander，代表四个阵营并包括 Blood Ravens 和 Dark Angels；更多以免费更新加入。
+**【官方】** 每人操控一名可自定义武器、护甲和能力的指挥官（Commander），并带一支 Strike Force。有限的 deployment points 要分给指挥官强化、额外单位和可部署防御。
+
+如何开始：先熟悉一位指挥官的配装，再约另外两人。社区整理的波次表可以对照，但不是官方手册。真名、波次和配装栏的缺口见 [尚未确认](not-yet-confirmed.md)。
+
+## 指挥官与同伴单位
+
+**【官方】**
+
+- 每位指挥官最多带 4 个 companion units。
+- PLAION（2026-11-05）：单场最多升到 30 级。上市有 5 位指挥官，代表四个阵营，并包括 Blood Ravens 和 Dark Angels。更多以免费更新加入。
+- 经验用来解锁 wargear、能力和单位，重点是多一些配装选择，不是只加基础数值。
+- 公开的官方页没有列出这 5 位的真名对照。
+
+**【第三方】** game.wiki 用职称列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss。
+
+**官方对第三方：** 官方写每位指挥官最多 4 个 companion units。game.wiki 则说预告片的配装画面只见 3 个单位栏。公开数字和预告画面不一致，进游戏后以实际配装栏为准。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://game.wiki/dawn-of-war-4/last-stand
 
-## 第三方（社区）／尚未确认
+## 波次与计分
 
-官方页未在正文公布五位上市 Commander 的真名对照。game.wiki 用职称列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss，并整理波次、配装栏和地图名 Crucible of Blood。该站亦指官方“最多 4 companion”与预告片配装画面见到 3 个单位栏并存。**【第三方】** 这些职称、波次、配装栏与地图名来自 game.wiki。官方“最多 4”与预告片 3 栏都列出，各自附有来源。本页不把其中一个当成已确认。
+**【官方】** 一场 20 波。分数看三件事：清波速度、指挥官保持站立的时间、战略地点的控制。地点会提供治疗受损小队的物资。
+
+**【第三方】** 波次表、配装栏和地图名 Crucible of Blood 是 game.wiki 的整理，不是官方手册。
 
 来源：https://game.wiki/dawn-of-war-4/last-stand
 
-## 新手入门
-
-**【官方】** 3 名玩家合作，撑过 20 波。每人操控可自定义武器、护甲与能力的 Commander，并可带一支最多 4 个 companion units 的 Strike Force。有限 deployment points，要在强化指挥官、额外单位与可部署防御之间取舍。分数来自清波速度、指挥官保持站立、控制治疗物资地点。Steam 简中译「背水一战」。怎样开始：先熟悉一个 Commander 的配装选择，再约队友；社区波次表不是官方手册。
-
-## 进阶／深度，以及冲突
-
-**【官方】** 经验解锁 wargear、能力与单位，重点是扩充配装选择而非只加基础数值。单场 Commander 最多升到 30 级。上市有 5 位 Commander，代表四个阵营并包括 Blood Ravens 与 Dark Angels；更多以免费更新加入。已见于公开页官方页**未**公布五位真名对照。
-
-**【官方】对【第三方】冲突：** 官方写每个 Commander 最多 4 个 companion units。**【第三方】** game.wiki 指预告片配装画面见到 3 个单位栏，并与官方「最多 4」并存。两个数字都列出，各自附有来源。本页不把其中一个当成已确认。
-
-来源（社区）：https://game.wiki/dawn-of-war-4/last-stand
-
 ## 开发者 AMA 补充（官方陈述，第三方转写）
 
-**【官方陈述，第三方转写】** AMA 2，Elliott：当时 Last Stand 的可玩指挥官数量会少于每派在小规模冲突／多人的 2–4 位，并打算上市后加入更多现有指挥官。Jan：Last Stand 不需要与战役一样符合 lore。**【官方对 AMA】** 较后官方页写上市有五位、覆盖四派并包括两个 Space Marine Chapter。两边并列，见 [开发者 AMA](developer-ama.md)。
+**【官方陈述，第三方转写】** AMA 2，Elliott：当时 Last Stand 的可玩指挥官会少于小规模冲突／多人里每阵营的 2–4 位，并打算上市后再加入现有指挥官。Jan：Last Stand 不必像战役那样符合 lore。
+
+**官方对AMA：** 较后的官方页写上市有 5 位，涵盖四个阵营，并包括两个 Space Marine Chapter。AMA 当时说的人数，和后来的上市名单不一样。细节见 [开发者 AMA（官方 Discord，Reddit 转写）](developer-ama.md)。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

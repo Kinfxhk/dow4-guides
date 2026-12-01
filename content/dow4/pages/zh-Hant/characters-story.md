@@ -7,46 +7,62 @@ updated: 2026-12-01
 
 # 人物與劇情關係
 
-> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
+> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是 [非官方粉絲攻略聲明](disclaimer.md)。
 
-本頁只寫官方已公開、而且不涉及結局的設定。社交媒體上流傳的結局或 Boss 劇透，本頁不收錄。
+本頁只寫官方已公開的開場設定，不寫結局。
 
 ## 時間與動機
 
-**【官方】與【官方】用字衝突。** 官方故事文寫約 200 年後於 *Dawn of War: Dark Crusade*。PLAION 行銷稿寫「數十年後」（decades later）。兩種官方用字都列出。本頁不選其中一句。以上是已引用的 KING Art、Deep Silver、PLAION 頁上的本作成遊官方故事用字。
+Great Rift 之後，Kronus 與部分 Blood Ravens 被隔開。Cyrus 與 Jonah 前往 Kronus，發現威脅整個子扇區的危險。時間和出發理由，官方頁上有兩種寫法。
 
-Great Rift 之後，Kronus 與部分 Blood Ravens 被隔開。Cyrus 與 Jonah 前往 Kronus：一篇官方文寫招募新 aspirants 以重建戰團，另一篇寫希望找到舊部。兩邊並列。他們發現威脅成個子扇區的危險。
+**【官方】** KING Art／Deep Silver 故事文把時間放在 *Dawn of War: Dark Crusade* 之後約 200 年。同一組官方文裡，前往 Kronus 的理由也有兩句：
+
+- 招募新 aspirants，重建戰團。
+- 希望找到舊部。
+
+**【官方】** PLAION 行銷稿寫 decades later（數十年後）。
+
+兩種時間、兩種出發理由，都是已引用頁上的本作故事用字。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 
-## 各方關係（開場）
+## 開場：誰和誰碰上
 
-軌道上，Blood Ravens 被 Warboss Gorgutz 的 Orks 伏擊，雙方墜落到地面。Beastboss Guzcutta 已在地面獵殺人類部隊。Adeptus Mechanicus 向深處探索，在沙下發現 Necron 複合體，先當成墓，再當成監獄——「關住什麼」官方賣關子。這個秘密影響 Orks 與 Mechanicus，並把 Necrons 引回 Kronus；Space Marines 則求生。
-
-Space Marines 與 Astra Militarum 四面受敵時，Dark Angels 回應求援。官方稱 Dawn of War 史上首次可在戰役中遊玩兩個 Space Marine Chapter，之後玩家在兩章之間作戰略選擇。
-
-官方強調：不是單純續寫前三作，而是有熟悉面孔的新史詩，與舊作有連結但是新故事。
-
-Blood Ravens Story Prologue 被官方稱為有「傳奇指揮官／英雄歸來」，**未點名**。官方文本沒有寫出他的名字。本頁不補上名字。
+- 軌道上，Blood Ravens 被 Warboss Gorgutz 的 Orks 伏擊，雙方墜到地面。
+- Beastboss Guzcutta 已在地面獵殺人類部隊。
+- Adeptus Mechanicus 向深處探索，在沙下發現 Necron 複合體。官方先寫成墓，再寫成監獄。「關住什麼」沒有寫出。
+- 這個秘密影響 Orks 與 Mechanicus，並把 Necrons 引回 Kronus。Space Marines 這時要做的是活下來。
+- Space Marines 與 Astra Militarum 四面受敵時，Dark Angels 回應求援。官方稱這是 Dawn of War 史上第一次能在戰役裡遊玩兩個 Space Marine Chapter，之後要在兩章之間作戰略選擇。
+- 官方對這則故事的定位：不是單純續寫前三作，而是一場有熟悉面孔的新史詩。和舊作有連結，但是新故事。
+- Blood Ravens Story Prologue 官方稱為傳奇指揮官／英雄歸來。正文沒有寫出他的名字。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
-## 新手入門：官方已點名角色（無結局）
+## 新手入門：官方已點名的人
 
-除開場關係外，官方深訪還確認：Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok，以及 Gorgutz／Guzcutta 在 Ork 線開首就對立。完整指揮官列表與拼法衝突見 [指揮官與裝備](commanders-equipment.md)。Blood Ravens Story Prologue 的「傳奇指揮官／英雄」**官方未點名**；官方文本沒有寫出他的名字。本頁不補上名字。
+開場之外，官方深訪還點了這些名字。職銜、能力與拼法對照見 [指揮官與裝備](commanders-equipment.md)。
 
-## 進階：局外 lore 對本作成遊故事
+- Adeptus Mechanicus：Potentia Delta-9、Sek-Ix-23
+- Necrons：Chronomancer Thothmek、Ahmnok
+- Orks：Gorgutz 與 Guzcutta 在 Ork 線一開始就對立
+- Blood Ravens Story Prologue 的傳奇指揮官／英雄：官方未點名
 
-以上時間與動機是**本作成遊官方故事**用字，出自已引用的 KING Art／Deep Silver 頁。這是已引用頁上的本作成遊官方故事用字。粉絲 wiki 不是官方 lore。
+## 進階：這部遊戲的故事，不是局外設定
 
-社交媒體上流傳的結局或 Boss 劇透，本頁不收錄。
+上面的時間與動機出自已引用的 KING Art／Deep Silver 頁，是這部遊戲的官方故事用字。粉絲 wiki 不是官方 lore。
 
-## 開發者 AMA：Lion、Guilliman、Angelos（官方陳述，第三方轉寫）
+## 開發者 AMA：Lion、Guilliman、Angelos
 
-**【官方陳述，第三方轉寫】** AMA 2，Jan Theysen：Great Rift 之後 Kronus 在 Segmentum Nihilus（轉寫原文拼法），從這個角度用 Lion 更合理；同時他們想選較少出現在遊戲的主要 Chapter，Dark Angels 最合理。提問者關於 Ultramar／Horus Heresy／Tau 殖民的前提**不是**官方答案。Elliott：Lion 只以有限、稀有方式出現。Jan：不想把 Gabriel Angelos 做成常規 Commander（可能過強）；Lion 同樣**不是** Commander，不能多人使用，只是戰役「特別嘉賓」，與 Gabriel 都超出普通 Commander 強度曲線。**序章文本沒有寫出這位英雄的名字。本頁不補上 Angelos。** 全文見 [開發者 AMA](developer-ama.md)。
+**【官方陳述，第三方轉寫】** AMA 2，Jan Theysen 與 Elliott。全文、日期，以及和較後官方深訪的對照，見 [開發者 AMA](developer-ama.md)。
+
+- Jan：Great Rift 之後，Kronus 在 Segmentum Nihilus（轉寫原文拼法）。從這個位置看，用 Lion 更合理。他們也想再加一個較少出現在遊戲裡、但仍是主要 Chapter 的選擇。考慮地點與銀河局勢，Dark Angels 最合理。
+- 提問裡的 Ultramar、Horus Heresy、Tau 殖民 Kronus，是提問者的前提，不是官方答案。
+- Elliott：Lion 只以有限、稀有的方式出現。
+- Jan：不想把 Gabriel Angelos 做成常規 Commander，因為可能過強。Lion 同樣不是 Commander，不能在多人使用，只是戰役裡的「特別嘉賓」。兩人都超出普通 Commander 的強度曲線。
+- 這段比較沒有把序章那位英雄叫成 Angelos。序章正文仍然沒有名字。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -6,18 +6,18 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-Every claim is marked **Official**, **Third-party**, or **Unconfirmed**. See [Source labels](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
+An independent fan guide. Claims are marked **Official**, **Third-party**, or **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). See the [Unofficial fan-guide disclaimer](disclaimer.md).
 
 ## Start here if you are new
 
-1. [Overview](overview.md) — what the game is, and which edition is on sale now
+1. [Overview](overview.md): what the game is, and which edition is on sale now
 2. [System requirements](system-reqs.md) and [Release and editions](release-editions.md)
-3. [How to play (core rules)](gameplay-basics.md) — resource points, capturing, faction cores
-4. [Characters and story](characters-story.md) — no endings; then the recommended order on [Campaign](campaign.md) (third-party; see labels there)
-5. [Factions](factions.md) — read the beginner section first, then the advanced section
+3. [How to play (core rules)](gameplay-basics.md): resource points, capturing, faction cores
+4. [Characters and story](characters-story.md): endings are not on that page. The suggested campaign order is on [Campaign](campaign.md) (third-party; see the labels there)
+5. [Factions](factions.md): read the beginner section first, then the advanced section
 6. [Controls and hotkeys](controls.md)
 
-After that, go to Last Stand, Skirmish / multiplayer, and the Painter. The other pages are in the sidebar.
+After that, go to Last Stand, Skirmish / multiplayer, and Army Painter. The other pages are in the sidebar.
 
 ## DoW IV pages
 

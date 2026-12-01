@@ -7,6 +7,16 @@ updated: 2026-12-01
 
 # Source labels
 
-**Official** = a page from Games Workshop, Warhammer Community, official Black Library text, KING Art, Deep Silver, a PLAION press release, the Steam store, or an in-game / official manual. **Third-party** = press previews or reviews, wikis, fan sites, Reddit, or X. **Unconfirmed** = not in a public source, or not confirmed. If official sources disagree, or official and third-party disagree, both are shown side by side. Differences between wider 40K lore and this game’s official story are flagged; a fan wiki is not treated as official lore unless it is the GW text.
+**Official** means a page from Games Workshop, Warhammer Community, official Black Library text, KING Art, Deep Silver, a PLAION press release, the Steam store, or an in-game / official manual.
 
-**To research**, **To verify**, and **To file** are statuses of claims. They are not Official or Third-party. **To research** means a lead exists and has not been investigated. **To verify** means the claim is recorded and has a source, but it is not confirmed by an official source or a second independent source. **To file** means the material is useful and is not yet written into the right section. These sentences are claims, not facts.
+**Third-party** means a press preview or review, a wiki, a fan site, Reddit, or X.
+
+**Unconfirmed** means it is not in a public source, or it has been seen and not confirmed. If official sources disagree, or an official source and a third-party source disagree, both are shown with their URLs. Wider 40K lore and this game's story are kept separate. A fan wiki is not treated as official lore when the Games Workshop text is not public.
+
+Three further statuses sit under unconfirmed claims. They are not Official or Third-party.
+
+| Status | Meaning |
+|---|---|
+| **To research** | A lead exists, and it has not been checked |
+| **To verify** | The claim has a source, and it is not yet confirmed by an official source or a second independent source |
+| **To file** | The material is useful, and it is not yet written into the right section |

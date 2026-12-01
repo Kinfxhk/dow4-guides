@@ -7,78 +7,154 @@ updated: 2026-12-01
 
 # 勢力
 
-> ラベル：**公式**／**第三者**／**未確認**。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
+> ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは [非公式ファンガイドに関する免責](disclaimer.md) です。
 
-**状態：主に公式資料。各主張には公式／第三者／未確認のラベルを付けます。** 対人向けの助言は公式サイトの設計意図であり、後のバランス更新を保証するものではありません。
+公式が示す対等な勢力は4つです。Dark Angels は Space Marines のプレイ可能な下位勢力であり、第5の対等勢力ではありません。Astra Militarum はプロローグに登場します。
 
-公式の対等な勢力は4つです。Dark Angels は Space Marines のプレイ可能な下位勢力であり、第5の対等勢力ではありません。Astra Militarum はプロローグに登場します。キャンペーンとマルチは別にバランスされ、公式は物語上の理由でキャンペーンのユニットを強くできると述べています。
+キャンペーンとマルチは別にバランスされます。公式は、物語上の必要があればキャンペーンのユニットを強くできると述べています。下の対人向けの注意は公式サイトの設計意図であり、後のバランス更新の保証ではありません。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv 
+始め方は [遊び方（基本ルール）](gameplay-basics.md)。[キャンペーン](campaign.md) の推奨順はプレビューとレビューのもので、公式の必須ルートではありません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 
 ## Space Marines（Blood Ravens と Dark Angels）
 
-公式：精鋭で高価、一対一では有利になりやすい。強化と戦場での補充を行い、必要なら撤退。要塞で地点を守り、Reserves と Thunderhawk Relay で再配置。相手は複数の交戦に分散させ、効率よく消耗させ、特に Power の資源点を奪うべき、とあります。
+精鋭で高価。一対一では有利になりやすい。二つの Chapter は多くのユニットを共有し、差は主に指揮官です。
 
-公式ストーリー記事：柔軟な戦闘の Blood Ravens か、衝撃を重視し Deathwing（遅く重いが、パワーフィストで大型を解体）と Ravenwing（ヒットアンドラン）の精鋭を持つ Dark Angels を選べます。両 Chapter は多くのユニットを共有し、差は主に指揮官です。Astoran はターミネーター装甲で Deathwing を率い、Ezrael は Ravenwing のバイクで突撃します。
+### 強み
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv 
+- 強化と、戦場での補充。
+- 要塞で地点を守る。
+- Reserves と Thunderhawk Relay で再配置する。
+- 勝てない戦闘からは撤退する。
+
+### 中核の仕組み
+
+- ユニットは軌道上の予備から Drop Pod で展開します。Thunderhawk Relay で再び動かせ、大きな地図で特に効きます。
+- Infiltrators と Eliminators は距離を保てばステルスになれます。一方は確保、一方は狙撃です。
+- 各指揮官に固有の Stratagem があります。深掘りは Orbital Strike をゲーム中でも屈指の強さかもしれないとし、Thunderhawk Bombing Run にも触れます。
+
+### 対するとき
+
+複数の交戦に分散させ、効率よく消耗させ、資源点、特に Power を奪います。
+
+### 二つの Chapter
+
+**【公式】** 柔軟な Blood Ravens か、衝撃を重視する Dark Angels を選べます。
+
+- Blood Ravens は旧来の募集世界に戻り、戦力が足りません。任務は小さめの衝突、敵後の偵察、精密打撃に寄ります。
+- Dark Angels はなお「終末級」の火力を持ち、任務もそれを反映します。Deathwing は遅く、罰が重い。パワーフィストで大型を崩します。Ravenwing はヒットアンドランです。
+- Astoran はターミネーター装甲で Deathwing を率い、Ezrael は Ravenwing のバイクで突撃します。
+- 指揮官は4人で、他勢力より多いです。Cyrus は潜伏／遠隔、Jonah はサイキック、Ezrael は Raider-pattern bike、Astoran は遅めの Terminator 一人軍隊。詳細は [指揮官と装備](commanders-equipment.md)。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## Orks
 
-公式：物量と絶え間ない攻勢。基地を広げ、拠点を複数置き、Waaagh! Banners を多く建てる。Orks の Stratagems は無料。個々のユニット（とくに射撃）は最大の強みではない。建物は武装しているが比較的破壊しやすい。
+物量と、絶え間ない攻勢。個々のユニット、とくに射撃は強みではありません。
+
+### 強み
+
+- 数と、押し続ける攻撃。
+- Stratagems は無料。
+- 建物は武装しています。
+
+### 中核の仕組み
+
+- 基地を広げ、拠点を複数置き、Waaagh! Banners を多く建てます。
+- **【公式】** 深掘りの Waaagh! は、場の Ork 数と撃破で溜まるメーターです。自分で発動し、戦闘ユニットがより強い状態になります。タイミングが重要です。
+- ユニットと建物は最安級です。迷ったら建て増し、次の拡張を計画します。
+- Veterancy は比較的早く、武器の解除とモデルの増加も早めです。
+- Gorgutz は Mega Armour を着て、遅く強い。「I'm Out of Here」でテレポートし、Gretchin が爆弾を残します。
+- Guzcutta は実質2ユニット一体です。キャンペーン後半に、乗れる Squigosaur が解除されます。
+
+### 対するとき
+
+個々のユニット、とくに射撃は強みではありません。建物は武装していますが、比較的壊しやすいです。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 
 ## Adeptus Mechanicus
 
-公式および Steam 紹介：シリーズ初登場。Steam は繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카니쿠스」。序盤に Noosphere Network を築き、重要な資源点へ伸ばす。Noosphere Level が研究と強化を解放。Cogitator Relays を守れ、とあります。公式は「生産量で勝てない」と注意します。
+シリーズ初登場。比較的速く、遠距離に強い。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv 
+Steam の表記は、繁体字「機械修會」、簡体字「机械修会」、日本語「帝国技術局（アデプトゥス・メカニカス）」、韓国語「아뎁투스 메카니쿠스」です。
+
+### 強み
+
+- 遠距離の火力と、生産量。公式が相手に向ける注意は、生産量では勝てない、です。
+- Noosphere のレベルが上がると、範囲内のユニットは強く、安く作れます。
+
+### 中核の仕組み
+
+- 序盤に Noosphere Network を築き、重要な資源点へ伸ばします。Noosphere Level が研究と強化を解放します。
+- Cogitator Relays を守ります。
+- Ruststalkers が近接に誘い、Skitarii Rangers が距離を取って撃ちます。
+- Knight Castellan は House Raven 経由で、Drop Keeps から入場します。
+- Void Shield：敵は歩いて入れるが、外から撃ち込めない。味方は歩いて出られます。
+- Auger Vision は、霧の中の不完全な活動ヒートマップです。
+- 指揮官は [指揮官と装備](commanders-equipment.md)。
+
+### 対するとき
+
+生産量で勝とうとしないこと。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://store.steampowered.com/app/2272360/?l=japanese
+https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 
 ## Necrons
 
-公式：死すべき肉体を機械的優位と引き換えにし、約6,000万年の眠りから目覚めます。耐久と Resurrection Galleries で損失を回復。Power Matrix を進め、その中で戦う。中終盤は転位で遅さを補う。傷つけるだけでなく、集中砲火で撃破せよ、とあります。シリーズでは Dark Crusade 以来のプレイアブル復帰です。
+死すべき肉体を機械的優位と引き換えにし、約6,000万年の眠りから目覚めます。シリーズでは Dark Crusade 以来のプレイアブル復帰です。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv 
+### 強み
+
+- 耐久。戦闘から離れると回復し、Power Matrix 上では回復が速く、より耐えます。
+- Resurrection Galleries は、選んだ種別の撃破分を無償で戻せます。
+
+### 中核の仕組み
+
+- Tomb Citadel は、アップグレード可能な指揮と生産の中核です。
+- 多くの建物は Power Matrix 上にしか置けず、建物は Matrix を広げます。大きいほど Dominion が増えます。
+- 中終盤は転位で遅さを補います。Canoptek Spyders は地図のどこにでも Tomb Pylons を置けます。新しい Matrix であり、Tomb Citadel から来るユニットの転送先でもあります。
+- Stratagem Translocation Science は、最大5ユニットを見える位置へ送ります。
+- Monolith の Eternity Gate は、予備隊の出口になり得ます。
+- Scarabs は安く、比較的速く、遠隔を近接で縛れます。Deathmarks は指揮官と精鋭を狙います。
+
+### 対するとき
+
+集中砲火で撃破します。傷つけるだけでは足りません。半壊の Necron は、離脱後の回復と Resurrection Galleries で戻ってきます。
+
+深掘りの原文は今も September 17th と書いており、日程は古いです。上の仕組みの記述は、その日付では変わりません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
+https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
 ## 初心者向け
 
-このページは、まず公式に確認できた4勢力の位置づけを述べ、その後に上級の深掘りへ進みます。対人向けの助言は公式サイトの設計意図であり、後のバランス更新を**保証しません**。始め方：[遊び方](gameplay-basics.md) を読み、続けて [キャンペーン](campaign.md) の推奨順を見てください。その順序は**第三者**であり、公式の必須ルートではありません。
+上の強み、中核の仕組み、対するときを読んでから、最初のキャンペーンを決めてください。[キャンペーン](campaign.md) の推奨順はプレビューとレビューのものです。
 
-## 上級／深入り（公式の深掘り）
+開幕で各勢力が何をしているかは [登場人物と物語](characters-story.md)。
 
-### Orks（公式の深掘り）
+## 上級／深入り
 
-**【公式】** Waaagh! は場の Ork 数と撃破で溜まるメーターのように描かれ、発動すると戦闘ユニットがより強い状態になり、タイミングが重要です。ユニットと建物は最安級。迷ったら建て増し、次の拡張を計画します。Veterancy は比較的早く、武器解除とモデル増加も早めです。Gorgutz は Mega Armour を着て遅く強い。「I'm Out of Here」でテレポートし、Gretchin が爆弾を残します。Guzcutta は実質2ユニット一体で、キャンペーン後半に乗れる Squigosaur が解除されます。
+上の「中核の仕組み」には、公式の深掘りをすでに入れています。勢力をまたいで見落としやすい点だけ足します。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
+- キャンペーンとマルチは別にバランスされます。物語が必要なら、ユニットはキャンペーンでより強くなり得ます。キャンペーンの手応えを、マルチの強さとして読まないでください。
+- Space Marines の再配置は Drop Pod と Thunderhawk Relay であり、建造できる輸送ではありません。2025年10月の AMA が「当時、建造可能な輸送はなかった」と述べた文と並べます。詳細は [開発者 AMA](developer-ama.md)。
+- 後の公式 Ork 深掘りは Stratagems を無料とし、自分で発動する Waaagh! メーターを書きます。2025年10月の AMA は、特定の閾値と重いクールダウンです。二つの公式の文言は AMA のページに日付つきで並びます。
+- **【未確認】** 公式は、完全なユニット相性表も開幕のビルド順も公開していません。
 
-### Adeptus Mechanicus（公式の深掘り）
+## 開発者 AMA：経済と戦闘の規則
 
-**【公式】** 比較的速く、遠距離に強い。Ruststalkers が近接に誘い、Skitarii Rangers が距離を取って撃つ。Knight Castellan は House Raven 経由で Drop Keeps から入場。Void Shield：敵は歩いて入れるが外から撃ち込めず、味方は歩いて出られる。Noosphere の建物が増えるとレベルが上がり、範囲内のユニットは強く安く作れる。Auger Vision は霧の中の不完全な活動ヒートマップ。指揮官は [指揮官と装備](commanders-equipment.md)。
+経済、Waaagh! の閾値とクールダウン、Necron の領域、Armour 対 Armour Penetration、ステルス探知、士気なし、近接拘束、サブ勢力の非対称がどこまでかは [開発者 AMA](developer-ama.md)。
 
-出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
+- AMA 1：2025-10-02（香港時間）
+- AMA 2：2025-12-11（香港時間）
 
-### Necrons（公式の深掘り）
-
-**【公式】** Tomb Citadel はアップグレード可能な指揮／生産の中核。多くの建物は Power Matrix 上にしか置けず、建物は Matrix を広げる。大きいほど Dominion が増える。Matrix 上のユニットは回復が速く耐久も上がる（もともと戦闘離脱後に回復する）。Resurrection Galleries は優先するユニット種別を選び、その種別の撃破分を無償で戻せる。Scarabs は安く比較的速く、遠隔を近接で縛れる。Deathmarks は指揮官と精鋭を狙う。Canoptek Spyders は地図のどこにでも Tomb Pylons を置ける（新しい Matrix であり、Tomb Citadel からの入場ユニットの転送先にもなる）。Stratagem Translocation Science は最大5ユニットを見える位置へ送る。Monolith の Eternity Gate は予備隊の出口になり得る。当該記事は今なお September 17th と書いており日程は古いが、以上の機制の記述自体は変わらない。
-
-出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
-
-### Space Marines（公式の深掘り）
-
-**【公式】** Blood Ravens は旧来の募集世界に戻り、戦力が足りない。任務は小さめの衝突、敵後の偵察、精密打撃に寄る。Dark Angels はなお「終末級」の火力を持ち、任務もそれを反映する。指揮官は4人（他勢力より多い）：Cyrus は潜伏／遠隔、Jonah はサイキックス、Ezrael は Raider-pattern bike、Astoran は遅めの Terminator 一人軍隊。Infiltrators と Eliminators は距離を保てばステルス状態になれる、一方は確保、一方は狙撃。ユニットは軌道上の予備から Drop Pod で展開し、Thunderhawk Relay で再配置できる（大きな地図で特に有用）。各指揮官に固有の Stratagem があり、記事は Orbital Strike をゲーム中でも屈指の強さかもしれないとし、Thunderhawk Bombing Run にも触れる。
-
-出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
-
-### 未確認
-
-**【未確認】** 公式は完全なユニット相性表や開幕ビルド順を公開していません。本ページは最適開幕を作りません。
-
-## 開発者 AMA 補足（公式発言、第三者の書き起こし）
-
-経済、Waaagh! の閾値／クールダウン、Necron の領域、Armour 対 Armour Penetration、ステルス探知、士気なし、近接拘束、サブ勢力の非対称の程度、および後の公式深掘りとの並記は [開発者 AMA](developer-ama.md) にまとめてあります（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA と後の公式深掘りは並べ、互いに置き換えません。
+後の公式深掘りで表現が違うときは、AMA のページが二つの言い方を日付つきで並べます。
