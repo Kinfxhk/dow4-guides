@@ -1,0 +1,1488 @@
+{
+  "updated": "2026-12-01",
+  "featured": [
+    {
+      "id": "necrons-royal-purple",
+      "faction": "necrons",
+      "code": "",
+      "parent_scheme": {
+        "zh-Hant": "薩雷赫（Szarekhan）",
+        "zh-Hans": "萨雷赫（Szarekhan）",
+        "en": "Szarekhan",
+        "ja": "ザレクハン（Szarekhan）",
+        "ko": "자레칸（Szarekhan）"
+      },
+      "title": {
+        "zh-Hant": "皇家電鍍紫 × 黃金 × 高斯綠",
+        "zh-Hans": "皇家电镀紫 × 黄金 × 高斯绿",
+        "en": "Royal Metallic Purple, Gold and Gauss Green",
+        "ja": "王家の電着パープル × ゴールド × ガウス・グリーン",
+        "ko": "왕실 전착 퍼플 × 골드 × 가우스 그린"
+      },
+      "summary": {
+        "zh-Hant": "採用色彩學「三元強撞色」原理（紫、綠、金）。毋須修改原裝綠色高斯光束，已能營造強烈視覺反差與領主級壓迫感。遠距視角下，高明度皇家紫仍可辨認為紫色，不致先沉入暗部。",
+        "zh-Hans": "采用色彩学「三元强撞色」原理（紫、绿、金）。无须修改原装绿色高斯光束，已能营造强烈视觉反差与领主级压迫感。远距视角下，高明度皇家紫仍可辨认为紫色，不致先沉入暗部。",
+        "en": "The scheme uses a triadic clash of purple, green and gold. The stock green Gauss beams stay unchanged, and already give a hard contrast plus a lordly, imposing read. At distance the royal purple keeps enough value to remain recognisable as purple, rather than sinking into shadow first.",
+        "ja": "紫、緑、金を強くぶつける三色の配色です。標準の緑色ガウス光束はそのまま残しても、強い視覚コントラストと領主級の威圧が出ます。遠景でも王家の紫は明度を保ち、影へ先に沈まず紫として読めます。",
+        "ko": "보라, 초록, 금의 삼원 강대비입니다. 기본 녹색 가우스 광선은 바꾸지 않아도 강한 시각 대비와 군주급 위압이 납니다. 원거리에서도 왕실 보라는 명도를 유지해, 그림자에 먼저 잠기지 않고 보라로 읽힙니다."
+      },
+      "material_note": {
+        "zh-Hant": "目標建議為紫甲金屬感 45%、平滑度 75%，以呈現電鍍質感。實機截圖測試為護甲 1 金屬感 100%、平滑度 59%；散射護盾 1 可搭配深青綠色。",
+        "zh-Hans": "目标建议为紫甲金属感 45%、平滑度 75%，以呈现电镀质感。实机截图测试为护甲 1 金属感 100%、平滑度 59%；散射护盾 1 可搭配深青绿色。",
+        "en": "The suggested target for the purple armour is 45% metallic and 75% smoothness, for a plated finish. The in-game screenshot test used 100% metallic and 59% smoothness on Armour 1. Dispersion Shield 1 can instead take a deep teal-green.",
+        "ja": "紫装甲の目標は金属感 45%、平滑度 75% で、電着の質感を狙います。実機スクリーンショットのテストでは装甲 1 が金属感 100%、平滑度 59% でした。分散シールド 1 は深青緑にしてもよいです。",
+        "ko": "보라 장갑의 목표는 금속감 45%, 평활도 75%로, 전착 질감을 노립니다. 실기 스크린샷 테스트에서는 장갑 1이 금속감 100%, 평활도 59%였습니다. 분산 방패 1은 깊은 청록을 써도 됩니다."
+      },
+      "materials": [
+        {
+          "label": {
+            "zh-Hant": "紫甲推薦目標",
+            "zh-Hans": "紫甲推荐目标",
+            "en": "Purple armour target",
+            "ja": "紫装甲目標値",
+            "ko": "보라 장갑 목표"
+          },
+          "metallic": 45,
+          "smoothness": 75,
+          "emission": 0
+        },
+        {
+          "label": {
+            "zh-Hant": "截圖實測（護甲 1）",
+            "zh-Hans": "截图实测（护甲 1）",
+            "en": "Screenshot test (Armour 1)",
+            "ja": "実機テスト（装甲 1）",
+            "ko": "스크린샷 실측(장갑 1)"
+          },
+          "metallic": 100,
+          "smoothness": 59,
+          "emission": 0
+        }
+      ],
+      "images": [
+        {
+          "file": "necrons-royal-purple-void-dragon.jpg",
+          "caption": {
+            "zh-Hant": "虛空巨龍星神碎片（Shard of the Void Dragon）",
+            "zh-Hans": "虚空巨龙星神碎片（Shard of the Void Dragon）",
+            "en": "Shard of the Void Dragon",
+            "ja": "ヴォイド・ドラゴンの破片（Shard of the Void Dragon）",
+            "ko": "보이드 드래곤의 파편（Shard of the Void Dragon）"
+          }
+        },
+        {
+          "file": "necrons-royal-purple-stalker.jpg",
+          "caption": {
+            "zh-Hant": "三聖追獵者（Triarch Stalker）",
+            "zh-Hans": "三圣追猎者（Triarch Stalker）",
+            "en": "Triarch Stalker",
+            "ja": "トライアーク・ストーカー（Triarch Stalker）",
+            "ko": "트라이아크 스토커（Triarch Stalker）"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "slot": {
+            "zh-Hant": "護甲 1",
+            "zh-Hans": "护甲 1",
+            "en": "Armour 1",
+            "ja": "装甲 1",
+            "ko": "장갑 1"
+          },
+          "hex": "#6D28D9",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "高顯色皇家紫。維持足夠明度，遠距視角仍可清晰辨識紫色。",
+            "zh-Hans": "高显色皇家紫。维持足够明度，远距视角仍可清晰辨识紫色。",
+            "en": "High-chroma royal purple. Value stays high enough that the purple still reads clearly at distance.",
+            "ja": "高彩度の王家の紫です。明度を保つので、遠景でも紫として明確に読めます。",
+            "ko": "고채도 왕실 보라입니다. 명도를 충분히 유지해, 원거리에서도 보라로 분명히 읽힙니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "護甲 2",
+            "zh-Hans": "护甲 2",
+            "en": "Armour 2",
+            "ja": "装甲 2",
+            "ko": "장갑 2"
+          },
+          "hex": "#3B1278",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "深暗影紫，用於裝甲分層。薩雷赫母方案在基本面板不顯示此格。",
+            "zh-Hans": "深暗影紫，用于装甲分层。萨雷赫母方案在基本面板不显示此格。",
+            "en": "Deep shadow purple, for armour layering. The Szarekhan parent scheme does not show this slot on the basic painter.",
+            "ja": "深い影紫です。装甲の階層分けに使います。ザレクハン母案は基本パネルにこの枠を出しません。",
+            "ko": "깊은 그림자 보라입니다. 장갑 층을 나누는 데 씁니다. 자레칸 모방안은 기본 패널에 이 칸을 보여 주지 않습니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "散射護盾 1",
+            "zh-Hans": "散射护盾 1",
+            "en": "Dispersion Shield 1",
+            "ja": "分散シールド 1",
+            "ko": "분산 방패 1"
+          },
+          "hex": "#6D28D9",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "可隨主甲採用皇家紫，亦可如截圖實測改配深青綠。",
+            "zh-Hans": "可随主甲采用皇家紫，也可如截图实测改配深青绿。",
+            "en": "Match the royal purple of the main armour, or switch to deep teal-green as in the screenshot test.",
+            "ja": "主装甲に合わせて王家の紫にするか、実機テストのように深青緑へ替えてもよいです。",
+            "ko": "주 장갑에 맞춰 왕실 보라를 쓰거나, 스크린샷 실측처럼 깊은 청록으로 바꿔도 됩니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "主要（骨架）",
+            "zh-Hans": "主要（骨架）",
+            "en": "Primary (Skeleton)",
+            "ja": "主要（骨格）",
+            "ko": "주요（골격）"
+          },
+          "hex": "#1B1824",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "偏紫的極深黑鐵。把骨架壓進暗部，讓外甲的皇家紫先被讀到。",
+            "zh-Hans": "偏紫的极深黑铁。把骨架压进暗部，让外甲的皇家紫先被读到。",
+            "en": "Purple-biased near-black iron. It pushes the skeleton into shadow so the royal purple armour reads first.",
+            "ja": "紫寄りの極深黒鉄です。骨格を暗部へ沈め、外装の王家の紫を先に読ませます。",
+            "ko": "보라 기운의 극딥 흑철입니다. 골격을 암부로 눌러, 외장의 왕실 보라가 먼저 읽히게 합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "次要（關節）",
+            "zh-Hans": "次要（关节）",
+            "en": "Secondary (Joints)",
+            "ja": "副次（関節）",
+            "ko": "보조（관절）"
+          },
+          "hex": "#4B465C",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "冷暗銀。與極深黑鐵拉開關節層次，避免整具骨架糊成一塊。",
+            "zh-Hans": "冷暗银。与极深黑铁拉开关节层次，避免整具骨架糊成一块。",
+            "en": "Cool dark silver. It separates the joints from the near-black iron so the skeleton does not read as one mass.",
+            "ja": "冷たい暗銀です。極深黒鉄との間に関節の階層を作り、骨格が一塊に見えるのを避けます。",
+            "ko": "차가운 암은입니다. 극딥 흑철과 관절 층을 벌려, 골격 전체가 한 덩어리로 보이지 않게 합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "頭部 1",
+            "zh-Hans": "头部 1",
+            "en": "Head 1",
+            "ja": "頭部 1",
+            "ko": "머리 1"
+          },
+          "hex": "#E5B84B",
+          "alt_hex": "#EAE6F2",
+          "note": {
+            "zh-Hant": "黃金骷髏面罩。若要更冷的反差，可改用冰白骷髏。",
+            "zh-Hans": "黄金骷髅面罩。若要更冷的反差，可改用冰白骷髅。",
+            "en": "Gold skull mask. For a colder contrast, switch to an ice-white skull.",
+            "ja": "黄金の頭蓋面です。より冷たい対比が要るなら、氷白の頭蓋へ替えます。",
+            "ko": "금색 해골 가면입니다. 더 차가운 대비가 필요하면 얼음빛 백색 해골로 바꿉니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "第四",
+            "zh-Hans": "第四",
+            "en": "Quaternary",
+            "ja": "第4",
+            "ko": "네 번째"
+          },
+          "hex": "#E5B84B",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "亮黃金重點飾紋，作為紫甲與綠光束之外的金色一極。",
+            "zh-Hans": "亮黄金重点饰纹，作为紫甲与绿光束之外的金色一极。",
+            "en": "Bright gold accent trim. It is the gold pole beside the purple armour and the green beams.",
+            "ja": "明るい黄金の重点紋様です。紫装甲と緑の光束に対する、金色の一極です。",
+            "ko": "밝은 금색 강조 장식입니다. 보라 장갑과 녹색 광선 옆의 금색 축입니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 1",
+            "zh-Hans": "细节 1",
+            "en": "Detail 1",
+            "ja": "ディテール 1",
+            "ko": "디테일 1"
+          },
+          "hex": "#E5B84B",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "亮黃金徽章，與第四格同一金色，避免飾件各自為政。",
+            "zh-Hans": "亮黄金徽章，与第四格同一金色，避免饰件各自为政。",
+            "en": "Bright gold insignia, the same gold as Quaternary, so the ornaments stay in one family.",
+            "ja": "明るい黄金の徽章です。第4枠と同じ金に揃え、装飾がばらけるのを防ぎます。",
+            "ko": "밝은 금색 휘장입니다. 네 번째 칸과 같은 금으로 맞춰, 장식이 흩어지지 않게 합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 2",
+            "zh-Hans": "细节 2",
+            "en": "Detail 2",
+            "ja": "ディテール 2",
+            "ko": "디테일 2"
+          },
+          "hex": "#8F6A28",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "古銅輔助金屬件，比亮金暗一級，用來承接管線與次要飾件。",
+            "zh-Hans": "古铜辅助金属件，比亮金暗一级，用来承接管线与次要饰件。",
+            "en": "Antique bronze for secondary metalwork. One step darker than the bright gold, for pipes and lesser fittings.",
+            "ja": "古銅の補助金属です。明るい金より一段暗く、配管や副次の金具に使います。",
+            "ko": "고동색 보조 금속입니다. 밝은 금보다 한 단계 어둡게, 배관과 부차 장식에 씁니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 3",
+            "zh-Hans": "细节 3",
+            "en": "Detail 3",
+            "ja": "ディテール 3",
+            "ko": "디테일 3"
+          },
+          "hex": "#B8B4C7",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "銀灰機械亮部，只用於螺絲與小件高光，不與黃金搶主調。",
+            "zh-Hans": "银灰机械亮部，只用于螺丝与小件高光，不与黄金抢主调。",
+            "en": "Silver-grey mechanical highlights, only for screws and small catches, so they do not compete with the gold.",
+            "ja": "銀灰の機械ハイライトです。ねじと小部品の明部だけに使い、黄金の主調を奪わないようにします。",
+            "ko": "은회색 기계 하이라이트입니다. 나사와 소부품 명부에만 써서, 금색 주조와 경쟁하지 않게 합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "武器 1",
+            "zh-Hans": "武器 1",
+            "en": "Weapon 1",
+            "ja": "武器 1",
+            "ko": "무기 1"
+          },
+          "hex": "#16141C",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "深黑槍身，用來襯托原裝綠色高斯能量，不另改光束顏色。",
+            "zh-Hans": "深黑枪身，用来衬托原装绿色高斯能量，不另改光束颜色。",
+            "en": "Near-black gun body. It sets off the stock green Gauss energy without recolouring the beam.",
+            "ja": "深い黒の銃身です。光束の色は変えず、標準の緑ガウス・エネルギーを引き立てます。",
+            "ko": "깊은 흑색 총신입니다. 광선 색은 바꾸지 않고, 기본 녹색 가우스 에너지를 받칩니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "necrons-olive-brass",
+      "faction": "necrons",
+      "code": "",
+      "parent_scheme": {
+        "zh-Hant": "薩雷赫（Szarekhan）",
+        "zh-Hans": "萨雷赫（Szarekhan）",
+        "en": "Szarekhan",
+        "ja": "ザレクハン（Szarekhan）",
+        "ko": "자레칸（Szarekhan）"
+      },
+      "title": {
+        "zh-Hant": "戰術軍綠 × 舊化黃銅",
+        "zh-Hans": "战术军绿 × 旧化黄铜",
+        "en": "Tactical Olive Drab and Weathered Brass",
+        "ja": "戦術オリーブドラブ × 風化真鍮",
+        "ko": "전술 올리브 드랩 × 풍화 황동"
+      },
+      "summary": {
+        "zh-Hant": "以消光戰術軍綠與叢林暗綠塑造硬派重裝甲質感，搭配沙漠骨白頭骨與舊化軍用黃銅，營造寫實戰損風格。暖調暗鐵骨架比冷銀更襯軍綠，整體呈現野戰重裝，而不是典禮甲。",
+        "zh-Hans": "以消光战术军绿与丛林暗绿塑造硬派重装甲质感，搭配沙漠骨白头骨与旧化军用黄铜，营造写实战损风格。暖调暗铁骨架比冷银更衬军绿，整体呈现野战重装，而不是典礼甲。",
+        "en": "Matte tactical olive drab and jungle dark green give a hard, heavy-armour read. Desert bone skulls and weathered military brass push a realistic, battle-worn finish. A warm near-black iron skeleton supports the olive better than cold silver, so the army reads as field armour rather than parade plate.",
+        "ja": "つやを抑えた戦術オリーブとジャングルの暗緑で、硬い重装甲の質感を作ります。砂漠の骨色頭蓋と風化した軍用真鍮を合わせ、写実的な戦損の印象にします。暖色寄りの暗鉄骨格は冷たい銀より軍緑に合い、儀仗甲ではなく野戦重装として読めます。",
+        "ko": "무광 전술 올리브와 정글 암록으로 단단한 중장갑 질감을 만듭니다. 사막 골색 두개골과 풍화된 군용 황동을 더해 사실적인 전투 손상 인상을 냅니다. 따뜻한 암철 골격은 차가운 은보다 군록에 어울려, 의장 갑옷이 아닌 야전 중장으로 읽힙니다."
+      },
+      "material_note": {
+        "zh-Hant": "薩雷赫母方案在基本塗裝面板共有 10 個色格，不含護甲 2。實機截圖測試：護甲 1 金屬感 100%、平滑度 49%；第四黃銅格金屬感 89%、平滑度 59%。",
+        "zh-Hans": "萨雷赫母方案在基本涂装面板共有 10 个色格，不含护甲 2。实机截图测试：护甲 1 金属感 100%、平滑度 49%；第四黄铜格金属感 89%、平滑度 59%。",
+        "en": "The Szarekhan parent scheme exposes 10 colour slots on the basic painter, and does not include Armour 2. Screenshot test: Armour 1 at 100% metallic and 49% smoothness; the quaternary brass slot at 89% metallic and 59% smoothness.",
+        "ja": "ザレクハン母案は基本塗装パネルに 10 色枠を出し、装甲 2 は含みません。実機テストでは装甲 1 が金属感 100%、平滑度 49%、第4の真鍮枠が金属感 89%、平滑度 59% でした。",
+        "ko": "자레칸 모방안은 기본 도색 패널에 색 칸 10개를 보여 주며, 장갑 2는 포함하지 않습니다. 실기 테스트에서 장갑 1은 금속감 100%, 평활도 49%이고, 네 번째 황동 칸은 금속감 89%, 평활도 59%였습니다."
+      },
+      "materials": [
+        {
+          "label": {
+            "zh-Hant": "截圖實測（護甲 1 軍綠）",
+            "zh-Hans": "截图实测（护甲 1 军绿）",
+            "en": "Screenshot test (Armour 1 Olive)",
+            "ja": "実機テスト（装甲 1 軍緑）",
+            "ko": "스크린샷 실측(장갑 1 올리브)"
+          },
+          "metallic": 100,
+          "smoothness": 49,
+          "emission": 0
+        },
+        {
+          "label": {
+            "zh-Hant": "截圖實測（第四 黃銅）",
+            "zh-Hans": "截图实测（第四 黄铜）",
+            "en": "Screenshot test (Quaternary Brass)",
+            "ja": "実機テスト（第4 真鍮）",
+            "ko": "스크린샷 실측(네 번째 황동)"
+          },
+          "metallic": 89,
+          "smoothness": 59,
+          "emission": 0
+        }
+      ],
+      "images": [
+        {
+          "file": "necrons-olive-brass-chronomancer.jpg",
+          "caption": {
+            "zh-Hant": "時間巫師（Chronomancer）",
+            "zh-Hans": "时间巫师（Chronomancer）",
+            "en": "Chronomancer",
+            "ja": "クロノマンサー（Chronomancer）",
+            "ko": "크로노맨서（Chronomancer）"
+          }
+        },
+        {
+          "file": "necrons-olive-brass-warrior.jpg",
+          "caption": {
+            "zh-Hant": "太空死靈武士（Necron Warrior）",
+            "zh-Hans": "太空死灵武士（Necron Warrior）",
+            "en": "Necron Warrior",
+            "ja": "ネクロン・ウォリアー（Necron Warrior）",
+            "ko": "네크론 워리어（Necron Warrior）"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "slot": {
+            "zh-Hant": "護甲 1",
+            "zh-Hans": "护甲 1",
+            "en": "Armour 1",
+            "ja": "装甲 1",
+            "ko": "장갑 1"
+          },
+          "hex": "#3D4A35",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "啞面戰術軍綠（Olive Drab），呈現硬派裝甲質感。",
+            "zh-Hans": "哑面战术军绿（Olive Drab），呈现硬派装甲质感。",
+            "en": "Matte tactical olive drab, for a hard armour read.",
+            "ja": "つやを抑えた戦術オリーブドラブです。硬い装甲の質感にします。",
+            "ko": "무광 전술 올리브 드랩입니다. 단단한 장갑 질감으로 읽히게 합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "護甲 2",
+            "zh-Hans": "护甲 2",
+            "en": "Armour 2",
+            "ja": "装甲 2",
+            "ko": "장갑 2"
+          },
+          "hex": "#2A3324",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "叢林暗綠，拉開裝甲分層。基本面板僅特定母方案顯示此格。",
+            "zh-Hans": "丛林暗绿，拉开装甲分层。基本面板仅特定母方案显示此格。",
+            "en": "Jungle dark green, to separate armour layers. The basic painter shows this slot only on certain parent schemes.",
+            "ja": "ジャングルの暗緑です。装甲の階層を分けます。基本パネルでは、特定の母案だけがこの枠を出します。",
+            "ko": "정글 암록입니다. 장갑 층을 벌립니다. 기본 패널에서는 특정 모방안만 이 칸을 보여 줍니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "散射護盾 1",
+            "zh-Hans": "散射护盾 1",
+            "en": "Dispersion Shield 1",
+            "ja": "分散シールド 1",
+            "ko": "분산 방패 1"
+          },
+          "hex": "#3D4A35",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "與主外甲軍綠統一，呈現重裝防爆盾效果。",
+            "zh-Hans": "与主外甲军绿统一，呈现重装防爆盾效果。",
+            "en": "Unified with the main olive armour, so the shield reads as heavy blast plating.",
+            "ja": "主外装の軍緑に揃え、重装の防爆盾として読ませます。",
+            "ko": "주 외장 군록과 맞춰, 중장 방폭 방패로 읽히게 합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "主要（骨架）",
+            "zh-Hans": "主要（骨架）",
+            "en": "Primary (Skeleton)",
+            "ja": "主要（骨格）",
+            "ko": "주요（골격）"
+          },
+          "hex": "#2C2B29",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "暖調暗黑鐵，較冷銀更襯戰術軍綠。",
+            "zh-Hans": "暖调暗黑铁，较冷银更衬战术军绿。",
+            "en": "Warm near-black iron. It supports tactical olive better than cold silver.",
+            "ja": "暖色寄りの暗黒鉄です。冷たい銀より戦術オリーブに合います。",
+            "ko": "따뜻한 암흑철입니다. 차가운 은보다 전술 올리브에 어울립니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "次要（關節）",
+            "zh-Hans": "次要（关节）",
+            "en": "Secondary (Joints)",
+            "ja": "副次（関節）",
+            "ko": "보조（관절）"
+          },
+          "hex": "#56544F",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "舊化暖槍鐵，增添戰損的工業質感。",
+            "zh-Hans": "旧化暖枪铁，增添战损的工业质感。",
+            "en": "Weathered warm gun-iron, for a worn industrial joint read.",
+            "ja": "風化した暖色の銃鉄です。戦損した工業質感を足します。",
+            "ko": "풍화된 따뜻한 총철입니다. 전투로 닳은 산업 질감을 더합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "頭部 1",
+            "zh-Hans": "头部 1",
+            "en": "Head 1",
+            "ja": "頭部 1",
+            "ko": "머리 1"
+          },
+          "hex": "#CFC5B2",
+          "alt_hex": "#B58942",
+          "note": {
+            "zh-Hant": "沙漠骨白骷髏。亦可改用古黃銅，改為面罩質感。",
+            "zh-Hans": "沙漠骨白骷髅。也可改用古黄铜，改为面罩质感。",
+            "en": "Desert bone-white skull. Antique brass is the alternate, if a mask read is preferred.",
+            "ja": "砂漠の骨白頭蓋です。面の質感にするなら、代わりに古真鍮も使えます。",
+            "ko": "사막 골백 해골입니다. 가면 질감이 필요하면 고황동으로 바꿔도 됩니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "第四",
+            "zh-Hans": "第四",
+            "en": "Quaternary",
+            "ja": "第4",
+            "ko": "네 번째"
+          },
+          "hex": "#B58942",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "舊化軍用黃銅（Weathered Brass），較亮金沉穩。",
+            "zh-Hans": "旧化军用黄铜（Weathered Brass），较亮金沉稳。",
+            "en": "Weathered military brass. Steadier, and less bright, than parade gold.",
+            "ja": "風化した軍用真鍮です。明るい金より落ち着きます。",
+            "ko": "풍화된 군용 황동입니다. 밝은 금보다 가라앉습니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "武器 1",
+            "zh-Hans": "武器 1",
+            "en": "Weapon 1",
+            "ja": "武器 1",
+            "ko": "무기 1"
+          },
+          "hex": "#1F211E",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "消光軍用炭黑，用作高斯步槍槍身。",
+            "zh-Hans": "消光军用炭黑，用作高斯步枪枪身。",
+            "en": "Matte military charcoal for the Gauss rifle body.",
+            "ja": "つや消しの軍用炭黒です。ガウス・ライフルの銃身に使います。",
+            "ko": "무광 군용 차콜입니다. 가우스 소총 총신에 씁니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 1",
+            "zh-Hans": "细节 1",
+            "en": "Detail 1",
+            "ja": "ディテール 1",
+            "ko": "디테일 1"
+          },
+          "hex": "#B58942",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "與第四格統一的古黃銅徽記。",
+            "zh-Hans": "与第四格统一的古黄铜徽记。",
+            "en": "Antique brass insignia, unified with Quaternary.",
+            "ja": "第4枠と揃えた古真鍮の徽記です。",
+            "ko": "네 번째 칸과 맞춘 고황동 휘장입니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 2",
+            "zh-Hans": "细节 2",
+            "en": "Detail 2",
+            "ja": "ディテール 2",
+            "ko": "디테일 2"
+          },
+          "hex": "#7A5B32",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "深古銅與鏽銅管線，強化重機械的戰損味道。",
+            "zh-Hans": "深古铜与锈铜管线，强化重机械的战损味道。",
+            "en": "Deep antique bronze and rust-copper piping, to push a heavy, battle-worn machine read.",
+            "ja": "深い古銅と錆銅の配管です。重機械の戦損感を強めます。",
+            "ko": "깊은 고동과 녹동 배관입니다. 중기계의 전투 손상 느낌을 강화합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 3",
+            "zh-Hans": "细节 3",
+            "en": "Detail 3",
+            "ja": "ディテール 3",
+            "ko": "디테일 3"
+          },
+          "hex": "#8E8A80",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "暖鋼灰，提亮螺絲與液壓活塞細節。",
+            "zh-Hans": "暖钢灰，提亮螺丝与液压活塞细节。",
+            "en": "Warm steel grey, to lift screws and hydraulic pistons.",
+            "ja": "暖色の鋼灰です。ねじと油圧ピストンの細部を持ち上げます。",
+            "ko": "따뜻한 강회색입니다. 나사와 유압 피스톤 세부를 밝힙니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "necrons-starfleet-navy",
+      "faction": "necrons",
+      "code": "x-iIN8",
+      "parent_scheme": {
+        "zh-Hant": "諾沃赫（Novokh）",
+        "zh-Hans": "诺沃赫（Novokh）",
+        "en": "Novokh",
+        "ja": "ノヴォク（Novokh）",
+        "ko": "노보크（Novokh）"
+      },
+      "title": {
+        "zh-Hant": "星海黃金艦隊：深海軍藍 × 香檳金",
+        "zh-Hans": "星海黄金舰队：深海军蓝 × 香槟金",
+        "en": "Starfleet Gold Fleet: Deep Navy and Champagne Gold",
+        "ja": "星海黄金艦隊：深い海軍青 × シャンパンゴールド",
+        "ko": "성해 황금 함대: 깊은 해군 남색 × 샴페인 골드"
+      },
+      "summary": {
+        "zh-Hant": "以保留飽和度的深海軍藍配搭復古香檳金與冰銀白骷髏面罩，在暗色戰場地圖中依然辨識度極高，呈現海軍艦隊般的經典撞色。外甲壓過骨架，遠看先讀到藍與金，而不是整片金屬灰。",
+        "zh-Hans": "以保留饱和度的深海军蓝配搭复古香槟金与冰银白骷髅面罩，在暗色战场地图中依然辨识度极高，呈现海军舰队般的经典撞色。外甲压过骨架，远看先读到蓝与金，而不是整片金属灰。",
+        "en": "A saturated deep navy, antique champagne gold and an ice-silver skull mask stay readable on dark battlefield maps. The pairing is a classic naval-fleet contrast. Armour leads over the skeleton, so at range the eye hits blue and gold before a field of metal grey.",
+        "ja": "彩度を残した深い海軍青に、古風なシャンパンゴールドと氷銀の頭蓋面を合わせます。暗い戦場マップでも識別しやすく、海軍艦隊のような古典的な対比になります。外装が骨格より前に出るので、遠景では金属灰の面ではなく青と金が先に読めます。",
+        "ko": "채도를 남긴 깊은 해군 남색에 고풍 샴페인 골드와 얼음빛 은백 해골 가면을 맞춥니다. 어두운 전장 지도에서도 식별이 높고, 해군 함대 같은 고전적 대비가 납니다. 외장이 골격보다 앞에 나와, 원거리에서는 금속 회색 면보다 남색과 금이 먼저 읽힙니다."
+      },
+      "material_note": {
+        "zh-Hant": "諾沃赫母方案在基本面板完整提供 11 個色格，含護甲 2。各單位可靈活微調材質：冥工幽魂的護甲 1 採用 0% 金屬感與 36% 平滑度，以表現消光艦體；武士骨架的主要格採用 100% 金屬感與 66% 平滑度。",
+        "zh-Hans": "诺沃赫母方案在基本面板完整提供 11 个色格，含护甲 2。各单位可灵活微调材质：冥工幽魂的护甲 1 采用 0% 金属感与 36% 平滑度，以表现消光舰体；武士骨架的主要格采用 100% 金属感与 66% 平滑度。",
+        "en": "The Novokh parent scheme exposes all 11 basic-painter slots, including Armour 2. Materials can shift by unit: the Canoptek Wraith uses 0% metallic and 36% smoothness on Armour 1 for a matte hull, while the Necron Warrior primary skeleton uses 100% metallic and 66% smoothness.",
+        "ja": "ノヴォク母案は基本パネルに 11 色枠をすべて出し、装甲 2 も含みます。ユニットごとに材質を微調整できます。カノプテック・レイスの装甲 1 は金属感 0%、平滑度 36% で、つや消しの艦体にします。ネクロン・ウォリアーの主要骨格は金属感 100%、平滑度 66% です。",
+        "ko": "노보크 모방안은 기본 패널에 색 칸 11개를 모두 제공하며, 장갑 2도 포함합니다. 유닛마다 재질을 미세 조정할 수 있습니다. 카놉텍 레이스의 장갑 1은 금속감 0%, 평활도 36%로 무광 선체를 내고, 네크론 워리어의 주 골격은 금속감 100%, 평활도 66%입니다."
+      },
+      "materials": [
+        {
+          "label": {
+            "zh-Hant": "冥工幽魂（護甲 1）",
+            "zh-Hans": "冥工幽魂（护甲 1）",
+            "en": "Canoptek Wraith (Armour 1)",
+            "ja": "カノプテック・レイス（装甲 1）",
+            "ko": "카놉텍 레이스(장갑 1)"
+          },
+          "metallic": 0,
+          "smoothness": 36,
+          "emission": 0
+        },
+        {
+          "label": {
+            "zh-Hant": "毀滅者（武器 1）",
+            "zh-Hans": "毁灭者（武器 1）",
+            "en": "Heavy Destroyer (Weapon 1)",
+            "ja": "ヘヴィデストロイヤー（武器 1）",
+            "ko": "헤비 디스트로이어(무기 1)"
+          },
+          "metallic": 47,
+          "smoothness": 50,
+          "emission": 0
+        },
+        {
+          "label": {
+            "zh-Hant": "武士（主要骨架）",
+            "zh-Hans": "武士（主要骨架）",
+            "en": "Necron Warrior (Primary)",
+            "ja": "ネクロン・ウォリアー（主要）",
+            "ko": "네크론 워리어(주 색상)"
+          },
+          "metallic": 100,
+          "smoothness": 66,
+          "emission": 0
+        }
+      ],
+      "images": [
+        {
+          "file": "necrons-starfleet-navy-destroyer.jpg",
+          "caption": {
+            "zh-Hant": "洛克哈斯特重裝毀滅者（Lokhust Heavy Destroyer）",
+            "zh-Hans": "洛克哈斯特重装毁灭者（Lokhust Heavy Destroyer）",
+            "en": "Lokhust Heavy Destroyer",
+            "ja": "ロクハスト・ヘヴィ・デストロイヤー（Lokhust Heavy Destroyer）",
+            "ko": "로쿠스트 헤비 디스트로이어（Lokhust Heavy Destroyer）"
+          }
+        },
+        {
+          "file": "necrons-starfleet-navy-wraith.jpg",
+          "caption": {
+            "zh-Hant": "冥工幽魂（Canoptek Wraith）",
+            "zh-Hans": "冥工幽魂（Canoptek Wraith）",
+            "en": "Canoptek Wraith",
+            "ja": "カノプテック・レイス（Canoptek Wraith）",
+            "ko": "카놉텍 레이스（Canoptek Wraith）"
+          }
+        },
+        {
+          "file": "necrons-starfleet-navy-warrior.jpg",
+          "caption": {
+            "zh-Hant": "太空死靈武士（Necron Warrior）",
+            "zh-Hans": "太空死灵武士（Necron Warrior）",
+            "en": "Necron Warrior",
+            "ja": "ネクロン・ウォリアー（Necron Warrior）",
+            "ko": "네크론 워리어（Necron Warrior）"
+          }
+        }
+      ],
+      "slots": [
+        {
+          "slot": {
+            "zh-Hant": "護甲 1",
+            "zh-Hans": "护甲 1",
+            "en": "Armour 1",
+            "ja": "装甲 1",
+            "ko": "장갑 1"
+          },
+          "hex": "#16325C",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "深海軍藍。保留適度飽和度，暗色地圖上仍可清晰看見藍色。",
+            "zh-Hans": "深海军蓝。保留适度饱和度，暗色地图上仍可清晰看见蓝色。",
+            "en": "Deep navy. Saturation stays high enough that the blue still reads on a dark map.",
+            "ja": "深い海軍青です。彩度を適度に残すので、暗いマップでも青として明確に見えます。",
+            "ko": "깊은 해군 남색입니다. 채도를 적당히 남겨, 어두운 지도에서도 남색이 분명히 보입니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "護甲 2",
+            "zh-Hans": "护甲 2",
+            "en": "Armour 2",
+            "ja": "装甲 2",
+            "ko": "장갑 2"
+          },
+          "hex": "#0E203D",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "午夜海軍藍，塑造雙層裝甲的深淺層次。",
+            "zh-Hans": "午夜海军蓝，塑造双层装甲的深浅层次。",
+            "en": "Midnight navy, for a darker second armour layer.",
+            "ja": "真夜中の海軍青です。二層装甲の明暗を作ります。",
+            "ko": "한밤의 해군 남색입니다. 이중 장갑의 명암 층을 만듭니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "散射護盾 1",
+            "zh-Hans": "散射护盾 1",
+            "en": "Dispersion Shield 1",
+            "ja": "分散シールド 1",
+            "ko": "분산 방패 1"
+          },
+          "hex": "#16325C",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "與主外甲海軍藍統一，維持全軍風格。",
+            "zh-Hans": "与主外甲海军蓝统一，维持全军风格。",
+            "en": "Unified with the main navy armour, so the army keeps one read.",
+            "ja": "主外装の海軍青に揃え、全軍の調子を保ちます。",
+            "ko": "주 외장 해군 남색과 맞춰, 전군의 톤을 유지합니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "主要（骨架）",
+            "zh-Hans": "主要（骨架）",
+            "en": "Primary (Skeleton)",
+            "ja": "主要（骨格）",
+            "ko": "주요（골격）"
+          },
+          "hex": "#2B333E",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "冷調暗槍鐵，壓低骨架存在感，以突顯外甲。",
+            "zh-Hans": "冷调暗枪铁，压低骨架存在感，以凸显外甲。",
+            "en": "Cool dark gun-iron. It lowers the skeleton so the armour leads.",
+            "ja": "冷色の暗銃鉄です。骨格の存在感を下げ、外装を前に出します。",
+            "ko": "차가운 암총철입니다. 골격의 존재감을 낮춰 외장을 앞으로 냅니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "次要（關節）",
+            "zh-Hans": "次要（关节）",
+            "en": "Secondary (Joints)",
+            "ja": "副次（関節）",
+            "ko": "보조（관절）"
+          },
+          "hex": "#5A6575",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "中冷鋼灰，與主要骨架拉開立體層次。",
+            "zh-Hans": "中冷钢灰，与主要骨架拉开立体层次。",
+            "en": "Mid cool steel grey. It separates the joints from the primary skeleton.",
+            "ja": "中間の冷鋼灰です。主要骨格との間に立体の階層を作ります。",
+            "ko": "중간 냉강회색입니다. 주 골격과 입체 층을 벌립니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "頭部 1",
+            "zh-Hans": "头部 1",
+            "en": "Head 1",
+            "ja": "頭部 1",
+            "ko": "머리 1"
+          },
+          "hex": "#D8DFE8",
+          "alt_hex": "#C69C45",
+          "note": {
+            "zh-Hant": "冰銀白骷髏，反差強烈。若要法老風格，可改用古金。",
+            "zh-Hans": "冰银白骷髅，反差强烈。若要法老风格，可改用古金。",
+            "en": "Ice-silver skull, for a hard contrast. Antique gold is the alternate, for a pharaonic mask.",
+            "ja": "氷銀の頭蓋です。対比が強いです。ファラオ風にするなら古金へ替えます。",
+            "ko": "얼음빛 은백 해골입니다. 대비가 강합니다. 파라오풍이 필요하면 고금으로 바꿉니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "第四",
+            "zh-Hans": "第四",
+            "en": "Quaternary",
+            "ja": "第4",
+            "ko": "네 번째"
+          },
+          "hex": "#C69C45",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "復古香檳金，作為海軍藍的經典撞色重點。",
+            "zh-Hans": "复古香槟金，作为海军蓝的经典撞色重点。",
+            "en": "Antique champagne gold, the classic contrast accent against navy.",
+            "ja": "古風なシャンパンゴールドです。海軍青に対する古典的な差し色です。",
+            "ko": "고풍 샴페인 골드입니다. 해군 남색에 대한 고전적 대비 포인트입니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "武器 1",
+            "zh-Hans": "武器 1",
+            "en": "Weapon 1",
+            "ja": "武器 1",
+            "ko": "무기 1"
+          },
+          "hex": "#151B24",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "偏藍炭黑槍身，與海軍藍護甲保持整體協調。",
+            "zh-Hans": "偏蓝炭黑枪身，与海军蓝护甲保持整体协调。",
+            "en": "Blue-biased charcoal gun body, kept in family with the navy armour.",
+            "ja": "青寄りの炭黒銃身です。海軍青の装甲と全体の調子を合わせます。",
+            "ko": "남색 기운의 차콜 총신입니다. 해군 남색 장갑과 전체 톤을 맞춥니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 1",
+            "zh-Hans": "细节 1",
+            "en": "Detail 1",
+            "ja": "ディテール 1",
+            "ko": "디테일 1"
+          },
+          "hex": "#C69C45",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "與第四格呼應的古金胸口飾板。",
+            "zh-Hans": "与第四格呼应的古金胸口饰板。",
+            "en": "Antique gold chest plate, answering Quaternary.",
+            "ja": "第4枠と呼応する古金の胸当てです。",
+            "ko": "네 번째 칸과 호응하는 고금 가슴 장식판입니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 2",
+            "zh-Hans": "细节 2",
+            "en": "Detail 2",
+            "ja": "ディテール 2",
+            "ko": "디테일 2"
+          },
+          "hex": "#8F6E32",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "暗青銅管線接頭，較亮金沉穩一級。",
+            "zh-Hans": "暗青铜管线接头，较亮金沉稳一级。",
+            "en": "Dark bronze pipe joints, one step steadier than the bright gold.",
+            "ja": "暗い青銅の配管継手です。明るい金より一段落ち着きます。",
+            "ko": "어두운 청동 배관 이음입니다. 밝은 금보다 한 단계 가라앉습니다."
+          }
+        },
+        {
+          "slot": {
+            "zh-Hant": "細節 3",
+            "zh-Hans": "细节 3",
+            "en": "Detail 3",
+            "ja": "ディテール 3",
+            "ko": "디테일 3"
+          },
+          "hex": "#9AA7B8",
+          "alt_hex": "",
+          "note": {
+            "zh-Hant": "亮鈦銀，提亮液壓桿與機械高光位置。",
+            "zh-Hans": "亮钛银，提亮液压杆与机械高光位置。",
+            "en": "Bright titanium silver, to lift hydraulic rods and mechanical highlights.",
+            "ja": "明るいチタン銀です。油圧ロッドと機械のハイライトを持ち上げます。",
+            "ko": "밝은 티타늄 은입니다. 유압 막대와 기계 하이라이트 위치를 밝힙니다."
+          }
+        }
+      ]
+    }
+  ],
+  "community": [
+    {
+      "id": "sm-ultramarines",
+      "faction": "space-marines",
+      "code": "sqrUq8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "極限戰士（Ultramarines）",
+        "zh-Hans": "极限战士（Ultramarines）",
+        "en": "Ultramarines",
+        "ja": "ウルトラマリーン（Ultramarines）",
+        "ko": "울트라마린（Ultramarines）"
+      },
+      "note": {
+        "zh-Hant": "正典 Ultramarines 戰團配色的第三方分享代碼，不是遊戲內建預設。",
+        "zh-Hans": "正典 Ultramarines 战团配色的第三方分享代码，不是游戏内置预设。",
+        "en": "Third-party share code filed as the canon Ultramarines chapter scheme. It is not a built-in game preset.",
+        "ja": "正統ウルトラマリーンの戦団配色として収めた第三者共有コードです。ゲーム内蔵のプリセットではありません。",
+        "ko": "정통 울트라마린 챕터 배색으로 수록한 제3자 공유 코드입니다. 게임 내장 프리셋이 아닙니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "sm-blood-ravens-honour-guard",
+      "faction": "space-marines",
+      "code": "-moVp8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "血鴉榮譽衛隊（Blood Ravens Honour Guard）",
+        "zh-Hans": "血鸦荣誉卫队（Blood Ravens Honour Guard）",
+        "en": "Blood Ravens (Honour Guard)",
+        "ja": "ブラッド・レイヴン・オナーガード（Blood Ravens Honour Guard）",
+        "ko": "블러드 레이븐 아너 가드（Blood Ravens Honour Guard）"
+      },
+      "note": {
+        "zh-Hant": "正典 Blood Ravens 榮譽衛隊配色的第三方分享代碼，與一般連隊方案分開列出。",
+        "zh-Hans": "正典 Blood Ravens 荣誉卫队配色的第三方分享代码，与一般连队方案分开列出。",
+        "en": "Third-party share code for a canon Blood Ravens Honour Guard scheme, listed apart from a line-company scheme.",
+        "ja": "ブラッド・レイヴンのオナーガードを正統配色として収めた第三者共有コードです。通常中隊の方案とは分けてあります。",
+        "ko": "블러드 레이븐 아너 가드의 정통 배색으로 수록한 제3자 공유 코드입니다. 일반 중대 방안과 따로 적었습니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "sm-dark-angels-grimdark",
+      "faction": "space-marines",
+      "code": "rYbUt8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "黑暗天使，grimdark 處理（Dark Angels）",
+        "zh-Hans": "黑暗天使，grimdark 处理（Dark Angels）",
+        "en": "Dark Angels (Grimdark)",
+        "ja": "ダークエンジェル、grimdark 処理（Dark Angels）",
+        "ko": "다크 엔젤, grimdark 처리（Dark Angels）"
+      },
+      "note": {
+        "zh-Hant": "以 Dark Angels 正典色為底的第三方分享代碼，做成較沉的 grimdark 處理。分類仍記為正統戰團。",
+        "zh-Hans": "以 Dark Angels 正典色为底的第三方分享代码，做成较沉的 grimdark 处理。分类仍记为正统战团。",
+        "en": "Third-party share code. It keeps Dark Angels canon colours and darkens them into a grimdark treatment. The category remains canon.",
+        "ja": "ダークエンジェルの正統色を基に、より沈んだ grimdark 処理として共有されたコードです。分類は正統のままです。",
+        "ko": "다크 엔젤 정통색을 바탕으로 더 가라앉힌 grimdark 처리로 공유된 코드입니다. 분류는 정통으로 둡니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "sm-the-fallen",
+      "faction": "space-marines",
+      "code": "2gVpq8",
+      "category": "heresy",
+      "name": {
+        "zh-Hant": "墮落者（The Fallen）",
+        "zh-Hans": "堕落者（The Fallen）",
+        "en": "The Fallen (Dark Angels)",
+        "ja": "ザ・フォールン（The Fallen）",
+        "ko": "더 폴른（The Fallen）"
+      },
+      "note": {
+        "zh-Hant": "Dark Angels 相關的 The Fallen 分享代碼，分類為 30K／叛變風格，不是現役忠誠戰團的正典色。",
+        "zh-Hans": "Dark Angels 相关的 The Fallen 分享代码，分类为 30K／叛变风格，不是现役忠诚战团的正典色。",
+        "en": "Share code for The Fallen, associated with the Dark Angels. Filed as a 30K / traitor-style scheme, not the loyalist chapter colours.",
+        "ja": "ダークエンジェルに関わるザ・フォールンの共有コードです。30K・反逆系として分類し、現役の忠誠戦団の正統色ではありません。",
+        "ko": "다크 엔젤과 관련된 더 폴른 공유 코드입니다. 30K／반역풍으로 분류하며, 현역 충성 챕터의 정통색은 아닙니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "sm-salamanders",
+      "faction": "space-marines",
+      "code": "vDkOs8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "火蜥蜴（Salamanders）",
+        "zh-Hans": "火蜥蜴（Salamanders）",
+        "en": "Salamanders",
+        "ja": "サラマンダー（Salamanders）",
+        "ko": "샐러맨더（Salamanders）"
+      },
+      "note": {
+        "zh-Hant": "正典 Salamanders 戰團配色的第三方分享代碼，不是遊戲內建預設。",
+        "zh-Hans": "正典 Salamanders 战团配色的第三方分享代码，不是游戏内置预设。",
+        "en": "Third-party share code filed as the canon Salamanders chapter scheme. It is not a built-in game preset.",
+        "ja": "正統サラマンダーの戦団配色として収めた第三者共有コードです。ゲーム内蔵のプリセットではありません。",
+        "ko": "정통 샐러맨더 챕터 배색으로 수록한 제3자 공유 코드입니다. 게임 내장 프리셋이 아닙니다."
+      },
+      "credit": "UpishDonkey (DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "sm-carcharodons",
+      "faction": "space-marines",
+      "code": "tAySF8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "卡查羅頓（Carcharodons）",
+        "zh-Hans": "卡查罗顿（Carcharodons）",
+        "en": "Carcharodons",
+        "ja": "カルカロドン（Carcharodons）",
+        "ko": "카르카로돈（Carcharodons）"
+      },
+      "note": {
+        "zh-Hant": "按 Carcharodons 戰團配色收錄的第三方分享代碼，分類為正統。",
+        "zh-Hans": "按 Carcharodons 战团配色收录的第三方分享代码，分类为正统。",
+        "en": "Third-party share code filed as a canon Carcharodons chapter scheme.",
+        "ja": "カルカロドンの戦団配色として、正統分類で収めた第三者共有コードです。",
+        "ko": "카르카로돈 챕터 배색으로, 정통 분류에 수록한 제3자 공유 코드입니다."
+      },
+      "credit": "BlackenedVortex (DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "sm-grey-knights",
+      "faction": "space-marines",
+      "code": "-XjcM8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "灰騎士（Grey Knights）",
+        "zh-Hans": "灰骑士（Grey Knights）",
+        "en": "Grey Knights",
+        "ja": "グレイナイト（Grey Knights）",
+        "ko": "그레이 나이트（Grey Knights）"
+      },
+      "note": {
+        "zh-Hant": "正典 Grey Knights 配色的第三方分享代碼，不是遊戲內建預設。",
+        "zh-Hans": "正典 Grey Knights 配色的第三方分享代码，不是游戏内置预设。",
+        "en": "Third-party share code filed as the canon Grey Knights scheme. It is not a built-in game preset.",
+        "ja": "正統グレイナイトの配色として収めた第三者共有コードです。ゲーム内蔵のプリセットではありません。",
+        "ko": "정통 그레이 나이트 배색으로 수록한 제3자 공유 코드입니다. 게임 내장 프리셋이 아닙니다."
+      },
+      "credit": "DDoodler (DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "sm-world-eaters-30k",
+      "faction": "space-marines",
+      "code": "kAz_K8",
+      "category": "heresy",
+      "name": {
+        "zh-Hant": "吞世者，30K（World Eaters）",
+        "zh-Hans": "吞世者，30K（World Eaters）",
+        "en": "World Eaters (30K)",
+        "ja": "ワールドイーターズ、30K（World Eaters）",
+        "ko": "월드 이터, 30K（World Eaters）"
+      },
+      "note": {
+        "zh-Hant": "World Eaters 的 30K 時期配色，分類為叛變風格，不是 40K 現役忠誠戰團。",
+        "zh-Hans": "World Eaters 的 30K 时期配色，分类为叛变风格，不是 40K 现役忠诚战团。",
+        "en": "World Eaters scheme set in the 30K era. Filed as heresy, not a loyalist 40K chapter.",
+        "ja": "ワールドイーターズの 30K 期配色です。反逆系に分類し、40K の現役忠誠戦団ではありません。",
+        "ko": "월드 이터의 30K 시기 배색입니다. 반역풍으로 분류하며, 40K 현역 충성 챕터는 아닙니다."
+      },
+      "credit": "DDoodler (DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "sm-space-rangers",
+      "faction": "space-marines",
+      "code": "e21Zp8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "太空遊騎兵（Space Rangers）",
+        "zh-Hans": "太空游骑兵（Space Rangers）",
+        "en": "Space Rangers (Buzz Lightyear)",
+        "ja": "スペース・レンジャー（Space Rangers）",
+        "ko": "스페이스 레인저（Space Rangers）"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼，把巴斯光年所屬的 Space Rangers 配色套到 Space Marines。不是戰鎚正典。",
+        "zh-Hans": "趣味恶搞分享代码，把巴斯光年所属的 Space Rangers 配色套到 Space Marines。不是战锤正典。",
+        "en": "Parody share code that puts the Buzz Lightyear Space Rangers colours onto Space Marines. Not a Warhammer canon scheme.",
+        "ja": "バズ・ライトイヤーのスペース・レンジャー配色をスペースマリーンに載せたネタコードです。ウォーハンマーの正統配色ではありません。",
+        "ko": "버즈 라이트이어의 스페이스 레인저 배색을 스페이스 마린에 올린 패러디 코드입니다. 워해머 정통 배색이 아닙니다."
+      },
+      "credit": "r/dawnofwar",
+      "url": "https://www.reddit.com/r/dawnofwar/comments/1y6dflh/space_rangers_join_the_fray_scheme_inside/"
+    },
+    {
+      "id": "sm-unpainted-plastic",
+      "faction": "space-marines",
+      "code": "KM7Vt8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "未上色塑膠（Unpainted Plastic）",
+        "zh-Hans": "未上色塑料（Unpainted Plastic）",
+        "en": "Unpainted Plastic (Bare Grey)",
+        "ja": "未塗装プラスチック（Unpainted Plastic）",
+        "ko": "미도색 플라스틱（Unpainted Plastic）"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼，把模型做成未上色的裸灰塑膠。不是戰團配色。",
+        "zh-Hans": "趣味恶搞分享代码，把模型做成未上色的裸灰塑料。不是战团配色。",
+        "en": "Parody share code that leaves the model as bare grey unpainted plastic. Not a chapter scheme.",
+        "ja": "未塗装の素灰色プラスチックに見せるネタコードです。戦団配色ではありません。",
+        "ko": "모델을 미도색 민회색 플라스틱처럼 보이게 하는 패러디 코드입니다. 챕터 배색이 아닙니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "sm-evangelion-eva-01",
+      "faction": "space-marines",
+      "code": "wS7ku8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "EVA-01（新世紀福音戰士）",
+        "zh-Hans": "EVA-01（新世纪福音战士）",
+        "en": "Evangelion EVA-01",
+        "ja": "エヴァンゲリオン初号機（EVA-01）",
+        "ko": "에반게리온 EVA-01"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼，題為新世紀福音戰士 EVA-01，套用於 Space Marines。不是戰鎚正典。",
+        "zh-Hans": "趣味恶搞分享代码，题为新世纪福音战士 EVA-01，套用于 Space Marines。不是战锤正典。",
+        "en": "Parody share code titled Evangelion EVA-01, applied to Space Marines. Not a Warhammer canon scheme.",
+        "ja": "エヴァンゲリオン初号機を題にし、スペースマリーンに適用したネタコードです。ウォーハンマーの正統配色ではありません。",
+        "ko": "에반게리온 EVA-01을 제목으로 하여 스페이스 마린에 적용한 패러디 코드입니다. 워해머 정통 배색이 아닙니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "sm-gargoyles",
+      "faction": "space-marines",
+      "code": "8gvWq8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "Gargoyles（Yutanzo）",
+        "zh-Hans": "Gargoyles（Yutanzo）",
+        "en": "Gargoyles (by Yutanzo)",
+        "ja": "ガーゴイル（Gargoyles, Yutanzo）",
+        "ko": "가고일（Gargoyles, Yutanzo）"
+      },
+      "note": {
+        "zh-Hant": "原創設計分享代碼，以 Gargoyles 為名，發表於 Steam 討論串。不是官方戰團預設。",
+        "zh-Hans": "原创设计分享代码，以 Gargoyles 为名，发表于 Steam 讨论串。不是官方战团预设。",
+        "en": "Original custom share code published under the name Gargoyles in a Steam discussion. Not an official chapter preset.",
+        "ja": "Gargoyles の名で Steam 討論に出されたオリジナル共有コードです。公式の戦団プリセットではありません。",
+        "ko": "Gargoyles라는 이름으로 Steam 토론에 올린 자작 공유 코드입니다. 공식 챕터 프리셋이 아닙니다."
+      },
+      "credit": "Yutanzo (Steam / D4M)",
+      "url": "https://steamcommunity.com/app/2272360/discussions/0/573807881774867133/"
+    },
+    {
+      "id": "necrons-starfleet-gold-fleet",
+      "faction": "necrons",
+      "code": "x-iIN8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "星海黃金艦隊（Starfleet Gold Fleet）",
+        "zh-Hans": "星海黄金舰队（Starfleet Gold Fleet）",
+        "en": "Starfleet Gold Fleet",
+        "ja": "星海黄金艦隊（Starfleet Gold Fleet）",
+        "ko": "성해 황금 함대（Starfleet Gold Fleet）"
+      },
+      "note": {
+        "zh-Hant": "KinGor RTS 的原創 Necrons 配色，與本頁「星海黃金艦隊」實測方案使用同一分享代碼。母方案為諾沃赫。",
+        "zh-Hans": "KinGor RTS 的原创 Necrons 配色，与本页「星海黄金舰队」实测方案使用同一分享代码。母方案为诺沃赫。",
+        "en": "Original Necrons scheme by KinGor RTS. It uses the same share code as the Starfleet Gold Fleet test scheme on this page. The parent scheme is Novokh.",
+        "ja": "KinGor RTS のオリジナル・ネクロン配色です。本ページの星海黄金艦隊テスト案と同一の共有コードを使います。母案は Novokh です。",
+        "ko": "KinGor RTS의 자작 네크론 배색입니다. 이 페이지의 성해 황금 함대 실측안과 같은 공유 코드를 씁니다. 기준 프리셋은 Novokh입니다."
+      },
+      "credit": "KinGor RTS",
+      "url": "https://www.youtube.com/@sc2nohope"
+    },
+    {
+      "id": "necrons-sun-bleached-skulls",
+      "faction": "necrons",
+      "code": "BYmQo8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "日曬白骨（Sun-Bleached Skulls）",
+        "zh-Hans": "日晒白骨（Sun-Bleached Skulls）",
+        "en": "Sun-Bleached Skulls",
+        "ja": "日に晒された頭蓋（Sun-Bleached Skulls）",
+        "ko": "햇볕에 바랜 해골（Sun-Bleached Skulls）"
+      },
+      "note": {
+        "zh-Hant": "原創 Necrons 分享代碼，題為日曬白骨。不是官方王朝預設。",
+        "zh-Hans": "原创 Necrons 分享代码，题为日晒白骨。不是官方王朝预设。",
+        "en": "Original Necrons share code titled Sun-Bleached Skulls. Not an official dynasty preset.",
+        "ja": "「日に晒された頭蓋」と題したオリジナルのネクロン共有コードです。公式王朝プリセットではありません。",
+        "ko": "「햇볕에 바랜 해골」이라는 제목의 자작 네크론 공유 코드입니다. 공식 왕조 프리셋이 아닙니다."
+      },
+      "credit": "Elliott (KING Art / DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "necrons-tsarakura-dynasty",
+      "faction": "necrons",
+      "code": "nWE5v8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "Tsarakura 王朝",
+        "zh-Hans": "Tsarakura 王朝",
+        "en": "Tsarakura Dynasty",
+        "ja": "Tsarakura 王朝",
+        "ko": "Tsarakura 왕조"
+      },
+      "note": {
+        "zh-Hant": "以 Tsarakura 王朝為名的 Necrons 分享代碼，分類記為正統王朝。出處帖題寫有 unofficial，本條只收錄代碼與出處。",
+        "zh-Hans": "以 Tsarakura 王朝为名的 Necrons 分享代码，分类记为正统王朝。出处帖题写有 unofficial，本条只收录代码与出处。",
+        "en": "Necrons share code published under the name Tsarakura Dynasty and filed here as canon. The source post title includes the word unofficial; this entry records the code and the source only.",
+        "ja": "Tsarakura 王朝の名で共有されたネクロンのコードです。分類は正統王朝とします。出典投稿の題に unofficial とあり、ここではコードと出典だけを収録します。",
+        "ko": "Tsarakura 왕조라는 이름으로 공유된 네크론 코드입니다. 분류는 정통 왕조로 둡니다. 출처 글 제목에 unofficial이 있으며, 여기서는 코드와 출처만 수록합니다."
+      },
+      "credit": "r/dawnofwar",
+      "url": "https://www.reddit.com/r/dawnofwar/comments/1y75tru/tsarakura_dynasty_unofficial_paint_scheme/"
+    },
+    {
+      "id": "necrons-flayed-ones",
+      "faction": "necrons",
+      "code": "l7NQv8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "剝皮者（Flayed Ones）",
+        "zh-Hans": "剥皮者（Flayed Ones）",
+        "en": "Flayed Ones",
+        "ja": "フレイド・ワン（Flayed Ones）",
+        "ko": "플레이드 원（Flayed Ones）"
+      },
+      "note": {
+        "zh-Hant": "原創 Necrons 分享代碼，題為剝皮者（Flayed Ones）。不是官方王朝預設。",
+        "zh-Hans": "原创 Necrons 分享代码，题为剥皮者（Flayed Ones）。不是官方王朝预设。",
+        "en": "Original Necrons share code titled Flayed Ones. Not an official dynasty preset.",
+        "ja": "フレイド・ワンを題にしたオリジナルのネクロン共有コードです。公式王朝プリセットではありません。",
+        "ko": "플레이드 원을 제목으로 한 자작 네크론 공유 코드입니다. 공식 왕조 프리셋이 아닙니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "necrons-mephrit-dynasty",
+      "faction": "necrons",
+      "code": "mp7VA8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "梅夫里特王朝（Mephrit Dynasty）",
+        "zh-Hans": "梅夫里特王朝（Mephrit Dynasty）",
+        "en": "Mephrit Dynasty",
+        "ja": "メフリト王朝（Mephrit Dynasty）",
+        "ko": "메프리트 왕조（Mephrit Dynasty）"
+      },
+      "note": {
+        "zh-Hant": "正典 Mephrit 王朝配色的第三方分享代碼，不是遊戲內建預設。",
+        "zh-Hans": "正典 Mephrit 王朝配色的第三方分享代码，不是游戏内置预设。",
+        "en": "Third-party share code filed as the canon Mephrit dynasty scheme. It is not a built-in game preset.",
+        "ja": "正統メフリト王朝の配色として収めた第三者共有コードです。ゲーム内蔵のプリセットではありません。",
+        "ko": "정통 메프리트 왕조 배색으로 수록한 제3자 공유 코드입니다. 게임 내장 프리셋이 아닙니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "necrons-spongebob",
+      "faction": "necrons",
+      "code": "ZpCXw8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "海綿寶寶 Necrons（SpongeBob）",
+        "zh-Hans": "海绵宝宝 Necrons（SpongeBob）",
+        "en": "SpongeBob Necrons",
+        "ja": "スポンジボブ・ネクロン（SpongeBob Necrons）",
+        "ko": "스폰지밥 네크론（SpongeBob Necrons）"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼，把海綿寶寶的配色套到 Necrons。不是王朝正典。",
+        "zh-Hans": "趣味恶搞分享代码，把海绵宝宝的配色套到 Necrons。不是王朝正典。",
+        "en": "Parody share code that puts a SpongeBob palette onto Necrons. Not a dynasty canon scheme.",
+        "ja": "スポンジボブの配色をネクロンに載せたネタコードです。王朝の正統配色ではありません。",
+        "ko": "스폰지밥 배색을 네크론에 올린 패러디 코드입니다. 왕조 정통 배색이 아닙니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "orks-da-azztra-militarum",
+      "faction": "orks",
+      "code": "9busE8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "Da Azztra Militarum",
+        "zh-Hans": "Da Azztra Militarum",
+        "en": "Da Azztra Militarum",
+        "ja": "ダ・アズトラ・ミリタルム（Da Azztra Militarum）",
+        "ko": "다 아즈트라 밀리타룸（Da Azztra Militarum）"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼。名稱用 Ork 腔拼寫模仿 Astra Militarum，套用於 Orks。不是官方氏族預設。",
+        "zh-Hans": "趣味恶搞分享代码。名称用 Ork 腔拼写模仿 Astra Militarum，套用于 Orks。不是官方氏族预设。",
+        "en": "Parody share code. The Ork spelling mimics Astra Militarum and is applied to Orks. Not an official clan preset.",
+        "ja": "オルク綴りでアストラ・ミリタルムをもじり、オルクに適用したネタコードです。公式クランのプリセットではありません。",
+        "ko": "오크식 철자로 아스트라 밀리타룸을 흉내 내 오크에 적용한 패러디 코드입니다. 공식 클랜 프리셋이 아닙니다."
+      },
+      "credit": "DoW4 Team (DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "orks-purple-stealth",
+      "faction": "orks",
+      "code": "a5rXu8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "紫色 Orks（隱匿）",
+        "zh-Hans": "紫色 Orks（隐匿）",
+        "en": "Purple Orks (Stealth)",
+        "ja": "紫のオルク（ステルス）",
+        "ko": "보라색 오크（은신）"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼。名稱取自「沒人見過紫色 Ork，所以紫色等於隱匿」的玩家笑話，不是正典氏族色。",
+        "zh-Hans": "趣味恶搞分享代码。名称取自「没人见过紫色 Ork，所以紫色等于隐匿」的玩家笑话，不是正典氏族色。",
+        "en": "Parody share code. The name uses the player joke that purple Orks are stealthy because nobody has seen one. Not a canon clan colour.",
+        "ja": "「紫のオルクを見た者がいないから、紫はステルス」というプレイヤー間の冗談を題にしたネタコードです。正統クラン色ではありません。",
+        "ko": "「보라색 오크를 본 사람이 없으니 보라색은 은신」이라는 플레이어 농담을 제목으로 한 패러디 코드입니다. 정통 클랜색이 아닙니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "orks-speedy-red",
+      "faction": "orks",
+      "code": "VleaA8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "極速紅 Orks（Speedy Red Orks）",
+        "zh-Hans": "极速红 Orks（Speedy Red Orks）",
+        "en": "Speedy Red Orks",
+        "ja": "快速の赤オルク（Speedy Red Orks）",
+        "ko": "빠른 빨간 오크（Speedy Red Orks）"
+      },
+      "note": {
+        "zh-Hant": "第三方分享代碼，按「紅色 Ork 跑得更快」的氏族慣習收為正統向配色。",
+        "zh-Hans": "第三方分享代码，按「红色 Ork 跑得更快」的氏族惯例收为正统向配色。",
+        "en": "Third-party share code filed as canon, after the clan belief that red Orks go faster.",
+        "ja": "「赤いオルクは速い」というクランの慣習に沿って、正統寄りに収めた第三者共有コードです。",
+        "ko": "「빨간 오크는 더 빠르다」는 클랜 관습에 맞춰 정통 쪽으로 수록한 제3자 공유 코드입니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    },
+    {
+      "id": "orks-magma-tusks",
+      "faction": "orks",
+      "code": "3bAgs8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "熔岩獠牙（Magma Tusks）",
+        "zh-Hans": "熔岩獠牙（Magma Tusks）",
+        "en": "Magma Tusks",
+        "ja": "マグマ・タスク（Magma Tusks）",
+        "ko": "마그마 터스크（Magma Tusks）"
+      },
+      "note": {
+        "zh-Hant": "原創 Orks 分享代碼，題為熔岩獠牙。不是官方氏族預設。",
+        "zh-Hans": "原创 Orks 分享代码，题为熔岩獠牙。不是官方氏族预设。",
+        "en": "Original Orks share code titled Magma Tusks. Not an official clan preset.",
+        "ja": "マグマ・タスクと題したオリジナルのオルク共有コードです。公式クランのプリセットではありません。",
+        "ko": "마그마 터스크라는 제목의 자작 오크 공유 코드입니다. 공식 클랜 프리셋이 아닙니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "orks-blood-ravens-advanced",
+      "faction": "orks",
+      "code": "qBx7t8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "血鴉配色 Orks（進階）",
+        "zh-Hans": "血鸦配色 Orks（高级）",
+        "en": "Blood Ravens Orks (Advanced)",
+        "ja": "ブラッド・レイヴン配色のオルク（詳細）",
+        "ko": "블러드 레이븐 배색 오크（고급）"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼。名稱把 Blood Ravens 配色套到 Orks，並標明 Advanced。不是正典氏族色。",
+        "zh-Hans": "趣味恶搞分享代码。名称把 Blood Ravens 配色套到 Orks，并标明 Advanced。不是正典氏族色。",
+        "en": "Parody share code. The name puts Blood Ravens colours onto Orks and marks the scheme Advanced. Not a canon clan colour.",
+        "ja": "ブラッド・レイヴンの配色をオルクに載せ、Advanced と示されたネタコードです。正統クラン色ではありません。",
+        "ko": "블러드 레이븐 배색을 오크에 올리고 Advanced로 표시한 패러디 코드입니다. 정통 클랜색이 아닙니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "admech-arctic-expedition",
+      "faction": "adeptus-mechanicus",
+      "code": "fxAIy8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "極地遠征（Arctic Expedition）",
+        "zh-Hans": "极地远征（Arctic Expedition）",
+        "en": "Arctic Expedition",
+        "ja": "北極遠征（Arctic Expedition）",
+        "ko": "극지 원정（Arctic Expedition）"
+      },
+      "note": {
+        "zh-Hant": "原創機械修會分享代碼，題為極地遠征。不是官方預設。",
+        "zh-Hans": "原创机械修会分享代码，题为极地远征。不是官方预设。",
+        "en": "Original Adeptus Mechanicus share code titled Arctic Expedition. Not an official preset.",
+        "ja": "北極遠征と題した帝国技術局のオリジナル共有コードです。公式プリセットではありません。",
+        "ko": "극지 원정이라는 제목의 아뎁투스 메카니쿠스 자작 공유 코드입니다. 공식 프리셋이 아닙니다."
+      },
+      "credit": "HanKarbonate (KING Art / DoW4 Painter)",
+      "url": "https://dow4painter.com/"
+    },
+    {
+      "id": "admech-dark-mechanicum",
+      "faction": "adeptus-mechanicus",
+      "code": "ImMgv8",
+      "category": "heresy",
+      "name": {
+        "zh-Hant": "黑暗機械神教（Dark Mechanicum）",
+        "zh-Hans": "黑暗机械神教（Dark Mechanicum）",
+        "en": "Dark Mechanicum",
+        "ja": "ダーク・メカニカム（Dark Mechanicum）",
+        "ko": "다크 메카니쿰（Dark Mechanicum）"
+      },
+      "note": {
+        "zh-Hant": "收為 Dark Mechanicum 的第三方分享代碼，分類為 30K／叛變風格，不是機械修會的忠誠正典色。",
+        "zh-Hans": "收为 Dark Mechanicum 的第三方分享代码，分类为 30K／叛变风格，不是机械修会的忠诚正典色。",
+        "en": "Third-party share code for the Dark Mechanicum, filed as heresy rather than loyal Adeptus Mechanicus canon colours.",
+        "ja": "ダーク・メカニカムの共有コードです。30K・反逆系に分類し、帝国技術局の忠誠正統色ではありません。",
+        "ko": "다크 메카니쿰 공유 코드입니다. 30K／반역풍으로 분류하며, 아뎁투스 메카니쿠스의 충성 정통색은 아닙니다."
+      },
+      "credit": "No_Concentrate_2397 (r/dawnofwar)",
+      "url": "https://www.reddit.com/r/dawnofwar/comments/1y7jdgp/dark_mechanicum_army_painter/"
+    },
+    {
+      "id": "admech-branx-minor",
+      "faction": "adeptus-mechanicus",
+      "code": "Rk1iu8",
+      "category": "canon",
+      "name": {
+        "zh-Hant": "Branx Minor（Darktide）",
+        "zh-Hans": "Branx Minor（Darktide）",
+        "en": "Branx Minor (Darktide)",
+        "ja": "Branx Minor（Darktide）",
+        "ko": "Branx Minor（Darktide）"
+      },
+      "note": {
+        "zh-Hant": "題為 Darktide 的 Branx Minor，分類記為正統向。適用派系為機械修會。",
+        "zh-Hans": "题为 Darktide 的 Branx Minor，分类记为正统向。适用阵营为机械修会。",
+        "en": "Share code titled Branx Minor, from Darktide, and filed as canon. The faction slot is Adeptus Mechanicus.",
+        "ja": "Darktide の Branx Minor を題にし、正統寄りに分類した共有コードです。勢力は帝国技術局です。",
+        "ko": "다크타이드의 Branx Minor를 제목으로 하고 정통 쪽으로 분류한 공유 코드입니다. 진영은 아뎁투스 메카니쿠스입니다."
+      },
+      "credit": "XPJournal",
+      "url": "https://xpjournal.com/dawn-of-war-4-army-painter-codes/"
+    },
+    {
+      "id": "admech-golden-pirates",
+      "faction": "adeptus-mechanicus",
+      "code": "7MOfF8",
+      "category": "custom",
+      "name": {
+        "zh-Hant": "黃金海盜機械修會（Golden Pirates）",
+        "zh-Hans": "黄金海盗机械修会（Golden Pirates）",
+        "en": "Golden Pirates AdMech",
+        "ja": "黄金の海賊・帝国技術局（Golden Pirates）",
+        "ko": "황금 해적 아뎁투스 메카니쿠스（Golden Pirates）"
+      },
+      "note": {
+        "zh-Hant": "原創機械修會分享代碼，題為黃金海盜，發表於 Steam 討論串。不是官方預設。",
+        "zh-Hans": "原创机械修会分享代码，题为黄金海盗，发表于 Steam 讨论串。不是官方预设。",
+        "en": "Original Adeptus Mechanicus share code titled Golden Pirates, posted in a Steam discussion. Not an official preset.",
+        "ja": "黄金の海賊と題した帝国技術局のオリジナル共有コードです。Steam 討論に出されたもので、公式プリセットではありません。",
+        "ko": "황금 해적이라는 제목의 아뎁투스 메카니쿠스 자작 공유 코드입니다. Steam 토론에 올렸으며, 공식 프리셋이 아닙니다."
+      },
+      "credit": "atleywolf27 (Steam Discussions)",
+      "url": "https://steamcommunity.com/app/2272360/discussions/0/573807881774867133/"
+    },
+    {
+      "id": "admech-nerfmech",
+      "faction": "adeptus-mechanicus",
+      "code": "rMFxt8",
+      "category": "parody",
+      "name": {
+        "zh-Hant": "NERFmech",
+        "zh-Hans": "NERFmech",
+        "en": "NERFmech",
+        "ja": "NERFmech",
+        "ko": "NERFmech"
+      },
+      "note": {
+        "zh-Hant": "趣味惡搞分享代碼，名稱把 NERF 與機械修會拼在一起。不是官方預設。",
+        "zh-Hans": "趣味恶搞分享代码，名称把 NERF 与机械修会拼在一起。不是官方预设。",
+        "en": "Parody share code whose name joins NERF with the Adeptus Mechanicus. Not an official preset.",
+        "ja": "NERF と帝国技術局をもじったネタコードです。公式プリセットではありません。",
+        "ko": "NERF와 아뎁투스 메카니쿠스를 합친 이름의 패러디 코드입니다. 공식 프리셋이 아닙니다."
+      },
+      "credit": "Tpose Gaming",
+      "url": "https://tposegaming.com/dawn-of-war-4-army-painter/"
+    }
+  ]
+}

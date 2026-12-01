@@ -1256,9 +1256,270 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   }
 }
 
+/* Army Painter Showcase & Community Share Codes */
+.painter-section {
+  margin-top: 2.2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.painter-section h2 {
+  margin: 0 0 0.65rem;
+  scroll-margin-top: var(--header-offset);
+}
+.painter-note {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.95rem;
+  background: #140809;
+  border-left: 3px solid var(--steel);
+  color: var(--ink-dim);
+  font-size: 0.95rem;
+}
+.scheme-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+.scheme-card {
+  background: #120607;
+  border: 1px solid rgba(255, 251, 242, 0.24);
+  border-top: 3px solid #49b397;
+  padding: 1.1rem 1.2rem;
+}
+.scheme-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+.scheme-head h3 {
+  margin: 0;
+  font-size: 1.18rem;
+}
+.scheme-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.scheme-summary {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  font-size: 0.98rem;
+}
+.scheme-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.7rem;
+  margin: 0.75rem 0 0.9rem;
+}
+.scheme-shot {
+  margin: 0;
+  background: #0d0304;
+  border: 1px solid rgba(255, 251, 242, 0.2);
+}
+.scheme-shot-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.scheme-shot-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.scheme-shot figcaption {
+  padding: 0.35rem 0.55rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.scheme-sliders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.55rem;
+  margin: 0.7rem 0;
+}
+.slider-card {
+  background: #1a0b0c;
+  border: 1px solid rgba(255, 251, 242, 0.16);
+  padding: 0.55rem 0.7rem;
+  font-size: 0.84rem;
+}
+.slider-card strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--ink);
+}
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.2rem;
+  color: var(--ink-dim);
+}
+.slider-row span:first-child { width: 4.5rem; flex: 0 0 auto; }
+.slider-bar {
+  flex: 1 1 auto;
+  height: 5px;
+  background: rgba(255, 251, 242, 0.14);
+}
+.slider-bar i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.slider-val {
+  width: 2.6rem;
+  text-align: right;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+}
+.scheme-slots-fold {
+  margin-top: 0.75rem;
+  border: 1px solid rgba(255, 251, 242, 0.2);
+  background: #17090a;
+}
+.scheme-slots-fold summary {
+  cursor: pointer;
+  padding: 0.55rem 0.8rem;
+  font-family: var(--kicker), var(--sans-cjk);
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
+  gap: 0.55rem;
+  padding: 0 0.8rem 0.85rem;
+}
+.slot-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.5rem 0.6rem;
+  background: #110506;
+  border: 1px solid rgba(255, 251, 242, 0.14);
+  font-size: 0.84rem;
+}
+.slot-swatch {
+  width: 1.65rem;
+  height: 1.65rem;
+  flex: 0 0 auto;
+  border: 1px solid rgba(255, 251, 242, 0.45);
+  margin-top: 0.12rem;
+}
+.slot-info { min-width: 0; flex: 1 1 auto; }
+.slot-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.15rem;
+}
+.slot-name { font-weight: 700; color: var(--ink); }
+.slot-note { margin: 0; color: var(--ink-dim); line-height: 1.45; }
+
+.code-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.18rem 0.52rem;
+  border: 1px solid rgba(255, 251, 242, 0.38);
+  border-radius: 0;
+  background: #1e0c0e;
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.code-copy-btn:hover { border-color: var(--accent); background: #2c1013; }
+.code-copy-btn.is-copied { border-color: #49b397; color: #9de8d4; }
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19.5rem), 1fr));
+  gap: 0.75rem;
+}
+.community-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.75rem 0.85rem;
+  background: #120607;
+  border: 1px solid rgba(255, 251, 242, 0.2);
+  border-left: 4px solid var(--steel);
+}
+.community-card[hidden] { display: none !important; }
+.community-card[data-faction="space-marines"] { border-left-color: #4f83bd; }
+.community-card[data-faction="orks"] { border-left-color: #5b9a5b; }
+.community-card[data-faction="adeptus-mechanicus"] { border-left-color: #ff2031; }
+.community-card[data-faction="necrons"] { border-left-color: #49b397; }
+.community-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+.community-top h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+.community-note {
+  margin: 0 0 0.45rem;
+  color: var(--ink-dim);
+  font-size: 0.88rem;
+  line-height: 1.48;
+}
+.community-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: #9c958e;
+}
+
+.painter-dialog {
+  max-width: min(94vw, 72rem);
+  padding: 0.5rem;
+  background: #110607;
+  border: 1px solid var(--accent);
+  color: var(--ink);
+}
+.painter-dialog::backdrop { background: rgba(0, 0, 0, 0.82); }
+.painter-dialog img { display: block; max-width: 100%; max-height: 82vh; width: auto; height: auto; }
+.painter-dialog-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 0.25rem 0.1rem;
+  font-size: 0.88rem;
+  color: var(--ink-dim);
+}
+.painter-dialog-close {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid rgba(255, 251, 242, 0.38);
+  background: #1e0c0e;
+  color: var(--ink);
+  cursor: pointer;
+}
+
 @media print {
   .site-header, .banner, .sidebar, .drawer, .search, .toc-fold, .skip, .codex-filters { display: none !important; }
-  .codex-card[hidden] { display: block !important; }
+  .codex-card[hidden], .community-card[hidden] { display: block !important; }
   body { background: #fff; color: #111; }
   a { color: #111; }
   .badge-official, .badge-third, .badge-unconfirmed { border: 1px solid #111; }

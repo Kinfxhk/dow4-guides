@@ -9,49 +9,100 @@ updated: 2026-12-01
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
-공식 단축키 표는 아직 공개되지 않았습니다. 출시 변경 기록은 새 단축키를 확인합니다. 그 밖의 키는 리뷰, 프리뷰, 커뮤니티 정리에서 온 것입니다.
+**【공식】** 출시 빌드 설정 → 제어 메뉴에는 **표준**(*Dawn of War IV* 기본 배치), **클래식**(고전 RTS 스타일), **사용자 지정** 세 가지 프리셋이 들어 있습니다. 아래 표는 출시판 게임 내 ‘표준’ 프리셋 화면에서 확인한 기본 단축키입니다.
+
+## 게임 내 ‘표준’ 기본 단축키 전체 표
+
+**【공식】** 게임 내 제어 메뉴 분류 기준으로 정리했습니다(괄호 안은 보조 키):
+
+### 카메라
+
+| 기능 | 기본 키 |
+|---|---|
+| 카메라 반시계 방향 회전 | `E` |
+| 카메라 시계 방향 회전 | `Q` |
+| 카메라 위 / 왼쪽 / 아래 / 오른쪽 이동 | `W` / `A` / `S` / `D` (보조: 방향키) |
+| 카메라 자유 시점 | `Alt` |
+| 확대 / 축소 | `Page Up` / `Page Down` |
+
+### 게임플레이 및 UI
+
+| 기능 | 기본 키 |
+|---|---|
+| 본부(HQ) 선택 | `F6` |
+| 생산 건물 1 / 2 / 3 선택 | `F7` / `F8` / `F11` |
+| 연구 건물 선택 | `F12` |
+| 일시 정지 | `Pause/Break` |
+| 명령 예약 보조 키 | `Shift` |
+| 선택한 유닛 순환 전환 | `Tab` |
+| 건설 메뉴 | `B` |
+| 빠른 저장 / 빠른 불러오기 | `F5` / `F9` |
+| 전략(Stratagem) 1–4 사용 | `F1`, `F2`, `F3`, `F4` (전략 5 기본 미할당) |
+| 예비군 메뉴 | `X` |
+| 알림 위치로 이동 | `Space` |
+
+### 유닛 단축키
+
+| 기능 | 기본 키 |
+|---|---|
+| 유닛 합류(Attach) | `V` |
+| 유닛 태세 전환 / 전투 선호 전환 | `M` / `N` |
+| 워기어 메뉴 전환 | `U` |
+| 후퇴 / 충원 / 공격 이동 / 정지 | `R` / `T` / `Y` / `C` |
+| 능력 1–5 사용 | `F`, `G`, `H`, `J`, `K` |
+| 합류 유닛 능력 1–5 사용 | `Ctrl+F`, `Ctrl+G`, `Ctrl+H`, `Ctrl+J`, `Ctrl+K` |
+
+### 건설, 워기어, 건물, 예비군
+
+| 분류 | 기능 및 기본 키 |
+|---|---|
+| 건설 메뉴(건물 1–10) | `I`, `O`, `P`, `[`, `]`, `L`, `;`, `'`, `,`, `.` |
+| 워기어 구매 1–10 | `I`, `O`, `P`, `[`, `]`, `L`, `;`, `'`, `,`, `.` |
+| 합류 워기어 구매 1–10 | `Ctrl+I` ~ `Ctrl+.` |
+| 건물 유닛 생산 1–10 | `F`, `G`, `H`, `J`, `K`, `I`, `O`, `P`, `[`, `]` |
+| 연구 시작 1–5 | `L`, `;`, `'`, `,`, `.` |
+| 집결지 설정 / 철거 | `R` / `T` |
+| 건물 능력 1–4 | `U`, `I`, `O`, `P` |
+| 예비군 유닛 생산 1–10 | `F`, `G`, `H`, `J`, `K`, `I`, `O`, `P`, `[`, `]` |
 
 ## 출시 변경 기록
 
-**【공식】** Steam Launch Changelog（2026-12-01, 홍콩 시간）는 생산（건물, 유닛）, 업그레이드, 연구, Stratagem 단축키를 추가하고, Tab 키로 유닛을 선택할 수 있음을 확인합니다. 완전한 공식 단축키 표는 아닙니다.
+**【공식】** Steam Launch Changelog（2026-12-01, 홍콩 시간）는 생산（건물, 유닛）, 업그레이드, 연구, Stratagem 단축키 추가와 `Tab` 키를 이용한 유닛 순환 선택을 확인합니다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
-## 공식 개념, 그리고 제3자 프리뷰／리뷰
+## 공식 개념 및 제3자 리뷰 보완
 
 **【공식】** 공식 사이트는 엄폐, 건물 주둔, 자원 지점 점령과 강화를 언급합니다.
 
-**【제3자】** 리뷰와 프리뷰는 또한 다음을 적습니다.
+**【제3자】** 리뷰와 프리뷰는 다음도 전합니다:
 
-| 조작 | 적힌 내용 |
+| 조작 | 리뷰 및 프리뷰 내용 |
 |---|---|
-| 기술 자동 발동 | TechRadar와 GamesRadar+: 기술을 우클릭하면 자동 |
-| 적 상자 선택 | 유닛은 적성에 맞는 목표를 우선합니다（같은 출처） |
-| 인구／보급 | 상한은 고정 인원이 아니라 보급에 묶입니다（PC Gamer） |
-| 일시 정지 | 정지는 가능합니다. GamesRadar+는 정지 중에는 명령이나 건설을 할 수 없다고 합니다 |
-| 임무 건너뛰기 | 캠페인 메뉴에 Skip Mission. GamesRadar+는 결과가 없다고 합니다 |
-| 건설 메뉴 | 해당 리뷰는 B 키로 연다고 적습니다 |
-| 튜토리얼 내레이션 | GamesRadar+는 Black Library의 Jonathan Keeble이라고 적습니다 |
+| 기술 자동 발동 | TechRadar와 GamesRadar+: 기술을 우클릭하면 자동 발동 |
+| 적 상자 선택 | 유닛은 적성에 맞는 목표를 우선함(같은 출처) |
+| 인구／보급 | 상한은 고정 인원이 아니라 보급에 연동(PC Gamer) |
+| 일시 정지 제한 | GamesRadar+: 정지 중에는 명령이나 건설 불가 |
+| 임무 건너뛰기 | 캠페인 메뉴에 Skip Mission(GamesRadar+) |
+| 튜토리얼 내레이션 | GamesRadar+: Black Library의 Jonathan Keeble |
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## 제3자 정리, 출시판에서는 미확인
+## 베타 논의 및 커뮤니티 정리 대조
 
-**【제3자】** allthings.how（2026-11-30 갱신）는 Standard／Classic／Custom 프리셋, WASD 카메라, Ctrl+1–0 그룹, F／G／H 기술 칸을 적습니다.
+**【제3자】** allthings.how（2026-11-30 갱신）는 Standard／Classic／Custom 프리셋, WASD 카메라, `Ctrl+1–0` 부대 지정 등을 정리했습니다.
 
-**【미확인】** Reddit（약 2026-10-30）에는 **베타** 영상을 근거로, 카메라 위치 단축키, 업그레이드 하위 메뉴 단축키, 전군 선택이 없다는 의문이 있습니다. 테스트 기간 논의이며, 출시 빌드와 다를 수 있습니다.
+**【미확인】** Reddit（약 2026-10-30）에는 **베타** 영상을 근거로 카메라 위치 저장과 전군 선택이 없는지 묻는 글이 있었습니다. 출시 빌드에는 생산·워기어·전략·`Tab` 단축키가 반영되었으며, 전군 일괄 선택 등 추가 바인딩 여부는 계속 확인 대상입니다.
 
 출처: https://allthings.how/dawn-of-war-4-controls/
 https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_modern_rts_hotkey/
 
 ## 개발자 AMA 보완
 
-**【공식 발언, 제3자 전사】** AMA 1, Jan: 기술 우클릭 Auto, 「공격 사각형」. 설명은 [플레이 방법（핵심 규칙）](gameplay-basics.md). Retreat는 즉시 이탈이지만 잠시 조작을 잃습니다.
-
-AMA 2, Jan: 2025년 12월에 사용자 지정 단축키를 구현 중이었습니다. 공식 기본 단축키 표는 아직 공개되지 않았습니다. 세부는 [개발자 AMA](developer-ama.md).
+**【공식 발언, 제3자 전사】** AMA 1(Jan): 기술 우클릭 Auto 및 「공격 사각형」([플레이 방법（핵심 규칙）](gameplay-basics.md)). Retreat는 즉시 이탈이지만 잠시 조작을 잃습니다. AMA 2(Jan): 2025년 12월 당시 사용자 지정 단축키를 구현 중이었으며, 출시판 제어 메뉴에 반영되었습니다. 세부는 [개발자 AMA](developer-ama.md).
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
