@@ -746,6 +746,41 @@ def line_urls(text: str) -> list[str]:
     return [clean_url(item) for item in URL_FIND.findall(text)]
 
 
+def strip_process(text: str) -> str:
+    """Drop verification notes. Keep the reader sentence."""
+    text = re.sub(
+        r"[（(][^）)]*(?:pdftotext|指南正文|Firecrawl|打開|打开)[^）)]*[）)]",
+        " ",
+        text,
+        flags=re.I,
+    )
+    text = re.sub(r"pdftotext|指南正文|Firecrawl", " ", text, flags=re.I)
+    text = re.sub(
+        r"(?:打開|打开)\s*20\d\d-\d\d-\d\d(?:\s+\d{1,2}:\d{2})?(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?",
+        " ",
+        text,
+    )
+    text = re.sub(
+        r"[—–\-]*\s*修[訂订]\s*20\d\d-\d\d-\d\d(?:\s*上午|\s*下午)?(?:\s*[（(]香港時間[）)])?",
+        " ",
+        text,
+    )
+    text = re.sub(r"\s+", " ", text)
+    text = re.sub(r"\s*([；;])\s*", r"\1", text)
+    text = re.sub(r"[（(]\s*[）)]", "", text)
+    text = re.sub(r"：\s*。", "。", text)
+    text = re.sub(r"。{2,}", "。", text)
+    text = text.strip(" -—–:：;；,，")
+    text = text.lstrip("。．")
+    if not re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", text):
+        return ""
+    return text
+
+
+def has_reader_prose(text: str) -> bool:
+    return bool(strip_process(text))
+
+
 def is_bare_url_line(line: str) -> bool:
     stripped = line.strip()
     if not stripped or stripped.startswith(("|", "#", ">", "```")):
@@ -755,8 +790,7 @@ def is_bare_url_line(line: str) -> bool:
         return False
     if not URL_FIND.search(body):
         return False
-    rest = URL_FIND.sub("", body)
-    return re.search(r"[A-Za-z0-9\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]", rest) is None
+    return not has_reader_prose(URL_FIND.sub("", body))
 
 
 def opened_time(text: str) -> str:
@@ -868,7 +902,7 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             for item in block:
                 label = source_line_match(item)
                 if label and not URL_FIND.search(item):
-                    rest = (label.group("rest") or "").strip()
+                    rest = strip_process(label.group("rest") or "")
                     if rest:
                         kept.append(rest)
                     continue
@@ -914,9 +948,8 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
             flags=re.I,
         )
         visible = re.sub(r"(?m)^\s*-\s*", " ", visible)
-        visible = re.sub(r"\s+", " ", visible).strip(" -—–:：")
-        prose = re.sub(r"[\s()（）「」『』【】。，、；：！？!?,.;:\-–—]+", "", visible)
-        if prose:
+        visible = strip_process(visible)
+        if visible:
             kept.append(visible + " " + " ".join(pieces))
         else:
             _attach_cites(kept, " " + " ".join(pieces))
@@ -945,9 +978,16 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
         return cite_html(number, host_label(url), next_cite_id(number, cite_counts))
 
     def sweep(text: str) -> str:
-        text = MD_LINK.sub(lambda match: cite_for(match.group(1)), text)
-        text = URL_FIND.sub(lambda match: cite_for(match.group(0)), text)
-        return text.replace('</a><a class="cite"', '</a> <a class="cite"')
+        text = MD_LINK.sub(lambda match: " " + cite_for(match.group(1)) + " ", text)
+        pieces: list[str] = []
+        cursor = 0
+        for match in URL_FIND.finditer(text):
+            pieces.append(strip_process(text[cursor:match.start()]))
+            pieces.append(cite_for(match.group(0)))
+            cursor = match.end()
+        pieces.append(strip_process(text[cursor:]))
+        text = " ".join(part for part in pieces if part)
+        return re.sub(r"\s+", " ", text).replace('</a><a class="cite"', '</a> <a class="cite"').strip()
 
     kept = [sweep(line) for line in kept]
     ui = SRC_UI[locale]
@@ -2771,9 +2811,24 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "佔領後可以跨行星移動。因為 Warp Storm" in soul
     assert "」是 Space Marine" in soul
     hot = (DIST / "zh-Hant" / "archive" / "controls-hotkeys" / "index.html").read_text(encoding="utf-8")
-    assert "（pdftotext）。下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。" in hot
+    assert "下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。" in hot
     equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
-    assert "（指南正文）" in equip
+    assert "完整表見原文" in equip and "數字以該頁為準" in equip
+    process_hits = []
+    process_needles = ("Firecrawl", "pdftotext", "指南正文", "打開 20", "打开 20", "— 修訂 20", "— 修订 20", "– 修訂 20", "– 修订 20")
+    index_text = (DIST / "assets" / "search-index.json").read_text(encoding="utf-8")
+    for needle in process_needles:
+        if needle in index_text:
+            process_hits.append(f"search-index.json:{needle}")
+    for path in DIST.rglob("*.html"):
+        text = path.read_text(encoding="utf-8")
+        if "<article" not in text:
+            continue
+        article = text.split("<article", 1)[-1].split("</article>", 1)[0]
+        for needle in process_needles:
+            if needle in article:
+                process_hits.append(f"{path.relative_to(DIST)}:{needle}")
+    assert not process_hits, process_hits[:8]
     reviews = (DIST / "zh-Hant" / "archive" / "series-reviews" / "index.html").read_text(encoding="utf-8")
     for wiki in (
         "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War",
