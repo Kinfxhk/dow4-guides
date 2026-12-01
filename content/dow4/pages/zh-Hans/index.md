@@ -8,7 +8,7 @@ updated: 2026-12-01
 
 截至 2026-12-01（香港时间）已打开来源。每条主张都标 **官方**／**第三方**／**尚未确认**。标签定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
 
-## 全新手从这里开始
+## 新手从这里开始
 
 1. [概览](overview.md) — 这款游戏是什么、现在卖哪个版本
 2. [系统需求](system-reqs.md) 和 [发行与版本](release-editions.md)
