@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【공식 발언, 제3자의 공식 Discord AMA Reddit 전사】** 2025-12-11（홍콩 시간）AMA 2: 약 70개 임무지만 한 번의 플레이스루에서는 전부 하지 않음. 선택 및 배타 임무（Commander나 구하는 영토 등）. 많은 사람은 완전한 플레이스루에서 약 50개. 이야기 비중이 큰 임무와 개방형 skirmish-like 유형이 있음. Ork 캠페인에서는 Waaagh! 보스 둘 중 하나를 고를 수 있고, Space Marine 캠페인에서는 종종 Blood Ravens 또는 Dark Angels 임무를 고를 수 있음. AMA 1: 큰 서사는 선형이지만 선택은 임무와 서사 요소에 영향을 줌. 협동은 두 사람이 같은 군대를 조작（StarCraft 2 Archon Mode에 가까움）. 날짜와 이후 공식／제3자와의 병기는 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

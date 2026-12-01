@@ -11,8 +11,10 @@ updated: 2026-12-01
 
 이 페이지는 공식 Dawn of War IV Discord에서 열린 개발자 AMA 두 편을 요약합니다. 아래 문구는 Reddit 사용자 `--Karma`의 **제3자 전사**입니다. 답변은 이름이 나온 KING Art／Deep Silver 직원의 **공식 발언**이고, 매체는 **제3자 전사**입니다. 다른 Reddit 댓글은 공식이 아닙니다.
 
-- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”. 전사 게시 시각은 2025-10-02 02:40（홍콩 시간）. 전사에 이름이 나온 발표자: Grant（Deep Silver 커뮤니티 팀）, Jan Theysen（KING Art Creative Director 겸 DoW IV Game Director）, Elliott（KING Art 시니어 디자이너, Iron Harvest 참여）. 고유 링크: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
-- AMA 2 — “Dawn of War 4 second Developer AMA”. 전사 게시 시각은 2025-12-11 05:36（홍콩 시간）. 저장된 본문은 Jan Theysen과 Elliott를 게스트로 두고, 끝에 “From Dawn of War 4 official Discord.”라고 적습니다. 서두에서는 진행자 이름이 분명하지 않습니다. 고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”. 전사 게시 시각은 2025-10-02 02:40（홍콩 시간）. 전사에 이름이 나온 발표자: Grant（Deep Silver 커뮤니티 팀）, Jan Theysen（KING Art Creative Director 겸 DoW IV Game Director）, Elliott（KING Art 시니어 디자이너, Iron Harvest 참여）.
+출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+- AMA 2 — “Dawn of War 4 second Developer AMA”. 전사 게시 시각은 2025-12-11 05:36（홍콩 시간）. 저장된 본문은 Jan Theysen과 Elliott를 게스트로 두고, 끝에 “From Dawn of War 4 official Discord.”라고 적습니다. 서두에서는 진행자 이름이 분명하지 않습니다.
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 두 AMA는 2025년 말이며 2026-12-03 출시보다 약 1년 앞섭니다. 이후 공식 페이지（Deep Silver／Warhammer Community／Steam）의 표현이 다르면 **날짜와 URL을 붙여 양쪽을 남깁니다**. 「당시」（at this time）답을 출시 현황으로 바꾸지 않습니다.
 
@@ -26,7 +28,7 @@ updated: 2026-12-01
 
 **【공식 발언, 제3자 전사】** Elliott（AMA 2）: Lion은 Primarch라 매우 강하므로 캠페인에서는 제한적으로만 등장하고, 보거나 상호작용하는 일은 드물지만 특별합니다. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았습니다（너무 강할 수 있음）. 그것이 Lion이 Commander가 **아니며** 멀티에서도 쓸 수 없는 이유이기도 합니다. 캠페인에서는 「특별 게스트」로 등장하며 거기서 매우 강해질 수 있습니다. Jan은 그와 Gabriel이 일반 Commander의 파워 커브에서 벗어나 있다고 말합니다. **이는 Blood Ravens Story Prologue의 이름 없는 「전설적 커맨더／영웅」을 지목하지 않습니다.** 그 자리에 Angelos를 넣지 마세요.
 
-고유 링크（AMA 2）: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 약 70개 캠페인 임무 — 한 번의 플레이로는 전부 하지 않음
 
@@ -38,13 +40,13 @@ updated: 2026-12-01
 
 **【공식 발언, 제3자 전사】** Jan（AMA 2）은 Blood Ravens 이야기로 남을지에 대해: 네 캠페인 모두에 의미 있는 선택을 넣으려 했습니다. Ork 캠페인에서는 두 Waaagh! 보스 중 누구를 할지 고를 수 있습니다. Space Marine 캠페인에서는 종종 Blood Ravens 임무와 Dark Angels 임무가 있어 이야기를 진행할 쪽을 고를 수 있습니다. 고를 수 없는 임무도 있습니다. Blood Ravens를 더 하고 Dark Angels를 덜 하고 싶다면 그렇게 할 수 있습니다.
 
-고유 링크（AMA 2）: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 협동 캠페인이 작동하는 방식
 
 **【공식 발언, 제3자 전사】** Elliott（AMA 1）: 친구와 **같은 군대**를 조작해 싱글 플레이 임무를 함께 진행하며, StarCraft 2의 Archon Mode에 가깝고 Red Alert 3처럼 진영을 나누는 방식은 아닙니다.
 
-고유 링크（AMA 1）: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 편의 조작: 자동 기술, 공격 사각형, Retreat
 
@@ -52,7 +54,7 @@ updated: 2026-12-01
 
 **【공식 발언, 제3자 전사】** Jan（AMA 1）의 근접과 Retreat: 근접 유닛은 평균 피해가 더 높아 접근의 불리함을 보완하고, 근접에서 적을 「묶을」 수 있어 약한 원거리 유닛이 쉽게 빠져나가지 못합니다. Combat Director는 전투에서 가능한 한 빨리 빠져나오도록 애니메이션 early-out을 많이 넣었지만, 묶임 때문에 모델이 남을 수도 있습니다. **Retreat는 즉시 이탈을 강제하지만, 잠시 그 유닛의 조작을 잃습니다.** **【제3자】** GamesRadar+／PC Games는 Space Marines 후퇴가 가장 가까운 거점으로 돌아간다고 따로 적습니다. 양쪽을 남기고, AMA의 Retreat 취사를 리뷰 문장으로 바꾸지 마세요.
 
-고유 링크（AMA 1）: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 
 ## 고급／하드코어
@@ -81,7 +83,7 @@ updated: 2026-12-01
 Ork 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 심층: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
-고유 링크（AMA 1）: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 장갑, 은폐, Veterancy, 사기 없음
 

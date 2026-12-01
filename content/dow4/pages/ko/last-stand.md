@@ -38,7 +38,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【공식】** 경험으로 wargear, 능력, 유닛이 해금되며, 기초 수치만 올리는 것이 아니라 편성 선택지를 넓힙니다. 한 세션에서 Commander는 최대 30레벨입니다. 출시 시 Commander 5명이 네 진영을 아우르고 Blood Ravens와 Dark Angels를 모두 포함합니다. 추가는 무료 업데이트로 들어옵니다. 공식 페이지는 그 다섯의 **실명 대응을 공개하지 않았습니다**.
 
-**【공식】 대 【제3자】 충돌:** 공식은 Commander마다 companion units 최대 4기라고 적습니다. **【제3자】** game.wiki는 예고편 편성 화면에 유닛 칸이 3개로 보인다고 하며, 공식의 「최대 4」와 함께 적습니다. 양쪽을 URL과 함께 남기세요. 이 페이지는 어느 한쪽을 「올바른」 숫자로 고르지 않습니다.
+**【공식】 대 【제3자】 충돌:** 공식은 Commander마다 companion units 최대 4기라고 적습니다. **【제3자】** game.wiki는 예고편 편성 화면에 유닛 칸이 3개로 보인다고 하며, 공식의 「최대 4」와 함께 적습니다. 두 숫자를 모두 적고, 각각 출처가 있습니다. 이 페이지는 어느 한쪽이 더 확인된 숫자라고 쓰지 않습니다.
 
 커뮤니티 출처: https://game.wiki/dawn-of-war-4/last-stand
 
@@ -46,4 +46,4 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【공식 발언, 제3자 전사】** AMA 2, Elliott: 당시 Last Stand의 조작 가능 커맨더 수는 스커미시／멀티의 진영당 2~4명보다 적었고, 출시 후 기존 커맨더를 더할 계획이었음. Jan: Last Stand는 캠페인만큼 lore에 맞을 필요가 없음. **【공식 대 이 AMA】** 이후 공식 페이지는 출시 때 5명, 네 진영을 아우르고 두 Space Marine Chapter를 포함한다고 함. 양쪽을 남기세요. 세부는 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

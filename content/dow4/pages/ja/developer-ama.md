@@ -11,8 +11,10 @@ updated: 2026-12-01
 
 本ページは、公式 Dawn of War IV Discord で行われた開発者 AMA を2本、要約します。文言は Reddit ユーザー `--Karma` の**第三者による書き起こし**です。回答は、名前の挙がった KING Art／Deep Silver スタッフによる**公式発言**であり、媒体は**第三者の書き起こし**です。他の Reddit コメントは公式ではありません。
 
-- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”。書き起こし投稿は 2025-10-02 02:40（香港時間）。書き起こしで名のある登壇者：Grant（Deep Silver コミュニティチーム）、Jan Theysen（KING Art Creative Director 兼 DoW IV Game Director）、Elliott（KING Art シニアデザイナー。Iron Harvest に参加）。パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
-- AMA 2 — “Dawn of War 4 second Developer AMA”。書き起こし投稿は 2025-12-11 05:36（香港時間）。保存本文は Jan Theysen と Elliott をゲストとし、末尾に “From Dawn of War 4 official Discord.” とあります。冒頭では司会者名が明確ではありません。パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”。書き起こし投稿は 2025-10-02 02:40（香港時間）。書き起こしで名のある登壇者：Grant（Deep Silver コミュニティチーム）、Jan Theysen（KING Art Creative Director 兼 DoW IV Game Director）、Elliott（KING Art シニアデザイナー。Iron Harvest に参加）。
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+- AMA 2 — “Dawn of War 4 second Developer AMA”。書き起こし投稿は 2025-12-11 05:36（香港時間）。保存本文は Jan Theysen と Elliott をゲストとし、末尾に “From Dawn of War 4 official Discord.” とあります。冒頭では司会者名が明確ではありません。
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 両 AMA は 2025 年末で、2026-12-03 発売の約1年前です。後の公式ページ（Deep Silver／Warhammer Community／Steam）の表現が異なる場合は、**両方を日付と URL 付きで残します**。「当時」（at this time）の回答を、発売時点の事実へ書き換えません。
 
@@ -26,7 +28,7 @@ updated: 2026-12-01
 
 **【公式発言、第三者の書き起こし】** Elliott（AMA 2）：Lion は Primarch であり非常に強いため、キャンペーンでは限定的にしか登場せず、目撃ややり取りは稀だが特別です。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性がある）。それが、Lion が Commander **ではなく**、マルチプレイでも使えない理由でもある。キャンペーンでは「特別ゲスト」として現れ、そこでは非常に強くなり得る。Jan は、彼と Gabriel は通常の Commander のパワーカーブから外れている、と述べます。**これは Blood Ravens Story Prologue の無名の「伝説的指揮官／英雄」を特定するものではありません。** Angelos をそこに当てはめないでください。
 
-パーマリンク（AMA 2）：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 約70のキャンペーンミッション——一度のプレイでは全部は遊べない
 
@@ -38,13 +40,13 @@ updated: 2026-12-01
 
 **【公式発言、第三者の書き起こし】** Jan（AMA 2）は、Blood Ravens の物語であり続けるか、と問われ：4つのキャンペーンすべてに意味のある選択を入れようとした。Ork キャンペーンでは2人の Waaagh! ボスのどちらを遊ぶかを選べる。Space Marine キャンペーンでは、しばしば Blood Ravens ミッションと Dark Angels ミッションがあり、物語を進める方を選べる。選べないミッションもある。Blood Ravens を多く、Dark Angels を少なく遊びたい場合は、そうできる。
 
-パーマリンク（AMA 2）：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 協力キャンペーンの仕組み
 
 **【公式発言、第三者の書き起こし】** Elliott（AMA 1）：友人と**同じ軍**を操作し、シングルプレイヤーのミッションを一緒に進める。StarCraft 2 の Archon Mode に近く、Red Alert 3 のような勢力分割ではない。
 
-パーマリンク（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### QoL：オート能力、攻撃矩形、Retreat
 
@@ -52,7 +54,7 @@ updated: 2026-12-01
 
 **【公式発言、第三者の書き起こし】** Jan（AMA 1）の近接と Retreat：近接ユニットは平均ダメージが高め（接近の不利を補う）で、近接で敵を「拘束」でき、弱い遠隔ユニットは簡単に離れられない。Combat Director は戦闘離脱をなるべく早くできるよう、多くのアニメーション早期終了を入れているが、拘束でモデルが残る場合もある。**Retreat は即座の離脱を強制するが、しばらくそのユニットの操作を失う。** **【第三者】** GamesRadar+／PC Games は、Space Marines の撤退が最寄りの拠点へ戻ると別に書いています。両方を残し、AMA の Retreat の取捨をレビュー文で置き換えないでください。
 
-パーマリンク（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 
 ## 上級／深入り
@@ -81,7 +83,7 @@ updated: 2026-12-01
 Ork 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深掘り：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
-パーマリンク（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 装甲、ステルス、Veterancy、士気なし
 

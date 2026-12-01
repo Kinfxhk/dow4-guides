@@ -46,7 +46,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **[Third-party (GamesRadar+ review)]** Maps have Requisition and Power nodes. That review says you can pause, but you cannot issue orders or build while paused.
 
-**[Third-party (wiki, preview-build tooltips; not checked in-game)]** game.wiki describes three resources: Space Marines, Orks and Adeptus Mechanicus use Requisition and Power; Necrons use Dominion (see the Power Matrix). Unit cards list a per-minute Supply Cost. For Necrons, a captured Power Node reduces production costs. Upgrading a requisition point can block enemy recapture, raise income, and at higher tiers add a weapon. Some table cells on that wiki are marked ??. **Do not promote this to Official.**
+**[Third-party (wiki, preview-build tooltips)]** game.wiki describes three resources: Space Marines, Orks and Adeptus Mechanicus use Requisition and Power; Necrons use Dominion (see the Power Matrix). Unit cards list a per-minute Supply Cost. For Necrons, a captured Power Node reduces production costs. Upgrading a requisition point can block enemy recapture, raise income, and at higher tiers add a weapon. Some table cells on that wiki are marked ??. **Do not promote this to Official.**
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ 
@@ -74,5 +74,5 @@ Opened official pages do not publish a complete opening build order, a complete 
 
 **[Official statement, third-party transcription]** AMA 1, Jan: abilities can be right-clicked to Auto; you can draw an “attack rectangle” so units pick targets from a selection. Melee can “bind” enemies. Retreat forces an instant disengage, but you lose control for a while. Elliott: there is upkeep (then only on Requisition; optional in skirmish / multiplayer); no resource-point decay was planned at that time; Power is gained like Dawn of War 2, by capturing points and building generators. Stealth units stay hidden until they attack or enter detection range, then take less ranged damage; no dedicated detectors were planned, and any unit can detect. Veterancy exists for all factions and raises HP and damage. AMA 2: Armour versus Armour Penetration; full damage if penetration meets armour; plus a chance to reduce or negate damage, likened to an invulnerable save. **[Official vs this AMA]** A later official Ork deep dive calls Ork Stratagems free; keep that beside AMA 1’s Waaagh! thresholds and heavy cooldowns. See [Developer AMAs](developer-ama.md) and [Factions](factions.md).
 
-Permalinks: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

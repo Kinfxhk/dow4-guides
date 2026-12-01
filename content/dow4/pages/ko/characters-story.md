@@ -49,4 +49,4 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 **【공식 발언, 제3자 전사】** AMA 2, Jan Theysen: Great Rift 이후 Kronus는 Segmentum Nihilus（전사 철자）에 있으며, 그 관점에서는 Lion이 더 타당함. 동시에 게임에 덜 나온 주요 Chapter를 원했고 Dark Angels가 가장 타당했음. 질문자의 Ultramar／Horus Heresy／Tau 식민 전제는 **공식 답이 아님**. Elliott: Lion의 등장은 제한적이고 드뭄. Jan: Gabriel Angelos를 일반 Commander로 넣고 싶지 않았음（너무 강할 수 있음）. Lion 역시 Commander가 **아니며** 멀티에서 쓸 수 없고, 캠페인 「특별 게스트」일 뿐. 그와 Gabriel은 일반 Commander 파워 커브에서 벗어남. **그래도 프롤로그의 이름 없는 영웅에 Angelos를 넣지 마세요.** 전문은 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

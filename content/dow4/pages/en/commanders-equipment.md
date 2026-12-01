@@ -43,5 +43,5 @@ https://dow4.wiki/guides/campaign-guide/
 
 **[Official statement, third-party transcription]** AMA 1, Jan: the campaign unlocks gear, abilities, and Stratagems; Stratagems stay available for the rest of the campaign once unlocked; gear and abilities must be equipped each mission, and changing mid-mission always costs resources; every mission starts from a basic loadout. AMA 2, Elliott: at that time each faction had **two to four named, playable** commanders in skirmish / multiplayer; Last Stand would have fewer, with more of those commanders planned after launch. Commanders gain XP like other units and have **ten** veterancy levels; abilities themselves have no levels, and some are mutually exclusive. Jan: campaigns must be lore-conform; multiplayer, skirmish, and Last Stand need not be. **[Official vs this AMA]** Later official pages say five Last Stand Commanders at launch — keep that beside the December 2025 “fewer” wording; do not silently pick one. See [Developer AMAs](developer-ama.md) and [Last Stand](last-stand.md).
 
-Permalinks: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

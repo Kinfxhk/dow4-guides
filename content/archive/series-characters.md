@@ -18,7 +18,7 @@
 - https://dow.fandom.com/wiki/Dawn_of_War/Old_Friend 、https://dow.fandom.com/wiki/Dawn_of_War/All_Out_War
 - https://wh40k.lexicanum.com/wiki/Tartarus — Firecrawl 打開 2026-12-01 香港時間
 
-Lexicanum 指出 Tartarus 條目含 **Dawn of War 小說系列**劇透。解說「封印歷史／God-Splitter」時最好說清楚楚這些細節來自 Lore Wiki／小說，不一定全部在 2004 關卡過場逐字出現。未對遊戲過場逐句核對。
+Lexicanum 指出 Tartarus 條目含 **Dawn of War 小說系列**劇透。這些細節來自 Lore Wiki 與小說，不一定全部在 2004 關卡過場逐字出現。
 
 ---
 

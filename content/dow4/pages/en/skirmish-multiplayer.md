@@ -59,4 +59,4 @@ Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-daw
 
 **[Official statement, third-party transcription]** AMA 2, Elliott: at least 30 skirmish / multiplayer maps were planned (later official pages also say 30). A replay system and observer mode were in the works; launch versus post-launch was then unset, but they are coming. Ranked queues were in the question; the saved answer does not clearly say yes or no. Jan: there was no random-faction option at that time, though it might be a good addition. Sub-factions were not planned to have unique units or unique mechanics at that scale. See [Developer AMAs](developer-ama.md).
 
-Permalink: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

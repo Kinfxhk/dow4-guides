@@ -43,5 +43,5 @@ https://dow4.wiki/guides/campaign-guide/
 
 **【官方陈述，第三方转写】** AMA 1，Jan：战役解锁装备、能力与 Stratagems；Stratagems 解锁后整条战役可用；装备／能力每关要重新装备，任务中改装一定耗资源；每关由基本配装开始。AMA 2，Elliott：当时小规模冲突／多人每派 **2–4 位具名可玩**指挥官；Last Stand 会少一些，打算上市后再加。指挥官与单位一样获得 XP，有 **十级**兽性；能力本身无等级，部分互斥。Jan：战役要符合 lore；多人／Skirmish／Last Stand 则不必。**【官方对 AMA】** 较后官方写上市 Last Stand 有五位 Commander——与 2025 年 12 月“会少一些”并列，不要默选。详见 [开发者 AMA](developer-ama.md) 与 [Last Stand](last-stand.md)。
 
-永久连结：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

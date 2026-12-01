@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **[Official statement, third-party Reddit transcription of official Discord AMA]** AMA 2, 2025-12-11 (Hong Kong time): about 70 missions, but not all in one playthrough; optional and mutually exclusive missions (for example by Commander or territory saved); most people play around 50 in a full run; some missions are story-heavy, others open and skirmish-like. The Ork campaign lets you choose which of two Waaagh! bosses to play; the Space Marine campaign often lets you pick a Blood Ravens or Dark Angels mission. AMA 1: the overarching narrative is linear, but choices affect missions and narrative elements; co-op is two players sharing the same army (closer to StarCraft 2 Archon Mode). Dates, conflicts with later official or third-party lines, and permalinks: [Developer AMAs](developer-ama.md).
 
-Permalinks: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

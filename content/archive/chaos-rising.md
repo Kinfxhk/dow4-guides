@@ -8,7 +8,7 @@ https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits
 
 - 全新戰役，加入 Chaos 勢力，但保留 DoW2 的日數、部署、資產、小隊結構。
 - 等級上限 **30**；原班人馬屬性樹擴大、有新能力。
-- 若打過原版 DoW2：可繼承，部隊由 **20 級**開始，並已擁有許多裝備（包括 Terminator armour）。但 Terminator armour **再次受損**，要 Tech Priest 修理；文中話戰役裡面不會好耐。
+- 若打過原版 DoW2：可繼承，部隊由 **20 級**開始，並已擁有許多裝備（包括 Terminator armour）。但 Terminator armour **再次受損**，要 Tech Priest 修理；該文說，在戰役裡不會很久。
 - 新增 **Corruption（腐化）**。Traits 頁按腐化點區間列出每個單位的特性變化（例如 Force Commander：0–3 Piercing Cry；4–7 Blood Lust；12–15 Unholy Revival 可全體救回但每次令已部署小隊加腐化，等等）。完整表見原文，數字以該頁為準。
 
 ## 任務例：A Brother's Return（顯示腐化／救贖如何進入關卡）
@@ -23,6 +23,6 @@ https://dow.fandom.com/wiki/Chaos_Rising/Corruption_Traits
 
 獎勵：Terminator Lightning Claws（頁面寫 level 18 common terminator lightning claws）。
 
-這關 walkthrough 正文幾乎是空（只有「Expect」清單），打法細節薄。
+這關公開 walkthrough 幾乎是空的，只有 Expect 清單。
 
-解說重點：CR 不只是「多幾個任務」，而是每個選擇都可能加腐化或救贖，改變角色能力與結局走向（結局分支細節未寫滿，補 Locations／結局頁）。
+要點：CR 不只是「多幾個任務」，而是每個選擇都可能加腐化或救贖，改變角色能力與結局走向（）。

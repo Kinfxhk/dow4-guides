@@ -38,7 +38,7 @@ Source: https://game.wiki/dawn-of-war-4/last-stand
 
 **[Official]** Experience unlocks wargear, abilities, and units, expanding loadout choices rather than only raising base stats. A Commander can reach level 30 in a session. Five Commanders ship at launch, covering the four factions and including both Blood Ravens and Dark Angels; more arrive in free updates. Official published pages **did not** publish a named roster of those five.
 
-**Official vs Third-party conflict:** official pages say up to four companion units per Commander. **[Third-party]** game.wiki notes that a trailer loadout screen appears to show three unit slots, and records that beside the official “up to four.” Keep both, with URLs. This pack did not verify either figure in-game, and does not silently pick a “correct” number.
+**Official vs Third-party conflict:** official pages say up to four companion units per Commander. **[Third-party]** game.wiki notes that a trailer loadout screen appears to show three unit slots, and records that beside the official “up to four.” Both figures are shown, each with its source. This page does not treat either as confirmed over the other.
 
 Community source: https://game.wiki/dawn-of-war-4/last-stand
 
@@ -46,4 +46,4 @@ Community source: https://game.wiki/dawn-of-war-4/last-stand
 
 **[Official statement, third-party transcription]** AMA 2, Elliott: Last Stand would then have fewer playable commanders than the two to four per faction in skirmish / multiplayer, with more of the existing commanders planned after launch. Jan: Last Stand does not have to be lore-conform in the way campaigns do. **[Official vs this AMA]** Later official pages say five Commanders at launch, covering four factions and both Space Marine Chapters. Keep both. See [Developer AMAs](developer-ama.md).
 
-Permalink: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

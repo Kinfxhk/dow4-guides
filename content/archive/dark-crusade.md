@@ -8,7 +8,7 @@
 
 開局：玩家只控制家鄉；每個 AI 領袖已佔 3–4 塊地。各族家鄉（homebase／Stronghold）極難而且地圖獨特，Wiki 建議留到最後。
 
-佔領領地會得到不同加成或 Honour Guard。裝備與 Honour Guard 系統見 `equipment.md` 與 https://dow.fandom.com/wiki/Dark_Crusade/Honor_Guard 、https://dow.fandom.com/wiki/Dark_Crusade/Wargear
+佔領領地會得到不同加成或 Honour Guard。裝備與 Honour Guard 系統見 [裝備／Wargear](equipment.md) 與 https://dow.fandom.com/wiki/Dark_Crusade/Honor_Guard 、https://dow.fandom.com/wiki/Dark_Crusade/Wargear
 
 可玩七族：Space Marines、Imperial Guard、Eldar、Orks、Chaos、Tau、Necrons（Steam DE／Fandom DE 頁）。
 
@@ -33,8 +33,8 @@ Fandom 寫：遊戲內描述（Easy 你方較強、Normal 同等、Hard 你方�
 - **8**：Tier 2 或以上，總部周圍更多砲塔，部分已升級反載具，兩個大型基地
 - **9+**：守家遇襲時視對方攻擊力度可能遇到這檔，似攻打高等級領地（總部周圍砲塔情況除外）；含精英步兵與載具，兩個大型基地
 
-## 解說建議
+## 怎麼打
 
-- 解說時可先說：「每一回合在大地圖選擇相鄰領地進攻，獲勝後連結領地與加成，之後 AI 各自行動，玩家可能需要防守」。
+- 「每一回合在大地圖選擇相鄰領地進攻，獲勝後連結領地與加成，之後 AI 各自行動，玩家可能需要防守」。
 - 強調 Honour Guard 開局就在場，與 wargear 點數要靠征服、擊殺、防守（auto-resolve 防守**不算**）。
-- Stronghold 見 `strongholds.md`。
+- 各族 Stronghold 的要點見本頁。

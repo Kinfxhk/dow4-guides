@@ -24,4 +24,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trai
 
 **[Official statement, third-party transcription]** AMA 2 (2025-12-11, Hong Kong time), Jan: in general every unit in the game would be available in the Painter, including Dark Angels-specific units. Elliott: they also planned ways to customise a player profile as well as armies. Keep this earlier plan beside later official Painter Demo pages. See [Developer AMAs](developer-ama.md).
 
-Permalink: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -46,7 +46,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **【第三方（GamesRadar+ 评测）】** 地图上有 Requisition 和 Power 两种节点。该评测写：可暂停，但暂停期间不能下指令或建造。
 
-**【第三方（wiki，预览版 tooltip；尚未进游戏核对）】** game.wiki 写有三种资源：Space Marines、Orks、Adeptus Mechanicus 用 Requisition 和 Power；Necrons 用 Dominion（見 Power Matrix）。单位卡有每分钟 Supply Cost。Necron 占领 Power Node 会降低生产费用。升级征用点可阻止敌方再占领并加收入，高阶加武器。该站部分栏目自己标 ??。**不升格成官方。**
+**【第三方（wiki，预览版 tooltip）】** game.wiki 写有三种资源：Space Marines、Orks、Adeptus Mechanicus 用 Requisition 和 Power；Necrons 用 Dominion（見 Power Matrix）。单位卡有每分钟 Supply Cost。Necron 占领 Power Node 会降低生产费用。升级征用点可阻止敌方再占领并加收入，高阶加武器。该站部分栏目自己标 ??。**不升格成官方。**
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv 
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/ 
@@ -74,5 +74,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【官方陈述，第三方转写】** AMA 1，Jan：技能可右键设 Auto；可画“攻击矩形”让单位从被选敌人中选对手。近战可“绑住”敌人；Retreat 强制即时脱离，但一段时间失去控制。Elliott：有 upkeep（当时只影响 Requisition，小规模冲突／多人可选）；当时无资源点衰减计划；Power 似 DoW2，占领后起发电机。潜行单位直至攻击或进入侦测范围先会显形，显形后远程伤害减少；当时无专职侦测单位，任何单位都能侦测。兽性在所有阵营都有，提升生命与伤害。AMA 2：护甲对穿甲；穿甲达标就打满伤害；另有类似 invulnerable save 的抵销机会。**【官方对 AMA】** 较后官方 Ork 深访写 Stratagems 免费，同 AMA 1“特定 Waaagh! 阈值与重冷却”并列，见 [开发者 AMA](developer-ama.md) 同 [阵营](factions.md)。
 
-永久连结：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

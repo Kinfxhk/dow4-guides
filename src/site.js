@@ -328,13 +328,29 @@
     return !(right <= zone.left || left >= zone.right || bottom <= zone.top || top >= zone.bottom);
   }
 
+  function laterHeading(blockEl) {
+    var root = blockEl.closest("article") || document.getElementById("content") || document.body;
+    var node = blockEl;
+    while (node && node !== root) {
+      var sib = node.nextElementSibling;
+      while (sib) {
+        if (/^H[1-6]$/.test(sib.tagName)) return sib;
+        var inner = sib.querySelector && sib.querySelector("h1, h2, h3, h4, h5, h6");
+        if (inner) return inner;
+        sib = sib.nextElementSibling;
+      }
+      node = node.parentElement;
+    }
+    return null;
+  }
+
   function place() {
     if (!current || pop.hidden) return;
     var rect = current.getBoundingClientRect();
     var blockEl = current.closest("p, li, h1, h2, h3, h4, blockquote, td") || current;
     var block = blockEl.getBoundingClientRect();
-    var next = blockEl.nextElementSibling;
-    var heading = next && /^H[1-6]$/.test(next.tagName) ? next.getBoundingClientRect() : null;
+    var headingEl = laterHeading(blockEl);
+    var followEl = headingEl ? headingEl.nextElementSibling : null;
     var gap = 10;
     var width = pop.offsetWidth;
     var height = pop.offsetHeight;
@@ -347,36 +363,35 @@
     var minLeft = side ? side.right + gap : 8;
     var maxLeft = Math.max(minLeft, window.innerWidth - width - 8);
     var zones = [rect, block];
-    if (heading) zones.push(heading);
-    function clearOf(top, left) {
-      if (top < 8 || top + height > window.innerHeight - 8) return false;
-      if (left < minLeft - 1 || left > maxLeft + 1) return false;
-      if (side && overlaps(top, left, width, height, side)) return false;
+    if (headingEl) zones.push(headingEl.getBoundingClientRect());
+    if (followEl) zones.push(followEl.getBoundingClientRect());
+    function hits(top, left) {
+      if (side && overlaps(top, left, width, height, side)) return true;
       for (var i = 0; i < zones.length; i++) {
-        if (overlaps(top, left, width, height, zones[i])) return false;
+        if (overlaps(top, left, width, height, zones[i])) return true;
       }
-      return true;
+      return false;
+    }
+    function onScreen(top, left) {
+      return top >= 8 && top + height <= window.innerHeight - 8 && left >= minLeft - 1 && left <= maxLeft + 1;
     }
     var left = Math.min(Math.max(rect.left, minLeft), maxLeft);
     var candidates = [
-      { top: block.bottom + gap, left: left },
       { top: block.top - height - gap, left: left },
-      { top: Math.max(8, rect.top), left: Math.min(maxLeft, block.right + gap) },
-      { top: block.bottom + gap, left: minLeft }
+      { top: Math.max(8, rect.top), left: Math.min(maxLeft, Math.max(minLeft, block.right + gap)) },
+      { top: (followEl ? followEl.getBoundingClientRect().bottom : (headingEl ? headingEl.getBoundingClientRect().bottom : block.bottom)) + gap, left: left }
     ];
     var chosen = null;
     for (var c = 0; c < candidates.length; c++) {
-      if (clearOf(candidates[c].top, candidates[c].left)) {
+      if (onScreen(candidates[c].top, candidates[c].left) && !hits(candidates[c].top, candidates[c].left)) {
         chosen = candidates[c];
         break;
       }
     }
     if (!chosen) {
-      var top = block.bottom + gap;
-      if (top + height > window.innerHeight - 8) top = Math.max(8, block.top - height - gap);
-      chosen = { top: top, left: minLeft };
+      chosen = { top: block.top - height - gap, left: left };
     }
-    pop.style.top = Math.max(8, chosen.top) + "px";
+    pop.style.top = chosen.top + "px";
     pop.style.left = Math.min(Math.max(chosen.left, minLeft), maxLeft) + "px";
   }
 

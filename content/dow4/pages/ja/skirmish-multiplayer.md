@@ -59,4 +59,4 @@ GamesRadar+（2026-11-30）は4タイプを挙げます。Annihilation（敵 HQ 
 
 **【公式発言、第三者の書き起こし】** AMA 2、Elliott：当時 Skirmish／マルチ用地図は少なくとも30（後の公式も30）。リプレイと観戦モードを開発中で、発売時か発売後かは当時未定だが来る。ランクキューは質問に含まれ、保存された回答は可否を明言していない。Jan：当時ランダム勢力オプションはなく、良い追加になり得る。サブ勢力に独特ユニット／機制ほどの非対称は計画していない。詳細は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

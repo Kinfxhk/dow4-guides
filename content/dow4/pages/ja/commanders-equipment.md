@@ -43,5 +43,5 @@ https://dow4.wiki/guides/campaign-guide/
 
 **【公式発言、第三者の書き起こし】** AMA 1、Jan：キャンペーンで装備・能力・Stratagems が解除される。Stratagems は解除後、キャンペーンの残りで使える。装備／能力は毎ミッション装備し直し、途中変更は必ず資源を使う。毎ミッションは基本編成から始まる。AMA 2、Elliott：当時 Skirmish／マルチでは各勢力に**2〜4人の名前のある操作可能な**指揮官。Last Stand は少なめ、発売後に追加予定。指揮官は他ユニットと同じく XP を得、**10段階**の Veterancy を持つ。能力自体にレベルはなく、一部は排他。Jan：キャンペーンは lore に沿う必要があり、マルチ／Skirmish／Last Stand はそうではない。**【公式対この AMA】** 後の公式は発売時 Last Stand Commander を5人とする。2025年12月の「少なめ」と並べ、黙って一方を選ばない。詳細は [開発者 AMA](developer-ama.md) と [Last Stand](last-stand.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

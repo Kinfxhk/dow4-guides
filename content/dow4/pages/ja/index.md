@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [勢力](factions.md) — まず初心者向け、次に上級
 6. [操作とホットキー](controls.md)
 
-その後に Last Stand、Skirmish／マルチ、Painter へ。深入りしたい人は下の一覧か、各ページの「上級／深入り」へ跳んでください。
+その後に Last Stand、Skirmish／マルチ、Painter へ。ほかのページはサイドバーにあります。
 
 ## DoW IV ページ
 

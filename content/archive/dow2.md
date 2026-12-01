@@ -11,7 +11,7 @@
 - 目標多數是殺指定 BOSS 或拆指定建築。
 - 減員可在特定地點補充；倒地小隊可由未倒地單位救回。**單位不會永久死亡。**
 - 可升到 20 級；每級 2 點，分 Stamina（生命／韌性）、Ranged、Strength（近戰）、Will（能量與配件）。點不夠全滿。
-- Wargear 多數隨機（任務獎勵＋掉落）；Force Commander 可用種類最廣。不要的拖去 Librarium 換少量全體 XP。綠色／藍色 unique 拆了就不會再執到（見 `equipment.md`）。
+- Wargear 多數隨機（任務獎勵＋掉落）；Force Commander 可用種類最廣。不要的拖去 Librarium 換少量全體 XP。綠色／藍色 unique 拆掉之後不會再取得（見 [裝備／Wargear](equipment.md)）。
 
 ## 難度（只改傷害）
 

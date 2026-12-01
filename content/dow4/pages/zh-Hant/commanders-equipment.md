@@ -41,7 +41,7 @@ https://dow4.wiki/guides/campaign-guide/
 
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 
-**【官方陳述，第三方轉寫】** AMA 1，Jan：戰役解鎖裝備、能力與 Stratagems；Stratagems 解鎖後整條戰役可用；裝備／能力每關要重新裝備，任務中改裝一定耗資源；每關由基本配裝開始。AMA 2，Elliott：當時小規模衝突／多人每派 **2–4 位具名可玩**指揮官；Last Stand 會少一些，打算上市後再加。指揮官與單位一樣獲得 XP，有 **十級**獸性；能力本身無等級，部分互斥。Jan：戰役要符合 lore；多人／Skirmish／Last Stand 則不必。**【官方對 AMA】** 較後官方寫上市 Last Stand 有五位 Commander——同 2025 年 12 月「會少一些」並列，不要擅自選定。詳見 [開發者 AMA](developer-ama.md) 與 [Last Stand](last-stand.md)。
+**【官方陳述，第三方轉寫】** AMA 1，Jan：戰役解鎖裝備、能力與 Stratagems；Stratagems 解鎖後整條戰役可用；裝備／能力每關要重新裝備，任務中改裝一定耗資源；每關由基本配裝開始。AMA 2，Elliott：當時小規模衝突／多人每派 **2–4 位具名可玩**指揮官；Last Stand 會少一些，打算上市後再加。指揮官與單位一樣獲得 XP，有 **十級**獸性；能力本身無等級，部分互斥。Jan：戰役要符合 lore；多人／Skirmish／Last Stand 則不必。**【官方對 AMA】** 較後官方寫上市 Last Stand 有五位 Commander——同 2025 年 12 月「會少一些」並列，兩邊都保留。詳見 [開發者 AMA](developer-ama.md) 與 [Last Stand](last-stand.md)。
 
-永久連結：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

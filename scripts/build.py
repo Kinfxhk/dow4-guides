@@ -416,7 +416,7 @@ def classify(plain: str) -> str:
     if any(s in plain for s in ("轉寫", "转写", "書き起こし", "전사", "transcription")):
         if any(s in plain for s in ("陳述", "陈述", "発言", "발언", "statement", "Statement", "官方", "公式", "공식", "Official")):
             return "ama"
-    if re.search(r"\bvs\.?\b|對|对|対|대", plain, re.I):
+    if re.search(r"\bvs\.?\b|(?<!核)(?:對|对|対|대)\s*(?:【|\[|官方|第三方|Third|AMA|公式|제3자)", plain, re.I):
         return "conflict"
     has_off = bool(re.search(r"Official|官方|公式|공식", plain))
     has_third = bool(re.search(r"Third-party|第三方|第三者|제3자", plain))
@@ -440,7 +440,7 @@ def badge_span(text: str, kind: str) -> str:
 def badge_from_plain(plain: str) -> str:
     kind = classify(plain)
     if kind == "conflict":
-        parts = re.split(r"\s*(?:vs\.?|對|对|対|대)\s*", plain, maxsplit=1, flags=re.I)
+        parts = re.split(r"\s*(?:vs\.?|(?<!核)(?:對|对|対|대))\s*", plain, maxsplit=1, flags=re.I)
         if len(parts) == 2:
             left, right = parts[0].strip(" ：:"), parts[1].strip()
             if any(w in left for w in ("Official", "官方", "公式", "공식")):
@@ -547,6 +547,8 @@ def resolve(href: str, locale: str) -> str:
         return f"{BASE}/zh-Hant/site-notes/{suffix}"
     if path.endswith(".md"):
         slug = path.split("/")[-1][:-3]
+        if slug in {item[0] for item in ARCHIVE}:
+            return archive_url(slug) + suffix
         return page_url(locale, slug) + suffix
     return href
 
@@ -1474,7 +1476,7 @@ INBOX_UI = {
         "empty": "目前沒有項目。",
         "buckets": {
             "research": ("待研究", "inbox-research", "有線索，尚未調查。"),
-            "verify": ("待核實", "inbox-verify", "已記下主張並打開來源，尚未經官方或第二個獨立來源確認。"),
+            "verify": ("待核實", "inbox-verify", "已有來源，尚未經官方或第二個獨立來源確認。"),
             "organize": ("待整理", "inbox-organize", "材料有用，尚未寫進對應的攻略節。"),
         },
     },
@@ -1484,7 +1486,7 @@ INBOX_UI = {
         "empty": "目前没有项目。",
         "buckets": {
             "research": ("待研究", "inbox-research", "有线索，尚未调查。"),
-            "verify": ("待核实", "inbox-verify", "已记下主张并打开来源，尚未经官方或第二个独立来源确认。"),
+            "verify": ("待核实", "inbox-verify", "已有来源，尚未经官方或第二个独立来源确认。"),
             "organize": ("待整理", "inbox-organize", "材料有用，尚未写进对应的攻略节。"),
         },
     },
@@ -1494,7 +1496,7 @@ INBOX_UI = {
         "empty": "No items.",
         "buckets": {
             "research": ("To research", "inbox-research", "A lead exists and has not been investigated."),
-            "verify": ("To verify", "inbox-verify", "The claim is recorded and the source was opened, and it is not confirmed by an official source or a second independent source."),
+            "verify": ("To verify", "inbox-verify", "The claim has a source, and it is not yet confirmed by an official source or a second independent source."),
             "organize": ("To file", "inbox-organize", "The material is useful and is not yet written into the right section."),
         },
     },
@@ -1504,7 +1506,7 @@ INBOX_UI = {
         "empty": "項目はありません。",
         "buckets": {
             "research": ("調査待ち", "inbox-research", "手がかりがあり、まだ調べていません。"),
-            "verify": ("照合待ち", "inbox-verify", "主張を記録し出典を開きましたが、公式か別の独立出典では確認していません。"),
+            "verify": ("照合待ち", "inbox-verify", "出典はありますが、公式か別の独立出典ではまだ確認していません。"),
             "organize": ("整理待ち", "inbox-organize", "有用ですが、対応する節にまだ書いていません。"),
         },
     },
@@ -1514,7 +1516,7 @@ INBOX_UI = {
         "empty": "항목이 없습니다.",
         "buckets": {
             "research": ("조사 대기", "inbox-research", "단서가 있으나 아직 조사하지 않았습니다."),
-            "verify": ("확인 대기", "inbox-verify", "주장을 적고 출처를 열었으나, 공식이나 다른 독립 출처로 확인하지 않았습니다."),
+            "verify": ("확인 대기", "inbox-verify", "출처는 있으나, 공식이나 다른 독립 출처로는 아직 확인되지 않았습니다."),
             "organize": ("정리 대기", "inbox-organize", "유용하지만 해당 절에 아직 쓰지 않았습니다."),
         },
     },
@@ -2600,6 +2602,20 @@ def self_check(pages: dict, archive: dict) -> None:
         "解說必讀",
         "優先補",
         "薄–中",
+        "解說",
+        ".md",
+        "根目錄",
+        "打開官方",
+        "打開來源",
+        "未入機",
+        "尚未另對照",
+        "不要自行",
+        "不要擅自",
+        "選邊",
+        "已交叉核實",
+        "好耐",
+        "執到",
+        "文中話",
         "為什麼算新",
         "講的系",
         "这些系",

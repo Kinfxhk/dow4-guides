@@ -11,8 +11,10 @@ updated: 2026-12-01
 
 This page summarises two developer AMAs held on the official Dawn of War IV Discord. The wording below is a **third-party Reddit transcription** posted by Reddit user `--Karma`. Treat the answers as **official statements** by named KING Art / Deep Silver staff, carried in a **third-party transcription**. Other Reddit comments are not official.
 
-- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”, transcribed as posted 2025-10-02 02:40 (Hong Kong time). Speakers named in the transcription: Grant (Deep Silver community team), Jan Theysen (KING Art Creative Director and DoW IV Game Director), Elliott (KING Art senior designer, previously Iron Harvest). Permalink: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
-- AMA 2 — “Dawn of War 4 second Developer AMA”, transcribed as posted 2025-12-11 05:36 (Hong Kong time). The saved selftext presents Jan Theysen and Elliott as the guests and ends “From Dawn of War 4 official Discord.” The host is not clearly named in the opening of that selftext. Permalink: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+- AMA 1 — “Dawn of War IV AMA. The developers answer your questions”, transcribed as posted 2025-10-02 02:40 (Hong Kong time). Speakers named in the transcription: Grant (Deep Silver community team), Jan Theysen (KING Art Creative Director and DoW IV Game Director), Elliott (KING Art senior designer, previously Iron Harvest).
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+- AMA 2 — “Dawn of War 4 second Developer AMA”, transcribed as posted 2025-12-11 05:36 (Hong Kong time). The saved selftext presents Jan Theysen and Elliott as the guests and ends “From Dawn of War 4 official Discord.” The host is not clearly named in the opening of that selftext.
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 These AMAs are from late 2025, about a year before the 2026-12-03 launch. Where a later official page (Deep Silver / Warhammer Community / Steam) uses different wording, **keep both, with dates and URLs**. “At this time” answers are not rewritten as launch facts.
 
@@ -26,7 +28,7 @@ The questioner’s extra premises (Ultramar, the Horus Heresy, Tau colonisation 
 
 **[Official statement, third-party transcription]** Elliott (AMA 2): the Lion is a Primarch and very powerful, so he appears in the campaign only in a limited way; seeing or interacting with him is rare but special. Jan: they did not want Gabriel Angelos as one of the regular Commanders because he might be overpowered; that is also why the Lion is **not** a Commander and cannot be played in multiplayer. He has a “special guest” role in the campaign and can be very strong there. Jan said he and Gabriel are off the power curve for normal Commanders. **This does not name the unnamed “legendary commander / hero” of the Blood Ravens Story Prologue.** Do not fill that role with Angelos.
 
-Permalink (AMA 2): https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### About 70 campaign missions — you will not play them all in one run
 
@@ -38,13 +40,13 @@ Permalink (AMA 2): https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_w
 
 **[Official statement, third-party transcription]** Jan (AMA 2), on keeping the game a Blood Ravens story: in all four campaigns they tried to add meaningful decisions. In the Ork campaign you can choose which of the two Waaagh! bosses to play. In the Space Marine campaign there is often a Blood Ravens mission and a Dark Angels mission, and you can pick which one progresses the story. Some missions cannot be chosen that way; if you want more Blood Ravens and fewer Dark Angels, you can do so.
 
-Permalink (AMA 2): https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### How co-op campaign works
 
 **[Official statement, third-party transcription]** Elliott (AMA 1): you and a friend control the **same army** and play the single-player missions together, closer to StarCraft 2’s Archon Mode than to Red Alert 3-style split factions.
 
-Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### Quality-of-life: auto-abilities, attack rectangle, Retreat
 
@@ -52,7 +54,7 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 
 **[Official statement, third-party transcription]** Jan (AMA 1), on melee and Retreat: melee units deal more damage on average to offset the need to close in, and can “bind” enemies in melee so a weaker ranged unit cannot simply walk away. The Combat Director tries to let you leave combat as quickly as possible, with many animation early-outs, but melee binding can still keep models in the fight. **Retreat forces an instant disengagement, but you lose control of those units for a while.** **[Third-party]** GamesRadar+ / PC Games separately described a Space Marines retreat that returns units toward a nearby holding. Keep both; do not replace the AMA Retreat trade-off with the press wording.
 
-Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ## Advanced / hardcore
 
@@ -80,7 +82,7 @@ Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_w
 Ork deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron deep dive: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
-Permalink (AMA 1): https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+Source: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### Armour, stealth, veterancy, no morale
 

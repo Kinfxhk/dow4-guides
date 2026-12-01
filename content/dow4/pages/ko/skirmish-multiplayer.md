@@ -59,4 +59,4 @@ GamesRadar+（2026-11-30）는 네 유형을 지목합니다. Annihilation（적
 
 **【공식 발언, 제3자 전사】** AMA 2, Elliott: 당시 스커미시／멀티 맵은 최소 30장（이후 공식도 30）. 리플레이와 관전 모드를 개발 중이었고, 출시인지 출시 후인지는 당시 미정이지만 올 것임. 랭크 큐는 질문에 포함됐고, 저장된 답은 가부를 분명히 말하지 않음. Jan: 당시 무작위 진영 옵션은 없었고, 좋은 추가가 될 수 있음. 하위 진영에 고유 유닛／체계 수준의 비대칭은 계획하지 않음. 세부는 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -41,5 +41,5 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 **【官方陈述，第三方转写】** AMA 1，Jan：右键 Auto 技能、攻击矩形（见 [点样玩](gameplay-basics.md)）；Retreat 即时脱离但暂时失去控制。AMA 2，Jan：2025 年 12 月正在实作可自订热键。完整官方预设热键表尚未公开，第三方表仍属第三方。详见 [开发者 AMA](developer-ama.md)。
 
-永久连结：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【官方陳述，第三方 Reddit 轉寫官方 Discord AMA】** 2025-12-11（香港時間）AMA 2：約 70 關但一次通關不會全部玩到；有可選與互斥任務（例如選哪一位 Commander、救哪一塊領地）；多數人一次完整通關約 50 關；有偏故事關，亦有開放的 skirmish-like 類型。Ork 戰役可選兩位 Waaagh! boss；Space Marine 戰役往往可選 Blood Ravens 關或 Dark Angels 關。AMA 1：戰役總體敘事線性，但選擇影響關卡與敘事元素；合作是兩人操控同一支軍隊（接近 StarCraft 2 Archon Mode）。詳情、日期與較後官方／第三方並列見 [開發者 AMA](developer-ama.md)。
 
-永久連結：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

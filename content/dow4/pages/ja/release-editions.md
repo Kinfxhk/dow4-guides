@@ -20,7 +20,7 @@ updated: 2026-12-01
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times 
 https://www.deepsilver.com/games/dawn-of-war-iv
 
-2026-12-01 の Steam ページは、発売日を Dec 3, 2026、まもなく（約2日後に）解除と表示していました（coming soon）。同時に PLAION（2026-11-30）と Deep Silver の「Commander Edition Out Now」は、Commander Edition が Steam でプレイ可能になったと発表しています。両方を並記し、「完全発売済み」または「未販売」と短縮しないでください。
+2026-12-01 の Steam ページは、発売日を Dec 3, 2026、まもなく（約2日後に）解除と表示していました（coming soon）。同時に PLAION（2026-11-30）と Deep Silver の「Commander Edition Out Now」は、Commander Edition が Steam でプレイ可能になったと発表しています。両方を記します。このページは、完全に発売済みとも、未販売とも書きません。
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/ 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 

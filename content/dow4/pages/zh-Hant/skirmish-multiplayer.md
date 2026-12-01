@@ -59,4 +59,4 @@ GamesRadar+（2026-11-30）點名四種類型：Annihilation（摧毀敵方 HQ�
 
 **【官方陳述，第三方轉寫】** AMA 2，Elliott：當時預計小規模衝突／多人至少 30 張地圖（較後官方亦寫 30 張）。正在做重播與觀察者模式，當時未定上市定上市後，但會有；排名隊列在提問裡，保存答案沒有明確答是或否。Jan：當時無隨機派系選項，但可能是好補充。子派系不打算做到獨特單位／機制這樣大的不對稱。詳見 [開發者 AMA](developer-ama.md)。
 
-永久連結：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

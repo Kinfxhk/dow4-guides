@@ -22,7 +22,13 @@ updated: 2026-12-01
 - 官方开卖时间是图表。完整文字时刻表尚未确认。
 - Metacritic 分数（尚未确认）。
 
-官方用字并陈，尚未选边。故事文写约 200 年后：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 。PLAION 稿写数十年后：https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 。Crusade：较新官方列入 Year One 免费更新，较早专文写上市时已有：https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv 。Last Stand：官方写最多 4 个 companion：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand 。第三方写预告片见到 3 栏：https://game.wiki/dawn-of-war-4/last-stand 。
+两种官方用字都列出。本页不把其中一句当成唯一写法。故事文写约 200 年后。PLAION 稿写数十年后。Crusade：较新官方列入 Year One 免费更新，较早专文写上市时已有。Last Stand：官方写最多 4 个 companion。第三方写预告片见到 3 栏。两个数字都列出，本页不把其中一个当成已确认。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
+https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
+https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
+https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
+https://game.wiki/dawn-of-war-4/last-stand
 
 ## 开发者 AMA 仍标未决的项目（日期：2025 年末）
 

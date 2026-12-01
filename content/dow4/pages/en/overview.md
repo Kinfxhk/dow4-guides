@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## Story setting (no endings)
 
-**Official vs Official wording conflict — keep both; do not silently pick one as correct.** An official story post places the game on Kronus, some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Both are official. Black Library author John French worked on the story. This pack did not independently audit the tabletop timeline; treat both phrases as official *game-story* wording, not as a separate Games Workshop lore check.
+**Official vs Official wording conflict — keep both; Both official wordings are kept. This page does not choose one.** An official story post places the game on Kronus, some 200 years after *Dawn of War: Dark Crusade*. PLAION marketing copy says “decades later.” Both are official. Black Library author John French worked on the story. Both phrases are the game’s official story wording. This is not a separate Games Workshop lore check.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

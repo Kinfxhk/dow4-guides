@@ -41,5 +41,5 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 **【공식 발언, 제3자 전사】** AMA 1, Jan: 기술 우클릭 Auto, 「공격 사각형」（[플레이 방법](gameplay-basics.md) 참고）. Retreat는 즉시 이탈이지만 잠시 조작을 잃음. AMA 2, Jan: 2025년 12월에 사용자 지정 단축키를 구현 중이었음. 공식 전체 기본 단축키 표는 이번 라운드에서 열지 못함. 제3자 표는 제3자로 남음. 세부는 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

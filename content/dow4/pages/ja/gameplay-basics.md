@@ -46,7 +46,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 **【第三者（GamesRadar+ レビュー）】** マップには Requisition と Power のノードがある。同レビューは、一時停止はできるが、停止中は命令も建設もできないとする。
 
-**【第三者（wiki、プレビュー版 tooltip。ゲーム内未照合）】** game.wiki は資源を3種とする。Space Marines、Orks、Adeptus Mechanicus は Requisition と Power、Necrons は Dominion（Power Matrix を参照）。ユニットカードに毎分の Supply Cost。Necron が Power Node を占領すると生産費が下がる。徴用ポイントの強化は敵の再占領を防ぎ、収入を上げ、上位では武器が付く。当該 wiki の一部欄は ??。**公式に昇格させない。**
+**【第三者（wiki、プレビュー版 tooltip）】** game.wiki は資源を3種とする。Space Marines、Orks、Adeptus Mechanicus は Requisition と Power、Necrons は Dominion（Power Matrix を参照）。ユニットカードに毎分の Supply Cost。Necron が Power Node を占領すると生産費が下がる。徴用ポイントの強化は敵の再占領を防ぎ、収入を上げ、上位では武器が付く。当該 wiki の一部欄は ??。**公式に昇格させない。**
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
@@ -74,5 +74,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【公式発言、第三者の書き起こし】** AMA 1、Jan：能力を右クリックで Auto にできる。「攻撃矩形」で、選んだ敵から相手を選ばせられる。近接は敵を「拘束」できる。Retreat は即座の離脱だが、しばらく操作を失う。Elliott：upkeep がある（当時は Requisition のみ。Skirmish／マルチでは任意）。当時、資源ポイント減衰の計画はなし。Power は DoW2 のように確保後に発電機。ステルスは攻撃するか探知範囲に入るまで不可視で、露見後は遠隔ダメージが減る。当時専用探知ユニットはなく、どのユニットでも探知できる。Veterancy は全勢力にあり、HP とダメージを上げる。AMA 2：Armour 対 Armour Penetration。貫通が足りればフルダメージ。invulnerable save に似た無効化の機会もある。**【公式対この AMA】** 後の公式 Ork 深掘りは Stratagems を無料とする。AMA 1 の Waaagh! 閾値と重いクールダウンと並べて残す。詳細は [開発者 AMA](developer-ama.md) と [勢力](factions.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

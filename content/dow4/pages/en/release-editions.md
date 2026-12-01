@@ -20,7 +20,7 @@ updated: 2026-12-01
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/global-release-times 
 https://www.deepsilver.com/games/dawn-of-war-iv
 
-On 2026-12-01, the store still listed 3 December 2026, coming soon, and an unlock in about two days. On the same day, PLAION (30 November 2026) and Deep Silver’s “Commander Edition Out Now” post said the Commander Edition was already playable on Steam. Report both facts. Do not shorten this to “fully launched” or “not on sale yet.”
+On 2026-12-01, the store still listed 3 December 2026, coming soon, and an unlock in about two days. On the same day, PLAION (30 November 2026) and Deep Silver’s “Commander Edition Out Now” post said the Commander Edition was already playable on Steam. Both are shown. This page does not say the game is fully released, and does not say it is not on sale.
 
 Sources: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/ 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW 

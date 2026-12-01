@@ -24,4 +24,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trai
 
 **【공식 발언, 제3자 전사】** AMA 2（2025-12-11 홍콩 시간）, Jan: 원칙적으로 게임 안 모든 유닛이 Painter에서 쓰이며 Dark Angels 전용 유닛도 포함. Elliott: 프로필과 군대를 꾸미는 방법도 계획했음. 이 이른 계획과 이후 공식 Painter Demo를 나란히 두세요. 세부는 [개발자 AMA](developer-ama.md).
 
-고유 링크: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

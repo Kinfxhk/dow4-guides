@@ -17,7 +17,7 @@ Every claim is marked **Official**, **Third-party**, or **Unconfirmed**. See [So
 5. [Factions](factions.md) — read the beginner section first, then the advanced section
 6. [Controls and hotkeys](controls.md)
 
-After that, go to Last Stand, Skirmish / multiplayer, and the Painter. Hardcore players can use the list below, or jump to each page’s “Advanced / hardcore” section.
+After that, go to Last Stand, Skirmish / multiplayer, and the Painter. The other pages are in the sidebar.
 
 ## DoW IV pages
 

@@ -11,8 +11,10 @@ updated: 2026-12-01
 
 本页摘录两场在官方 Dawn of War IV Discord 举行的开发者 AMA。以下内容来自 Reddit 用户 `--Karma` 的**第三方转写**。答案是具名 KING Art／Deep Silver 职员的**官方陈述**，载体是**第三方转写**。其他 Reddit 留言不是官方。
 
-- AMA 1：“Dawn of War IV AMA. The developers answer your questions”，转写帖标为 2025-10-02 02:40（香港时间）。转写点名的讲者：Grant（Deep Silver 社区团队）、Jan Theysen（KING Art Creative Director，兼 DoW IV Game Director）、Elliott（KING Art 高级设计师，曾参与 Iron Harvest）。永久连结：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
-- AMA 2：“Dawn of War 4 second Developer AMA”，转写帖标为 2025-12-11 05:36（香港时间）。保存正文以 Jan Theysen 同 Elliott 为嘉宾，结尾写 “From Dawn of War 4 official Discord.” 开场没有清楚点出主持人名。永久连结：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+- AMA 1：“Dawn of War IV AMA. The developers answer your questions”，转写帖标为 2025-10-02 02:40（香港时间）。转写点名的讲者：Grant（Deep Silver 社区团队）、Jan Theysen（KING Art Creative Director，兼 DoW IV Game Director）、Elliott（KING Art 高级设计师，曾参与 Iron Harvest）。
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+- AMA 2：“Dawn of War 4 second Developer AMA”，转写帖标为 2025-12-11 05:36（香港时间）。保存正文以 Jan Theysen 同 Elliott 为嘉宾，结尾写 “From Dawn of War 4 official Discord.” 开场没有清楚点出主持人名。
+来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 两场 AMA 都在 2025 年末，距离 2026-12-03 上市约一年。若较后官方页（Deep Silver／Warhammer Community／Steam）用字不同，**两边保留，并注日期与 URL**。不要把“当时”（at this time）的答案改成上市现况。
 
@@ -24,9 +26,9 @@ updated: 2026-12-01
 
 提问者额外前提（Ultramar、Horus Heresy、Tau 殖民 Kronus）属于提问者，不是官方答案，不要升成官方。
 
-**【官方陈述，第三方转写】** Elliott（AMA 2）：Lion 是 Primarch，非常强，因此在战役只以有限方式出现；见到或互动都稀有但特别。Jan：他们不想把 Gabriel Angelos 做成常规 Commander，因为可能过强；同样原因，Lion **不是** Commander，也不能在多人使用。他在战役有“特别嘉宾”角色，可以非常强。Jan 说他与 Gabriel 都超出普通 Commander 的强度曲线。**这句并没有点名 Blood Ravens Story Prologue 这位未具名的“传奇指挥官／英雄”。** 不要自行填上 Angelos。
+**【官方陈述，第三方转写】** Elliott（AMA 2）：Lion 是 Primarch，非常强，因此在战役只以有限方式出现；见到或互动都稀有但特别。Jan：他们不想把 Gabriel Angelos 做成常规 Commander，因为可能过强；同样原因，Lion **不是** Commander，也不能在多人使用。他在战役有“特别嘉宾”角色，可以非常强。Jan 说他与 Gabriel 都超出普通 Commander 的强度曲线。**这句并没有点名 Blood Ravens Story Prologue 这位未具名的“传奇指挥官／英雄”。** 這句沒有寫出他的名字。本頁不補上名字。
 
-永久连结（AMA 2）：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 约 70 个战役任务——一次通关不会全部玩到
 
@@ -38,13 +40,13 @@ updated: 2026-12-01
 
 **【官方陈述，第三方转写】** Jan（AMA 2）回应“会不会变成 Dark Angels 游戏”：四条战役都尝试加入有意义的选择。Ork 战役可以选两位 Waaagh! boss 哪个玩。Space Marine 战役往往有 Blood Ravens 关与 Dark Angels 关，可以选哪条推进故事。有的关不能这样选；若想多打 Blood Ravens、少打 Dark Angels，可以做到。
 
-永久连结（AMA 2）：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 战役合作如何运作
 
 **【官方陈述，第三方转写】** Elliott（AMA 1）：你和朋友操控**同一支军队**，一起打单人战役任务，比较接近 StarCraft 2 的 Archon Mode，而不是 Red Alert 3 这种分阵营。
 
-永久连结（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 便利操作：自动技能、攻击矩形、Retreat
 
@@ -52,7 +54,7 @@ updated: 2026-12-01
 
 **【官方陈述，第三方转写】** Jan（AMA 1）讲近战与 Retreat：近战单位平均伤害较高，以弥补要先靠近；并且可以在近战“绑住”敌人，令较弱远程单位不能随便走开。Combat Director 会尽量让你尽快离开战斗，有大量动画 early-out，但近战绑定仍可能留住模型。**Retreat 会强制即时脱离，但一段时间内你会失去对这些单位的控制。** **【第三方】** GamesRadar+／PC Games 另外写 Space Marines 撤退会返回最近据点。两边保留，不要用评测句取代 AMA 对 Retreat 取舍的说法。
 
-永久连结（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ## 进阶／深度游玩
 
@@ -80,7 +82,7 @@ updated: 2026-12-01
 Ork 深访：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深访：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
-永久连结（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 护甲、潜行、兽性、没有士气
 

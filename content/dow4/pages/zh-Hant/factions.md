@@ -81,4 +81,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-wa
 
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 
-經濟、Waaagh! 閾值／冷卻、Necron 領域、護甲對穿甲、潛行偵測、無士氣、近戰綁定、子派系不對稱程度，以及與較後官方深訪的並列，見 [開發者 AMA](developer-ama.md)（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。不要用 AMA 擅自替換較後官方深訪，亦不要相反。
+經濟、Waaagh! 閾值／冷卻、Necron 領域、護甲對穿甲、潛行偵測、無士氣、近戰綁定、子派系不對稱程度，以及與較後官方深訪的並列，見 [開發者 AMA](developer-ama.md)（AMA 1：2025-10-02 香港時間；AMA 2：2025-12-11 香港時間）。AMA 與較後官方深訪並列，不互相取代。

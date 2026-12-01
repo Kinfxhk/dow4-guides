@@ -46,4 +46,4 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【公式発言、第三者の書き起こし】** AMA 2、Elliott：当時 Last Stand の操作可能指揮官数は、Skirmish／マルチの各勢力2〜4人より少ない予定で、発売後に既存指揮官を追加するつもりだった。Jan：Last Stand はキャンペーンほど lore に沿う必要はない。**【公式対この AMA】** 後の公式ページは発売時5人、4勢力をカバーし両 Space Marine Chapter を含む、とする。両方を残す。詳細は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

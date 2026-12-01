@@ -24,4 +24,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trai
 
 **【官方陳述，第三方轉寫】** AMA 2（2025-12-11 香港時間），Jan：原則上遊戲內所有單位都會在 Painter 可用，包括 Dark Angels 專屬單位。Elliott：亦計劃自訂個人資料與軍隊。把這個較早計劃與較後官方 Painter Demo 並列。詳見 [開發者 AMA](developer-ama.md)。
 
-永久連結：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

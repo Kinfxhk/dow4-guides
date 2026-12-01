@@ -11,8 +11,10 @@ updated: 2026-12-01
 
 本頁摘錄兩場在官方 Dawn of War IV Discord 舉行的開發者 AMA。以下內容來自 Reddit 用戶 `--Karma` 的**第三方轉寫**。答案是具名 KING Art／Deep Silver 職員的**官方陳述**，載體是**第三方轉寫**。其他 Reddit 留言不是官方。
 
-- AMA 1：「Dawn of War IV AMA. The developers answer your questions」，轉寫帖標為 2025-10-02 02:40（香港時間）。轉寫點名的講者：Grant（Deep Silver 社區團隊）、Jan Theysen（KING Art Creative Director，兼 DoW IV Game Director）、Elliott（KING Art 高級設計師，曾參與 Iron Harvest）。永久連結：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
-- AMA 2：「Dawn of War 4 second Developer AMA」，轉寫帖標為 2025-12-11 05:36（香港時間）。保存正文以 Jan Theysen 與 Elliott 為嘉賓，結尾寫 “From Dawn of War 4 official Discord.” 開場沒有清楚點出主持人名。永久連結：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+- AMA 1：「Dawn of War IV AMA. The developers answer your questions」，轉寫帖標為 2025-10-02 02:40（香港時間）。轉寫點名的講者：Grant（Deep Silver 社區團隊）、Jan Theysen（KING Art Creative Director，兼 DoW IV Game Director）、Elliott（KING Art 高級設計師，曾參與 Iron Harvest）。
+來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+- AMA 2：「Dawn of War 4 second Developer AMA」，轉寫帖標為 2025-12-11 05:36（香港時間）。保存正文以 Jan Theysen 與 Elliott 為嘉賓，結尾寫 “From Dawn of War 4 official Discord.” 開場沒有清楚點出主持人名。
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 兩場 AMA 都在 2025 年末，距離 2026-12-03 上市約一年。若較後官方頁（Deep Silver／Warhammer Community／Steam）用字不同，**兩邊保留，並註日期與 URL**。不要把「當時」（at this time）的答案改成上市現況。
 
@@ -24,9 +26,9 @@ updated: 2026-12-01
 
 提問者額外前提（Ultramar、Horus Heresy、Tau 殖民 Kronus）屬於提問者，不是官方答案，不要升成官方。
 
-**【官方陳述，第三方轉寫】** Elliott（AMA 2）：Lion 是 Primarch，非常強，因此在戰役只以有限方式出現；見到或互動都稀有但特別。Jan：他們不想把 Gabriel Angelos 做成常規 Commander，因為可能過強；同樣原因，Lion **不是** Commander，亦不能在多人使用。他在戰役有「特別嘉賓」角色，可以非常強。Jan 說他與 Gabriel 都超出普通 Commander 的強度曲線。**這句並沒有點名 Blood Ravens Story Prologue 那位未具名的「傳奇指揮官／英雄」。** 不要自行填上 Angelos。
+**【官方陳述，第三方轉寫】** Elliott（AMA 2）：Lion 是 Primarch，非常強，因此在戰役只以有限方式出現；見到或互動都稀有但特別。Jan：他們不想把 Gabriel Angelos 做成常規 Commander，因為可能過強；同樣原因，Lion **不是** Commander，亦不能在多人使用。他在戰役有「特別嘉賓」角色，可以非常強。Jan 說他與 Gabriel 都超出普通 Commander 的強度曲線。**這句並沒有點名 Blood Ravens Story Prologue 那位未具名的「傳奇指揮官／英雄」。** 這句沒有寫出他的名字。本頁不補上名字。
 
-永久連結（AMA 2）：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 約 70 個戰役任務——一次通關不會全部玩到
 
@@ -34,17 +36,17 @@ updated: 2026-12-01
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 2）：全部戰役合計超過 70 關，小規模衝突／多人至少 30 張地圖；有些選擇可能帶你去到相似地圖，但視角或情境不同。
 
-**【官方對第三方】** 較後官方店頁／網站仍寫 70+ 任務。PC Games（第三方預覽）亦寫一次不會打完 70+，錯過的關可從戰役總覽補選。AMA「一次完整通關約 50 關」要與這些較後官方與第三方並列，不要擅自刪去任何一邊。
+**【官方對第三方】** 較後官方店頁／網站仍寫 70+ 任務。PC Games（第三方預覽）亦寫一次不會打完 70+，錯過的關可從戰役總覽補選。AMA「一次完整通關約 50 關」要與這些較後官方與第三方並列，兩邊都保留。
 
 **【官方陳述，第三方轉寫】** Jan（AMA 2）回應「會不會變成 Dark Angels 遊戲」：四條戰役都嘗試加入有意義的選擇。Ork 戰役可以選兩位 Waaagh! boss 哪個玩。Space Marine 戰役往往有 Blood Ravens 關與 Dark Angels 關，可以選哪一條推進故事。有些關不能這樣選；若想多打 Blood Ravens、少打 Dark Angels，可以做到。
 
-永久連結（AMA 2）：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 
 ### 戰役合作點運作
 
 **【官方陳述，第三方轉寫】** Elliott（AMA 1）：你與朋友操控**同一支軍隊**，一起打單人戰役任務，比較接近 StarCraft 2 的 Archon Mode，而不是 Red Alert 3 那種分派系。
 
-永久連結（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 便利操作：自動技能、攻擊矩形、Retreat
 
@@ -52,7 +54,7 @@ updated: 2026-12-01
 
 **【官方陳述，第三方轉寫】** Jan（AMA 1）講近戰與 Retreat：近戰單位平均傷害較高，以彌補要先靠近；並且可以在近戰「綁住」敵人，令較弱遠程單位不能隨便走開。Combat Director 會盡量讓你盡快離開戰鬥，有大量動畫 early-out，但近戰綁定仍可能留住模型。**Retreat 會強制即時脫離，但一段時間內你會失去對那些單位的控制。** **【第三方】** GamesRadar+／PC Games 另外寫 Space Marines 撤退會返回最近據點。兩邊保留，不要用評測句取代 AMA 對 Retreat 取捨的講法。
 
-永久連結（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ## 進階／深度遊玩
 
@@ -75,12 +77,12 @@ updated: 2026-12-01
 5. Necron 建築會擴張領域，答案拿來與 StarCraft 的 creep 比較；佔地圖愈多，資源愈多，單位在領域上亦有加成。佔領資源點未必直接給他們資源，但仍有好處。
 6. 經濟系統在開發中經過反覆調整。
 
-**【官方對這場 AMA】** 較後官方 Ork 深訪寫 Ork Stratagems 免費，並描述按場上 Ork 數量與擊殺填充、可主動觸發的 Waaagh! 槽。把該官方頁與這場 AMA（閾值與冷卻）並列，不要擅自替換。較後官方 Power Matrix／Dominion，以及第三方 game.wiki 所寫「佔領 Power Node 可降低 Necron 生產費」，亦要與第 5 點並列。
+**【官方對這場 AMA】** 較後官方 Ork 深訪寫 Ork Stratagems 免費，並描述按場上 Ork 數量與擊殺填充、可主動觸發的 Waaagh! 槽。把該官方頁與這場 AMA（閾值與冷卻）並列，兩邊都保留。較後官方 Power Matrix／Dominion，以及第三方 game.wiki 所寫「佔領 Power Node 可降低 Necron 生產費」，亦要與第 5 點並列。
 
 Ork 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks 
 Necron 深訪：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 
-永久連結（AMA 1）：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 
 ### 護甲、潛行、獸性、沒有士氣
 

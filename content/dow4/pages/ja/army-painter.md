@@ -24,4 +24,4 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trai
 
 **【公式発言、第三者の書き起こし】** AMA 2（2025-12-11 香港時間）、Jan：原則としてゲーム内の全ユニットが Painter で使え、Dark Angels 固有ユニットも含む。Elliott：プロフィールと軍のカスタムも計画していた。この早い計画と後の公式 Painter Demo を並べる。詳細は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

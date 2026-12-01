@@ -41,5 +41,5 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 **【公式発言、第三者の書き起こし】** AMA 1、Jan：能力の右クリック Auto、「攻撃矩形」（[遊び方](gameplay-basics.md) を参照）。Retreat は即座の離脱だが、しばらく操作を失う。AMA 2、Jan：2025年12月時点でカスタム可能なホットキーを実装中。公式の完全なデフォルト表は未発見。第三者の表は第三者のまま。詳細は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

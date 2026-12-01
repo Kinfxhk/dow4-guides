@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [阵营](factions.md) — 先读新手入门，再跳进阶
 6. [操作与热键](controls.md)
 
-之后再进 Last Stand、Skirmish／多人、Painter。硬核玩家可直接用下面清单，或跳到各页「进阶／深度游玩」。
+之后再进 Last Stand、Skirmish／多人、Painter。其余页面在侧栏。
 
 ## DoW IV 页面
 

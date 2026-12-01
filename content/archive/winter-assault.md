@@ -38,9 +38,11 @@
 
 ## 補充
 
-Order 五關（含兩個結局）與 Disorder 五關（含兩個結局）都列在上面。Trophies（Ork 結局）原文很短，只有開場。其餘以社區 Insane walkthrough 為準。
+Order 五關（含兩個結局）與 Disorder 五關（含兩個結局）都列在上面。Trophies（Ork 結局）原文很短，只有開場。其餘打法來自社區 Insane walkthrough。
 
-DE 錄影特別注意（官方補丁，詳見 definitive-edition.md）：
+來源：https://dow.fandom.com/wiki/Winter_Assault
+
+Definitive Edition 官方補丁（見 [Dawn of War — Definitive Edition](definitive-edition.md)）：
 
 - Hold the Line!（Order 第 2 關）：2.1.0／2.2.0 修過隱藏失敗條件、Field Command 出兵、子目標完關腳本。
 - Between a Stone and an Axe：2.2.0 修過 Squiggoth 被地形卡住。

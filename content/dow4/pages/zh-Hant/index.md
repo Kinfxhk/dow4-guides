@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [派系](factions.md) — 先讀新手入門，再跳進階
 6. [操作與熱鍵](controls.md)
 
-之後再進入 Last Stand、Skirmish／多人、Painter。硬核玩家可直接用下面清單，或跳去各頁「進階／深度遊玩」。
+之後再進入 Last Stand、Skirmish／多人、Painter。其餘頁面在側欄。
 
 ## DoW IV 頁面
 

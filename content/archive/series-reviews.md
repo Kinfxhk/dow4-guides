@@ -26,4 +26,4 @@ Steam **Definitive Edition** 用戶評（直接打開商店頁，as_of 2026-12-0
 
 發行日等歷史（原版 NA 2004-09-20、PAL 2004-09-24；Anniversary Edition 2024-09-19 等）見 Wikipedia DoW 條目「Release」段，已見於公開頁。
 
-解說建議：系列口碑高峰多落在原版與 Dark Crusade；Soulstorm 與 DoW III 的彙總分明顯較低——但這句只是分數比較，詳細批評要等打開原評先好引用評論者原話。
+系列口碑高峰多落在原版與 Dark Crusade；Soulstorm 與 DoW III 的彙總分明顯較低。這句只是分數比較。

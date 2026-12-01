@@ -6,7 +6,7 @@
 
 Fandom 專頁 infobox 亦寫 **14th August, 2025**，並寫 2025-05-22 在 Warhammer Skulls 2025 宣布。但同一頁正文仍留住「The game will release in late 2025」的舊句，明顯過時。
 
-**發行日衝突**：Wikipedia DoW 條目寫 Definitive Edition 於 **August 15, 2025** 發行。Steam 商店與 Fandom infobox 寫 **August 14, 2025**。解說建議：「2025 年 8 月中發行；Steam 商店頁標 8 月 14 日，Wikipedia 寫 8 月 15 日，來源不完全一致。」
+**發行日衝突**：Wikipedia DoW 條目寫 Definitive Edition 於 **August 15, 2025** 發行。Steam 商店與 Fandom infobox 寫 **August 14, 2025**。2025 年 8 月中發行；Steam 商店頁標 8 月 14 日，Wikipedia 寫 8 月 15 日，來源不完全一致。」
 
 來源：
 
@@ -38,7 +38,7 @@ Steam 用戶評（as_of 打開商店頁）：英文 87% of 7,102 Very Positive�
 
 ## 操作
 
-見 `controls-hotkeys.md`：Relic 由 2.1.0 起提供 Classic／Grid（QWERTY、AZERTY、QWERTZ）／Modern 五個預設，並以 Shift+WASD 作為第二組鏡頭平移（方向鍵仍然可用）。
+見 [操作與熱鍵](controls-hotkeys.md)：Relic 由 2.1.0 起提供 Classic／Grid（QWERTY、AZERTY、QWERTZ）／Modern 五個預設，並以 Shift+WASD 作為第二組鏡頭平移（方向鍵仍然可用）。
 
 ## 與 Anniversary Edition 的關係
 

@@ -21,7 +21,9 @@ Very Positive。「84% of the 1,255 user reviews for this game are positive」�
 
 - PC Gamer（Fraser Brown、2026-11-30）：**93**。見出しは "The best RTS since StarCraft 2"。検証機は RTX 4090、i9-13900k、32GB。多くのミッションは 80–100 fps、ごく大規模なキャンペーン戦闘では 40 まで低下。主な不満は極端な負荷時の性能と UI 配色の判読性。
  https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
-- GamesRadar+（Joe Chivers、2026-11-30）：定性的な評は "Strategic, tough, and very fun – a true successor to the series"。勢力差と分量を評価し、UI とユニット判別を批判。OpenCritic は 4.5／5 と記載しています：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv 。
+- GamesRadar+（Joe Chivers、2026-11-30）：定性的な評は "Strategic, tough, and very fun – a true successor to the series"。勢力差と分量を評価し、UI とユニット判別を批判。OpenCritic は 4.5／5 と記載しています。
+
+出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
  https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 - PC Games（Tanja Barth、2026-11-30）：シリーズの原点回帰であり「自分たちにとって今年最高の RTS」と書く一方、長いロードと大戦闘のフレーム低下を強く批判。ドイツ語音声がなく、ドイツ語字幕が小さい場合もあると指摘。
  https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/

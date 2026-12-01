@@ -66,5 +66,5 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 **【公式発言、第三者による公式 Discord AMA の Reddit 書き起こし】** 2025-12-11（香港時間）AMA 2：約70ミッションだが一度のプレイスルーでは全部は遊べない。任意および排他ミッション（Commander や救う領土など）。多くの人は完全なプレイスルーで約50。物語比重の高いものと、開放的な skirmish-like タイプがある。Ork キャンペーンでは2人の Waaagh! ボスから選べ、Space Marine キャンペーンではしばしば Blood Ravens か Dark Angels のミッションを選べる。AMA 1：大きな物語は直線的だが、選択はミッションと物語要素に影響する。協力は2人で同じ軍を操作する（StarCraft 2 の Archon Mode に近い）。日付と、後の公式／第三者との並記は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

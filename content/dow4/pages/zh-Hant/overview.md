@@ -44,7 +44,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 ## 故事背景（無結局）
 
-**【官方】與【官方】用字衝突，兩邊都保留，不要自行選一個「正確」版本。** 一篇官方故事文寫：約 200 年後於 *Dawn of War: Dark Crusade*，地點重返 Kronus。PLAION 行銷稿寫「數十年後」（decades later）。兩者都是官方。故事有 Black Library 作者 John French 參與。以上是本作成遊官方故事用字，不是另外的桌面 lore 核對。
+**【官方】與【官方】用字衝突，兩邊都保留，兩種官方用字都保留。本頁不選其中一句。** 一篇官方故事文寫：約 200 年後於 *Dawn of War: Dark Crusade*，地點重返 Kronus。PLAION 行銷稿寫「數十年後」（decades later）。兩者都是官方。故事有 Black Library 作者 John French 參與。以上是本作成遊官方故事用字，不是另外的桌面 lore 核對。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe 
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW

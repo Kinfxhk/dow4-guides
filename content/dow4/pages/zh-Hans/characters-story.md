@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ## 时间和动机
 
-**【官方】与【官方】用字冲突。** 官方故事文写约 200 年后于 *Dawn of War: Dark Crusade*。PLAION 营销稿写“数十年后”（decades later）。两边并列，不要自行选哪句正确。以上是本作成游官方故事用字；尚未另对照独立 GW／桌面时间线正本去做 lore 核对。
+**【官方】与【官方】用字冲突。** 官方故事文写约 200 年后于 *Dawn of War: Dark Crusade*。PLAION 营销稿写“数十年后”（decades later）。两种官方用字都列出。本页不选其中一句。以上是已引用的 KING Art、Deep Silver、PLAION 页上的本作成游官方故事用字。
 
 Great Rift 之后，Kronus 和部分 Blood Ravens 被隔开。Cyrus 和 Jonah 前往 Kronus：一篇官方文写招募新 aspirants 以重建战团，另一篇写希望找到旧部。两边并列。他们发现威胁整个子扇区的危险。
 
@@ -29,7 +29,7 @@ Space Marines 和 Astra Militarum 四面受敌时，Dark Angels 回应求援。�
 
 官方强调：不是单纯续写前三作，而是有熟悉面孔的新史诗，与旧作有联结但是新故事。
 
-Blood Ravens Story Prologue 被官方称为有“传奇指挥官／英雄归来”，**未点名**。不要自行填上 Gabriel Angelos 或其他未核实名字。
+Blood Ravens Story Prologue 被官方称为有“传奇指挥官／英雄归来”，**未点名**。官方文本没有写出他的名字。本页不补上名字。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
@@ -37,7 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 新手入门：官方已点名角色（无结局）
 
-除开场关系外，官方深访还确认：Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok，以及 Gorgutz／Guzcutta 在 Ork 线开首就对立。完整指挥官列表与拼法冲突见 [指挥官与装备](commanders-equipment.md)。Blood Ravens Story Prologue 的“传奇指挥官／英雄”**官方未点名**；不要自行填 Gabriel Angelos。
+除开场关系外，官方深访还确认：Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok，以及 Gorgutz／Guzcutta 在 Ork 线开首就对立。完整指挥官列表与拼法冲突见 [指挥官与装备](commanders-equipment.md)。Blood Ravens Story Prologue 的“传奇指挥官／英雄”**官方未点名**；官方文本沒有寫出他的名字。本頁不補上名字。
 
 ## 进阶：局外 lore 对本作成游故事
 
@@ -49,4 +49,4 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 **【官方陈述，第三方转写】** AMA 2，Jan Theysen：Great Rift 之后 Kronus 在 Segmentum Nihilus（转写原文拼法），从这个角度用 Lion 更合理；同时他们想选较少出现在游戏的主要 Chapter，Dark Angels 最合理。提问者关于 Ultramar／Horus Heresy／Tau 殖民的前提**不是**官方答案。Elliott：Lion 只以有限、稀有方式出现。Jan：不想把 Gabriel Angelos 做成常规 Commander（可能过强）；Lion 同样**不是** Commander，不能多人使用，只系战役“特别嘉宾”，与 Gabriel 都超出普通 Commander 强度曲线。**仍然不要把 Angelos 填入 Prologue 未点名英雄。** 全文见 [开发者 AMA](developer-ama.md)。
 
-永久连结：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

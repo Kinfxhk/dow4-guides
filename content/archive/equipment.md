@@ -6,7 +6,7 @@
 
 原版戰役**沒有** Dark Crusade 那種會帶去下一關的指揮官 wargear 樹。Fandom Campaign overview：關與關之間無得失繼承。裝備／升級只存在於**該關之內**（例如補充隊員、換 heavy bolter／flamer／missile、起 Listening Post、載具武器）。
 
-解說重點（來自各關攻略，不是獨立裝備系統）：
+要點（來自各關攻略，不是獨立裝備系統）：
 
 - 步兵武器搭配：攻略經常建議 flamer 接近戰、heavy bolter 遠距離壓步兵（甚至「可以岀射程壓 Waaagh! Banner／建築」）、missile 打載具與遠距離拆屋。
 - 指揮官可以 Attach 到小隊（熱鍵 T）。
@@ -34,7 +34,7 @@
   - 守成功 3 次
   - 守成功 5 次
 
-頁面接著按指揮官列出每件裝備效果（全文，例如 Eliphas 的 Plasma Pistol／Melta Gun／Manreaper 等有具體傷害加減）。完整表見原文：https://dow.fandom.com/wiki/Dark_Crusade/Wargear — 修訂 2026-02-02。解說某族指揮官前，直接對該段，不要憑記憶背傷害數字。
+頁面接著按指揮官列出每件裝備效果（全文，例如 Eliphas 的 Plasma Pistol／Melta Gun／Manreaper 等有具體傷害加減）。完整表見原文：https://dow.fandom.com/wiki/Dark_Crusade/Wargear — 修訂 2026-02-02。數字以該頁為準。
 
 ### Honour Guard
 
@@ -46,7 +46,7 @@ Fandom Honor Guard：
 
 來源：https://dow.fandom.com/wiki/Dark_Crusade/Honor_Guard — 修訂 2015-10-29
 
-解說建議：打 DC 前可以開本頁對住地圖，決定「為了哪個 Honour Guard 先擴哪一邊」。
+打 Dark Crusade 前可以對着本頁的地圖，決定為了哪個 Honour Guard 先擴哪一邊。
 
 Soulstorm 亦有 Honor Guard／領地加成（Bonuses 頁）；SS 的 Honour Guard 專頁檔案好短，可能是 stub，詳表再核。
 
@@ -58,7 +58,7 @@ wiki.gg Wargear：
 
 - Wargear 來自完成任務與打敗敵人；掉落與任務獎勵**多數是隨機**。
 - 不要的可以在物品欄拖去 Librarium **拆掉換 XP**。
-- 若捐出的是 unique（即綠色或藍色），**之後不會再執到**。
+- 若捐出的是 unique（即綠色或藍色），**之後不會再取得**。
 - 三個品質色：
   - 白 – Common
   - 綠 – Rare
@@ -108,9 +108,9 @@ Steam 商店（Last Standalone，僅部分見於較早搜尋，**完整商店頁
 
 來源：https://steamcommunity.com/sharedfiles/filedetails/?id=347401305
 
-Fandom／wiki.gg 有各英雄 Wargear 子頁（例如 Captain/Wargear），原文已下載。解說某件裝備數值前應對該頁，不要只抄 Steam 指南 DPS 數字（指南自己都有約數與拼寫問題）。
+Fandom／wiki.gg 有各英雄 Wargear 子頁（例如 Captain/Wargear），數字以該頁為準。Steam 指南的 DPS 是約數，並有拼寫問題。
 
-地圖差異會改裝備選擇：Colosseum 有第 16／20 波分身，會「用你們的技能打你」；Anvil **無分身波**，但坦克與超級單位更多，要有反載具手段。見 `last-stand/maps-waves.md`。
+地圖差異會改裝備選擇：Colosseum 有第 16／20 波分身，會「用你們的技能打你」；Anvil **無分身波**，但坦克與超級單位更多，要有反載具手段。見 [The Last Stand](last-stand-classic.md)。
 
 ---
 

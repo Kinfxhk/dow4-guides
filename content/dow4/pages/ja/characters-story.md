@@ -37,7 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 ## 初心者向け：公式が名前を出した人物（結末なし）
 
-開幕の関係に加え、公式の深掘りは Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok、および Ork 線の冒頭から Gorgutz と Guzcutta が対立していることも確認します。指揮官の一覧と表記の食い違いは [指揮官と装備](commanders-equipment.md)。Blood Ravens Story Prologue の「伝説の指揮官／英雄」は、公開の公式ページでは**無名**です。Gabriel Angelos を勝手に当てはめないでください。
+開幕の関係に加え、公式の深掘りは Potentia Delta-9、Sek-Ix-23、Chronomancer Thothmek、Ahmnok、および Ork 線の冒頭から Gorgutz と Guzcutta が対立していることも確認します。指揮官の一覧と表記の食い違いは [指揮官と装備](commanders-equipment.md)。Blood Ravens Story Prologue の「伝説の指揮官／英雄」は、公開の公式ページでは**無名**です。公式の文は彼の名を書いていません。このページは名前を補いません。
 
 ## 上級：広い lore と本作のゲームストーリー
 
@@ -49,4 +49,4 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 **【公式発言、第三者の書き起こし】** AMA 2、Jan Theysen：Great Rift の後、Kronus は Segmentum Nihilus（書き起こしの綴り）にあり、その観点では Lion がより妥当。同時に、ゲームにあまり出ていない主要 Chapter を望んだ結果、Dark Angels が最も妥当だった。質問者の Ultramar／Horus Heresy／Tau 植民の前提は**公式回答ではない**。Elliott：Lion の登場は限定的で稀。Jan：Gabriel Angelos を通常の Commander にはしたくなかった（強すぎる可能性）。Lion も同様に Commander **ではなく**マルチでは使えず、キャンペーンの「特別ゲスト」に留まる。彼と Gabriel は通常の Commander のパワーカーブから外れる。**それでも Prologue の無名の英雄に Angelos を当てはめないでください。** 全文は [開発者 AMA](developer-ama.md)。
 
-パーマリンク：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

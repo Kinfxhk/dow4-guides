@@ -38,7 +38,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【官方】** 經驗解鎖 wargear、能力與單位，重點是擴充配裝選擇而非只加基礎數值。單場 Commander 最多升到 30 級。上市有 5 位 Commander，代表四個派系並包括 Blood Ravens 與 Dark Angels；更多以免費更新加入。官方頁**尚未**公布五位真名對照。
 
-**【官方】對【第三方】衝突：** 官方寫每個 Commander 最多 4 個 companion units。**【第三方】** game.wiki 指預告片配裝畫面見到 3 個單位欄，並與官方「最多 4」並存。兩邊保留，各附 URL；未在遊戲內核對，不要自行選一個「正確」數字。
+**【官方】對【第三方】衝突：** 官方寫每個 Commander 最多 4 個 companion units。**【第三方】** game.wiki 指預告片配裝畫面見到 3 個單位欄，並與官方「最多 4」並存。兩個數字都列出，各自附有來源。本頁不把其中一個當成已確認。
 
 來源（社區）：https://game.wiki/dawn-of-war-4/last-stand
 
@@ -46,4 +46,4 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 **【官方陳述，第三方轉寫】** AMA 2，Elliott：當時 Last Stand 的可玩指揮官數量會少於每派在小規模衝突／多人的 2–4 位，並打算上市後加入更多現有指揮官。Jan：Last Stand 不需要與戰役一樣符合 lore。**【官方對 AMA】** 較後官方頁寫上市有五位、覆蓋四派並包括兩個 Space Marine Chapter。兩邊並列，見 [開發者 AMA](developer-ama.md)。
 
-永久連結：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+來源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

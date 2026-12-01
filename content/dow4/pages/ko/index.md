@@ -17,7 +17,7 @@ updated: 2026-12-01
 5. [진영](factions.md) — 초보자 안내를 먼저 읽고 고급으로
 6. [조작과 단축키](controls.md)
 
-그다음 Last Stand, Skirmish／멀티, Painter로 가세요. 하드코어 플레이어는 아래 목록이나 각 페이지의 「고급／하드코어」로 바로 가도 됩니다.
+그다음 Last Stand, Skirmish／멀티, Painter로 가세요. 나머지 페이지는 사이드바에 있습니다.
 
 ## DoW IV 페이지
 

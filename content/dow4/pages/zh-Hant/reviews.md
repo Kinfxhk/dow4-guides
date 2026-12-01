@@ -21,7 +21,9 @@ Very Positive；「84% of the 1,255 user reviews for this game are positive」�
 
 - PC Gamer（Fraser Brown，2026-11-30）：**93**。標題 "The best RTS since StarCraft 2"。測試機 RTX 4090、i9-13900k、32GB；多數任務 80–100 fps，個別超大規模戰役降至 40。主要抱怨是極端效能與 UI 配色可讀性。
  https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
-- GamesRadar+（Joe Chivers，2026-11-30）：定性評語 "Strategic, tough, and very fun – a true successor to the series"。讚派系差異與內容量；批評 UI 與單位辨識。OpenCritic 將其列為 4.5／5：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv 。
+- GamesRadar+（Joe Chivers，2026-11-30）：定性評語 "Strategic, tough, and very fun – a true successor to the series"。讚派系差異與內容量；批評 UI 與單位辨識。OpenCritic 將其列為 4.5／5。
+
+來源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
  https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 - PC Games（Tanja Barth，2026-11-30）：稱回歸系列根，並寫「對我們而言甚至是本年度最佳 RTS」；同時重批長載入與大場面掉幀。亦指無德文語音、德文字幕有時太細。
  https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/

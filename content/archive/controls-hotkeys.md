@@ -14,7 +14,7 @@ StrategyWiki：
 - **Ctrl + 1–0**：把現在的選擇指定到該熱鍵組。
 - **再按 1–0**：再選那一組。
 
-官方 Soulstorm 說明書封面熱鍵表**無單獨列出** Ctrl+1–0 這句（至少在抽出的 HOT KEYS 頁未見）。控制組這一條以 StrategyWiki 為準。Wiki **沒有寫**「連按兩次該數字會跳鏡」——不要自行補這個常見 RTS 習慣，除非之後打開官方或遊戲內說明證實。
+官方 Soulstorm 說明書封面熱鍵表沒有單獨列出 Ctrl+1–0。控制組這一條以 StrategyWiki 為準。Wiki 沒有寫連按兩次該數字會跳鏡。本頁不把這個常見 RTS 習慣寫成事實。
 
 來源：https://strategywiki.org/wiki/Warhammer_40,000:_Dawn_of_War/Controls
 
@@ -94,11 +94,11 @@ StrategyWiki：
 | Shift+Tab | 上一個主要選擇 |
 | 按住 Ctrl + 點單位 | 從選擇中移除 |
 
-官方說明書與 StrategyWiki 上述表格一致。說明書後面還有好長的各族生產／升級熱鍵（例如部分 SM 升級），解說「起兵快捷鍵」時應直接看 PDF，不要憑記憶背成套。
+官方說明書與 StrategyWiki 上述表格一致。說明書後面還有很長的各族生產／升級熱鍵（例如部分 SM 升級），完整表以 PDF 為準。
 
 來源：同上官方 PDF；StrategyWiki Controls。
 
-### 解說時常用提醒（有來源）
+### 常用提醒
 
 - 攻略文經常叫你「infiltrate scouts／skull probes」、「dance」近戰單位、「切換 Whirlwind 的 cease fire」：對應熱鍵包括姿態 F1–F5、潛行是單位技能（不在上表全局鍵）、Attack Move 是 A。
 - Fandom Under Siege 明確寫 Dreadnought 要設成攻擊姿態（F1、F3 或 F5）再放出去。來源：https://dow.fandom.com/wiki/Dawn_of_War/Under_Siege
@@ -159,7 +159,7 @@ Steam 商店頁亦寫 DE 有「improved gameplay camera」、支援 4K、HUD 為
 
 ### 社區常見改鍵（未當官方）
 
-搜尋可見有人用 AutoHotkey 把 WASD 映射成方向鍵，並建議改用 Grid 預設以免與 Attack Move（經典 A）衝突；亦有人提醒多人模式可能有反作弊疑慮。**未把這些 Reddit／指南全文當已核實操作教程**，亦尚未公開官方反作弊說明。解說可以講：「DE 官方已提供 Shift+WASD 作為第二組鏡頭鍵；完整 WASD 單鍵鏡頭要自己改 lua 或用第三方工具，官方文件只保證 Shift+WASD 與方向鍵。」
+搜尋可見有人用 AutoHotkey 把 WASD 映射成方向鍵，並建議改用 Grid 預設以免與 Attack Move（經典 A）衝突；亦有人提醒多人模式可能有反作弊疑慮。官方反作弊說明尚未公開。Definitive Edition 官方已提供 Shift+WASD 作為第二組鏡頭鍵；完整 WASD 單鍵鏡頭要自己改 lua 或用第三方工具，官方文件只保證 Shift+WASD 與方向鍵。
 
 ---
 
@@ -184,9 +184,9 @@ Steam 商店頁亦寫 DE 有「improved gameplay camera」、支援 4K、HUD 為
 | Ctrl+A | Select All |
 | F1 | Select HQ |
 
-與 DoW1 重要分別（解說好用）：**撤退是 X**、**停止是 S**（不是 Q）、有 **Fall Back** 這個戰役核心指令。
+與 DoW1 重要分別：**撤退是 X**、**停止是 S**（不是 Q）、有 **Fall Back** 這個戰役核心指令。
 
-PDF 其餘大部分是各英雄／wargear／戰略能力熱鍵（例如 Thaddeus Assault Jump 為 Q，Frag Grenade 為 G 等）。完整表好長，錄某英雄前請直接對 PDF，不要憑記憶。
+PDF 其餘大部分是各英雄／wargear／戰略能力熱鍵（例如 Thaddeus Assault Jump 為 Q，Frag Grenade 為 G 等）。完整表很長，以 PDF 為準。
 
 Feral 手冊有獨立章節：Camera Controls（移動、聚焦、縮放、角度）、Unit Selection、Hotkeys、Using your Units。手冊頁面，細項鍵位以 PDF 與手冊畫面為準；若要逐字抄 Extra 鏡頭鍵，可再擷取手冊該節全文。
 
