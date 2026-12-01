@@ -692,7 +692,8 @@ HOST_LABELS = {
     "www.metacritic.com": "Metacritic",
 }
 SRC_LABEL = re.compile(
-    r"^(?P<pre>.{0,24}?)(?P<label>來源|来源|Sources?|出典|출처)"
+    r"^(?:社區|社区|コミュニティ|커뮤니티)?\s*"
+    r"(?P<label>來源|来源|Sources?|出典|출처)"
     r"\s*(?:（[^）\n]{0,16}）|\([^)\n]{0,16}\))?\s*[:：]\s*(?P<rest>.*)$",
     re.I,
 )
@@ -840,10 +841,9 @@ def lift_sources(body: str, locale: str) -> tuple[str, str]:
                 for number in last_numbers
             )
             _attach_cites(kept, " " + marks)
-            if note and note not in page_methods:
-                page_methods.append(note)
             continue
         if not urls:
+            kept.extend(block)
             continue
         numbers: list[int] = []
         pieces: list[str] = []
@@ -1970,11 +1970,19 @@ def official_panel(locale: str) -> str:
 
 def render_official_updates(locale: str) -> tuple[str, str]:
     copy = OFFICIAL_COPY[locale]
-    lines = [copy["empty_patch"], "", copy["newer"], ""]
-    for item in load_patch_entries():
+    entries = load_patch_entries()
+    has_patch = any(item.get("kind") == "patch" for item in entries)
+    sep = ". " if locale == "en" else "。"
+    source_label = {"zh-Hant": "來源", "zh-Hans": "来源", "en": "Source", "ja": "出典", "ko": "출처"}[locale]
+    colon = ": " if locale in ("en", "ko") else "："
+    lines: list[str] = []
+    if not has_patch:
+        lines.extend([copy["empty_patch"], ""])
+    lines.extend([copy["newer"], ""])
+    for item in entries:
         kind = copy["patch_word"] if item.get("kind") == "patch" else copy["announce"]
-        lines.append(f'- {format_hk(item["at"], locale)}。{item["title"]}。{kind}。')
-        lines.append(f'  來源：{steam_news_url(item["gid"])}')
+        lines.append(f'- {format_hk(item["at"], locale)}{sep}{item["title"]}{sep}{kind}')
+        lines.append(f'  {source_label}{colon}{steam_news_url(item["gid"])}')
         lines.append("")
     body, note = lift_sources("\n".join(lines), locale)
     return render_md(body, locale), note
@@ -2005,10 +2013,30 @@ def render_competitive(locale: str) -> tuple[str, str]:
             f'<div class="table-wrap"><table><thead><tr>{heads}</tr></thead>'
             f"<tbody>{''.join(body_rows)}</tbody></table></div>"
         )
+    third_rows = changes.get("third_party") or []
+    counter_rows = changes.get("counters") or []
+    if third_rows:
+        third_html = "<ul>" + "".join(
+            f'<li>{esc(str(row.get("source_name", "")))} '
+            f'<a href="{esc(str(row.get("url", "")))}">{esc(str(row.get("url", "")))}</a> '
+            f'{esc(str(row.get("opened", "")))} {esc(str(row.get("note", "")))}</li>'
+            for row in third_rows
+        ) + "</ul>"
+    else:
+        third_html = f"<p>{esc(copy['third_note'])}</p>"
+    if counter_rows:
+        counter_html = "<ul>" + "".join(
+            f'<li>{esc(str(row.get("note", "")))} '
+            f'<a href="{esc(str(row.get("url", "")))}">{esc(str(row.get("url", "")))}</a></li>'
+            for row in counter_rows
+        ) + "</ul>"
+    else:
+        counter_html = f"<p>{esc(copy['counter_note'])}</p>"
+    lead = "" if rows else f"<p>{esc(copy['empty_units'])}</p>"
     html_body = (
-        f"<p>{esc(copy['empty_units'])}</p>{table}"
-        f"<h2>{esc(copy['third'])}</h2><p>{esc(copy['third_note'])}</p>"
-        f"<h2>{esc(copy['counter'])}</h2><p>{esc(copy['counter_note'])}</p>"
+        f"{lead}{table}"
+        f"<h2>{esc(copy['third'])}</h2>{third_html}"
+        f"<h2>{esc(copy['counter'])}</h2>{counter_html}"
     )
     _body, note = lift_sources("", locale)
     return html_body, note
@@ -2482,6 +2510,7 @@ def self_check(pages: dict, archive: dict) -> None:
             prose_hits.append(str(path.relative_to(DIST)) + ":glued")
     assert not prose_hits, prose_hits[:8]
     req = (DIST / "zh-Hant" / "system-reqs" / "index.html").read_text(encoding="utf-8")
+    # Steam's published minimum string is "RadeonRX" with no space. Leave it.
     assert "RadeonRX 5700" in req and "Radeon RX 5700" not in req
     home_zh = (DIST / "zh-Hant" / "index.html").read_text(encoding="utf-8")
     assert "目前尚未核實到官方遊戲更新說明" in home_zh
@@ -2520,6 +2549,8 @@ def self_check(pages: dict, archive: dict) -> None:
         "zh-Hant",
     )
     assert "這是攻略句" in kept_bullet
+    prose_kept, _prose_note = lift_sources("- 核實來源：每條主張下顯示 URL，不是頁腳。\n", "zh-Hant")
+    assert "每條主張下顯示 URL" in prose_kept
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
 
 
