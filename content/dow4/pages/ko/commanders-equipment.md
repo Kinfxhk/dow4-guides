@@ -7,18 +7,39 @@ updated: 2026-12-01
 
 # 커맨더와 장비
 
-> 라벨: **공식**／**제3자**／**미확인**. 정의는 [badge-legend.md](badge-legend.md). 이 사이트는 [비공식 팬 가이드](disclaimer.md)입니다.
+> 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 [비공식 팬 가이드 고지](disclaimer.md)입니다.
 
-캠페인의 분대 무기／능력 업그레이드와 Last Stand Commander 편성은 따로 적으세요. 완전한 공식 wargear 표, 업그레이드 트리, 멀티 커맨더 명단은 페이지에 없었습니다.
+캠페인의 분대 무기와 능력 업그레이드는 Last Stand Commander 편성과 다른 체계입니다. 완전한 공식 wargear 표, 업그레이드 트리, 멀티 커맨더 명단은 공개된 페이지에 없었습니다.
 
 ## 공식 지명（캠페인／이야기）
 
-- Blood Ravens: Captain Cyrus, Chief Librarian Jonah Orion.
-- Orks: Warboss Gorgutz（Mega Armour; 능력 「I'm Out of Here」）, Beastboss Guzcutta（공식: 본질적으로 두 유닛이 하나. 캠페인 후반에 탈 수 있는 Squigosaur가 해금）.
-- Dark Angels: Company Master Astoran（Terminator／Deathwing）, Chaplain Ezrael（Ravenwing; Raider-pattern bike）.
+### Blood Ravens
+
+- Captain Cyrus: 잠행／원거리.
+- Chief Librarian Jonah Orion: 사이킥.
+
+### Orks
+
+- Warboss Gorgutz: Mega Armour. 능력 「I'm Out of Here」로 순간이동하고, Gretchin이 폭탄을 남깁니다.
+- Beastboss Guzcutta: 공식은 본질적으로 두 유닛이 하나라고 합니다. 캠페인 후반에 탈 수 있는 Squigosaur가 해금됩니다.
+- 둘은 Ork 선 시작부터 누가 가장 큰 보스인지를 다툽니다.
+
+### Dark Angels
+
+- Company Master Astoran: 터미네이터 갑주로 Deathwing을 이끕니다. 느리고, 일인 군대에 가깝습니다.
+- Chaplain Ezrael: Ravenwing. Raider-pattern bike를 탑니다.
 - Lion El'Jonson: 작지만 중요한 조작 가능 역할. 모든 임무는 아닙니다.
-- Adeptus Mechanicus（공식 심층）: Potentia Delta-9（Technoarcheologist. 공식 표기는 가운데 공백. 서보 스컬로 정찰할 수 있고 근접 또는 원거리로 갈 수 있음）, Sek-Ix-23（Skitarii Marshal. 부착·주변 유닛을 강화. 공식은 여러 모델로 구성된 유일한 Commander라고 함）. 캠페인에서는 Magos Dominus 편에 설지, Potentia와 결렬할지를 고릅니다. 공식 본문은 그 Magos의 개인 이름을 밝히지 않았습니다.
-- Necrons（공식 심층）: Chronomancer Thothmek（시간 능력. 왕조를 위해 권력을 노림）, Ahmnok（근접 발톱, 원거리 조작은 적음）.
+
+### Adeptus Mechanicus
+
+- Potentia Delta-9: Technoarcheologist. 공식 표기는 가운데 공백입니다. 서보 스컬로 정찰할 수 있고, 근접 또는 원거리로 갈 수 있습니다.
+- Sek-Ix-23: Skitarii Marshal. 부착된 유닛과 범위 안 유닛을 강화합니다. 공식은 여러 모델로 구성된 유일한 Commander라고 합니다.
+- 캠페인에서는 Magos Dominus 편에 설지, Potentia와 결렬할지를 고릅니다. 공개된 공식 본문은 그 Magos의 개인 이름을 밝히지 않았습니다.
+
+### Necrons
+
+- Chronomancer Thothmek: 시간 능력. 왕조를 위해 권력을 노립니다.
+- Ahmnok: 근접 발톱. 원거리 조작은 적습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
@@ -28,20 +49,48 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 제3자（기자 명의 리뷰）
 
-**【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）와 기술 Rad-Bombardment를 적습니다. 공식 「Potentia Delta-9」（공백）와 함께 적습니다. 위키 표기와 공식 표기를 모두 적습니다. 이 페이지는 위키 표기를 공식 이름으로 보지 않으며, 어느 쪽도 오타라고 하지 않습니다.
+**【제3자】** GamesRadar+는 Potentia-Delta-9（하이픈）로 쓰고, 기술 Rad-Bombardment를 언급합니다.
+
+**【공식】** 심층 표기는 Potentia Delta-9（공백）입니다.
+
+두 표기를 여기에 둡니다. 리뷰 표기는 공식 이름이 아닙니다.
 
 출처: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 제3자（커뮤니티）／미확인
 
-**【제3자／미확인】** 커뮤니티 위키에 자주 나오지만, 공식 본문에서는 확인하지 못한 이름에는 Magos Dominus Nulpherus-1, 프롤로그의 Lieutenant Dansk, Commander Cassius가 있습니다. 출시 Last Stand Commander 5명의 실명 대응도 공식이 공개하지 않았습니다. 완전한 wargear 표, 업그레이드 트리, 멀티 커맨더 명단은 미확인입니다.
+**【제3자／미확인】** 커뮤니티 위키에 자주 나오지만, 공개된 공식 본문에서 이름을 확인하지 못한 인물:
+
+- Magos Dominus Nulpherus-1
+- 프롤로그의 Lieutenant Dansk
+- Commander Cassius
+
+**【미확인】** 출시 Last Stand Commander 5명의 실명 대응. 완전한 wargear 표, 업그레이드 트리, 멀티 커맨더 명단도 미확인입니다.
 
 출처: https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/
 
-## 개발자 AMA 보완（공식 발언, 제3자 전사）
+## 개발자 AMA: 편성 규칙
 
-**【공식 발언, 제3자 전사】** AMA 1, Jan: 캠페인에서 장비·능력·Stratagems가 해금됨. Stratagems는 해금 후 캠페인 나머지에서 사용 가능. 장비／능력은 매 임무마다 다시 장착하고, 도중 변경은 반드시 자원을 씀. 매 임무는 기본 편성에서 시작. AMA 2, Elliott: 당시 스커미시／멀티에서는 진영마다 **이름 있는 조작 가능 커맨더 2~4명**. Last Stand는 더 적고 출시 후 추가 예정. 커맨더는 다른 유닛처럼 XP를 얻으며 **10단계** Veterancy. 능력 자체에는 레벨이 없고 일부는 배타적. Jan: 캠페인은 lore에 맞아야 하고, 멀티／스커미시／Last Stand는 그렇지 않아도 됨. **【공식 대 이 AMA】** 이후 공식은 출시 Last Stand Commander를 5명이라고 함. 2025년 12월의 「더 적음」과 함께 적습니다. 이 페이지는 한쪽을 고르지 않습니다. 세부는 [개발자 AMA](developer-ama.md)와 [라스트 스탠드（Last Stand）](last-stand.md).
+**【공식 발언, 제3자 전사】** 전문은 [개발자 AMA](developer-ama.md). 출시 Last Stand 인원수는 [라스트 스탠드（Last Stand）](last-stand.md).
+
+AMA 1, Jan:
+
+- 캠페인을 진행하면 장비, 능력, Stratagems가 해금됩니다.
+- Stratagems는 한 번 해금되면 캠페인 나머지에서 쓸 수 있습니다.
+- 장비와 능력은 매 임무마다 다시 장착합니다. 도중 변경은 반드시 자원을 씁니다.
+- 매 임무는 기본 편성에서 시작해, 해금된 선택지에서 고릅니다.
+
+AMA 2, Elliott:
+
+- 당시 스커미시와 멀티에서는 진영마다 이름 있는 조작 가능 커맨더가 2~4명이었습니다.
+- Last Stand는 더 적고, 출시 후 추가할 계획이었습니다.
+- 커맨더는 다른 유닛처럼 XP를 얻으며, Veterancy는 10단계입니다.
+- 능력 자체에는 레벨이 없습니다. 일부는 서로 배타적이라, 플레이에 맞게 바꿉니다.
+
+Jan: 캠페인은 lore에 맞아야 합니다. 멀티, 스커미시, Last Stand는 그렇지 않아도 됩니다. 그가 든 예는 Blood Ravens가 Necrons와 손잡고 다른 Blood Ravens와 싸우는 것입니다.
+
+**【공식 대 이 AMA】** 이후 공식 페이지는 출시 Last Stand Commander를 5명이라고 합니다. 2025년 12월 AMA는 「더 적음」이라고 썼고, 출시 인원수를 5라고 쓰지 않았습니다. 날짜가 다른 두 문장을 남깁니다.
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

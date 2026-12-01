@@ -7,39 +7,45 @@ updated: 2026-12-01
 
 # 操作與熱鍵
 
-> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
+> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。站點說明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-官方完整熱鍵說明書尚未公開。第三方表不是官方預設。
+完整的官方熱鍵表尚未公開。下面的按鍵來自評測、預覽與社區整理。
 
-## 官方概念，以及第三方（具名預覽／評測）所寫的操作
+## 官方概念，以及第三方預覽與評測
 
-官方網站提到掩體、進駐建築、佔領與升級資源點。評測與預覽另外寫到：
+**【官方】** 官網提到掩體、進駐建築、佔領與升級資源點。
 
-- 技能可設自動施放（TechRadar、GamesRadar+：右鍵技能設自動）。
-- 框選敵人時，單位會優先攻擊適性目標（同上）。
-- 人口／補給上限與供給有關，而非固定人數（PC Gamer）。
-- 可暫停，但 GamesRadar+ 寫暫停期間不能下指令或建造。
-- 戰役選單有 Skip Mission（GamesRadar+ 稱無後果）。
-- 該評測提到按 B 打開建造選單。
-- 教程有旁白，GamesRadar+ 寫是 Black Library 的 Jonathan Keeble。
+**【第三方】** 評測與預覽另外寫到：
+
+| 操作 | 怎麼寫 |
+|---|---|
+| 技能自動施放 | TechRadar、GamesRadar+：右鍵技能設自動 |
+| 框選敵人 | 單位優先打適性目標（同上） |
+| 人口／補給 | 上限跟供給走，不是固定人數（PC Gamer） |
+| 暫停 | 可以暫停。GamesRadar+ 寫，暫停期間不能下指令或建造 |
+| 跳過任務 | 戰役選單有 Skip Mission。GamesRadar+ 稱沒有後果 |
+| 建造選單 | 該評測寫按 B 打開 |
+| 教程旁白 | GamesRadar+ 寫是 Black Library 的 Jonathan Keeble |
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/
 
-## 第三方（社區）／尚未確認
+## 第三方整理，上市版尚未確認
 
-allthings.how（更新 2026-11-30）列出 Standard／Classic／Custom 預設，以及 WASD 鏡頭、Ctrl+1–0 編組、F／G／H 技能等。屬非官方整理。
+**【第三方】** allthings.how（更新 2026-11-30）列出 Standard／Classic／Custom 預設，以及 WASD 鏡頭、Ctrl+1–0 編組、F／G／H 技能。
 
-Reddit（約 2026-10-30）有玩家根據 **Beta** 觀察，質疑缺少鏡頭位置熱鍵、升級子選單熱鍵、全軍選擇等。此為測試期討論，**不能當成上市版結論**。
+**【尚未確認】** Reddit（約 2026-10-30）有玩家依 **Beta** 畫面，質疑缺少鏡頭位置熱鍵、升級子選單熱鍵、全軍選擇。那是測試期的討論，上市版未必相同。
 
 來源：https://allthings.how/dawn-of-war-4-controls/
 https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_modern_rts_hotkey/
 
-## 開發者 AMA 補充（官方陳述，第三方轉寫）
+## 開發者 AMA 補充
 
-**【官方陳述，第三方轉寫】** AMA 1，Jan：右鍵 Auto 技能、攻擊矩形（見 [如何玩](gameplay-basics.md)）；Retreat 即時脫離但暫時失去控制。AMA 2，Jan：2025 年 12 月正在實作可自訂熱鍵。完整官方預設熱鍵表尚未公開，第三方表仍屬第三方。詳見 [開發者 AMA](developer-ama.md)。
+**【官方陳述，第三方轉寫】** AMA 1，Jan：右鍵把技能設成 Auto，以及攻擊矩形。說明見 [如何玩（核心規則）](gameplay-basics.md)。Retreat 即時脫離，但暫時失去控制。
+
+AMA 2，Jan：2025 年 12 月正在做可自訂熱鍵。完整的官方預設表仍未公開。詳見 [開發者 AMA](developer-ama.md)。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

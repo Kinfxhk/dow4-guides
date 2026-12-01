@@ -7,18 +7,18 @@ updated: 2026-12-01
 
 # 战役
 
-> 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
+> 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是 [非官方粉丝攻略声明](disclaimer.md)。
 
-本页没有逐关攻略，也不写结局。
+本页没有逐关攻略，也不写结局。四条战役是同一场 Kronus 战争的四个视角，人物关系见 [人物与剧情关系](characters-story.md)。
 
 ## 官方已确认
 
-- 四个阵营各有战役，汇成一条总故事；官方称 multiple non-linear campaigns。
-- 70+ 史诗任务；单人或两人合作。
+- 四个阵营各有战役，汇成一条总故事。官方称为 multiple non-linear campaigns。
+- 70+ 史诗任务。可单人，也可两人合作。
 - 写作有 Black Library 作者 John French。
-- 各战役以 CGI 开场，辅以游戏引擎过场；世界地图对话解释选择后果；任务中单位和指挥官会对话。
-- Lion El'Jonson 是官方所称“任何电子游戏中首位可玩的 Warhammer 40,000 Primarch”；角色小但关键，**不是每关可玩**。
-- 2026 年 10 月官方说明预览版范围：Astra Militarum／Space Marine 序章、完整 Ork 和 Adeptus Mechanicus 战役、分支共计 30+ 任务，以及 Skirmish 1v1。这是预览范围，不是上市任务总表。
+- 各战役以 CGI 开场，辅以游戏引擎过场。世界地图上的对话解释选择后果。任务中，单位与指挥官会说话。
+- Lion El'Jonson 是官方所称「任何电子游戏中首位可玩的 Warhammer 40,000 Primarch」。角色小，但是关键，不是每关可玩。
+- 2026 年 10 月官方说明的预览版范围：Astra Militarum／Space Marine 序章、完整 Ork 与 Adeptus Mechanicus 战役、分支合共 30+ 任务，以及 Skirmish 1v1。这是预览范围，不是上市任务总表。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
@@ -27,27 +27,47 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 
 ## 第三方（具名预览／评测）
 
-PC Games（2026-10-21，约 20 小时预览）：开发者建议顺序为 Orks → Adeptus Mechanicus → Necrons → Space Marines；可按任意顺序玩。另有两关 Astra Militarum 序章作教学和引入。成品宣称 40+ 分钟过场加四段预渲染开场。70+ 任务不会一次全部玩到，因为前两个战役要在两位英雄之间作选择，影响剧情和关卡；错过的关可从战役总览补。
+### PC Games（2026-10-21，约 20 小时预览）
 
-GamesRadar+ 评测（2026-11-30）：游戏建议从 Orks 开始；Ork 线围绕 Gorgutz 'Ead 'Unter 和 Guzcutta 的权力斗争。提到任务类型 Annihilation、新的 Maelstrom（地图上刷新目标、要比对手先占）、Domination、Defense，以及无基地、偏叙事的巡逻探索关。标准难度 AI 已相当积极。战役菜单有 Skip Mission，文称无后果。
+- 开发者建议顺序：Orks → Adeptus Mechanicus → Necrons → Space Marines。也可以按任意顺序玩。
+- 另有两关 Astra Militarum 序章，用来教学和引入。
+- 成品宣称有 40+ 分钟过场，另加四段预渲染开场。
+- 70+ 任务不会在一次通关里全部打完。前两个战役要在两位英雄之间作选择，剧情和关卡都会变。错过的关可从战役总览补选。
+
+### GamesRadar+（2026-11-30 评测）
+
+- 游戏建议由 Orks 开始。Ork 线围绕 Gorgutz 'Ead 'Unter 与 Guzcutta 的权力斗争。
+- 提到的任务类型：Annihilation；新的 Maelstrom（目标在地图上刷新，要比对手先占）；Domination；Defense。另有无基地、偏叙事的巡逻探索关。
+- 标准难度 AI 已经相当积极。
+- 战役选单有 Skip Mission。该文称没有后果。
 
 来源：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 第三方（社区）／尚未确认
 
-dow4.wiki 和 game.wiki 列出战役标题、分支规则，甚至完整任务表和数量。这些任务标题和数量来自具名 wiki，不是官方页，所以维持 **第三方／尚未确认**。Manufactorum Complex／Hive City 的取舍是该站称为官方例子的句子；已引用的官方正文没有这句。官方未公布每条战役的准确关数和总游玩时数。最优路线：**尚未确认**。
+**【第三方／尚未确认】** dow4.wiki 与 game.wiki 列出战役标题、分支规则，甚至完整任务表与数量。这些标题和数量来自具名 wiki，不是官方页。
+
+- Manufactorum Complex／Hive City 的取舍，是该站称为官方例子的句子。已引用的官方正文没有这句。
+- **【尚未确认】** 每条战役的准确关数、总游玩时数、最优路线。官方未公布。
 
 来源：https://dow4.wiki/guides/campaign-guide/
 https://game.wiki/dawn-of-war-4/campaign
 
-## 新手入门（剧透警告）
+## 新手入门：四条线怎么接上
 
-本页**不写结局，也没有逐关攻略**。四条战役是同一场 Kronus 战争的四个视角；细节见下与 [人物与剧情关系](characters-story.md)。
+四条战役是同一场战争的四个视角。下面只写开场怎么接上，不写结局。
 
-**【官方】** 四个阵营各有战役，汇成一条总故事（multiple non-linear campaigns）；70+ 任务；单人或两人合作。写作有 John French。Lion El'Jonson 角色细但关键，不是每关可玩。
+**【官方】** 四个阵营各有战役，汇成一条总故事（multiple non-linear campaigns）。70+ 任务，单人或两人合作。写作有 John French。Lion El'Jonson 角色小但关键，不是每关可玩。
 
-**【官方】如何连在一起（无结局）：** Mechanicus 在沙下发现 Necron 复合体（先当墓，再当监狱）；这个秘密影响 Orks 与 Mechanicus，并把 Necrons 引回；Space Marines 求生；Dark Angels 应援后玩家可选 Chapter。Ork 深访：Gorgutz 在游戏一开始就出场，与 Guzcutta 争谁是最大 Boss。AdMech 深访：选择跟 Magos Dominus 或 Potentia。Necron 深访：神秘讯号、休眠墓世界、Thothmek 想为王朝夺权、Ahmnok 倾向利爪解决。SM 深访：Blood Ravens 人手不足、任务偏小冲突／侦察／精确打击；Dark Angels 仍有完整火力。
+各线在开场各自往前推：
+
+- Mechanicus 在沙下发现 Necron 复合体，先当成墓，再当成监狱。这个秘密影响 Orks 与 Mechanicus，并把 Necrons 引回。
+- Space Marines 求生。Dark Angels 应援之后，玩家可以选 Chapter。
+- Ork 深访：Gorgutz 在游戏一开始就出场，与 Guzcutta 争谁是最大的 Boss。
+- AdMech 深访：选择站在 Magos Dominus 一边，还是跟 Potentia 决裂。
+- Necron 深访：神秘讯号、休眠的墓世界。Thothmek 想为王朝夺权。Ahmnok 倾向用利爪解决。
+- Space Marine 深访：Blood Ravens 人手不足，任务偏小冲突、敌后侦察、精确打击。Dark Angels 仍有完整火力。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
@@ -56,15 +76,23 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
-### 推荐顺序：第三方，不是官方强制
+### 推荐顺序
 
-**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可按任意顺序。**【第三方】** GamesRadar+（2026-11-30 评测）写游戏建议由 Orks 开始。这是评测，不是官方必选顺序。与 PC Games 的预览顺序并列，两者都是第三方。完整清单见上面“第三方（具名预览／评测）”一节。
+**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可以按任意顺序。
 
-**【尚未确认】** 最优路线、每条战役的官方准确关数与总时数。
+**【第三方】** GamesRadar+（2026-11-30 评测）写游戏建议由 Orks 开始。
 
-## 开发者 AMA 补充（官方陈述，第三方转写）
+两则都是第三方，不是官方必选顺序。预览里的任务类型和过场长度，见上面「第三方（具名预览／评测）」。
 
-**【官方陈述，第三方 Reddit 转写官方 Discord AMA】** 2025-12-11（香港时间）AMA 2：约 70 关但一次通关不会全部玩到；有可选与互斥任务（例如选哪位 Commander、救哪块领地）；多数人一次完整通关约 50 关；有偏故事关，亦有开放的 skirmish-like 类型。Ork 战役可选两位 Waaagh! boss；Space Marine 战役往往可选 Blood Ravens 关或 Dark Angels 关。AMA 1：战役总体叙事线性，但选择影响关卡与叙事元素；合作是两人操控同一支军队（接近 StarCraft 2 Archon Mode）。详情、日期与较后官方／第三方并列见 [开发者 AMA](developer-ama.md)。
+**【尚未确认】** 最优路线，以及每条战役的官方准确关数与总时数。
+
+## 开发者 AMA：关数、选择、合作
+
+**【官方陈述，第三方转写】** 日期、和较后官方或评测的对照，见 [开发者 AMA](developer-ama.md)。
+
+- AMA 2（2025-12-11，香港时间）：约 70 关，一次通关不会全部玩到。有可选任务，也有互斥任务，例如选哪一位 Commander、救哪一块领地。多数人一次完整通关约 50 关。有偏故事的关，也有开放的 skirmish-like 类型。
+- Ork 战役可选两位 Waaagh! boss。Space Marine 战役往往可选 Blood Ravens 关或 Dark Angels 关。
+- AMA 1：战役总体叙事是线性的，但选择会影响关卡和叙事。合作是两人操控同一支军队，比较接近 StarCraft 2 的 Archon Mode。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/

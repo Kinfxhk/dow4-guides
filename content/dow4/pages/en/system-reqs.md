@@ -7,13 +7,13 @@ updated: 2026-12-01
 
 # System requirements
 
-> Labels: **Official** / **Third-party** / **Unconfirmed**. See [badge-legend.md](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
+> Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). See the [Unofficial fan-guide disclaimer](disclaimer.md).
 
-**Status: official.** Steam lists Windows only; there is no official Mac or Linux support. The game will also be available on NVIDIA GeForce NOW.
+**[Official]** Steam lists Windows only. There is no official Mac or Linux support. The game will also be on NVIDIA GeForce NOW.
 
-## Steam-listed requirements
+## What Steam lists
 
-The table only lists the minimum and recommended figures Steam stated. A recommended cell stays empty when Steam did not state it. No numbers are added.
+An empty recommended cell means Steam did not publish a separate figure.
 
 | Item | Minimum | Recommended |
 |---|---|---|
@@ -28,6 +28,10 @@ Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_I
 
 ## Official clarifications
 
-Deep Silver’s “Prepare Your Systems” post: the game **can** run on Windows 10, but because Microsoft has ended official Windows 10 support, the published requirements list Windows 11. Neither Windows 10 nor Linux is officially supported, and future updates are not guaranteed to keep working there. Being able to run the Closed Beta is not a promise of lasting compatibility. The 125 GB figure leaves room for updates and DLC; the install was then about 100 GB, including around 25 GB of cutscenes. 16 GB remains the minimum; 32 GB is recommended for smoother play and background apps; 24 GB can also run the game, depending on what else is open.
+Deep Silver's "Prepare Your Systems" post:
+
+- The game **can** run on Windows 10. Microsoft has ended official Windows 10 support, so the published requirements list Windows 11. Neither Windows 10 nor Linux is officially supported, and later updates are not guaranteed to keep working there. Running the Closed Beta is not a promise of lasting compatibility.
+- The 125 GB figure leaves room for updates and DLC. The install was then about 100 GB, including around 25 GB of cutscenes.
+- 16 GB remains the minimum. 32 GB is the recommendation if you want smoother play with other programs open. 24 GB can also run the game, depending on what else is using memory.
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv

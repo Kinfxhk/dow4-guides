@@ -6,18 +6,18 @@ updated: 2026-12-01
 
 # Warhammer 40,000: Dawn of War IV
 
-每条主张都标 **官方**／**第三方**／**尚未确认**。标签定义见 [资料标签](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
+独立粉丝攻略。页上的说法标 **官方**、**第三方** 或 **尚未确认**，定义见 [资料标签](badge-legend.md)。站点说明见 [非官方粉丝攻略声明](disclaimer.md)。
 
 ## 新手从这里开始
 
-1. [概览](overview.md) — 这款游戏是什么、现在卖哪个版本
+1. [概览](overview.md)：这款游戏是什么、现在卖哪个版本
 2. [系统需求](system-reqs.md) 和 [发行与版本](release-editions.md)
-3. [怎样玩（核心规则）](gameplay-basics.md) — 资源点、占领、阵营核心
-4. [人物与剧情关系](characters-story.md) — 无结局；再看 [战役](campaign.md) 的推荐顺序（第三方，见该页标签）
-5. [阵营](factions.md) — 先读新手入门，再跳进阶
+3. [怎样玩（核心规则）](gameplay-basics.md)：资源点、占领、阵营核心
+4. [人物与剧情关系](characters-story.md)：不写结局。战役推荐顺序在 [战役](campaign.md)（第三方，见该页标签）
+5. [阵营](factions.md)：先读新手入门，再看进阶
 6. [操作与热键](controls.md)
 
-之后再进 Last Stand、Skirmish／多人、Painter。其余页面在侧栏。
+读完再去 Last Stand、Skirmish／多人、Army Painter。其余页面在侧栏。
 
 ## DoW IV 页面
 

@@ -7,18 +7,39 @@ updated: 2026-12-01
 
 # 指挥官与装备
 
-> 标签：**官方**／**第三方**／**尚未确认**。定义见 [badge-legend.md](badge-legend.md)。本站是 [非官方粉丝攻略](disclaimer.md)。
+> 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是 [非官方粉丝攻略声明](disclaimer.md)。
 
-战役里的小队武器／能力升级，和 Last Stand 的 Commander 配装要分开写。完整 wargear 表、升级树、多人可选指挥官组合：未见官方公开总表。
+战役里的小队武器和能力升级，跟 Last Stand 的 Commander 配装是两套东西。完整 wargear 表、升级树、多人可选指挥官组合，未见官方公开总表。
 
 ## 官方点名（战役／故事）
 
-- Blood Ravens：Captain Cyrus、Chief Librarian Jonah Orion。
-- Orks：Warboss Gorgutz（Mega Armour；能力 “I'm Out of Here”）、Beastboss Guzcutta（官方：本质上两单位合一，战役后段解锁可骑 Squigosaur）。
-- Dark Angels：Company Master Astoran（Terminator／Deathwing）、Chaplain Ezrael（Ravenwing；Raider-pattern bike）。
-- Lion El'Jonson：小而关键的可玩角色，非每关。
-- Adeptus Mechanicus（官方深访）：Potentia Delta-9（Technoarcheologist；官方拼法中间是空格；可派伺服头骨侦查，可走近战或远程）、Sek-Ix-23（Skitarii Marshal；增益依附单位与范围内单位；官方称是唯一由多个模型组成的 Commander）。战役要选择站 Magos Dominus 一边，或是跟 Potentia 决裂。该文未在公开的官方正文点出 Magos 的真名。
-- Necrons（官方深访）：Chronomancer Thothmek（时间能力；想为王朝夺权）、Ahmnok（近战利爪，少远距离操纵）。
+### Blood Ravens
+
+- Captain Cyrus：潜行／远程。
+- Chief Librarian Jonah Orion：灵能。
+
+### Orks
+
+- Warboss Gorgutz：Mega Armour。能力 “I'm Out of Here”，传送离开，Gretchin 留下炸弹。
+- Beastboss Guzcutta：官方称本质上是两单位合一。战役后段解锁，可骑 Squigosaur。
+- 两人在 Ork 线一开始就争谁是最大的 Boss。
+
+### Dark Angels
+
+- Company Master Astoran：Terminator 甲，带领 Deathwing。较慢，像一支单人军队。
+- Chaplain Ezrael：Ravenwing，骑 Raider-pattern bike。
+- Lion El'Jonson：小而关键的可玩角色，不是每关都上场。
+
+### Adeptus Mechanicus
+
+- Potentia Delta-9：Technoarcheologist。官方拼法中间是空格。可派伺服头骨侦查，配装可走近战或远程。
+- Sek-Ix-23：Skitarii Marshal。增益依附的单位，以及范围内的单位。官方称他是唯一由多个模型组成的 Commander。
+- 战役要选择站在 Magos Dominus 一边，还是跟 Potentia 决裂。该文没有在公开正文点出这位 Magos 的真名。
+
+### Necrons
+
+- Chronomancer Thothmek：时间能力。想为王朝夺权。
+- Ahmnok：近战利爪，少做远距离操纵。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
@@ -28,20 +49,48 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ## 第三方（具名评测）
 
-**【第三方】** GamesRadar+ 写作 Potentia-Delta-9（连字符），并提到技能 Rad-Bombardment。这个拼法与官方 “Potentia Delta-9”（空格）并列，wiki 拼法与官方拼法都列出。本页不把 wiki 拼法当成官方名称，也不把任何一个称为错字。
+**【第三方】** GamesRadar+ 写成 Potentia-Delta-9（连字符），并提到技能 Rad-Bombardment。
+
+**【官方】** 深访拼法是 Potentia Delta-9（空格）。
+
+两种拼法都列在这里。评测拼法不是官方名称。
 
 来源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 第三方（社区）／尚未确认
 
-**【第三方／尚未确认】** 社区 wiki 仍常列、但公开的官方正文未点名的名字包括：Magos Dominus Nulpherus-1、序章 Lieutenant Dansk、Commander Cassius。Last Stand 上市 5 位 Commander 官方未公布真名对照。完整 wargear 表、升级树、多人可选指挥官组合：尚未确认。
+**【第三方／尚未确认】** 社区 wiki 常列、但公开的官方正文未点名的名字：
+
+- Magos Dominus Nulpherus-1
+- 序章 Lieutenant Dansk
+- Commander Cassius
+
+**【尚未确认】** Last Stand 上市 5 位 Commander 的真名对照。完整 wargear 表、升级树、多人可选指挥官组合，也尚未确认。
 
 来源：https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/
 
-## 开发者 AMA 补充（官方陈述，第三方转写）
+## 开发者 AMA：配装规则
 
-**【官方陈述，第三方转写】** AMA 1，Jan：战役解锁装备、能力与 Stratagems；Stratagems 解锁后整条战役可用；装备／能力每关要重新装备，任务中改装一定耗资源；每关由基本配装开始。AMA 2，Elliott：当时小规模冲突／多人每派 **2–4 位具名可玩**指挥官；Last Stand 会少一些，打算上市后再加。指挥官与单位一样获得 XP，有 **十级**兽性；能力本身无等级，部分互斥。Jan：战役要符合 lore；多人／Skirmish／Last Stand 则不必。**【官方对 AMA】** 较后官方写上市 Last Stand 有五位 Commander——与 2025 年 12 月“会少一些”并列，两边都保留。详见 [开发者 AMA](developer-ama.md) 与 [Last Stand](last-stand.md)。
+**【官方陈述，第三方转写】** 全文见 [开发者 AMA](developer-ama.md)。Last Stand 的上市人数见 [Last Stand（背水一战）](last-stand.md)。
+
+AMA 1，Jan：
+
+- 战役过程解锁装备、能力与 Stratagems。
+- Stratagems 解锁一次，之后整条战役都能用。
+- 装备和能力每关要重新装上。任务中改装一定耗资源。
+- 每关从基本配装开始，再从已解锁的选项里挑。
+
+AMA 2，Elliott：
+
+- 当时小规模冲突与多人，每派有 2–4 位具名、可玩的指挥官。
+- Last Stand 会少一些，打算上市后再加。
+- 指挥官与单位一样获得 XP，有十级老练度（Veterancy）。
+- 能力本身没有等级。部分能力互斥，要按打法切换。
+
+Jan：战役要符合 lore；多人、Skirmish 与 Last Stand 则不必。他举的例子是 Blood Ravens 与 Necrons 联手打其他 Blood Ravens。
+
+**【官方对 AMA】** 较后官方页写上市 Last Stand 有五位 Commander。2025 年 12 月 AMA 写「会少一些」，没有写上市五位。两个日期的说法都留着。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/

@@ -7,13 +7,13 @@ updated: 2026-12-01
 
 # 動作環境
 
-> ラベル：**公式**／**第三者**／**未確認**。定義は [badge-legend.md](badge-legend.md)。本サイトは [非公式ファンガイド](disclaimer.md) です。
+> ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
-**状態：公式。** Steam は Windows のみ。Mac／Linux の公式対応はありません。NVIDIA GeForce NOW でも提供されます。
+**【公式】** Steam は Windows のみです。Mac／Linux の公式対応はありません。NVIDIA GeForce NOW でも提供されます。
 
 ## Steam に記載された要件
 
-表は Steam が書いた最低と推奨だけです。推奨にない欄は空のままにし、数値は足しません。
+推奨欄が空なのは、Steam が別の数値を書いていない項目です。
 
 | 項目 | 最低 | 推奨 |
 |---|---|---|
@@ -28,6 +28,10 @@ updated: 2026-12-01
 
 ## 公式の補足
 
-Deep Silver の「Prepare Your Systems」：ゲームは Windows 10 でも**動作し得ます**が、Microsoft が Win10 の公式サポートを終了したため、公表要件は Windows 11 です。Win10 も Linux も**公式対応ではなく**、今後の更新での継続動作は保証されません。Closed Beta が動いたことは永続互換の約束ではありません。125 GB は更新と DLC の余裕を見た数字で、当時のインストールは約 100 GB、うちカットシーン約 25 GB。16 GB は依然として最低。32 GB はより滑らかな動作と常駐アプリのための推奨。24 GB でも動きますが、他ソフトの使用量次第です。
+Deep Silver の「Prepare Your Systems」：
+
+- ゲームは Windows 10 でも**動作し得ます**。Microsoft が Win10 の公式サポートを終了したため、公表要件は Windows 11 です。Win10 も Linux も**公式対応ではなく**、今後の更新で動き続ける保証はありません。Closed Beta が動いたことは、その後も互換が続く約束ではありません。
+- 125 GB は更新と DLC の余裕を見た数字です。当時のインストールは約 100 GB、うちカットシーン約 25 GB。
+- 16 GB は依然として最低です。32 GB は、より滑らかな動作と常駐アプリのための推奨です。24 GB でも動きますが、ほかのソフトがどれだけメモリを使うかによります。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv

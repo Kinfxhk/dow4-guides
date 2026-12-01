@@ -7,13 +7,13 @@ updated: 2026-12-01
 
 # 系統需求
 
-> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [badge-legend.md](badge-legend.md)。本站是 [非官方粉絲攻略](disclaimer.md)。
+> 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。站點說明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-**狀態：官方。** Steam 只標 Windows，無 Mac／Linux 官方支援。另將登上 NVIDIA GeForce NOW。
+**【官方】** Steam 只標 Windows。沒有 Mac／Linux 官方支援。遊戲另將登上 NVIDIA GeForce NOW。
 
 ## Steam 列出的需求
 
-下表只列 Steam 已寫的最低與建議。建議沒有另寫的項目留空，不補數字。
+建議欄留空的項目，Steam 沒有另寫數字。
 
 | 項目 | 最低 | 建議 |
 |---|---|---|
@@ -26,8 +26,12 @@ updated: 2026-12-01
 
 來源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-## 官方澄清
+## 官方補充
 
-Deep Silver「Prepare Your Systems」：遊戲**可以**在 Windows 10 運行，但因 Microsoft 已結束 Win10 正式支援，官方需求列 Windows 11。Win10 與 Linux **都非正式支援**，未來更新不保證。Closed Beta 能跑不代表永久相容。列出 125 GB 是為更新與 DLC 預留；當時安裝約 100 GB，其中過場約 25 GB。16 GB 仍是最低；32 GB 是為更順與背景程式預留；24 GB 也可以但視背景佔用。
+Deep Silver「Prepare Your Systems」：
+
+- 遊戲**可以**在 Windows 10 運行。Microsoft 已結束 Win10 正式支援，所以公開需求列 Windows 11。Win10 與 Linux **都非正式支援**，之後的更新不保證能繼續跑。Closed Beta 能跑，不代表之後一直相容。
+- 125 GB 是為更新與 DLC 預留。當時安裝約 100 GB，其中過場約 25 GB。
+- 16 GB 仍是最低。32 GB 是為更順與背景程式預留。24 GB 也能跑，要看背景程式佔多少。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv

@@ -13,7 +13,7 @@ import json
 import re
 import shutil
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urljoin, urlparse
 
 import markdown
 
@@ -174,7 +174,8 @@ EXACT = {
 
 UI = {
     "zh-Hant": {
-        "wordmark": "戰錄",
+        "wordmark": "破曉之戰 IV 攻略網站",
+        "brand_sub": "Dawn of War IV",
         "skip": "跳至內容",
         "search": "搜尋攻略",
         "search_empty": "沒有符合的頁面",
@@ -205,20 +206,21 @@ UI = {
         },
         "all_pages": "全部頁面（原清單）",
         "archive_note": "經典系列目前只有繁體中文。",
-        "archive_banner": "這些頁面寫經典系列，不是 Dawn of War IV。",
+        "archive_banner": "此區為《Dawn of War》經典舊作資料存檔，並非《Dawn of War IV》內容。",
         "research_banner": "這份索引屬於舊作研究庫。Dawn of War IV 以本站主欄為準；索引裡若寫當時未核對 DoW IV，不要蓋過主欄。",
         "spoiler_summary": "舊作情節（含可能的結局）— 預設摺起",
         "ending_summary": "結局與 Boss 劇透",
-        "ending_body": "本頁預設摺起結局。來源正文寫明不收錄結局，亦不收錄社交媒體上流傳的結局或 Boss 劇透。此區沒有另加結局。",
+        "ending_body": "為避免劇透，本頁暫不收錄戰役結局與 Boss 劇透。",
         "sources_stub": "來源表目前只有繁體中文，連結到研究時打開的 URL，沒有另譯。",
         "notes_stub": "建站說明（資訊架構）目前只有繁體中文。",
         "open_zh": "打開繁中原文",
         "zh_tag": "繁中",
-        "footer_note": "獨立粉絲攻略。不是官方網站。",
-        "not_found": "這頁不在戰錄裡。",
+        "footer_note": "非官方粉絲攻略網站，僅供查閱與交流。",
+        "not_found": "找不到這個頁面。",
     },
     "zh-Hans": {
-        "wordmark": "战录",
+        "wordmark": "战争黎明 IV 攻略网站",
+        "brand_sub": "Dawn of War IV",
         "skip": "跳到内容",
         "search": "搜索攻略",
         "search_empty": "没有符合的页面",
@@ -249,20 +251,21 @@ UI = {
         },
         "all_pages": "全部页面（原清单）",
         "archive_note": "经典系列目前只有繁体中文。",
-        "archive_banner": "这些页面写经典系列，不是 Dawn of War IV。",
+        "archive_banner": "此区为《Dawn of War》经典旧作资料存档，并非《Dawn of War IV》内容。",
         "research_banner": "这份索引属于旧作研究库。Dawn of War IV 以本站主栏为准。",
         "spoiler_summary": "旧作情节（含可能的结局）— 默认折叠",
         "ending_summary": "结局与 Boss 剧透",
-        "ending_body": "本页默认折起结局。来源正文写明不收录结局，也不收录社交媒体上流传的结局或 Boss 剧透。此区没有另加结局。",
+        "ending_body": "为避免剧透，本页暂不收录战役结局与 Boss 剧透。",
         "sources_stub": "来源表目前只有繁体中文，链到研究时打开的 URL，没有另译。",
         "notes_stub": "建站说明（信息架构）目前只有繁体中文。",
         "open_zh": "打开繁中原文",
         "zh_tag": "繁中",
-        "footer_note": "独立粉丝攻略。不是官方网站。",
-        "not_found": "这一页不在战录里。",
+        "footer_note": "非官方粉丝攻略网站，仅供查阅与交流。",
+        "not_found": "找不到这个页面。",
     },
     "en": {
-        "wordmark": "War Ledger",
+        "wordmark": "Dawn of War IV Guide",
+        "brand_sub": "Warhammer 40,000",
         "skip": "Skip to content",
         "search": "Search the guide",
         "search_empty": "No matching pages",
@@ -293,20 +296,21 @@ UI = {
         },
         "all_pages": "All pages (source list)",
         "archive_note": "The classic series is currently in Traditional Chinese only.",
-        "archive_banner": "These pages cover the classic series, not Dawn of War IV.",
+        "archive_banner": "This section archives the classic Dawn of War games, not Dawn of War IV.",
         "research_banner": "This index belongs to the classic-series research set. Dawn of War IV lives in the main guide.",
         "spoiler_summary": "Classic-series plot (may include endings) — collapsed",
         "ending_summary": "Endings and boss spoilers",
-        "ending_body": "Endings stay collapsed. The source page says it does not include endings or boss spoilers circulating on social media. Nothing was added here.",
+        "ending_body": "To avoid spoilers, this page does not cover campaign endings or boss reveals.",
         "sources_stub": "The source table is currently Traditional Chinese. It links the URLs opened while researching and is not translated here.",
         "notes_stub": "The site-structure notes are currently Traditional Chinese.",
         "open_zh": "Open the Traditional Chinese original",
         "zh_tag": "繁中",
-        "footer_note": "An independent fan guide. Not an official site.",
-        "not_found": "That page is not in the ledger.",
+        "footer_note": "An unofficial fan guide, for reference and discussion.",
+        "not_found": "That page is not in this guide.",
     },
     "ja": {
-        "wordmark": "戦録",
+        "wordmark": "Dawn of War IV 攻略ガイド",
+        "brand_sub": "Warhammer 40,000",
         "skip": "本文へ",
         "search": "攻略を検索",
         "search_empty": "一致するページがありません",
@@ -337,20 +341,21 @@ UI = {
         },
         "all_pages": "全ページ（元の一覧）",
         "archive_note": "旧作シリーズは現在、繁体字中国語のみです。",
-        "archive_banner": "これらのページは旧作シリーズであり、Dawn of War IV ではありません。",
+        "archive_banner": "この欄は『Dawn of War』旧作の資料庫であり、『Dawn of War IV』の内容ではありません。",
         "research_banner": "この索引は旧作の調査庫です。Dawn of War IV は主ガイドを見てください。",
         "spoiler_summary": "旧作の筋（結末を含む場合あり）— 折りたたみ",
         "ending_summary": "結末とボスのネタバレ",
-        "ending_body": "結末は折りたたんだままです。元ページは結末も、SNS 上の結末やボスネタバレも載せていないと書いています。ここにも追加していません。",
+        "ending_body": "ネタバレを避けるため、このページではキャンペーンの結末とボスの情報を載せていません。",
         "sources_stub": "出典表は現在、繁体字中国語のみです。調査時に開いた URL へのリンクで、ここでは翻訳していません。",
         "notes_stub": "サイト構成メモは現在、繁体字中国語のみです。",
         "open_zh": "繁体字の原文を開く",
         "zh_tag": "繁中",
-        "footer_note": "独立したファンガイドです。公式サイトではありません。",
-        "not_found": "そのページは戦録にありません。",
+        "footer_note": "非公式のファン攻略サイトです。調べものと情報交換のために。",
+        "not_found": "このページは見つかりません。",
     },
     "ko": {
-        "wordmark": "전록",
+        "wordmark": "던 오브 워 IV 공략 가이드",
+        "brand_sub": "Dawn of War IV",
         "skip": "본문으로",
         "search": "공략 검색",
         "search_empty": "맞는 페이지가 없습니다",
@@ -381,17 +386,17 @@ UI = {
         },
         "all_pages": "전체 페이지（원 목록）",
         "archive_note": "구작 시리즈는 현재 번체 중국어만 있습니다.",
-        "archive_banner": "이 페이지는 구작 시리즈이며, Dawn of War IV가 아닙니다.",
+        "archive_banner": "이 구역은 《Dawn of War》 구작 자료 보관이며, 《Dawn of War IV》 내용이 아닙니다.",
         "research_banner": "이 색인은 구작 연구 목록입니다. Dawn of War IV 는 본 가이드를 보세요.",
         "spoiler_summary": "구작 줄거리（결말이 있을 수 있음）— 접힘",
         "ending_summary": "결말과 보스 스포일러",
-        "ending_body": "결말은 접어 둡니다. 원문은 결말을 싣지 않으며, 소셜 미디어에 도는 결말이나 보스 스포일러도 싣지 않는다고 적습니다. 여기에도 더하지 않았습니다.",
+        "ending_body": "스포일러를 피하기 위해, 이 페이지는 캠페인 결말과 보스 정보를 싣지 않습니다.",
         "sources_stub": "출처표는 현재 번체 중국어만 있습니다. 조사할 때 연 URL 로 이어지며, 여기서 번역하지 않았습니다.",
         "notes_stub": "사이트 구성 메모는 현재 번체 중국어만 있습니다.",
         "open_zh": "번체 원문 열기",
         "zh_tag": "繁中",
-        "footer_note": "독립 팬 가이드입니다. 공식 사이트가 아닙니다.",
-        "not_found": "그 페이지는 전록에 없습니다.",
+        "footer_note": "비공식 팬 공략 사이트입니다. 찾아보고 의견을 나누는 용도입니다.",
+        "not_found": "이 페이지를 찾을 수 없습니다.",
     },
 }
 
@@ -1390,11 +1395,11 @@ def reading_flow(rendered: str, locale: str) -> str:
 
 def claim_flow(locale: str) -> str:
     labels = {
-        "zh-Hant": ("如何讀一條主張", "官方", "第三方", "尚未確認", "待研究", "待核實", "待整理", "待研究、待核實、待整理是主張的狀態，不是官方或第三方。"),
-        "zh-Hans": ("如何读一条主张", "官方", "第三方", "尚未确认", "待研究", "待核实", "待整理", "待研究、待核实、待整理是主张的状态，不是官方或第三方。"),
-        "en": ("How to read a claim", "Official", "Third-party", "Unconfirmed", "To research", "To verify", "To file", "To research, to verify, and to file are statuses of claims. They are not Official or Third-party."),
-        "ja": ("主張の読み方", "公式", "第三者", "未確認", "調査待ち", "照合待ち", "整理待ち", "調査待ち、照合待ち、整理待ちは主張の状態であり、公式でも第三者でもありません。"),
-        "ko": ("주장을 읽는 법", "공식", "제3자", "미확인", "조사 대기", "확인 대기", "정리 대기", "조사 대기, 확인 대기, 정리 대기는 주장의 상태이며, 공식도 제3자도 아닙니다."),
+        "zh-Hant": ("如何讀一條主張", "官方", "第三方", "尚未確認", "待研究", "待核實", "待整理", "待研究、待核實、待整理標出這條主張還差哪一步。"),
+        "zh-Hans": ("如何读一条主张", "官方", "第三方", "尚未确认", "待研究", "待核实", "待整理", "待研究、待核实、待整理标出这条主张还差哪一步。"),
+        "en": ("How to read a claim", "Official", "Third-party", "Unconfirmed", "To research", "To verify", "To file", "To research, to verify, and to file show which step a claim still needs."),
+        "ja": ("主張の読み方", "公式", "第三者", "未確認", "調査待ち", "照合待ち", "整理待ち", "調査待ち、照合待ち、整理待ちは、その主張がまだどの段階かを示します。"),
+        "ko": ("주장을 읽는 법", "공식", "제3자", "미확인", "조사 대기", "확인 대기", "정리 대기", "조사 대기, 확인 대기, 정리 대기는 그 주장이 아직 어느 단계인지를 나타냅니다."),
     }
     title, official, third, unconfirmed, research, verify, organize, note = labels[locale]
     roots = {
@@ -1432,11 +1437,11 @@ def resource_flow(locale: str) -> str:
         "ko": ("점령", "장악", "강화"),
     }
     notes = {
-        "zh-Hant": "官方。本頁已寫勝利靠這三步。這不是建造順序。",
-        "zh-Hans": "官方。本页已写胜利靠这三步。这不是建造顺序。",
-        "en": "Official. This page already says victory comes from these three steps. This is not a build order.",
-        "ja": "公式。このページにある三段階です。建設順ではありません。",
-        "ko": "공식. 이 페이지에 적힌 세 단계입니다. 건설 순서가 아닙니다.",
+        "zh-Hant": "官方核心資源循環：佔領 → 控制 → 升級資源點（非固定開局順序）。",
+        "zh-Hans": "官方核心资源循环：占领 → 控制 → 升级资源点（非固定开局顺序）。",
+        "en": "Official resource loop: capture, control, then upgrade resource points. Not a fixed opening order.",
+        "ja": "公式の資源循環：確保 → 支配 → 強化（決まった序盤順ではありません）。",
+        "ko": "공식 자원 순환: 점령 → 장악 → 강화. 고정된 오프닝 순서가 아닙니다.",
     }
     titles = {
         "zh-Hant": "資源點",
@@ -1451,11 +1456,11 @@ def resource_flow(locale: str) -> str:
 def campaign_flow(locale: str) -> str:
     steps = ["Astra Militarum", "Orks", "Adeptus Mechanicus", "Necrons", "Space Marines"]
     notes = {
-        "zh-Hant": "第三方。PC Games 寫開發者建議此順序，並寫可按任意順序。不是官方強制路線。序章是教學兩關。",
-        "zh-Hans": "第三方。PC Games 写开发者建议此顺序，并写可按任意顺序。不是官方强制路线。序章是教学两关。",
-        "en": "Third-party. PC Games reports this developer-suggested order and says any order is allowed. Not an official mandate. The prologue is two teaching missions.",
-        "ja": "第三者。PC Games がこの開発者推奨順と、任意の順でよいと書いています。公式の強制ルートではありません。序章は導入の2関です。",
-        "ko": "제3자. PC Games가 이 개발자 권장 순서와, 아무 순서로도 가능하다고 적습니다. 공식 필수 루트가 아닙니다. 프롤로그는 학습용 두 임무입니다.",
+        "zh-Hant": "PC Games 報道的開發者推薦戰役順序（可自由選擇路線，序章為 2 關教學）。",
+        "zh-Hans": "PC Games 报道的开发者推荐战役顺序（可自由选择路线，序章为 2 关教学）。",
+        "en": "The developer-suggested campaign order reported by PC Games. Any route is fine; the prologue is a two-mission tutorial.",
+        "ja": "PC Games が伝えた開発者推奨のキャンペーン順（ルートは自由。序章は2関のチュートリアル）。",
+        "ko": "PC Games가 전한 개발자 권장 캠페인 순서（루트는 자유, 프롤로그는 2개 튜토리얼 임무）.",
     }
     titles = {
         "zh-Hant": "第三方建議順序",
@@ -1477,7 +1482,7 @@ def series_flow() -> str:
     return (
         '<div class="flow-wrap"><p class="flow-title">系列順序</p>'
         f"{blocks}"
-        f'<p class="flow-note">{esc("順序依本頁總覽表。年份只標本頁已寫的 2004。Definitive Edition 與 Dawn of War IV 不在這張表。")}</p></div>'
+        f'<p class="flow-note">{esc("系列主要作品發售順序（不含決定版與 Dawn of War IV）。")}</p></div>'
     )
 
 
@@ -1694,6 +1699,9 @@ def render_updates(locale: str, pages: dict, archive: dict) -> str:
             buckets[-1][1].append(entry)
         chunks = []
         for at, group in buckets:
+            all_first = bool(group) and all(
+                item.get("note_key") == "first" and not item.get("note") for item in group
+            )
             items = []
             for entry in group:
                 href, title = update_target(entry, locale, pages, archive, ui)
@@ -1704,8 +1712,9 @@ def render_updates(locale: str, pages: dict, archive: dict) -> str:
                     page_html = f'<a href="{href}">{esc(title)}</a>{tag}'
                 else:
                     page_html = ""
+                where_html = ""
                 scope = entry.get("scope") or "page"
-                if scope == "section" and entry.get("section_id"):
+                if scope == "section" and entry.get("section_id") and page_html:
                     section = entry.get("section") or {}
                     if isinstance(section, dict):
                         section_label = section.get(locale) or section.get(DEFAULT) or ""
@@ -1714,18 +1723,16 @@ def render_updates(locale: str, pages: dict, archive: dict) -> str:
                     where = esc(section_label)
                     if href:
                         where = f'<a href="{href}#{esc(entry["section_id"])}">{where}</a>'
-                else:
-                    where = esc(ui["whole_page"])
+                    where_html = f'<span class="update-where">{esc(ui["where"])}: {where}</span>'
                 note = ""
-                if entry.get("note_key") == "first":
-                    note = esc(ui["first_publish"])
-                elif isinstance(entry.get("note"), dict):
+                if isinstance(entry.get("note"), dict):
                     note = esc(entry["note"].get(locale) or entry["note"].get(DEFAULT) or "")
                 elif isinstance(entry.get("note"), str):
                     note = esc(entry["note"])
+                elif entry.get("note_key") == "first" and not all_first:
+                    note = esc(ui["first_publish"])
                 note_html = f'<span class="update-note">{note}</span>' if note else ""
                 page_bit = f'<span class="update-page">{page_html}</span>' if page_html else ""
-                where_html = f'<span class="update-where">{esc(ui["where"])}: {where}</span>' if page_html else ""
                 items.append(
                     "<li>"
                     f'<span class="update-body">{page_bit}'
@@ -1733,8 +1740,9 @@ def render_updates(locale: str, pages: dict, archive: dict) -> str:
                     f"{note_html}</span>"
                     "</li>"
                 )
+            when_note = f' <span class="update-note">{esc(ui["first_publish"])}</span>' if all_first else ""
             chunks.append(
-                f'<h4 class="update-when"><time datetime="{esc(at)}">{esc(format_hk(at, locale))}</time></h4>'
+                f'<h4 class="update-when"><time datetime="{esc(at)}">{esc(format_hk(at, locale))}</time>{when_note}</h4>'
                 f'<ul class="update-list">{"".join(items)}</ul>'
             )
         blocks.append(
@@ -1744,62 +1752,62 @@ def render_updates(locale: str, pages: dict, archive: dict) -> str:
             + "</section>"
         )
     return (
-        f'<section class="updates" aria-labelledby="recent-updates">'
-        f'<h2 id="recent-updates">{esc(ui["updates_title"])}</h2>'
-        + "".join(blocks)
-        + "</section>"
+        f'<details class="updates-fold">'
+        f'<summary id="recent-updates">{esc(ui["updates_title"])}</summary>'
+        f'<div class="updates-body">{"".join(blocks)}</div>'
+        f"</details>"
     )
 
 
 INBOX_UI = {
     "zh-Hant": {
         "title": "待研究、待核實與待整理",
-        "lead": "這些是尚未確認的主張，不是已核實的事實。",
-        "empty": "目前沒有項目。",
+        "lead": "尚未確認的主張先列在這裡，方便之後核對。",
+        "empty": "還沒有項目。",
         "buckets": {
-            "research": ("待研究", "inbox-research", "有線索，尚未調查。"),
-            "verify": ("待核實", "inbox-verify", "已有來源，尚未經官方或第二個獨立來源確認。"),
-            "organize": ("待整理", "inbox-organize", "材料有用，尚未寫進對應的攻略節。"),
+            "research": ("待研究", "inbox-research", "有線索，還沒開始查。"),
+            "verify": ("待核實", "inbox-verify", "已有來源，還待官方或另一個獨立來源確認。"),
+            "organize": ("待整理", "inbox-organize", "材料用得上，還沒寫進對應章節。"),
         },
     },
     "zh-Hans": {
         "title": "待研究、待核实与待整理",
-        "lead": "这些是尚未确认的主张，不是已核实的事实。",
-        "empty": "目前没有项目。",
+        "lead": "尚未确认的主张先列在这里，方便之后核对。",
+        "empty": "还没有项目。",
         "buckets": {
-            "research": ("待研究", "inbox-research", "有线索，尚未调查。"),
-            "verify": ("待核实", "inbox-verify", "已有来源，尚未经官方或第二个独立来源确认。"),
-            "organize": ("待整理", "inbox-organize", "材料有用，尚未写进对应的攻略节。"),
+            "research": ("待研究", "inbox-research", "有线索，还没开始查。"),
+            "verify": ("待核实", "inbox-verify", "已有来源，还待官方或另一个独立来源确认。"),
+            "organize": ("待整理", "inbox-organize", "材料用得上，还没写进对应章节。"),
         },
     },
     "en": {
         "title": "To research, to verify, and to file",
-        "lead": "These are unconfirmed claims, not verified facts.",
-        "empty": "No items.",
+        "lead": "Unconfirmed claims, listed here until they can be checked.",
+        "empty": "Nothing here yet.",
         "buckets": {
-            "research": ("To research", "inbox-research", "A lead exists and has not been investigated."),
-            "verify": ("To verify", "inbox-verify", "The claim has a source, and it is not yet confirmed by an official source or a second independent source."),
-            "organize": ("To file", "inbox-organize", "The material is useful and is not yet written into the right section."),
+            "research": ("To research", "inbox-research", "A lead exists; not looked into yet."),
+            "verify": ("To verify", "inbox-verify", "Has a source, and still needs an official source or a second independent one."),
+            "organize": ("To file", "inbox-organize", "Useful material, not yet written into the right section."),
         },
     },
     "ja": {
         "title": "調査待ち、照合待ち、整理待ち",
-        "lead": "これらは未確認の主張であり、確認済みの事実ではありません。",
-        "empty": "項目はありません。",
+        "lead": "未確認の主張を、あとで照合できるようまとめています。",
+        "empty": "まだ項目はありません。",
         "buckets": {
-            "research": ("調査待ち", "inbox-research", "手がかりがあり、まだ調べていません。"),
-            "verify": ("照合待ち", "inbox-verify", "出典はありますが、公式か別の独立出典ではまだ確認していません。"),
-            "organize": ("整理待ち", "inbox-organize", "有用ですが、対応する節にまだ書いていません。"),
+            "research": ("調査待ち", "inbox-research", "手がかりはあるが、まだ調べていない。"),
+            "verify": ("照合待ち", "inbox-verify", "出典はあるが、公式か別の独立出典がまだない。"),
+            "organize": ("整理待ち", "inbox-organize", "役立つ材料だが、対応する節にまだ書いていない。"),
         },
     },
     "ko": {
         "title": "조사 대기, 확인 대기, 정리 대기",
-        "lead": "이것은 확인되지 않은 주장이지, 확인된 사실이 아닙니다.",
-        "empty": "항목이 없습니다.",
+        "lead": "아직 확인되지 않은 주장을, 나중에 대조할 수 있게 모아 둡니다.",
+        "empty": "아직 항목이 없습니다.",
         "buckets": {
-            "research": ("조사 대기", "inbox-research", "단서가 있으나 아직 조사하지 않았습니다."),
-            "verify": ("확인 대기", "inbox-verify", "출처는 있으나, 공식이나 다른 독립 출처로는 아직 확인되지 않았습니다."),
-            "organize": ("정리 대기", "inbox-organize", "유용하지만 해당 절에 아직 쓰지 않았습니다."),
+            "research": ("조사 대기", "inbox-research", "단서는 있으나 아직 조사하지 않았습니다."),
+            "verify": ("확인 대기", "inbox-verify", "출처는 있으나, 공식이나 다른 독립 출처가 아직 없습니다."),
+            "organize": ("정리 대기", "inbox-organize", "쓸모 있는 자료지만, 해당 절에 아직 쓰지 않았습니다."),
         },
     },
 }
@@ -2066,7 +2074,7 @@ def shell(
   <div class="head-main">
   <a class="brand" href="{page_url(locale, "index")}">
     <span class="mark" aria-hidden="true"></span>
-    <span class="brand-text"><span class="wordmark">{esc(ui["wordmark"])}</span><span class="brand-sub">Dawn of War IV</span></span>
+    <span class="brand-text"><span class="wordmark">{esc(ui["wordmark"])}</span><span class="brand-sub">{esc(ui["brand_sub"])}</span></span>
   </a>
   <a class="unofficial-chip" href="{chip}">{esc(ui["chip"])}</a>
   <a class="credit-mini" href="{YOUTUBE}" target="_blank" rel="noopener noreferrer">KinGor RTS</a>
@@ -2133,88 +2141,83 @@ def desc_from(text: str) -> str:
 
 OFFICIAL_COPY = {
     "zh-Hant": {
-        "kicker": "最新官方更新",
-        "no_patch": "目前尚未核實到官方遊戲更新說明。",
-        "not_patch": "這是其他官方公告，不是遊戲更新說明。",
+        "kicker": "最新官方動態",
+        "no_patch": "暫無官方公告。",
         "page": "官方更新說明",
         "comp": "競技：單位強度與克制",
-        "announce": "其他官方公告",
+        "announce": "官方公告",
         "patch_word": "更新說明",
-        "empty_patch": "目前尚未核實到官方遊戲更新說明。下面只列其他官方公告。",
-        "empty_units": "尚未有已核實資料。",
+        "empty_patch": "目前暫無遊戲平衡或版本更新日誌，以下為近期 Steam 官方公告：",
+        "empty_units": "暫未有實裝的單位平衡改動記錄。",
         "unit_cols": ("單位", "派系", "最近官方更新", "判定", "原文要旨", "來源"),
         "third": "第三方強度／梯隊",
-        "third_note": "這一欄不是本站的排名。必須有具名來源與日期。目前沒有。",
+        "third_note": "暫未收錄具名評測或社區梯隊榜單。",
         "counter": "克制",
-        "counter_note": "克制只在有來源時記入。目前沒有。",
+        "counter_note": "暫未收錄已實證的單位克制資料。",
         "newer": "較新的在前。",
     },
     "zh-Hans": {
-        "kicker": "最新官方更新",
-        "no_patch": "目前尚未核实到官方游戏更新说明。",
-        "not_patch": "这是其他官方公告，不是游戏更新说明。",
+        "kicker": "最新官方动态",
+        "no_patch": "暂无官方公告。",
         "page": "官方更新说明",
         "comp": "竞技：单位强度与克制",
-        "announce": "其他官方公告",
+        "announce": "官方公告",
         "patch_word": "更新说明",
-        "empty_patch": "目前尚未核实到官方游戏更新说明。下面只列其他官方公告。",
-        "empty_units": "尚未有已核实资料。",
+        "empty_patch": "目前暂无游戏平衡或版本更新日志，以下为近期 Steam 官方公告：",
+        "empty_units": "暂未有实装的单位平衡改动记录。",
         "unit_cols": ("单位", "阵营", "最近官方更新", "判定", "原文要旨", "来源"),
         "third": "第三方强度／梯队",
-        "third_note": "这一栏不是本站的排名。必须有具名来源与日期。目前没有。",
+        "third_note": "暂未收录具名评测或社区梯队榜单。",
         "counter": "克制",
-        "counter_note": "克制只在有来源时记入。目前没有。",
+        "counter_note": "暂未收录已实证的单位克制资料。",
         "newer": "较新的在前。",
     },
     "en": {
-        "kicker": "Latest official update",
-        "no_patch": "No official game update note has been verified yet.",
-        "not_patch": "This is another official announcement, not a game update note.",
+        "kicker": "Latest official news",
+        "no_patch": "No official announcements yet.",
         "page": "Official update notes",
         "comp": "Competitive: unit strength and counters",
-        "announce": "Other official announcement",
+        "announce": "Official announcement",
         "patch_word": "Update note",
-        "empty_patch": "No official game update note has been verified yet. The list below is other official announcements.",
-        "empty_units": "No verified data yet.",
+        "empty_patch": "No balance or version patch notes yet. Recent official Steam announcements:",
+        "empty_units": "No live unit-balance changes recorded yet.",
         "unit_cols": ("Unit", "Faction", "Latest official update", "Reading", "What the note says", "Source"),
         "third": "Third-party strength / tier",
-        "third_note": "This column is not this site’s ranking. It needs a named source and a date. There is none yet.",
+        "third_note": "No named reviews or community tier lists included yet.",
         "counter": "Counters",
-        "counter_note": "A counter is recorded only with a source. There is none yet.",
+        "counter_note": "No verified unit-counter notes included yet.",
         "newer": "Newer first.",
     },
     "ja": {
-        "kicker": "最新の公式更新",
-        "no_patch": "公式のゲーム更新説明は、まだ確認できていません。",
-        "not_patch": "これは他の公式告知であり、ゲーム更新説明ではありません。",
+        "kicker": "最新の公式発表",
+        "no_patch": "公式発表はまだありません。",
         "page": "公式更新説明",
         "comp": "対戦：ユニットの強さと相性",
-        "announce": "その他の公式告知",
+        "announce": "公式告知",
         "patch_word": "更新説明",
-        "empty_patch": "公式のゲーム更新説明は、まだ確認できていません。下はその他の公式告知です。",
-        "empty_units": "確認できた資料はまだありません。",
+        "empty_patch": "バランス調整やバージョン更新のログはまだありません。最近の Steam 公式発表：",
+        "empty_units": "実装済みのユニットバランス変更は、まだ記録がありません。",
         "unit_cols": ("ユニット", "勢力", "最近の公式更新", "判定", "原文の要旨", "出典"),
         "third": "第三者の強度／ティア",
-        "third_note": "この欄は本サイトの順位ではありません。記名出典と日付が必要です。今はありません。",
+        "third_note": "記名のレビューやコミュニティのティア表は、まだ収録していません。",
         "counter": "相性",
-        "counter_note": "相性は出典があるときだけ記します。今はありません。",
+        "counter_note": "裏づけのあるユニット相性は、まだ収録していません。",
         "newer": "新しい順。",
     },
     "ko": {
-        "kicker": "최신 공식 업데이트",
-        "no_patch": "공식 게임 업데이트 설명은 아직 확인하지 못했습니다.",
-        "not_patch": "이것은 다른 공식 공지이며, 게임 업데이트 설명이 아닙니다.",
+        "kicker": "최신 공식 소식",
+        "no_patch": "아직 공식 소식이 없습니다.",
         "page": "공식 업데이트 설명",
         "comp": "경쟁: 유닛 강도와 상성",
-        "announce": "다른 공식 공지",
+        "announce": "공식 공지",
         "patch_word": "업데이트 설명",
-        "empty_patch": "공식 게임 업데이트 설명은 아직 확인하지 못했습니다. 아래는 다른 공식 공지입니다.",
-        "empty_units": "확인된 자료가 아직 없습니다.",
+        "empty_patch": "아직 밸런스나 버전 업데이트 로그는 없습니다. 최근 Steam 공식 공지:",
+        "empty_units": "적용된 유닛 밸런스 변경 기록은 아직 없습니다.",
         "unit_cols": ("유닛", "진영", "최근 공식 업데이트", "판정", "원문 요지", "출처"),
         "third": "제3자 강도／티어",
-        "third_note": "이 칸은 이 사이트의 순위가 아닙니다. 이름이 있는 출처와 날짜가 필요합니다. 지금은 없습니다.",
+        "third_note": "이름이 있는 리뷰나 커뮤니티 티어 목록은 아직 수록하지 않았습니다.",
         "counter": "상성",
-        "counter_note": "상성은 출처가 있을 때만 적습니다. 지금은 없습니다.",
+        "counter_note": "확인된 유닛 상성 자료는 아직 수록하지 않았습니다.",
         "newer": "최근 것이 앞입니다.",
     },
 }
@@ -2266,20 +2269,19 @@ def official_panel(locale: str) -> str:
     shown = patches[0] if patches else (entries[0] if entries else None)
     if shown is None:
         return (
-            f'<section class="official-panel"><p class="eyebrow">{esc(copy["kicker"])}</p>'
+            f'<section class="official-panel" aria-labelledby="official-now">'
+            f'<p class="eyebrow" id="official-now">{esc(copy["kicker"])}</p>'
             f'<p>{esc(copy["no_patch"])}</p></section>'
         )
     when = format_hk(shown["at"], locale)
-    status = "" if patches else f'<p>{esc(copy["no_patch"])}</p>'
-    kind_line = "" if shown.get("kind") == "patch" else f'<p>{esc(copy["not_patch"])}</p>'
+    tag = copy["patch_word"] if shown.get("kind") == "patch" else copy["announce"]
     return (
         f'<section class="official-panel" aria-labelledby="official-now">'
         f'<p class="eyebrow" id="official-now">{esc(copy["kicker"])}</p>'
-        f"{status}"
-        f'<p class="official-when"><time datetime="{esc(shown["at"])}">{esc(when)}</time></p>'
+        f'<p class="official-when"><time datetime="{esc(shown["at"])}">{esc(when)}</time> '
+        f'<span class="official-tag">{esc(tag)}</span></p>'
         f'<h2>{esc(shown["title"])}</h2>'
-        f"{kind_line}"
-        f'<p><a href="{esc(entry_url(shown))}">Steam</a> '
+        f'<p class="official-links"><a href="{esc(entry_url(shown))}">Steam</a> '
         f'<a href="{page_url(locale, "official-updates")}">{esc(copy["page"])}</a></p>'
         f"</section>"
     )
@@ -2394,6 +2396,76 @@ def attach_status_pages(pages: dict) -> None:
         }
 
 
+QUICK = {
+    "zh-Hant": {
+        "label": "先看這些",
+        "cards": [
+            ("gameplay-basics", "核心玩法", "資源點、佔領與基本節奏。"),
+            ("factions", "派系", "各派系怎麼玩、差在哪。"),
+            ("campaign", "戰役", "推薦順序與關卡安排。"),
+            ("last-stand", "背水一戰", "合作生存模式。"),
+            ("official-updates", "官方更新", "Steam 公告與版本日誌。"),
+            ("system-reqs", "系統需求", "官方最低與建議配置。"),
+        ],
+    },
+    "zh-Hans": {
+        "label": "先看这些",
+        "cards": [
+            ("gameplay-basics", "核心玩法", "资源点、占领与基本节奏。"),
+            ("factions", "阵营", "各阵营怎么玩、差在哪。"),
+            ("campaign", "战役", "推荐顺序与关卡安排。"),
+            ("last-stand", "背水一战", "合作生存模式。"),
+            ("official-updates", "官方更新", "Steam 公告与版本日志。"),
+            ("system-reqs", "系统需求", "官方最低与建议配置。"),
+        ],
+    },
+    "en": {
+        "label": "Start here",
+        "cards": [
+            ("gameplay-basics", "How to play", "Resource points, capture, and the basic loop."),
+            ("factions", "Factions", "What each faction plays like."),
+            ("campaign", "Campaign", "Suggested order and how missions are set up."),
+            ("last-stand", "Last Stand", "The co-op survival mode."),
+            ("official-updates", "Official updates", "Steam news and patch notes."),
+            ("system-reqs", "System requirements", "Official minimum and recommended specs."),
+        ],
+    },
+    "ja": {
+        "label": "まずここから",
+        "cards": [
+            ("gameplay-basics", "遊び方", "資源ポイント、確保、基本の流れ。"),
+            ("factions", "勢力", "各勢力の違い。"),
+            ("campaign", "キャンペーン", "推奨順とミッション構成。"),
+            ("last-stand", "Last Stand", "協力サバイバル。"),
+            ("official-updates", "公式更新", "Steam の発表と更新ログ。"),
+            ("system-reqs", "動作環境", "公式の最低・推奨スペック。"),
+        ],
+    },
+    "ko": {
+        "label": "먼저 볼 곳",
+        "cards": [
+            ("gameplay-basics", "플레이", "자원 지점, 점령, 기본 흐름."),
+            ("factions", "진영", "진영별 차이."),
+            ("campaign", "캠페인", "권장 순서와 임무 구성."),
+            ("last-stand", "라스트 스탠드", "협동 생존 모드."),
+            ("official-updates", "공식 업데이트", "Steam 공지와 패치 노트."),
+            ("system-reqs", "시스템 요구 사항", "공식 최소·권장 사양."),
+        ],
+    },
+}
+
+
+def quick_grid(locale: str) -> str:
+    spec = QUICK[locale]
+    cards = "".join(
+        f'<a class="quick-card" href="{page_url(locale, slug)}">'
+        f'<span class="quick-label">{esc(label)}</span>'
+        f'<span class="quick-desc">{esc(desc)}</span></a>'
+        for slug, label, desc in spec["cards"]
+    )
+    return f'<nav class="quick-grid" aria-label="{esc(spec["label"])}">{cards}</nav>'
+
+
 def build() -> None:
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -2446,9 +2518,10 @@ def build() -> None:
             + f'<p class="eyebrow">{esc(ui["wordmark"])}</p>'
             + f'<h1>{esc(bits["title"])}</h1>'
             + f'<div class="lede prose">{bits["intro"]}</div></header>'
+            + quick_grid(locale)
             + official_panel(locale)
-            + render_updates(locale, pages, archive)
             + menu
+            + render_updates(locale, pages, archive)
             + bits.get("sources_note", "")
             + "</div>"
             + foot
@@ -2596,7 +2669,7 @@ def build() -> None:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>War Ledger · Dawn of War IV</title>
+<title>破曉之戰 IV 攻略網站 · Dawn of War IV</title>
 <link rel="canonical" href="{ORIGIN}/">
 <link rel="icon" href="{BASE}/assets/favicon.svg" type="image/svg+xml">
 <script>
@@ -2626,7 +2699,7 @@ def build() -> None:
 </script>
 </head>
 <body>
-<p>War Ledger · Dawn of War IV</p>
+<p>破曉之戰 IV 攻略網站 · Dawn of War IV</p>
 <ul>{noscript}</ul>
 </body>
 </html>
@@ -2639,7 +2712,7 @@ def build() -> None:
         "404.html",
         shell(
             "zh-Hant",
-            "404 · 戰錄",
+            "404 · 破曉之戰 IV 攻略網站",
             UI["zh-Hant"]["not_found"],
             abs_url("/"),
             f'<div class="wrap"><h1>404</h1><ul>{"".join(missing_bits)}</ul></div>',
@@ -2650,6 +2723,123 @@ def build() -> None:
     )
     self_check(pages, archive)
     print(f"Built {len(records)} search records, {len(sitemap)} urls → {DIST}")
+
+
+CJK_OR_SPACE = re.compile(
+    "["
+    r"\s"
+    r"\u3000-\u303F"
+    r"\uFF00-\uFFEF"
+    r"\u4E00-\u9FFF"
+    r"\u3400-\u4DBF"
+    r"\u3040-\u30FF"
+    r"\uAC00-\uD7AF"
+    r"\uF900-\uFAFF"
+    "]"
+)
+HREF_ATTR = re.compile(r"""href\s*=\s*(?:"([^"]*)"|'([^']*)')""", re.I)
+ANCHOR_TAG = re.compile(r"<a\b[^>]*>", re.I)
+ID_ATTR = re.compile(r"""\bid\s*=\s*(?:"([^"]*)"|'([^']*)')""", re.I)
+
+
+def page_public_url(path: Path) -> str:
+    rel = path.relative_to(DIST).as_posix()
+    if rel == "index.html":
+        return BASE + "/"
+    if rel.endswith("/index.html"):
+        return BASE + "/" + rel[: -len("index.html")]
+    return BASE + "/" + rel
+
+
+def dist_file_for(url_path: str) -> Path | None:
+    if url_path != BASE and not url_path.startswith(BASE + "/"):
+        return None
+    rel = unquote(url_path[len(BASE) :]).lstrip("/")
+    rel = rel.split("?", 1)[0].rstrip("/")
+    if ".." in Path(rel).parts:
+        return None
+    if rel == "":
+        candidates = [DIST / "index.html"]
+    else:
+        candidates = [DIST / rel, DIST / rel / "index.html"]
+        if not rel.endswith(".html"):
+            candidates.append(DIST / f"{rel}.html")
+    root = DIST.resolve()
+    for cand in candidates:
+        try:
+            resolved = cand.resolve()
+        except OSError:
+            continue
+        if not resolved.is_file():
+            continue
+        try:
+            resolved.relative_to(root)
+        except ValueError:
+            continue
+        return resolved
+    return None
+
+
+def html_ids(path: Path, cache: dict[Path, set[str]]) -> set[str]:
+    found = cache.get(path)
+    if found is None:
+        text = path.read_text(encoding="utf-8")
+        found = set()
+        for match in ID_ATTR.finditer(text):
+            raw = match.group(1) if match.group(1) is not None else match.group(2)
+            found.add(html.unescape(raw))
+        cache[path] = found
+    return found
+
+
+def check_built_links() -> None:
+    """Every <a href> in dist HTML: internal targets and anchors exist; external URLs are clean http(s)."""
+    failures: list[str] = []
+    checked = 0
+    id_cache: dict[Path, set[str]] = {}
+    for path in sorted(DIST.rglob("*.html")):
+        text = path.read_text(encoding="utf-8")
+        base = "https://guides.local" + page_public_url(path)
+        for tag in ANCHOR_TAG.findall(text):
+            match = HREF_ATTR.search(tag)
+            if not match:
+                continue
+            raw = match.group(1) if match.group(1) is not None else match.group(2)
+            href = html.unescape(raw).strip()
+            checked += 1
+            label = f"{path.relative_to(DIST)}:{href[:120]}"
+            if not href:
+                failures.append(label + ":empty")
+                continue
+            parsed = urlparse(href)
+            if parsed.scheme in ("http", "https"):
+                if CJK_OR_SPACE.search(href) or not parsed.netloc:
+                    failures.append(label + ":external")
+                    continue
+                if not href.startswith(ORIGIN):
+                    continue
+                href = parsed.path or "/"
+                if parsed.fragment:
+                    href += "#" + parsed.fragment
+                parsed = urlparse(href)
+            elif parsed.scheme:
+                failures.append(label + ":scheme")
+                continue
+            joined = urlparse(urljoin(base, href))
+            target = dist_file_for(joined.path)
+            if target is None:
+                failures.append(label + ":missing")
+                continue
+            fragment = unquote(joined.fragment)
+            if not fragment:
+                continue
+            if target.suffix.lower() not in {".html", ".htm"}:
+                failures.append(label + ":anchor-file")
+                continue
+            if fragment not in html_ids(target, id_cache):
+                failures.append(label + ":anchor")
+    assert checked > 50, checked
+    assert not failures, failures[:12]
 
 
 def self_check(pages: dict, archive: dict) -> None:
@@ -2721,7 +2911,7 @@ def self_check(pages: dict, archive: dict) -> None:
             if re.search(r"(?<![關])係", visible):
                 hits.append(f"{path.relative_to(DIST)}:{i}:係")
     assert not hits, hits[:12]
-    banned = ("不必用", "不必解包", "打完先解鎖", "由細基地", "未解釋到", "打完一關先", "與等", "（與上）", "與 S08")
+    banned = ("不必用", "不必解包", "打完先解鎖", "由細基地", "未解釋到", "打完一關先", "與等", "（與上）", "與 S08", "獸性", "兽性")
     for path in list((DIST / "zh-Hant").rglob("*.html")) + list((DIST / "zh-Hans").rglob("*.html")):
         visible = re.sub(r"<[^>]+>", "", path.read_text(encoding="utf-8"))
         for phrase in banned:
@@ -2801,7 +2991,7 @@ def self_check(pages: dict, archive: dict) -> None:
     assert not dropped, dropped[:6]
     inbox = (DIST / "zh-Hant" / "not-yet-confirmed" / "index.html").read_text(encoding="utf-8")
     assert "待研究" in inbox and "待核實" in inbox and "待整理" in inbox
-    assert "目前沒有項目" in inbox
+    assert "還沒有項目" in inbox
     fav = (DIST / "assets" / "favicon.svg").read_text(encoding="utf-8")
     assert "#170304" in fav and "rx=" not in fav
     glossary = json.loads((CONTENT / "glossary.json").read_text(encoding="utf-8"))
@@ -2850,16 +3040,43 @@ def self_check(pages: dict, archive: dict) -> None:
     # Steam's published minimum string is "RadeonRX" with no space. Leave it.
     assert "RadeonRX 5700" in req and "Radeon RX 5700" not in req
     home_zh = (DIST / "zh-Hant" / "index.html").read_text(encoding="utf-8")
-    assert "目前尚未核實到官方遊戲更新說明" in home_zh
-    assert home_zh.find("最新官方更新") < home_zh.find("最近更新")
+    assert "最新官方動態" in home_zh
+    assert "官方公告" in home_zh
+    assert "目前尚未核實到官方遊戲更新說明" not in home_zh
+    assert "這是其他官方公告，不是遊戲更新說明" not in home_zh
+    assert home_zh.find("最新官方動態") < home_zh.find("最近更新")
     assert "並非官方網站" in home_zh.split('<footer class="site-footer"')[0]
+    assert "僅供查閱與交流" in home_zh
+    assert "位置: 全頁" not in home_zh and "位置：全頁" not in home_zh
+    for locale in LOCALES:
+        page = (DIST / locale / "index.html").read_text(encoding="utf-8")
+        marks = (
+            'class="hero"',
+            'class="quick-grid"',
+            'class="official-panel"',
+            'class="codex"',
+            'class="updates-fold"',
+        )
+        positions = [page.find(mark) for mark in marks]
+        assert all(pos >= 0 for pos in positions), (locale, list(zip(marks, positions)))
+        assert positions == sorted(positions), (locale, positions)
+        assert 'class="updates-fold" open' not in page
+        grid = page.split('class="quick-grid"', 1)[1].split('class="official-panel"', 1)[0]
+        for slug in ("gameplay-basics", "factions", "campaign", "last-stand", "official-updates", "system-reqs"):
+            assert f"{BASE}/{locale}/{slug}/" in grid, (locale, slug)
+    assert home_zh.find('class="quick-grid"') < home_zh.find('id="recent-updates"')
+    assert home_zh.find('class="codex"') < home_zh.find('id="recent-updates"')
     assert 'class="chart"' in home_zh
     assert 'class="chart"' not in (DIST / "zh-Hant" / "commanders-equipment" / "index.html").read_text(encoding="utf-8")
     assert (DIST / "zh-Hant" / "official-updates" / "index.html").exists()
     assert (DIST / "zh-Hant" / "competitive" / "index.html").exists()
     comp = (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
     article = comp.split("<article", 1)[-1]
-    assert article.count("尚未有已核實資料") == 1
+    assert article.count("暫未有實裝的單位平衡改動記錄") == 1
+    assert "暫未收錄具名評測或社區梯隊榜單" in comp
+    assert "暫未收錄已實證的單位克制資料" in comp
+    updates_page = (DIST / "zh-Hant" / "official-updates" / "index.html").read_text(encoding="utf-8")
+    assert "目前暫無遊戲平衡或版本更新日誌，以下為近期 Steam 官方公告：" in updates_page
     for loc in ("zh-Hant", "zh-Hans"):
         page = (DIST / loc).rglob("*.html")
         colloquial = []
@@ -2957,7 +3174,6 @@ def self_check(pages: dict, archive: dict) -> None:
         "Keep that",
         "두세요",
         "남기세요",
-        "마세요",
         "據 Wikipedia 表整理",
         "本頁沒有該評",
         "不要用",
@@ -3014,6 +3230,13 @@ def self_check(pages: dict, archive: dict) -> None:
     hot = (DIST / "zh-Hant" / "archive" / "controls-hotkeys" / "index.html").read_text(encoding="utf-8")
     assert "下表取自該 PDF 開頭「SINGLE PLAYER HOT KEYS」。排版是多欄，解讀以 PDF 原文為準。" in hot
     assert "<table" in hot and "Attack Move" in hot
+    assert "Wiki 未記載連按兩次控制組數字跳鏡的行為，需於遊戲內確認。" in hot
+    assert "本頁不把這個常見 RTS 習慣寫成事實" not in hot
+    assert "官方核心資源循環" in (DIST / "zh-Hant" / "gameplay-basics" / "index.html").read_text(encoding="utf-8")
+    assert "PC Games 報道的開發者推薦戰役順序" in (DIST / "zh-Hant" / "campaign" / "index.html").read_text(encoding="utf-8")
+    assert "系列主要作品發售順序（不含決定版與 Dawn of War IV）。" in (DIST / "zh-Hant" / "archive" / "series-modes" / "index.html").read_text(encoding="utf-8")
+    assert "為避免劇透，本頁暫不收錄戰役結局與 Boss 劇透。" in (DIST / "zh-Hant" / "campaign" / "index.html").read_text(encoding="utf-8")
+    assert "此區為《Dawn of War》經典舊作資料存檔，並非《Dawn of War IV》內容。" in (DIST / "zh-Hant" / "archive" / "dow1" / "index.html").read_text(encoding="utf-8")
     kept_md, _md_note = lift_sources(
         "| 按鍵 | 作用 |\n|---|---|\n| A | Attack |\n\n- 這是列表。\n\n---\n\nKeep this; and that.\n",
         "zh-Hant",
@@ -3033,13 +3256,13 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "(1)" in forward_kept.split("不再是線性腳本關。", 1)[-1][:80]
     assert not re.search(r"(?m)^\(1\)$", re.sub(r"<[^>]+>", "", forward_kept))
     campaign = (DIST / "en" / "campaign" / "index.html").read_text(encoding="utf-8")
-    assert "70+ epic missions; solo" in campaign
-    assert "in-engine scenes; world-map" in campaign
+    assert "70+ epic missions. Solo, or two-player co-op." in campaign
+    assert "in-engine scenes. World-map" in campaign
     controls = (DIST / "zh-Hant" / "controls" / "index.html").read_text(encoding="utf-8")
     assert "評測與預覽另外寫到：" in controls
     ama = (DIST / "zh-Hant" / "developer-ama" / "index.html").read_text(encoding="utf-8")
-    assert "當時回答經濟問題：" in ama
-    assert "Ork 深訪：" in ama
+    assert "當時的回答：" in ama
+    assert "Ork 深訪寫" in ama
     reviews_hant = (DIST / "zh-Hant" / "reviews" / "index.html").read_text(encoding="utf-8")
     assert "頁首發行日仍誤標" in reviews_hant
     equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
@@ -3210,7 +3433,8 @@ def self_check(pages: dict, archive: dict) -> None:
     assert not article_has_bare_url(comp_page), comp_page
     assert not unresolved(comp_page), unresolved(comp_page)
     assert not duplicate_ids(comp_page), duplicate_ids(comp_page)
-    assert "尚未有已核實資料" in render_competitive("zh-Hant", {"rows": []})[0]
+    assert "暫未有實裝的單位平衡改動記錄" in render_competitive("zh-Hant", {"rows": []})[0]
+    check_built_links()
     print("self-check ok", "archive notes", len(archive), "locales", len(pages))
 
 
