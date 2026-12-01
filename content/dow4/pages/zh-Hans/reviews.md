@@ -15,18 +15,23 @@ updated: 2026-12-01
 
 | 出处 | 分数或评语 | 日期 |
 |---|---|---|
-| Steam | Very Positive；1,255 则中 84% 正面 | 2026-12-01 |
+| Steam | Very Positive；1,255 则中 84% 正面（早间商店记录）；Eurogamer 稍后报 2,401 则 Very Positive，并达 42,992 同时在线 | 2026-12-01 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性；OpenCritic 列为 4.5／5 | 2026-11-30 |
+| TechRadar | 定性；称“光荣回归”并赞新手引导与战斗 | 2026-11-30 |
 | PC Games | 该站称为本年度最佳 RTS，无数字分 | 2026-11-30 |
-| OpenCritic | Top Critic Average 84；推荐 96% | 2026-12-01 |
-| Metacritic | Metascore 82（Generally Favorable）；21 则：17 正面／85%、3 混合／15%、0 负面 | 2026-12-01 |
+| OpenCritic | Top Critic Average 84；推荐 96%；第 91 百分位 | 2026-12-01 |
+| Metacritic | Metascore 83（Generally Favorable）；PC 33 则：30 正面／91%、3 混合／9%、0 负面 | 2026-12-01 |
 
-## Steam（官方商店显示）
+## Steam（官方商店与早解锁纪录）
 
-**【官方】** Very Positive。“84% of the 1,255 user reviews for this game are positive”。当时页面仍显示即将在约两日后解锁。
+**【官方】** Very Positive。“84% of the 1,255 user reviews for this game are positive”（2026-12-01 早间商店页记录）。当时页面仍显示即将在约两日后解锁。
 
 来源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
+
+**【第三方】** Eurogamer（2026-12-01）引述 SteamDB 指，Commander Edition 早解锁不到 24 小时，Steam 最高同时在线人数已达 **42,992**，创下 Dawn of War 系列在 Steam 的最高纪录（超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262）；该文撰写时 Steam 玩家评价已增至 2,401 则，总评维持 Very Positive。
+
+来源：https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest
 
 ## 媒体评测
 
@@ -41,16 +46,20 @@ updated: 2026-12-01
 来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
+- TechRadar（Jules Gill，2026-11-30）：称本作是系列的“光荣回归”，赞扬四阵营各具特色、战斗细节、任务变化、Last Stand，以及新手引导机制（例如 Combat Director 右键拖拽自动配对克制目标）。批评点包括剧情节奏不均、支线任务选择对主线结局影响有限，以及 Imperial Guard 虽在序章登场，却非上市可玩阵营。
+
+来源：https://www.techradar.com/gaming/warhammer-40000-dawn-of-war-4-review
+
 - PC Games（Tanja Barth，2026-11-30）：称回归系列的根，并写“对我们而言甚至是本年度最佳 RTS”。同时重批加载久、大场面掉帧。也指没有德文语音，德文字幕有时太小。
 
 来源：https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/
 
 ## 汇总站
 
-**【第三方】** OpenCritic：Top Critic Average **84**，Critics Recommend **96%**。页首发行日仍误标 Sep 17, 2026。玩家分未满 20 则不显示（当时 3／20）。
+**【第三方】** OpenCritic：Top Critic Average **84**，Critics Recommend **96%**，排在 OpenCritic 评分游戏的第 **91 百分位**。页首发行日仍误标 Sep 17, 2026。玩家分未满 20 则不显示（当时 3／20）。
 
-来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 评论页已公开：**Metascore 82**（Generally Favorable）。列出 21 则评论：17 则正面／85%、3 则混合／15%、0 则负面。其中包括 PC Gamer 93、GamesRadar+ 90、Indigo GEEK 90、GameWatcher 85。
+**【第三方】** Metacritic PC 评论页已更新至 **Metascore 83**（Generally Favorable，较早间 21 则时的 82 分上升）。PC 版收录 33 则评论：30 则正面／91%、3 则混合／9%、0 则负面（全平台显示 34 则、同为 83 分）。页面上可见的评分包括 PC Gamer 93、Uagna.it 90、Gamesurf 85、GameWatcher 85、Try Hard Guides 80、CD-Action 80、GRYOnline.pl 60；玩家评分尚未开放。
 
-来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
+来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
