@@ -4860,9 +4860,10 @@ def self_check(pages: dict, archive: dict) -> None:
     req = (DIST / "zh-Hant" / "system-reqs" / "index.html").read_text(encoding="utf-8")
     # Steam's published minimum string is "RadeonRX" with no space. Leave it.
     assert "RadeonRX 5700" in req and "Radeon RX 5700" not in req
+    has_patch = any(item.get("kind") == "patch" for item in load_patch_entries())
     home_zh = (DIST / "zh-Hant" / "index.html").read_text(encoding="utf-8")
     assert "最新官方動態" in home_zh
-    assert "官方公告" in home_zh
+    assert ("更新說明" if has_patch else "官方公告") in home_zh
     assert "目前尚未核實到官方遊戲更新說明" not in home_zh
     assert "這是其他官方公告，不是遊戲更新說明" not in home_zh
     assert home_zh.find("最新官方動態") < home_zh.find("最近更新")
@@ -4902,7 +4903,11 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "通用 PVP 營運與熱鍵心法" in comp
     assert "12 組陣營對位起步表" in comp
     updates_page = (DIST / "zh-Hant" / "official-updates" / "index.html").read_text(encoding="utf-8")
-    assert "目前暫無遊戲平衡或版本更新日誌，以下為近期 Steam 官方公告：" in updates_page
+    if has_patch:
+        assert "更新說明" in updates_page
+        assert "目前暫無遊戲平衡或版本更新日誌" not in updates_page
+    else:
+        assert "目前暫無遊戲平衡或版本更新日誌，以下為近期 Steam 官方公告：" in updates_page
     for loc in ("zh-Hant", "zh-Hans"):
         page = (DIST / loc).rglob("*.html")
         colloquial = []
