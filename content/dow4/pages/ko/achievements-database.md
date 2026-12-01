@@ -196,12 +196,14 @@ https://www.dawnofwar4db.com/beginners-guide
   <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_SpaceWolves.png" alt="SM · SpaceWolves" loading="lazy" width="96" height="96"><figcaption>SM · SpaceWolves</figcaption></figure>
   <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_UltraMarines.png" alt="SM · UltraMarines" loading="lazy" width="96" height="96"><figcaption>SM · UltraMarines</figcaption></figure>
   <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_WhiteScars.png" alt="SM · WhiteScars" loading="lazy" width="96" height="96"><figcaption>SM · WhiteScars</figcaption></figure>
-  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_SPM_ArmyPainterPattern_2.png" alt="Icon · SPM_ArmyPainterPattern_2" loading="lazy" width="96" height="96"><figcaption>Icon · SPM_ArmyPainterPattern_2</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_SPM_ArmyPainterPattern_2.png" alt="SM · Pattern 2" loading="lazy" width="96" height="96"><figcaption>SM · Pattern 2</figcaption></figure>
 </div>
 
 ## 5개 캠페인 68개 미션 구조 색인(스포일러 없음)
 
 **[제3자]** 정식 빌드(6938.118397) 카탈로그 기준 미션 코드와 바이옴 목록입니다. 스토리 개요는 [캠페인](campaign.md)을 참고하세요.
+
+<details class="spoil"><summary>68개 캠페인 미션 구조 색인 펼치기</summary>
 
 ### C00 — 序章（Prologue） (2)
 
@@ -296,6 +298,8 @@ https://www.dawnofwar4db.com/beginners-guide
 | `c04m13` | **TheLastBloodRaven** | Highlands / PrismSite |
 | `c04m14` | **StarGods** | Highlands / PrismSite |
 
+</details>
+
 ## 6개 바이옴·대전 규칙·전체 맵 목록
 
 - **Biomes (6)**: `DesertWasteland`, `GreenHell`, `Highlands`, `HiveCity`, `Iceland`, `TheLastStand`
@@ -310,6 +314,8 @@ https://www.dawnofwar4db.com/beginners-guide
 | **Orks** | 18 | 12 | 59 | 90 | 50 | 108 |
 | **Necrons** | 19 | 11 | 58 | 75 | 27 | 48 |
 | **Adeptus Mechanicus** | 14 | 10 | 36 | 90 | 56 | 76 |
+
+<details class="spoil"><summary>진영별 건물·전략·기술 트리 내부 키 목록 펼치기</summary>
 
 ### Space Marines
 - **Buildings**: `droppod`, `hq`, `listeningpost`, `powergenerator`, `powernode`, `prodcution1`, `prodcution2`, `production1`, `production2`, `production3`, `redeployment`, `researchcenter`, `turretlarge`, `turretsmall`
@@ -340,3 +346,4 @@ https://www.dawnofwar4db.com/beginners-guide
 - **Crusade Mode Stratagems (27, 2027 Free Update)**: `ancient_gates`, `annihilation`, `assimilation`, `campaign_honors`, `covert_advance`, `death_march`, `decisive_action`, `defense_priorities`, `effective_acquisition`, `fleet_march`, `fortification_complex`, `give_resource`, `grinding_halt`, `heroic_resilience`, `infamous_victory`, `internal_turmoil`, `logistics_disturbance`, `ominous_presence`, `pincer_tactics`, `renewed_esteem`, `repair_and_recuperance`, `spaceport`, `strategic_feint`, `superior_planning`, `supply_raid`, `tactically_valuable`, `weaken_defenses`
 - **Additional In-Game Badge / Trial Challenges (37)**: `achieve_adm_tchnoarchuniq_infoslaveskull`, `achieve_adm_trial_c02m01`, `achieve_adm_trial_c02m02`, `achieve_adm_trial_c02m05`, `achieve_adm_trial_c02m16`, `achieve_adm_trial_relay`, `achieve_com_count_power`, `achieve_com_count_requisition`, `achieve_com_skmp_win`, `achieve_com_trial_default`, `achieve_nec_count_c03m08`, `achieve_nec_feat_skorpekh_madness`, `achieve_nec_restoration_building`, `achieve_nec_restore_unit`, `achieve_nec_trial_c03m02`, `achieve_nec_trial_kill_turret`, `achieve_ork_count_c01m03`, `achieve_ork_shoota_choppa_or_beastboy_20_models`, `achieve_ork_trial_c01m02`, `achieve_ork_trial_c01m09`, `achieve_ork_trial_c01m14`, `achieve_ork_trial_waaagh_often`, `achieve_skmp_count_victory`, `achieve_skmp_trial_outnumbered`, `achieve_skmp_trial_power`, `achieve_spm_count_c04m05`, `achieve_spm_count_phoboscptuniq_snipershot_models_killed`, `achieve_spm_feat_droppod_kill`, `achieve_spm_trial_c04m06`, `achieve_spm_trial_c04m07`, `achieve_spm_trial_c04m09`, `achieve_spm_trial_turretLarge`, `achieve_tls_count_multiplier`, `achieve_tls_count_noDeath`, `achieve_tls_finish`, `achieve_tls_trial_allPoints`, `achieve_tls_trial_powerMatrix`
 
+</details>

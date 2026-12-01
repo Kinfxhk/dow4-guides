@@ -36,7 +36,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 1. 先用戰役序章，或 Skirmish 對 AI，把佔領點練熟，再上多人。**【第三方】** GamesRadar+ 評測寫，標準難度 AI 已經打得很積極。
 2. **【官方】** 找掩體。需要時進駐建築，保住部隊。
 3. **【第三方（評測／預覽）】** PC Games、GamesRadar+、TechRadar 寫到這些操作：技能可右鍵設自動施放；框選敵人時，單位會打適性目標；Space Marines 有撤退，會自動撤回最近據點；可自動補充損失成員，大軍會很快吃掉資源。
-4. 完整預設熱鍵表尚未公開。**【尚未確認】** 第三方整理見 [操作與熱鍵](controls.md)。
+4. 遊戲內標準預設熱鍵與上市新增鍵位整理見 [操作與熱鍵](controls.md)。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/
@@ -79,7 +79,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 尚未確認
 
-公開頁還沒有完整開局建造順序、完整單位克制表，或完整熱鍵說明書。
+正式版（12 月 3 日）推出前的封測開局思路與 12 組對位參考見 [競技與平衡](competitive.md)；常用按鍵見 [操作與熱鍵](controls.md)。正式版天梯穩定期的精確建造順序仍待發售後驗證。
 
 ## 開發者 AMA 補充
 

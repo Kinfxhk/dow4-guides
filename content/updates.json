@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-01T22:55:00+08:00",
+      "category": "factions",
+      "slug": "competitive",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重整全站側欄目錄（只展開當前頁子連結、調整分組），並將競技頁升級為封測 PVP 開局思路、新手避坑、12 組對位表與造價差異指南；同時把 29 張官方塗裝預設圖整合至塗裝工具頁。",
+        "zh-Hans": "重整全站侧栏目录（只展开当前页子链接、调整分组），并将竞技页升级为封测 PVP 开局思路、新手避坑、12 组对位表与造价差异指南；同时把 29 张官方涂装预设图整合至涂装工具页。",
+        "en": "Streamlined sidebar IA (active-page sublinks only, cleaner grouping), upgraded Competitive into a verified Closed Beta PVP opening, traps & 12-matchup guide, and moved the 29 official preset thumbnails into Army Painter.",
+        "ja": "左サイドバーの整理（現在ページの見出しのみ展開・グループ再編）を実施し、対戦ページにベータ序盤プラン・罠・12 組み合わせ対策表を追加。公式配色 29 種をアーミーペインター頁へ統合。",
+        "ko": "좌측 사이드바 개편(현재 페이지 하위 목차만 표시·그룹 재구성), 경쟁 페이지에 베타 오프닝·초보자 주의점·12 매치업 가이드 추가 및 공식 프리셋 29종을 아미 페인터 페이지에 통합."
+      }
+    },
+    {
       "at": "2026-12-01T22:15:00+08:00",
       "category": "factions",
       "slug": "units-codex",

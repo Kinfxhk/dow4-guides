@@ -54,10 +54,10 @@ LANG_NAME = {
 }
 
 PLAY = ["gameplay-basics", "controls"]
-STORY = ["characters-story", "campaign", "dev-diaries", "developer-ama"]
-FACTIONS = ["factions", "commanders-equipment", "units-codex", "achievements-database"]
+STORY = ["characters-story", "campaign"]
+FACTIONS = ["factions", "commanders-equipment", "units-codex", "competitive"]
 MODES = ["last-stand", "skirmish-multiplayer", "army-painter"]
-REF = ["official-updates", "competitive", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
+REF = ["achievements-database", "official-updates", "dev-diaries", "developer-ama", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
 GROUP_SLUGS = {
     "play": PLAY,
     "story": STORY,
@@ -76,6 +76,7 @@ SUBLINKS = {
     "skirmish-multiplayer",
     "developer-ama",
     "units-codex",
+    "competitive",
     "achievements-database",
 }
 LEARNING_PATH = [
@@ -89,7 +90,7 @@ LEARNING_PATH = [
     "factions",
     "commanders-equipment",
     "units-codex",
-    "achievements-database",
+    "competitive",
     "last-stand",
     "skirmish-multiplayer",
     "army-painter",
@@ -1601,7 +1602,7 @@ def group_for(slug: str) -> str:
 
 def is_open(gid: str, current: str, kind: str) -> bool:
     if gid == "start":
-        return True
+        return kind == "home" or current in ("index", "overview", "release-editions", "system-reqs")
     if kind == "home":
         return False
     if kind == "archive" and gid == "archive":
@@ -1631,7 +1632,8 @@ def page_anchor(locale: str, slug: str, current: str, pages: dict) -> str:
     url = page_url(locale, slug)
     current_attr = ' aria-current="page"' if slug == current else ""
     klass = ' class="is-here"' if slug == current else ""
-    return f'<a href="{url}"{current_attr}{klass}>{esc(title)}</a>' + sublink_block(locale, slug, pages)
+    subs = sublink_block(locale, slug, pages) if slug == current else ""
+    return f'<a href="{url}"{current_attr}{klass}>{esc(title)}</a>' + subs
 
 
 def archive_items(locale: str, current: str, archive: dict, ui: dict) -> str:
@@ -2709,11 +2711,256 @@ def render_official_updates(locale: str) -> tuple[str, str]:
     return render_md(body, locale), note
 
 
+PVP_GUIDE = {
+    "zh-Hant": {
+        "banner_title": "資料狀態：2026 年 10 月封測實測（正式版 12/3 平衡後更新）",
+        "banner_body": "指揮官版於 2026-11-30 解鎖、正式版為 12-03，目前全網尚無經正式版天梯驗證的分鐘級 Build Order。下表整理自 2026 年 10 月封測實戰（Dawn of War Central、BlueInferno 66 小時封測、前 DoW2 冠軍 Faraam、DawnOfWar4DB）並對照 11/30 Steam 造價表，供起步開局與避坑參考。",
+        "h_macro": "通用 PVP 營運與熱鍵心法",
+        "macro": [
+            "頭 5 分鐘核心抉擇：出兵還是升級資源點，只升級守得住的點位。",
+            "不要囤積 Power：升級徵用點（Requisition）需要 Power；手上累積約 600 Power 代表營運已落後。",
+            "早出指揮官：BlueInferno 封測實測每場早出指揮官後，勝率提升 2 至 3 倍。",
+            "不要裸衝後期坦克：高階單位並非前期步兵的全面上位替代，衝坦克的 Space Marines 在封測幾乎場場落敗；線上局多在 10 至 15 分鐘結束。",
+            "常用熱鍵與掩體：R 撤退（再按一次跑步）、Backspace 返基地、Y Attack-Move；Orks 可自建掩體、Adeptus Mechanicus 有可駐守建築、Necrons 不用掩體。",
+            "Orks 策略（Stratagems）跟隨 Waaagh! 等級免費解鎖，冷卻完成即施放；其餘三派系消耗 Command Points。",
+        ],
+        "h_openings": "四派系封測開局思路與新手避坑",
+        "lbl_open": "開局思路",
+        "lbl_trap": "新手避坑",
+        "lbl_picks": "封測老手評價",
+        "factions": [
+            (
+                "space-marines",
+                "Space Marines",
+                "開局 Infiltrator（1v1 可贏除 Scarab 外所有開局單位）接第二隊分頭佔點，隨後二選一：早建 Chapel Barracks 研究 Take and Hold（佔點 +100%），或優先升級 Auspex Shrine Lv2 架設砲塔。補給分歧：DOWC 偏向自動補員，BlueInferno 則以 Thunderhawk Relay 免費補滿並保留老兵。",
+                "切忌裸衝坦克；兩座 Tarantula 砲塔造價約等於一隊 Intercessors，僅在關鍵必守點位配置。Outriders 無法進 Reserve／Relay，需手動補強。",
+                "指揮官：Chaplain Ezrael（搭 1–2 隊 Outriders）獲 BlueInferno 評為首選。單位則有分歧：BlueInferno 推 Outrider／Infiltrator／Eradicator；前 DoW2 冠軍 Faraam 推 Bladeguard（「Triple S」）與 Repulsor Executioner。",
+            ),
+            (
+                "orks",
+                "Orks",
+                "路線 A（DOWC）：Gretchin 先佔 1 個徵用點再起樓，Shoota 遠程輸出、Slugga 纏住敵方射擊單位，5 分鐘前累積 Waaagh! 解鎖 Stormboyz 與 Meganobz。路線 B（DB）：3–4 隊 Gretchin 搶圖後直起 Beast Snagga Hut，滿 Waaagh! 前留約 1000 Req，見頂後 2–4 分鐘一波結束對局。",
+                "不要把 Slugga／Shoota 當成主力輸出（高維持費且慢儲 Waaagh!，僅作卡位消耗）；封測 Deff Dread 進場過慢易倒，前期優先出 Mek 配載具。",
+                "指揮官：騎乘 Squigosaur 的 Beastboss 評級最高（高操作需求，可全圖空投 Squighog）。強勢單位：Squighog Riders、Gunwagon、Beast Snagga Boyz、Weirdboy。",
+            ),
+            (
+                "necrons",
+                "Necrons",
+                "以 Scarabs 貼身騷擾敵方遠程並干擾佔點，同時以不重疊方式向外鋪設 Convergence of the Dominion 擴展 Power Matrix。建立 4–5 個 Dominion 來源後，先建 1–2 座 Power Crucible（降低高階單位費用），再補 Protocol Relay 加速生產。",
+                "Resurrection Gallery 務必留在基地後方（遭摧毀不退費）；準備送死的砲灰隊伍不要花資源升級（復活後會失去升級與老兵等級）。多出 6–10 隊 Scarabs 拖入長戰。",
+                "指揮官：Chronomancer Thothmek（40% 無敵減傷＋大幅加速建築）團隊輔助最佳。強勢單位：Wraith（兩位老手唯一共同 S 級）、Immortal、Canoptek Spyder、Tomb Pylon。",
+            ),
+            (
+                "adeptus-mechanicus",
+                "Adeptus Mechanicus",
+                "Dominus Forge Shrine 研究 Optimized Fabrication（Cogitator Relay 費用減半）與 Battle Codifier I（場上 2 隻以下 Datasmith 免費快建），穩健鋪設 Noosphere Network 並推進至 T2 出動重火力單位。",
+                "不要狂建純 Cogitator Relay（50 Req 僅 +1 網絡）；改建 Emanatus Field Generator（45 Req + 10 Power，+2 網絡且可駐守 Skitarii），每單位資源網絡效率高出一倍以上。不要盲目量產 Kataphron Breachers。",
+                "指揮官：Skitarii Marshal Sek-Ix-23（附帶 2 名電漿保鑣＋空投擴網砲台）評級最高。強勢單位：Kastelan Robot、Skorpius Disintegrator、Emanatus 駐守堡壘。",
+            ),
+        ],
+        "h_matchups": "12 組陣營對位起步表（2026 年 10 月封測）",
+        "m_cols": ("我方 vs 敵方", "封測對局起步計劃", "官方對敵核心原則"),
+        "matchups": [
+            ("SM vs Orks", "短打即撤，避免長纏替對手累積 Waaagh!。", "磨耗建築、懲罰孤軍深入。"),
+            ("SM vs Necrons", "持續施壓，以 Bladeguard 與突擊砲 Terminator 處理 Destroyer。", "在 Power Matrix 外作戰、確實集火擊殺。"),
+            ("SM vs AdMech", "提早摧毀敵方發電機與 Sensorium，不要只佔點。", "拆除 Cogitator Relay 並拉近距離。"),
+            ("Orks vs SM", "避開重防堡壘交戰，派 Squighog 切斷 Power 點。", "分散其兵力、打消耗並切斷 Power。"),
+            ("Orks vs Necrons", "在對手後期死亡球成型前結束對局，以 Bomb Squig 懲罰密集 Warriors。", "避免拖入後期 Matrix 消耗戰。"),
+            ("Orks vs AdMech", "以 Stormboyz 突進敵方步兵陣線並同步開啟 Waaagh!。", "貼身壓制射程優勢並拆網絡中繼。"),
+            ("Necrons vs SM", "大量 Scarabs 釘住少數精銳，由 Immortal／Deathmark 遠程輸出。", "拖入多線消耗並切斷 Power。"),
+            ("Necrons vs Orks", "以 Lychguard 守住 Matrix 邊界，提防 Deffkopta 打散 Warriors。", "利用 Matrix 回復優勢消耗廉價人海。"),
+            ("Necrons vs AdMech", "避免無意義拉鋸換血（對手重建便宜），集中摧毀關鍵節點。", "拆 Relay 並切斷前線強化。"),
+            ("AdMech vs SM", "優先保護 Sensorium 與 Power 發電機免遭早拆。", "以 Noosphere 產能與遠程火力打消耗。"),
+            ("AdMech vs Orks", "集火先殺 Squighog 等高機動突進單位。", "善用駐守堡壘與重火懲罰衝鋒。"),
+            ("AdMech vs Necrons", "善用 Electro-Priest 在狹窄地形打出爆發清場。", "切斷 Matrix 延伸並確實擊殺小隊。"),
+        ],
+        "h_diff": "封測記憶 vs 11/30 上市實測造價差異",
+        "d_cols": ("單位／項目", "10 月封測紀錄", "11/30 Steam Skirmish 表"),
+        "diffs": [
+            ("Beast Snagga Boyz", "150 Req", "150 Req + 15 Power（3000 HP）"),
+            ("Squighog Riders", "約 180 Req + 20 Power", "250 Req + 20 Power（1500 HP）"),
+            ("Chaplain Ezrael", "約 550 Req + 45 Power", "550 Req + 40 Power（1600 HP）"),
+            ("Warboss Gorgutz HP", "3850 HP", "3500 HP"),
+            ("Marshal Sek-Ix-23 HP", "1970 HP", "1970 HP（一致）"),
+            ("Canoptek Spyder / Wraith", "25 / 55 Dominion", "25 / 55 Dominion（一致）"),
+        ],
+        "h_patch": "官方平衡改動紀錄",
+    },
+    "zh-Hans": {
+        "banner_title": "资料状态：2026 年 10 月封测实测（正式版 12/3 平衡后更新）",
+        "banner_body": "指挥官版于 2026-11-30 解锁、正式版为 12-03，目前全网尚无经正式版天梯验证的分钟级 Build Order。下表整理自 2026 年 10 月封测实战（Dawn of War Central、BlueInferno 66 小时封测、前 DoW2 冠军 Faraam、DawnOfWar4DB）并对照 11/30 Steam 造价表，供起步开局与避坑参考。",
+        "h_macro": "通用 PVP 运营与热键心法",
+        "macro": [
+            "前 5 分钟核心抉择：出兵还是升级资源点，只升级守得住的点位。",
+            "不要囤积 Power：升级征用点需要 Power；手上累积约 600 Power 代表运营已落后。",
+            "早出指挥官：BlueInferno 封测实测每场早出指挥官后，胜率提升 2 至 3 倍。",
+            "不要裸冲后期坦克：高阶单位并非前期步兵的全面上位替代，冲坦克的 Space Marines 在封测几乎场场落败；线上局多在 10 至 15 分钟结束。",
+            "常用热键与掩体：R 撤退（再按一次跑步）、Backspace 返基地、Y Attack-Move；Orks 可自建掩体、Adeptus Mechanicus 有可驻守建筑、Necrons 不用掩体。",
+            "Orks 策略（Stratagems）跟随 Waaagh! 等级免费解锁，冷却完成即施放；其余三阵营消耗 Command Points。",
+        ],
+        "h_openings": "四阵营封测开局思路与新手避坑",
+        "lbl_open": "开局思路",
+        "lbl_trap": "新手避坑",
+        "lbl_picks": "封测老手评价",
+        "factions": [
+            (
+                "space-marines",
+                "Space Marines",
+                "开局 Infiltrator（1v1 可赢除 Scarab 外所有开局单位）接第二队分头占点，随后二选一：早建 Chapel Barracks 研究 Take and Hold（占点 +100%），或优先升级 Auspex Shrine Lv2 架设炮塔。补给分歧：DOWC 偏向自动补员，BlueInferno 则以 Thunderhawk Relay 免费补满并保留老兵。",
+                "切忌裸冲坦克；两座 Tarantula 炮塔造价约等于一队 Intercessors，仅在关键必守点位配置。Outriders 无法进 Reserve／Relay，需手动补强。",
+                "指挥官：Chaplain Ezrael（搭 1–2 队 Outriders）获 BlueInferno 评为首选。单位则有分歧：BlueInferno 推 Outrider／Infiltrator／Eradicator；前 DoW2 冠军 Faraam 推 Bladeguard（「Triple S」）与 Repulsor Executioner。",
+            ),
+            (
+                "orks",
+                "Orks",
+                "路线 A（DOWC）：Gretchin 先占 1 个征用点再起楼，Shoota 远程输出、Slugga 缠住敌方射击单位，5 分钟前累积 Waaagh! 解锁 Stormboyz 与 Meganobz。路线 B（DB）：3–4 队 Gretchin 抢图后直起 Beast Snagga Hut，满 Waaagh! 前留约 1000 Req，见顶后 2–4 分钟一波结束对局。",
+                "不要把 Slugga／Shoota 当成主力输出（高维持费且慢储 Waaagh!，仅作卡位消耗）；封测 Deff Dread 进场过慢易倒，前期优先出 Mek 配载具。",
+                "指挥官：骑乘 Squigosaur 的 Beastboss 评级最高（高操作需求，可全图空投 Squighog）。强势单位：Squighog Riders、Gunwagon、Beast Snagga Boyz、Weirdboy。",
+            ),
+            (
+                "necrons",
+                "Necrons",
+                "以 Scarabs 贴身骚扰敌方远程并干扰占点，同时以不重叠方式向外铺设 Convergence of the Dominion 扩展 Power Matrix。建立 4–5 个 Dominion 来源后，先建 1–2 座 Power Crucible（降低高阶单位费用），再补 Protocol Relay 加速生产。",
+                "Resurrection Gallery 务必留在基地后方（遭摧毁不退费）；准备送死的炮灰队伍不要花资源升级（复活后会失去升级与老兵等级）。多出 6–10 队 Scarabs 拖入长战。",
+                "指挥官：Chronomancer Thothmek（40% 无敌减伤＋大幅加速建筑）团队辅助最佳。强势单位：Wraith（两位老手唯一共同 S 级）、Immortal、Canoptek Spyder、Tomb Pylon。",
+            ),
+            (
+                "adeptus-mechanicus",
+                "Adeptus Mechanicus",
+                "Dominus Forge Shrine 研究 Optimized Fabrication（Cogitator Relay 费用减半）与 Battle Codifier I（场上 2 只以下 Datasmith 免费快建），稳健铺设 Noosphere Network 并推进至 T2 出动重火力单位。",
+                "不要狂建纯 Cogitator Relay（50 Req 仅 +1 网络）；改建 Emanatus Field Generator（45 Req + 10 Power，+2 网络且可驻守 Skitarii），每单位资源网络效率高出一倍以上。不要盲目量产 Kataphron Breachers。",
+                "指挥官：Skitarii Marshal Sek-Ix-23（附带 2 名等离子保镖＋空投扩网炮台）评级最高。强势单位：Kastelan Robot、Skorpius Disintegrator、Emanatus 驻守堡垒。",
+            ),
+        ],
+        "h_matchups": "12 组阵营对位起步表（2026 年 10 月封测）",
+        "m_cols": ("我方 vs 敌方", "封测对局起步计划", "官方对敌核心原则"),
+        "matchups": [
+            ("SM vs Orks", "短打即撤，避免长缠替对手累积 Waaagh!。", "磨耗建筑、惩罚孤军深入。"),
+            ("SM vs Necrons", "持续施压，以 Bladeguard 与突击炮 Terminator 处理 Destroyer。", "在 Power Matrix 外作战、确实集火击杀。"),
+            ("SM vs AdMech", "提早摧毁敌方发电机与 Sensorium，不要只占点。", "拆除 Cogitator Relay 并拉近距离。"),
+            ("Orks vs SM", "避开重防堡垒交战，派 Squighog 切断 Power 点。", "分散其兵力、打消耗并切断 Power。"),
+            ("Orks vs Necrons", "在对手后期死亡球成型前结束对局，以 Bomb Squig 惩罚密集 Warriors。", "避免拖入后期 Matrix 消耗战。"),
+            ("Orks vs AdMech", "以 Stormboyz 突进敌方步兵阵线并同步开启 Waaagh!。", "贴身压制射程优势并拆网络中继。"),
+            ("Necrons vs SM", "大量 Scarabs 钉住少数精锐，由 Immortal／Deathmark 远程输出。", "拖入多线消耗并切断 Power。"),
+            ("Necrons vs Orks", "以 Lychguard 守住 Matrix 边界，提防 Deffkopta 打散 Warriors。", "利用 Matrix 回复优势消耗廉价人海。"),
+            ("Necrons vs AdMech", "避免无意义拉锯换血（对手重建便宜），集中摧毁关键节点。", "拆 Relay 并切断前线强化。"),
+            ("AdMech vs SM", "优先保护 Sensorium 与 Power 发电机免遭早拆。", "以 Noosphere 产能与远程火力打消耗。"),
+            ("AdMech vs Orks", "集火先杀 Squighog 等高机动突进单位。", "善用驻守堡垒与重火惩罚冲锋。"),
+            ("AdMech vs Necrons", "善用 Electro-Priest 在狭窄地形打出爆发清场。", "切断 Matrix 延伸并确实击杀小队。"),
+        ],
+        "h_diff": "封测记忆 vs 11/30 上市实测造价差异",
+        "d_cols": ("单位／项目", "10 月封测记录", "11/30 Steam Skirmish 表"),
+        "diffs": [
+            ("Beast Snagga Boyz", "150 Req", "150 Req + 15 Power（3000 HP）"),
+            ("Squighog Riders", "约 180 Req + 20 Power", "250 Req + 20 Power（1500 HP）"),
+            ("Chaplain Ezrael", "约 550 Req + 45 Power", "550 Req + 40 Power（1600 HP）"),
+            ("Warboss Gorgutz HP", "3850 HP", "3500 HP"),
+            ("Marshal Sek-Ix-23 HP", "1970 HP", "1970 HP（一致）"),
+            ("Canoptek Spyder / Wraith", "25 / 55 Dominion", "25 / 55 Dominion（一致）"),
+        ],
+        "h_patch": "官方平衡改动记录",
+    },
+    "en": {
+        "banner_title": "Status: Oct 2026 Closed Beta Benchmarks (Pre-Launch Dec 3 Meta)",
+        "banner_body": "Commander Edition unlocked Nov 30 and full launch is Dec 3, 2026; no post-launch ranked minute-by-minute build orders are verified yet. Below synthesizes named Oct 2026 Closed Beta testing (Dawn of War Central, BlueInferno 66h beta, ex-DoW2 champ Faraam, DawnOfWar4DB) cross-checked against the Nov 30 Steam Skirmish cost table.",
+        "h_macro": "Universal PVP Macro & Hotkey Principles",
+        "macro": [
+            "First 5-minute decision: units vs upgrading resource points—only upgrade points you can actually hold.",
+            "Do not float Power: upgrading Requisition points costs Power; floating ~600 Power signals falling behind.",
+            "Field your Commander early: BlueInferno reported winrate jumping 2–3x after deploying Commanders every match.",
+            "Do not rush late-game tanks blind: late units are not flat upgrades over early squads; tank-rushing Space Marines lost repeatedly in beta (typical matches lasted 10–15 min).",
+            "Core controls & cover: R retreat (double-tap sprint), Backspace jump to HQ, Y attack-move; Orks build cover, AdMech garrison structures, Necrons ignore cover.",
+            "Ork Stratagems unlock via Waaagh! tiers for zero Command Points—cast on cooldown; other factions spend Command Points.",
+        ],
+        "h_openings": "Faction Closed Beta Openers & Beginner Traps",
+        "lbl_open": "Opening Plan",
+        "lbl_trap": "Beginner Trap",
+        "lbl_picks": "Beta Veteran Impressions",
+        "factions": [
+            (
+                "space-marines",
+                "Space Marines",
+                "Start Infiltrator (beats every other opener 1v1 except Scarabs) into a 2nd squad to split-cap, then branch: fast Chapel Barracks with Take and Hold (+100% cap speed) or Auspex Shrine Lv2 turret. Refill debate: DOWC uses auto-reinforce, while BlueInferno favors Thunderhawk Relay free refills to preserve veterans.",
+                "Never rush tanks blind; two Tarantula turrets cost roughly one Intercessor squad—reserve them for must-hold points. Outriders cannot enter Reserve/Relay and must reinforce manually.",
+                "Commander: Chaplain Ezrael (+1–2 Outriders) topped BlueInferno's list. Units diverge: BlueInferno favors Outrider/Infiltrator/Eradicator, while Faraam rates Bladeguard ('Triple S') and Repulsor Executioner S-tier.",
+            ),
+            (
+                "orks",
+                "Orks",
+                "Line A (DOWC): Gretchin caps 1 Req point before building; Shootas deal ranged damage while Sluggas tie up enemy ranged, pushing Waaagh! for Stormboyz/Meganobz by 5 min. Line B (DB): 3–4 Gretchin -> Power -> early Beast Snagga Hut at ~10 Power, banking ~1000 Req to close within 2–4 min of peak Waaagh!.",
+                "Do not rely on Slugga/Shoota Boyz as main DPS (high upkeep, slow Waaagh! gain—use as screens/decappers); early Deff Dread underperformed in beta—favor Mek + vehicles first.",
+                "Commander: Mounted Squigosaur Beastboss rated S (high APM, global Squighog drop). Top units: Squighog Riders, Gunwagon, Beast Snagga Boyz, Weirdboy.",
+            ),
+            (
+                "necrons",
+                "Necrons",
+                "Use Scarabs aggressively to tie up ranged squads and stall captures while expanding non-overlapping Convergences of the Dominion. After 4–5 Dominion sources, drop 1–2 Power Crucibles (cheaper high-tier units), then Protocol Relays for faster production.",
+                "Keep Resurrection Gallery at base (destroyed Galleries refund nothing); never upgrade expendable fodder squads (revived squads lose upgrades and veterancy). Build 6–10 Scarabs to drag fights long.",
+                "Commander: Chronomancer Thothmek (40% invuln + halves build times) rated best support. Top units: Wraith (only consensus S-tier between BlueInferno & Faraam), Immortal, Canoptek Spyder, Tomb Pylon.",
+            ),
+            (
+                "adeptus-mechanicus",
+                "Adeptus Mechanicus",
+                "Research Optimized Fabrication (halves Cogitator Relay cost) and Battle Codifier I (free fast build with <=2 Datasmiths) from Dominus Forge Shrine to expand Noosphere efficiently into T2 heavy firepower.",
+                "Do not spam bare Cogitator Relays (50 Req = +1 network); build Emanatus Field Generators (45 Req + 10 Power = +2 network + garrisonable bunker for Skitarii) for over 2x network per Req. Avoid spamming Kataphron Breachers.",
+                "Commander: Skitarii Marshal Sek-Ix-23 (2 plasma guards + network-expanding drop turret) rated S. Top units: Kastelan Robots, Skorpius Disintegrator, Emanatus bunker.",
+            ),
+        ],
+        "h_matchups": "12-Matchup Starting Plans (Oct 2026 Closed Beta)",
+        "m_cols": ("Matchup", "Closed Beta Plan", "Official Counterplay Intent"),
+        "matchups": [
+            ("SM vs Orks", "Take short skirmishes and pull back—never feed long brawls into Waaagh!.", "Grind structures and punish overextension."),
+            ("SM vs Necrons", "Maintain constant pressure; use Bladeguard & assault-cannon Terminators vs Destroyers.", "Fight off Power Matrix and finish squads."),
+            ("SM vs AdMech", "Destroy enemy Power generators and Sensoriums early instead of only capping.", "Destroy Cogitator Relays and close distance."),
+            ("Orks vs SM", "Fight away from bunkers; raid Power points with Squighog Riders.", "Spread them thin, attrit, and cut Power."),
+            ("Orks vs Necrons", "Close out before Necron late-game deathball; punish clumped Warriors with Bomb Squigs.", "Deny late-game Matrix attrition."),
+            ("Orks vs AdMech", "Dive Stormboyz straight into enemy infantry while popping Waaagh!.", "Collapse ranged lines and break relays."),
+            ("Necrons vs SM", "Tie up small elite squads with Scarabs while Immortals/Deathmarks fire safely.", "Force attrition and cut Power."),
+            ("Necrons vs Orks", "Hold Matrix borders with Lychguard; watch Deffkoptas disrupting Warriors.", "Outlast cheap swarms inside Matrix."),
+            ("Necrons vs AdMech", "Avoid drawn-out trades (AdMech rebuilds cheaply); focus-fire network nodes.", "Break relays to raise enemy unit costs."),
+            ("AdMech vs SM", "Protect Sensoriums and Power generators against early raids.", "Leverage Noosphere production and range."),
+            ("AdMech vs Orks", "Focus-fire Squighogs and fast divers first.", "Punish rushes from garrisoned bunkers."),
+            ("AdMech vs Necrons", "Leverage Electro-Priests in choke points for burst wipes.", "Cut Matrix growth and confirm kills."),
+        ],
+        "h_diff": "Closed Beta Memory vs Nov 30 Launch Skirmish Cost Differences",
+        "d_cols": ("Unit / Stat", "Oct Beta Record", "Nov 30 Steam Skirmish Table"),
+        "diffs": [
+            ("Beast Snagga Boyz", "150 Req", "150 Req + 15 Power (3000 HP)"),
+            ("Squighog Riders", "~180 Req + 20 Power", "250 Req + 20 Power (1500 HP)"),
+            ("Chaplain Ezrael", "~550 Req + 45 Power", "550 Req + 40 Power (1600 HP)"),
+            ("Warboss Gorgutz HP", "3850 HP", "3500 HP"),
+            ("Marshal Sek-Ix-23 HP", "1970 HP", "1970 HP (Matches)"),
+            ("Canoptek Spyder / Wraith", "25 / 55 Dominion", "25 / 55 Dominion (Matches)"),
+        ],
+        "h_patch": "Official Balance Changes",
+    },
+}
+PVP_GUIDE["ja"] = {
+    **PVP_GUIDE["en"],
+    "banner_title": "データ状態：2026年10月クローズドベータ実測（12/3 正式版後に更新）",
+    "h_macro": "共通 PVP マクロ・操作の要点",
+    "h_openings": "4 勢力ベータ序盤プランと初心者の罠",
+    "h_matchups": "12 組み合わせ対策プラン（2026年10月ベータ）",
+    "h_diff": "ベータ記憶 vs 11/30 製品版コスト差異",
+    "h_patch": "公式バランス調整履歴",
+}
+PVP_GUIDE["ko"] = {
+    **PVP_GUIDE["en"],
+    "banner_title": "데이터 상태: 2026년 10월 클로즈 베타 실측(12/3 정식 출시 후 갱신)",
+    "h_macro": "공통 PVP 매크로·단축키 핵심",
+    "h_openings": "4 진영 베타 오프닝과 초보자 주의점",
+    "h_matchups": "12 매치업 초반 플랜 (2026년 10월 베타)",
+    "h_diff": "베타 기록 vs 11/30 출시 비용 차이",
+    "h_patch": "공식 밸런스 패치 기록",
+}
+
+
 def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]:
-    """Competitive table plus the page sources note. data overrides content/unit-changes.json."""
+    """Competitive PVP guide + balance table + sources note. data overrides content/unit-changes.json."""
     copy = OFFICIAL_COPY[locale]
     heads = "".join(f"<th>{esc(name)}</th>" for name in copy["unit_cols"])
     span = len(copy["unit_cols"])
+    is_custom_sample = data is not None
     if data is None:
         changes = json.loads((CONTENT / "unit-changes.json").read_text(encoding="utf-8"))
     else:
@@ -2768,10 +3015,55 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
         ) + "</ul>"
     else:
         counter_html = f"<p>{esc(copy['counter_note'])}</p>"
+
+    if is_custom_sample:
+        html_body = (
+            f"{table}"
+            f"<h2>{esc(copy['third'])}</h2>{third_html}"
+            f"<h2>{esc(copy['counter'])}</h2>{counter_html}"
+        )
+        return html_body, sources_note_html(ledger["sources"], locale)
+
+    g = PVP_GUIDE.get(locale, PVP_GUIDE["en"])
+    banner = (
+        f'<div class="pvp-banner">'
+        f'<p class="pvp-banner-title">{esc(g["banner_title"])}</p>'
+        f'<p>{esc(g["banner_body"])}</p>'
+        f"</div>"
+    )
+    macro_html = "<ul>" + "".join(f"<li>{esc(x)}</li>" for x in g["macro"]) + "</ul>"
+    cards = []
+    for fslug, fname, f_open, f_trap, f_picks in g["factions"]:
+        cards.append(
+            f'<article class="pvp-card faction-{esc(fslug)}">'
+            f'<h3>{esc(fname)}</h3>'
+            f'<p><span class="pvp-tag tag-open">{esc(g["lbl_open"])}</span> {esc(f_open)}</p>'
+            f'<p><span class="pvp-tag tag-trap">{esc(g["lbl_trap"])}</span> {esc(f_trap)}</p>'
+            f'<p><span class="pvp-tag tag-pick">{esc(g["lbl_picks"])}</span> {esc(f_picks)}</p>'
+            f"</article>"
+        )
+    openings_html = f'<div class="pvp-grid">{"".join(cards)}</div>'
+    m_head = "".join(f"<th>{esc(c)}</th>" for c in g["m_cols"])
+    m_rows = "".join(
+        f"<tr><td><strong>{esc(a)}</strong></td><td>{esc(b)}</td><td>{esc(c)}</td></tr>"
+        for a, b, c in g["matchups"]
+    )
+    matchups_html = f'<div class="table-wrap"><table><thead><tr>{m_head}</tr></thead><tbody>{m_rows}</tbody></table></div>'
+    d_head = "".join(f"<th>{esc(c)}</th>" for c in g["d_cols"])
+    d_rows = "".join(
+        f"<tr><td><strong>{esc(a)}</strong></td><td>{esc(b)}</td><td>{esc(c)}</td></tr>"
+        for a, b, c in g["diffs"]
+    )
+    diffs_html = f'<div class="table-wrap"><table><thead><tr>{d_head}</tr></thead><tbody>{d_rows}</tbody></table></div>'
     html_body = (
-        f"{table}"
-        f"<h2>{esc(copy['third'])}</h2>{third_html}"
-        f"<h2>{esc(copy['counter'])}</h2>{counter_html}"
+        f"{banner}"
+        f'<h2 id="pvp-macro">{esc(g["h_macro"])}</h2>{macro_html}'
+        f'<h2 id="pvp-openings">{esc(g["h_openings"])}</h2>{openings_html}'
+        f'<h2 id="pvp-matchups">{esc(g["h_matchups"])}</h2>{matchups_html}'
+        f'<h2 id="pvp-cost-diff">{esc(g["h_diff"])}</h2>{diffs_html}'
+        f'<h2 id="pvp-patches">{esc(g["h_patch"])}</h2>{table}'
+        f'<h2 id="pvp-sources">{esc(copy["third"])}</h2>{third_html}'
+        f'<h2 id="pvp-notes">{esc(copy["counter"])}</h2>{counter_html}'
     )
     return html_body, sources_note_html(ledger["sources"], locale)
 
@@ -2846,7 +3138,7 @@ PATH_UI = {
 CODEX_UI = {
     "zh-Hant": {
         "title": "單位圖鑑",
-        "intro": "收錄四大派系全 64 個對戰單位與指揮官、戰役限定角色（獅王與帝國衛隊）及核心機制。可按派系、種類、模式（對戰可用／戰役限定／背水一戰）篩選或搜尋。",
+        "intro": "收錄全 75 項資料（58 個對戰／戰役單位、12 位指揮官與原體、5 項派系核心機制）。可按派系、種類、模式（對戰可用／戰役限定／背水一戰）篩選或搜尋。",
         "filter_label": "篩選圖鑑",
         "faction_filter": "派系",
         "kind_filter": "種類",
@@ -2869,7 +3161,7 @@ CODEX_UI = {
     },
     "zh-Hans": {
         "title": "单位图鉴",
-        "intro": "收录四大阵营全 64 个对战单位与指挥官、战役限定角色（狮王与帝国卫队）及核心机制。可按阵营、种类、模式（对战可用／战役限定／背水一战）筛选或搜索。",
+        "intro": "收录全 75 项资料（58 个对战／战役单位、12 位指挥官与原体、5 项阵营核心机制）。可按阵营、种类、模式（对战可用／战役限定／背水一战）筛选或搜索。",
         "filter_label": "筛选图鉴",
         "faction_filter": "阵营",
         "kind_filter": "种类",
@@ -2892,7 +3184,7 @@ CODEX_UI = {
     },
     "en": {
         "title": "Unit codex",
-        "intro": "Full roster of 64 Skirmish/Multiplayer units & commanders, Campaign-only units (Lion El'Jonson & Astra Militarum), and faction mechanics. Filter by faction, kind, or mode.",
+        "intro": "Complete roster of 75 entries (58 Skirmish & Campaign units, 12 Commanders & Lion El'Jonson, and 5 core faction mechanics). Filter by faction, kind, or mode.",
         "filter_label": "Filter the codex",
         "faction_filter": "Faction",
         "kind_filter": "Kind",
@@ -3495,11 +3787,18 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
             "plain": plain_text(updates_html),
             "sources_note": updates_note,
         }
+        g = PVP_GUIDE.get(locale, PVP_GUIDE["en"])
         pages[locale]["competitive"] = {
             "title": OFFICIAL_COPY[locale]["comp"],
             "updated": "2026-12-01",
             "html": comp_html,
-            "h2s": [],
+            "h2s": [
+                ("pvp-macro", g["h_macro"]),
+                ("pvp-openings", g["h_openings"]),
+                ("pvp-matchups", g["h_matchups"]),
+                ("pvp-cost-diff", g["h_diff"]),
+                ("pvp-patches", g["h_patch"]),
+            ],
             "plain": plain_text(comp_html),
             "sources_note": comp_note,
         }
@@ -4349,8 +4648,8 @@ def self_check(pages: dict, archive: dict) -> None:
     comp = (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
     article = comp.split("<article", 1)[-1]
     assert article.count("暫未有實裝的單位平衡改動記錄") == 1
-    assert "暫未收錄具名評測或社區梯隊榜單" in comp
-    assert "暫未收錄已實證的單位克制資料" in comp
+    assert "通用 PVP 營運與熱鍵心法" in comp
+    assert "12 組陣營對位起步表" in comp
     updates_page = (DIST / "zh-Hant" / "official-updates" / "index.html").read_text(encoding="utf-8")
     assert "目前暫無遊戲平衡或版本更新日誌，以下為近期 Steam 官方公告：" in updates_page
     for loc in ("zh-Hant", "zh-Hans"):

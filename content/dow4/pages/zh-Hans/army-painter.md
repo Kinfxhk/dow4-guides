@@ -41,3 +41,39 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trai
 **【官方陈述，第三方转写】** AMA 2（2025-12-11 香港时间），Jan：原则上游戏内所有单位都会在涂装工具可用，包括 Dark Angels 专属单位。Elliott：也计划自定义个人资料和军队。这是上市前的计划。后来公开的展示版已经有基本和高级两种工具，以及保存和分享码。细节见 [开发者 AMA（官方 Discord，Reddit 转写）](developer-ama.md)。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## 29 个官方内置预设涂装方案缩略图
+
+**【官方】** 来自正式版涂装工具内置的 29 个战团、氏族、王朝与铸造世界预设配色预览。
+
+<div class="scheme-grid">
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Algripinaa.png" alt="AdMech · Algripinaa" loading="lazy" width="96" height="96"><figcaption>AdMech · Algripinaa</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Graia.png" alt="AdMech · Graia" loading="lazy" width="96" height="96"><figcaption>AdMech · Graia</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Lucius.png" alt="AdMech · Lucius" loading="lazy" width="96" height="96"><figcaption>AdMech · Lucius</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Mars.png" alt="AdMech · Mars" loading="lazy" width="96" height="96"><figcaption>AdMech · Mars</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Metallica.png" alt="AdMech · Metallica" loading="lazy" width="96" height="96"><figcaption>AdMech · Metallica</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Ryza.png" alt="AdMech · Ryza" loading="lazy" width="96" height="96"><figcaption>AdMech · Ryza</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_adm_Stygiesviii.png" alt="AdMech · Stygiesviii" loading="lazy" width="96" height="96"><figcaption>AdMech · Stygiesviii</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_nec_Mephrit.png" alt="Necrons · Mephrit" loading="lazy" width="96" height="96"><figcaption>Necrons · Mephrit</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_nec_Neprekh.png" alt="Necrons · Neprekh" loading="lazy" width="96" height="96"><figcaption>Necrons · Neprekh</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_nec_Nihilakh.png" alt="Necrons · Nihilakh" loading="lazy" width="96" height="96"><figcaption>Necrons · Nihilakh</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_nec_Novokh.png" alt="Necrons · Novokh" loading="lazy" width="96" height="96"><figcaption>Necrons · Novokh</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_nec_Sautekh.png" alt="Necrons · Sautekh" loading="lazy" width="96" height="96"><figcaption>Necrons · Sautekh</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_nec_Szarekh.png" alt="Necrons · Szarekh" loading="lazy" width="96" height="96"><figcaption>Necrons · Szarekh</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_ork_Badmoons.png" alt="Orks · Badmoons" loading="lazy" width="96" height="96"><figcaption>Orks · Badmoons</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_ork_Bloodaxes.png" alt="Orks · Bloodaxes" loading="lazy" width="96" height="96"><figcaption>Orks · Bloodaxes</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_ork_Deathskulls.png" alt="Orks · Deathskulls" loading="lazy" width="96" height="96"><figcaption>Orks · Deathskulls</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_ork_Evilsuns.png" alt="Orks · Evilsuns" loading="lazy" width="96" height="96"><figcaption>Orks · Evilsuns</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_ork_Goffs.png" alt="Orks · Goffs" loading="lazy" width="96" height="96"><figcaption>Orks · Goffs</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_ork_Snakebites.png" alt="Orks · Snakebites" loading="lazy" width="96" height="96"><figcaption>Orks · Snakebites</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_BlackTemplars.png" alt="SM · BlackTemplars" loading="lazy" width="96" height="96"><figcaption>SM · BlackTemplars</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_BloodAngels.png" alt="SM · BloodAngels" loading="lazy" width="96" height="96"><figcaption>SM · BloodAngels</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_BloodRavens.png" alt="SM · BloodRavens" loading="lazy" width="96" height="96"><figcaption>SM · BloodRavens</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_DarkAngels.png" alt="SM · DarkAngels" loading="lazy" width="96" height="96"><figcaption>SM · DarkAngels</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_ImperialFists.png" alt="SM · ImperialFists" loading="lazy" width="96" height="96"><figcaption>SM · ImperialFists</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_RavenGuard.png" alt="SM · RavenGuard" loading="lazy" width="96" height="96"><figcaption>SM · RavenGuard</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_SpaceWolves.png" alt="SM · SpaceWolves" loading="lazy" width="96" height="96"><figcaption>SM · SpaceWolves</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_UltraMarines.png" alt="SM · UltraMarines" loading="lazy" width="96" height="96"><figcaption>SM · UltraMarines</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_WhiteScars.png" alt="SM · WhiteScars" loading="lazy" width="96" height="96"><figcaption>SM · WhiteScars</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_SPM_ArmyPainterPattern_2.png" alt="SM · Pattern 2" loading="lazy" width="96" height="96"><figcaption>SM · Pattern 2</figcaption></figure>
+</div>

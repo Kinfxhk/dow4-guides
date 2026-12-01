@@ -1766,3 +1766,58 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .codex-stats { grid-template-columns: 1fr; }
   .codex-portrait-wrap { flex: 0 0 72px; width: 72px; height: 72px; }
 }
+
+/* Competitive PVP Guide Styling & Responsive Tables */
+.pvp-banner {
+  margin: 0.75rem 0 1.4rem;
+  padding: 0.95rem 1.15rem;
+  background: linear-gradient(90deg, rgba(217, 164, 65, 0.16), rgba(255, 32, 49, 0.08));
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  border-left: 4px solid #d9a441;
+  border-radius: 4px;
+}
+.pvp-banner-title {
+  margin: 0 0 0.35rem;
+  font-weight: 800;
+  color: #ffe29e;
+  letter-spacing: 0.02em;
+}
+.pvp-banner p:last-child { margin: 0; color: var(--ink-dim); font-size: 0.94rem; }
+
+.pvp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+  margin: 0.9rem 0 1.4rem;
+}
+.pvp-card {
+  background: linear-gradient(165deg, #1b0c0e 0%, #110607 100%);
+  border: 1px solid rgba(255, 251, 242, 0.16);
+  border-top: 3px solid var(--steel);
+  border-radius: 4px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+}
+.pvp-card.faction-space-marines { border-top-color: #4f83bd; }
+.pvp-card.faction-orks { border-top-color: #5b9a5b; }
+.pvp-card.faction-necrons { border-top-color: #49b397; }
+.pvp-card.faction-adeptus-mechanicus { border-top-color: #ff2031; }
+.pvp-card h3 { margin: 0 0 0.65rem; font-size: 1.15rem; color: #fffbf2; }
+.pvp-card p { margin: 0.45rem 0; font-size: 0.93rem; line-height: 1.62; color: var(--ink-dim); }
+.pvp-tag {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.08rem 0.42rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  border-radius: 3px;
+  vertical-align: 1px;
+}
+.pvp-tag.tag-open { background: rgba(73, 179, 151, 0.2); color: #a8f0dc; border: 1px solid rgba(73, 179, 151, 0.5); }
+.pvp-tag.tag-trap { background: rgba(255, 32, 49, 0.2); color: #ffb8be; border: 1px solid rgba(255, 32, 49, 0.55); }
+.pvp-tag.tag-pick { background: rgba(217, 164, 65, 0.2); color: #ffe29e; border: 1px solid rgba(217, 164, 65, 0.55); }
+
+.table-wrap th {
+  white-space: normal;
+  word-break: keep-all;
+}

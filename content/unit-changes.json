@@ -1,3 +1,45 @@
 {
-  "rows": []
+  "rows": [],
+  "third_party": [
+    {
+      "source_name": "Dawn of War Central (Oct 2026 Closed Beta First 5 Minutes — SM / Orks / Necrons)",
+      "url": "https://dawnofwar4.evergamer.com/opening-build-order-for-each-faction",
+      "opened": "2026-12-01",
+      "note": "Closed Beta 5-minute opening synthesis for Space Marines, Orks, and Necrons (no AdMech 5-min video yet)."
+    },
+    {
+      "source_name": "BlueInferno (66h Closed Beta / ~20h PVP Beginner Traps & Commander Tiers)",
+      "url": "https://www.youtube.com/watch?v=nPOCJUreOJg",
+      "opened": "2026-12-01",
+      "note": "Closed Beta macro rules, early Commander priority, Emanatus Field Generator vs Cogitator Relay efficiency, and avoiding blind tank rushes."
+    },
+    {
+      "source_name": "BlueInferno vs Faraam (Ex-DoW2 Champion Closed Beta Unit Impressions)",
+      "url": "https://dawnofwar4.evergamer.com/best-units",
+      "opened": "2026-12-01",
+      "note": "Closed Beta unit comparisons highlighting disagreements on SM S-tier (Outrider/Eradicator vs Bladeguard/Repulsor) and consensus on Necron Wraiths."
+    },
+    {
+      "source_name": "DawnOfWar4DB (Oct-Nov 2026 Closed Beta Beginner & Matchup Guide)",
+      "url": "https://www.dawnofwar4db.com/factions",
+      "opened": "2026-12-01",
+      "note": "Closed Beta 12-matchup starting plans, Beast Snagga Hut opener, and Necron 3-stage Matrix expansion."
+    },
+    {
+      "source_name": "Steam Community Skirmish & Multiplayer Unit Cost Table (Nov 30, 2026)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848665974",
+      "opened": "2026-12-01",
+      "note": "Advance Access Skirmish/MP unit costs & HP database used to flag beta-vs-launch cost differences."
+    }
+  ],
+  "counters": [
+    {
+      "note": "Official developer multiplayer counterplay principles (spread SM & cut Power; grind Ork structures; fight Necrons off Power Matrix and confirm kills; destroy AdMech relays and close distance).",
+      "url": "https://dow4.wiki/guides/multiplayer-guide/"
+    },
+    {
+      "note": "Closed Beta 12-matchup starting plans across Space Marines, Orks, Necrons, and Adeptus Mechanicus (subject to Dec 3 full-release balance).",
+      "url": "https://www.dawnofwar4db.com/factions"
+    }
+  ]
 }

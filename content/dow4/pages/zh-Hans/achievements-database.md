@@ -153,12 +153,12 @@ updated: 2026-12-01
 
 ### 资源点前哨站与经济规则
 
-| Faction | Outpost | Economy & Tactical Role |
+| 阵营 | 前哨站 | 经济与战术定位 |
 |---|---|---|
-| Space Marines | Auspex Shrine | Lv1 pays back in ~50s; build Lv1 early, upgrade Lv3 after maxing Power. |
-| Orks | Listening Shack | +65 Req/min per level (Lv2 ~200 Req + 10 Power, Lv3 ~300 Req + 30 Power). |
-| Necrons | Protocol Relay | 15 Dominion/level (+2 Dominion/min); primary purpose is faster production speed. |
-| Adeptus Mechanicus | Sensorium | ~150 Req/level; feeds Noosphere Network (losing one raises army unit costs). |
+| Space Marines | Auspex Shrine | 1 级约 50 秒回本；前期先建 1 级，待 Power 拉满后再升 3 级。 |
+| Orks | Listening Shack | 每级每分钟 +65 Requisition（2 级约 200 Req + 10 Power，3 级约 300 Req + 30 Power）。 |
+| Necrons | Protocol Relay | 每级 15 Dominion（每分钟 +2 Dominion），核心作用是大幅加快单位生产速度。 |
+| Adeptus Mechanicus | Sensorium | 每级约 150 Req，扩大 Noosphere 网络（遭拆毁会直接提高全军造价）。 |
 
 来源：https://allthings.how/dawn-of-war-4-units/
 https://www.dawnofwar4db.com/beginners-guide
@@ -196,12 +196,14 @@ https://www.dawnofwar4db.com/beginners-guide
   <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_SpaceWolves.png" alt="SM · SpaceWolves" loading="lazy" width="96" height="96"><figcaption>SM · SpaceWolves</figcaption></figure>
   <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_UltraMarines.png" alt="SM · UltraMarines" loading="lazy" width="96" height="96"><figcaption>SM · UltraMarines</figcaption></figure>
   <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_RootScheme_spm_WhiteScars.png" alt="SM · WhiteScars" loading="lazy" width="96" height="96"><figcaption>SM · WhiteScars</figcaption></figure>
-  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_SPM_ArmyPainterPattern_2.png" alt="Icon · SPM_ArmyPainterPattern_2" loading="lazy" width="96" height="96"><figcaption>Icon · SPM_ArmyPainterPattern_2</figcaption></figure>
+  <figure class="scheme-card"><img src="/dow4-guides/assets/icons/schemes/Icon_SPM_ArmyPainterPattern_2.png" alt="SM · Pattern 2" loading="lazy" width="96" height="96"><figcaption>SM · Pattern 2</figcaption></figure>
 </div>
 
 ## 全 5 条战役 68 关结构索引（不含剧透）
 
 **【第三方】** 以下为正式版（6938.118397）资源目录中收录的关卡代码、内部英文名与所属生态战区，不提供剧情结局或逐关剧透；推荐顺序与官方介绍见 [战役](campaign.md)。
+
+<details class="spoil"><summary>展开查看 68 关战役结构索引（含关卡代码与生态战区）</summary>
 
 ### C00 — 序章（Prologue） (2)
 
@@ -296,6 +298,8 @@ https://www.dawnofwar4db.com/beginners-guide
 | `c04m13` | **TheLastBloodRaven** | Highlands / PrismSite |
 | `c04m14` | **StarGods** | Highlands / PrismSite |
 
+</details>
+
 ## 六大生态区、对局规则与全地图清单
 
 - **Biomes (6)**: `DesertWasteland`, `GreenHell`, `Highlands`, `HiveCity`, `Iceland`, `TheLastStand`
@@ -310,6 +314,8 @@ https://www.dawnofwar4db.com/beginners-guide
 | **Orks** | 18 | 12 | 59 | 90 | 50 | 108 |
 | **Necrons** | 19 | 11 | 58 | 75 | 27 | 48 |
 | **Adeptus Mechanicus** | 14 | 10 | 36 | 90 | 56 | 76 |
+
+<details class="spoil"><summary>展开查看全 4 阵营建筑、策略与科技树内部键名（开发／进阶参考）</summary>
 
 ### Space Marines
 - **Buildings**: `droppod`, `hq`, `listeningpost`, `powergenerator`, `powernode`, `prodcution1`, `prodcution2`, `production1`, `production2`, `production3`, `redeployment`, `researchcenter`, `turretlarge`, `turretsmall`
@@ -340,3 +346,4 @@ https://www.dawnofwar4db.com/beginners-guide
 - **Crusade Mode Stratagems (27, 2027 Free Update)**: `ancient_gates`, `annihilation`, `assimilation`, `campaign_honors`, `covert_advance`, `death_march`, `decisive_action`, `defense_priorities`, `effective_acquisition`, `fleet_march`, `fortification_complex`, `give_resource`, `grinding_halt`, `heroic_resilience`, `infamous_victory`, `internal_turmoil`, `logistics_disturbance`, `ominous_presence`, `pincer_tactics`, `renewed_esteem`, `repair_and_recuperance`, `spaceport`, `strategic_feint`, `superior_planning`, `supply_raid`, `tactically_valuable`, `weaken_defenses`
 - **Additional In-Game Badge / Trial Challenges (37)**: `achieve_adm_tchnoarchuniq_infoslaveskull`, `achieve_adm_trial_c02m01`, `achieve_adm_trial_c02m02`, `achieve_adm_trial_c02m05`, `achieve_adm_trial_c02m16`, `achieve_adm_trial_relay`, `achieve_com_count_power`, `achieve_com_count_requisition`, `achieve_com_skmp_win`, `achieve_com_trial_default`, `achieve_nec_count_c03m08`, `achieve_nec_feat_skorpekh_madness`, `achieve_nec_restoration_building`, `achieve_nec_restore_unit`, `achieve_nec_trial_c03m02`, `achieve_nec_trial_kill_turret`, `achieve_ork_count_c01m03`, `achieve_ork_shoota_choppa_or_beastboy_20_models`, `achieve_ork_trial_c01m02`, `achieve_ork_trial_c01m09`, `achieve_ork_trial_c01m14`, `achieve_ork_trial_waaagh_often`, `achieve_skmp_count_victory`, `achieve_skmp_trial_outnumbered`, `achieve_skmp_trial_power`, `achieve_spm_count_c04m05`, `achieve_spm_count_phoboscptuniq_snipershot_models_killed`, `achieve_spm_feat_droppod_kill`, `achieve_spm_trial_c04m06`, `achieve_spm_trial_c04m07`, `achieve_spm_trial_c04m09`, `achieve_spm_trial_turretLarge`, `achieve_tls_count_multiplier`, `achieve_tls_count_noDeath`, `achieve_tls_finish`, `achieve_tls_trial_allPoints`, `achieve_tls_trial_powerMatrix`
 
+</details>
