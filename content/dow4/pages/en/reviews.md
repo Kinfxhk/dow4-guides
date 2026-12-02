@@ -2,14 +2,14 @@
 locale: en
 slug: reviews
 title: Reviews
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Reviews
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect what the pages showed through 2026-12-02 (Hong Kong time). The standard edition has not yet reached the 3 December worldwide launch, so Steam user reviews currently reflect Commander Edition early-unlock players.
+Figures change. The notes below reflect what the pages showed through 2026-12-03 (Hong Kong time). The standard edition has not yet reached the 3 December 16:00 UTC worldwide unlock, so Steam user reviews currently reflect Commander Edition early-unlock players.
 
 ## At a glance
 
@@ -20,8 +20,8 @@ Figures change. The notes below reflect what the pages showed through 2026-12-02
 | GamesRadar+ | Qualitative; OpenCritic lists 4.5/5 | 2026-11-30 |
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
-| OpenCritic | Top Critic Average 84; 93% recommend; 93rd percentile | 2026-12-02 |
-| Metacritic | Metascore 83 (Generally Favorable); 36 PC reviews: 32 positive / 91%, 3 mixed / 9%, 0 negative | 2026-12-02 |
+| OpenCritic | Top Critic Average 84; 32 reviews; 88% recommend; 91st percentile | 2026-12-03 |
+| Metacritic | Metascore 84 (Generally Favorable); 40 PC reviews: 36 positive / 92%, 3 mixed / 8%, 0 negative | 2026-12-03 |
 
 ## Steam (store display & early-access milestone)
 
@@ -56,10 +56,11 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 
 ## Aggregator
 
-**[Third-party]** OpenCritic (checked 2026-12-02): Top Critic Average **84**, Critics Recommend **93%**, ranked in the **93rd percentile** of games scored on OpenCritic (updated from 96% / 91st percentile on 1 December, with newly added Dec 1 reviews including MMORPG.com 9/10 and GamingBolt 9/10). The page header still shows the wrong release date, Sep 17, 2026.
+**[Third-party]** OpenCritic (checked 2026-12-03): Top Critic Average holds at **84** across **32 critic reviews**, with **88%** Critics Recommend on the main page and ranked in the **91st percentile** on the reviews list page. The page header still shows the wrong release date, Sep 17, 2026.
 
-Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
+Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**[Third-party]** Metacritic's PC critic page (checked 2026-12-02) holds at **Metascore 83** (Generally Favorable) across **36 PC critic reviews**: 32 positive / 91%, 3 mixed / 9%, 0 negative. Listed scores include PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, Gamesurf 85, Try Hard Guides 80, and GRYOnline.pl 60. User reviews are not open yet.
+**[Third-party]** Metacritic's PC critic reviews page (checked 2026-12-03) rose to **Metascore 84** (Generally Favorable) across **40 PC critic reviews**: 36 positive / 92%, 3 mixed / 8%, 0 negative — bolstered by newly added scores including Eurogamer Germany 100 (Dec 2, 2026), alongside PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. User reviews are not open yet.
 
-Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
+Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/

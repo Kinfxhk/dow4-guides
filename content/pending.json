@@ -2,6 +2,50 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-03T04:20:00+08:00",
+      "author": "@KingRomstar",
+      "claim": {
+        "zh-Hant": "X 玩家貼出 Hotfix 1.0.3 多人對戰崩潰日誌，指 Necrons 單位（unit_nec_deathmark_disintegrator_default）在生成約 5 秒後於 AttackMoveToOrder.Update 觸發 KeyNotFoundException 與 SimulationException，導致多人對局強制關閉。",
+        "zh-Hans": "X 玩家贴出 Hotfix 1.0.3 多人对战崩溃日志，指 Necrons 单位（unit_nec_deathmark_disintegrator_default）在生成约 5 秒后于 AttackMoveToOrder.Update 触发 KeyNotFoundException 与 SimulationException，导致多人对局强制关闭。",
+        "en": "An X player shared a Hotfix 1.0.3 multiplayer crash log showing a KeyNotFoundException on Necron unit `unit_nec_deathmark_disintegrator_default` roughly 5 seconds after spawning during `AttackMoveToOrder.Update`, triggering a `SimulationException` and `multiplayer_crashed` shutdown.",
+        "ja": "X のプレイヤーが Hotfix 1.0.3 のマルチプレイクラッシュログを公開し、Necrons ユニット（unit_nec_deathmark_disintegrator_default）の出現約 5 秒後に AttackMoveToOrder.Update で KeyNotFoundException と SimulationException が発生し強制終了したと報告している。",
+        "ko": "X 플레이어가 Hotfix 1.0.3 멀티플레이 크래시 로그를 공유하며, Necrons 유닛(unit_nec_deathmark_disintegrator_default) 생성 약 5초 뒤 AttackMoveToOrder.Update에서 KeyNotFoundException과 SimulationException이 발생해 매치가 종료됐다고 보고했다."
+      },
+      "urls": [
+        "https://x.com/KingRomstar/status/2128162876388979167"
+      ],
+      "why": {
+        "zh-Hant": "屬 Hotfix 1.0.3 上線後的單一玩家崩潰日誌回報，官方尚未確認是否為普遍模擬錯誤或將於上市前補丁修正，待後續核實。",
+        "zh-Hans": "属 Hotfix 1.0.3 上线后的单一玩家崩溃日志回报，官方尚未确认是否为普遍模拟错误或将于上市前补丁修正，待后续核实。",
+        "en": "Single-player post-Hotfix 1.0.3 crash log not yet acknowledged as a known issue or addressed in official patch notes; awaiting confirmation.",
+        "ja": "Hotfix 1.0.3 適用後の単一プレイヤーによるクラッシュ報告であり、公式の既知の問題や次期修正対象として未確認のため保留。",
+        "ko": "Hotfix 1.0.3 적용 후 단일 플레이어의 크래시 로그 제보로 공식 알려진 문제나 패치 대상 여부가 확인되지 않아 추가 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-03T04:20:00+08:00",
+      "author": "u/rock-the-kazbah",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家回報，自訂「標準」預設熱鍵時，建造指令仍被鎖定在 I、O、P、[ ]，因遊戲不允許單一按鍵重複指派兩個功能，且建造指令不接受 Shift／Ctrl 組合鍵。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家回报，自定义「标准」预设热键时，建造指令仍被锁定在 I、O、P、[ ]，因游戏不允许单一按键重复指派两个功能，且建造指令不接受 Shift／Ctrl 组合键。",
+        "en": "A Reddit r/dawnofwar player reports that while remapping the Standard preset, build commands remain stuck on I, O, P, [ ] because the game disallows binding one key to two functions and rejects Shift/Ctrl modifier combinations for them.",
+        "ja": "Reddit r/dawnofwar の投稿で、標準プリセットのキー変更時に単一キーの重複割り当てや Shift／Ctrl 組み合わせが拒否されるため、建築コマンドが I、O、P、[ ] のまま変更できないと報告されている。",
+        "ko": "Reddit r/dawnofwar 게시물에서 표준 프리셋 단축키를 변경할 때 단일 키 중복 지정과 Shift/Ctrl 조합이 막혀 있어 건설 명령이 I, O, P, [ ]에 고정된다고 보고됐다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報的按鍵自訂限制，尚未經實機測試全預設與熱修後行為，待核實後再決定是否補入操作與熱鍵頁。",
+        "zh-Hans": "属社区回报的按键自定义限制，尚未经实机测试全预设与热修后行为，待核实后再决定是否补入操作与热键页。",
+        "en": "Community-reported keybind restriction not yet verified in-game across presets; awaiting live confirmation before adding to Controls & Hotkeys.",
+        "ja": "コミュニティ発のキー設定制限の報告であり、実機で各プリセットの挙動を確認してから操作・ホットキー頁への追記を判断する。",
+        "ko": "커뮤니티에서 제보된 단축키 설정 제한으로, 실기에서 프리셋별 동작을 확인한 뒤 조작 및 단축키 페이지 반영 여부를 결정한다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-02T10:08:00+08:00",
       "author": "@toolboxybrown",
       "claim": {
