@@ -2,26 +2,26 @@
 locale: ja
 slug: reviews
 title: レビューと評価
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # レビューと評価
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
-数値は変動します。以下は 2026-12-01（香港時間）に見えた記録です。通常版はまだ12月3日の世界発売前で、ユーザー評価には Commander Edition の早期解除プレイヤーが含まれる可能性があります。
+数値は変動します。以下は 2026-12-02（香港時間）時点で確認した記録です。通常版はまだ12月3日の世界発売前で、Steam ユーザー評価は主に Commander Edition の早期解除プレイヤーによるものです。
 
 ## 一覧
 
 | 媒体 | 点数または評 | 日付 |
 |---|---|---|
-| Steam | Very Positive。1,255件中84%が好評（同日早めのストア記録）。Eurogamer は後に 2,401 件 Very Positive・最大同時接続 42,992 人と報道 | 2026-12-01 |
+| Steam | Very Positive。1,255件中84%が好評（2026-12-01 早めのストア記録）。Eurogamer は後に 2,401 件 Very Positive・最大同時接続 42,992 人と報道 | 2026-12-01 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性。OpenCritic は 4.5／5 | 2026-11-30 |
 | TechRadar | 定性。「華麗な復活」と評し、導入支援と戦闘を評価 | 2026-11-30 |
 | PC Games | 同誌にとって今年最高の RTS。数字の点数なし | 2026-11-30 |
-| OpenCritic | Top Critic Average 84。推薦 96%。91 パーセンタイル | 2026-12-01 |
-| Metacritic | Metascore 83（Generally Favorable）。PC 33件：30 好評／91%、3 混合／9%、0 否定 | 2026-12-01 |
+| OpenCritic | Top Critic Average 84。推薦 93%。93 パーセンタイル | 2026-12-02 |
+| Metacritic | Metascore 83（Generally Favorable）。PC 36件：32 好評／91%、3 混合／9%、0 否定 | 2026-12-02 |
 
 ## Steam（ストア表示と早期アクセス記録）
 
@@ -56,10 +56,10 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 集計サイト
 
-**【第三者】** OpenCritic：Top Critic Average **84**、Critics Recommend **96%**。OpenCritic 掲載タイトルの上位 **91 パーセンタイル**に位置しています。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。プレイヤー評価は20件未満のため非表示（当時 3／20）。
+**【第三者】** OpenCritic（2026-12-02 確認）：Top Critic Average **84**、Critics Recommend **93%**、OpenCritic 掲載タイトルの上位 **93 パーセンタイル**（12 月 1 日の 96%／91 パーセンタイルから更新。MMORPG.com 9／10、GamingBolt 9／10 などの追加レビューを反映）。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。
 
 出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三者】** Metacritic の PC 評価は **Metascore 83**（Generally Favorable。同日早めの 21 件時点の 82 から上昇）に更新されました。PC 批評は 33 件：30 件が好評／91%、3 件が混合／9%、否定は 0 件（全プラットフォーム表示は 34 件で同じく 83）。掲載スコアには PC Gamer 93、Uagna.it 90、Gamesurf 85、GameWatcher 85、Try Hard Guides 80、CD-Action 80、GRYOnline.pl 60 が含まれます。ユーザー評価はまだ未公開です。
+**【第三者】** Metacritic の PC 批評ページ（2026-12-02 確認）は **Metascore 83**（Generally Favorable）を維持し、収録レビューは **36 件**に増加（32 件が好評／91%、3 件が混合／9%、否定は 0 件）。掲載スコアには PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、Gamesurf 85、Try Hard Guides 80、GRYOnline.pl 60 が含まれます。ユーザー評価はまだ未公開です。
 
-出典：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
+出典：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc

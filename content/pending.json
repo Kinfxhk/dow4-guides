@@ -2,6 +2,28 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-02T10:08:00+08:00",
+      "author": "@toolboxybrown",
+      "claim": {
+        "zh-Hant": "X 玩家貼文回報，遊玩期間滑鼠游標會頻繁消失，有時須透過 Alt-Tab 或中鍵拖曳鏡頭才能暫時恢復顯示。",
+        "zh-Hans": "X 玩家贴文回报，游玩期间鼠标光标会频繁消失，有时须通过 Alt-Tab 或中键拖拽镜头才能暂时恢复显示。",
+        "en": "An X player post reports that the mouse cursor frequently disappears during gameplay, sometimes temporarily restored by Alt-Tabbing or middle-mouse camera dragging.",
+        "ja": "X のプレイヤー投稿で、プレイ中にマウスカーソルが頻繁に消失し、Alt-Tab や中ボタンでのカメラ移動で一時的に復帰する場合があると報告されている。",
+        "ko": "X 플레이어 게시물에서 플레이 중 마우스 커서가 자주 사라지며, Alt-Tab이나 휠 클릭 카메라 이동으로 일시 복구되는 경우가 있다고 보고됐다."
+      },
+      "urls": [
+        "https://x.com/toolboxybrown/status/2127895286941143392"
+      ],
+      "why": {
+        "zh-Hant": "屬單一玩家於早解鎖期間的 Bug 回報，官方尚未列入已知問題清單，待更多玩家與熱修後核實。",
+        "zh-Hans": "属单一玩家于早解锁期间的 Bug 回报，官方尚未列入已知问题清单，待更多玩家与热修后核实。",
+        "en": "Single-player early-access bug report not yet listed as an official known issue; awaiting broader confirmation and post-hotfix verification.",
+        "ja": "早期アクセス期間中の単一プレイヤーによる不具合報告であり、公式の既知の問題一覧には未掲載のため追加確認待ち。",
+        "ko": "조기 해금 기간의 단일 플레이어 버그 제보로 공식 알려진 문제 목록에는 미등재 상태라 추가 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-02T04:02:00+08:00",
       "author": "@_Wet_Dog_",
       "claim": {

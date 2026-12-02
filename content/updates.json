@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-02T10:08:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Metacritic 至 36 則 PC 評論（維持 83 分）與 OpenCritic 至 84 分／93% 推薦／第 93 百分位，並補上 MMORPG.com（90）與 GamingBolt（9/10）等新增評分。",
+        "zh-Hans": "更新 Metacritic 至 36 则 PC 评论（维持 83 分）与 OpenCritic 至 84 分／93% 推荐／第 93 百分位，并补上 MMORPG.com（90）与 GamingBolt（9/10）等新增评分。",
+        "en": "Updated Metacritic to 36 PC critic reviews (holding at 83) and OpenCritic to 84 / 93% recommend / 93rd percentile, noting newly added Dec 1 reviews including MMORPG.com (90) and GamingBolt (9/10).",
+        "ja": "Metacritic を PC 36 件（83 点維持）、OpenCritic を 84 点／推薦 93%／93 パーセンタイルへ更新し、MMORPG.com（90）や GamingBolt（9/10）などの追加スコアを反映した。",
+        "ko": "Metacritic을 PC 36건(83점 유지), OpenCritic을 84점·추천 93%·93번째 백분위로 갱신하고 MMORPG.com(90), GamingBolt(9/10) 등 추가 리뷰를 반영했다."
+      }
+    },
+    {
+      "at": "2026-12-02T10:08:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增 X 玩家回報的遊戲中滑鼠游標消失問題。",
+        "zh-Hans": "待核实清单新增 X 玩家回报的游戏中鼠标光标消失问题。",
+        "en": "Added an X player report of a disappearing mouse cursor bug to the unconfirmed verification inbox.",
+        "ja": "未確認リストに、X プレイヤーから報告されたマウスカーソル消失不具合を追加した。",
+        "ko": "미확인 목록에 X 플레이어가 제보한 마우스 커서 사라짐 버그를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-02T04:02:00+08:00",
       "category": "reference",
       "slug": "not-yet-confirmed",
