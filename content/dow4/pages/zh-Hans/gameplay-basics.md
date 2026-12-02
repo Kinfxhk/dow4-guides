@@ -79,7 +79,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 尚未确认
 
-公开页还没有完整开局建造顺序、完整单位克制表，或完整热键说明书。
+各阵营的开局、建筑与主力单位见专页：[星际战士 PvP](pvp-space-marines.md)、[欧克兽人 PvP](pvp-orks.md)、[太空死灵 PvP](pvp-necrons.md)、[机械修会 PvP](pvp-adeptus-mechanicus.md)。共通经济、热键与 12 组对位在 [竞技与平衡](competitive.md)；常用按键见 [操作与热键](controls.md)。
 
 ## 开发者 AMA 补充
 

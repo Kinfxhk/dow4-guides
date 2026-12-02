@@ -79,7 +79,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### Unconfirmed
 
-The public pages do not include a complete opening build order, a complete unit-counter table, or a full hotkey manual.
+Faction openings, buildings, and core units: [Space Marines PvP](pvp-space-marines.md), [Orks PvP](pvp-orks.md), [Necrons PvP](pvp-necrons.md), [Adeptus Mechanicus PvP](pvp-adeptus-mechanicus.md). Shared economy, hotkeys, and the 12 matchups stay on [Competitive](competitive.md). Keybindings are on [Controls](controls.md).
 
 ## Developer AMA addendum
 

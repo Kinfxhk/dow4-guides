@@ -79,7 +79,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 尚未確認
 
-正式版（12 月 3 日）推出前的封測開局思路與 12 組對位參考見 [競技與平衡](competitive.md)；常用按鍵見 [操作與熱鍵](controls.md)。正式版天梯穩定期的精確建造順序仍待發售後驗證。
+正式版開局、建築與主力單位見專頁：[星際戰士 PvP](pvp-space-marines.md)、[歐克獸人 PvP](pvp-orks.md)、[太空死靈 PvP](pvp-necrons.md)、[機械修會 PvP](pvp-adeptus-mechanicus.md)。共通經濟、熱鍵與 12 組對位在 [競技與平衡](competitive.md)；常用按鍵見 [操作與熱鍵](controls.md)。
 
 ## 開發者 AMA 補充
 

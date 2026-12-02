@@ -12,6 +12,7 @@ import html
 import json
 import re
 import shutil
+import sys
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
@@ -53,7 +54,10 @@ LANG_NAME = {
     "ko": "한국어",
 }
 
-PLAY = ["gameplay-basics", "controls", "competitive", "skirmish-multiplayer"]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pvp_faction_pages import PVP_FACTION_SLUGS, pvp_portal_html, render_pvp_faction
+
+PLAY = ["gameplay-basics", "controls", "competitive", *PVP_FACTION_SLUGS, "skirmish-multiplayer"]
 STORY = ["characters-story", "campaign"]
 FACTIONS = ["factions", "commanders-equipment", "units-codex"]
 MODES = ["last-stand", "army-painter"]
@@ -77,6 +81,10 @@ SUBLINKS = {
     "developer-ama",
     "units-codex",
     "competitive",
+    "pvp-space-marines",
+    "pvp-orks",
+    "pvp-necrons",
+    "pvp-adeptus-mechanicus",
     "achievements-database",
 }
 LEARNING_PATH = [
@@ -86,6 +94,10 @@ LEARNING_PATH = [
     "gameplay-basics",
     "controls",
     "competitive",
+    "pvp-space-marines",
+    "pvp-orks",
+    "pvp-necrons",
+    "pvp-adeptus-mechanicus",
     "skirmish-multiplayer",
     "characters-story",
     "campaign",
@@ -2726,7 +2738,7 @@ PVP_GUIDE = {
             "常用熱鍵與掩體：R 撤退（再按一次跑步）、Backspace 返基地、Y Attack-Move；Orks 可自建掩體、Adeptus Mechanicus 有可駐守建築、Necrons 不用掩體。",
             "Orks 策略（Stratagems）跟隨 Waaagh! 等級免費解鎖，冷卻完成即施放；其餘三派系消耗 Command Points。",
         ],
-        "h_openings": "四派系封測開局思路與新手避坑",
+        "h_openings": "四派系 PvP 專頁",
         "lbl_open": "開局思路",
         "lbl_trap": "新手避坑",
         "lbl_picks": "封測老手評價",
@@ -2800,7 +2812,7 @@ PVP_GUIDE = {
             "常用热键与掩体：R 撤退（再按一次跑步）、Backspace 返基地、Y Attack-Move；Orks 可自建掩体、Adeptus Mechanicus 有可驻守建筑、Necrons 不用掩体。",
             "Orks 策略（Stratagems）跟随 Waaagh! 等级免费解锁，冷却完成即施放；其余三阵营消耗 Command Points。",
         ],
-        "h_openings": "四阵营封测开局思路与新手避坑",
+        "h_openings": "四阵营 PvP 专页",
         "lbl_open": "开局思路",
         "lbl_trap": "新手避坑",
         "lbl_picks": "封测老手评价",
@@ -2874,7 +2886,7 @@ PVP_GUIDE = {
             "Core controls & cover: R retreat (double-tap sprint), Backspace jump to HQ, Y attack-move; Orks build cover, AdMech garrison structures, Necrons ignore cover.",
             "Ork Stratagems unlock via Waaagh! tiers for zero Command Points—cast on cooldown; other factions spend Command Points.",
         ],
-        "h_openings": "Faction Closed Beta Openers & Beginner Traps",
+        "h_openings": "Four Faction PvP Guides",
         "lbl_open": "Opening Plan",
         "lbl_trap": "Beginner Trap",
         "lbl_picks": "Beta Veteran Impressions",
@@ -2941,7 +2953,7 @@ PVP_GUIDE["ja"] = {
     **PVP_GUIDE["en"],
     "banner_title": "データ状態：2026年10月クローズドベータ実測（12/3 正式版後に更新）",
     "h_macro": "共通 PVP マクロ・操作の要点",
-    "h_openings": "4 勢力ベータ序盤プランと初心者の罠",
+    "h_openings": "4 勢力の PvP ガイド",
     "h_matchups": "12 組み合わせ対策プラン（2026年10月ベータ）",
     "h_diff": "ベータ記憶 vs 11/30 製品版コスト差異",
     "h_patch": "公式バランス調整履歴",
@@ -2950,7 +2962,7 @@ PVP_GUIDE["ko"] = {
     **PVP_GUIDE["en"],
     "banner_title": "데이터 상태: 2026년 10월 클로즈 베타 실측(12/3 정식 출시 후 갱신)",
     "h_macro": "공통 PVP 매크로·단축키 핵심",
-    "h_openings": "4 진영 베타 오프닝과 초보자 주의점",
+    "h_openings": "4 진영 PvP 가이드",
     "h_matchups": "12 매치업 초반 플랜 (2026년 10월 베타)",
     "h_diff": "베타 기록 vs 11/30 출시 비용 차이",
     "h_patch": "공식 밸런스 패치 기록",
@@ -3029,7 +3041,6 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
     g = PVP_GUIDE.get(locale, PVP_GUIDE["en"])
     ib = f"{BASE}/assets/icons"
     crests = {k: f"{ib}/pvp/crest_{k}.png" for k in ("spm", "ork", "nec", "adm")}
-    bldgs = {k: f"{ib}/pvp/bldg_{k}.png" for k in ("spm_barracks", "spm_relay", "ork_fort", "ork_snagga", "nec_buoy", "nec_gallery", "adm_shield", "adm_prod1")}
     is_zh = locale in ("zh-Hant", "zh-Hans")
 
     def t_zh(hant: str, hans: str, en_s: str) -> str:
@@ -3072,110 +3083,8 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
     )
     macro_section = f'<div class="pvp-rule-grid">{macro_items}</div>{eco_html}{kbd_html}'
 
-    # 2. Interactive 4-Faction Panels (Crests + Building Icons + AdMech Efficiency Box + 6x 3D Unit Portraits each!)
-    F_META = {
-        "space-marines": {
-            "short": "spm",
-            "bldgs": [
-                ("spm_barracks", t_zh("戰團聖堂兵營 Chapel Barracks", "战团圣堂兵营 Chapel Barracks", "Chapel Barracks"), t_zh("300 Req · 解鎖主力步兵與佔點科技", "300 Req · 解锁主力步兵与占点科技", "300 Req · Unlocks core infantry & cap tech")),
-                ("spm_relay", t_zh("雷鷹中繼站 Thunderhawk Relay", "雷鹰中继站 Thunderhawk Relay", "Thunderhawk Relay"), t_zh("免費補滿小隊並保留老兵經驗核心", "免费补满小队并保留老兵经验核心", "Free squad refill & veteran preservation")),
-            ],
-            "units": [
-                ("ezrael", t_zh("牧師伊茲瑞爾", "牧师伊兹瑞尔", "Chaplain Ezrael"), "Chaplain Ezrael", "1600 HP · 550R 40P", "S"),
-                ("spm-infiltrator", t_zh("潛行者小隊", "潜行者小队", "Infiltrators"), "Infiltrators", "5 / 1100 HP · 350R", "BI: S / F: A"),
-                ("spm-outrider", t_zh("先遣摩托", "先遣摩托", "Outriders"), "Outriders", "3 / 1950 HP · 450R 15P", "BI: S"),
-                ("spm-eradicator", t_zh("殲滅者小隊", "歼灭者小队", "Eradicators"), "Eradicators", "3 / 1800 HP · 450R 30P", "BI: S / F: B"),
-                ("spm-bladeguard", t_zh("劍衛老兵", "剑卫老兵", "Bladeguard Veterans"), "Bladeguard Veterans", "3 / 2400 HP · 500R 20P", "Faraam: SSS"),
-                ("spm-repulsor", t_zh("反重力處決者", "反重力处决者", "Repulsor Executioner"), "Repulsor Executioner", "9500 HP · 1000R 200P", "Faraam: S"),
-            ],
-        },
-        "orks": {
-            "short": "ork",
-            "bldgs": [
-                ("ork_snagga", t_zh("野獸獵手小屋 Beast Snagga Hut", "野兽猎手小屋 Beast Snagga Hut", "Beast Snagga Hut"), t_zh("免費 'Ard 護甲升級罩全步兵", "免费 'Ard 护甲升级罩全步兵", "Free 'Ard armour upgrade for all Boyz")),
-                ("ork_fort", t_zh("小子堡壘 Boyz Fort", "小子堡垒 Boyz Fort", "Boyz Fort"), t_zh("研 Dead 'Ard 與 More Dakka", "研 Dead 'Ard 与 More Dakka", "Dead 'Ard & More Dakka tech")),
-            ],
-            "units": [
-                ("ork-beastboss-squigosaur", t_zh("騎乘野獸老大", "骑乘野兽老大", "Beastboss (Squigosaur)"), "Beastboss on Squigosaur", "2800 HP · 550R 40P 18W", "S"),
-                ("gorgutz", t_zh("戰爭老大戈古茲", "战争老大戈古兹", "Warboss Gorgutz"), "Warboss Gorgutz", "3500 HP · 400R 30P 18W", "B"),
-                ("ork-beast-snagga-boyz", t_zh("野獸獵手小子", "野兽猎手小子", "Beast Snagga Boyz"), "Beast Snagga Boyz", "10 / 3000 HP · 150R 15P", "S (+15P)"),
-                ("ork-squighog-boyz", t_zh("史奎格野豬騎兵", "史奎格野猪骑兵", "Squighog Riders"), "Squighog Riders", "3 / 1500 HP · 250R 20P", "S (+39%)"),
-                ("ork-gunwagon", t_zh("重型砲車", "重型炮车", "Gunwagon"), "Gunwagon", "6500 HP · 500R 70P 40W", "S"),
-                ("ork-wurrboy", t_zh("古怪小子", "古怪小子", "Weirdboy / Wurrboy"), "Weirdboy", "~200 Req · AoE Burst", "S"),
-            ],
-        },
-        "necrons": {
-            "short": "nec",
-            "bldgs": [
-                ("nec_buoy", t_zh("支配匯流塔 Convergence", "支配汇流塔 Convergence", "Convergence of the Dominion"), t_zh("不重疊向外鋪設 Power Matrix", "不重叠向外铺设 Power Matrix", "Expand non-overlapping Power Matrix")),
-                ("nec_gallery", t_zh("復活廊 Resurrection Gallery", "复活廊 Resurrection Gallery", "Resurrection Gallery"), t_zh("務必置於主堡後方（被拆不退費）", "务必置于主堡后方（被拆不退费）", "Keep at base (no refund if destroyed)")),
-            ],
-            "units": [
-                ("thothmek", t_zh("時空法師托斯梅克", "时空法师托斯梅克", "Chronomancer Thothmek"), "Chronomancer Thothmek", "2000 HP · 45 Dom", "A (40% Invuln)"),
-                ("nec-wraiths", t_zh("冥工幽靈", "冥工幽灵", "Canoptek Wraiths"), "Canoptek Wraiths", "3 / 2400 HP · 55 Dom", "Consensus S"),
-                ("nec-immortals", t_zh("不朽者小隊", "不朽者小队", "Immortals"), "Immortals", "5 / 2000 HP · 20 Dom", "S"),
-                ("canoptek-spyders", t_zh("冥工蜘蛛", "冥工蜘蛛", "Canoptek Spyders"), "Canoptek Spyders", "1500 HP · 25 Dom", "S (Pylon)"),
-                ("scarabs", t_zh("冥工聖甲蟲", "冥工圣甲虫", "Canoptek Scarabs"), "Canoptek Scarabs", "3 / 1050 HP · 6 Dom", "6-10 Squads"),
-                ("nec-lychguards", t_zh("王朝近衛", "王朝近卫", "Lychguard"), "Lychguard", "5 / 2750 HP · 50 Dom", "Frontline"),
-            ],
-        },
-        "adeptus-mechanicus": {
-            "short": "adm",
-            "bldgs": [
-                ("adm_shield", t_zh("靈能場發電機 Emanatus", "灵能场发电机 Emanatus", "Emanatus Field Generator"), t_zh("45R+10P · +2 網絡兼可駐守護教軍", "45R+10P · +2 网络兼可驻守护教军", "45R+10P · +2 Network + Skitarii bunker")),
-                ("adm_prod1", t_zh("歐姆彌賽亞教派 Omnissian Cult", "欧姆弥赛亚教派 Omnissian Cult", "Omnissian Cult"), t_zh("3 分鐘內落位解鎖毀滅者與機器人", "3 分钟内落位解锁毁灭者与机器人", "Unlocks Destroyers & Kastelan Robots")),
-            ],
-            "units": [
-                ("sek-ix-23", t_zh("護教軍元帥", "护教军元帅", "Marshal Sek-Ix-23"), "Marshal Sek-Ix-23", "3 / 1970 HP · 370R 30P", "S"),
-                ("adm-kastelan", t_zh("卡斯特蘭機器人", "卡斯特兰机器人", "Kastelan Robot Maniple"), "Kastelan Robots", "2 / 2200 HP · 400R 50P", "S (Net 5)"),
-                ("adm-skorpius", t_zh("蠍獅解離者", "蝎狮解离者", "Skorpius Disintegrator"), "Skorpius Disintegrator", "4200 HP · 620R 110P", "S (Net 7)"),
-                ("adm-skitarii-rangers", t_zh("護教軍遊俠", "护教军游侠", "Skitarii Rangers"), "Skitarii Rangers", "10 / 1100 HP · 100R", "Bunker Core"),
-                ("adm-kataphron-destroyers", t_zh("卡塔弗隆毀滅者", "卡塔弗隆毁灭者", "Kataphron Destroyers"), "Kataphron Destroyers", "3 / 1800 HP · 190R 15P", "T2 Core"),
-                ("adm-electropriest", t_zh("電能祭司", "电能祭司", "Electro-Priests"), "Electro-Priests", "5 / 1500 HP · 250R 20P", "Anti-Necron"),
-            ],
-        },
-    }
-
-    f_tabs = (
-        f'<div class="pvp-ftabs" data-pvp-ftabs role="group" aria-label="{esc(t_zh("篩選派系開局", "筛选阵营开局", "Filter faction openings"))}">'
-        f'<button type="button" class="pvp-ftab is-active" data-pvp-f="all" aria-pressed="true">{esc(t_zh("全部 4 派系", "全部 4 阵营", "All 4 Factions"))}</button>'
-    )
-    cards = []
-    for fslug, fname, f_open, f_trap, f_picks in g["factions"]:
-        fm = F_META[fslug]
-        sh = fm["short"]
-        f_tabs += f'<button type="button" class="pvp-ftab" data-pvp-f="{esc(fslug)}" aria-pressed="false"><img src="{crests[sh]}" alt="" width="20" height="20">{esc(fname)}</button>'
-        b_strip = "".join(
-            f'<div class="pvp-bldg"><img src="{bldgs[bk]}" alt="" width="34" height="34" loading="lazy"><div><strong>{esc(bt)}</strong><span>{esc(bd)}</span></div></div>'
-            for bk, bt, bd in fm["bldgs"]
-        )
-        eff_html = ""
-        if fslug == "adeptus-mechanicus":
-            eff_html = (
-                f'<div class="pvp-eff-box">'
-                f'<div class="pvp-eff-bad"><strong>{esc(t_zh("低效：Cogitator Relay（認知中繼器）", "低效：Cogitator Relay（认知中继器）", "Inefficient: Cogitator Relay"))}</strong><span>{esc(t_zh("50 Req 僅 +1 網絡、建築脆弱，僅用於拉線。", "50 Req 仅 +1 网络、建筑脆弱，仅用于拉线。", "50 Req for +1 network only—use solely to bridge gaps."))}</span></div>'
-                f'<div class="pvp-eff-good"><strong>{esc(t_zh("高效：Emanatus Field Generator（靈能場發電機）", "高效：Emanatus Field Generator（灵能场发电机）", "Optimal: Emanatus Field Generator"))}</strong><span>{esc(t_zh("45 Req + 10 Power = +2 網絡＋可駐軍堡壘，效率超過 2 倍！", "45 Req + 10 Power = +2 网络＋可驻军堡垒，效率超过 2 倍！", "45 Req + 10 Power = +2 network + Skitarii bunker (>2x efficiency)."))}</span></div>'
-                f"</div>"
-            )
-        u_grid = "".join(
-            f'<div class="pvp-unit"><img src="{ib}/units/{uk}.jpg" alt="{esc(uen)}" width="56" height="56" loading="lazy">'
-            f'<div class="pvp-unit-meta"><div class="pvp-unit-top"><strong>{esc(ucn)}</strong><span class="pvp-ubadge">{esc(utag)}</span></div>'
-            f'<span class="pvp-unit-en">{esc(uen)}</span><span class="pvp-unit-st">{esc(ust)}</span></div></div>'
-            for uk, ucn, uen, ust, utag in fm["units"]
-        )
-        cards.append(
-            f'<article class="pvp-card faction-{esc(fslug)}" data-pvp-fcard="{esc(fslug)}">'
-            f'<div class="pvp-card-head"><img src="{crests[sh]}" alt="" width="38" height="38"><h3>{esc(fname)}</h3></div>'
-            f'<p><span class="pvp-tag tag-open">{esc(g["lbl_open"])}</span> {esc(f_open)}</p>'
-            f'<div class="pvp-bldg-row">{b_strip}</div>'
-            f'{eff_html}'
-            f'<p class="pvp-trap-line"><span class="pvp-tag tag-trap">{esc(g["lbl_trap"])}</span> {esc(f_trap)}</p>'
-            f'<p><span class="pvp-tag tag-pick">{esc(g["lbl_picks"])}</span> {esc(f_picks)}</p>'
-            f'<div class="pvp-unit-grid">{u_grid}</div>'
-            f"</article>"
-        )
-    f_tabs += "</div>"
-    openings_html = f'{f_tabs}<div class="pvp-stack">{"".join(cards)}</div>'
+    # Faction openings live on the four standalone PvP pages.
+    openings_html = pvp_portal_html(locale)
 
     # 3. Interactive 12-Matchup Picker + 12-Row Table Toggle!
     SHORT_BY_PREFIX = {"SM": "spm", "Orks": "ork", "Necrons": "nec", "AdMech": "adm"}
@@ -4053,6 +3962,16 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
             "plain": plain_text(comp_html),
             "sources_note": comp_note,
         }
+        for faction_slug in PVP_FACTION_SLUGS:
+            faction_html, faction_h2s, faction_title = render_pvp_faction(locale, faction_slug)
+            pages[locale][faction_slug] = {
+                "title": faction_title,
+                "updated": "2026-12-02",
+                "html": faction_html,
+                "h2s": faction_h2s,
+                "plain": plain_text(faction_html),
+                "sources_note": "",
+            }
         codex_html, codex_note, codex_h2s, codex_plain = render_codex(locale, pages, archive)
         pages[locale]["units-codex"] = {
             "title": CODEX_UI[locale]["title"],
@@ -4902,6 +4821,25 @@ def self_check(pages: dict, archive: dict) -> None:
     assert article.count("暫未有實裝的單位平衡改動記錄") == 1
     assert "通用 PVP 營運與熱鍵心法" in comp
     assert "12 組陣營對位起步表" in comp
+    assert "四派系 PvP 專頁" in comp
+    for faction_slug in PVP_FACTION_SLUGS:
+        assert f"{BASE}/zh-Hant/{faction_slug}/" in comp
+        faction_page = (DIST / "zh-Hant" / faction_slug / "index.html").read_text(encoding="utf-8")
+        assert 'class="pvp-switch"' in faction_page
+        assert 'aria-current="page"' in faction_page
+        assert f"{BASE}/zh-Hant/competitive/" in faction_page
+        assert 'id="pvp-identity"' in faction_page and 'id="pvp-build"' in faction_page
+    for loc in LOCALES:
+        side = (DIST / loc / "controls" / "index.html").read_text(encoding="utf-8")
+        play = (DIST / loc / "gameplay-basics" / "index.html").read_text(encoding="utf-8")
+        for faction_slug in PVP_FACTION_SLUGS:
+            assert f"{BASE}/{loc}/{faction_slug}/" in side, (loc, faction_slug)
+            assert f"{BASE}/{loc}/{faction_slug}/" in play, (loc, faction_slug)
+        sitemap = (DIST / "sitemap.xml").read_text(encoding="utf-8")
+        assert f"{ORIGIN}/{loc}/pvp-space-marines/" in sitemap
+        loc_idx = json.loads((DIST / "assets" / f"search-index-{loc}.json").read_text(encoding="utf-8"))
+        urls = {row.get("url") for row in loc_idx}
+        assert f"{BASE}/{loc}/pvp-adeptus-mechanicus/" in urls
     updates_page = (DIST / "zh-Hant" / "official-updates" / "index.html").read_text(encoding="utf-8")
     if has_patch:
         assert "更新說明" in updates_page

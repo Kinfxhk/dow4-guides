@@ -79,7 +79,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 미확인
 
-공개 페이지에는 완전한 오프닝 빌드 순서, 완전한 유닛 상성표, 완전한 단축키 설명서가 없습니다.
+진영별 오프닝, 건물, 주력 유닛은 각 페이지에 있습니다. [스페이스 마린 PvP](pvp-space-marines.md), [오크 PvP](pvp-orks.md), [네크론 PvP](pvp-necrons.md), [아뎁투스 메카니쿠스 PvP](pvp-adeptus-mechanicus.md). 공통 경제, 단축키, 12 매치업은 [경쟁·밸런스](competitive.md). 조작은 [조작 및 단축키](controls.md).
 
 ## 개발자 AMA 보완
 

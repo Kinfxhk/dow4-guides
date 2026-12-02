@@ -1,0 +1,1223 @@
+{
+  "labels": {
+    "zh-Hant": {
+      "switch": "派系 PvP",
+      "overview": "PvP 總覽",
+      "cta": "進入專頁",
+      "portals_lead": "開局、建築、主力單位與避坑已拆成四頁。這一頁保留共通營運、經濟人口、熱鍵與 12 組對位。",
+      "h_identity": "新手教學與核心機制",
+      "h_buildings": "核心建築與科技路線",
+      "h_units": "主力單位與克制定位",
+      "h_build": "標準 Build Order",
+      "h_plan": "實戰打法與避坑",
+      "build_note": "按前期、中期、後期排優先順序。步驟來自 2026 年 10 月封測開局，造價用圖鑑裡的 11/30 Skirmish 表。",
+      "early": "前期 · T1",
+      "mid": "中期 · T2",
+      "late": "後期 · T3",
+      "codex": "本派單位圖鑑",
+      "commanders": "指揮官與裝備",
+      "matchups": "12 組對位",
+      "unit_link": "圖鑑條目",
+      "produced": "生產",
+      "trap": "避坑"
+    },
+    "zh-Hans": {
+      "switch": "阵营 PvP",
+      "overview": "PvP 总览",
+      "cta": "进入专页",
+      "portals_lead": "开局、建筑、主力单位与避坑已拆成四页。这一页保留共通运营、经济人口、热键与 12 组对位。",
+      "h_identity": "新手教学与核心机制",
+      "h_buildings": "核心建筑与科技路线",
+      "h_units": "主力单位与克制定位",
+      "h_build": "标准 Build Order",
+      "h_plan": "实战打法与避坑",
+      "build_note": "按前期、中期、后期排优先顺序。步骤来自 2026 年 10 月封测开局，造价用图鉴里的 11/30 Skirmish 表。",
+      "early": "前期 · T1",
+      "mid": "中期 · T2",
+      "late": "后期 · T3",
+      "codex": "本阵营单位图鉴",
+      "commanders": "指挥官与装备",
+      "matchups": "12 组对位",
+      "unit_link": "图鉴条目",
+      "produced": "生产",
+      "trap": "避坑"
+    },
+    "en": {
+      "switch": "Faction PvP",
+      "overview": "PvP Overview",
+      "cta": "Open guide",
+      "portals_lead": "Openings, buildings, core units, and traps now have their own pages. This page keeps shared macro, economy, hotkeys, and the 12 matchups.",
+      "h_identity": "Beginner guide and core mechanic",
+      "h_buildings": "Key buildings and tech",
+      "h_units": "Core units and matchup roles",
+      "h_build": "Standard build order",
+      "h_plan": "Gameplan and traps",
+      "build_note": "Priorities run early, mid, then late. The steps are the October 2026 closed-beta openings; costs are the Nov 30 Skirmish figures in the codex.",
+      "early": "Early · T1",
+      "mid": "Mid · T2",
+      "late": "Late · T3",
+      "codex": "Faction codex",
+      "commanders": "Commanders and equipment",
+      "matchups": "12 matchups",
+      "unit_link": "Codex entry",
+      "produced": "Built from",
+      "trap": "Trap"
+    },
+    "ja": {
+      "switch": "勢力 PvP",
+      "overview": "PvP 概要",
+      "cta": "ガイドを開く",
+      "portals_lead": "開幕、建築、主力ユニット、失敗パターンは 4 ページに分けました。このページには共通マクロ、経済、ホットキー、12 対面を残します。",
+      "h_identity": "初心者ガイドと中核メカニクス",
+      "h_buildings": "主要建築とテック",
+      "h_units": "主力ユニットと対面役割",
+      "h_build": "標準ビルドオーダー",
+      "h_plan": "実戦プランと失敗パターン",
+      "build_note": "序盤、中盤、終盤の優先順です。手順は 2026 年 10 月のクローズドベータ開幕、コストは図鑑の 11/30 Skirmish 表です。",
+      "early": "序盤 · T1",
+      "mid": "中盤 · T2",
+      "late": "終盤 · T3",
+      "codex": "この勢力の図鑑",
+      "commanders": "指揮官と装備",
+      "matchups": "12 対面",
+      "unit_link": "図鑑項目",
+      "produced": "生産",
+      "trap": "注意"
+    },
+    "ko": {
+      "switch": "진영 PvP",
+      "overview": "PvP 개요",
+      "cta": "가이드 열기",
+      "portals_lead": "오프닝, 건물, 주력 유닛, 함정은 4개 페이지로 나눴습니다. 이 페이지에는 공통 매크로, 경제, 단축키, 12 매치업을 둡니다.",
+      "h_identity": "초보 가이드와 핵심 메커니즘",
+      "h_buildings": "핵심 건물과 테크",
+      "h_units": "주력 유닛과 상성 역할",
+      "h_build": "표준 빌드 오더",
+      "h_plan": "실전 운영과 함정",
+      "build_note": "초반, 중반, 후반 우선순위입니다. 단계는 2026년 10월 클로즈 베타 오프닝이고, 비용은 도감의 11/30 Skirmish 표입니다.",
+      "early": "초반 · T1",
+      "mid": "중반 · T2",
+      "late": "후반 · T3",
+      "codex": "이 진영 도감",
+      "commanders": "지휘관과 장비",
+      "matchups": "12 매치업",
+      "unit_link": "도감 항목",
+      "produced": "생산",
+      "trap": "함정"
+    }
+  },
+  "factions": [
+    {
+      "slug": "pvp-space-marines",
+      "key": "space-marines",
+      "short": "spm",
+      "title": {
+        "zh-Hant": "星際戰士 PvP",
+        "zh-Hans": "星际战士 PvP",
+        "en": "Space Marines PvP",
+        "ja": "Space Marines PvP",
+        "ko": "스페이스 마린 PvP"
+      },
+      "name": {
+        "zh-Hant": "星際戰士",
+        "zh-Hans": "星际战士",
+        "en": "Space Marines",
+        "ja": "Space Marines",
+        "ko": "스페이스 마린"
+      },
+      "playstyle": {
+        "zh-Hant": "精英、昂貴，單對單佔優。先分頭佔點，用 Relay 留住老兵，不要裸衝坦克。",
+        "zh-Hans": "精英、昂贵，单对单占优。先分头占点，用 Relay 留住老兵，不要裸冲坦克。",
+        "en": "Elite and expensive. Split-cap, keep veterans through the Relay, and do not rush tanks blind.",
+        "ja": "精鋭で高価。分担して確保し、Relay で古参を残す。戦車だけの速攻は避ける。",
+        "ko": "정예이고 비싸다. 나눠 점령하고 Relay로 베테랑을 남긴다. 탱크만 급히 뽑지 않는다."
+      },
+      "identity": {
+        "zh-Hant": [
+          "星際戰士是精英派。單位貴，通常單對單佔優。你要做的是升級、在戰場上補員，打不贏就撤，再用 Reserves、Drop Pod 與 Thunderhawk Relay 把人調到下一處。",
+          "核心機制是軌道預備。部隊先在軌道上，用 Drop Pod 落地；Thunderhawk Relay 可以再把他們調走，大圖尤其有用。Infiltrators 與 Eliminators 保持距離時可隱形：一隊佔點，一隊狙擊。",
+          "官方對敵寫得很直：把他們分散到多線、打消耗、切斷 Power。自己開局也要守住電力點，不要反過來被切電。"
+        ],
+        "zh-Hans": [
+          "星际战士是精英派。单位贵，通常单对单占优。要做的是升级、在战场上补员，打不赢就撤，再用 Reserves、Drop Pod 与 Thunderhawk Relay 把人调到下一处。",
+          "核心机制是轨道预备。部队先在轨道上，用 Drop Pod 落地；Thunderhawk Relay 可以再把他们调走，大图尤其有用。Infiltrators 与 Eliminators 保持距离时可隐形：一队占点，一队狙击。",
+          "官方对敌写得很直：把他们分散到多线、打消耗、切断 Power。自己开局也要守住电力点，不要反过来被切电。"
+        ],
+        "en": [
+          "Space Marines are the elite faction. Squads are expensive and usually win the straight fight. Upgrade, reinforce on the field, retreat when the trade is bad, then move with Reserves, Drop Pods, and the Thunderhawk Relay.",
+          "The core mechanic is orbital reserve. Squads start in orbit and land by Drop Pod. A Thunderhawk Relay can move them again, which matters on large maps. Infiltrators and Eliminators stay stealthed at range: one caps, one snipes.",
+          "Official counterplay is blunt: stretch them across fights, trade efficiently, and cut Power. Hold your own Power points or the same plan gets used on you."
+        ],
+        "ja": [
+          "Space Marines は精鋭です。部隊は高く、正面の撃ち合いでは有利になりやすい。強化し、戦場で補充し、不利なら撤退して、Reserves、Drop Pod、Thunderhawk Relay で次の地点へ運ぶ。",
+          "中核は軌道予備です。部隊は軌道から Drop Pod で降り、Thunderhawk Relay で再配置できます。広いマップほど効きます。Infiltrators と Eliminators は距離を保てば隠密のままです。一方が確保し、一方が狙撃します。",
+          "公式の対敵は明確です。戦線を分散させ、消耗させ、Power を断つ。自分の Power 地点も同じように守る必要があります。"
+        ],
+        "ko": [
+          "스페이스 마린은 정예 진영입니다. 분대는 비싸고, 정면 교전에서는 보통 이깁니다. 업그레이드하고, 전장에서 보충하고, 교환이 나쁘면 후퇴한 뒤 Reserves, Drop Pod, Thunderhawk Relay로 다음 지점으로 옮깁니다.",
+          "핵심은 궤도 예비입니다. 분대는 궤도에서 Drop Pod로 내리고, Thunderhawk Relay로 다시 배치합니다. 큰 맵에서 특히 강합니다. Infiltrators와 Eliminators는 거리를 유지하면 은폐 상태입니다. 한 분대는 점령, 한 분대는 저격입니다.",
+          "공식 대처는 분명합니다. 교전을 여러 곳으로 분산시키고, 소모전으로 끌고, Power를 끊습니다. 자기 Power 지점도 같은 방식으로 지켜야 합니다."
+        ]
+      },
+      "buildings": [
+        {
+          "icon": "spm_barracks",
+          "name": {
+            "zh-Hant": "戰團聖堂兵營 Chapel Barracks",
+            "zh-Hans": "战团圣堂兵营 Chapel Barracks",
+            "en": "Chapel Barracks",
+            "ja": "Chapel Barracks",
+            "ko": "Chapel Barracks"
+          },
+          "role": {
+            "zh-Hant": "300 Req。解鎖主力步兵，也是 Take and Hold 的起點。",
+            "zh-Hans": "300 Req。解锁主力步兵，也是 Take and Hold 的起点。",
+            "en": "300 Req. Unlocks core infantry and the Take and Hold branch.",
+            "ja": "300 Req。主力歩兵と Take and Hold の分岐点。",
+            "ko": "300 Req. 주력 보병과 Take and Hold 분기."
+          }
+        },
+        {
+          "icon": "spm_relay",
+          "name": {
+            "zh-Hant": "雷鷹中繼站 Thunderhawk Relay",
+            "zh-Hans": "雷鹰中继站 Thunderhawk Relay",
+            "en": "Thunderhawk Relay",
+            "ja": "Thunderhawk Relay",
+            "ko": "Thunderhawk Relay"
+          },
+          "role": {
+            "zh-Hant": "免費補滿小隊，並把老兵等級留在場上。",
+            "zh-Hans": "免费补满小队，并把老兵等级留在场上。",
+            "en": "Free squad refill that keeps veteran ranks on the field.",
+            "ja": "無料で分隊を満たし、古参ランクを場に残す。",
+            "ko": "분대를 무료로 채우고 베테랑 등급을 전장에 남긴다."
+          }
+        }
+      ],
+      "tech": {
+        "zh-Hant": [
+          "開局二選一：早建 Chapel Barracks，研究 Take and Hold（佔點 +100%）；或先把 Auspex Shrine 升到 Lv2，在必守點架砲塔。",
+          "補給有兩種封測習慣。DOWC 用自動補員。BlueInferno 用 Thunderhawk Relay 免費補滿，老兵不會被換掉。",
+          "兩座 Tarantula 的造價約等於一隊 Intercessors。砲塔只放必守點。Outriders 進不了 Reserve／Relay，要另外手動補。"
+        ],
+        "zh-Hans": [
+          "开局二选一：早建 Chapel Barracks，研究 Take and Hold（占点 +100%）；或先把 Auspex Shrine 升到 Lv2，在必守点架炮塔。",
+          "补给有两种封测习惯。DOWC 用自动补员。BlueInferno 用 Thunderhawk Relay 免费补满，老兵不会被换掉。",
+          "两座 Tarantula 的造价约等于一队 Intercessors。炮塔只放必守点。Outriders 进不了 Reserve／Relay，要另外手动补。"
+        ],
+        "en": [
+          "After the opener, branch. Chapel Barracks into Take and Hold (+100% capture speed), or Auspex Shrine Lv2 and turrets on points you must hold.",
+          "Two beta habits for refills: DOWC used auto-reinforce. BlueInferno used the Thunderhawk Relay so free refills kept veteran ranks.",
+          "Two Tarantula turrets cost about one Intercessor squad. Save them for must-hold points. Outriders cannot enter Reserve or the Relay, so reinforce them by hand."
+        ],
+        "ja": [
+          "開幕の分岐は二つ。Chapel Barracks で Take and Hold（確保速度 +100%）か、Auspex Shrine Lv2 で必須地点に砲塔を置く。",
+          "補充の封測習慣は二つ。DOWC は自動補充。BlueInferno は Thunderhawk Relay の無料補充で古参を残した。",
+          "Tarantula 二基は Intercessors 一隊ぶんに近い。砲塔は死守地点だけ。Outriders は Reserve にも Relay にも入れないので、手で補充する。"
+        ],
+        "ko": [
+          "오프닝 뒤 갈림길. Chapel Barracks에서 Take and Hold(점령 속도 +100%), 또는 Auspex Shrine Lv2와 필수 지점 포탑.",
+          "보충 습관은 둘. DOWC는 자동 보충. BlueInferno는 Thunderhawk Relay의 무료 보충으로 베테랑을 남겼다.",
+          "Tarantula 두 기는 Intercessors 한 분대 값에 가깝다. 포탑은 반드시 지킬 지점에만. Outriders는 Reserve와 Relay에 들어가지 않으니 손으로 보충한다."
+        ]
+      },
+      "units": [
+        {"id": "ezrael", "img": "ezrael", "tag": {"zh-Hant": "首選", "zh-Hans": "首选", "en": "First pick", "ja": "第一候補", "ko": "1순위"}},
+        {"id": "infiltrators-eliminators", "img": "spm-infiltrator", "tag": {"zh-Hant": "開局", "zh-Hans": "开局", "en": "Opener", "ja": "開幕", "ko": "오프닝"}},
+        {"id": "spm-outrider", "img": "spm-outrider", "tag": {"zh-Hant": "機動", "zh-Hans": "机动", "en": "Raid", "ja": "機動", "ko": "기동"}},
+        {"id": "spm-intercessor", "img": "spm-intercessor", "tag": {"zh-Hant": "線列", "zh-Hans": "线列", "en": "Line", "ja": "戦列", "ko": "전열"}},
+        {"id": "spm-eradicator", "img": "spm-eradicator", "tag": {"zh-Hant": "反甲", "zh-Hans": "反甲", "en": "Anti-armour", "ja": "対装甲", "ko": "대차량"}},
+        {"id": "spm-bladeguard", "img": "spm-bladeguard", "tag": {"zh-Hant": "前線", "zh-Hans": "前线", "en": "Front", "ja": "前線", "ko": "전선"}},
+        {"id": "spm-repulsor", "img": "spm-repulsor", "tag": {"zh-Hant": "後期", "zh-Hans": "后期", "en": "Late", "ja": "終盤", "ko": "후반"}}
+      ],
+      "build": {
+        "early": {
+          "zh-Hant": [
+            "第一隊出 Infiltrators。封測 1v1 裡，除了 Scarabs，其他開局單位都打得過。",
+            "立刻補第二隊，兩隊分頭佔點。不要把人黏在同一條路上。",
+            "只升級守得住的資源點。頭 5 分鐘是出兵還是升級，共通規則在 PvP 總覽。"
+          ],
+          "zh-Hans": [
+            "第一队出 Infiltrators。封测 1v1 里，除了 Scarabs，其他开局单位都打得过。",
+            "立刻补第二队，两队分头占点。不要把人黏在同一条路上。",
+            "只升级守得住的资源点。前 5 分钟是出兵还是升级，共通规则在 PvP 总览。"
+          ],
+          "en": [
+            "Open Infiltrators. In closed-beta 1v1s they beat every other opener except Scarabs.",
+            "Add a second squad and split the caps. Do not walk both squads down the same lane.",
+            "Upgrade only the points you can hold. The first-five-minute units-versus-upgrades call is on the PvP overview."
+          ],
+          "ja": [
+            "初手は Infiltrators。封測の 1v1 では Scarabs 以外の開幕ユニットに勝っていた。",
+            "すぐに二隊目を出し、分担して確保する。同じ道に二隊を並べない。",
+            "守れる資源地点だけを強化する。最初の 5 分の判断は PvP 概要にある。"
+          ],
+          "ko": [
+            "첫 분대는 Infiltrators. 클로즈 베타 1v1에서 Scarabs를 뺀 다른 오프닝을 이겼다.",
+            "바로 둘째 분대를 내고 점령을 나눈다. 두 분대를 같은 길에 붙이지 않는다.",
+            "지킬 수 있는 자원 지점만 업그레이드한다. 첫 5분의 판단은 PvP 개요에 있다."
+          ]
+        },
+        "mid": {
+          "zh-Hant": [
+            "分支 A：Chapel Barracks 研究 Take and Hold，佔點速度 +100%，適合你已經站得住的點。",
+            "分支 B：Auspex Shrine Lv2，砲塔只蓋在必守點。",
+            "早出 Chaplain Ezrael，搭配 1 至 2 隊 Outriders。封測裡每場都早出指揮官的人，勝率明顯更高。",
+            "補員走 Relay，把老兵留在場上。Outriders 要另外手動補。"
+          ],
+          "zh-Hans": [
+            "分支 A：Chapel Barracks 研究 Take and Hold，占点速度 +100%，适合你已经站得住的点。",
+            "分支 B：Auspex Shrine Lv2，炮塔只盖在必守点。",
+            "早出 Chaplain Ezrael，搭配 1 至 2 队 Outriders。封测里每场都早出指挥官的人，胜率明显更高。",
+            "补员走 Relay，把老兵留在场上。Outriders 要另外手动补。"
+          ],
+          "en": [
+            "Branch A: Chapel Barracks and Take and Hold (+100% capture) once the points are actually yours.",
+            "Branch B: Auspex Shrine Lv2. Turrets only on points you cannot afford to lose.",
+            "Field Chaplain Ezrael early with one or two Outrider squads. Beta notes had a much higher win rate when the commander was out every game.",
+            "Refill through the Relay so veterans stay. Reinforce Outriders manually."
+          ],
+          "ja": [
+            "分岐 A：地点を保てるなら Chapel Barracks で Take and Hold（確保 +100%）。",
+            "分岐 B：Auspex Shrine Lv2。砲塔は失えない地点だけ。",
+            "Chaplain Ezrael を早く出し、Outriders を 1～2 隊付ける。封測では毎試合指揮官を早く出した側の勝率がはっきり高かった。",
+            "補充は Relay で古参を残す。Outriders は手で補う。"
+          ],
+          "ko": [
+            "갈래 A: 지점을 지킬 수 있으면 Chapel Barracks에서 Take and Hold(점령 +100%).",
+            "갈래 B: Auspex Shrine Lv2. 포탑은 잃으면 안 되는 지점에만.",
+            "Chaplain Ezrael을 일찍 내고 Outriders 1~2분대를 붙인다. 베타에서는 매 경기 지휘관을 일찍 낸 쪽의 승률이 뚜렷이 높았다.",
+            "보충은 Relay로 베테랑을 남긴다. Outriders는 손으로 보충한다."
+          ]
+        },
+        "late": {
+          "zh-Hant": [
+            "前線交給 Bladeguard，裝甲交給 Eradicators。Faraam 把 Bladeguard 放在自己名單的最高一檔，Repulsor Executioner 當後期火炮。",
+            "BlueInferno 的名單不同：Outriders、Infiltrators、Eradicators。兩位沒有共同的 S 級單位，按對手選，不要照抄單一梯隊。",
+            "不要裸衝坦克。封測裡衝坦克的星際戰士幾乎站不住，線上局多在 10 至 15 分鐘結束。",
+            "對 Orks 短打即撤，不要長纏幫對方堆 Waaagh!。對 Necrons 持續施壓，並盡量在 Power Matrix 外打。對 AdMech 早拆發電機與 Sensorium。"
+          ],
+          "zh-Hans": [
+            "前线交给 Bladeguard，装甲交给 Eradicators。Faraam 把 Bladeguard 放在自己名单的最高一档，Repulsor Executioner 当后期火炮。",
+            "BlueInferno 的名单不同：Outriders、Infiltrators、Eradicators。两位没有共同的 S 级单位，按对手选，不要照抄单一梯队。",
+            "不要裸冲坦克。封测里冲坦克的星际战士几乎站不住，线上局多在 10 至 15 分钟结束。",
+            "对 Orks 短打即撤，不要长缠帮对方堆 Waaagh!。对 Necrons 持续施压，并尽量在 Power Matrix 外打。对 AdMech 早拆发电机与 Sensorium。"
+          ],
+          "en": [
+            "Bladeguard holds the front. Eradicators answer armour. Faraam put Bladeguard at the top of his list and used the Repulsor Executioner as the late gun.",
+            "BlueInferno's list was different: Outriders, Infiltrators, Eradicators. The two testers shared no Space Marine S-tier pick, so choose for the matchup.",
+            "Do not rush tanks with nothing in front of them. Tank-rushing Space Marines lost repeatedly in beta. Typical games ended in 10 to 15 minutes.",
+            "Versus Orks, take the short fight and leave. A long brawl feeds Waaagh!. Versus Necrons, keep pressure and fight off the Power Matrix. Versus AdMech, kill generators and Sensoriums early."
+          ],
+          "ja": [
+            "前線は Bladeguard、装甲は Eradicators。Faraam は Bladeguard を最上位に置き、Repulsor Executioner を終盤の砲にした。",
+            "BlueInferno の名单は別物で、Outriders、Infiltrators、Eradicators。二人に共通の S 評価はなく、対面で選ぶ。",
+            "戦車だけを急がない。封測で戦車速攻の Space Marines はほぼ負け、対局は 10～15 分で終わることが多かった。",
+            "対 Orks は短く当てて引く。長い乱戦は Waaagh! を渡す。対 Necrons は圧をかけ、Power Matrix の外で戦う。対 AdMech は発電機と Sensorium を早く壊す。"
+          ],
+          "ko": [
+            "전선은 Bladeguard, 장갑은 Eradicators. Faraam은 Bladeguard를 자기 목록 최상위에 두고 Repulsor Executioner를 후반 포로 썼다.",
+            "BlueInferno의 목록은 달랐다. Outriders, Infiltrators, Eradicators. 둘에게 공통 S 등급 유닛은 없으니 상대에 맞춰 고른다.",
+            "탱크만 급히 뽑지 않는다. 베타에서 탱크 러시 스페이스 마린은 거의 졌고, 경기는 10~15분에 끝나는 경우가 많았다.",
+            "오크에게는 짧게 붙고 빠진다. 긴 난전은 Waaagh!를 준다. 네크론에게는 압박을 유지하고 Power Matrix 밖에서 싸운다. 메카니쿠스에게는 발전기와 Sensorium을 일찍 부순다."
+          ]
+        }
+      },
+      "plan": {
+        "zh-Hant": [
+          "貴的小隊不要耗死。R 連按兩次是撤退加速，打不贏就走，Backspace 拉回主堡看電力與生產。三個共通熱鍵在 PvP 總覽。",
+          "地圖控制來自佔點與調動，不是來自滿圖砲塔。Relay 讓你把老兵送到下一場，而不是在虧的交換裡補新人。",
+          "Ezrael 跟 Ravenwing 摩托一起打。1 至 2 隊 Outriders 是封測裡跟他最合的搭配，用來切後排與 Power，不是拿去跟重裝步兵對磨。"
+        ],
+        "zh-Hans": [
+          "贵的小队不要耗死。R 连按两次是撤退加速，打不赢就走，Backspace 拉回主堡看电力与生产。三个共通热键在 PvP 总览。",
+          "地图控制来自占点与调动，不是来自满图炮塔。Relay 让你把老兵送到下一场，而不是在亏的交换里补新人。",
+          "Ezrael 跟 Ravenwing 摩托一起打。1 至 2 队 Outriders 是封测里跟他最合的搭配，用来切后排与 Power，不是拿去跟重装步兵对磨。"
+        ],
+        "en": [
+          "Do not grind expensive squads to zero. Double-tap R to sprint the retreat, and Backspace when you need the HQ. The three shared hotkeys are on the PvP overview.",
+          "Map control comes from caps and redeploy, not from turrets on every point. The Relay moves veterans to the next fight instead of replacing them with fresh models in a losing trade.",
+          "Ezrael fights with the Ravenwing bikes. One or two Outrider squads were the beta pairing: they raid the back line and Power, they do not grind heavy infantry."
+        ],
+        "ja": [
+          "高い分隊を削り切らない。R の二度押しで撤退を加速し、本拠が必要なら Backspace。三つの共通ホットキーは PvP 概要にある。",
+          "マップ支配は確保と再配置であって、全域砲塔ではない。Relay は負け交換で新人を足すためではなく、古参を次の戦いに運ぶ。",
+          "Ezrael は Ravenwing のバイクと動く。Outriders 1～2 隊が封測の組み合わせで、後衛と Power を叩く。重歩兵との消耗には使わない。"
+        ],
+        "ko": [
+          "비싼 분대를 끝까지 갈지 않는다. R을 두 번 눌러 후퇴를 가속하고, 본진이 필요하면 Backspace. 공통 단축키 셋은 PvP 개요에 있다.",
+          "맵 장악은 점령과 재배치에서 온다. 모든 지점에 포탑을 꽂는 방식이 아니다. Relay는 손해 교환에 신병을 채우는 도구가 아니라, 베테랑을 다음 교전으로 옮긴다.",
+          "Ezrael은 Ravenwing 바이크와 움직인다. Outriders 1~2분대가 베타 조합이다. 후방과 Power를 친다. 중보병과 소모전을 하지 않는다."
+        ]
+      },
+      "traps": {
+        "zh-Hant": [
+          "裸衝 Repulsor 或其他後期載具。前期步兵還在場上時，坦克不是全面上位替代。",
+          "砲塔蓋太多。兩座 Tarantula 就吃掉一隊 Intercessors 的資源。",
+          "Outriders 當普通步兵補。他們進不了 Reserve／Relay，斷了就得手動補，否則機動就沒了。"
+        ],
+        "zh-Hans": [
+          "裸冲 Repulsor 或其他后期载具。前期步兵还在场上时，坦克不是全面上位替代。",
+          "炮塔盖太多。两座 Tarantula 就吃掉一队 Intercessors 的资源。",
+          "Outriders 当普通步兵补。他们进不了 Reserve／Relay，断了就得手动补，否则机动就没了。"
+        ],
+        "en": [
+          "Rushing a Repulsor or another late vehicle with no army in front of it. Late armour is not a flat upgrade over the infantry that is already winning the map.",
+          "Turrets everywhere. Two Tarantulas spend about one Intercessor squad.",
+          "Treating Outriders like line infantry. They cannot use Reserve or the Relay. If they die and you do not reinforce by hand, the raid tool is gone."
+        ],
+        "ja": [
+          "前に軍隊がない Repulsor や終盤車両の速攻。終盤の装甲は、すでにマップを取っている歩兵の上位互換ではない。",
+          "砲塔の置きすぎ。Tarantula 二基で Intercessors 一隊ぶんを使う。",
+          "Outriders を通常歩兵のように補充すること。Reserve にも Relay にも入れない。落ちたまま手で補わないと、襲撃手段がなくなる。"
+        ],
+        "ko": [
+          "앞에 군대 없이 Repulsor나 후반 차량을 급히 뽑는 것. 후반 장갑은 이미 맵을 먹는 보병의 상위 호환이 아니다.",
+          "포탑을 너무 많이 짓는 것. Tarantula 두 기면 Intercessors 한 분대 값이다.",
+          "Outriders를 일반 보병처럼 보충하는 것. Reserve와 Relay에 들어가지 않는다. 죽고 손으로 안 채우면 기습 수단이 사라진다."
+        ]
+      }
+    },
+    {
+      "slug": "pvp-orks",
+      "key": "orks",
+      "short": "ork",
+      "title": {
+        "zh-Hant": "歐克獸人 PvP",
+        "zh-Hans": "欧克兽人 PvP",
+        "en": "Orks PvP",
+        "ja": "Orks PvP",
+        "ko": "오크 PvP"
+      },
+      "name": {
+        "zh-Hant": "歐克獸人",
+        "zh-Hans": "欧克兽人",
+        "en": "Orks",
+        "ja": "Orks",
+        "ko": "오크"
+      },
+      "playstyle": {
+        "zh-Hant": "便宜人海往前壓。Gretchin 搶點，Waaagh! 見頂就收割，Slugga／Shoota 只負責卡位。",
+        "zh-Hans": "便宜人海往前压。Gretchin 抢点，Waaagh! 见顶就收割，Slugga／Shoota 只负责卡位。",
+        "en": "Cheap bodies, constant pressure. Gretchin cap, cash the Waaagh! at the peak, and keep Sluggas and Shootas as a screen.",
+        "ja": "安い数で押し続ける。Gretchin で確保し、Waaagh! の頂点で刈る。Slugga／Shoota は壁役。",
+        "ko": "싼 머릿수로 민다. Gretchin으로 점령하고 Waaagh! 정점에서 끝낸다. Slugga／Shoota는 막이용."
+      },
+      "identity": {
+        "zh-Hant": [
+          "歐克是人海派，打法是不停往前壓。單個單位，尤其遠程，不是強項。建築有武裝，但也比較好拆。可自建掩體。",
+          "核心是 Waaagh!。它像能量槽，按場上 Ork 數量與擊殺填充，可以主動觸發，讓戰鬥單位進入更強狀態。時機比無腦開重要。Stratagems 跟隨 Waaagh! 等級免費解鎖，冷卻好了就放；其他三派要花 Command Points。",
+          "單位和建築都便宜。拿不定主意時，多起建築，並計劃下一次擴張。分散基地、多建 Waaagh! Banners，比把錢堆在一隊遠程上有用。"
+        ],
+        "zh-Hans": [
+          "欧克是人海派，打法是不停往前压。单个单位，尤其远程，不是强项。建筑有武装，但也比较好拆。可自建掩体。",
+          "核心是 Waaagh!。它像能量槽，按场上 Ork 数量与击杀填充，可以主动触发，让战斗单位进入更强状态。时机比无脑开重要。Stratagems 跟随 Waaagh! 等级免费解锁，冷却好了就放；其他三阵营要花 Command Points。",
+          "单位和建筑都便宜。拿不定主意时，多起建筑，并计划下一次扩张。分散基地、多建 Waaagh! Banners，比把钱堆在一队远程上有用。"
+        ],
+        "en": [
+          "Orks are the swarm. The plan is constant forward pressure. A single model, especially a ranged one, is not the strength. Buildings shoot back, and they are also easier to knock down. Orks can build their own cover.",
+          "The core is Waaagh!. It fills from Orks on the field and from kills, and you trigger it so fighting units hit a stronger state. Timing matters more than popping it on cooldown for no fight. Stratagems unlock for free with Waaagh! tier and are cast when ready. The other three factions spend Command Points.",
+          "Units and buildings are cheap. If you are unsure, build more and plan the next expand. Spread the base and add Waaagh! Banners. That does more than parking the bank in one ranged squad."
+        ],
+        "ja": [
+          "Orks は数で押し続ける勢力です。単体、とくに射撃は強みではありません。建物は武装していますが、壊されやすい。掩体も自前で作れます。",
+          "中核は Waaagh! です。場にいる Ork の数とキルで溜まり、自分で発動して戦闘ユニットを強い状態にします。空打ちよりタイミングが大事です。Stratagems は Waaagh! 段階で無料解禁され、クールダウンが終われば使えます。他の三勢力は Command Points を消費します。",
+          "ユニットも建物も安い。迷ったら建物を増やし、次の拡張を用意する。拠点を分散し、Waaagh! Banners を増やす方が、遠距離一隊に資源を積むより効きます。"
+        ],
+        "ko": [
+          "오크는 머릿수로 계속 미는 진영입니다. 단일 유닛, 특히 원거리는 강점이 아닙니다. 건물에 무장이 있지만 부수기도 쉽습니다. 엄폐도 직접 짓습니다.",
+          "핵심은 Waaagh!입니다. 필드 위 오크 수와 처치로 차고, 직접 발동해 전투 유닛을 더 강한 상태로 만듭니다. 무조건 켜기보다 타이밍이 중요합니다. Stratagems는 Waaagh! 단계로 무료 해금되고, 쿨이 끝나면 씁니다. 나머지 세 진영은 Command Points를 씁니다.",
+          "유닛과 건물이 쌉니다. 고민되면 건물을 더 짓고 다음 확장을 준비합니다. 기지를 분산하고 Waaagh! Banners를 늘리는 편이, 원거리 한 분대에 자원을 몰아주는 것보다 낫습니다."
+        ]
+      },
+      "buildings": [
+        {
+          "icon": "ork_snagga",
+          "name": {
+            "zh-Hant": "野獸獵手小屋 Beast Snagga Hut",
+            "zh-Hans": "野兽猎手小屋 Beast Snagga Hut",
+            "en": "Beast Snagga Hut",
+            "ja": "Beast Snagga Hut",
+            "ko": "Beast Snagga Hut"
+          },
+          "role": {
+            "zh-Hant": "免費 'Ard 護甲，罩住全步兵。Beast Snagga、Squighog、Weirdboy 從這裡出。",
+            "zh-Hans": "免费 'Ard 护甲，罩住全步兵。Beast Snagga、Squighog、Weirdboy 从这里出。",
+            "en": "Free 'Ard armour for the Boyz. Beast Snaggas, Squighogs, and the Weirdboy come from here.",
+            "ja": "歩兵全体に無料の 'Ard 装甲。Beast Snagga、Squighog、Weirdboy の生産元。",
+            "ko": "보병 전체에 무료 'Ard 장갑. Beast Snagga, Squighog, Weirdboy의 생산 건물."
+          }
+        },
+        {
+          "icon": "ork_fort",
+          "name": {
+            "zh-Hant": "小子堡壘 Boyz Fort",
+            "zh-Hans": "小子堡垒 Boyz Fort",
+            "en": "Boyz Fort",
+            "ja": "Boyz Fort",
+            "ko": "Boyz Fort"
+          },
+          "role": {
+            "zh-Hant": "研究 Dead 'Ard 與 More Dakka。Stormboyz、Slugga、Shoota 從這裡出。",
+            "zh-Hans": "研究 Dead 'Ard 与 More Dakka。Stormboyz、Slugga、Shoota 从这里出。",
+            "en": "Dead 'Ard and More Dakka. Stormboyz, Sluggas, and Shootas come from here.",
+            "ja": "Dead 'Ard と More Dakka。Stormboyz、Slugga、Shoota の生産元。",
+            "ko": "Dead 'Ard와 More Dakka. Stormboyz, Slugga, Shoota의 생산 건물."
+          }
+        }
+      ],
+      "tech": {
+        "zh-Hant": [
+          "路線 A（DOWC）：Gretchin 先佔 1 個徵用點再起樓。Shoota 打遠程，Slugga 纏住敵方射擊單位。",
+          "路線 B（DB）：3 至 4 隊 Gretchin 搶圖，接著直起 Beast Snagga Hut。滿 Waaagh! 前留下約 1000 Req。",
+          "前期優先 Mek 配載具。封測裡 Deff Dread 進場偏慢，容易倒。Slugga／Shoota 維持費高、存 Waaagh! 慢，只做卡位和消耗。"
+        ],
+        "zh-Hans": [
+          "路线 A（DOWC）：Gretchin 先占 1 个征用点再起楼。Shoota 打远程，Slugga 缠住敌方射击单位。",
+          "路线 B（DB）：3 至 4 队 Gretchin 抢图，接着直起 Beast Snagga Hut。满 Waaagh! 前留下约 1000 Req。",
+          "前期优先 Mek 配载具。封测里 Deff Dread 进场偏慢，容易倒。Slugga／Shoota 维持费高、存 Waaagh! 慢，只做卡位和消耗。"
+        ],
+        "en": [
+          "Line A (DOWC): a Gretchin squad caps one Requisition point before you build. Shootas shoot, Sluggas tie up enemy guns.",
+          "Line B (DB): three or four Gretchin squads take the map, then go straight to a Beast Snagga Hut. Bank about 1000 Req before Waaagh! peaks.",
+          "Pair a Mek with vehicles before a Deff Dread. The dread came online too late in beta and fell over. Sluggas and Shootas have high upkeep and slow Waaagh! gain. Use them as a screen, not as the damage."
+        ],
+        "ja": [
+          "路線 A（DOWC）：Gretchin が徴用地点を 1 つ確保してから建物を置く。Shoota が撃ち、Slugga が敵の射撃を縛る。",
+          "路線 B（DB）：Gretchin 3～4 隊でマップを取り、そのまま Beast Snagga Hut へ。Waaagh! が頂点に達する前に約 1000 Req を残す。",
+          "序盤は Mek と車両を優先する。封測の Deff Dread は登場が遅く、倒れやすかった。Slugga／Shoota は維持費が高く Waaagh! も遅い。壁と消耗に使う。"
+        ],
+        "ko": [
+          "노선 A(DOWC): Gretchin이 징용 지점 1개를 점령한 뒤 건물을 올린다. Shoota가 쏘고 Slugga가 적 사격을 붙잡는다.",
+          "노선 B(DB): Gretchin 3~4분대로 맵을 먹고 바로 Beast Snagga Hut. Waaagh!가 정점에 닿기 전에 약 1000 Req를 남긴다.",
+          "초반에는 Mek과 차량을 우선한다. 베타의 Deff Dread는 등장이 늦어 잘 쓰러졌다. Slugga／Shoota는 유지비가 높고 Waaagh!도 느리다. 막이와 소모용이다."
+        ]
+      },
+      "units": [
+        {"id": "ork-gretchin", "img": "ork-gretchin", "tag": {"zh-Hant": "搶點", "zh-Hans": "抢点", "en": "Cap", "ja": "確保", "ko": "점령"}},
+        {"id": "ork-beastboss-squigosaur", "img": "ork-beastboss-squigosaur", "tag": {"zh-Hant": "指揮官", "zh-Hans": "指挥官", "en": "Commander", "ja": "指揮官", "ko": "지휘관"}},
+        {"id": "ork-beast-snagga-boyz", "img": "ork-beast-snagga-boyz", "tag": {"zh-Hant": "主力", "zh-Hans": "主力", "en": "Core", "ja": "主力", "ko": "주력"}},
+        {"id": "ork-squighog-boyz", "img": "ork-squighog-boyz", "tag": {"zh-Hant": "切電", "zh-Hans": "切电", "en": "Raid", "ja": "電力切断", "ko": "전력 절단"}},
+        {"id": "ork-stormboyz", "img": "ork-stormboyz", "tag": {"zh-Hant": "突進", "zh-Hans": "突进", "en": "Dive", "ja": "突入", "ko": "돌격"}},
+        {"id": "ork-mekboy", "img": "ork-mekboy", "tag": {"zh-Hant": "維修", "zh-Hans": "维修", "en": "Repair", "ja": "修理", "ko": "수리"}},
+        {"id": "ork-gunwagon", "img": "ork-gunwagon", "tag": {"zh-Hant": "重甲", "zh-Hans": "重甲", "en": "Heavy", "ja": "重装甲", "ko": "중장갑"}},
+        {"id": "ork-wurrboy", "img": "ork-wurrboy", "tag": {"zh-Hant": "範圍", "zh-Hans": "范围", "en": "AoE", "ja": "範囲", "ko": "광역"}}
+      ],
+      "build": {
+        "early": {
+          "zh-Hant": [
+            "Gretchin 是 50 Req 的搶點與建造工具，不是輸出。先用他們佔徵用點。",
+            "路線 A：佔下 1 個徵用點再起樓，Shoota 輸出，Slugga 纏射擊單位。",
+            "路線 B：3 至 4 隊 Gretchin 把圖鋪開，然後直奔 Beast Snagga Hut。"
+          ],
+          "zh-Hans": [
+            "Gretchin 是 50 Req 的抢点与建造工具，不是输出。先用他们占征用点。",
+            "路线 A：占下 1 个征用点再起楼，Shoota 输出，Slugga 缠射击单位。",
+            "路线 B：3 至 4 队 Gretchin 把图铺开，然后直奔 Beast Snagga Hut。"
+          ],
+          "en": [
+            "Gretchin are the 50 Req cap-and-build tool, not the damage. They take the first Requisition point.",
+            "Line A: cap one point, then build. Shootas deal the ranged damage. Sluggas tie up guns.",
+            "Line B: three or four Gretchin squads spread across the map, then go straight to the Beast Snagga Hut."
+          ],
+          "ja": [
+            "Gretchin は 50 Req の確保と建設要員で、火力ではない。最初の徴用地点は彼らに取らせる。",
+            "路線 A：地点を 1 つ確保してから建築。Shoota が撃ち、Slugga が射撃を縛る。",
+            "路線 B：Gretchin 3～4 隊でマップを広げ、そのまま Beast Snagga Hut へ行く。"
+          ],
+          "ko": [
+            "Gretchin은 50 Req짜리 점령·건설 도구다. 화력이 아니다. 첫 징용 지점은 이들이 먹는다.",
+            "노선 A: 지점 1개를 점령한 뒤 건설. Shoota가 쏘고 Slugga가 사격을 붙잡는다.",
+            "노선 B: Gretchin 3~4분대로 맵을 펼친 뒤 바로 Beast Snagga Hut로 간다."
+          ]
+        },
+        "mid": {
+          "zh-Hant": [
+            "路線 A：5 分鐘前把 Waaagh! 推到能解鎖 Stormboyz 與 Meganobz。",
+            "路線 B：見頂前留下約 1000 Req，小屋的 'Ard 護甲先罩上步兵。",
+            "早出騎 Squigosaur 的 Beastboss。封測評級最高，操作要求高，可全圖空投 Squighog。",
+            "Mek 跟著載具走。Deff Dread 先放著，等 Waaagh! 與維修都在再考慮。"
+          ],
+          "zh-Hans": [
+            "路线 A：5 分钟前把 Waaagh! 推到能解锁 Stormboyz 与 Meganobz。",
+            "路线 B：见顶前留下约 1000 Req，小屋的 'Ard 护甲先罩上步兵。",
+            "早出骑 Squigosaur 的 Beastboss。封测评级最高，操作要求高，可全图空投 Squighog。",
+            "Mek 跟着载具走。Deff Dread 先放着，等 Waaagh! 与维修都在再考虑。"
+          ],
+          "en": [
+            "Line A: push Waaagh! far enough for Stormboyz and Meganobz before the five-minute mark.",
+            "Line B: keep about 1000 Req in the bank before the peak, and get the hut's free 'Ard armour onto the Boyz.",
+            "Field the Beastboss on Squigosaur early. Beta rated him the top Ork commander. He is demanding, and he can drop Squighogs anywhere on the map.",
+            "Keep a Mek with the vehicles. Leave the Deff Dread until Waaagh! and repairs are both online."
+          ],
+          "ja": [
+            "路線 A：5 分までに Stormboyz と Meganobz が解禁されるところまで Waaagh! を押し上げる。",
+            "路線 B：頂点の前に約 1000 Req を残し、小屋の無料 'Ard 装甲を歩兵にかける。",
+            "Squigosaur の Beastboss を早く出す。封測評価は最高。操作量は多く、マップ全域に Squighog を投下できる。",
+            "Mek は車両と一緒に動かす。Deff Dread は Waaagh! と修理が揃ってから。"
+          ],
+          "ko": [
+            "노선 A: 5분 전에 Stormboyz와 Meganobz가 열리는 곳까지 Waaagh!를 민다.",
+            "노선 B: 정점 전에 약 1000 Req를 남기고, 오두막의 무료 'Ard 장갑을 보병에 씌운다.",
+            "Squigosaur Beastboss를 일찍 낸다. 베타 평가가 가장 높았다. 조작량이 많고, 맵 전역에 Squighog를 떨어뜨릴 수 있다.",
+            "Mek은 차량과 같이 움직인다. Deff Dread는 Waaagh!와 수리가 갖춰진 뒤에 본다."
+          ]
+        },
+        "late": {
+          "zh-Hant": [
+            "Waaagh! 見頂後 2 至 4 分鐘內把對局收掉。槽放涼了，這派的窗口就過了。",
+            "收割工具是 Squighog Riders、Gunwagon、Beast Snagga Boyz、Weirdboy。11/30 表上 Squighog 是 250 Req + 20 Power，Beast Snagga Boyz 是 150 Req + 15 Power，比封測記憶貴。",
+            "對 SM 避開重防堡壘，用 Squighog 切 Power。對 Necrons 在死亡球成型前結束，密集 Warriors 用 Bomb Squig 懲罰。對 AdMech 用 Stormboyz 貼進步兵線，同時開 Waaagh!。"
+          ],
+          "zh-Hans": [
+            "Waaagh! 见顶后 2 至 4 分钟内把对局收掉。槽放凉了，这派的窗口就过了。",
+            "收割工具是 Squighog Riders、Gunwagon、Beast Snagga Boyz、Weirdboy。11/30 表上 Squighog 是 250 Req + 20 Power，Beast Snagga Boyz 是 150 Req + 15 Power，比封测记忆贵。",
+            "对 SM 避开重防堡垒，用 Squighog 切 Power。对 Necrons 在死亡球成型前结束，密集 Warriors 用 Bomb Squig 惩罚。对 AdMech 用 Stormboyz 贴进步兵线，同时开 Waaagh!。"
+          ],
+          "en": [
+            "Close the game within two to four minutes of peak Waaagh!. Once the meter cools, the window is gone.",
+            "The cash-out tools are Squighog Riders, the Gunwagon, Beast Snagga Boyz, and the Weirdboy. On the Nov 30 table Squighogs are 250 Req + 20 Power and Beast Snagga Boyz are 150 Req + 15 Power, dearer than the beta memory.",
+            "Versus Space Marines, fight away from bunkers and cut Power with Squighogs. Versus Necrons, end it before the deathball, and punish clumped Warriors with Bomb Squigs. Versus AdMech, dive Stormboyz into the infantry line as you pop Waaagh!."
+          ],
+          "ja": [
+            "Waaagh! の頂点から 2～4 分で対局を終わらせる。槽が冷えると、この勢力の窓は閉じる。",
+            "刈り取りは Squighog Riders、Gunwagon、Beast Snagga Boyz、Weirdboy。11/30 表では Squighog が 250 Req + 20 Power、Beast Snagga Boyz が 150 Req + 15 Power で、封測の記憶より高い。",
+            "対 SM は重防衛の堡塁を避け、Squighog で Power を切る。対 Necrons はデスボールの前に終わらせ、密集した Warriors は Bomb Squig で罰する。対 AdMech は Stormboyz を歩兵列に突っ込み、同時に Waaagh! を開く。"
+          ],
+          "ko": [
+            "Waaagh! 정점 후 2~4분 안에 경기를 끝낸다. 게이지가 식으면 이 진영의 창은 닫힌다.",
+            "수확 도구는 Squighog Riders, Gunwagon, Beast Snagga Boyz, Weirdboy다. 11/30 표에서 Squighog는 250 Req + 20 Power, Beast Snagga Boyz는 150 Req + 15 Power로, 베타 기억보다 비싸다.",
+            "스페이스 마린에게는 중방어 벙커를 피하고 Squighog로 Power를 자른다. 네크론에게는 데스볼 전에 끝내고, 뭉친 Warriors는 Bomb Squig로 벌한다. 메카니쿠스에게는 Stormboyz를 보병 대열에 박으며 Waaagh!를 켠다."
+          ]
+        }
+      },
+      "plan": {
+        "zh-Hant": [
+          "Waaagh! 是開關，不是裝飾。有接觸、有建築可以磨的時候再開。空開等於把免費 Stratagems 的窗口浪費掉。",
+          "Gunwagon 要帶 Mek。圖鑑寫 6500 HP，有維修才站得住。沒有 Mek 的重車只是貴的靶。",
+          "對 SM 打消耗並切電。對 Necrons 不要拖進後期 Matrix。對 AdMech 貼身，拆網絡中繼，不要在他們的射程裡排隊。"
+        ],
+        "zh-Hans": [
+          "Waaagh! 是开关，不是装饰。有接触、有建筑可以磨的时候再开。空开等于把免费 Stratagems 的窗口浪费掉。",
+          "Gunwagon 要带 Mek。图鉴写 6500 HP，有维修才站得住。没有 Mek 的重车只是贵的靶。",
+          "对 SM 打消耗并切电。对 Necrons 不要拖进后期 Matrix。对 AdMech 贴身，拆网络中继，不要在他们的射程里排队。"
+        ],
+        "en": [
+          "Waaagh! is a switch, not a decoration. Pop it when you have contact and buildings to grind. An empty pop wastes the free Stratagem window.",
+          "The Gunwagon wants a Mek. The codex lists 6500 HP, and it stays up when someone is repairing it. A heavy wagon with no Mek is an expensive target.",
+          "Versus Space Marines, attrit and cut Power. Versus Necrons, do not donate a late Matrix game. Versus AdMech, get in their face, break relays, and do not queue up in their range."
+        ],
+        "ja": [
+          "Waaagh! はスイッチであって飾りではない。接触があり、削る建物があるときに開く。空開きは無料 Stratagems の窓を捨てる。",
+          "Gunwagon には Mek を付ける。図鑑は 6500 HP。修理があって初めて立つ。Mek のない重車両は高い的だ。",
+          "対 SM は消耗と Power 切断。対 Necrons は終盤の Matrix 戦に持ち込まない。対 AdMech は貼り付き、中継を壊し、射程の中で列を作らない。"
+        ],
+        "ko": [
+          "Waaagh!는 스위치다. 장식이 아니다. 교전이 있고 갈 건물이 있을 때 켠다. 빈 발동은 무료 Stratagems 창을 버린다.",
+          "Gunwagon에는 Mek을 붙인다. 도감은 6500 HP. 수리가 있어야 버틴다. Mek 없는 중차량은 비싼 과녁이다.",
+          "스페이스 마린에게는 소모와 Power 절단. 네크론에게는 후반 Matrix 싸움을 주지 않는다. 메카니쿠스에게는 붙어서 중계를 부수고, 사거리 안에서 줄을 서지 않는다."
+        ]
+      },
+      "traps": {
+        "zh-Hant": [
+          "把 Slugga／Shoota 當主力輸出。他們貴在維持，慢在 Waaagh!，只適合卡位和拆點。",
+          "前期硬出 Deff Dread。封測進場太慢，先倒的常常是它。",
+          "按封測舊價狂造 Squighog。11/30 已是 250 Req + 20 Power、1500 HP，Beast Snagga Boyz 多了 15 Power。核心還是他們，銀行要按新價留。"
+        ],
+        "zh-Hans": [
+          "把 Slugga／Shoota 当主力输出。他们贵在维持，慢在 Waaagh!，只适合卡位和拆点。",
+          "前期硬出 Deff Dread。封测进场太慢，先倒的常常是它。",
+          "按封测旧价狂造 Squighog。11/30 已是 250 Req + 20 Power、1500 HP，Beast Snagga Boyz 多了 15 Power。核心还是他们，银行要按新价留。"
+        ],
+        "en": [
+          "Using Sluggas and Shootas as the damage. Upkeep is high and Waaagh! gain is slow. They screen and decap.",
+          "Forcing an early Deff Dread. It arrived too late in beta and was often the first thing to fall. Mek plus vehicles comes first.",
+          "Building Squighogs at the old beta price. Nov 30 is 250 Req + 20 Power and 1500 HP, and Beast Snagga Boyz picked up 15 Power. They are still the core. Bank for the new price."
+        ],
+        "ja": [
+          "Slugga／Shoota を主力火力にすること。維持費が高く、Waaagh! も遅い。壁と地点剥がしに使う。",
+          "序盤の Deff Dread 強行。封測では登場が遅く、最初に倒れることが多かった。先に Mek と車両。",
+          "封測の旧価格で Squighog を量産すること。11/30 は 250 Req + 20 Power、1500 HP。Beast Snagga Boyz は 15 Power が増えている。主力は変わらない。銀行は新価格で残す。"
+        ],
+        "ko": [
+          "Slugga／Shoota를 주력 화력으로 쓰는 것. 유지비가 높고 Waaagh!도 느리다. 막이와 지점 해제용이다.",
+          "초반 Deff Dread 강행. 베타에서는 등장이 늦어 먼저 쓰러지는 경우가 많았다. Mek과 차량이 먼저다.",
+          "베타 옛 가격으로 Squighog를 뽑는 것. 11/30은 250 Req + 20 Power, 1500 HP다. Beast Snagga Boyz는 15 Power가 붙었다. 주력은 그대로다. 은행은 새 가격으로 남긴다."
+        ]
+      }
+    },
+    {
+      "slug": "pvp-necrons",
+      "key": "necrons",
+      "short": "nec",
+      "title": {
+        "zh-Hant": "太空死靈 PvP",
+        "zh-Hans": "太空死灵 PvP",
+        "en": "Necrons PvP",
+        "ja": "Necrons PvP",
+        "ko": "네크론 PvP"
+      },
+      "name": {
+        "zh-Hant": "太空死靈",
+        "zh-Hans": "太空死灵",
+        "en": "Necrons",
+        "ja": "Necrons",
+        "ko": "네크론"
+      },
+      "playstyle": {
+        "zh-Hant": "Scarab 纏住遠程，Power Matrix 不重疊往外鋪。擊殺要打完，半血還會回來。",
+        "zh-Hans": "Scarab 缠住远程，Power Matrix 不重叠往外铺。击杀要打完，半血还会回来。",
+        "en": "Scarabs tie up guns while the Power Matrix spreads without overlap. Finish squads. A half-dead unit comes back.",
+        "ja": "Scarabs で射撃を縛り、Power Matrix は重ねずに広げる。撃破まで取る。半壊は戻る。",
+        "ko": "Scarabs로 사격을 묶고 Power Matrix는 겹치지 않게 편다. 처치까지 간다. 반피는 돌아온다."
+      },
+      "identity": {
+        "zh-Hant": [
+          "死靈靠韌性。脫戰會治療；站在 Power Matrix 上更快，也更耐打。多數建築只能建在 Matrix 上，建築也會把 Matrix 向外擴。Matrix 愈大，Dominion 愈多。",
+          "Resurrection Galleries 可以按選定的單位類型，免費召回陣亡單位。所以官方對敵只有一句：集火擊殺，不要只打傷。半血單位仍能靠脫戰治療和復活廊回來。",
+          "中後期用位移補速度。Canoptek Spyders 可在地圖任何位置放 Tomb Pylons：新的一片 Matrix，也是從 Tomb Citadel 進場的單位的傳送目標。Scarabs 便宜、較快，專門近戰纏遠程。"
+        ],
+        "zh-Hans": [
+          "死灵靠韧性。脱战会治疗；站在 Power Matrix 上更快，也更耐打。多数建筑只能建在 Matrix 上，建筑也会把 Matrix 向外扩。Matrix 愈大，Dominion 愈多。",
+          "Resurrection Galleries 可以按选定的单位类型，免费召回阵亡单位。所以官方对敌只有一句：集火击杀，不要只打伤。半血单位仍能靠脱战治疗和复活廊回来。",
+          "中后期用位移补速度。Canoptek Spyders 可在地图任何位置放 Tomb Pylons：新的一片 Matrix，也是从 Tomb Citadel 进场的单位的传送目标。Scarabs 便宜、较快，专门近战缠远程。"
+        ],
+        "en": [
+          "Necrons win by staying up. They heal out of combat, and on the Power Matrix they heal faster and take more punishment. Most buildings must sit on the Matrix, and buildings spread it. A larger Matrix means more Dominion.",
+          "Resurrection Galleries return a chosen unit type for free when it falls. Official counterplay is one line: focus fire and kill, do not merely wound. A half-dead squad still comes back through healing and the Gallery.",
+          "Later, translocation covers the slow walk. Canoptek Spyders place Tomb Pylons anywhere: a new patch of Matrix, and a teleport target for units leaving the Tomb Citadel. Scarabs are cheap and fairly fast. Their job is to tie ranged squads in melee."
+        ],
+        "ja": [
+          "Necrons は粘りで勝つ。非戦闘で回復し、Power Matrix 上ではさらに速く、より多く耐える。多くの建物は Matrix 上にしか置けず、建物が Matrix を広げる。広いほど Dominion が増える。",
+          "Resurrection Galleries は選んだ種類の撃破ユニットを無料で戻す。公式の対敵は一つ。集中砲火で撃破し、傷つけるだけで終わらない。半壊は回復と復活廊で戻る。",
+          "中終盤は転移で遅さを補う。Canoptek Spyders はマップのどこにでも Tomb Pylons を置ける。新しい Matrix であり、Tomb Citadel から出るユニットの転送先でもある。Scarabs は安く、比較的速い。仕事は射撃を近接で縛ること。"
+        ],
+        "ko": [
+          "네크론은 버티기로 이긴다. 비전투 중에 회복하고, Power Matrix 위에서는 더 빠르고 더 많이 버틴다. 많은 건물은 Matrix 위에만 지을 수 있고, 건물이 Matrix를 넓힌다. 넓을수록 Dominion이 는다.",
+          "Resurrection Galleries는 고른 유형의 쓰러진 유닛을 무료로 되돌린다. 공식 대처는 하나다. 집중 사격으로 처치하고, 상처만 입히고 끝내지 않는다. 반피는 회복과 부활 회랑으로 돌아온다.",
+          "중후반은 전이로 느린 걸음을 메운다. Canoptek Spyders는 맵 어디에나 Tomb Pylons를 놓는다. 새 Matrix이고, Tomb Citadel에서 나오는 유닛의 전송 지점이기도 하다. Scarabs는 싸고 비교적 빠르다. 일은 원거리를 근접으로 묶는 것이다."
+        ]
+      },
+      "buildings": [
+        {
+          "icon": "nec_buoy",
+          "name": {
+            "zh-Hant": "支配匯流塔 Convergence of the Dominion",
+            "zh-Hans": "支配汇流塔 Convergence of the Dominion",
+            "en": "Convergence of the Dominion",
+            "ja": "Convergence of the Dominion",
+            "ko": "Convergence of the Dominion"
+          },
+          "role": {
+            "zh-Hant": "不重疊往外鋪，擴展 Power Matrix。重疊等於白送範圍。",
+            "zh-Hans": "不重叠往外铺，扩展 Power Matrix。重叠等于白送范围。",
+            "en": "Spread the Power Matrix outward without overlap. Overlap is wasted coverage.",
+            "ja": "Power Matrix を重ねずに外へ広げる。重なりは無駄な範囲。",
+            "ko": "Power Matrix를 겹치지 않게 밖으로 편다. 겹치면 범위가 낭비된다."
+          }
+        },
+        {
+          "icon": "nec_gallery",
+          "name": {
+            "zh-Hant": "復活廊 Resurrection Gallery",
+            "zh-Hans": "复活廊 Resurrection Gallery",
+            "en": "Resurrection Gallery",
+            "ja": "Resurrection Gallery",
+            "ko": "Resurrection Gallery"
+          },
+          "role": {
+            "zh-Hant": "放在主堡後方。被拆不退費，前壓等於把免費召回送給對方。",
+            "zh-Hans": "放在主堡后方。被拆不退费，前压等于把免费召回送给对方。",
+            "en": "Keep it behind the HQ. A destroyed Gallery refunds nothing.",
+            "ja": "本拠の後方に置く。破壊されても返金されない。",
+            "ko": "본진 뒤에 둔다. 파괴돼도 환급이 없다."
+          }
+        }
+      ],
+      "tech": {
+        "zh-Hant": [
+          "先用 Scarabs 騷擾敵方遠程、干擾佔點，同時把 Convergence 不重疊地向外鋪。",
+          "4 至 5 個 Dominion 來源之後，先建 1 至 2 座 Power Crucible，壓低高階單位費用，再補 Protocol Relay 加速生產。",
+          "準備送死的砲灰不要升級。復活後會失去升級與老兵等級。復活廊留在基地後方。"
+        ],
+        "zh-Hans": [
+          "先用 Scarabs 骚扰敌方远程、干扰占点，同时把 Convergence 不重叠地向外铺。",
+          "4 至 5 个 Dominion 来源之后，先建 1 至 2 座 Power Crucible，压低高阶单位费用，再补 Protocol Relay 加速生产。",
+          "准备送死的炮灰不要升级。复活后会失去升级与老兵等级。复活廊留在基地后方。"
+        ],
+        "en": [
+          "Scarabs harass ranged squads and stall caps while Convergences expand the Matrix without overlapping.",
+          "After four or five Dominion sources, drop one or two Power Crucibles to cheapen high-tier units, then Protocol Relays to speed production.",
+          "Do not upgrade fodder you expect to die. A revived squad loses its upgrades and veteran rank. Leave the Gallery at the back of the base."
+        ],
+        "ja": [
+          "Scarabs で敵の射撃を妨害し確保を遅らせつつ、Convergence を重ねずに外へ敷く。",
+          "Dominion 源が 4～5 になったら、先に Power Crucible を 1～2 基置いて高階ユニットを安くし、そのあと Protocol Relay で生産を速くする。",
+          "捨てる予定の捨て駒は強化しない。復活すると強化と古参ランクが消える。復活廊は基地の後方に残す。"
+        ],
+        "ko": [
+          "Scarabs로 적 원거리를 방해하고 점령을 늦추면서, Convergence를 겹치지 않게 밖으로 깐다.",
+          "Dominion 공급이 4~5개가 되면 Power Crucible 1~2기를 먼저 놓아 고위 유닛을 싸게 하고, 그다음 Protocol Relay로 생산을 당긴다.",
+          "죽을 각오의 포격밥은 업그레이드하지 않는다. 부활하면 업그레이드와 베테랑 등급이 사라진다. 부활 회랑은 기지 뒤에 둔다."
+        ]
+      },
+      "units": [
+        {"id": "scarabs", "img": "scarabs", "tag": {"zh-Hant": "纏鬥", "zh-Hans": "缠斗", "en": "Tie-up", "ja": "拘束", "ko": "묶기"}},
+        {"id": "thothmek", "img": "thothmek", "tag": {"zh-Hant": "指揮官", "zh-Hans": "指挥官", "en": "Commander", "ja": "指揮官", "ko": "지휘관"}},
+        {"id": "nec-immortals", "img": "nec-immortals", "tag": {"zh-Hant": "遠程", "zh-Hans": "远程", "en": "Guns", "ja": "射撃", "ko": "사격"}},
+        {"id": "nec-wraiths", "img": "nec-wraiths", "tag": {"zh-Hant": "共識", "zh-Hans": "共识", "en": "Consensus", "ja": "共通評価", "ko": "공통"}},
+        {"id": "canoptek-spyders", "img": "canoptek-spyders", "tag": {"zh-Hant": "鋪網", "zh-Hans": "铺网", "en": "Pylon", "ja": "パイロン", "ko": "파일론"}},
+        {"id": "nec-lychguards", "img": "nec-lychguards", "tag": {"zh-Hant": "前線", "zh-Hans": "前线", "en": "Front", "ja": "前線", "ko": "전선"}},
+        {"id": "deathmarks", "img": "deathmarks", "tag": {"zh-Hant": "狙擊", "zh-Hans": "狙击", "en": "Snipe", "ja": "狙撃", "ko": "저격"}}
+      ],
+      "build": {
+        "early": {
+          "zh-Hant": [
+            "開局 Scarabs。圖鑑是 3 / 1050 HP、6 Dominion，專門貼身纏遠程、拖佔點。",
+            "Convergence 不重疊往外放。每一座都要換到新的 Matrix，不要疊在自己腳下。",
+            "復活廊先放主堡後方。前壓這棟，被拆了錢不回來。"
+          ],
+          "zh-Hans": [
+            "开局 Scarabs。图鉴是 3 / 1050 HP、6 Dominion，专门贴身缠远程、拖占点。",
+            "Convergence 不重叠往外放。每一座都要换到新的 Matrix，不要叠在自己脚下。",
+            "复活廊先放主堡后方。前压这栋，被拆了钱不回来。"
+          ],
+          "en": [
+            "Open Scarabs. The codex lists 3 / 1050 HP and 6 Dominion. They stick to ranged squads and stall caps.",
+            "Place each Convergence so the Matrix grows. Do not stack them on ground you already cover.",
+            "The Resurrection Gallery goes behind the HQ first. Pushing it forward gives the refund away, because a destroyed Gallery returns nothing."
+          ],
+          "ja": [
+            "開幕は Scarabs。図鑑は 3 / 1050 HP、6 Dominion。射撃に張り付き、確保を遅らせる。",
+            "Convergence は重ねずに外へ置く。すでに覆った地面に積まない。",
+            "Resurrection Gallery はまず本拠の後方。前に出すと、壊されても返ってこない。"
+          ],
+          "ko": [
+            "오프닝은 Scarabs. 도감은 3 / 1050 HP, 6 Dominion. 원거리에 붙어서 점령을 늦춘다.",
+            "Convergence는 겹치지 않게 밖으로 놓는다. 이미 덮인 땅에 쌓지 않는다.",
+            "Resurrection Gallery는 먼저 본진 뒤. 앞으로 밀면, 부서져도 돈이 돌아오지 않는다."
+          ]
+        },
+        "mid": {
+          "zh-Hant": [
+            "Dominion 來源到 4 至 5 個，先落 1 至 2 座 Power Crucible，再補 Protocol Relay。",
+            "Chronomancer Thothmek 圖鑑是 2000 HP、45 Dominion。封測筆記把他的減傷寫成 40% 無敵，並強調他能大幅縮短建造時間。公開頁沒有列出每項時間技能的名字。",
+            "Immortals（5 / 2000 HP、20 Dominion）在 Scarabs 後面輸出。Deathmarks（5 / 1000 HP、30 Dominion）盯指揮官與精英。"
+          ],
+          "zh-Hans": [
+            "Dominion 来源到 4 至 5 个，先落 1 至 2 座 Power Crucible，再补 Protocol Relay。",
+            "Chronomancer Thothmek 图鉴是 2000 HP、45 Dominion。封测笔记把他的减伤写成 40% 无敌，并强调他能大幅缩短建造时间。公开页没有列出每项时间技能的名字。",
+            "Immortals（5 / 2000 HP、20 Dominion）在 Scarabs 后面输出。Deathmarks（5 / 1000 HP、30 Dominion）盯指挥官与精英。"
+          ],
+          "en": [
+            "At four or five Dominion sources, place one or two Power Crucibles, then Protocol Relays.",
+            "Chronomancer Thothmek is 2000 HP and 45 Dominion in the codex. Closed-beta notes gave him a 40% invulnerable save and a large cut to build times. Published pages do not name the individual time powers.",
+            "Immortals (5 / 2000 HP, 20 Dominion) shoot from behind the Scarabs. Deathmarks (5 / 1000 HP, 30 Dominion) look for commanders and elites."
+          ],
+          "ja": [
+            "Dominion 源が 4～5 になったら Power Crucible を 1～2 基、そのあと Protocol Relay。",
+            "Chronomancer Thothmek の図鑑は 2000 HP、45 Dominion。封測ノートは 40% の無敵軽減と、建造時間の大幅短縮を書いている。公開ページは個々の時間能力の名前を出していない。",
+            "Immortals（5 / 2000 HP、20 Dominion）は Scarabs の後ろから撃つ。Deathmarks（5 / 1000 HP、30 Dominion）は指揮官と精鋭を見る。"
+          ],
+          "ko": [
+            "Dominion 공급이 4~5개가 되면 Power Crucible 1~2기, 그다음 Protocol Relay.",
+            "Chronomancer Thothmek의 도감은 2000 HP, 45 Dominion. 클로즈 베타 노트는 40% 무적 경감과 건설 시간 대폭 단축을 적었다. 공개 페이지는 개별 시간 능력의 이름을 적지 않았다.",
+            "Immortals(5 / 2000 HP, 20 Dominion)는 Scarabs 뒤에서 쏜다. Deathmarks(5 / 1000 HP, 30 Dominion)는 지휘관과 정예를 본다."
+          ]
+        },
+        "late": {
+          "zh-Hant": [
+            "再出 6 至 10 隊 Scarabs，把戰鬥拖長，讓 Matrix 治療和復活廊工作。",
+            "Canoptek Wraiths 是 BlueInferno 與 Faraam 唯一共同放在最高一檔的單位。圖鑑 3 / 2400 HP、55 Dominion，專打後排。",
+            "Spyder（1500 HP、25 Dominion）把 Tomb Pylon 放到你要接戰的那一側。Lychguard（5 / 2750 HP、50 Dominion）守 Matrix 邊界。",
+            "對 SM：Scarab 釘精銳，Immortal／Deathmark 在後面打，並切 Power。對 Orks：Lychguard 守邊界，提防 Deffkopta 打散 Warriors。對 AdMech：不要無意義換血，集中拆節點。"
+          ],
+          "zh-Hans": [
+            "再出 6 至 10 队 Scarabs，把战斗拖长，让 Matrix 治疗和复活廊工作。",
+            "Canoptek Wraiths 是 BlueInferno 与 Faraam 唯一共同放在最高一档的单位。图鉴 3 / 2400 HP、55 Dominion，专打后排。",
+            "Spyder（1500 HP、25 Dominion）把 Tomb Pylon 放到你要接战的那一侧。Lychguard（5 / 2750 HP、50 Dominion）守 Matrix 边界。",
+            "对 SM：Scarab 钉精锐，Immortal／Deathmark 在后面打，并切 Power。对 Orks：Lychguard 守边界，提防 Deffkopta 打散 Warriors。对 AdMech：不要无意义换血，集中拆节点。"
+          ],
+          "en": [
+            "Add six to ten Scarab squads and drag the fight. Matrix healing and the Gallery do the work if the game stays long.",
+            "Canoptek Wraiths were the only unit both BlueInferno and Faraam put at the top. Codex: 3 / 2400 HP, 55 Dominion, built to raid the back line.",
+            "A Spyder (1500 HP, 25 Dominion) drops a Tomb Pylon on the side you want to fight. Lychguard (5 / 2750 HP, 50 Dominion) hold the Matrix border.",
+            "Versus Space Marines, pin elites with Scarabs, shoot with Immortals and Deathmarks, and cut Power. Versus Orks, hold the border with Lychguard and watch Deffkoptas scattering Warriors. Versus AdMech, skip empty trades and kill the nodes."
+          ],
+          "ja": [
+            "Scarabs をさらに 6～10 隊出し、戦闘を長引かせる。長いほど Matrix の回復と復活廊が働く。",
+            "Canoptek Wraiths は BlueInferno と Faraam がともに最上位へ置いた唯一のユニット。図鑑は 3 / 2400 HP、55 Dominion。後衛を叩く。",
+            "Spyder（1500 HP、25 Dominion）は戦いたい側に Tomb Pylon を置く。Lychguard（5 / 2750 HP、50 Dominion）は Matrix の境界を守る。",
+            "対 SM：Scarabs で精鋭を止め、Immortal／Deathmark が後ろから撃ち、Power を切る。対 Orks：Lychguard で境界を守り、Deffkopta が Warriors を散らすのを見る。対 AdMech：意味のない交換を避け、節点を壊す。"
+          ],
+          "ko": [
+            "Scarabs를 6~10분대 더 내서 전투를 늘린다. 길어질수록 Matrix 회복과 부활 회랑이 일한다.",
+            "Canoptek Wraiths는 BlueInferno와 Faraam이 함께 최상위에 둔 유일한 유닛이다. 도감은 3 / 2400 HP, 55 Dominion. 후방을 친다.",
+            "Spyder(1500 HP, 25 Dominion)는 싸우고 싶은 쪽에 Tomb Pylon을 놓는다. Lychguard(5 / 2750 HP, 50 Dominion)는 Matrix 경계를 지킨다.",
+            "스페이스 마린: Scarabs로 정예를 묶고 Immortal／Deathmark가 뒤에서 쏘며 Power를 자른다. 오크: Lychguard로 경계를 지키고 Deffkopta가 Warriors를 흩는 것을 본다. 메카니쿠스: 의미 없는 교환을 피하고 노드를 부순다."
+          ]
+        }
+      },
+      "plan": {
+        "zh-Hant": [
+          "你的經濟是 Matrix 的面積，不是單點礦。每一座新建築都要換到還沒蓋到的地面。",
+          "打死靈的人會集火收隊。你自己對人時也一樣：半血放走，等於把復活和治療白白送給對方。",
+          "Thothmek 是團隊輔助。封測把他放在指揮官首位，是因為減傷和加速建造，不是因為他能單挑重車。"
+        ],
+        "zh-Hans": [
+          "你的经济是 Matrix 的面积，不是单点矿。每一座新建筑都要换到还没盖到的地面。",
+          "打死灵的人会集火收队。你自己对人时也一样：半血放走，等于把复活和治疗白白送给对方。",
+          "Thothmek 是团队辅助。封测把他放在指挥官首位，是因为减伤和加速建造，不是因为他能单挑重车。"
+        ],
+        "en": [
+          "Your economy is Matrix area, not a single mine. Every new building should buy ground you do not already cover.",
+          "Players who know Necrons focus-fire the squad to death. Do the same back. Letting a half-dead squad walk away hands them the heal and the revive.",
+          "Thothmek is the support commander. Beta put him first for the damage reduction and the build-time cut, not because he duels a heavy tank."
+        ],
+        "ja": [
+          "経済は Matrix の面積であって、単一の鉱山ではない。新しい建物は、まだ覆っていない地面を買う。",
+          "Necrons を知る相手は集中砲火で分隊を撃ち切る。こちらも同じ。半壊を逃がすと、回復と復活を渡す。",
+          "Thothmek は支援指揮官。封測が首位に置いた理由は軽減と建造短縮であって、重戦車との一騎打ちではない。"
+        ],
+        "ko": [
+          "경제는 Matrix의 넓이다. 광산 하나가 아니다. 새 건물은 아직 덮지 않은 땅을 사야 한다.",
+          "네크론을 아는 상대는 집중 사격으로 분대를 끝낸다. 이쪽도 같다. 반피를 보내면 회복과 부활을 주는 것이다.",
+          "Thothmek은 지원 지휘관이다. 베타가 1순위에 둔 이유는 피해 경감과 건설 단축이지, 중전차와 일기토를 해서가 아니다."
+        ]
+      },
+      "traps": {
+        "zh-Hant": [
+          "Convergence 疊在一起。範圍沒有變大，Dominion 也沒有變多。",
+          "復活廊推到前線。被拆不退費，召回就斷了。",
+          "砲灰升滿再送。復活回來是白板，升級和老兵都不在。"
+        ],
+        "zh-Hans": [
+          "Convergence 叠在一起。范围没有变大，Dominion 也没有变多。",
+          "复活廊推到前线。被拆不退费，召回就断了。",
+          "炮灰升满再送。复活回来是白板，升级和老兵都不在。"
+        ],
+        "en": [
+          "Stacking Convergences. The Matrix does not grow, and neither does Dominion.",
+          "Pushing the Gallery to the front. Destroyed, it refunds nothing, and the recalls stop.",
+          "Fully upgrading fodder before you throw it away. The revived squad comes back bare: upgrades and veterancy are gone."
+        ],
+        "ja": [
+          "Convergence を重ねること。Matrix は広がらず、Dominion も増えない。",
+          "復活廊を前線に出すこと。壊されても返金はなく、召還が止まる。",
+          "捨て駒を上げ切ってから捨てること。復活した分隊は裸で、強化も古参も残らない。"
+        ],
+        "ko": [
+          "Convergence를 겹쳐 놓는 것. Matrix는 안 넓어지고 Dominion도 안 는다.",
+          "부활 회랑을 전선으로 미는 것. 부서져도 환급이 없고, 소환이 끊긴다.",
+          "포격밥을 만렙으로 올린 뒤 버리는 것. 부활한 분대는 맨몸이다. 업그레이드와 베테랑이 없다."
+        ]
+      }
+    },
+    {
+      "slug": "pvp-adeptus-mechanicus",
+      "key": "adeptus-mechanicus",
+      "short": "adm",
+      "title": {
+        "zh-Hant": "機械修會 PvP",
+        "zh-Hans": "机械修会 PvP",
+        "en": "Adeptus Mechanicus PvP",
+        "ja": "Adeptus Mechanicus PvP",
+        "ko": "아뎁투스 메카니쿠스 PvP"
+      },
+      "name": {
+        "zh-Hant": "機械修會",
+        "zh-Hans": "机械修会",
+        "en": "Adeptus Mechanicus",
+        "ja": "Adeptus Mechanicus",
+        "ko": "아뎁투스 메카니쿠스"
+      },
+      "playstyle": {
+        "zh-Hant": "先把 Noosphere 鋪對。Emanatus 堡壘比白板 Relay 效率高，再進 T2 重火力。",
+        "zh-Hans": "先把 Noosphere 铺对。Emanatus 堡垒比白板 Relay 效率高，再进 T2 重火力。",
+        "en": "Lay the Noosphere correctly first. Emanatus bunkers beat bare Relays, then move into T2 guns.",
+        "ja": "先に Noosphere を正しく敷く。Emanatus の堡塁は素の Relay より効率が良く、そのあと T2 の重火器へ進む。",
+        "ko": "먼저 Noosphere를 맞게 깐다. Emanatus 벙커가 맨 Relay보다 효율이 좋고, 그다음 T2 중화기다."
+      },
+      "identity": {
+        "zh-Hant": [
+          "機械修會偏快，擅遠程。核心是 Noosphere Network：早建，延伸到關鍵資源點。等級愈高，範圍內單位更強，生產也更便宜。官方對敵就一句：不要企圖在產能上壓過他們。",
+          "你自己的勝場也來自這句的反面。網絡還在，產能就在。Cogitator Relay 被拆，網絡就弱。保護中繼，比多造一隊遠程更要緊。",
+          "Void Shield 讓敵人走得進來，但不能從外面射進來。己方可以走出去。Auger Vision 是霧戰下不完整的活動熱力圖，拿來找人，不要把它當成完整視野。"
+        ],
+        "zh-Hans": [
+          "机械修会偏快，擅远程。核心是 Noosphere Network：早建，延伸到关键资源点。等级愈高，范围内单位更强，生产也更便宜。官方对敌就一句：不要企图在产能上压过他们。",
+          "你自己的胜场也来自这句的反面。网络还在，产能就在。Cogitator Relay 被拆，网络就弱。保护中继，比多造一队远程更要紧。",
+          "Void Shield 让敌人走得进来，但不能从外面射进来。己方可以走出去。Auger Vision 是雾战下不完整的活动热力图，拿来找人，不要把它当成完整视野。"
+        ],
+        "en": [
+          "Adeptus Mechanicus is the fast ranged faction. The core is the Noosphere Network: build it early and extend it to the resource points that matter. A higher level makes units in range stronger and cheaper to produce. Official counterplay is one sentence: do not try to out-produce them.",
+          "Your own wins are the reverse of that sentence. While the network stands, the production stands. Knock down Cogitator Relays and the network weakens. Protecting relays matters more than one extra ranged squad.",
+          "A Void Shield lets enemies walk in, but they cannot shoot in from outside. You can walk out. Auger Vision is an imperfect heatmap under the fog. Use it to find activity, not as full vision."
+        ],
+        "ja": [
+          "Adeptus Mechanicus は速く、射撃が得意です。中核は Noosphere Network。早く建て、重要な資源地点まで伸ばす。レベルが上がるほど、範囲内のユニットは強く、安く作れます。公式の対敵は一文です。生産力で上回ろうとしない。",
+          "自分の勝ちもその逆です。ネットワークが残っていれば生産が残る。Cogitator Relay を壊されるとネットワークは弱る。中継を守ることは、射撃をもう一隊足すより大事です。",
+          "Void Shield は敵が中に入れますが、外からは撃てません。味方は外に出られます。Auger Vision は霧の下の不完全な活動ヒートマップです。人を探すために使い、完全な視界としては扱いません。"
+        ],
+        "ko": [
+          "아뎁투스 메카니쿠스는 빠르고 원거리에 강합니다. 핵심은 Noosphere Network입니다. 일찍 짓고, 중요한 자원 지점까지 늘립니다. 레벨이 오를수록 범위 안 유닛은 더 강하고 더 싸게 나옵니다. 공식 대처는 한 문장입니다. 생산력으로 누르려 하지 말라.",
+          "자기 승리도 그 문장의 반대입니다. 네트워크가 서 있으면 생산이 서 있습니다. Cogitator Relay가 부서지면 네트워크가 약해집니다. 중계를 지키는 일이 원거리 한 분대를 더 뽑는 것보다 중요합니다.",
+          "Void Shield는 적이 안으로 들어올 수 있지만, 밖에서는 쏘고 들어오지 못합니다. 아군은 밖으로 나갈 수 있습니다. Auger Vision은 안개 아래의 불완전한 활동 히트맵입니다. 사람을 찾는 용도이지, 완전한 시야가 아닙니다."
+        ]
+      },
+      "buildings": [
+        {
+          "icon": "adm_shield",
+          "name": {
+            "zh-Hant": "靈能場發電機 Emanatus Field Generator",
+            "zh-Hans": "灵能场发电机 Emanatus Field Generator",
+            "en": "Emanatus Field Generator",
+            "ja": "Emanatus Field Generator",
+            "ko": "Emanatus Field Generator"
+          },
+          "role": {
+            "zh-Hant": "45 Req + 10 Power。+2 網絡，還能駐守 Skitarii。",
+            "zh-Hans": "45 Req + 10 Power。+2 网络，还能驻守 Skitarii。",
+            "en": "45 Req + 10 Power. +2 network, and Skitarii can garrison it.",
+            "ja": "45 Req + 10 Power。ネットワーク +2。Skitarii が駐屯できる。",
+            "ko": "45 Req + 10 Power. 네트워크 +2. Skitarii가 주둔할 수 있다."
+          }
+        },
+        {
+          "icon": "adm_prod1",
+          "name": {
+            "zh-Hant": "歐姆彌賽亞教派 Omnissian Cult",
+            "zh-Hans": "欧姆弥赛亚教派 Omnissian Cult",
+            "en": "Omnissian Cult",
+            "ja": "Omnissian Cult",
+            "ko": "Omnissian Cult"
+          },
+          "role": {
+            "zh-Hant": "封測開局把它放在前 3 分鐘。解鎖 Kataphron 與 Kastelan。",
+            "zh-Hans": "封测开局把它放在前 3 分钟。解锁 Kataphron 与 Kastelan。",
+            "en": "Beta openings wanted it down inside the first 3 minutes. Unlocks Kataphrons and Kastelans.",
+            "ja": "封測開幕では最初の 3 分以内に置く。Kataphron と Kastelan を解禁する。",
+            "ko": "베타 오프닝은 첫 3분 안에 놓았다. Kataphron과 Kastelan을 연다."
+          }
+        }
+      ],
+      "efficiency": {
+        "zh-Hant": {
+          "bad_title": "低效：Cogitator Relay",
+          "bad": "50 Req 只換 +1 網絡，建築也脆。只在不得不拉線時使用。",
+          "good_title": "高效：Emanatus Field Generator",
+          "good": "45 Req + 10 Power，+2 網絡，還能當 Skitarii 堡壘。同樣的資源，網絡效率超過兩倍。"
+        },
+        "zh-Hans": {
+          "bad_title": "低效：Cogitator Relay",
+          "bad": "50 Req 只换 +1 网络，建筑也脆。只在不得不拉线时使用。",
+          "good_title": "高效：Emanatus Field Generator",
+          "good": "45 Req + 10 Power，+2 网络，还能当 Skitarii 堡垒。同样的资源，网络效率超过两倍。"
+        },
+        "en": {
+          "bad_title": "Inefficient: Cogitator Relay",
+          "bad": "50 Req for +1 network, and the building is fragile. Use it only to bridge a gap.",
+          "good_title": "Efficient: Emanatus Field Generator",
+          "good": "45 Req + 10 Power for +2 network, and Skitarii can garrison it. More than twice the network for the spend."
+        },
+        "ja": {
+          "bad_title": "低効率：Cogitator Relay",
+          "bad": "50 Req でネットワーク +1。建物も脆い。隙間を繋ぐときだけ使う。",
+          "good_title": "高効率：Emanatus Field Generator",
+          "good": "45 Req + 10 Power でネットワーク +2。Skitarii の堡塁にもなる。同じ資源でネットワーク効率は 2 倍を超える。"
+        },
+        "ko": {
+          "bad_title": "저효율: Cogitator Relay",
+          "bad": "50 Req에 네트워크 +1. 건물도 약하다. 선을 이을 때만 쓴다.",
+          "good_title": "고효율: Emanatus Field Generator",
+          "good": "45 Req + 10 Power에 네트워크 +2. Skitarii 벙커도 된다. 같은 자원으로 네트워크 효율이 두 배를 넘는다."
+        }
+      },
+      "tech": {
+        "zh-Hant": [
+          "Dominus Forge Shrine 先研究 Optimized Fabrication（Cogitator Relay 費用減半）與 Battle Codifier I（場上 2 隻以下 Datasmith 免費快建）。",
+          "鋪網用 Emanatus。白板 Relay 只負責拉過縫，不用來填圖。",
+          "網絡站住之後進 T2：Omnissian Cult 出 Destroyers 與 Kastelan。Skitarii Rangers 是駐守核心，圖鑑 10 / 1100 HP、100 Req，網絡等級上去之後生產更便宜。"
+        ],
+        "zh-Hans": [
+          "Dominus Forge Shrine 先研究 Optimized Fabrication（Cogitator Relay 费用减半）与 Battle Codifier I（场上 2 只以下 Datasmith 免费快建）。",
+          "铺网用 Emanatus。白板 Relay 只负责拉过缝，不用来填图。",
+          "网络站住之后进 T2：Omnissian Cult 出 Destroyers 与 Kastelan。Skitarii Rangers 是驻守核心，图鉴 10 / 1100 HP、100 Req，网络等级上去之后生产更便宜。"
+        ],
+        "en": [
+          "From the Dominus Forge Shrine, research Optimized Fabrication (halves Cogitator Relay cost) and Battle Codifier I (free fast build while you have two or fewer Datasmiths).",
+          "Expand with Emanatus. A bare Relay only bridges a gap. Do not tile the map with them.",
+          "Once the network holds, go T2: Omnissian Cult for Destroyers and Kastelans. Skitarii Rangers are the garrison core, 10 / 1100 HP and 100 Req in the codex, and they get cheaper as the Noosphere level rises."
+        ],
+        "ja": [
+          "Dominus Forge Shrine で先に Optimized Fabrication（Cogitator Relay の費用半減）と Battle Codifier I（Datasmith が 2 体以下なら無料の高速建設）を研究する。",
+          "拡張は Emanatus。素の Relay は隙間を繋ぐだけ。マップをそれで埋めない。",
+          "ネットワークが立ったら T2。Omnissian Cult から Destroyers と Kastelan。Skitarii Rangers は駐屯の核で、図鑑は 10 / 1100 HP、100 Req。Noosphere レベルが上がるとさらに安くなる。"
+        ],
+        "ko": [
+          "Dominus Forge Shrine에서 먼저 Optimized Fabrication(Cogitator Relay 비용 반감)과 Battle Codifier I(Datasmith가 2기 이하면 무료 고속 건설)를 연구한다.",
+          "확장은 Emanatus. 맨 Relay는 틈을 잇는 용도다. 맵을 그것으로 채우지 않는다.",
+          "네트워크가 서면 T2. Omnissian Cult에서 Destroyers와 Kastelan. Skitarii Rangers는 주둔 핵심이고, 도감은 10 / 1100 HP, 100 Req. Noosphere 레벨이 오르면 더 싸진다."
+        ]
+      },
+      "units": [
+        {"id": "sek-ix-23", "img": "sek-ix-23", "tag": {"zh-Hant": "指揮官", "zh-Hans": "指挥官", "en": "Commander", "ja": "指揮官", "ko": "지휘관"}},
+        {"id": "adm-skitarii-rangers", "img": "adm-skitarii-rangers", "tag": {"zh-Hant": "駐守", "zh-Hans": "驻守", "en": "Garrison", "ja": "駐屯", "ko": "주둔"}},
+        {"id": "adm-datasmith", "img": "adm-datasmith", "tag": {"zh-Hant": "施工", "zh-Hans": "施工", "en": "Builder", "ja": "建設", "ko": "건설"}},
+        {"id": "adm-kastelan", "img": "adm-kastelan", "tag": {"zh-Hant": "T2", "zh-Hans": "T2", "en": "T2", "ja": "T2", "ko": "T2"}},
+        {"id": "adm-skorpius", "img": "adm-skorpius", "tag": {"zh-Hant": "重火", "zh-Hans": "重火", "en": "Heavy gun", "ja": "重砲", "ko": "중화력"}},
+        {"id": "adm-kataphron-destroyers", "img": "adm-kataphron-destroyers", "tag": {"zh-Hant": "T2", "zh-Hans": "T2", "en": "T2", "ja": "T2", "ko": "T2"}},
+        {"id": "adm-electropriest", "img": "adm-electropriest", "tag": {"zh-Hant": "對死靈", "zh-Hans": "对死灵", "en": "Vs Necrons", "ja": "対 Necrons", "ko": "대 네크론"}},
+        {"id": "adm-kataphron-breachers", "img": "adm-kataphron-breachers", "tag": {"zh-Hant": "慎量", "zh-Hans": "慎量", "en": "Watch volume", "ja": "数に注意", "ko": "물량 주의"}}
+      ],
+      "build": {
+        "early": {
+          "zh-Hant": [
+            "Forge Shrine 先開 Optimized Fabrication 與 Battle Codifier I。Datasmith 不要超過 2 隻，快建才是免費的。",
+            "Emanatus 沿著資源點往外放。45 Req + 10 Power 換 +2 網絡和一座可駐守的堡壘。",
+            "Skitarii Rangers 進堡壘。他們是 100 Req 的長程線，網絡起來之後還會更便宜。",
+            "Sensorium 與 Power 發電機是 SM 開局要拆的東西。這兩樣比多一隊兵優先。"
+          ],
+          "zh-Hans": [
+            "Forge Shrine 先开 Optimized Fabrication 与 Battle Codifier I。Datasmith 不要超过 2 只，快建才是免费的。",
+            "Emanatus 沿着资源点往外放。45 Req + 10 Power 换 +2 网络和一座可驻守的堡垒。",
+            "Skitarii Rangers 进堡垒。他们是 100 Req 的长程线，网络起来之后还会更便宜。",
+            "Sensorium 与 Power 发电机是 SM 开局要拆的东西。这两样比多一队兵优先。"
+          ],
+          "en": [
+            "Open Optimized Fabrication and Battle Codifier I at the Forge Shrine. Stay at two Datasmiths or fewer if you want the free fast build.",
+            "Walk Emanatus generators out along the resource points. 45 Req + 10 Power buys +2 network and a bunker.",
+            "Put Skitarii Rangers in the bunker. They are the 100 Req long-range line, and they get cheaper as the network levels.",
+            "Sensoriums and Power generators are what a Space Marine opener comes to delete. Those two come before another squad."
+          ],
+          "ja": [
+            "Forge Shrine で Optimized Fabrication と Battle Codifier I を先に開く。無料の高速建設が要るなら Datasmith は 2 体以下。",
+            "Emanatus を資源地点に沿って外へ置く。45 Req + 10 Power でネットワーク +2 と堡塁。",
+            "Skitarii Rangers を堡塁に入れる。100 Req の長射程戦列で、ネットワークが上がるとさらに安くなる。",
+            "Sensorium と Power 発電機は SM の開幕が壊しに来るもの。もう一隊より先に守る。"
+          ],
+          "ko": [
+            "Forge Shrine에서 Optimized Fabrication과 Battle Codifier I를 먼저 연다. 무료 고속 건설이 필요하면 Datasmith는 2기 이하.",
+            "Emanatus를 자원 지점을 따라 밖으로 놓는다. 45 Req + 10 Power로 네트워크 +2와 벙커.",
+            "Skitarii Rangers를 벙커에 넣는다. 100 Req 장거리 전열이고, 네트워크가 오르면 더 싸진다.",
+            "Sensorium과 Power 발전기는 스페이스 마린 오프닝이 부수러 오는 대상이다. 분대 하나보다 먼저 지킨다."
+          ]
+        },
+        "mid": {
+          "zh-Hant": [
+            "前 3 分鐘把 Omnissian Cult 落下，進 T2。Destroyers 與 Kastelan 從這裡出。",
+            "早出 Skitarii Marshal Sek-Ix-23。圖鑑 3 / 1970 HP、370 Req + 30 Power。封測評級最高：2 名電漿保鑣，並能空投擴網砲台。",
+            "Kastelan 要有 Datasmith 在旁邊切協議。沒有鐵匠的機器人只是停在一種模式上。"
+          ],
+          "zh-Hans": [
+            "前 3 分钟把 Omnissian Cult 落下，进 T2。Destroyers 与 Kastelan 从这里出。",
+            "早出 Skitarii Marshal Sek-Ix-23。图鉴 3 / 1970 HP、370 Req + 30 Power。封测评级最高：2 名等离子保镖，并能空投扩网炮台。",
+            "Kastelan 要有 Datasmith 在旁边切协议。没有铁匠的机器人只是停在一种模式上。"
+          ],
+          "en": [
+            "Have the Omnissian Cult down inside the first 3 minutes and step into T2. Destroyers and Kastelans come from it.",
+            "Field Skitarii Marshal Sek-Ix-23 early. Codex: 3 / 1970 HP, 370 Req + 30 Power. Beta rated him highest: two plasma guards, and a drop turret that extends the network.",
+            "Kastelans want a Datasmith beside them to switch protocols. A robot with no smith is stuck in one mode."
+          ],
+          "ja": [
+            "最初の 3 分で Omnissian Cult を置き、T2 に入る。Destroyers と Kastelan はここから出る。",
+            "Skitarii Marshal Sek-Ix-23 を早く出す。図鑑は 3 / 1970 HP、370 Req + 30 Power。封測評価は最高。プラズマ護衛 2 体と、ネットワークを広げる投下砲塔。",
+            "Kastelan にはプロトコルを切り替える Datasmith が要る。鍛冶がいなければ、ロボットは一つのモードで止まる。"
+          ],
+          "ko": [
+            "첫 3분 안에 Omnissian Cult를 놓고 T2로 들어간다. Destroyers와 Kastelan은 여기서 나온다.",
+            "Skitarii Marshal Sek-Ix-23을 일찍 낸다. 도감은 3 / 1970 HP, 370 Req + 30 Power. 베타 평가가 가장 높았다. 플라스마 호위 2기와, 네트워크를 늘리는 투하 포탑.",
+            "Kastelan은 프로토콜을 바꿀 Datasmith가 옆에 있어야 한다. 대장장이 없는 로봇은 한 모드에 멈춘다."
+          ]
+        },
+        "late": {
+          "zh-Hant": [
+            "Kastelan 圖鑑 2 / 2200 HP、400 Req + 50 Power。Skorpius Disintegrator 是 4200 HP、620 Req + 110 Power，曲射或直瞄二選一。",
+            "對 Orks 先集火 Squighog 這類突進，用駐守堡壘懲罰衝鋒。對 Necrons 在狹窄地形用 Electro-Priests（5 / 1500 HP、250 Req + 20 Power）打爆發。",
+            "對 SM 用射程和產能消耗。他們的計劃是早拆發電機與 Sensorium，所以重火力出來之前，網不能斷。",
+            "Kataphron Breachers 圖鑑定位是高性價比破甲，封測筆記則提醒不要盲目量產。有位置再出，不要拿他們填人口。"
+          ],
+          "zh-Hans": [
+            "Kastelan 图鉴 2 / 2200 HP、400 Req + 50 Power。Skorpius Disintegrator 是 4200 HP、620 Req + 110 Power，曲射或直瞄二选一。",
+            "对 Orks 先集火 Squighog 这类突进，用驻守堡垒惩罚冲锋。对 Necrons 在狭窄地形用 Electro-Priests（5 / 1500 HP、250 Req + 20 Power）打爆发。",
+            "对 SM 用射程和产能消耗。他们的计划是早拆发电机与 Sensorium，所以重火力出来之前，网不能断。",
+            "Kataphron Breachers 图鉴定位是高性价比破甲，封测笔记则提醒不要盲目量产。有位置再出，不要拿他们填人口。"
+          ],
+          "en": [
+            "Kastelans are 2 / 2200 HP and 400 Req + 50 Power. The Skorpius Disintegrator is 4200 HP and 620 Req + 110 Power, mortar or direct cannon.",
+            "Versus Orks, kill Squighogs and other divers first and punish the charge from the garrison. Versus Necrons, Electro-Priests (5 / 1500 HP, 250 Req + 20 Power) burst in a choke.",
+            "Versus Space Marines, spend range and production. Their plan is to delete generators and Sensoriums early, so the network has to survive until the heavy guns exist.",
+            "The codex calls Kataphron Breachers cost-efficient anti-armour. Beta notes say not to mass them. Build them when the slot is there. Do not fill the pop cap with them."
+          ],
+          "ja": [
+            "Kastelan の図鑑は 2 / 2200 HP、400 Req + 50 Power。Skorpius Disintegrator は 4200 HP、620 Req + 110 Power。曲射か直射を選ぶ。",
+            "対 Orks は Squighog などの突入を先に集中砲火し、駐屯堡塁で突撃を罰する。対 Necrons は狭い地形で Electro-Priests（5 / 1500 HP、250 Req + 20 Power）の爆発を使う。",
+            "対 SM は射程と生産力で消耗させる。相手の計画は発電機と Sensorium の早期破壊なので、重火器が出るまでネットワークを切らせない。",
+            "Kataphron Breachers の図鑑上の役割は費用対効果の高い対装甲。封測ノートは量産しないよう書いている。枠があるときだけ出し、人口をそれで埋めない。"
+          ],
+          "ko": [
+            "Kastelan 도감은 2 / 2200 HP, 400 Req + 50 Power. Skorpius Disintegrator는 4200 HP, 620 Req + 110 Power. 곡사나 직사를 고른다.",
+            "오크에게는 Squighog 같은 돌입을 먼저 집중 사격하고, 주둔 벙커로 돌격을 벌한다. 네크론에게는 좁은 지형에서 Electro-Priests(5 / 1500 HP, 250 Req + 20 Power)의 폭발을 쓴다.",
+            "스페이스 마린에게는 사거리와 생산으로 소모시킨다. 상대의 계획은 발전기와 Sensorium을 일찍 지우는 것이니, 중화력이 나오기 전에 네트워크가 끊기면 안 된다.",
+            "Kataphron Breachers의 도감 역할은 가성비 좋은 대장갑이다. 베타 노트는 대량 생산하지 말라고 적는다. 자리가 있을 때만 내고, 인구를 그것으로 채우지 않는다."
+          ]
+        }
+      },
+      "plan": {
+        "zh-Hant": [
+          "每一座 Emanatus 都是網絡加堡壘。白板 Relay 是拉線工具，不是主力建築。",
+          "產能優勢要轉成消耗，不是轉成閒置的 Power。手上堆到大約 600 Power，共通規則裡這已經是營運落後。",
+          "對 Orks 懲罰衝鋒。對 Necrons 切 Matrix 的延伸並打完小隊。對 SM 守住 Sensorium，用射程換他們的貴步兵。"
+        ],
+        "zh-Hans": [
+          "每一座 Emanatus 都是网络加堡垒。白板 Relay 是拉线工具，不是主力建筑。",
+          "产能优势要转成消耗，不是转成闲置的 Power。手上堆到大约 600 Power，共通规则里这已经是运营落后。",
+          "对 Orks 惩罚冲锋。对 Necrons 切 Matrix 的延伸并打完小队。对 SM 守住 Sensorium，用射程换他们的贵步兵。"
+        ],
+        "en": [
+          "Every Emanatus is network plus a bunker. A bare Relay is a bridge, not a core building.",
+          "Turn the production lead into trades, not into idle Power. Floating about 600 Power is already behind, in the shared macro rules.",
+          "Versus Orks, punish the charge. Versus Necrons, cut the Matrix extension and confirm the kill. Versus Space Marines, keep the Sensorium and trade range for their expensive infantry."
+        ],
+        "ja": [
+          "Emanatus は一つごとにネットワークと堡塁だ。素の Relay は橋であって、主力建築ではない。",
+          "生産のリードは交換に変える。余った Power に変えない。およそ 600 Power を浮かせている時点で、共通マクロではすでに遅れている。",
+          "対 Orks は突撃を罰する。対 Necrons は Matrix の延伸を切り、分隊を撃ち切る。対 SM は Sensorium を守り、射程で高い歩兵と交換する。"
+        ],
+        "ko": [
+          "Emanatus 하나마다 네트워크와 벙커다. 맨 Relay는 다리지, 핵심 건물이 아니다.",
+          "생산 리드는 교환으로 바꾼다. 놀고 있는 Power로 바꾸지 않는다. 약 600 Power가 손에 남아 있으면, 공통 매크로에서는 이미 뒤처진 것이다.",
+          "오크에게는 돌격을 벌한다. 네크론에게는 Matrix 연장을 자르고 분대를 끝낸다. 스페이스 마린에게는 Sensorium을 지키고, 사거리로 비싼 보병과 교환한다."
+        ]
+      },
+      "traps": {
+        "zh-Hant": [
+          "狂建 50 Req 的 Cogitator Relay。+1 網絡，還脆。拉線可以，填圖不行。",
+          "Datasmith 超過 2 隻，Battle Codifier I 的免費快建就沒了。",
+          "盲目量產 Kataphron Breachers，或在網絡被拆的時候還在出重車。網斷了，貴單位只是貴。"
+        ],
+        "zh-Hans": [
+          "狂建 50 Req 的 Cogitator Relay。+1 网络，还脆。拉线可以，填图不行。",
+          "Datasmith 超过 2 只，Battle Codifier I 的免费快建就没了。",
+          "盲目量产 Kataphron Breachers，或在网络被拆的时候还在出重车。网断了，贵单位只是贵。"
+        ],
+        "en": [
+          "Spamming 50 Req Cogitator Relays. That is +1 network on a fragile building. Bridge a gap with one. Do not tile the map.",
+          "Fielding more than two Datasmiths and losing Battle Codifier I's free fast build.",
+          "Massing Kataphron Breachers, or building heavy vehicles after the network is already down. With the network gone, an expensive unit is only expensive."
+        ],
+        "ja": [
+          "50 Req の Cogitator Relay を乱造すること。脆い建物でネットワーク +1。隙間は繋げる。マップは埋めない。",
+          "Datasmith を 2 体より多く出して、Battle Codifier I の無料高速建設を失うこと。",
+          "Kataphron Breachers の量産、またはネットワークが落ちたあとの重車両。ネットワークがなければ、高いユニットは高いだけだ。"
+        ],
+        "ko": [
+          "50 Req Cogitator Relay를 난립하는 것. 약한 건물에 네트워크 +1. 틈은 잇는다. 맵은 채우지 않는다.",
+          "Datasmith를 2기보다 많이 내서 Battle Codifier I의 무료 고속 건설을 잃는 것.",
+          "Kataphron Breachers를 대량 생산하거나, 네트워크가 끊긴 뒤에 중차량을 뽑는 것. 네트워크가 없으면 비싼 유닛은 비쌀 뿐이다."
+        ]
+      }
+    }
+  ]
+}
