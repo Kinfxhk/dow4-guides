@@ -61,15 +61,31 @@
       },
       {
         "kind": "dow4",
+        "slug": "competitive"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-space-marines"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-orks"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-necrons"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-adeptus-mechanicus"
+      },
+      {
+        "kind": "dow4",
         "slug": "controls"
       },
       {
         "kind": "dow4",
         "slug": "skirmish-multiplayer"
-      },
-      {
-        "kind": "dow4",
-        "slug": "developer-ama"
       }
     ],
     "controls": [
@@ -327,6 +343,22 @@
     "competitive": [
       {
         "kind": "dow4",
+        "slug": "pvp-space-marines"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-orks"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-necrons"
+      },
+      {
+        "kind": "dow4",
+        "slug": "pvp-adeptus-mechanicus"
+      },
+      {
+        "kind": "dow4",
         "slug": "skirmish-multiplayer"
       },
       {
@@ -335,12 +367,32 @@
       },
       {
         "kind": "dow4",
-        "slug": "official-updates"
-      },
-      {
-        "kind": "dow4",
         "slug": "units-codex"
       }
+    ],
+    "pvp-space-marines": [
+      {"kind": "dow4", "slug": "competitive"},
+      {"kind": "dow4", "slug": "pvp-orks"},
+      {"kind": "dow4", "slug": "units-codex"},
+      {"kind": "dow4", "slug": "commanders-equipment"}
+    ],
+    "pvp-orks": [
+      {"kind": "dow4", "slug": "competitive"},
+      {"kind": "dow4", "slug": "pvp-necrons"},
+      {"kind": "dow4", "slug": "units-codex"},
+      {"kind": "dow4", "slug": "commanders-equipment"}
+    ],
+    "pvp-necrons": [
+      {"kind": "dow4", "slug": "competitive"},
+      {"kind": "dow4", "slug": "pvp-adeptus-mechanicus"},
+      {"kind": "dow4", "slug": "units-codex"},
+      {"kind": "dow4", "slug": "commanders-equipment"}
+    ],
+    "pvp-adeptus-mechanicus": [
+      {"kind": "dow4", "slug": "competitive"},
+      {"kind": "dow4", "slug": "pvp-space-marines"},
+      {"kind": "dow4", "slug": "units-codex"},
+      {"kind": "dow4", "slug": "commanders-equipment"}
     ],
     "badge-legend": [
       {

@@ -79,7 +79,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 未確認
 
-公開ページには、完全な開幕の建造順、完全なユニット相性表、完全なホットキーマニュアルはありません。
+勢力ごとの開幕、建築、主力ユニットは各ページです。[Space Marines PvP](pvp-space-marines.md)、[Orks PvP](pvp-orks.md)、[Necrons PvP](pvp-necrons.md)、[Adeptus Mechanicus PvP](pvp-adeptus-mechanicus.md)。共通の経済、ホットキー、12 対面は [対戦・バランス](competitive.md)。操作は [操作とキー設定](controls.md)。
 
 ## 開発者 AMA 補足
 
