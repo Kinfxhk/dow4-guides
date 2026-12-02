@@ -89,6 +89,13 @@
     if (open && closeBtn) closeBtn.focus();
     if (!open) toggle.focus();
   }
+  function drawerFocusables(panel) {
+    return Array.prototype.slice.call(panel.querySelectorAll(
+      "a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex='-1'])"
+    )).filter(function (el) {
+      return !el.hasAttribute("disabled") && (el.offsetWidth > 0 || el.offsetHeight > 0 || el.getClientRects().length > 0);
+    });
+  }
   if (toggle && drawer) {
     toggle.addEventListener("click", function () {
       setDrawer(drawer.hidden);
@@ -97,7 +104,29 @@
       el.addEventListener("click", function () { setDrawer(false); });
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && drawer && !drawer.hidden) setDrawer(false);
+      if (!drawer || drawer.hidden) return;
+      if (e.key === "Escape") {
+        setDrawer(false);
+        return;
+      }
+      if (e.key !== "Tab") return;
+      var panel = drawer.querySelector(".drawer-panel");
+      if (!panel) return;
+      var nodes = drawerFocusables(panel);
+      if (!nodes.length) {
+        e.preventDefault();
+        return;
+      }
+      var first = nodes[0];
+      var last = nodes[nodes.length - 1];
+      var activeEl = document.activeElement;
+      if (e.shiftKey && (activeEl === first || !panel.contains(activeEl))) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && (activeEl === last || !panel.contains(activeEl))) {
+        e.preventDefault();
+        first.focus();
+      }
     });
   }
 
@@ -129,6 +158,12 @@
         return fb;
       });
     }).then(function (data) {
+      data.forEach(function (entry) {
+        entry._title = (entry.title || "").toLowerCase();
+        entry._heads = (entry.headings || []).join("\n").toLowerCase();
+        entry._text = (entry.text || "").toLowerCase();
+        entry._hay = entry._title + "\n" + entry._heads + "\n" + entry._text;
+      });
       index = data;
       return data;
     }).catch(function (err) {
@@ -143,10 +178,9 @@
   }
 
   function score(entry, terms) {
-    var title = (entry.title || "").toLowerCase();
-    var heads = (entry.headings || []).join("\n").toLowerCase();
-    var text = (entry.text || "").toLowerCase();
-    var hay = title + "\n" + heads + "\n" + text;
+    var title = entry._title;
+    var heads = entry._heads;
+    var hay = entry._hay;
     var s = 0;
     for (var i = 0; i < terms.length; i++) {
       var t = terms[i];
@@ -164,8 +198,7 @@
     active = -1;
     current = items;
     if (!q) {
-      results.hidden = true;
-      input.setAttribute("aria-expanded", "false");
+      closeResults();
       return;
     }
     results.hidden = false;
@@ -196,6 +229,13 @@
       li.appendChild(a);
       results.appendChild(li);
     });
+  }
+
+  function closeResults() {
+    results.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
+    active = -1;
   }
 
   function highlight(idx) {
@@ -249,15 +289,13 @@
         window.location.href = links[active].href;
       }
     } else if (e.key === "Escape") {
-      results.hidden = true;
-      input.setAttribute("aria-expanded", "false");
+      closeResults();
     }
   });
 
   document.addEventListener("click", function (e) {
     if (!results.hidden && e.target !== input && !results.contains(e.target)) {
-      results.hidden = true;
-      input.setAttribute("aria-expanded", "false");
+      closeResults();
     }
   });
 })();
@@ -351,12 +389,34 @@
     return null;
   }
 
+  var popScrollBound = false;
+  var popScrollTick = false;
+  function onPopScroll() {
+    if (popScrollTick || pop.hidden) return;
+    popScrollTick = true;
+    window.requestAnimationFrame(function () {
+      popScrollTick = false;
+      if (!pop.hidden) place();
+    });
+  }
+  function bindPopScroll() {
+    if (popScrollBound) return;
+    popScrollBound = true;
+    window.addEventListener("scroll", onPopScroll, true);
+  }
+  function unbindPopScroll() {
+    if (!popScrollBound) return;
+    popScrollBound = false;
+    window.removeEventListener("scroll", onPopScroll, true);
+  }
+
   function closePop() {
     window.clearTimeout(closeTimer);
     pop.hidden = true;
     pop.textContent = "";
     if (current) current.setAttribute("aria-expanded", "false");
     current = null;
+    unbindPopScroll();
   }
 
   function overlaps(top, left, width, height, zone) {
@@ -482,7 +542,8 @@
     }
     if (!chosen) chosen = beside;
     pop.style.top = Math.max(edge, Math.min(chosen.top, maxTop)) + "px";
-    pop.style.left = Math.max(chosen.left, minLeft) + "px";
+    var maxLeftView = Math.max(edge, window.innerWidth - width - edge);
+    pop.style.left = Math.max(edge, Math.min(Math.max(chosen.left, minLeft), maxLeftView)) + "px";
   }
 
   function inBridge(x, y) {
@@ -502,6 +563,7 @@
     var box = term.getBoundingClientRect();
     if (box.width < 1 || box.height < 1) return;
     window.clearTimeout(closeTimer);
+    if (current && current !== term) current.setAttribute("aria-expanded", "false");
     current = term;
     term.setAttribute("aria-expanded", "true");
     pop.textContent = "";
@@ -555,6 +617,7 @@
       pop.appendChild(guide);
     }
     pop.hidden = false;
+    bindPopScroll();
     place();
   }
 
@@ -620,7 +683,6 @@
     }
   });
   window.addEventListener("resize", place);
-  window.addEventListener("scroll", place, true);
 })();
 
 (function () {
@@ -789,18 +851,23 @@
           else copyBtn.textContent = orig;
         }, 1400);
       }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(val).then(markCopied).catch(markCopied);
-      } else {
+      function fallbackCopy() {
         var ta = document.createElement("textarea");
         ta.value = val;
+        ta.setAttribute("readonly", "");
         ta.style.position = "fixed";
         ta.style.opacity = "0";
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); } catch (err) {}
+        var ok = false;
+        try { ok = !!document.execCommand("copy"); } catch (err) { ok = false; }
         document.body.removeChild(ta);
-        markCopied();
+        if (ok) markCopied();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(markCopied).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
       }
       return;
     }
@@ -918,14 +985,25 @@
     }
   });
 
+  function headerOffset() {
+    var raw = getComputedStyle(document.documentElement).getPropertyValue("--header-offset").trim();
+    var value = parseFloat(raw);
+    if (!value) return 140;
+    if (/rem$/i.test(raw)) return value * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
+    return value;
+  }
+
   function setActive(id) {
     subLinks.forEach(function (item) {
-      item.el.classList.toggle("is-active-sec", item.id === id);
+      var on = item.id === id;
+      item.el.classList.toggle("is-active-sec", on);
+      if (on) item.el.setAttribute("aria-current", "location");
+      else item.el.removeAttribute("aria-current");
     });
   }
 
   function update() {
-    var offset = 140;
+    var offset = headerOffset();
     var currentId = targets[0].id;
     for (var i = 0; i < targets.length; i++) {
       var top = targets[i].el.getBoundingClientRect().top;
@@ -975,6 +1053,7 @@
     if (!data.length) return;
     var me = "spm", vs = "ork";
     var stage = root.querySelector("[data-m-stage]");
+    if (stage) stage.setAttribute("aria-live", "polite");
     var lblBeta = root.getAttribute("data-lbl-beta") || "Beta Plan";
     var lblOff = root.getAttribute("data-lbl-off") || "Official Principle";
     var lblUnits = root.getAttribute("data-lbl-units") || "Key Units";
@@ -985,7 +1064,9 @@
 
     function setMode(mode) {
       root.querySelectorAll("[data-m-mode]").forEach(function (b) {
-        b.classList.toggle("is-active", b.getAttribute("data-m-mode") === mode);
+        var on = b.getAttribute("data-m-mode") === mode;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
       });
       root.querySelectorAll("[data-m-pane]").forEach(function (p) {
         if (p.getAttribute("data-m-pane") === mode) p.removeAttribute("hidden");
@@ -995,12 +1076,16 @@
 
     function render() {
       root.querySelectorAll("[data-m-me]").forEach(function (b) {
-        b.classList.toggle("is-active", b.getAttribute("data-m-me") === me);
+        var on = b.getAttribute("data-m-me") === me;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
       });
       root.querySelectorAll("[data-m-vs]").forEach(function (b) {
         var f = b.getAttribute("data-m-vs");
+        var on = f === vs;
         b.disabled = (f === me);
-        b.classList.toggle("is-active", f === vs);
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
       });
       var m = data.find(function (x) { return x.me === me && x.vs === vs; }) || data[0];
       if (!stage || !m) return;
@@ -1020,6 +1105,11 @@
         + '<div class="pvp-vs-units">' + uHtml + '</div>';
     }
 
+    function pickRow(row) {
+      var parts = (row.getAttribute("data-m-pick") || "").split(":");
+      if (parts.length === 2) { me = parts[0]; vs = parts[1]; render(); setMode("card"); }
+    }
+
     root.addEventListener("click", function (e) {
       var modeBtn = e.target.closest ? e.target.closest("[data-m-mode]") : null;
       if (modeBtn) { setMode(modeBtn.getAttribute("data-m-mode")); return; }
@@ -1037,10 +1127,14 @@
         return;
       }
       var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
-      if (row) {
-        var parts = (row.getAttribute("data-m-pick") || "").split(":");
-        if (parts.length === 2) { me = parts[0]; vs = parts[1]; render(); setMode("card"); }
-      }
+      if (row) pickRow(row);
+    });
+    root.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
+      if (!row || !root.contains(row)) return;
+      e.preventDefault();
+      pickRow(row);
     });
   });
 })();

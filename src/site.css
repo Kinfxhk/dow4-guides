@@ -2054,7 +2054,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 .pvp-unit-meta { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 0.1rem; }
 .pvp-unit-top { display: flex; align-items: center; justify-content: space-between; gap: 0.35rem; }
-.pvp-unit-meta strong { font-size: 0.86rem; color: #fffbf2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pvp-unit-meta strong { font-size: 0.86rem; color: #fffbf2; white-space: normal; overflow-wrap: anywhere; }
 .pvp-unit-en { font-size: 0.72rem; color: var(--muted); }
 .pvp-unit-st { font-size: 0.76rem; color: #a8f0dc; font-weight: 700; }
 .pvp-ubadge {
@@ -2169,7 +2169,8 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .pvp-dpill.is-same { background: rgba(217, 164, 65, 0.18); border: 1px solid #d9a441; color: #ffe29e; }
 @media (max-width: 720px) {
   .pvp-diff-row { grid-template-columns: 1fr; }
-  .pvp-dline { grid-template-columns: 4.2rem 1fr 7.8rem; }
+  .pvp-dline { grid-template-columns: 4.2rem minmax(0, 1fr) minmax(0, 7.8rem); }
+  .pvp-dline b { min-width: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
 }
 
 /* Veteran Tier & Disagreement Grid */

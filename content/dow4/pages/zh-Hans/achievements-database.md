@@ -212,7 +212,7 @@ https://www.dawnofwar4db.com/beginners-guide
 | `c00m01` | **OrkHunt** | DesertWasteland / NoMansLand |
 | `c00m02` | **AngelsoftheEmperor** | DesertWasteland / NoMansLand |
 
-### C01 — 歐克獸人戰役（Orks Campaign） (19)
+### C01 — 欧克兽人战役（Orks Campaign） (19)
 
 | Code | Mission Key | Biome / Area |
 |---|---|---|
@@ -236,7 +236,7 @@ https://www.dawnofwar4db.com/beginners-guide
 | `c01m19` | **IdolsOfGork** | GreenHell / RuinedForest |
 | `c01m20` | **MekCity** | HiveCity / Slums |
 
-### C02 — 機械修會戰役（Adeptus Mechanicus Campaign） (17)
+### C02 — 机械修会战役（Adeptus Mechanicus Campaign） (17)
 
 | Code | Mission Key | Biome / Area |
 |---|---|---|
@@ -258,7 +258,7 @@ https://www.dawnofwar4db.com/beginners-guide
 | `c02m16` | **HiveCityCounterattack** | HiveCity / HighStratum |
 | `c02m17` | **TheAideOfRavens** | HiveCity / HighStratum |
 
-### C03 — 太空死靈戰役（Necrons Campaign） (16)
+### C03 — 太空死灵战役（Necrons Campaign） (16)
 
 | Code | Mission Key | Biome / Area |
 |---|---|---|
@@ -279,7 +279,7 @@ https://www.dawnofwar4db.com/beginners-guide
 | `c03m15` | **Transference** | HiveCity / Slums |
 | `c03m16` | **DeadSun** | Highlands / PrismSite |
 
-### C04 — 星際戰士戰役（Space Marines Campaign） (14)
+### C04 — 星际战士战役（Space Marines Campaign） (14)
 
 | Code | Mission Key | Biome / Area |
 |---|---|---|

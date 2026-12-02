@@ -3121,16 +3121,27 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
             "beta": beta_txt, "official": off_txt, "units": ku,
         })
         m_rows_list.append(
-            f'<tr data-m-pick="{me_k}:{vs_k}"><td><strong>{esc(pair_str)}</strong></td><td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>'
+            f'<tr data-m-pick="{me_k}:{vs_k}" tabindex="0"><td><strong>{esc(pair_str)}</strong></td><td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>'
         )
     m_head = "".join(f"<th>{esc(c)}</th>" for c in g["m_cols"])
     m_json = esc(json.dumps(m_payload, ensure_ascii=False))
+    # Button text must not use .split()[0]: "Space Marines" / "Adeptus Mechanicus" become "Space" / "Adeptus".
+    F_BTN = {
+        "spm": t_zh("星際戰士", "星际战士", "SM"),
+        "ork": t_zh("歐克獸人", "欧克兽人", "Orks"),
+        "nec": t_zh("太空死靈", "太空死灵", "Necrons"),
+        "adm": t_zh("機械修會", "机械修会", "AdMech"),
+    }
+    if locale == "ja":
+        F_BTN = {"spm": "SM", "ork": "オルク", "nec": "ネクロン", "adm": "技術局"}
+    elif locale == "ko":
+        F_BTN = {"spm": "SM", "ork": "오크", "nec": "네크론", "adm": "메카니쿠스"}
     btn_me = "".join(
-        f'<button type="button" class="pvp-mpick{" is-active" if k=="spm" else ""}" data-m-me="{k}"><img src="{crests[k]}" alt="" width="22" height="22">{esc(F_NAME_SHORT[k].split()[0])}</button>'
+        f'<button type="button" class="pvp-mpick{" is-active" if k=="spm" else ""}" data-m-me="{k}" aria-pressed="{"true" if k=="spm" else "false"}"><img src="{crests[k]}" alt="" width="22" height="22">{esc(F_BTN[k])}</button>'
         for k in ("spm", "ork", "nec", "adm")
     )
     btn_vs = "".join(
-        f'<button type="button" class="pvp-mpick{" is-active" if k=="ork" else ""}" data-m-vs="{k}"{" disabled" if k=="spm" else ""}><img src="{crests[k]}" alt="" width="22" height="22">{esc(F_NAME_SHORT[k].split()[0])}</button>'
+        f'<button type="button" class="pvp-mpick{" is-active" if k=="ork" else ""}" data-m-vs="{k}"{" disabled" if k=="spm" else ""} aria-pressed="{"true" if k=="ork" else "false"}"><img src="{crests[k]}" alt="" width="22" height="22">{esc(F_BTN[k])}</button>'
         for k in ("spm", "ork", "nec", "adm")
     )
     first_m = m_payload[0]
@@ -3144,15 +3155,15 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
         f'data-lbl-off="{esc(t_zh("官方開發者對敵核心原則", "官方开发者对敌核心原则", "Official Developer Counterplay"))}" '
         f'data-lbl-units="{esc(t_zh("本組對位關鍵單位（11/30 實測數據）", "本组对位关键单位（11/30 实测数据）", "Key Matchup Units (Nov 30 Stats)"))}">'
         f'<div class="pvp-m-bar">'
-        f'<button type="button" class="pvp-mtab is-active" data-m-mode="card">{esc(t_zh("互動對決選取器", "互动对决选取器", "Interactive Matchup Picker"))}</button>'
-        f'<button type="button" class="pvp-mtab" data-m-mode="table">{esc(t_zh("12 組總覽表", "12 组总览表", "Full 12-Matchup Table"))}</button>'
+        f'<button type="button" class="pvp-mtab is-active" data-m-mode="card" aria-pressed="true">{esc(t_zh("互動對決選取器", "互动对决选取器", "Interactive Matchup Picker"))}</button>'
+        f'<button type="button" class="pvp-mtab" data-m-mode="table" aria-pressed="false">{esc(t_zh("12 組總覽表", "12 组总览表", "Full 12-Matchup Table"))}</button>'
         f"</div>"
         f'<div class="pvp-m-card-pane" data-m-pane="card">'
         f'<div class="pvp-m-controls">'
         f'<div class="pvp-m-group"><span class="pvp-m-k">{esc(t_zh("我方陣營", "我方阵营", "My Faction"))}</span><div class="pvp-m-btns">{btn_me}</div></div>'
         f'<div class="pvp-m-group"><span class="pvp-m-k">{esc(t_zh("敵方陣營", "敌方阵营", "Enemy Faction"))}</span><div class="pvp-m-btns">{btn_vs}</div></div>'
         f"</div>"
-        f'<div class="pvp-vs-stage" data-m-stage>'
+        f'<div class="pvp-vs-stage" data-m-stage aria-live="polite">'
         f'<div class="pvp-vs-banner"><span class="pvp-vs-side"><img src="{first_m["meCrest"]}" alt="" width="36" height="36">{esc(first_m["meName"])}</span><strong class="pvp-vs-bolt">VS</strong><span class="pvp-vs-side">{esc(first_m["vsName"])}<img src="{first_m["vsCrest"]}" alt="" width="36" height="36"></span></div>'
         f'<div class="pvp-vs-cols">'
         f'<div class="pvp-vs-box is-beta"><h4>{esc(t_zh("2026 年 10 月封測對局起步計劃", "2026 年 10 月封测对局起步计划", "Oct 2026 Closed Beta Plan"))}</h4><p>{esc(first_m["beta"])}</p></div>'
