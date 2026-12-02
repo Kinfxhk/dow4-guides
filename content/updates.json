@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-03T04:20:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Metacritic 至 Metascore 84（40 則 PC 評論，新收錄 Eurogamer Germany 100）與 OpenCritic 至 84 分／32 則評論／88% 推薦／第 91 百分位。",
+        "zh-Hans": "更新 Metacritic 至 Metascore 84（40 则 PC 评论，新收录 Eurogamer Germany 100）与 OpenCritic 至 84 分／32 则评论／88% 推荐／第 91 百分位。",
+        "en": "Updated Metacritic to Metascore 84 across 40 PC critic reviews (including Eurogamer Germany 100) and OpenCritic to 84 across 32 reviews (88% recommend / 91st percentile).",
+        "ja": "Metacritic を Metascore 84（PC 40 件、Eurogamer Germany 100 を反映）、OpenCritic を 84 点／32 件／推薦 88%／91 パーセンタイルへ更新した。",
+        "ko": "Metacritic을 Metascore 84(PC 40건, Eurogamer Germany 100 반영), OpenCritic을 84점·32건·추천 88%·91번째 백분위로 갱신했다."
+      }
+    },
+    {
+      "at": "2026-12-03T04:20:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增 Hotfix 1.0.3 多人對戰 Necrons 單位模擬崩潰日誌，以及 Reddit 玩家回報的建造熱鍵無法共用按鍵或使用 Shift／Ctrl 組合鍵限制。",
+        "zh-Hans": "待核实清单新增 Hotfix 1.0.3 多人对战 Necrons 单位模拟崩溃日志，以及 Reddit 玩家回报的建造热键无法共用按键或使用 Shift／Ctrl 组合键限制。",
+        "en": "Added two community verification leads to the unconfirmed inbox: a Hotfix 1.0.3 multiplayer Necron simulation crash log and a Reddit report on build-command hotkey remapping limits.",
+        "ja": "未確認リストに、Hotfix 1.0.3 のマルチプレイにおける Necrons ユニット起因クラッシュ報告と、建築ホットキーの再割り当て制限報告を追加した。",
+        "ko": "미확인 목록에 Hotfix 1.0.3 멀티플레이 Necrons 유닛 시뮬레이션 크래시 로그와 건설 단축키 재지정 제한 제보를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-03T00:41:00+08:00",
       "category": "reference",
       "slug": "official-updates",

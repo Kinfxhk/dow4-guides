@@ -2,14 +2,14 @@
 locale: zh-Hans
 slug: reviews
 title: 评测与评价
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 评测与评价
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是非官方粉丝攻略，声明见 [非官方粉丝攻略声明](disclaimer.md)。
 
-数字会变。下面是截至 2026-12-02（香港时间）核对到的记录。标准版尚未到 12 月 3 日全球上市，Steam 玩家评价现阶段主要来自 Commander Edition 早解锁玩家。
+数字会变。下面是截至 2026-12-03（香港时间）核对到的记录。标准版尚未到 12 月 3 日 16:00 UTC（香港时间 12 月 4 日 00:00）全球解锁，Steam 玩家评价现阶段主要来自 Commander Edition 早解锁玩家。
 
 ## 一览
 
@@ -20,8 +20,8 @@ updated: 2026-12-02
 | GamesRadar+ | 定性；OpenCritic 列为 4.5／5 | 2026-11-30 |
 | TechRadar | 定性；称“光荣回归”并赞新手引导与战斗 | 2026-11-30 |
 | PC Games | 该站称为本年度最佳 RTS，无数字分 | 2026-11-30 |
-| OpenCritic | Top Critic Average 84；推荐 93%；第 93 百分位 | 2026-12-02 |
-| Metacritic | Metascore 83（Generally Favorable）；PC 36 则：32 正面／91%、3 混合／9%、0 负面 | 2026-12-02 |
+| OpenCritic | Top Critic Average 84；32 则评论；推荐 88%；第 91 百分位 | 2026-12-03 |
+| Metacritic | Metascore 84（Generally Favorable）；PC 40 则：36 正面／92%、3 混合／8%、0 负面 | 2026-12-03 |
 
 ## Steam（官方商店与早解锁纪录）
 
@@ -56,10 +56,11 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 汇总站
 
-**【第三方】** OpenCritic（2026-12-02 核对）：Top Critic Average **84**，Critics Recommend **93%**，排在 OpenCritic 评分游戏的第 **93 百分位**（较 12 月 1 日的 96%／第 91 百分位更新；新收录 MMORPG.com 9／10、GamingBolt 9／10 等评论）。页首发行日仍误标 Sep 17, 2026。
+**【第三方】** OpenCritic（2026-12-03 核对）：Top Critic Average 维持 **84**，收录评论增至 **32 则**，主页显示 Critics Recommend **88%**，评论列表页列于 OpenCritic 评分游戏的第 **91 百分位**。页首发行日仍误标 Sep 17, 2026。
 
-来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
+来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
+https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 评论页（2026-12-02 核对）维持 **Metascore 83**（Generally Favorable），收录评论增至 **36 则**：32 则正面／91%、3 则混合／9%、0 则负面。页面上可见的评分包括 PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、Gamesurf 85、Try Hard Guides 80、GRYOnline.pl 60；玩家评分尚未开放。
+**【第三方】** Metacritic PC 评论列表页（2026-12-03 核对）升至 **Metascore 84**（Generally Favorable），收录评论增至 **40 则**：36 则正面／92%、3 则混合／8%、0 则负面（新收录 Eurogamer Germany 100／2026-12-02 等高分评论；其余可见评分包括 PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60）；玩家评分尚未开放。
 
-来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/?platform=pc
+来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
