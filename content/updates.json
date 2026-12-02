@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-03T00:41:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄 Deep Silver 官方抽獎活動公告（Win a one-of-a-kind Ork-themed gaming PC — Warhammer+ 合作 Bad Moons 主題訂製主機，無遊戲補丁或平衡改動）。",
+        "zh-Hans": "收录 Deep Silver 官方抽奖活动公告（Win a one-of-a-kind Ork-themed gaming PC — Warhammer+ 合作 Bad Moons 主题定制主机，无游戏补丁或平衡改动）。",
+        "en": "Added Deep Silver's official giveaway announcement (Win a one-of-a-kind Ork-themed gaming PC — Warhammer+ Bad Moons custom PC prize draw; no patch or balance changes).",
+        "ja": "Deep Silver の公式プレゼント告知（Win a one-of-a-kind Ork-themed gaming PC — Warhammer+ の Bad Moons カスタム PC 抽選、パッチ・バランス変更なし）を追加した。",
+        "ko": "Deep Silver의 공식 경품 공지(Win a one-of-a-kind Ork-themed gaming PC — Warhammer+ Bad Moons 커스텀 PC 추첨, 패치·밸런스 변경 없음)를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-02T10:08:00+08:00",
       "category": "reference",
       "slug": "reviews",
