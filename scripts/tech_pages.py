@@ -227,10 +227,11 @@ def _switch(locale: str, current: str, pack: dict) -> str:
 def _stamp(labels: dict, pack: dict) -> str:
     bits = []
     badge = labels.get("data_badge")
-    if isinstance(badge, str) and badge.strip():
-        bits.append(f'<span class="tech-badge">{esc(badge.strip())}</span>')
+    badge_text = badge.strip() if isinstance(badge, str) else ""
+    if badge_text:
+        bits.append(f'<span class="tech-badge">{esc(badge_text)}</span>')
     patch = str(pack.get("patch_label") or "").strip()
-    if patch:
+    if patch and patch.lower() != badge_text.lower():
         bits.append(f'<span class="tech-patch">{esc(patch)}</span>')
     if not bits:
         return ""
