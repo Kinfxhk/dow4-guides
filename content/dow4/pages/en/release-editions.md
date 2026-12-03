@@ -148,13 +148,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x
 
 The four machines:
 
-- Space Marines, Blood Ravens: built to evoke the quad-legged Hammerfall Bunker, with the Chapter banner. The launch giveaway post says entry is by subscribing to the Dawn of War IV newsletter and completing the actions on that page. Five runners-up each receive a McFarlane Toys Captain Cyrus Elite Edition action figure. That post does not say whether the draw has ended. The earlier newsletter draw for five Cyrus figures is a separate contest, and its winners were already contacted.
+- Space Marines, Blood Ravens: built to evoke the quad-legged Hammerfall Bunker, with the Chapter banner. The launch giveaway post says entry is by subscribing to the Dawn of War IV newsletter and completing the actions on that page. Five runners-up each receive a McFarlane Toys Captain Cyrus Elite Edition action figure. That post does not say whether the draw has ended. The earlier newsletter draw for five Cyrus figures is a separate contest, and its winners were already contacted. Steam cross-posted the same draw at 01:20 on 4 December 2026 (Hong Kong time). That post repeats the same hardware list and points to the competition page for entry. It also does not say whether the draw has ended.
 - Orks, Bad Moons: a scrap-built machine marked with the Bad Moons glyph. Warhammer+ is running that draw, and subscribers are entered automatically. The Ork post points to Warhammer Community for the terms.
 - Necrons, Szarekhan Dynasty: weathered tomb forms, a green glow, and the Ankh of the Triarch.
 - Adeptus Mechanicus: Mars red, with a servant of the Machine God set in a gothic alcove. The post points to PC Gamer for that draw.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
+https://store.steampowered.com/news/app/2272360/view/1851095567574063
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 

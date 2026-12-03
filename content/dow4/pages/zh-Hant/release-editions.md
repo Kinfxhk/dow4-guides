@@ -129,7 +129,7 @@ https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 **【官方】** 為 12 月 3 日上市做了四台訂製 PC，四場分開抽獎。靈感來自 Space Marines、Orks、Necrons、Adeptus Mechanicus。
 
-- Space Marines／Blood Ravens：外形呼應四足的 Hammerfall Bunker，掛 Blood Ravens 旗幟。上市抽獎文寫明：訂閱 Dawn of War IV 電子報並完成該頁動作即可參加。五名入圍者各得一隻 McFarlane Toys Captain Cyrus Elite Edition 可動人偶。這則沒有寫抽獎是否已結束。較早那則電子報抽 5 隻 Cyrus 人偶是另一場，中獎者已聯絡。
+- Space Marines／Blood Ravens：外形呼應四足的 Hammerfall Bunker，掛 Blood Ravens 旗幟。上市抽獎文寫明：訂閱 Dawn of War IV 電子報並完成該頁動作即可參加。五名入圍者各得一隻 McFarlane Toys Captain Cyrus Elite Edition 可動人偶。這則沒有寫抽獎是否已結束。較早那則電子報抽 5 隻 Cyrus 人偶是另一場，中獎者已聯絡。Steam 於 2026-12-04 01:20（香港時間）另發同一場抽獎，正文重列同一組硬件，參加細節指向競賽頁。該則也沒有寫抽獎是否已結束。
 - Orks／Bad Moons：廢料拼裝，打上 Bad Moons 符文。抽獎在 Warhammer+，已訂閱者自動參加。官方稱這是 Warhammer+ 最大的一次抽獎。
 - Necrons／Szarekhan Dynasty：風化墓穴、綠光、Triarch 的 Ankh。另有一則 Necron PC 抽獎文。
 - Adeptus Mechanicus：火星紅的工業結構，正面哥德壁龕裡站著機神的僕從。參加方式導向 PC Gamer。這則新聞正文沒有附上 PC Gamer 的網址。
@@ -152,6 +152,7 @@ https://store.steampowered.com/news/app/2272360/view/1850460852999539
 https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
 https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
+https://store.steampowered.com/news/app/2272360/view/1851095567574063
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics
