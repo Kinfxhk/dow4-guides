@@ -21,7 +21,7 @@ updated: 2026-12-03
 | TechRadar | 定性；称“光荣回归”并赞新手引导与战斗 | 2026-11-30 |
 | PC Games | 该站称为本年度最佳 RTS，无数字分 | 2026-11-30 |
 | OpenCritic | Top Critic Average 84；32 则评论；推荐 88%；第 91 百分位 | 2026-12-03 |
-| Metacritic | Metascore 84（Generally Favorable）；PC 40 则：36 正面／92%、3 混合／8%、0 负面 | 2026-12-03 |
+| Metacritic | Metascore 84（Generally Favorable）；PC 42 则计分评论（共列 43 则）：39 正面／93%、3 混合／7%、0 负面 | 2026-12-03 |
 
 ## Steam（官方商店与早解锁纪录）
 
@@ -61,6 +61,6 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 评论列表页（2026-12-03 核对）升至 **Metascore 84**（Generally Favorable），收录评论增至 **40 则**：36 则正面／92%、3 则混合／8%、0 则负面（新收录 Eurogamer Germany 100／2026-12-02 等高分评论；其余可见评分包括 PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60）；玩家评分尚未开放。
+**【第三方】** Metacritic PC 评论列表页（2026-12-03 核对）维持 **Metascore 84**（Generally Favorable），收录评论增至 **42 则计分评论（列表共 43 则）**：39 则正面／93%、3 则混合／7%、0 则负面（新收录 Eurogamer Germany 100、Destructoid 85／2026-12-02 等评论；其余可见评分包括 PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60）；玩家评分尚未开放。
 
 来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/

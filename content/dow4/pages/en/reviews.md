@@ -21,7 +21,7 @@ Figures change. The notes below reflect what the pages showed through 2026-12-03
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
 | OpenCritic | Top Critic Average 84; 32 reviews; 88% recommend; 91st percentile | 2026-12-03 |
-| Metacritic | Metascore 84 (Generally Favorable); 40 PC reviews: 36 positive / 92%, 3 mixed / 8%, 0 negative | 2026-12-03 |
+| Metacritic | Metascore 84 (Generally Favorable); 42 scored PC reviews (43 listed): 39 positive / 93%, 3 mixed / 7%, 0 negative | 2026-12-03 |
 
 ## Steam (store display & early-access milestone)
 
@@ -61,6 +61,6 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**[Third-party]** Metacritic's PC critic reviews page (checked 2026-12-03) rose to **Metascore 84** (Generally Favorable) across **40 PC critic reviews**: 36 positive / 92%, 3 mixed / 8%, 0 negative — bolstered by newly added scores including Eurogamer Germany 100 (Dec 2, 2026), alongside PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. User reviews are not open yet.
+**[Third-party]** Metacritic's PC critic reviews page (checked 2026-12-03) holds at **Metascore 84** (Generally Favorable) across **42 scored PC critic reviews (43 listed)**: 39 positive / 93%, 3 mixed / 7%, 0 negative — including newly added scores such as Eurogamer Germany 100 and Destructoid 85 (Dec 2, 2026), alongside PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. User reviews are not open yet.
 
 Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
