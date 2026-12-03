@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: release-editions
 title: 發行與版本
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 發行與版本
@@ -33,9 +33,13 @@ https://www.deepsilver.com/games/dawn-of-war-iv
 
 標準版的全球上市日仍是 12 月 3 日。早解鎖的是 Commander Edition。
 
+**【官方】** 2026-12-04 00:02（香港時間）Steam 公告「Warhammer 40,000: Dawn of War IV – Out Now!」寫明遊戲已可在 Steam 遊玩。KING Art 稱投入超過五年，並稱這是他們至今最大的遊戲。同文公布一首管弦樂演出：Angels of Death（Blood Ravens Theme），由 Budapest Scoring Orchestra 演奏，作曲 Doyle W. Donehoo 與 Benny Oschmann，指揮 Peter Illényi。上文 2026-12-01 的店頁寫法是當時紀錄。
+
 來源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-out-now
+https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## 改期
 
@@ -125,7 +129,7 @@ https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 **【官方】** 為 12 月 3 日上市做了四台訂製 PC，四場分開抽獎。靈感來自 Space Marines、Orks、Necrons、Adeptus Mechanicus。
 
-- Space Marines／Blood Ravens：外形呼應四足的 Hammerfall Bunker，掛 Blood Ravens 旗幟。參加方式該文只寫稍後在官方頻道公布。
+- Space Marines／Blood Ravens：外形呼應四足的 Hammerfall Bunker，掛 Blood Ravens 旗幟。上市抽獎文寫明：訂閱 Dawn of War IV 電子報並完成該頁動作即可參加。五名入圍者各得一隻 McFarlane Toys Captain Cyrus Elite Edition 可動人偶。這則沒有寫抽獎是否已結束。較早那則電子報抽 5 隻 Cyrus 人偶是另一場，中獎者已聯絡。
 - Orks／Bad Moons：廢料拼裝，打上 Bad Moons 符文。抽獎在 Warhammer+，已訂閱者自動參加。官方稱這是 Warhammer+ 最大的一次抽獎。
 - Necrons／Szarekhan Dynasty：風化墓穴、綠光、Triarch 的 Ankh。另有一則 Necron PC 抽獎文。
 - Adeptus Mechanicus：火星紅的工業結構，正面哥德壁龕裡站著機神的僕從。參加方式導向 PC Gamer。這則新聞正文沒有附上 PC Gamer 的網址。
@@ -147,6 +151,7 @@ https://store.steampowered.com/news/app/2272360/view/1850460852999539
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x-dawn-of-war-iv-celebration-event
 https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
 https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics

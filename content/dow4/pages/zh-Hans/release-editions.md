@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: release-editions
 title: 发行与版本
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 发行与版本
@@ -33,9 +33,13 @@ https://www.deepsilver.com/games/dawn-of-war-iv
 
 标准版的全球上市日仍是 12 月 3 日。提前解锁的是 Commander Edition。
 
+**【官方】** 2026-12-04 00:02（香港时间）Steam 公告「Warhammer 40,000: Dawn of War IV – Out Now!」写明游戏已可在 Steam 游玩。KING Art 称投入超过五年，并称这是他们至今最大的游戏。同文公布一首管弦乐演出：Angels of Death（Blood Ravens Theme），由 Budapest Scoring Orchestra 演奏，作曲 Doyle W. Donehoo 与 Benny Oschmann，指挥 Peter Illényi。上文 2026-12-01 的商店页写法是当时纪录。
+
 来源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-out-now
+https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## 改期
 
@@ -138,7 +142,7 @@ https://play.tacticusgame.com/dow4
 
 **【官方】** 为 12 月 3 日上市做了四台定制主机，对应 Space Marines、Orks、Necrons、Adeptus Mechanicus，分四次送出。
 
-- Space Marines：Blood Ravens。外形参照四足 Hammerfall Bunker，挂 Blood Ravens 旗帜。
+- Space Marines：Blood Ravens。外形参照四足 Hammerfall Bunker，挂 Blood Ravens 旗帜。上市抽奖文写明：订阅 Dawn of War IV 通讯并完成该页动作即可参加。五名入围者各得一只 McFarlane Toys Captain Cyrus Elite Edition 可动人偶。这则没有写抽奖是否已结束。较早那则通讯抽 5 只 Cyrus 人偶是另一场，获奖者已联系。
 - Orks：Bad Moons。金属、皮革、管道和挡板拼在一起，标着 Bad Moons 的符号。Warhammer+ 办这次抽奖，订阅者自动参加。细节在 Warhammer Community。
 - Necrons：Szarekhan Dynasty。样子参照风化的墓穴结构，有绿光，以及 Triarch 的 Ankh。
 - Adeptus Mechanicus：火星教团的深红工业结构。正面哥特壁龛里站着 Machine God 的仆从。细节指向 PC Gamer。
@@ -153,6 +157,7 @@ https://play.tacticusgame.com/dow4
 - 系统：Windows 11 Home 数字许可证
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 

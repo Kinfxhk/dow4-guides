@@ -2,7 +2,7 @@
 locale: ja
 slug: overview
 title: 概要
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Warhammer 40,000: Dawn of War IV　概要
@@ -10,6 +10,11 @@ updated: 2026-12-01
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
 2026-12-01（香港時間）時点で、パブリッシャーは Commander Edition の早期解除がプレイ可能になったと発表していました。Steam の通常版ページは、2026-12-03 の解除予定と表示していました。確認した各言語の Steam ストアでは、タイトルは英語表記のままです。
+
+**【公式】** 2026-12-04 00:02（香港時間）の Steam と Deep Silver の Out Now 告知は、ゲームが Steam で遊べるようになったと書いています。上の段落は 2026-12-01 のストア表示であり、現況ではありません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## 基本情報
 

@@ -1,6 +1,63 @@
 {
   "entries": [
     {
+      "at": "2026-12-04T00:02:45+08:00",
+      "kind": "announcement",
+      "title": "Warhammer 40,000: Dawn of War IV – Out Now!",
+      "gid": "1851095567573698",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1851095567573698",
+      "highlights": {
+        "zh-Hant": [
+          "Steam 與 Deep Silver 宣布《Warhammer 40,000: Dawn of War IV》現已可在 Steam 遊玩。KING Art 稱投入超過五年，並稱這是他們至今最大的遊戲。",
+          "同文公布上市致敬演出：Angels of Death（Blood Ravens Theme），由 Budapest Scoring Orchestra 演奏，作曲 Doyle W. Donehoo 與 Benny Oschmann，指揮 Peter Illényi。不是補丁或平衡說明。"
+        ],
+        "zh-Hans": [
+          "Steam 与 Deep Silver 宣布《Warhammer 40,000: Dawn of War IV》现已可在 Steam 游玩。KING Art 称投入超过五年，并称这是他们至今最大的游戏。",
+          "同文公布上市致敬演出：Angels of Death（Blood Ravens Theme），由 Budapest Scoring Orchestra 演奏，作曲 Doyle W. Donehoo 与 Benny Oschmann，指挥 Peter Illényi。不是补丁或平衡说明。"
+        ],
+        "en": [
+          "Steam and Deep Silver announced that Warhammer 40,000: Dawn of War IV is available now on Steam. KING Art said the team spent more than five years on it, and called it their biggest game yet.",
+          "The same post announces a launch tribute: an orchestral performance of Angels of Death (Blood Ravens Theme) by the Budapest Scoring Orchestra, composed by Doyle W. Donehoo and Benny Oschmann, conducted by Peter Illényi. This is not a patch or balance note."
+        ],
+        "ja": [
+          "Steam と Deep Silver は、『Warhammer 40,000: Dawn of War IV』が Steam で遊べるようになったと発表した。KING Art は、5年以上を注いだこれまでで最大の作品だとしている。",
+          "同じ告知で、発売を祝う管弦楽の演奏が案内されている。曲は Angels of Death（Blood Ravens Theme）。Budapest Scoring Orchestra の演奏、作曲は Doyle W. Donehoo と Benny Oschmann、指揮は Peter Illényi。パッチやバランス調整ではない。"
+        ],
+        "ko": [
+          "Steam과 Deep Silver는 『Warhammer 40,000: Dawn of War IV』가 지금 Steam에서 플레이 가능하다고 발표했다. KING Art는 5년 넘게 만들었으며 지금까지 가장 큰 게임이라고 했다.",
+          "같은 글이 출시 헌정 연주를 알린다. 곡은 Angels of Death(Blood Ravens Theme). Budapest Scoring Orchestra 연주, 작곡 Doyle W. Donehoo와 Benny Oschmann, 지휘 Peter Illényi. 패치나 밸런스 노트가 아니다."
+        ]
+      }
+    },
+    {
+      "at": "2026-12-03T23:59:00+08:00",
+      "kind": "announcement",
+      "title": "Win a Custom Space Marines Gaming PC",
+      "url": "https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc",
+      "highlights": {
+        "zh-Hant": [
+          "為慶祝 12 月 3 日全球上市，Deep Silver 推出 Blood Ravens 主題訂製電競主機抽獎。外形呼應四足 Hammerfall Bunker，並掛 Blood Ravens 旗幟。",
+          "參加方式是訂閱 Dawn of War IV 電子報並完成該頁動作。五名入圍者各得一隻 McFarlane Toys Captain Cyrus Elite Edition 可動人偶。推廣公告，不含補丁或單位平衡。頁面沒有寫競賽是否已結束。Deep Silver 卡片只標 12/3/2026，沒有鐘點；新聞列表把它排在 Out Now 與 Day 1 Patch 之間。"
+        ],
+        "zh-Hans": [
+          "为庆祝 12 月 3 日全球上市，Deep Silver 推出 Blood Ravens 主题定制电竞主机抽奖。外形呼应四足 Hammerfall Bunker，并挂 Blood Ravens 旗帜。",
+          "参加方式是订阅 Dawn of War IV 通讯并完成该页动作。五名入围者各得一只 McFarlane Toys Captain Cyrus Elite Edition 可动人偶。推广公告，不含补丁或单位平衡。页面没有写竞赛是否已结束。Deep Silver 卡片只标 12/3/2026，没有钟点；新闻列表把它排在 Out Now 与 Day 1 Patch 之间。"
+        ],
+        "en": [
+          "To celebrate the 3 December global launch, Deep Silver opened a giveaway for a custom gaming PC inspired by the Blood Ravens. The build evokes the quad-legged Hammerfall Bunker and carries the Chapter banner.",
+          "Entry is by subscribing to the Dawn of War IV newsletter and completing the actions on that page. Five runners-up each receive a McFarlane Toys Captain Cyrus Elite Edition action figure. Promotional announcement only; no patch or unit balance changes. The page does not state whether the draw has ended. The Deep Silver card is dated 12/3/2026 and publishes no clock; the news index places it between Out Now and the Day 1 Patch."
+        ],
+        "ja": [
+          "12月3日の世界同時発売を祝い、Deep Silver が Blood Ravens に着想したカスタムゲーミング PC の懸賞を公開した。四足の Hammerfall Bunker を思わせ、Blood Ravens の旗を掲げる。",
+          "参加は Dawn of War IV のニュースレター登録と、そのページのアクション完了。次点5名には McFarlane Toys の Captain Cyrus Elite Edition フィギュア。プロモーション告知であり、パッチやユニットのバランス調整はない。ページは懸賞が終わったとは書いていない。Deep Silver のカードは 12/3/2026 のみで、時刻はない。ニュース一覧では Out Now と Day 1 Patch の間に並ぶ。"
+        ],
+        "ko": [
+          "12월 3일 글로벌 출시를 기념해 Deep Silver가 Blood Ravens에서 영감을 받은 커스텀 게이밍 PC 경품을 열었다. 네 다리 Hammerfall Bunker를 떠올리게 하고 Blood Ravens 깃발을 달았다.",
+          "참가는 Dawn of War IV 뉴스레터 구독과 해당 페이지의 액션 완료다. 차점 5명에게는 McFarlane Toys Captain Cyrus Elite Edition 피규어. 프로모션 공지이며 패치나 유닛 밸런스 변경은 없다. 페이지는 추첨이 끝났는지 적지 않았다. Deep Silver 카드는 12/3/2026만 적고 시각은 없다. 뉴스 목록에서는 Out Now와 Day 1 Patch 사이에 있다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-03T21:27:17+08:00",
       "kind": "patch",
       "title": "Warhammer 40,000: Dawn of War IV – Day 1 Patch",

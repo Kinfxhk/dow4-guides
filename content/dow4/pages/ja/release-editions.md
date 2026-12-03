@@ -2,7 +2,7 @@
 locale: ja
 slug: release-editions
 title: 発売とエディション
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 発売とエディション
@@ -33,9 +33,13 @@ https://www.deepsilver.com/games/dawn-of-war-iv
 
 通常版の世界同時発売日は 12月3日のままです。早く遊べるのは Commander Edition です。
 
+**【公式】** 2026-12-04 00:02（香港時間）の Steam 告知「Warhammer 40,000: Dawn of War IV – Out Now!」は、ゲームが Steam で遊べるようになったと書いています。KING Art は、5年以上を注いだこれまでで最大の作品だとしています。同じ告知は管弦楽の演奏も案内しています。曲は Angels of Death（Blood Ravens Theme）。Budapest Scoring Orchestra の演奏、作曲は Doyle W. Donehoo と Benny Oschmann、指揮は Peter Illényi。上の 2026-12-01 のストア表記は当時の記録です。
+
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-out-now
+https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## 発売日の変更
 
@@ -121,7 +125,7 @@ https://play.tacticusgame.com/dow4
 
 **【公式】** 12月3日の発売に合わせ、Space Marines、Orks、Necrons、Adeptus Mechanicus に着想したカスタム PC が4台あります。懸賞は4本に分かれています。
 
-- Space Marines（Blood Ravens）：四足の Hammerfall Bunker を思わせ、Blood Ravens の旗を掲げます。
+- Space Marines（Blood Ravens）：四足の Hammerfall Bunker を思わせ、Blood Ravens の旗を掲げます。発売時の懸賞文は、Dawn of War IV のニュースレター登録とそのページのアクション完了で参加できる、と書いています。次点5名には McFarlane Toys の Captain Cyrus Elite Edition フィギュア。その文は懸賞が終わったとは書いていません。以前のニュースレターで Cyrus フィギュア5体を配った懸賞は別件で、当選者には連絡済みです。
 - Orks（Bad Moons）：金属と板を継いだ機体に、Bad Moons のグリフ。入手方法は、Warhammer Community の Warhammer+ 告知を見る、と書いています。Warhammer+ の抽選では、加入者が自動でエントリーされます。
 - Necrons（Szarekhan Dynasty）：風化した墓、不気味な緑の光、Triarch の Ankh。
 - Adeptus Mechanicus：火星のカルトを思わせる深い赤。前面のゴシックな窪みに、機械神のしもべが立っています。詳細は PC Gamer 側です。
@@ -136,6 +140,7 @@ https://play.tacticusgame.com/dow4
 - OS：Windows 11 Home のデジタルライセンスキー
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 

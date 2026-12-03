@@ -2,7 +2,7 @@
 locale: en
 slug: release-editions
 title: Release and editions
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Release and editions
@@ -33,9 +33,13 @@ On 2026-12-01 the store page and the press posts did not say the same thing:
 
 The standard edition's worldwide date is still 3 December. The early unlock is the Commander Edition.
 
+**[Official]** At 00:02 on 2026-12-04 (Hong Kong time), the Steam post "Warhammer 40,000: Dawn of War IV – Out Now!" said the game is available now on Steam. KING Art said the team spent more than five years on it, and called it their biggest game yet. The same post announces an orchestral performance of Angels of Death (Blood Ravens Theme) by the Budapest Scoring Orchestra, composed by Doyle W. Donehoo and Benny Oschmann, conducted by Peter Illényi. The 2026-12-01 store wording above is a dated snapshot.
+
 Sources: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-out-now
+https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## Date change
 
@@ -144,12 +148,13 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x
 
 The four machines:
 
-- Space Marines, Blood Ravens: built to evoke the quad-legged Hammerfall Bunker, with the Chapter banner.
+- Space Marines, Blood Ravens: built to evoke the quad-legged Hammerfall Bunker, with the Chapter banner. The launch giveaway post says entry is by subscribing to the Dawn of War IV newsletter and completing the actions on that page. Five runners-up each receive a McFarlane Toys Captain Cyrus Elite Edition action figure. That post does not say whether the draw has ended. The earlier newsletter draw for five Cyrus figures is a separate contest, and its winners were already contacted.
 - Orks, Bad Moons: a scrap-built machine marked with the Bad Moons glyph. Warhammer+ is running that draw, and subscribers are entered automatically. The Ork post points to Warhammer Community for the terms.
 - Necrons, Szarekhan Dynasty: weathered tomb forms, a green glow, and the Ankh of the Triarch.
 - Adeptus Mechanicus: Mars red, with a servant of the Machine God set in a gothic alcove. The post points to PC Gamer for that draw.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 
