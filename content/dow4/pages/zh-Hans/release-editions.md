@@ -142,7 +142,7 @@ https://play.tacticusgame.com/dow4
 
 **【官方】** 为 12 月 3 日上市做了四台定制主机，对应 Space Marines、Orks、Necrons、Adeptus Mechanicus，分四次送出。
 
-- Space Marines：Blood Ravens。外形参照四足 Hammerfall Bunker，挂 Blood Ravens 旗帜。上市抽奖文写明：订阅 Dawn of War IV 通讯并完成该页动作即可参加。五名入围者各得一只 McFarlane Toys Captain Cyrus Elite Edition 可动人偶。这则没有写抽奖是否已结束。较早那则通讯抽 5 只 Cyrus 人偶是另一场，获奖者已联系。
+- Space Marines：Blood Ravens。外形参照四足 Hammerfall Bunker，挂 Blood Ravens 旗帜。上市抽奖文写明：订阅 Dawn of War IV 通讯并完成该页动作即可参加。五名入围者各得一只 McFarlane Toys Captain Cyrus Elite Edition 可动人偶。这则没有写抽奖是否已结束。较早那则通讯抽 5 只 Cyrus 人偶是另一场，获奖者已联系。Steam 于 2026-12-04 01:20（香港时间）另发同一场抽奖，正文重列同一组硬件，参加细节指向竞赛页。该则也没有写抽奖是否已结束。
 - Orks：Bad Moons。金属、皮革、管道和挡板拼在一起，标着 Bad Moons 的符号。Warhammer+ 办这次抽奖，订阅者自动参加。细节在 Warhammer Community。
 - Necrons：Szarekhan Dynasty。样子参照风化的墓穴结构，有绿光，以及 Triarch 的 Ankh。
 - Adeptus Mechanicus：火星教团的深红工业结构。正面哥特壁龛里站着 Machine God 的仆从。细节指向 PC Gamer。
@@ -158,6 +158,7 @@ https://play.tacticusgame.com/dow4
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
+https://store.steampowered.com/news/app/2272360/view/1851095567574063
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 

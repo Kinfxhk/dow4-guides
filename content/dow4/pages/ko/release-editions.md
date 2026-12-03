@@ -129,7 +129,7 @@ https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 **【공식】** 12월 3일 출시를 맞아 네 진영 테마 PC 네 대입니다. 경품도 네 갈래입니다.
 
-- Space Marines – Blood Ravens: 네 다리 Hammerfall Bunker와 Blood Ravens 깃발. 출시 경품 글은 Dawn of War IV 뉴스레터 구독과 해당 페이지의 액션 완료로 참여한다고 적습니다. 차점 5명에게는 McFarlane Toys Captain Cyrus Elite Edition 피규어. 그 글은 추첨이 끝났는지 적지 않았습니다. 예전의 뉴스레터 Cyrus 피규어 5개 경품은 별도이며, 당첨자에게는 이미 연락했습니다.
+- Space Marines – Blood Ravens: 네 다리 Hammerfall Bunker와 Blood Ravens 깃발. 출시 경품 글은 Dawn of War IV 뉴스레터 구독과 해당 페이지의 액션 완료로 참여한다고 적습니다. 차점 5명에게는 McFarlane Toys Captain Cyrus Elite Edition 피규어. 그 글은 추첨이 끝났는지 적지 않았습니다. 예전의 뉴스레터 Cyrus 피규어 5개 경품은 별도이며, 당첨자에게는 이미 연락했습니다. Steam은 2026-12-04 01:20(홍콩 시간)에 같은 경품을 따로 올렸습니다. 본문은 같은 사양을 다시 적고, 참가 세부는 경품 페이지로 넘깁니다. 그 글도 추첨이 끝났는지 적지 않았습니다.
 - Orks – Bad Moons: Warhammer+가 추첨합니다. 구독자는 자동 응모입니다.
 - Necrons – Szarekhan Dynasty: 풍화된 무덤, 녹색 빛, Triarch의 Ankh. 별도 경품 글이 있습니다.
 - Adeptus Mechanicus: 화성 컬트의 짙은 빨강. 앞쪽 고딕 벽감에 기계신의 시종이 서 있습니다. 공식 글은 이 경품을 PC Gamer로 넘깁니다.
@@ -149,6 +149,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x
 https://play.tacticusgame.com/dow4
 https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-custom-space-marines-gaming-pc
+https://store.steampowered.com/news/app/2272360/view/1851095567574063
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics

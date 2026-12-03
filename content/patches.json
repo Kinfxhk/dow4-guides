@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "at": "2026-12-04T01:20:51+08:00",
+      "kind": "announcement",
+      "title": "Win a Custom Space Marines Gaming PC!",
+      "gid": "1851095567574063",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1851095567574063",
+      "highlights": {
+        "zh-Hant": [
+          "Steam 社區公告轉發同一場 Blood Ravens 訂製主機抽獎，慶祝全球上市。外形呼應四足 Hammerfall Bunker，掛 Blood Ravens 旗幟。",
+          "正文列出硬件：Intel Core i9-14900KF、ASUS TUF Gaming Z790-WIFI、ASUS PRIME GeForce RTX 5070 12GB GDDR7、1TB SSD、32GB DDR5（2 x 16GB）、Windows 11 Home 數位授權。",
+          "五名入圍各得 McFarlane Toys Captain Cyrus Elite Edition。參加細節指向 Deep Silver 競賽頁。不是補丁或平衡說明。公告沒有寫競賽是否已結束。"
+        ],
+        "zh-Hans": [
+          "Steam 社区公告转发同一场 Blood Ravens 定制主机抽奖，庆祝全球上市。外形呼应四足 Hammerfall Bunker，挂 Blood Ravens 旗帜。",
+          "正文列出硬件：Intel Core i9-14900KF、ASUS TUF Gaming Z790-WIFI、ASUS PRIME GeForce RTX 5070 12GB GDDR7、1TB SSD、32GB DDR5（2 x 16GB）、Windows 11 Home 数字许可。",
+          "五名入围各得 McFarlane Toys Captain Cyrus Elite Edition。参加细节指向 Deep Silver 竞赛页。不是补丁或平衡说明。公告没有写竞赛是否已结束。"
+        ],
+        "en": [
+          "Steam cross-posted the same Blood Ravens custom-PC giveaway for the global launch. The build evokes the quad-legged Hammerfall Bunker and carries the Blood Ravens banner.",
+          "The post lists the hardware: Intel Core i9-14900KF, ASUS TUF Gaming Z790-WIFI, ASUS PRIME GeForce RTX 5070 12GB GDDR7, 1TB SSD, 32GB DDR5 RAM (2 x 16GB), and a Windows 11 Home digital licence key.",
+          "Five runners-up each receive a McFarlane Toys Captain Cyrus Elite Edition action figure. Entry details are on the Deep Silver competition page. Not a patch or balance note. The post does not say whether the draw has ended."
+        ],
+        "ja": [
+          "Steam のコミュニティ告知は、同じ Blood Ravens カスタム PC の懸賞を世界同時発売記念として転載した。四足の Hammerfall Bunker を思わせ、Blood Ravens の旗を掲げる。",
+          "本文のハードウェア：Intel Core i9-14900KF、ASUS TUF Gaming Z790-WIFI、ASUS PRIME GeForce RTX 5070 12GB GDDR7、1TB SSD、32GB DDR5 RAM（2 x 16GB）、Windows 11 Home のデジタルライセンスキー。",
+          "次点5名には McFarlane Toys の Captain Cyrus Elite Edition。参加の詳細は Deep Silver のコンテストページ。パッチやバランス調整ではない。告知は懸賞が終わったとは書いていない。"
+        ],
+        "ko": [
+          "Steam 커뮤니티 공지가 같은 Blood Ravens 커스텀 PC 경품을 글로벌 출시 기념으로 옮겼다. 네 다리 Hammerfall Bunker를 떠올리게 하고 Blood Ravens 깃발을 달았다.",
+          "본문 사양: Intel Core i9-14900KF, ASUS TUF Gaming Z790-WIFI, ASUS PRIME GeForce RTX 5070 12GB GDDR7, 1TB SSD, DDR5 32GB(16GB 둘), Windows 11 Home 디지털 라이선스.",
+          "차점 5명에게는 McFarlane Toys Captain Cyrus Elite Edition. 참가 세부는 Deep Silver 경품 페이지. 패치나 밸런스 노트가 아니다. 공지는 추첨이 끝났는지 적지 않았다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-04T00:02:45+08:00",
       "kind": "announcement",
       "title": "Warhammer 40,000: Dawn of War IV – Out Now!",

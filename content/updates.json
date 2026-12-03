@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-04T01:20:51+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄 Steam 轉發的 Blood Ravens 訂製主機抽獎（同一場；正文重列硬件；參加細節指向競賽頁。不是補丁）。",
+        "zh-Hans": "收录 Steam 转发的 Blood Ravens 定制主机抽奖（同一场；正文重列硬件；参加细节指向竞赛页。不是补丁）。",
+        "en": "Added Steam's cross-post of the Blood Ravens custom-PC giveaway (same draw; hardware repeated; entry details on the competition page. Not a patch).",
+        "ja": "Steam が転載した Blood Ravens カスタム PC 懸賞（同じ企画。ハードウェアを再掲。参加詳細はコンテストページ。パッチではない）を追加した。",
+        "ko": "Steam이 옮긴 Blood Ravens 커스텀 PC 경품을 추가했다(같은 행사. 사양 재기재. 참가 세부는 경품 페이지. 패치 아님)."
+      }
+    },
+    {
+      "at": "2026-12-04T01:20:51+08:00",
+      "category": "reference",
+      "slug": "release-editions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 Steam 於 01:20 另發同一場 Blood Ravens 訂製主機抽獎，正文重列同一組硬件。",
+        "zh-Hans": "补上 Steam 于 01:20 另发同一场 Blood Ravens 定制主机抽奖，正文重列同一组硬件。",
+        "en": "Noted Steam's 01:20 cross-post of the same Blood Ravens PC draw, which repeats the shared hardware list.",
+        "ja": "Steam が 01:20 に同じ Blood Ravens PC 懸賞を別掲し、共通ハードウェアを再掲したことを補った。",
+        "ko": "Steam이 01:20에 같은 Blood Ravens PC 경품을 따로 올리고 공통 사양을 다시 적었다고 보탰다."
+      }
+    },
+    {
       "at": "2026-12-04T00:02:45+08:00",
       "category": "reference",
       "slug": "official-updates",
