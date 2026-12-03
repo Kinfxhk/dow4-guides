@@ -4829,7 +4829,9 @@ def self_check(pages: dict, archive: dict) -> None:
     assert (DIST / "zh-Hant" / "competitive" / "index.html").exists()
     comp = (DIST / "zh-Hant" / "competitive" / "index.html").read_text(encoding="utf-8")
     article = comp.split("<article", 1)[-1]
-    assert article.count("暫未有實裝的單位平衡改動記錄") == 1
+    assert article.count("暫未有實裝的單位平衡改動記錄") == 0
+    assert "Space Marine Terminators" in article and "Ork Meganobz" in article
+    assert "unchanged" in article
     assert "通用 PVP 營運與熱鍵心法" in comp
     assert "12 組陣營對位起步表" in comp
     assert "四派系 PvP 專頁" in comp

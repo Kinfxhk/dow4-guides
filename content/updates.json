@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "at": "2026-12-03T21:27:17+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄全球上市當日 Day 1 Patch（Painter 暫停動畫、32:9 實驗支援、Last Stand 配裝與額外 Space Marine 招募修正；Terminators／Meganobz 血條歸零後仍存活數秒屬 bug 修正，無單位數值平衡）。",
+        "zh-Hans": "收录全球上市当日 Day 1 Patch（Painter 暂停动画、32:9 实验支持、Last Stand 配装与额外 Space Marine 招募修正；Terminators／Meganobz 血条归零后仍存活数秒属 bug 修正，无单位数值平衡）。",
+        "en": "Added the global-launch Day 1 Patch (Painter pause, experimental 32:9, Last Stand loadout and extra Space Marine recruit fixes; Terminators/Meganobz lingering after 0 HP is a bugfix, not a numerical balance change).",
+        "ja": "世界同時発売当日の Day 1 Patch（Painter の一時停止、32:9 実験対応、Last Stand のロードアウトと追加 Space Marine 募集の修正。Terminators／Meganobz の HP 0 後残存はバグ修正で、数値バランス変更ではない）を追加した。",
+        "ko": "글로벌 출시 당일 Day 1 Patch(Painter 일시정지, 32:9 실험 지원, Last Stand 로드아웃·추가 Space Marine 모집 수정. Terminators/Meganobz의 HP 0 이후 잔존은 버그 수정이며 수치 밸런스가 아님)를 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-03T21:27:17+08:00",
+      "category": "modes",
+      "slug": "army-painter",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Day 1 Patch 已實裝 Painter 編輯配色時暫停單位動畫，並可把 Master Volume 拉到 100 以上。",
+        "zh-Hans": "Day 1 Patch 已实装 Painter 编辑配色时暂停单位动画，并可将 Master Volume 拉到 100 以上。",
+        "en": "Day 1 Patch shipped the Painter option to pause unit animations while editing a scheme, and Master Volume above 100.",
+        "ja": "Day 1 Patch で、配色編集中にユニットアニメーションを一時停止するオプションと、Master Volume を 100 超へ上げる設定が入った。",
+        "ko": "Day 1 Patch로 도색 편집 중 유닛 애니메이션 일시정지와 Master Volume 100 초과 옵션이 들어왔다."
+      }
+    },
+    {
+      "at": "2026-12-03T21:27:17+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Day 1 Patch 修正 Last Stand 對局後配裝被卸下，以及可額外招募並部署 Space Marine 單位。",
+        "zh-Hans": "Day 1 Patch 修正 Last Stand 对局后配装被卸下，以及可额外招募并部署 Space Marine 单位。",
+        "en": "Day 1 Patch fixed Last Stand loadouts unequipping after a match, and extra Space Marine units that could be recruited and deployed.",
+        "ja": "Day 1 Patch で、Last Stand の試合後にロードアウトが外れる問題と、追加の Space Marine を募集・配備できる問題を修正した。",
+        "ko": "Day 1 Patch로 Last Stand 경기 후 로드아웃 해제와 추가 Space Marine 모집·배치 버그를 수정했다."
+      }
+    },
+    {
+      "at": "2026-12-03T21:27:17+08:00",
+      "category": "reference",
+      "slug": "system-reqs",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Day 1 Patch 新增 32:9 超寬螢幕實驗性支援。",
+        "zh-Hans": "Day 1 Patch 新增 32:9 超宽屏幕实验性支持。",
+        "en": "Day 1 Patch added experimental support for 32:9 ultrawide monitors.",
+        "ja": "Day 1 Patch で 32:9 ウルトラワイドの実験的サポートを追加した。",
+        "ko": "Day 1 Patch로 32:9 울트라와이드 실험적 지원을 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-03T21:27:17+08:00",
+      "category": "play",
+      "slug": "skirmish-multiplayer",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Day 1 Patch 修正 Skirmish 或多人對戰中的意外錯誤；無單位數值平衡改動。",
+        "zh-Hans": "Day 1 Patch 修正 Skirmish 或多人对战中的意外错误；无单位数值平衡改动。",
+        "en": "Day 1 Patch fixed an unexpected error during skirmish or multiplayer matches. No numerical unit balance changes.",
+        "ja": "Day 1 Patch で Skirmish またはマルチ中の予期しないエラーを修正した。数値のユニットバランス変更はない。",
+        "ko": "Day 1 Patch로 Skirmish 또는 멀티 중 예기치 않은 오류를 수정했다. 유닛 수치 밸런스 변경은 없다."
+      }
+    },
+    {
       "at": "2026-12-03T16:35:00+08:00",
       "category": "reference",
       "slug": "reviews",

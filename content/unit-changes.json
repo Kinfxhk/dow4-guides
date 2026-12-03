@@ -1,5 +1,22 @@
 {
-  "rows": [],
+  "rows": [
+    {
+      "unit": "Space Marine Terminators",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-03T21:27:17+08:00",
+      "verdict": "unchanged",
+      "summary": "Day 1 Patch: fixed remaining alive for a few seconds after the HP bar reached 0. No numerical balance change.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567573026"
+    },
+    {
+      "unit": "Ork Meganobz",
+      "faction": "Orks",
+      "patch_at": "2026-12-03T21:27:17+08:00",
+      "verdict": "unchanged",
+      "summary": "Day 1 Patch: fixed remaining alive for a few seconds after the HP bar reached 0. No numerical balance change.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567573026"
+    }
+  ],
   "third_party": [
     {
       "source_name": "Dawn of War Central (Oct 2026 Closed Beta First 5 Minutes — SM / Orks / Necrons)",

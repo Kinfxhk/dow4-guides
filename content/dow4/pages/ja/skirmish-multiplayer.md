@@ -131,6 +131,13 @@ Elliott のプレイアブル勢力の好みは Necrons です。仕組みが変
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
+## Day 1 Patch
+
+**【公式】** Day 1 Patch は、Skirmish またはマルチの試合中に予期しないエラーが出ることがある問題を修正しました。同じ告知は、Space Marine Terminators または Ork Meganobz が HP バー 0 のあと数秒生き続ける問題も直しています。バグ修正であり、数値のバランス調整は書かれていません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 1v1 / 2v2 / 3v3 の違いと役割分担
 
 **【公式・実測】** 対戦人数により人口上限と試合テンポが変化します。序盤プランと 12 対面は [対戦・バランス](competitive.md) を参照してください。

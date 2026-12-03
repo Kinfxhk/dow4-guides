@@ -125,6 +125,13 @@ Veterancy는 진영마다 다릅니다. 능력치가 오르기도 하고, 유닛
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
+## Day 1 Patch
+
+**【공식】** Day 1 Patch는 Skirmish 또는 멀티 경기 중 예기치 않은 오류를 고쳤습니다. 같은 공지는 Space Marine Terminators 또는 Ork Meganobz가 HP 바 0 이후 몇 초간 살아 있던 문제도 고쳤습니다. 버그 수정이며, 수치 밸런스 변경은 적혀 있지 않습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 아직 확인되지 않음
 
 **【미확인】**

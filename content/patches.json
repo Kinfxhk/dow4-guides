@@ -1,6 +1,81 @@
 {
   "entries": [
     {
+      "at": "2026-12-03T21:27:17+08:00",
+      "kind": "patch",
+      "title": "Warhammer 40,000: Dawn of War IV – Day 1 Patch",
+      "gid": "1851095567573026",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1851095567573026",
+      "changes": [
+        {
+          "unit": "Space Marine Terminators",
+          "faction": "Space Marines",
+          "verdict": "unchanged",
+          "summary": "Fixed a bug where Space Marine Terminators could remain alive for a few seconds after their HP bar reached 0. No numerical balance change is listed.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567573026"
+        },
+        {
+          "unit": "Ork Meganobz",
+          "faction": "Orks",
+          "verdict": "unchanged",
+          "summary": "Fixed a bug where Ork Meganobz could remain alive for a few seconds after their HP bar reached 0. No numerical balance change is listed.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567573026"
+        }
+      ],
+      "highlights": {
+        "zh-Hant": [
+          "Painter 新增編輯配色時暫停單位動畫的選項。",
+          "解像度新增 32:9 超寬螢幕的實驗性支援。",
+          "音訊新增可把 Master Volume 拉到 100 以上的選項。",
+          "修正 Skirmish 或多人對戰中可能出現的意外錯誤。",
+          "Last Stand：修正對局後角色配裝被卸下，以及可額外招募並部署 Space Marine 單位的問題。",
+          "修正 Space Marine Terminators 或 Ork Meganobz 血條歸零後仍會存活數秒的問題；未提及單位數值或平衡改動。",
+          "修正地面指示可能停止正確顯示、主選單視覺故障，以及離線啟動時主選單 UI 狀態不一致。",
+          "官方會繼續監察回饋。請關閉遊戲讓 Steam 下載安裝後再啟動；若未出現更新，請重啟 Steam。"
+        ],
+        "zh-Hans": [
+          "Painter 新增编辑配色时暂停单位动画的选项。",
+          "分辨率新增 32:9 超宽屏幕的实验性支持。",
+          "音频新增可把 Master Volume 拉到 100 以上的选项。",
+          "修正 Skirmish 或多人对战中可能出现的意外错误。",
+          "Last Stand：修正对局后角色配装被卸下，以及可额外招募并部署 Space Marine 单位的问题。",
+          "修正 Space Marine Terminators 或 Ork Meganobz 血条归零后仍会存活数秒的问题；未提及单位数值或平衡改动。",
+          "修正地面指示可能停止正确显示、主菜单视觉故障，以及离线启动时主菜单 UI 状态不一致。",
+          "官方会继续监察反馈。请关闭游戏让 Steam 下载安装后再启动；若未出现更新，请重启 Steam。"
+        ],
+        "en": [
+          "Painter: added the option to pause unit animations while editing a scheme.",
+          "Resolutions: added experimental support for 32:9 ultrawide monitors.",
+          "Audio: added the option to increase the Master Volume slider above 100.",
+          "Stability: fixed an unexpected error that could occur during skirmish or multiplayer matches.",
+          "The Last Stand: fixed character loadouts being unequipped after a match, and extra Space Marine units that could be recruited and deployed.",
+          "Units: fixed Space Marine Terminators or Ork Meganobz remaining alive for a few seconds after their HP bar reached 0. No numerical balance changes are listed.",
+          "UI: fixed ground indicators that could stop displaying, visual glitches in the main menu, and inconsistent main-menu UI when launching offline.",
+          "The team will keep monitoring feedback. Close the game and let Steam install the update before relaunching; restart Steam if the update does not appear."
+        ],
+        "ja": [
+          "Painter に、配色の編集中にユニットのアニメーションを一時停止するオプションを追加した。",
+          "解像度に、32:9 ウルトラワイドの実験的サポートを追加した。",
+          "オーディオに、Master Volume を 100 より上へ上げるオプションを追加した。",
+          "Skirmish またはマルチの試合中に予期しないエラーが出ることがある問題を修正した。",
+          "Last Stand：試合後にキャラクターのロードアウトが外れる問題と、追加の Space Marine ユニットを募集・配備できてしまう問題を修正した。",
+          "Space Marine Terminators または Ork Meganobz の HP バーが 0 になった後、数秒生き続ける問題を修正した。数値のバランス調整は書かれていない。",
+          "地面インジケーターが正しく表示されなくなる問題、メインメニューの表示不具合、オフライン起動時にメインメニュー UI の状態が崩れる問題を修正した。",
+          "フィードバックの監視は続く。ゲームを終了して Steam に更新を入れさせてから再起動すること。表示されない場合は Steam を再起動する。"
+        ],
+        "ko": [
+          "Painter에 도색을 편집하는 동안 유닛 애니메이션을 일시정지하는 옵션을 추가했다.",
+          "해상도에 32:9 울트라와이드 모니터 실험적 지원을 추가했다.",
+          "오디오에 Master Volume 슬라이더를 100 위로 올릴 수 있는 옵션을 추가했다.",
+          "Skirmish 또는 멀티 경기 중 예기치 않은 오류가 날 수 있던 문제를 수정했다.",
+          "Last Stand: 경기 후 캐릭터 로드아웃이 해제되던 문제와, 추가 Space Marine 유닛을 모집·배치할 수 있던 문제를 수정했다.",
+          "Space Marine Terminators 또는 Ork Meganobz가 HP 바가 0이 된 뒤에도 몇 초간 살아 있던 문제를 수정했다. 수치 밸런스 변경은 적혀 있지 않다.",
+          "지면 표시가 멈추던 문제, 메인 메뉴 시각 오류, 오프라인 실행 시 메인 메뉴 UI 상태가 어긋나던 문제를 수정했다.",
+          "피드백 모니터링은 계속된다. 게임을 종료하고 Steam이 업데이트를 설치한 뒤 다시 실행할 것. 업데이트가 보이지 않으면 Steam을 재시작한다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-03T00:41:00+08:00",
       "kind": "announcement",
       "title": "Win a one-of-a-kind Ork-themed gaming PC",

@@ -50,6 +50,11 @@ Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
+**[Official]** The Day 1 Patch, released with the global launch, shipped the option the earlier hotfix had listed as upcoming: pause unit animations while editing a scheme. The same note also lets the Master Volume slider go above 100. It does not list unit-stat changes.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## Developer AMA addendum (official statements, third-party transcription)
 
 **[Official statement, third-party transcription]** AMA 2 (11 December 2025, Hong Kong time), Jan: in general every unit in the game would be available in the Painter, including Dark Angels-specific units. Elliott: they also planned ways to customise a player profile as well as armies. That was a pre-launch plan. The later demo already has Basic and Advanced tools, plus save and share codes. See [Developer AMAs (official Discord, Reddit transcription)](developer-ama.md).

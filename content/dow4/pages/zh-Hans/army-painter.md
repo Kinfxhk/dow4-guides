@@ -48,6 +48,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
+**【官方】** Day 1 Patch（全球上市当日）已把先前预告的选项实装：编辑配色时可暂停单位动画。同一则亦新增可把 Master Volume 拉到 100 以上。没有写单位数值改动。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 开发者 AMA 补充（官方陈述，第三方转写）
 
 **【官方陈述，第三方转写】** AMA 2（2025-12-11 香港时间），Jan：原则上游戏内所有单位都会在涂装工具可用，包括 Dark Angels 专属单位。Elliott：也计划自定义个人资料和军队。这是上市前的计划。后来公开的展示版已经有基本和高级两种工具，以及保存和分享码。细节见 [开发者 AMA（官方 Discord，Reddit 转写）](developer-ama.md)。

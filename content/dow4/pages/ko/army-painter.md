@@ -40,6 +40,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
+**【공식】** Day 1 Patch(글로벌 출시 당일)는 앞서 예고만 했던 옵션을 넣었습니다. 도색을 편집하는 동안 유닛 애니메이션을 일시정지할 수 있습니다. 같은 공지는 Master Volume을 100 위로 올리는 옵션도 추가했습니다. 유닛 수치 변경은 적혀 있지 않습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 캠페인 밖
 
 **【공식】** Space Marines 심층. 출시 때 인기 Space Marine Chapter용으로 손수 만든 Painter 프리셋을 넣고, 같은 도구로 자기 도안을 만들어 공유할 수 있습니다. 그 커스텀 배색과 프리셋으로 좋아하는 Chapter를 캠페인을 뺀 모든 영역에 낼 수 있습니다. 캠페인 밖은 1v1／2v2／3v3 멀티, Skirmish, Last Stand입니다.

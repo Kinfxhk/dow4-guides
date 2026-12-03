@@ -2,7 +2,7 @@
 locale: ko
 slug: system-reqs
 title: 시스템 요구 사항
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 시스템 요구 사항
@@ -35,3 +35,10 @@ Deep Silver 「Prepare Your Systems」:
 - 16 GB는 여전히 최소입니다. 32 GB는 더 부드러운 실행과 백그라운드 프로그램용 권장입니다. 24 GB로도 실행할 수 있으나, 다른 프로그램이 메모리를 얼마나 쓰는지에 달립니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv
+
+## Day 1 Patch: 32:9
+
+**【공식】** Day 1 Patch는 32:9 울트라와이드 모니터 실험적 지원을 추가했습니다. experimental이라고 적혀 있으며, 완성된 해상도 지원은 아닙니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch

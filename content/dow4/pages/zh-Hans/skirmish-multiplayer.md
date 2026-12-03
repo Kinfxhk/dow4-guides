@@ -112,6 +112,11 @@ Elliott：核心之一是阵营要像设定里那样。多人要公平，但对�
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
+**【官方】** Day 1 Patch 修正了 Skirmish 或多人对战中可能出现的意外错误。同一则亦修正 Space Marine Terminators 或 Ork Meganobz 血条归零后仍会存活数秒。这是 bug 修正，公告没有写单位数值或平衡改动。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 1v1 / 2v2 / 3v3 模式差异与分工（对战必读）
 
 **【官方与实测】** 不同人数的对局节奏与人口上限明显不同，完整开局思路与 12 组对位见 [竞技：单位强度与克制](competitive.md)。
