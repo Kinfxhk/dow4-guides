@@ -2,7 +2,7 @@
 locale: en
 slug: system-reqs
 title: System requirements
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # System requirements
@@ -35,3 +35,10 @@ Deep Silver's "Prepare Your Systems" post:
 - 16 GB remains the minimum. 32 GB is the recommendation if you want smoother play with other programs open. 24 GB can also run the game, depending on what else is using memory.
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv
+
+## Day 1 Patch: 32:9
+
+**[Official]** The Day 1 Patch added experimental support for 32:9 ultrawide monitors. The note calls it experimental, not finished resolution support.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch

@@ -121,6 +121,13 @@ Elliott 個人偏好 Necrons。Jan 當時多半偏 AdMech：基地建設像城�
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
+## Day 1 Patch
+
+**【官方】** Day 1 Patch 修正了 Skirmish 或多人對戰中可能出現的意外錯誤。同一則亦修正 Space Marine Terminators 或 Ork Meganobz 血條歸零後仍會存活數秒。這是 bug 修正，公告沒有寫單位數值或平衡改動。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 尚未確認
 
 **【尚未確認】**

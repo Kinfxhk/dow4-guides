@@ -118,6 +118,13 @@ Elliott's playable favourite was Necrons. Jan's, at the time of the post, was Ad
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
+## Day 1 Patch
+
+**[Official]** The Day 1 Patch fixed an unexpected error that could occur during skirmish or multiplayer matches. It also fixed Space Marine Terminators or Ork Meganobz remaining alive for a few seconds after their HP bar reached 0. That is a bugfix. The note does not list numerical balance changes.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
 ## 1v1 / 2v2 / 3v3 Mode Differences & Team Roles
 
 **Official & Tested** Match pacing and population caps shift across team sizes; see [Competitive: openings & 12 matchups](competitive.md) for full faction plans.

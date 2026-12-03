@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Last Stand
@@ -42,6 +42,13 @@ https://game.wiki/dawn-of-war-4/last-stand
 **[Third-party]** Wave tables, loadout slots and the map name Crucible of Blood are compiled on game.wiki, not in an official manual.
 
 Source: https://game.wiki/dawn-of-war-4/last-stand
+
+## Day 1 Patch
+
+**[Official]** The Day 1 Patch, released with the global launch, fixed two Last Stand issues: character loadouts were unequipped after a match, and additional Space Marine units could be recruited and deployed. The note does not list numerical balance changes.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## Solo and duo
 

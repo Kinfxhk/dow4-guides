@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Last Stand
@@ -42,6 +42,13 @@ https://game.wiki/dawn-of-war-4/last-stand
 **【第三者】** 波の表、編成枠、地図名 Crucible of Blood は game.wiki の整理であり、公式マニュアルではありません。
 
 出典：https://game.wiki/dawn-of-war-4/last-stand
+
+## Day 1 Patch
+
+**【公式】** 世界同時発売当日の Day 1 Patch は、Last Stand の不具合を二つ直しています。試合後にキャラクターのロードアウトが外れること。追加の Space Marine ユニットを募集して配備できてしまうこと。数値のバランス調整は書かれていません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## ソロと2人
 

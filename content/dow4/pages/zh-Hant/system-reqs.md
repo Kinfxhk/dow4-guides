@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: system-reqs
 title: 系統需求
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 系統需求
@@ -35,3 +35,10 @@ Deep Silver「Prepare Your Systems」：
 - 16 GB 仍是最低。32 GB 是為更順與背景程式預留。24 GB 也能跑，要看背景程式佔多少。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv
+
+## Day 1 Patch：32:9
+
+**【官方】** Day 1 Patch 新增 32:9 超寬螢幕的實驗性支援。公告把它標成 experimental，不是已完成的正式解析度支援。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch

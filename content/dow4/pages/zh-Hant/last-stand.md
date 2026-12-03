@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: last-stand
 title: Last Stand（背水一戰）
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Last Stand（背水一戰）
@@ -42,6 +42,13 @@ https://game.wiki/dawn-of-war-4/last-stand
 **【第三方】** 波次表、配裝欄與地圖名 Crucible of Blood 是 game.wiki 的整理，不是官方手冊。
 
 來源：https://game.wiki/dawn-of-war-4/last-stand
+
+## Day 1 Patch
+
+**【官方】** 全球上市當日的 Day 1 Patch 修正了兩項 Last Stand 問題：對局結束後角色配裝被卸下；可以額外招募並部署 Space Marine 單位。公告沒有寫單位數值或平衡改動。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## 單人與雙人
 

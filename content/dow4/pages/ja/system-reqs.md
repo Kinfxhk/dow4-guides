@@ -2,7 +2,7 @@
 locale: ja
 slug: system-reqs
 title: 動作環境
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 動作環境
@@ -35,3 +35,10 @@ Deep Silver の「Prepare Your Systems」：
 - 16 GB は依然として最低です。32 GB は、より滑らかな動作と常駐アプリのための推奨です。24 GB でも動きますが、ほかのソフトがどれだけメモリを使うかによります。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-systems-for-warhammer-40-000-dawn-of-war-iv
+
+## Day 1 Patch：32:9
+
+**【公式】** Day 1 Patch は、32:9 ウルトラワイドモニターの実験的サポートを追加しました。experimental と書かれており、完成した解像度対応ではありません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
+https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
