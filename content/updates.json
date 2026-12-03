@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-03T16:35:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Metacritic 至 42 則計分 PC 評論（列表共 43 則，維持 Metascore 84；39 正面／93%、3 混合／7%，新收錄 Destructoid 85）。",
+        "zh-Hans": "更新 Metacritic 至 42 则计分 PC 评论（列表共 43 则，维持 Metascore 84；39 正面／93%、3 混合／7%，新收录 Destructoid 85）。",
+        "en": "Updated Metacritic to 42 scored PC critic reviews (43 listed, holding at Metascore 84; 39 positive / 93%, 3 mixed / 7%, including Destructoid 85).",
+        "ja": "Metacritic を PC 採点 42 件（掲載 43 件、Metascore 84 維持・39 好評／93%、3 混合／7%、Destructoid 85 を反映）へ更新した。",
+        "ko": "Metacritic을 PC 점수 반영 42건(목록 43건, Metascore 84 유지·39 긍정/93%·3 혼합/7%, Destructoid 85 반영)으로 갱신했다."
+      }
+    },
+    {
       "at": "2026-12-03T04:20:00+08:00",
       "category": "reference",
       "slug": "reviews",
