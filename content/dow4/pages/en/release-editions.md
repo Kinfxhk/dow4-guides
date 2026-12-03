@@ -2,7 +2,7 @@
 locale: en
 slug: release-editions
 title: Release and editions
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Release and editions
@@ -67,9 +67,23 @@ Aftermath continues the Kronus story after the main campaign. Warhammer Communit
 Sources: https://store.steampowered.com/sub/1624417/?l=english
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
-**[Official]** The Commander Edition trailer (2026-11-23, Hong Kong time) gives the schedule: the Blood Ravens Story Prologue arrives in **Spring 2027**, and returns to Aurelia, the Blood Ravens' lost homeworld. Aftermath arrives in **Summer 2027**, and introduces a new playable faction. The fifth faction's name, and the Prologue's legendary commander or hero, are still unpublished.
+**[Official]** The Commander Edition trailer gives the expansion windows. The Blood Ravens Story Prologue arrives in **Spring 2027**. It returns to Aurelia, the Blood Ravens' lost homeworld. A strike force searches for something vital to the Chapter's future, and the story is the events that set the war for Kronus in motion. Aftermath arrives in **Summer 2027**. As the battle for Kronus ends, a new faction enters. Both expansions add campaigns, and further content across multiple modes. The fifth faction's name, and the Prologue's legendary commander or hero, are still unpublished.
 
-Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
+The Steam post for that trailer was dated 2026-11-23, Hong Kong time. Deep Silver's trailer page carries the same windows and the same premises.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+https://store.steampowered.com/news/app/2272360/view/1849827110442186
+
+**[Official]** An earlier Deep Silver roadmap post still used the old 17 September launch date. Use the trailer above for the expansion windows. Use this post for the premises it adds, and for the free-update window it named. Do not read 17 September as the current launch date.
+
+- Free updates were set from Fall 2026 through Spring 2027: Crusade mode, new map packs, a mission editor, and new Commander scenarios for Last Stand and Crusade.
+- The Prologue sheds light on what leads into the campaign. In the main story, a battered Blood Ravens force limps to Kronus, their old recruiting world, to refill the ranks. In the Prologue, a separate strike force travels to Aurelia with its own plan to rebuild the Chapter.
+- Aftermath deepens the campaign and adds a new faction. The post does not name it. It says the end of the campaign should leave room to guess who gains from Kronus' new order.
+- The two premium expansions can be bought separately. The Commander Edition includes the free updates and both premium expansions.
+
+That Fall 2026 to Spring 2027 window was written for a September launch. It does not say whether Crusade is already in the 30 November early unlock or the 3 December build.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
 
 Newer official materials list the following as Year One **free updates**:
 
@@ -100,3 +114,56 @@ https://store.steampowered.com/app/4759250/?l=english
 
 Sources: https://to.plaion.com/DOWIVSupport
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Collaborations, merch, and giveaways
+
+Some of these posts still print the old September launch date. The current date is 3 December 2026. See [Date change](#date-change) above. Entry terms live on the linked posts. This page does not repeat them.
+
+### Tacticus
+
+**[Official]** A collaboration with Snowprint Studios, the developers of Warhammer 40,000: Tacticus.
+
+- Newsletter subscribers get a unique code for 130 Thothmek character shards, enough to unlock that Necron in Tacticus. New subscribers receive the code within 72 hours.
+- The shared code DOW4FRIEND is for every Tacticus player: 1 Requisition Order, 50 Blackstone, and 2,000 Coins. Redeem it once, from Settings on the Home tab, after Battle 15. It lasts until 1 January 2027.
+- Announced at Warhammer Skulls in May 2026: a Tacticus celebration event from 24 May, with Thothmek the Necron Chronomancer and Captain Cyrus of the Blood Ravens as unlockable units, plus rewards and offers. That post still used the September date.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
+https://play.tacticusgame.com/dow4
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x-dawn-of-war-iv-celebration-event
+
+### Custom faction PCs
+
+**[Official]** Four custom PCs, one giveaway each, for the 3 December launch. The shared build in the custom-PC post:
+
+- Processor: Intel Core i9-14900KF
+- Motherboard: ASUS TUF Gaming Z790-WIFI
+- Graphics card: ASUS PRIME GeForce RTX 5070 12GB GDDR7
+- Storage: 1TB SSD
+- Memory: 32GB DDR5 (2 x 16GB)
+- Operating system: Windows 11 Home, digital licence key provided
+
+The four machines:
+
+- Space Marines, Blood Ravens: built to evoke the quad-legged Hammerfall Bunker, with the Chapter banner.
+- Orks, Bad Moons: a scrap-built machine marked with the Bad Moons glyph. Warhammer+ is running that draw, and subscribers are entered automatically. The Ork post points to Warhammer Community for the terms.
+- Necrons, Szarekhan Dynasty: weathered tomb forms, a green glow, and the Ankh of the Triarch.
+- Adeptus Mechanicus: Mars red, with a servant of the Machine God set in a gothic alcove. The post points to PC Gamer for that draw.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
+
+### Figures and posters
+
+**[Official]**
+
+- McFarlane Toys, shown at Warhammer Relics: two 7-inch figures. Blood Ravens Infiltrator, MSRP $34.99, with two alternate hands, two weapons, an art card, and a display base. Elite Edition Captain Cyrus, MSRP $59.99, with premium paint, soft goods, two alternate hands, an alternate head, four weapons, an art card, and a display base. The post set pre-orders to start on 19 March. A newsletter draw for five Cyrus figures has already picked its winners.
+- Youtooz vinyl figures, announced at Warhammer Skulls 2026: Thothmek the Chronomancer, Skitarii Marshal Sek-IX-23, Gorgutz 'Ead 'Unter, and Chief Librarian Jonah. That post still used the September date. The cast page spells the Marshal Sek-Ix-23. See [Characters and story](characters-story.md).
+- Displate: official posters of the four launch factions, Space Marines, Orks, Necrons, and Adeptus Mechanicus. A draw for seven complete sets has already picked its winners.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics
+https://mcfarlane.com/toys/brands/warhammer/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-1-of-5-mcfarlane-cyrus-action-figures
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-youtooz-revealed-at-warhammer-skulls
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-official-warhammer-40-000-dawn-of-war-iv-posters
+https://displate.com/l/sWGA7

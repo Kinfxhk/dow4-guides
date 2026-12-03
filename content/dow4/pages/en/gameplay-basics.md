@@ -2,7 +2,7 @@
 locale: en
 slug: gameplay-basics
 title: How to play (core rules)
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # How to play (core rules)
@@ -15,8 +15,12 @@ updated: 2026-12-01
 
 **[Official]** *Dawn of War IV* is a real-time strategy game. You build a base, expand your force, capture and upgrade resource points, and specialise squads with weapons and abilities. Official copy also stresses cover, garrison buildings, the Combat Director (an expanded sync-kill system), and units growing through Unit Veterancy in battle.
 
+The Combat Director syncs melee through the whole fight, not only a last blow. Base building follows the first Dawn of War: buildings, research, and upgrades unlock units, and stronger units need more power and influence first. Fortifications include the Hammerfall Bunker. The studio posts are also on [Dev Diaries & Interviews](dev-diaries.md).
+
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
+https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
+https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
 
 ### Why it matters
 
@@ -76,6 +80,22 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+
+### Combat Director, bases, and counters
+
+**[Official]** KING Art's Combat Director blog. The first game's sync-kills were the model. This system syncs every stage of melee, for every unit, not only a few finishing moves. It checks who is nearby, who the enemy is, and who should damage whom, then stitches clips to that fight. Heavy infantry against a lighter or heavier foe, and vehicles against infantry, follow different rules. The worked example is a Redemptor Dreadnought against a Deff Dread. Who can fight whom already implies many thousands of permutations. The stitched results run into the millions. A fight can include jumps, throws, and severed heads. The studio says this was not practical on the hardware of the first game, or in Iron Harvest in 2020.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
+
+**[Official]** The Back to War in-engine trailer blog. Everything in that trailer was running in-engine.
+
+- All four factions have many buildings. The Hammerfall Bunker is the named fortification. Construction, research, and building upgrades unlock units. Stronger units need more power and influence first.
+- Launch roster: more than a hundred units and buildings, plus variants and weapon loadouts.
+- Weapon choice is the counter. An Intercessor's Bolt Rifle can be swapped for an Auto Bolt Rifle, a Stalker Bolt Rifle, or an auxiliary grenade launcher. An Intercessor Sergeant with a Power Sword and Hand Flamer is the answer to groups. A Thunder Hammer and Plasma Pistol is the answer to heavier targets, including vehicles.
+- Kronus is not one biome. The blog names sun-scorched desert and mountain highlands, both scarred by war. On the campaign world map, missions appear across territories, and the choice can matter. Defend a Manufactorum Complex instead of the Hive City, and one may survive at the other's expense.
+- A destruction pass collapses damaged player buildings. Scenic structures and vehicle wrecks can be reduced to rubble. A Gorkanaut's rokkit barrage does not all land.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
 
 ### Unconfirmed
 

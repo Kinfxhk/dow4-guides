@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: skirmish-multiplayer
 title: Skirmish 與多人
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Skirmish 與多人
@@ -27,7 +27,15 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 遊戲類型
 
-官方說有四種遊戲類型，公開正文沒有一次列出四個短名。官方戰報已經用上 Annihilation、Team Domination、Maelstrom。Defense 這個短名，以及四種的打法說明，來自 GamesRadar+（2026-11-30）。
+官方說 Skirmish 有四種遊戲類型，公開正文沒有一次列出四個短名。官方戰報已經用上 Annihilation、Team Domination、Maelstrom。Defense 這個短名，以及四種的打法說明，來自 GamesRadar+（2026-11-30）。
+
+**【官方】** 多人 AMA 網誌，Elliott：Quick Match 預設是 Annihilation。配對可以選下面一種，或全部都選：
+
+- Annihilation：摧毀所有敵方總部，並守住自己的。
+- Domination：佔領並守住比對手更多的 Strategic Positions，以取得 Victory Points。
+- Maelstrom：確保地圖上動態出現的目標，以取得 Victory Points。
+
+這三個是 Quick Match 的可選模式，不是 Skirmish「四種遊戲類型」的完整名單。第四種仍沒有官方短名。Defense 仍只見於第三方評測。
 
 **【第三方】**
 
@@ -37,9 +45,10 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 - Defense：守家擋波。
 - 評測還提到地圖名 Lost Plateau。
 
-**官方對第三方：** 官方 Maelstrom 戰報寫隊伍要「收集並摧毀場上出現的目標」（collect and destroy objectives as they appear）。GamesRadar+ 把重點放在比對手先佔。兩處著重的動作不一樣。
+**官方對第三方：** 官方 Maelstrom 戰報寫隊伍要「收集並摧毀場上出現的目標」（collect and destroy objectives as they appear）。AMA 寫的是確保動態出現的目標，以取得 Victory Points。GamesRadar+ 把重點放在比對手先佔。三處著重的動作不一樣。
 
-來源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 官方戰報
 
@@ -68,6 +77,49 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 | **1v1 單挑** | 預設 200 | 封測多在 10 至 15 分鐘內分勝負；核心在頭 5 分鐘單人搶點、早出指揮官與斷敵方 Power 節點。 |
 | **2v2 雙人** | 預設 200 | 隊友可互補前期與後期派系（例如 Orks／Necrons 早期搶壓，配合 Space Marines／AdMech 守 Power 升科技）。 |
 | **3v3 團戰** | 六人局收緊至 **180** | 單人兵力上限略降，但戰線更廣、重型載具與範圍策略（Orbital Strike、大範圍 Waaagh!）影響力大增，須明確分工側翼切電與正面抗線。 |
+
+## 大廳、伺服器與版本
+
+**【官方】** 首個 Hotfix 改善多人大廳效能，以及伺服器效能與穩定性。加入多人或合作前，所有玩家都要裝好同一份最新更新。Last Stand 穩定、Steam Cloud，以及寬螢幕與 Painter 的待發項目，見 [開發者日誌與專訪](dev-diaries.md)。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+
+## 官方多人 AMA
+
+**【官方】** Deep Silver「AMA Developer Blog – Multiplayer」。Elliott Verbiest 與 Jan Theysen 回答官方 Discord 的多人問題。這是官方網誌，不是文末那兩篇 Reddit 轉寫。
+
+### 不對稱怎麼平衡
+
+Elliott：核心是派系要像他們在宇宙裡的樣子。多人要公平，但盡量少為了公平去妥協這份真實。派系不對稱本來就難平衡，1v1 以外更難。內部測試的量，比不過上市後玩家的規模與創意。能做的是收集數據、先處理影響最大的問題、把改動的意圖跟社區說清楚。上市後會按數據與回饋繼續調。
+
+### 反 deathball，以及微操有沒有空間
+
+Elliott：不少單位的武器和 Wargear 專門打人堆，例如 Slugga Boyz 的 Burna、Monolith 的 Particle Whip。對上眼前的威脅選對升級，並在對的時間用能力，可以扭轉一場戰鬥。每個派系另有一個強力 Stratagem，不取決於選了哪個 Commander，用好了可以打散一大群。
+
+微操在站位、把敵方遠程拖進近戰並保住自己的遠程，以及武器與能力怎麼用。
+
+### 掩體、撤退、戰場上補強
+
+Elliott：各派系從 Veterancy 得到的東西不一樣，從數值提升到解鎖新能力都有。掩體、撤退、戰場上補強，是在不同情況下保住部隊和經驗的工具。
+
+- 掩體對遠程很好，明顯減少受到的傷害。地圖上有方向性掩體，也有可進駐、四面都有保護的建築。Orks 可以自己建掩體。Adeptus Mechanicus 可以自己建可進駐的建築。Necrons 完全不用掩體。部分 Wargear 可以無視掩體，例如 Flamers 或手榴彈。近戰會把單位趕出掩體。能用就該用。原本五五開的戰鬥，用了掩體可能就贏。但掩體多半是優化，不是決定勝負的那一下。
+- 撤退用來脫離近戰，或在減傷的狀態下快速回到最近的生產建築，代價是一段時間失去控制。戰報裡，撤退圖示過一段時間會從紅變黃。黃色時可以取消撤退。這樣撤退仍是有分量的承諾，在大地圖上又不會罰得太重。留得愈久，輸出愈多；愈早撤，愈可能活下來。敵人撤退時，要決定是集火或用能力補刀，還是放他們走。
+- 戰場上補強是花資源延長單位的壽命，用來在戰鬥裡加重砝碼，或為補防爭取時間。讓單位在野外保持能打的狀態特別有用，但在交戰中的效果較有限。Necrons 這套機制的獨有變體是例外。三項裡這一項最強。開著自動補強的單位明顯更難殺。真的想贏下一場交戰，這是最好的做法之一。很多單位同時自動補強，資源會掉得很快：可能贏了戰鬥，輸了戰爭。官方喜歡它，因為它把經濟帶進戰鬥。
+
+### 指揮官與建築
+
+Elliott：戰役以外，Commander 是通用的派系單位。開局前跟派系、出生點一起選。預設要從總部生產，要花錢，通常在中期、解鎖一些東西之後。房間設定可以改成開局就有，或完全關掉。
+
+建築與建築升級常常解鎖單位、研究，有時也解鎖其他建築和建築升級。
+
+- Space Marines：建築可升級，以解鎖更多單位和研究。建築可以從軌道投到視野內任何地方。離總部愈遠，部署愈久。敵人看得到建築會落在哪。
+- Orks：幾乎任何 Ork 步兵都能建造。相對便宜，而且建築自帶武裝，沿著基地往前爬是他們的天性。新生產的部隊離前線更近。
+- Necrons：建築擴張 Power Matrix。Matrix 直接連著經濟，也會強化站在上面的 Necron 單位。Tomb Pylon 是從總部傳送部隊的落點。
+- Adeptus Mechanicus：把建築連回總部，組成 Noosphere Network。這對解鎖更強的武器很關鍵，也給範圍內的單位和建築經濟與戰鬥加成。
+
+Elliott 個人偏好 Necrons。Jan 當時多半偏 AdMech：基地建設像城市建造，而且各階段都有突出單位。Painter 在這篇只說之後再談，沒有新規則。見 [Army Painter](army-painter.md)。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
 ## 尚未確認
 

@@ -2,7 +2,7 @@
 locale: ja
 slug: skirmish-multiplayer
 title: Skirmish とマルチプレイ
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Skirmish とマルチプレイ
@@ -25,21 +25,32 @@ Skirmish は、マップ、勢力、難易度などを選んで練習やカス�
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 
+## 参加前の更新
+
+**【公式】** Commander Edition の早期プレイ開始後の Hotfix Update は、マルチのロビー性能と、サーバーの性能・安定性を改善しています。マルチや協力に入る前に、参加者全員が最新の更新を入れている必要があります。バージョンを揃えるための注意です。更新が出ないときは、Steam を再起動します。修正の全文は [開発者日誌・インタビュー](dev-diaries.md)。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+
 ## ゲームタイプ
 
-公式は4つのゲームタイプがあるとし、公開本文では4つの短い名前を一度に列挙していません。公式の戦況報告はすでに Annihilation、Team Domination、Maelstrom を使っています。Defense という短い名前と、下の4つの遊び方は GamesRadar+（2026-11-30）のものです。
+**【公式】** Warhammer Community は、Skirmish に4つのゲームタイプがあるとし、その記事は4つの短い名前を一度に列挙していません。公式のマルチプレイ AMA は、Quick Match で選べるモードを3つ、名前と勝ち条件つきで書いています。
 
-**【第三者】**
+- Annihilation：敵の本部をすべて壊し、自分の本部を守る。Quick Match の初期モードです。
+- Domination：相手より多くの Strategic Positions を確保して維持し、Victory Points を得ます。
+- Maelstrom：マップ上に動的に出る目標を確保し、Victory Points を得ます。
 
-- Annihilation：敵 HQ を破壊する。
-- Maelstrom：出現する目標を奪い合う。レビューはこれを目玉としています。
-- Domination：戦略地点を確保して維持する。
+Quick Match では、この3つのどれか、または全部を、マッチメイキングの対象に選べます。初期設定は Annihilation です。
+
+**【第三者】** Defense という短い名前は、GamesRadar+（2026-11-30）のものです。確認した公式本文には、まだ出ていません。
+
 - Defense：拠点を波から守る。
-- レビューは地図名 Lost Plateau にも触れます。
+- レビューは Maelstrom を目玉とし、地図名 Lost Plateau にも触れます。
 
-**公式対第三者：** 公式の Maelstrom 報告は、チームが「出現する目標を収集して破壊する」（collect and destroy objectives as they appear）と書きます。GamesRadar+ は、相手より先に確保する点に寄っています。二つの説明が強調する動作は同じではありません。
+**公式対公式、公式対第三者：** 戦況報告の Maelstrom は、チームが「出現する目標を収集して破壊する」と書きます。AMA は「動的に出現する目標を確保して Victory Points を得る」と書きます。GamesRadar+ は、相手より先に確保する点に寄っています。三つの説明が強調する動作は同じではありません。
 
-出典：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+出典：https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
 ## 公式の戦況報告
 
@@ -51,6 +62,10 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons
 
+**【公式】** 1v1 Necrons vs Adeptus Mechanicus。Jan Theysen と Elliott Verbiest の対戦です。Adeptus Mechanicus は、マップ上の領土を要塞として固めるのが得意です。Necrons は絶えず圧をかけ、短時間で圧倒的な兵力になりえます。記事は当時の発売日を9月17日とし、調整とバランス作業が続いている、と書いています。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-necrons-vs-adeptus-mechanicus
+
 **【公式】** 2v2 Team Domination：4勢力。Victory Points で得点します。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-domination
@@ -58,6 +73,63 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 **【公式】** 2v2 Maelstrom PvE（Hard AI）：チームは出現する目標を収集して破壊します。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
+
+## 公式サイトのマルチプレイ AMA
+
+**【公式】** Deep Silver の「AMA Developer Blog – Multiplayer」です。公式 Discord の質問に、Jan Theysen と Elliott Verbiest が答えています。2025年の Discord 書き起こしとは別です。書き起こしは下の節と [開発者 AMA](developer-ama.md)。ブログの位置づけは [開発者日誌・インタビュー](dev-diaries.md)。
+
+### Quick Match
+
+Elliott：Quick Match の初期モードは Annihilation です。マッチメイキングでは、次のどれか、または全部を選べます。
+
+- Annihilation：敵の本部をすべて壊し、自分の本部を守る。
+- Domination：相手より多くの Strategic Positions を確保して維持し、Victory Points を得る。
+- Maelstrom：マップ上に動的に出る目標を確保し、Victory Points を得る。
+
+### 非対称のバランス
+
+Elliott：バランスの柱は、勢力を世界設定どおりの姿で出すことです。マルチでは公平にしつつ、その姿への妥協は最小にします。勢力の非対称は、このジャンルでも難しい部分で、1v1 の外ではさらに難しい、と書いています。社内のテストは、発売時にプレイヤーが持ち込む規模と工夫には及ばない、とも述べています。できるのは、データを集め、影響の大きい問題から直し、変更の意図をコミュニティに伝えることです。発売後も、データと意見でバランスを続けます。
+
+### 物量と、手元の操作
+
+Elliott：多くのユニットには、群れに特に効く武器と Wargear があります。例は、Slugga Boyz の Burna と、Monolith の Particle Whip です。脅威に合うアップグレードを選び、能力をタイミングよく使うと、戦闘は傾きます。各勢力には、選んだ指揮官に関係なく、大きな集団を崩せる Stratagem が一つあります。うまく使うことが条件です。
+
+手元の操作として挙がっているのは、位置取り、敵の射撃ユニットを近接に引き込みつつ自分の射撃ユニットを守ること、武器と能力の使いどころです。
+
+### 掩蔽、退却、戦場での補充
+
+Elliott：ベテランシーの利き方は勢力で違います。能力値の上昇から、新しい能力の解放まであります。掩蔽、退却、戦場での補充は、兵力とその経験値を残すための手段です。
+
+- 掩蔽は、射撃への守りとして大きく、受けるダメージをかなり減らします。マップ上には、一方向の掩蔽と、全方位から守る駐留できる建物があります。
+- Orks は自分で掩蔽を建てられます。Adeptus Mechanicus は、自分で駐留できる建物を建てられます。Necrons は掩蔽を使いません。
+- 一部の Wargear は掩蔽を無効にします。例は Flamer とグレネードです。近接に入ると、ユニットは掩蔽から出されます。
+- 掩蔽を使えるなら、使ったほうがよい、と書いています。五分の戦いなら、掩蔽で勝てるようになることはあります。ただし、たいていの掩蔽は決め手ではなく、最適化です。
+- 退却は、近接から離れるか、最寄りの生産建物へ素早く戻す手段です。受けるダメージは減りますが、しばらく操作を失います。
+- Retreat のアイコンは、しばらくすると赤から黄に変わります。黄色のあいだは、Retreat を取り消せます。退却を意味のある決断のままにしつつ、大きなマップで厳しすぎないようにするためです。長く戦い続けるほど与ダメージは増えますが、早く離脱するほど生き残りやすくなります。
+- 相手が退却したら、集中砲火や能力で仕留めるか、行かせるかを決めます。
+- 戦場での補充は、資源を追加で使い、ユニットを長く戦える状態に保つ手段です。戦闘を傾けるためにも、地点を補強する時間を買うためにも使えます。戦闘中の効果は、より限られます。Necrons の独自の形は、その例外です。
+- 三つのうち、もっとも強いのは戦場での補充です。自動補充中のユニットは、はっきり倒しにくくなります。本当にその戦闘を取りたいなら、最良の手の一つです。ただし、多くのユニットを自動補充にすると、資源はすぐに尽きます。その戦闘には勝てても、試合には負けることがあります。経済を、戦闘の中へ持ち込む仕組みだ、と書いています。
+
+### 指揮官
+
+Elliott：キャンペーンの外では、指揮官は汎用の勢力ユニットです。試合前に、勢力と開始位置といっしょに選びます。標準では本部から、コストを払って生産します。たいていは、何かが解除されたあとの中盤です。試合設定を変えれば、開始時から出すことも、完全に無効にすることもできます。
+
+### 建物
+
+Elliott：建物と建物のアップグレードは、ユニット、研究、ときには別の建物やアップグレードを開きます。
+
+- Space Marines がもっとも直線的です。建物をアップグレードすると、追加のユニットと研究が開きます。建物は、視界内なら軌道からどこへでも落とせます。本部から遠いほど、展開に時間がかかります。敵には、どこへ落ちるかが見えます。
+- Ork の建物は、ほぼどの Ork 歩兵でも建てられ、比較的安く、必ず武装しています。基地を前線へ這わせるのが、自然な動きになります。生産した兵が前線へ出る距離も縮みます。
+- Necron の建物は Power Matrix を広げます。Matrix は経済に直結し、その上の Necron ユニットを強めます。Tomb Pylon は、本部から兵力をテレポートさせる地点にもなります。
+- Adeptus Mechanicus は、建物を本部へつなぎ、Noosphere Network を作ります。より強い武装を開くのに不可欠で、範囲内のユニットと建物には、経済と戦闘の強化も入ります。
+
+### 開発者の好みと、ペインターへの一言
+
+Elliott のプレイアブル勢力の好みは Necrons です。仕組みが変わり種で、見た目は不気味な骨格だ、と書いています。ほかの好みは、Gamescom の発表以来、すでに公開されている、としています。Jan は、その時点ではおそらく Adeptus Mechanicus だ、と述べています。基地建設が都市建設の感覚に近く、どの段階にも優れたユニットがいる、としています。好みはよく変わる、とも書いています。
+
+同じブログの末尾で、二人は Army Painter の選択肢が非常に多い、と述べ、詳細は近く出す、としています。体験版以降の仕様は [Army Painter](army-painter.md)。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
 ## 1v1 / 2v2 / 3v3 の違いと役割分担
 

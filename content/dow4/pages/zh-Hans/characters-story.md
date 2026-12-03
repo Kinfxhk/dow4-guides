@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: characters-story
 title: 人物与剧情关系
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 人物与剧情关系
@@ -42,12 +42,24 @@ https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
+## CGI 预告里的开场
+
+**【官方】** 三支 CGI 把上面的开场再写细了一层。Necron 那篇仍写 9 月 17 日上市。日期已改，见 [发行与版本](release-editions.md)。下面是故事。
+
+- Adeptus Mechanicus CGI：Magos Dominus Nulpherus-1 带领考察队，在 Kronus 钻进一座休眠的 Necron 墓，找被禁止的知识。Necron 军团开始苏醒。Mechanicus 要做选择，但没有被即将到来的异族拦住，继续往前。文中的定位是：对 Mechanicus 来说，一切知识都神圣，机器必须知道一切。这是 Omnissiah 的意志。
+- Necron CGI：Kronus 地下的古墓在动。Chronomancer Thothmek 带领不死军团出战。他们从六千万年的沉睡中醒来，要夺回银河帝国，并在宇宙里确立支配。
+- Space Marines CGI：Blood Ravens 与 Kronus 渊源很久。这里是战团关键的招募世界。Great Rift 把银河撕成两半之后，Captain Cyrus、Jonah Orion 和部队在错误的一侧，增援断了。他们带伤回来补充人手，撞上的却是一波波异族。眼看要败时，Dark Angels 赶到，把局面扳回来。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/adeptus-mechanicus-cgi-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/necron-cgi-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-ravens-and-dark-angels-unite-in-dawn-of-war-iv-space-marines-cgi
+
 ## 新手入门：官方已点名的人
 
 开场之外，官方深访还点了这些名字。职衔、能力与拼法对照见 [指挥官与装备](commanders-equipment.md)。
 
-- Adeptus Mechanicus：Potentia Delta-9、Sek-Ix-23
-- Necrons：Chronomancer Thothmek、Ahmnok
+- Adeptus Mechanicus：Magos Dominus Nulpherus-1、Potentia Delta-9、Sek-Ix-23。Nulpherus-1 在 CGI 里带领钻入休眠 Necron 墓的考察队。
+- Necrons：Chronomancer Thothmek、Ahmnok。CGI 里 Thothmek 从六千万年沉睡中唤醒军团。
 - Orks：Gorgutz 与 Guzcutta 在 Ork 线一开始就对立
 - Blood Ravens Story Prologue 的传奇指挥官／英雄：官方未点名
 

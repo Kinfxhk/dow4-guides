@@ -2,14 +2,14 @@
 locale: ko
 slug: release-editions
 title: 출시와 에디션
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 출시와 에디션
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
-가격과 Steam 표시는 변합니다. 일정과 가격은 2026-12-01（홍콩 시간） 공식 페이지에 나와 있던 내용입니다.
+가격과 Steam 표시는 변합니다. 가격 표와 아래 일정 대조는 2026-12-01（홍콩 시간）입니다. 확장 전제와 협업은 2026-12-03에 대조한 Deep Silver 뉴스를 더했습니다.
 
 ## 일정
 
@@ -67,9 +67,17 @@ Aftermath는 본편 이후 Kronus 이야기를 이어갑니다. Warhammer Commun
 출처: https://store.steampowered.com/sub/1624417/?l=english
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
-**【공식】** Commander Edition 예고（2026-11-23, 홍콩 시간）는 일정을 적습니다. Blood Ravens Story Prologue는 **2027년 봄**에 나오며, Blood Ravens의 잃어버린 모성 Aurelia로 돌아갑니다. Aftermath는 **2027년 여름**에 나오며, 새 플레이 가능 진영을 도입합니다. 다섯 번째 진영의 이름과 Prologue의 전설적인 커맨더／영웅 이름은 아직 공개되지 않았습니다.
+**【공식】** Commander Edition 예고（2026-11-23, 홍콩 시간）와 Deep Silver 「Commander Edition Trailer」는 같은 계절을 적습니다. Blood Ravens Story Prologue는 **2027년 봄**에 나오며, Blood Ravens의 잃어버린 모성 Aurelia로 돌아갑니다. Aftermath는 **2027년 여름**에 나오며, 새 플레이 가능 진영을 도입합니다. 다섯 번째 진영의 이름과 Prologue의 전설적인 커맨더／영웅 이름은 아직 공개되지 않았습니다.
+
+예고는 두 확장이 새 캠페인과, 여러 게임 모드에 걸친 추가 콘텐츠를 넣는다고 적습니다. Prologue에서는 Blood Ravens 타격대가 챕터의 미래에 중요한 것을 찾으며, Kronus 전쟁을 일으킨 사건을 밝힙니다.
+
+**【공식】** 더 이른 Deep Silver 글은 출시일이 아직 9월 17일이던 때의 전제입니다. 본편에서 다친 Blood Ravens는 옛 모병 행성 Kronus로 인원을 보강하러 갑니다. Prologue의 다른 타격대는 Aurelia로 가서, 피를 흘린 챕터를 다시 세울 준비를 합니다. Aftermath는 캠페인을 더 깊게 하고, 완전히 새 진영을 넣습니다. 이름은 그때도 숨겼고, Kronus의 새 질서에서 누가 이득을 볼지에 대한 추측만 남깁니다. 유료 확장 둘은 따로 살 수 있고, Commander Edition은 무료 업데이트와 유료 확장을 포함한다고 적습니다.
+
+같은 글의 Year One 무료 구간은 **2026년 가을부터 2027년 봄**입니다. 내용은 Crusade Mode, 새 맵 팩, Mission Editor, Last Stand와 Crusade의 새 Commander 시나리오입니다. 이 달력은 출시를 12월 3일로 옮기기 전의 문장입니다. 이후 공식 개요는 무료 항목의 계절을 다시 적지 않고, Year One 무료 업데이트로만 적습니다. 유료 확장의 2027년 봄／여름은 이후 예고가 유지합니다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1849827110442186
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
 
 더 새로운 공식 안내는 다음을 Year One **무료 업데이트**로 적습니다.
 
@@ -100,3 +108,47 @@ https://store.steampowered.com/app/4759250/?l=english
 
 출처: https://to.plaion.com/DOWIVSupport
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 협업, 상품, 경품
+
+가격과 응모는 변합니다. 아래는 Deep Silver 뉴스가 적은 협업과 상품입니다. 끝난 경품은 당첨자가 뽑혔다고 적힌 글만 그렇게 적습니다.
+
+### Tacticus
+
+**【공식】** Snowprint Studios의 Warhammer 40,000: Tacticus와 협업입니다.
+
+- 뉴스레터 구독자에게 Thothmek 캐릭터 조각 130개. Tacticus에서 그 Necron 캐릭터를 열 분량입니다. 새 구독자는 가입 후 72시간 안에 고유 코드를 받습니다.
+- 공통 코드 DOW4FRIEND: Requisition Order 1, Blackstone 50, Coins 2,000. 1인 1회, 2027년 1월 1일까지. 홈의 설정에서 넣습니다. Battle 15를 깨기 전에는 코드 입력이 열리지 않습니다.
+- Warhammer Skulls 2026에서 알린 Tacticus 기념 이벤트는 5월 24일에 시작합니다. Thothmek과 Blood Ravens의 Captain Cyrus를 쓸 수 있습니다. 그 글의 출시일 문장은 9월 17일입니다. 현재 출시일은 12월 3일입니다.
+
+### 커스텀 팩션 PC
+
+**【공식】** 12월 3일 출시를 맞아 네 진영 테마 PC 네 대입니다. 경품도 네 갈래입니다.
+
+- Space Marines – Blood Ravens: 네 다리 Hammerfall Bunker와 Blood Ravens 깃발.
+- Orks – Bad Moons: Warhammer+가 추첨합니다. 구독자는 자동 응모입니다.
+- Necrons – Szarekhan Dynasty: 풍화된 무덤, 녹색 빛, Triarch의 Ankh. 별도 경품 글이 있습니다.
+- Adeptus Mechanicus: 화성 컬트의 짙은 빨강. 앞쪽 고딕 벽감에 기계신의 시종이 서 있습니다. 공식 글은 이 경품을 PC Gamer로 넘깁니다.
+
+공통 사양: Intel Core i9-14900KF, ASUS TUF Gaming Z790-WIFI, ASUS PRIME GeForce RTX 5070 12GB GDDR7, 1TB SSD, DDR5 32GB（16GB 둘）, Windows 11 Home 디지털 라이선스.
+
+### 피규어와 포스터
+
+**【공식】**
+
+- McFarlane Toys 7인치. Blood Ravens Infiltrator, 표시 가격 34.99달러. 교체 손 둘, 무기 둘, 아트 카드, 받침대. Elite Edition Captain Cyrus, 59.99달러. 프리미엄 도색, 천 파츠, 교체 손 둘, 교체 머리, 무기 넷, 아트 카드, 받침대. 예약은 3월 19일부터. 뉴스레터 Cyrus 피규어 경품 5개는 당첨자를 이미 뽑았습니다.
+- Youtooz 비닐 피규어는 Warhammer Skulls 2026에서 공개됐습니다. Thothmek the Chronomancer, Skitarii Marshal Sek-IX-23, Gorgutz ‘Ead ‘Unter, Chief Librarian Jonah. 발표 표기는 Sek-IX-23입니다.
+- Displate에 네 진영 공식 포스터가 있습니다. Space Marines, Orks, Necrons, Adeptus Mechanicus. 네 장 세트를 주는 경품의 당첨자 일곱 명은 이미 연락했습니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x-dawn-of-war-iv-celebration-event
+https://play.tacticusgame.com/dow4
+https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-1-of-5-mcfarlane-cyrus-action-figures
+https://mcfarlane.com/toys/brands/warhammer/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-youtooz-revealed-at-warhammer-skulls
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-official-warhammer-40-000-dawn-of-war-iv-posters
+https://displate.com/l/sWGA7

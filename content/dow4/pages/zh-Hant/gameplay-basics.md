@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: gameplay-basics
 title: 如何玩（核心規則）
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 如何玩（核心規則）
@@ -14,6 +14,8 @@ updated: 2026-12-01
 ### 這是什麼
 
 **【官方】** *Dawn of War IV* 是即時戰略。你起基地、擴軍、佔領並升級資源點，再用小隊的武器與能力打出專精。官方同時強調掩體、進駐建築、Combat Director（擴展的 sync kill），以及戰鬥中累積的 Unit Veterancy。
+
+Combat Director 怎麼把動畫用到近戰各階段，以及基地、武器與 Kronus 地貌，見下文。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
@@ -40,7 +42,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-wa
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/2/
-https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40000-dawn-of-war-4-review/
 https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 ## 進階／深度遊玩
@@ -59,7 +61,7 @@ https://www.techradar.com/gaming/dawn-of-war-4-preview-october-2026
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Specials/Vorschau-Preview-Hands-on-Warhammer-40k-1557336/
-https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+https://www.gamesradar.com/games/real-time-strategy/warhammer-40000-dawn-of-war-4-review/
 https://game.wiki/dawn-of-war-4/resources
 
 ### 派系核心
@@ -76,6 +78,27 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+
+### Combat Director、基地與克制
+
+**【官方】** KING Art 的 Combat Director 網誌：不只重做舊作最後幾下的 sync kill。動畫組問的是，為什麼不同步全部。誰能打誰、怎麼打，系統裡有數千種排列。Combat Director 在每場交戰裡持續判斷：身邊是誰、敵人是誰、誰該以什麼方式傷到誰，再把動畫片段拼上去。拼出來的組合不是數萬或數十萬，而是數百萬種以上。重步兵打更輕或更重的單位、載具打步兵，規則不同。單位可能跳上對方、被甩開、頭顱分離。這套東西在 10 到 20 年前的 PC 上做不到，2020 年的 Iron Harvest 也承載不了。
+
+**【官方】** Back to War 引擎預告網誌把同一套系統說成：sync kill 用在每個單位、每個地方、戰鬥的每個階段，不是只做幾下收尾。預告裡的例子是 Redemptor Dreadnought 對上 Deff Dread。
+
+**【官方】** 同一則預告：基地建設大舉回歸，做法接近首代。四個派系都有多種建築，要塞選項包括 Hammerfall Bunker。建造、研究或升級建築會解鎖新單位。單位愈強，上場前要先在戰場上取得更多 power 與 influence。官方沒有把 influence 定義成另一種資源名稱。
+
+破壞也在這套裡。你建的建築受夠傷害會倒下。場景裡的結構與載具殘骸也能被流彈打成瓦礫。Gorkanaut 的 rokkits 不會全部命中。
+
+**【官方】** 許多單位可以換武器或升級，用來對上眼前的威脅。Space Marine Intercessor 的 Bolt Rifle 可換成 Auto Bolt Rifle 或 Stalker Bolt Rifle，也可加輔助榴彈發射器。Intercessor Sergeant 用 Power Sword 加 Hand Flamer 打群體；Thunder Hammer 加 Plasma Pistol 對載具這類較重的目標更有效。
+
+上市時單位與建築合計超過一百種。單位另有變體，以及不同的武器配置。
+
+**【官方】** 故事橫跨 Kronus。預告點名烈日灼燒的沙漠，以及山地高地。每塊戰場都留著無盡戰爭的痕跡。戰役世界地圖上，不同領地會出現任務，你可能要選打哪一關。有些選擇有後果。官方例子：守 Manufactorum Complex 而不守 Hive City，一邊可能保住，另一邊就沒了。
+
+多人裡掩體、撤退與戰場上補強的官方說明，見 [Skirmish 與多人](skirmish-multiplayer.md)。開發者網誌的短摘見 [開發者日誌與專訪](dev-diaries.md)。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
+https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
 
 ### 尚未確認
 

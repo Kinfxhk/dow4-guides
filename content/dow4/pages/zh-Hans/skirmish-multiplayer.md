@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: skirmish-multiplayer
 title: Skirmish 与多人
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Skirmish 与多人
@@ -27,7 +27,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 游戏类型
 
-官方说有四种游戏类型，公开正文没有一次列出四个短名。官方战报已经用上 Annihilation、Team Domination、Maelstrom。Defense 这个短名，以及四种的打法说明，来自 GamesRadar+（2026-11-30）。
+Warhammer Community 写 Skirmish 有四种游戏类型。官方多人 AMA 博客给 Quick Match 列了三种，并写了胜负条件，见下文。Defense 这个短名，以及把它算进四种的打法，来自 GamesRadar+（2026-11-30）。AMA 没有写第四种。
 
 **【第三方】**
 
@@ -37,7 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 - Defense：守家挡波。
 - 评测还提到地图名 Lost Plateau。
 
-**官方对第三方：** 官方 Maelstrom 战报写队伍要“收集并摧毁场上出现的目标”（collect and destroy objectives as they appear）。GamesRadar+ 把重点放在比对手先占。两处着重的动作不一样。
+**官方对第三方：** 官方 Maelstrom 有两处用字。战报写队伍要“收集并摧毁场上出现的目标”（collect and destroy objectives as they appear）。AMA 写“夺取地图上动态出现的目标，以取得 Victory Points”。GamesRadar+ 把重点放在比对手先占。三处着重的动作不一样。
 
 来源：https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -51,6 +51,10 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-1v1-annihilation-orks-vs-necrons
 
+**【官方】** 1v1 Necrons vs Adeptus Mechanicus：Jan Theysen 对 Elliott Verbiest。AdMech 筑防，Necrons 持续施压。这篇写在当时的 9 月 17 日档期之前。摘要也在 [开发者日志与专访](dev-diaries.md)。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-necrons-vs-adeptus-mechanicus
+
 **【官方】** 2v2 Team Domination：四个阵营，以 Victory Points 计分。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-domination
@@ -58,6 +62,55 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 **【官方】** 2v2 Maelstrom PvE（Hard AI）：队伍要收集并摧毁场上出现的目标。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
+
+## 官方多人 AMA 博客
+
+**【官方】** AMA Developer Blog – Multiplayer。提问来自官方 Discord。回答人是 Elliott Verbiest 与 Jan Theysen。这不是 [开发者 AMA](developer-ama.md) 里 2025 年那两场的转写。日志范围见 [开发者日志与专访](dev-diaries.md)。
+
+### Quick Match
+
+- 默认模式是 Annihilation。匹配可以选下面任意一种，或三种都选。
+- Annihilation：摧毁全部敌方总部，并保住自己的。
+- Domination：占领并守住比对手更多的 Strategic Positions，取得 Victory Points。
+- Maelstrom：夺取地图上动态出现的目标，取得 Victory Points。
+
+这是 Quick Match 的三种可匹配模式。Skirmish 的四种游戏类型，第四个短名仍只有评测写过。
+
+### 平衡
+
+Elliott：核心之一是阵营要像设定里那样。多人要公平，但对这种真实感只做尽量少的妥协。不对称很难平衡，1v1 以外更难。内部测试比不过上市后玩家的规模和打法。做法是收集数据、先处理影响最大的问题，并把改动意图说清楚。上市后按数据和反馈继续调。
+
+### 反扎堆与微操
+
+- 打人群的武器和 Wargear，例如 Slugga Boyz 的 Burna、Monolith 的 Particle Whip。升级要对着当前威胁，技能要卡时机。
+- 每个阵营有一个不随 Commander 改变的强力 Stratagem。用好可以打散大群。
+- 微操：走位；把敌方远程拖进近战，同时保护自己的远程；把武器和技能用在对的时候。
+
+### 掩体、撤退、战场增援
+
+老兵等级给各阵营的东西不一样，从属性提升到解锁新技能都有。下面三项用来在不同情况下保住部队和经验。
+
+- 掩体对远程明显减伤。有方向性掩体，也有可进驻、四面防护的建筑。Orks 能自己造掩体。Adeptus Mechanicus 能自己造可进驻建筑。Necrons 不用掩体。火焰武器、手雷等 Wargear 可以无视掩体。近战会把单位赶出掩体。能用就该用。五五开的交战，用了掩体可能就赢。多数时候它是优化，不是决定项。
+- 撤退用来脱离近战，或减伤回到最近的生产建筑。一段时间不能操作。战报里，撤退图标从红变黄之后可以取消。这样撤退仍是一次认真的承诺，在大地盘上又不至于罚得太重。多留能多打伤害，早撤更可能活。敌人撤退时，要决定集火或用技能补刀，还是放走。
+- 战场上增援是花钱延长单位能打的时间，用来翻一场，或争取回防。它适合让部队在场上维持能打的状态，但交战中的效果比较有限。Necrons 这一套的独特版本是例外。三项里这一项最强。开了自动增援的单位明显更难杀。真想赢下一场交战，这是最有效的做法之一。很多单位同时自动增援，资源会掉得很快。可能赢了战斗，输了整场。Elliott 说他们喜欢这一点，因为它把经济带进了战斗。
+
+### Commander、建筑、个人偏好
+
+- 战役以外，Commander 是通用单位。赛前和阵营、出生点一起选。默认从总部生产，要花钱，通常在中段、解锁之后才出。对局设置可以改成开局就有，或完全关掉。
+- 建筑和建筑升级经常解锁单位、研究，有时也解锁其他建筑和升级。
+- Space Marines 最直接：升级建筑，解锁更多单位和研究。建筑可从轨道投到视野内任何地方，离总部越远，部署越久。敌方能看到落点。
+- Ork 建筑几乎任何 Ork 步兵都能造，相对便宜，而且自带武装。爬基地对他们很自然。新生产的部队到前线也更近。
+- Necron 建筑扩张 Power Matrix。Matrix 直接连着经济，并强化站在上面的单位。Tomb Pylon 是从总部传送部队的落点。
+- Adeptus Mechanicus 把建筑连回总部，组成 Noosphere Network。更强的武器靠这个网络解锁。网络内的单位和建筑还有经济和战斗加成。
+- 偏好不是规则。Elliott 说自己偏 Necrons。Jan 说偏好经常变，当时大概是 AdMech，因为基地建设像造城，而且各阶段都有很强的单位。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+
+## 热修：大厅、服务器与版本
+
+**【官方】** Hotfix Update 改善了多人大厅性能，以及服务器性能和稳定性。进多人或合作前，官方要求所有玩家都装上最新更新。完整热修条目见 [开发者日志与专访](dev-diaries.md)。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 ## 1v1 / 2v2 / 3v3 模式差异与分工（对战必读）
 

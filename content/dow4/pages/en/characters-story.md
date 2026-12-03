@@ -2,14 +2,14 @@
 locale: en
 slug: characters-story
 title: Characters and story
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Characters and story
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-This page stays on the published opening and the official voice cast. It does not cover endings.
+This page stays on the published opening, the CGI trailers, and the official voice cast. It does not cover endings.
 
 ## Time and motive
 
@@ -32,7 +32,7 @@ https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 
 - In orbit, the Blood Ravens are ambushed by Warboss Gorgutz's Orks. Both sides end up planetside.
 - Beastboss Guzcutta is already hunting human forces on the ground.
-- The Adeptus Mechanicus dig into the planet and find a Necron complex under the sand. Official copy calls it a tomb, then a prison. It does not say what is locked inside.
+- The Adeptus Mechanicus dig into the planet and find a Necron complex under the sand. Official copy calls it a tomb, then a prison. It does not say what is locked inside. The Adeptus Mechanicus CGI, below, names Magos Dominus Nulpherus-1 at a dormant tomb.
 - That secret affects the Orks and the Mechanicus, and draws the Necrons back to Kronus. The Space Marines are trying to survive.
 - When the Space Marines and Astra Militarum are beset on all sides, the Dark Angels answer. Official text calls this the first Dawn of War campaign in which you can play two Space Marine Chapters, and then choose between them.
 - The pitch is a new epic with familiar faces, linked to the older games, not a straight continuation of the first three.
@@ -41,6 +41,22 @@ https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
+
+## Official CGI trailers
+
+Three faction CGI posts add the opening scenes. They are not endings. The Necron post still prints the old September launch dates. Those dates are not current. See [Release and editions](release-editions.md).
+
+**[Official]** Adeptus Mechanicus. Magos Dominus Nulpherus-1 leads an expedition into a dormant Necron tomb on Kronus, after forbidden knowledge. The legions start to wake. The Mechanicus have a choice, and they go on. The post's line is that all knowledge is sacred, that all must be known by the Machine, and that this is the will of the Omnissiah.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/adeptus-mechanicus-cgi-trailer
+
+**[Official]** Necrons. Under Kronus, the tombs stir. Chronomancer Thothmek leads the deathless legions out of a 60-million-year slumber. They mean to reclaim their galactic empire.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/necron-cgi-trailer
+
+**[Official]** Space Marines. Kronus is a recruitment world for the Blood Ravens. After the Great Rift splits the galaxy, Captain Cyrus, Jonah Orion, and their forces are on the wrong side, cut off from reinforcements. They come back after casualties, hoping to refill the ranks, and meet waves of xenos instead. The post says defeat is all but certain until the Dark Angels arrive. It spells the world Kronos in that sentence. Other official pages use Kronus.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-ravens-and-dark-angels-unite-in-dawn-of-war-iv-space-marines-cgi
 
 ## Beginner: names on official pages
 
