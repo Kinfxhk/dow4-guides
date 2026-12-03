@@ -2,26 +2,26 @@
 locale: zh-Hant
 slug: reviews
 title: 評測與評價
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 評測與評價
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是非官方粉絲攻略，聲明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-數字會變。下面是截至 2026-12-03（香港時間）核對到的記錄。標準版尚未到 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）全球解鎖，Steam 玩家評價現階段主要來自 Commander Edition 早解鎖玩家。
+數字會變。下面是截至 2026-12-04 04:40（香港時間）核對到的記錄。標準版已於 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）全球解鎖，Steam 玩家評價現階段同時包含 Commander Edition 早解鎖與標準版玩家。
 
 ## 一覽
 
 | 出處 | 分數或評語 | 日期 |
 |---|---|---|
-| Steam | Very Positive；1,255 則中 84% 正面（2026-12-01 早間商店記錄）；Eurogamer 稍後報 2,401 則 Very Positive，並達 42,992 同時在線 | 2026-12-01 |
+| Steam | Very Positive；3,057 則中 85% 正面（2026-12-04 04:40 商店記錄）；SteamDB 報上市當日最高同時在線 69,232 | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性；OpenCritic 列為 4.5／5 | 2026-11-30 |
 | TechRadar | 定性；稱「光榮回歸」並讚新手引導與戰鬥 | 2026-11-30 |
 | PC Games | 該站稱為本年度最佳 RTS，無數字分 | 2026-11-30 |
-| OpenCritic | Top Critic Average 84；35 則評論；主頁推薦 86%（數據 85.7%）；第 91 百分位 | 2026-12-03 |
-| Metacritic | Metascore 84（Generally Favorable）；PC 43 則計分評論（列表共 44 則）：40 正面／93%、3 混合／7%、0 負面 | 2026-12-03 |
+| OpenCritic | Top Critic Average 85（數據 84.76）；40 則評論（Top Critic 22 則）；主頁推薦 88%（數據 87.5%）；第 93 百分位 | 2026-12-04 |
+| Metacritic | Metascore 84（Generally Favorable）；PC 計分 44 則（列表共 44 則）：40 正面／93%、3 混合／7%、0 負面 | 2026-12-04 |
 
 ## Steam（官方商店與早解鎖紀錄）
 
@@ -29,9 +29,10 @@ updated: 2026-12-03
 
 來源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【第三方】** Eurogamer（2026-12-01）引述 SteamDB 指，Commander Edition 早解鎖不到 24 小時，Steam 最高同時在線人數已達 **42,992**，創下 Dawn of War 系列在 Steam 的最高紀錄（超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262）；該文撰寫時 Steam 玩家評價已增至 2,401 則，總評維持 Very Positive。
+**【第三方】** SteamDB（2026-12-04 04:35 香港時間）報導，遊戲於 12 月 3 日全球上市當日，Steam 最高同時在線人數達 **69,232**，刷新早前 Commander Edition 早解鎖期間的 42,992 紀錄，並超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262。2026-12-04 04:40 香港時間核對，Steam 商店頁顯示 Very Positive，3,057 則玩家評價中 85% 為正面。
 
-來源：https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest
+來源：https://steamdb.info/app/2272360/charts/
+https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
 ## 媒體評測
 
@@ -56,11 +57,11 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 彙整站
 
-**【第三方】** OpenCritic（2026-12-03 22:30 香港時間核對）：Top Critic Average 維持 **84**，收錄評論增至 **35 則**（其中 Top Critic 18 則）。主頁顯示 Critics Recommend **86%**；頁內數據為 85.714%（30／35）。評論列表頁仍列於第 **91 百分位**。頁首發行日仍誤標 Sep 17, 2026。
+**【第三方】** OpenCritic（2026-12-04 04:40 香港時間核對）：Top Critic Average 升至 **85**（頁內數據 84.76），收錄評論增至 **40 則**（其中 Top Critic 22 則）。主頁顯示 Critics Recommend **88%**；頁內數據為 87.5%。評論列表頁升至第 **93 百分位**。頁首發行日仍誤標 Sep 17, 2026。
 
 來源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 評論列表頁（2026-12-03 22:30 香港時間核對）維持 **Metascore 84**（Generally Favorable）。頁內數據為計分 **43 則**（normalizedScore 84.16）、列表 **44 則**：40 則正面／93%、3 則混合／7%、0 則負面。首頁「Based on」與「See All」仍寫 43 則，同列表 44 則並列，不把其中一邊改寫成另一邊。可見評分包括 Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60。玩家評分尚未開放，頁面寫明由 2026-12-04 12:00 PST 起才可評。
+**【第三方】** Metacritic PC 評論列表頁（2026-12-04 04:40 香港時間核對）維持 **Metascore 84**（Generally Favorable）。頁內數據為計分 **44 則**（normalizedScore 84.16）、列表 **44 則**：40 則正面／93%、3 則混合／7%、0 則負面。首頁「Based on」與「See All」已對齊至 44 則。可見評分包括 Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60。玩家評分尚未開放，頁面寫明由 2026-12-04 12:00 PST 起才可評。
 
 來源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
