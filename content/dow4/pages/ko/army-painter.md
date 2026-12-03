@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Army Painter
@@ -23,18 +23,28 @@ updated: 2026-12-01
 
 ## 체험판, 저장, 공유
 
-**【공식】** 무료 페인터 체험판（Painter Demo, Steam demo 5596210）은 2026년 11월 26일에 나왔고, 네 진영을 모두 칠할 수 있습니다. 작품은 저장하고, 정식판으로 가져오며, 공유 코드로 다른 사람에게 넘길 수 있습니다.
+**【공식】** 무료 페인터 체험판（Painter Demo, Steam demo 5596210）은 2026년 11월 26일에 나왔고, 네 진영을 모두 칠할 수 있습니다. 작품은 저장하고, 정식판으로 가져오며, 공유 코드로 다른 사람에게 넘길 수 있습니다. Deep Silver 「Painter Demo Available Now」도 같은 저장, 정식판 가져오기, 공유 코드를 적습니다.
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 ## 출시 변경 기록
 
 **【공식】** Launch Changelog（2026-12-01, 홍콩 시간）는 Ctrl+C와 Ctrl+V를 추가해, 선택한 3D 모델 부품의 스타일을 다른 부품에 복사할 수 있게 했습니다. 부품 선택과 시각적 일관성도 개선했습니다.
 
+**【공식】** 「Hotfix Update」는 12월 3일 전 세계 출시 전에 넣을 수정으로, Painter에서 대기 애니메이션을 멈추는 기능을 적습니다. 첫 핫픽스 당일 적용 목록에는 없습니다. 핫픽스 전체는 [개발자 일지 및 인터뷰](dev-diaries.md).
+
 출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+
+## 캠페인 밖
+
+**【공식】** Space Marines 심층. 출시 때 인기 Space Marine Chapter용으로 손수 만든 Painter 프리셋을 넣고, 같은 도구로 자기 도안을 만들어 공유할 수 있습니다. 그 커스텀 배색과 프리셋으로 좋아하는 Chapter를 캠페인을 뺀 모든 영역에 낼 수 있습니다. 캠페인 밖은 1v1／2v2／3v3 멀티, Skirmish, Last Stand입니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 

@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: army-painter
 title: Army Painter
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Army Painter
@@ -10,6 +10,14 @@ updated: 2026-12-01
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是非官方粉絲攻略，聲明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
 塗裝工具（Army Painter）用來給四個派系上色。想先試配色，可玩免費展示版，再把作品帶進正式版。
+
+## 哪裡可以用
+
+**【官方】** Space Marines 深訪：上市時會附熱門 Chapter 的手作 Painter 方案，你也可以用同一套工具做自己的，再分享出去。配備這些之後，可以把喜歡的 Space Marine Chapter 帶到 Dawn of War IV 所有地方，**戰役除外**。
+
+1v1、2v2、3v3 多人、Skirmish 與 Last Stand 都不是戰役。深訪沒有逐一點這些模式的名字。上面這份名單，是依「戰役除外」對上本站已寫的非戰役模式。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 塗裝工具
 
@@ -25,16 +33,23 @@ updated: 2026-12-01
 
 **【官方】** 免費塗裝工具展示版（Painter Demo，Steam demo 5596210）於 2026 年 11 月 26 日推出，四個派系都能塗。作品可儲存、匯入正式版，並用分享碼傳給其他人。
 
+Deep Silver 的「Painter Demo Available Now」同樣確認：免費 Demo 已在 Steam，四個派系都能試；Basic Painter 給整軍上色，Advanced Painter 改到單件護甲與身體部位；顏色、材質、圖案、decals 與風化都有。作品可儲存，並在正式版上市後匯入，也能用分享碼給其他人。
+
 來源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 ## 上市更新說明
 
 **【官方】** Launch Changelog（2026-12-01，香港時間）新增 Ctrl+C 與 Ctrl+V，用來把所選 3D 模型部件的樣式複製到另一個部件，並改進部件選擇與視覺一致性。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+**【官方】** 首個 Hotfix 公告把「在 Painter 暫停閒置動畫」列為後續修復，目標在 12 月 3 日全球上市前部署。它不在該則 Hotfix 已上線的清單裡。已上線的是 Last Stand 穩定、多人大廳效能、Steam Cloud 存檔、伺服器穩定。見 [開發者日誌與專訪](dev-diaries.md)。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 

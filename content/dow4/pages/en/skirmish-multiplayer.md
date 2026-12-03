@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Skirmish and multiplayer
@@ -25,9 +25,23 @@ Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-buildin
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 
+## Early-play hotfix
+
+**[Official]** The first hotfix during Commander Edition early play improved multiplayer lobby performance, and server performance and stability. Before you join multiplayer or co-op, every player in the session needs the same latest update. Close the game and let Steam install it. Restart Steam if it does not appear. The wider hotfix list is on [Dev Diaries & Interviews](dev-diaries.md).
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+
 ## Game types
 
-Official copy says there are four game types, and does not list four short names in one place. Official battlefield reports already use Annihilation, Team Domination and Maelstrom. The short name Defense, and the four play descriptions below, come from GamesRadar+ (30 November 2026).
+Warhammer Community says Skirmish has four game types, and does not name all four together. The official multiplayer AMA names three Quick Match modes. Battlefield reports use those names. The short name Defense, and the review descriptions below, come from GamesRadar+ (30 November 2026). The AMA does not mention Defense.
+
+**[Official]** Quick Match, from the multiplayer AMA. The default is Annihilation. You can queue for any or all of these:
+
+- Annihilation: destroy every enemy headquarters, and protect your own.
+- Domination: capture and hold more Strategic Positions than the opponent, to gain Victory Points.
+- Maelstrom: secure objectives that appear across the map, to gain Victory Points.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
 **[Third-party]**
 
@@ -37,7 +51,7 @@ Official copy says there are four game types, and does not list four short names
 - Defense: protect your base against waves.
 - The review also names a map, Lost Plateau.
 
-**Official vs Third-party:** the official Maelstrom report says teams must collect and destroy objectives as they appear. GamesRadar+ stresses taking those objectives before the opponent. The two descriptions do not emphasise the same action.
+**Official vs Third-party:** the official Maelstrom report says teams must collect and destroy objectives as they appear. The AMA says secure objectives that appear, for Victory Points. GamesRadar+ stresses taking those objectives before the opponent. The three descriptions do not emphasise the same action. The review's Annihilation line is "destroy the enemy HQ." The AMA says destroy every enemy headquarters, and protect your own.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
 
@@ -58,6 +72,51 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-da
 **[Official]** 2v2 Maelstrom PvE (Hard AI): teams collect and destroy objectives as they appear.
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-battlefield-report-2v2-team-skirmish-maelstrom-pve
+
+**[Official]** 1v1 Necrons vs Adeptus Mechanicus: Jan Theysen against Elliott Verbiest. Adeptus Mechanicus fortify ground. Necrons apply pressure that can become overwhelming. The post still used the old September launch date. The studio summary is on [Dev Diaries & Interviews](dev-diaries.md).
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-1v1-multiplayer-necrons-vs-adeptus-mechanicus
+
+## Official multiplayer AMA
+
+**[Official]** Elliott Verbiest, unless a line names Jan. This is the Deep Silver blog, not the Discord transcription on [Developer AMAs](developer-ama.md).
+
+### Balance
+
+Factions should play as they do in the setting. Multiplayer should still be fair, and the compromises on that authenticity should stay small. Asymmetry is hard to balance, and harder outside 1v1. Internal testing will not match what players try at launch. The plan is to gather data, fix the issues that matter most, say what a change is for, and keep tuning after launch.
+
+### Deathballs and micro
+
+Some weapons and Wargear are built for crowds. The examples are the Slugga Boyz' Burna and the Monolith's Particle Whip. The right upgrade, used when the threat is actually there, can swing the fight. Each faction also has a powerful Stratagem that does not depend on which Commander you picked, and that can wreck a clump if you place it well.
+
+Micro, in this answer, is positioning, pulling enemy ranged units into melee, keeping your own ranged units safe, and spending weapons and abilities at the right time.
+
+### Cover, retreat, and reinforcement
+
+Veterancy is not the same on every faction. It can be stats, or a new ability. Cover, retreat, and on-field reinforcement are how you keep the squad, and its experience.
+
+- Cover is the defence against ranged fire, and it cuts the damage taken by a lot. Maps have directional cover, and garrisonable structures that protect from every side. Orks can build their own cover. Adeptus Mechanicus can build their own garrisonable structure. Necrons do not use cover. Flamers, grenades, and some other Wargear ignore cover. Melee drags a unit out of it. Use cover when you can. It can flip a coin-toss fight. It is usually an edge, not the whole plan.
+- Retreat breaks melee, or sends the unit to the nearest production building, while it takes less damage. You lose control for a while. The retreat icon starts red and turns yellow. While it is yellow, you can cancel. That keeps retreat a commitment, and makes it less brutal on a large map. Stay longer and you deal more damage. Leave earlier and the squad is more likely to live. If the enemy retreats, you choose: focus fire and abilities to finish them, or let them go.
+- On-field reinforcement spends resources to keep a unit in the fight, to tip it, or to buy time. It is strongest as a way to keep a squad effective in the field. In the middle of combat its effect is more limited. Necrons have their own version, and the post treats that version as the exception. It does not describe the variant. Of the three tools, reinforcement is the strongest. Auto-reinforce makes a unit noticeably harder to kill. Leave it on across a large army and the economy empties. You can win the fight and lose the match. That is the point: the economy shows up inside the combat.
+
+### Commanders
+
+Outside the campaigns, Commanders are generic faction units. You pick one before the match, with the faction and the starting position. By default you build them from the headquarters, for a cost, usually mid-match after some unlocks. Lobby settings can make them a starting unit, or turn them off.
+
+### Buildings
+
+Buildings and their upgrades unlock units, research, and sometimes more buildings.
+
+- Space Marines are the straight case. Upgrade a structure to unlock more units and research. You can drop a structure from orbit anywhere you can see. The further it is from the headquarters, the longer it takes. The enemy can see where it will land.
+- Almost any Ork infantry can build. The buildings are cheap, and they come armed, so crawling a base forward is normal. New units then have less ground to cover.
+- Necron structures spread the Power Matrix. That is the economy, and it strengthens Necrons standing on it. The Tomb Pylon is a teleport exit for forces sent from the headquarters.
+- Adeptus Mechanicus link structures back to the headquarters to grow the Noosphere. That network is how their stronger weapons unlock, and units and structures inside it get economic and combat bonuses.
+
+### Favourites, as stated then
+
+Elliott's playable favourite was Necrons. Jan's, at the time of the post, was Adeptus Mechanicus: the base-building, and units he rated in every phase of a match. The Army Painter lines in this blog were a preview, not the later rules. See [Army Painter](army-painter.md).
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 
 ## 1v1 / 2v2 / 3v3 Mode Differences & Team Roles
 

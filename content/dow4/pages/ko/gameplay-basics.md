@@ -2,7 +2,7 @@
 locale: ko
 slug: gameplay-basics
 title: 플레이 방법（핵심 규칙）
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 플레이 방법（핵심 규칙）
@@ -13,7 +13,7 @@ updated: 2026-12-01
 
 ### 무엇인가
 
-**【공식】** *Dawn of War IV*는 실시간 전략입니다. 기지를 짓고, 병력을 늘리고, 자원 지점을 점령하고 강화하며, 분대 무기와 능력을 특화합니다. 공식은 엄폐, 건물 주둔, Combat Director（확장된 sync kill）, 전투를 통한 Unit Veterancy도 강조합니다.
+**【공식】** *Dawn of War IV*는 실시간 전략입니다. 기지를 짓고, 병력을 늘리고, 자원 지점을 점령하고 강화하며, 분대 무기와 능력을 특화합니다. 공식은 엄폐, 건물 주둔, Combat Director（확장된 sync kill）, 전투를 통한 Unit Veterancy도 강조합니다. Combat Director와 기지 건설의 개발 블로그 세부는 아래 고급에 있습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
@@ -76,6 +76,31 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+
+### Combat Director
+
+**【공식】** KING Art 개발 블로그. 예전 sync kill은 마지막 몇 타만 특별한 애니메이션이었습니다. Combat Director는 모든 유닛, 모든 곳, 근접의 모든 단계에 그 동기화를 겁니다. 누가 누구와 어떻게 싸우는지의 갈래는 수천 가지이고, 이어 붙인 결과는 수백만 조합을 넘는다고 적습니다.
+
+전투마다 주변이 누구인지, 적인지, 누가 누구에게 어떤 방식으로 피해를 줄지를 계속 판단하고, 애니메이션 조각을 그 교전에 맞게 붙입니다. 스페이스 마린 같은 중보병이 더 가볍거나 무거운 상대를 만날 때, 차량과 보병이 맞붙을 때의 규칙이 다릅니다. 유닛이 뛰어오르고, 던져지고, 목이 잘리는 연출이 여기서 나옵니다. 인엔진 예고의 예는 Redemptor Dreadnought 대 Deff Dread입니다.
+
+이건 연출입니다. 승패는 아래 무장과 진영 핵심을 봅니다.
+
+### 기지, 무장, 바이옴
+
+**【공식】** Back to War 인엔진 예고 블로그. 영상은 전부 인엔진입니다.
+
+- 네 진영 모두 건물이 여러 종류입니다. 1편과 비슷하게, 건설, 연구, 건물 업그레이드가 새 유닛을 엽니다. 강한 유닛일수록 전장에서 더 많은 힘과 영향이 필요합니다. 요새 예는 Hammerfall Bunker입니다.
+- 유닛과 건물은 합쳐 100종이 넘고, 같은 유닛도 변형과 무기 구성이 다릅니다.
+- 많은 유닛은 상황에 맞춰 무기나 업그레이드를 바꿉니다. Intercessor의 Bolt Rifle은 Auto Bolt Rifle이나 Stalker Bolt Rifle로 바꾸거나, 보조 유탄 발사기를 달 수 있습니다.
+- 같은 글의 카운터 예: Intercessor Sergeant는 무리를 상대할 때 Power Sword와 Hand Flamer, 차량 같은 무거운 목표에는 Thunder Hammer와 Plasma Pistol이 더 맞습니다.
+- Kronus는 바이옴이 여러 개입니다. 햇볕에 탄 사막, 산지 고원. 전장은 끝없는 전쟁의 흔적을 남깁니다.
+- 캠페인에서는 월드맵의 여러 영토에 임무가 뜨고, 어느 쪽을 먼저 할지가 결과를 남길 수 있습니다. Manufactorum Complex를 지키면 Hive City가, 또는 그 반대가 남을 수 있습니다.
+- 파괴: 만든 건물은 충분히 다치면 무너집니다. 배경 구조와 차량 잔해도 빗나간 포격으로 잔해가 됩니다. Gorkanaut의 로켓 일제 사격은 많지만, Ork 로켓이라 전부 맞지 않습니다.
+
+개발 블로그 요지는 [개발자 일지 및 인터뷰](dev-diaries.md).
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
+https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
 
 ### 미확인
 

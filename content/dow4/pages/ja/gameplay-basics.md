@@ -2,7 +2,7 @@
 locale: ja
 slug: gameplay-basics
 title: 遊び方（基本ルール）
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 遊び方（基本ルール）
@@ -13,10 +13,11 @@ updated: 2026-12-01
 
 ### これは何か
 
-**【公式】** *Dawn of War IV* はリアルタイムストラテジーです。基地を建て、兵力を広げ、資源ポイントを確保して強化し、分隊の武器と能力を特化します。公式は掩蔽、建物への駐留、Combat Director（拡張された sync kill）、戦闘を通じた Unit Veterancy も強調しています。
+**【公式】** *Dawn of War IV* はリアルタイムストラテジーです。基地を建て、兵力を広げ、資源ポイントを確保して強化し、分隊の武器と能力を特化します。公式は掩蔽、建物への駐留、Combat Director（拡張された sync kill）、戦闘を通じた Unit Veterancy も強調しています。開発ブログは、この同期を近接の最後の数撃だけでなく、すべての段階に使っている、と書いています。中身は下の上級です。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
+https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
 
 ### なぜ重要か
 
@@ -76,6 +77,39 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+
+### Combat Director、基地、対敵の装備
+
+**【公式】** KING Art の Combat Director ブログと、Back to War のエンジン内予告です。日誌側の要約は [開発者日誌・インタビュー](dev-diaries.md)。
+
+Combat Director：
+
+- 初代の sync kill は、汎用の殴り合いをやめ、一対一の決着アニメーションに入る場面です。今作は、その同期を選ばれた最後の数撃だけでなく、すべてのユニット、戦場のどこでも、戦闘のすべての段階に使います。
+- 誰が誰とどう戦えるかは、数千通りです。重い歩兵が軽い相手や重い相手と戦うとき、車両と歩兵が戦うときで、アニメーションの規則が違います。
+- Combat Director は、今誰が近くにいるか、誰が敵か、誰が誰にどうダメージを与えるかを見続け、その戦闘に合う断片をつなぎます。Redemptor Dreadnought と Deff Dread の一騎打ちも、その場のアニメーションになります。
+- チームは、組み合わせが数十万ではなく数百万に上る、と書いています。飛びかかり、投げられ、首が落ちる、といった結果も含みます。見るたびに、初めての組み合わせが出ることがある、としています。
+- この処理は、10年前や20年前の PC では難しく、2020年の Iron Harvest でも扱えなかった、と書いています。
+
+基地と要塞：
+
+- 基地建設は、初代に近い形で戻ります。4勢力それぞれに、多くの建物があります。要塞の例は Hammerfall Bunker です。
+- 建物を建てる、研究する、建物をアップグレードすると、新しいユニットが開きます。強いユニットほど、出す前に戦場でより多くの power と influence を得る必要があります。
+- ユニットと建物は、合計で100種を超えます。ユニットには変種と、武器構成の違いもあります。
+
+装備で対敵を分ける：
+
+- 多くのユニットは、状況に合わせて武器やアップグレードを載せ替えられます。
+- Space Marine Intercessor の Bolt Rifle は、Auto または Stalker の Bolt Rifle に替えられ、補助のグレネードランチャーも付けられます。
+- Intercessor Sergeant は、集団には Power Sword と Hand Flamer、車両のような重い目標には Thunder Hammer と Plasma Pistol が有効です。
+
+Kronus の地形と破壊：
+
+- 物語は Kronus の各地です。灼熱の砂漠、山岳高地など、終わりのない戦争の傷跡が残るバイオームがあります。
+- キャンペーンのワールドマップでは、どの任務をやるかで結果が分かれます。Manufactorum Complex を守るか Hive City を守るかで、一方が残り、一方が失われることがある、と予告ブログは書いています。
+- 専用の破壊表現があります。作った建物は、十分壊れると崩れます。景色の構造物や車両の残骸も、流れ弾で瓦礫になります。Gorkanaut が rokkits を撃っても、Ork の rokkits は全部が的に当たるわけではありません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
+https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
 
 ### 未確認
 

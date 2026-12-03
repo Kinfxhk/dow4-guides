@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: release-editions
 title: 发行与版本
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 发行与版本
@@ -71,6 +71,23 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 来源：https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
+**【官方】** Deep Silver 的 Commander Edition 预告把两部资料片的前提写得更具体。Blood Ravens Story Prologue 在 2027 年春季回到 Aurelia。一支 Blood Ravens 打击部队在找对战团未来很关键的东西。官方称，这些事把 Kronus 的战争推入了正轨。Aftermath 在 2027 年夏季接上：Kronus 的战斗走向结束时，一个新阵营加入，另开一章战争。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【官方】** 更早的发行日与 DLC 计划新闻仍写 9 月 17 日上市。该日期已改，见上文「改期」。这篇把 Year One 的免费项和付费项分开写，也把两部付费资料片的前提写在改期之前。
+
+免费 DLC 的窗口在这篇里是 **2026 年秋季到 2027 年春季**：Crusade mode、新地图包、Mission Editor，以及 Last Stand 和 Crusade 的新 Commander 情景，免费。这个季节窗口写在改期之前，不能当成 12 月 3 日上市之后的现行日程。内容范围仍是这篇列出的免费项。
+
+付费两条：
+
+- Blood Ravens Story Prologue：补主线开始前的事。主线里，受损的 Blood Ravens 前往 Kronus，想从旧的招募世界补充人手。序章里，另一支 Blood Ravens 打击部队前往 Aurelia，按自己的计划重建受损的战团。
+- Aftermath：把战役再写深，并引入一个全新阵营。名字没公布。官方只说，打完主战役之后，可以推测谁最能从 Kronus 的新秩序里得利。
+
+两条付费 DLC 可单独购买。Commander Edition 含免费和付费 DLC。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
+
 较新的官方材料把下列内容写成 Year One **免费更新**：
 
 - **Crusade Mode**
@@ -100,3 +117,56 @@ https://store.steampowered.com/app/4759250/?l=english
 
 来源：https://to.plaion.com/DOWIVSupport
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 联动、周边与上市抽奖
+
+下面是 Deep Silver 新闻里的联动和赠品，不是 Dawn of War IV 游戏内物品。抽奖页若已写获奖者抽出，就不再当成进行中的活动。
+
+### Tacticus
+
+**【官方】** 与 Snowprint Studios 的 Warhammer 40,000: Tacticus 有两则联动。
+
+- Warhammer Skulls 2026 公布庆祝活动，可使用 Necron Chronomancer Thothmek，以及 Blood Ravens 的 Captain Cyrus。活动 5 月 24 日开始。这篇当时仍写 9 月 17 日上市，日期已改。
+- 后来的奖励页：订阅 Dawn of War IV 通讯，可领 130 个 Thothmek 角色碎片，官方称足够在 Tacticus 解锁该角色。已订阅的看收件箱。新订阅在登记后 72 小时内收到独立兑换码。
+- 所有 Tacticus 玩家可用通用码 DOW4FRIEND，领取 1 次 Requisition Order、50 Blackstone、2,000 Coins。每名玩家限一次，兑到 2027 年 1 月 1 日。先下载游戏，在主页 Settings 的输入框填码。打过 Battle 15 之后才能用兑换功能。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x-dawn-of-war-iv-celebration-event
+https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
+https://play.tacticusgame.com/dow4
+
+### 定制主机
+
+**【官方】** 为 12 月 3 日上市做了四台定制主机，对应 Space Marines、Orks、Necrons、Adeptus Mechanicus，分四次送出。
+
+- Space Marines：Blood Ravens。外形参照四足 Hammerfall Bunker，挂 Blood Ravens 旗帜。
+- Orks：Bad Moons。金属、皮革、管道和挡板拼在一起，标着 Bad Moons 的符号。Warhammer+ 办这次抽奖，订阅者自动参加。细节在 Warhammer Community。
+- Necrons：Szarekhan Dynasty。样子参照风化的墓穴结构，有绿光，以及 Triarch 的 Ankh。
+- Adeptus Mechanicus：火星教团的深红工业结构。正面哥特壁龛里站着 Machine God 的仆从。细节指向 PC Gamer。
+
+四台硬件相同：
+
+- 处理器：Intel Core i9-14900KF
+- 主板：ASUS TUF Gaming Z790-WIFI
+- 显卡：ASUS PRIME GeForce RTX 5070 12GB GDDR7
+- 存储：1TB SSD
+- 内存：32GB DDR5（2 x 16GB）
+- 系统：Windows 11 Home 数字许可证
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
+
+### 手办与海报
+
+**【官方】**
+
+- McFarlane Toys 在 Warhammer Relics 公布两款 7 英寸手办。Blood Ravens Infiltrator，建议零售价 34.99 美元，含 2 只替换手、2 件武器、艺术卡、展示底座。Elite Edition Captain Cyrus，建议零售价 59.99 美元，有高级涂装、软材质和额外配件，含 2 只替换手、1 个替换头、4 件武器、艺术卡、展示底座。预购自 3 月 19 日起。另有一则通讯抽奖，送 5 个 Cyrus Elite Edition。该页已写获奖者抽出并联系过。
+- Youtooz 乙烯基手办在 Warhammer Skulls 2026 公布：Thothmek the Chronomancer、Skitarii Marshal Sek-IX-23、Gorgutz 'Ead 'Unter、Chief Librarian Jonah。
+- Displate 有四个可玩阵营的官方海报：Space Marines、Orks、Necrons、Adeptus Mechanicus。曾抽 7 套，每套四张。该页已写获奖者抽出并联系过。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics
+https://mcfarlane.com/toys/brands/warhammer/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-1-of-5-mcfarlane-cyrus-action-figures
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-youtooz-revealed-at-warhammer-skulls
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-official-warhammer-40-000-dawn-of-war-iv-posters
+https://displate.com/l/sWGA7

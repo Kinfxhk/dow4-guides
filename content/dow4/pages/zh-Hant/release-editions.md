@@ -2,14 +2,14 @@
 locale: zh-Hant
 slug: release-editions
 title: 發行與版本
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 發行與版本
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。站點說明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-價錢與 Steam 標籤會變。下表與檔期取自 2026-12-01（香港時間）仍看得到的官方頁。
+價錢與 Steam 標籤會變。下表與檔期取自 2026-12-01（香港時間）仍看得到的官方頁。資料片窗口與聯名，補自 2026-12-03 讀到的 Deep Silver 新聞正文。
 
 ## 檔期
 
@@ -71,6 +71,21 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 來源：https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
+**【官方】** Deep Silver 的 Commander Edition 預告把同一組檔期再寫一次，並補了前提。Prologue 於 2027 年春季回到 Aurelia。一支 Blood Ravens 突擊隊搜尋對戰團未來至關重要的東西，並揭開 Kronus 戰爭怎麼開始。Aftermath 於 2027 年夏季推出：Kronus 的戰鬥結束時，一個新派系加入，打開新的戰爭章節。兩個資料片都有新戰役，以及其他模式的附加內容。Commander Edition 在上市時含數碼原聲帶。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【官方】** 較早的「發行日、預購與 DLC 計劃」文，當時仍寫 9 月 17 日上市。該日期已改，見上文。下面只取前提，不把文內檔期當成現況。
+
+- 免費內容的窗口寫成 2026 年秋季至 2027 年春季：Crusade Mode、新地圖包、Mission Editor，以及 Last Stand 與 Crusade 的新 Commander 情景，完全免費。改期之後這段窗口有沒有順延，該文沒有更新。
+- Prologue 被寫成主線之前的事。主線裡負傷的 Blood Ravens 前往 Kronus，希望在舊的 Recruiting World 補充人手。Prologue 則是另一支新的 Blood Ravens 突擊隊前往 Aurelia，設法重建受創的戰團。
+- Aftermath 會把戰役再寫深，並引入一個全新派系。名字當時不公開。官方只說，打完主線之後，可以推測誰最能從 Kronus 的新秩序得利。
+- 兩個付費資料片可分開購買。Commander Edition 含免費與付費 DLC。
+
+「搜尋至關重要的東西」與「重建受創戰團」是兩則官方文的不同用字，並列，不併成一句。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
+
 較新的官方材料把下列內容寫成 Year One **免費更新**：
 
 - **Crusade Mode**
@@ -78,7 +93,7 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 - Last Stand 新 Commanders
 - Mission Editor
 
-較早一篇 Crusade 專文把規則寫得較細，但文末仍用 9 月檔期，並寫上市時已有 Crusade。查規則用該文；查何時推出，用較新的 Year One 表述。
+較早一篇 Crusade 專文把規則寫得較細，但文末仍用 9 月檔期，並寫上市時已有 Crusade。查規則用該文；查何時推出，用較新的 Year One 表述。上面那則 DLC 計劃文把免費窗口寫成 2026 年秋至 2027 年春，但該文的上市日已過時。
 
 **【尚未確認】** 11 月 30 日早解鎖版，以及 12 月 3 日標準版，是否已經內建 Crusade Mode。
 
@@ -100,3 +115,41 @@ https://store.steampowered.com/app/4759250/?l=english
 
 來源：https://to.plaion.com/DOWIVSupport
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 聯名、周邊與上市抽獎
+
+**【官方】** 與 Snowprint 的 *Warhammer 40,000: Tacticus* 有兩次官方聯名，不是同一批獎勵。
+
+- Warhammer Skulls 2026 公布的慶祝活動於 5 月 24 日開始。玩家可以與 Necron Chronomancer Thothmek、Blood Ravens 的 Captain Cyrus 並肩作戰。官方還寫了特別獎勵、優惠，以及新的可解鎖單位。細節沒有在這則正文展開。
+- 上市前的兌換：電子報訂閱者得到一組專用碼，內含 130 個 Thothmek 角色碎片，足夠在 Tacticus 解鎖這名 Necron。新訂閱者在登記後 72 小時內收到碼。所有 Tacticus 玩家可用通用碼 DOW4FRIEND，兌換 1 次 Requisition Order、50 Blackstone、2,000 Coins。每位玩家限一次，有效期至 2027 年 1 月 1 日。須先打過 Battle 15，再到主頁 Settings 輸入。
+
+**【官方】** 為 12 月 3 日上市做了四台訂製 PC，四場分開抽獎。靈感來自 Space Marines、Orks、Necrons、Adeptus Mechanicus。
+
+- Space Marines／Blood Ravens：外形呼應四足的 Hammerfall Bunker，掛 Blood Ravens 旗幟。參加方式該文只寫稍後在官方頻道公布。
+- Orks／Bad Moons：廢料拼裝，打上 Bad Moons 符文。抽獎在 Warhammer+，已訂閱者自動參加。官方稱這是 Warhammer+ 最大的一次抽獎。
+- Necrons／Szarekhan Dynasty：風化墓穴、綠光、Triarch 的 Ankh。另有一則 Necron PC 抽獎文。
+- Adeptus Mechanicus：火星紅的工業結構，正面哥德壁龕裡站著機神的僕從。參加方式導向 PC Gamer。這則新聞正文沒有附上 PC Gamer 的網址。
+
+四台硬體相同：Intel Core i9-14900KF、ASUS TUF Gaming Z790-WIFI、ASUS PRIME GeForce RTX 5070 12GB GDDR7、1TB SSD、32GB DDR5（2 x 16GB）、Windows 11 Home 數位授權。
+
+**【官方】** McFarlane Toys 在 Warhammer Relics 公開兩款 7 吋 Dawn of War IV 可動人偶。
+
+- Blood Ravens Infiltrator，建議售價 34.99 美元。含 2 隻替換手、2 件武器、美術卡與展示底座。
+- Elite Edition Captain Cyrus，建議售價 59.99 美元。較精細塗裝、軟質部件與額外配件。含 2 隻替換手、1 個替換頭、4 件武器、美術卡與展示底座。
+- 預購自 3 月 19 日起。公告沒有寫年份。
+
+電子報另抽 5 個 Cyrus Elite Edition。參加窗口是 2026 年 5 月，6 月抽出。公告更新寫中獎者已隨機抽出並聯絡。
+
+**【官方】** Youtooz 在 Warhammer Skulls 2026 公布四款乙烯基人偶：Thothmek The Chronomancer、Skitarii Marshal Sek-IX-23、Gorgutz ‘Ead ‘Unter、Chief Librarian Jonah。Sek-IX-23 是這則公告的拼法。上市日與售價不在這則正文裡。文末仍寫 9 月 17 日上市，那是改期前的日期。
+
+**【官方】** Displate 有四張官方派系海報：Space Marines、Orks、Necrons、Adeptus Mechanicus。抽獎送出 7 套，每套四張。公告更新寫中獎者已隨機抽出並聯絡。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x-dawn-of-war-iv-celebration-event
+https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
+https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-1-of-5-mcfarlane-cyrus-action-figures
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-youtooz-revealed-at-warhammer-skulls
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-official-warhammer-40-000-dawn-of-war-iv-posters

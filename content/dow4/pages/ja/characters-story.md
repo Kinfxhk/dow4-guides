@@ -2,7 +2,7 @@
 locale: ja
 slug: characters-story
 title: 登場人物と物語
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 登場人物と物語
@@ -42,6 +42,24 @@ https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
 
+## 公式 CGI が足している開幕
+
+上の開幕に、公式 CGI のニュースが名前と状況を足しています。結末は書いていません。
+
+**【公式】** Adeptus Mechanicus の CGI。Magos Dominus Nulpherus-1 が遠征を率い、Kronus の眠った Necron の墓を破ります。目的は、禁じられた知識です。Necron の軍団が目覚め始めると、Adeptus Mechanicus は選択を迫られます。異種族の脅威が近くても、計算したうえで前進します。知識はすべて神聖で、機械はすべてを知らねばならない。それは Omnissiah の意志だ、と予告は結びます。砂の下の複合体を、先に墓、次に監獄と書くストーリー記事とは、別の公式文です。CGI は監獄に触れていません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/adeptus-mechanicus-cgi-trailer
+
+**【公式】** Necron の CGI。Kronus の地下で、古い墓が動きます。Chronomancer Thothmek が、不死の軍団を戦争へ率います。6000万年の眠りから目覚め、銀河の帝国を取り戻し、宇宙での支配を主張します。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/necron-cgi-trailer
+
+**【公式】** Space Marines の CGI。Blood Ravens と Dark Angels が、Kronus の戦いで並びます。Kronus は、Blood Ravens にとって重要な徴募世界です。Great Rift が銀河を裂いたとき、Captain Cyrus、Jonah Orion とその部隊は向こう側に残り、増援から切り離されます。損耗のあと、兵力を補う希望で Kronus へ戻ります。待っていたのは異種族の波で、敗北はほぼ確実です。到着した Dark Angels が、その劣勢を覆します。
+
+この帰還の理由は、上の「aspirants を募り、戦団を再建する」に寄っています。CGI が足しているのは、Rift の向こう側で増援を失っていたことと、Dark Angels の到着が劣勢を覆す、という公式の言い方です。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-ravens-and-dark-angels-unite-in-dawn-of-war-iv-space-marines-cgi
+
 ## 初心者向け：公式が名前を出した人物
 
 開幕以外に、公式の深掘りが名前を出している人物です。役職、能力、表記の違いは [指揮官と装備](commanders-equipment.md)。
@@ -50,6 +68,8 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 - Necrons：Chronomancer Thothmek、Ahmnok
 - Orks：Gorgutz と Guzcutta は Ork 編の最初から対立している
 - Blood Ravens Story Prologue の伝説的な指揮官／英雄：公式は名前を出していない
+
+Nulpherus-1 は、上の Adeptus Mechanicus CGI が開幕で名を出しています。声優の対応は下の一覧です。
 
 ## 公式の声優
 

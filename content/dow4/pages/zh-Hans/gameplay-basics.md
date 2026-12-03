@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: gameplay-basics
 title: 怎样玩（核心规则）
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 怎样玩（核心规则）
@@ -76,6 +76,23 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks
 https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-000-dawn-of-war-iv-s-adeptus-mechanicus
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons
 https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+
+### Combat Director、基地与克制
+
+**【官方】** KING Art 两篇开发者博客。日志摘要在 [开发者日志与专访](dev-diaries.md)。
+
+Combat Director 把首代 sync kill 用到近战的每个阶段，不是只同步最后几下。谁能打谁、怎么打，动画系统里有数千种排列。重步兵（例如 Space Marine）打更轻或更重的目标，规则不同。打载具和打步兵，规则也不同。系统一直在看：周围是谁、谁是敌人、谁该以什么方式伤到谁，再把动画片段接上。博客写，接出来的组合可以到数百万。单位会跳上对方、被动态甩开，也会断头。预告博客举的例子是 Redemptor Dreadnought 对 Deff Dread。
+
+基地建设回到接近首代。四个阵营都有多种建筑。工事包括 Hammerfall Bunker。造建筑、做研究、升级建筑，会解锁新单位。更强的单位，要先在战场上取得更多 Power 和影响力。
+
+武器用来对应当前威胁。Space Marine Intercessor 的 Bolt Rifle 可换成 Auto Bolt Rifle 或 Stalker Bolt Rifle，也可加辅助榴弹发射器。Intercessor Sergeant 配 Power Sword 和 Hand Flamer，用来打人群。Thunder Hammer 和 Plasma Pistol 对载具这类更重的目标更有效。上市时单位和建筑合计超过一百，另有变体和不同武器配置。
+
+Kronus 有多种地貌。博客点了烈日沙漠和山地高地。战场都带着长期战争的痕迹。另有一套破坏系统：自己造的建筑伤得够重会塌；景物和载具残骸也能被流弹打成瓦砾。Gorkanaut 的 rokkits 不会发发命中。
+
+战役世界地图上，选打哪一个任务会有后果。博客的例子是：去守 Manufactorum Complex，而不守 Hive City，一边可能保住，另一边就没了。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-at-dawn-of-war-iv-s-brutally-satisfying-combat-director
+https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
 
 ### 尚未确认
 

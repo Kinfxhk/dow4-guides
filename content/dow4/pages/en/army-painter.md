@@ -2,14 +2,20 @@
 locale: en
 slug: army-painter
 title: Army Painter
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Army Painter
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-The Army Painter is where you colour units from all four factions. Try schemes in the free demo, then bring them into the full game.
+The Army Painter is where you colour units from all four factions. Try schemes in the free demo, then bring them into the full game. Custom and preset schemes are for every mode except the campaign.
+
+## Where schemes apply
+
+**[Official]** The Space Marine deep dive states the rule. Hand-crafted presets for the most popular Chapters ship at launch. The same tools let you build and share your own designs. You can field a custom or preset scheme in 1v1, 2v2 and 3v3 multiplayer, Skirmish, and Last Stand. The campaign is the exception. The deep dive does not say the campaign uses player schemes.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## Painter tools
 
@@ -20,21 +26,29 @@ The Army Painter is where you colour units from all four factions. Try schemes i
 - Options include colours, materials, patterns, decals and weathering.
 - Warhammer Community: start from dozens of presets, or paint armour and equipment piece by piece, including wargear.
 - The official overview trailer post likewise mentions control over armour, colours, decals and wargear.
+- Deep Silver calls this the most powerful Painter in Dawn of War history.
 
 ## Demo, save, and share
 
-**[Official]** A free Painter Demo (Steam demo app 5596210) released on 26 November 2026 and covers all four factions. Creations can be saved, imported into the full game, and shared with a unique code.
+**[Official]** A free Painter Demo (Steam demo app 5596210) released on 26 November 2026 and covers all four factions. Creations can be saved, imported into the full game, and shared with a unique code. Deep Silver's demo post says the same: Basic schemes for a whole army, Advanced control of armour and body parts, then colours, materials, patterns, decals and weathering. Save in the demo and import into the full game. A sharing code lets someone else import the design.
 
 Sources: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 ## Launch changelog
 
 **[Official]** The Launch Changelog (2026-12-01, Hong Kong time) adds Ctrl+C and Ctrl+V, to copy the style of a selected 3D model part onto another part. It also improves part selection and visual consistency.
 
 Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Idle animations
+
+**[Official]** The early-play hotfix named a follow-up already in development, aimed at deployment before the 3 December global launch: the ability to pause idle animations in the Painter. The post lists it as upcoming, not as already live.
+
+Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 ## Developer AMA addendum (official statements, third-party transcription)
 

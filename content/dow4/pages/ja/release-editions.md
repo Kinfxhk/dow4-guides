@@ -2,7 +2,7 @@
 locale: ja
 slug: release-editions
 title: 発売とエディション
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 発売とエディション
@@ -69,7 +69,19 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 **【公式】** Commander Edition 予告（2026-11-23、香港時間）は日程を書いています。Blood Ravens Story Prologue は **2027年春** に届き、Blood Ravens の失われた母星 Aurelia に戻ります。Aftermath は **2027年夏** に届き、新しいプレイ可能な勢力を導入します。第5勢力の名前と、Prologue の伝説的な指揮官／英雄の名前は、まだ公表されていません。
 
+同じ予告は、二つの拡張について、新しいキャンペーンに加え、複数のモードにわたる追加内容がある、と書いています。Prologue では、Kronus の戦争を動かした出来事が明かされます。Blood Ravens の打撃部隊は、戦団の未来に不可欠な何かを探します。Aftermath では、Kronus の戦いが終わりに近づくと、新しい勢力が紛争に入り、戦争の新しい章が始まります。
+
 出典：https://store.steampowered.com/news/app/2272360/view/1849827110442186
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【公式】** より早い「発売日、予約、DLC」の記事は、発売を9月17日としていた時点のものです。Prologue と Aftermath の季節は、上の予告が新しい記述です。この記事が足している前提は、次のとおりです。
+
+- Prologue は、本編の直前を補います。本編では、傷ついた Blood Ravens が、古い徴募世界で兵力を補うため Kronus へ向かいます。Prologue では、別の打撃部隊が Aurelia へ向かい、血を流した戦団を再建する独自の計画を進めます。
+- Aftermath はキャンペーンをさらに深め、まったく新しい勢力を入れます。誰が Kronus の新しい秩序から最も得をするかは、名前を出さず、本編を終えたあとの推測に残しています。
+- 二つの有料 DLC は、単体でも買えます。Commander Edition は、無料 DLC と有料 DLC の両方を含みます。
+- 無料 DLC の予定期間は、2026年秋から2027年春です。内容は Crusade、新しいマップパック、Mission Editor、Last Stand と Crusade の新しい Commander シナリオです。後の概要予告は、Year One の無料アップデートを繰り返しますが、この季節の幅は繰り返していません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
 
 新しい公式案内は、次を Year One の**無料アップデート**として挙げています。
 
@@ -84,6 +96,69 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
+
+## コラボ、物販、景品
+
+日程と価格とは別の、公式ニュースにあるコラボと景品です。終了した懸賞は、公式の更新どおり終了として書きます。
+
+### Tacticus
+
+**【公式】** Snowprint Studios の *Warhammer 40,000: Tacticus* との告知が二つあります。
+
+発売に合わせた報酬：
+
+- ニュースレター登録者に、Thothmek のキャラクターシャード 130。Tacticus でその Necron キャラクターを解除できる量です。登録済みなら受信箱を確認します。新規は、登録から72時間以内に固有コードが届く、と書いています。
+- 全員向けのコードは DOW4FRIEND。中身は Requisition Order 1、Blackstone 50、Coins 2,000 です。
+- 引き換えは、ゲームを入れ、Home のタブから Settings の入力欄へコードを入れます。Battle 15 を終えないと、コード機能は使えません。一名につき一度、2027年1月1日までです。
+
+2026年5月の Skulls で告知された祝賀イベントは、5月24日開始です。報酬、オファー、新しい解除ユニットがあり、Thothmek と Blood Ravens の Captain Cyrus を使って戦えます。この告知は、本作の発売を9月17日と書いた時点のものです。イベントの開始日は5月24日です。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/dawn-of-war-iv-x-tacticus-claim-your-free-in-game-rewards
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-tacticus-x-dawn-of-war-iv-celebration-event
+https://play.tacticusgame.com/dow4
+
+### カスタム勢力 PC
+
+**【公式】** 12月3日の発売に合わせ、Space Marines、Orks、Necrons、Adeptus Mechanicus に着想したカスタム PC が4台あります。懸賞は4本に分かれています。
+
+- Space Marines（Blood Ravens）：四足の Hammerfall Bunker を思わせ、Blood Ravens の旗を掲げます。
+- Orks（Bad Moons）：金属と板を継いだ機体に、Bad Moons のグリフ。入手方法は、Warhammer Community の Warhammer+ 告知を見る、と書いています。Warhammer+ の抽選では、加入者が自動でエントリーされます。
+- Necrons（Szarekhan Dynasty）：風化した墓、不気味な緑の光、Triarch の Ankh。
+- Adeptus Mechanicus：火星のカルトを思わせる深い赤。前面のゴシックな窪みに、機械神のしもべが立っています。詳細は PC Gamer 側です。
+
+4台に共通のハードウェア：
+
+- Processor：Intel Core i9-14900KF
+- Motherboard：ASUS TUF Gaming Z790-WIFI
+- Graphics Card：ASUS PRIME GeForce RTX 5070 12GB GDDR7
+- Storage：1TB SSD
+- Memory：32GB DDR5 RAM（2 x 16GB）
+- OS：Windows 11 Home のデジタルライセンスキー
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/custom-faction-pcs
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-one-of-a-kind-ork-themed-gaming-pc
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
+
+### フィギュアとポスター
+
+**【公式】** McFarlane Toys の7インチフィギュアが、Warhammer Relics で公開されています。
+
+- Blood Ravens Infiltrator。MSRP は 34.99 米ドル。替えの手2、武器2、アートカード、台座。
+- Elite Edition Captain Cyrus。MSRP は 59.99 米ドル。上位の塗装、布製のパーツ、追加の付属品。替えの手2、替えの頭、武器4、アートカード、台座。
+- 予約開始は3月19日、と公開記事は書いています。
+
+Captain Cyrus のフィギュア5体のニュースレター懸賞は、当選者が抽選され、連絡済みです。
+
+Youtooz のビニールフィギュアは、Warhammer Skulls 2026 で公開されています。Thothmek the Chronomancer、Skitarii Marshal Sek-Ix-23、Gorgutz 'Ead 'Unter、Chief Librarian Jonah です。
+
+Displate には、4勢力（Space Marines、Orks、Necrons、Adeptus Mechanicus）の公式アートがあります。4枚組を7名に渡す懸賞は、当選者が抽選され、連絡済みです。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-figures-revealed-at-warhammer-relics
+https://mcfarlane.com/toys/brands/warhammer/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-1-of-5-mcfarlane-cyrus-action-figures
+https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-youtooz-revealed-at-warhammer-skulls
+https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-set-of-official-warhammer-40-000-dawn-of-war-iv-posters
+https://displate.com/l/sWGA7
 
 ## 言語
 

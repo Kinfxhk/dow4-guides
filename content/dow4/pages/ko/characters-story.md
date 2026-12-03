@@ -2,7 +2,7 @@
 locale: ko
 slug: characters-story
 title: 인물과 이야기
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 인물과 이야기
@@ -41,6 +41,20 @@ https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
+
+## 공식 CGI 예고
+
+아래는 CGI 예고 글의 문장입니다. 위의 개막과 겹치는 곳이 있고, 예고만 적은 세부가 있습니다.
+
+**【공식】** Adeptus Mechanicus CGI. Magos Dominus Nulpherus-1이 이끄는 원정대가 Kronus의 잠든 Necron 무덤 깊숙이 들어갑니다. 목적은 금단의 지식입니다. 군단이 깨기 시작해도 그들은 앞으로 갑니다. 글은 모든 지식은 신성하고, 기계는 모든 것을 알아야 하며, 이것이 옴니시아의 뜻이라고 적습니다. 이 예고는 잠든 무덤이라고 적습니다. 무덤과 감옥이 같이 나오는 글은 위의 개막입니다.
+
+**【공식】** Necron CGI. Chronomancer Thothmek이 죽지 않는 군단을 이끕니다. 6천만 년의 잠에서 깨어, 은하 제국을 되찾고 우주 전체의 지배를 주장하러 나섭니다. 이 예고 문장에는 9월 17일 출시와 9월 14일 조기 해금이 남아 있습니다. 그 날짜는 이후 12월 3일로 옮겨졌습니다. 일정은 [출시와 에디션](release-editions.md).
+
+**【공식】** Space Marines CGI 「Brothers in Arms」. Blood Ravens에게 Kronus는 오래 쓴 모병 행성입니다. Great Rift가 은하를 가르고, Captain Cyrus와 Jonah Orion의 병력은 증원에서 끊긴 쪽에 남습니다. 손실을 입은 뒤 병력을 채우러 Kronus로 돌아오지만, 지노스 파도와 부딪칩니다. 거의 질 상황에서 Dark Angels가 도착해 흐름을 바꿉니다. 예고 본문은 한 곳에서 Kronos라고 적습니다. 다른 공식 글의 철자는 Kronus입니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/adeptus-mechanicus-cgi-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/necron-cgi-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-ravens-and-dark-angels-unite-in-dawn-of-war-iv-space-marines-cgi
 
 ## 초보자: 공식이 이름을 밝힌 인물
 

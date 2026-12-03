@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: army-painter
 title: Army Painter
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Army Painter
@@ -21,20 +21,32 @@ updated: 2026-12-01
 - Warhammer Community：可由大量预设开始，或逐件涂护甲和装备，包括 wargear。
 - 官方概览预告文同样提到对护甲、颜色、decals 和 wargear 的控制。
 
+## 能用在哪些模式
+
+**【官方】** Space Marines 深访写，上市会带热门战团的手工 Painter 预设。玩家用同一套工具做自己的方案，也能分享。带着预设或自制涂装，可以在 Dawn of War IV 的各个地方上场自己喜欢的 Space Marines 战团，只有战役除外。1v1、2v2、3v3 多人、Skirmish 和 Last Stand 属于战役以外，可以用。战役不能用。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
+
 ## 展示版与分享
 
 **【官方】** 免费涂装工具展示版（Painter Demo，Steam demo 5596210）于 2026 年 11 月 26 日推出，四个阵营都能涂。作品可保存、导入正式版，并用分享码传给其他人。
+
+**【官方】** Deep Silver 的 Painter Demo 新闻同样确认这三件事，并称它是 Dawn of War 史上最强的 Painter。Basic Painter 快速给整支军队配色。Advanced Painter 改到单件护甲和身体部位。颜色、材质、图案、decals 和风化都能调，从全新装备到打老的老兵都可以。
 
 来源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 ## 上市更新说明
 
 **【官方】** Launch Changelog（2026-12-01，香港时间）新增 Ctrl+C 与 Ctrl+V，用来把所选 3D 模型部件的样式复制到另一个部件，并改进部件选择与视觉一致性。
 
+**【官方】** Hotfix Update 把「在 Painter 里暂停待机动画」写进 12 月 3 日全球上市前准备部署的修复。写这篇时，它还不是已上线项。完整热修见 [开发者日志与专访](dev-diaries.md)。
+
 来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 ## 开发者 AMA 补充（官方陈述，第三方转写）
 

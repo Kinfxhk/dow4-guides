@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: characters-story
 title: 人物與劇情關係
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 人物與劇情關係
@@ -38,16 +38,32 @@ https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 - 官方對這則故事的定位：不是單純續寫前三作，而是一場有熟悉面孔的新史詩。和舊作有連結，但是新故事。
 - Blood Ravens Story Prologue 官方稱為傳奇指揮官／英雄歸來。正文沒有寫出他的名字。
 
+CGI 預告把機械修會、Necrons 與兩章會合寫得更具體，見下文。
+
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn-of-war-iv-makes-planetfall/
+
+## CGI 預告裡的開場
+
+三支官方 CGI 仍是開場，不是結局。
+
+**【官方】** Adeptus Mechanicus CGI：Magos Dominus Nulpherus-1 帶領遠征，為了禁忌知識，打進 Kronus 上一座休眠的 Necron Tomb。軍團開始甦醒時，機械修會必須作出選擇。官方沒有寫出選了什麼，只寫他們沒有因異族威脅停下。預告的收句是：對機械修會而言，一切知識皆神聖，機器必須知曉一切。這是 Omnissiah 的意志。這則把複合體寫成墓。另一篇故事文先寫墓、再寫監獄，兩種用字並列，見上文。
+
+**【官方】** Necron CGI：Chronomancer Thothmek 帶領不死軍團。他們從六千萬年的沉睡中醒來，要奪回銀河帝國。該文仍寫 9 月 17 日上市、9 月 14 日早解鎖，那是改期前的日期。
+
+**【官方】** Space Marines CGI：Blood Ravens 與 Kronus 淵源很長，這裡是戰團關鍵的招募世界。Great Rift 把銀河撕成兩半之後，Captain Cyrus、Jonah Orion 與部下在錯誤的一側，與援軍隔開，並有傷亡。他們回到 Kronus，希望補回人手，撞上的卻是一波波異族。官方寫敗局幾乎已定，直到 Dark Angels 抵達，才扭轉局勢。正文有一處拼成 Kronos，其餘是 Kronus。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/adeptus-mechanicus-cgi-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/necron-cgi-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-ravens-and-dark-angels-unite-in-dawn-of-war-iv-space-marines-cgi
 
 ## 新手入門：官方已點名的人
 
 開場之外，官方深訪還點了這些名字。職銜、能力與拼法對照見 [指揮官與裝備](commanders-equipment.md)。
 
-- Adeptus Mechanicus：Potentia Delta-9、Sek-Ix-23
-- Necrons：Chronomancer Thothmek、Ahmnok
+- Adeptus Mechanicus：Potentia Delta-9、Sek-Ix-23。CGI 另點了 Magos Dominus Nulpherus-1
+- Necrons：Chronomancer Thothmek、Ahmnok。CGI 寫他從六千萬年沉睡中喚醒軍團
 - Orks：Gorgutz 與 Guzcutta 在 Ork 線一開始就對立
 - Blood Ravens Story Prologue 的傳奇指揮官／英雄：官方未點名
 

@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Army Painter
@@ -23,18 +23,29 @@ updated: 2026-12-01
 
 ## 体験版、保存、共有
 
-**【公式】** 無料のペインター体験版（Painter Demo、Steam demo 5596210）は 2026年11月26日に配信され、4勢力すべてを塗れます。作品は保存し、製品版へ取り込み、共有コードで他人に渡せます。
+**【公式】** 無料のペインター体験版（Painter Demo、Steam demo 5596210）は 2026年11月26日に配信され、4勢力すべてを塗れます。Deep Silver の体験版告知は、Dawn of War 史上もっとも強力なペインターだ、と書いています。作品は保存し、製品版へ取り込み、共有コードで他人に渡せます。
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
+
+## 使えるモード
+
+**【公式】** カスタム配色とプリセットは、キャンペーン以外で使えます。Space Marines の勢力深掘りは、人気 Chapter の手作りプリセットを発売時に入れ、同じツールで自作デザインを作って共有できる、と書いています。その配色で好きな Space Marine Chapter を出せるのは、Dawn of War IV のキャンペーンを除くすべての領域です。深掘りは、その文ではモード名を列挙していません。キャンペーン以外として公開されているのは、1v1／2v2／3v3 のマルチ、Skirmish、Last Stand です。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 発売時の更新履歴
 
 **【公式】** Launch Changelog（2026-12-01、香港時間）は、Ctrl+C と Ctrl+V を追加し、選択した 3D モデル部品のスタイルを別の部品へコピーできるようにしました。部品選択と見た目の一貫性も改善しています。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+**【公式】** Hotfix Update は、12月3日の世界同時発売より前の投入を目指す項目として、ペインターで待機アニメーションを一時停止できる機能を挙げています。記事の時点では開発中です。その記事が本日入ると書いた修正（Last Stand の安定性、ロビー、Steam Cloud、サーバー）には入っていません。修正の全文は [開発者日誌・インタビュー](dev-diaries.md)。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 
