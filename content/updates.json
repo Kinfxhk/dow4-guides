@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-03T22:37:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Metacritic 至計分 43 則、列表 44 則（維持 Metascore 84；40 正面／93%、3 混合／7%），以及 OpenCritic 至 35 則、主頁推薦 86%（數據 85.7%）、第 91 百分位。",
+        "zh-Hans": "更新 Metacritic 至计分 43 则、列表 44 则（维持 Metascore 84；40 正面／93%、3 混合／7%），以及 OpenCritic 至 35 则、主页推荐 86%（数据 85.7%）、第 91 百分位。",
+        "en": "Updated Metacritic to 43 scored / 44 listed PC reviews (holding at Metascore 84; 40 positive / 93%, 3 mixed / 7%) and OpenCritic to 35 reviews, 86% recommend on the main page (85.7% in page data), 91st percentile.",
+        "ja": "Metacritic を PC 採点 43 件・掲載 44 件（Metascore 84 維持、40 好評／93%、3 混合／7%）、OpenCritic を 35 件・メインページ推薦 86%（データ 85.7%）・91 パーセンタイルへ更新した。",
+        "ko": "Metacritic을 PC 점수 반영 43건·목록 44건(Metascore 84 유지, 40 긍정/93%·3 혼합/7%), OpenCritic을 35건·메인 페이지 추천 86%(데이터 85.7%)·91번째 백분위로 갱신했다."
+      }
+    },
+    {
+      "at": "2026-12-03T22:37:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增 Reddit 玩家回報：Necron 戰役後的 Space Marine 任務沿用初代經典語音。",
+        "zh-Hans": "待核实清单新增 Reddit 玩家回报：Necron 战役后的 Space Marine 任务沿用初代经典语音。",
+        "en": "Added a Reddit report that the Space Marine mission after the Necron campaign reuses classic Dawn of War 1 voice lines.",
+        "ja": "未確認リストに、Necron キャンペーン後の Space Marine 任務で初代の定番ボイスが使われるという Reddit 報告を追加した。",
+        "ko": "미확인 목록에 Necron 캠페인 뒤 Space Marine 임무가 초대 클래식 대사를 재사용한다는 Reddit 제보를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-03T21:27:17+08:00",
       "category": "reference",
       "slug": "official-updates",

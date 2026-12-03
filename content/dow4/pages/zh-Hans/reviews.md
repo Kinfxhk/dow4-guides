@@ -20,8 +20,8 @@ updated: 2026-12-03
 | GamesRadar+ | 定性；OpenCritic 列为 4.5／5 | 2026-11-30 |
 | TechRadar | 定性；称“光荣回归”并赞新手引导与战斗 | 2026-11-30 |
 | PC Games | 该站称为本年度最佳 RTS，无数字分 | 2026-11-30 |
-| OpenCritic | Top Critic Average 84；32 则评论；推荐 88%；第 91 百分位 | 2026-12-03 |
-| Metacritic | Metascore 84（Generally Favorable）；PC 42 则计分评论（共列 43 则）：39 正面／93%、3 混合／7%、0 负面 | 2026-12-03 |
+| OpenCritic | Top Critic Average 84；35 则评论；主页推荐 86%（数据 85.7%）；第 91 百分位 | 2026-12-03 |
+| Metacritic | Metascore 84（Generally Favorable）；PC 43 则计分评论（列表共 44 则）：40 正面／93%、3 混合／7%、0 负面 | 2026-12-03 |
 
 ## Steam（官方商店与早解锁纪录）
 
@@ -56,11 +56,11 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 汇总站
 
-**【第三方】** OpenCritic（2026-12-03 核对）：Top Critic Average 维持 **84**，收录评论增至 **32 则**，主页显示 Critics Recommend **88%**，评论列表页列于 OpenCritic 评分游戏的第 **91 百分位**。页首发行日仍误标 Sep 17, 2026。
+**【第三方】** OpenCritic（2026-12-03 22:30 香港时间核对）：Top Critic Average 维持 **84**，收录评论增至 **35 则**（其中 Top Critic 18 则）。主页显示 Critics Recommend **86%**；页内数据为 85.714%（30／35）。评论列表页仍列于第 **91 百分位**。页首发行日仍误标 Sep 17, 2026。
 
 来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 评论列表页（2026-12-03 核对）维持 **Metascore 84**（Generally Favorable），收录评论增至 **42 则计分评论（列表共 43 则）**：39 则正面／93%、3 则混合／7%、0 则负面（新收录 Eurogamer Germany 100、Destructoid 85／2026-12-02 等评论；其余可见评分包括 PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60）；玩家评分尚未开放。
+**【第三方】** Metacritic PC 评论列表页（2026-12-03 22:30 香港时间核对）维持 **Metascore 84**（Generally Favorable）。页内数据为计分 **43 则**（normalizedScore 84.16）、列表 **44 则**：40 则正面／93%、3 则混合／7%、0 则负面。首页「Based on」与「See All」仍写 43 则，同列表 44 则并列，不把其中一边改写成另一边。可见评分包括 Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60。玩家评分尚未开放，页面写明由 2026-12-04 12:00 PST 起才可评。
 
 来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
