@@ -2,6 +2,28 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-03T22:37:00+08:00",
+      "author": "u/Shoddy-Area342",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家指，Necron 戰役後的強制 Space Marine 任務裡，太空陸戰隊用回初代經典語音；留言亦指太空陸戰隊同帝國衛隊有相當部分台詞直接取自初代。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家指，Necron 战役后的强制 Space Marine 任务里，星际战士用回初代经典语音；留言亦指星际战士同帝国卫队有相当部分台词直接取自初代。",
+        "en": "A Reddit r/dawnofwar player says Space Marines in the mandatory mission after the Necron campaign use classic original-game voice lines; a comment also says a large share of Space Marine and Guardsmen lines are taken directly from Dawn of War 1.",
+        "ja": "Reddit r/dawnofwar の投稿は、Necron キャンペーン後の強制 Space Marine 任務で初代の定番ボイスが使われたと書き、コメントも Space Marine と Guardsmen の台詞のかなりの部分が初代から直接取られていると述べている。",
+        "ko": "Reddit r/dawnofwar 게시물은 Necron 캠페인 뒤 강제 Space Marine 임무에서 초대 클래식 대사가 들린다고 했고, 댓글은 Space Marine과 Guardsmen 대사의 상당 부분이 초대에서 그대로 쓰였다고 적었다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ybqzxr/the_og_voice_lines/"
+      ],
+      "why": {
+        "zh-Hant": "屬上市後社群回報的系列語音致敬線索，與早前序章帝國衛隊語音帖並列；尚未實機核對具體台詞，不寫成已確認彩蛋。",
+        "zh-Hans": "属上市后社区回报的系列语音致敬线索，与早前序章帝国卫队语音帖并列；尚未实机核对具体台词，不写成已确认彩蛋。",
+        "en": "Post-launch community callback lead, kept beside the earlier prologue Guardsmen voice report. Specific lines are not verified in-game, so this is not written as a confirmed Easter egg.",
+        "ja": "発売後のコミュニティによるシリーズ音声の小ネタ報告で、先の序章 Guardsmen 報告と並べて保留する。具体的な台詞は実機未確認のため、確認済みのイースターエッグにはしない。",
+        "ko": "출시 후 커뮤니티의 시리즈 음성 오마주 제보라 앞서의 프롤로그 Guardsmen 제보와 나란히 둔다. 구체 대사는 실기 미확인이라 확인된 이스터에그가 아니다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-03T04:20:00+08:00",
       "author": "@KingRomstar",
       "claim": {
