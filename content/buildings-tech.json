@@ -1,0 +1,3325 @@
+{
+  "updated": "2026-12-04",
+  "patch_label": "Hotfix 1.0.3",
+  "labels": {
+    "zh-Hant": {
+      "overview_title": "建築與科技",
+      "overview_nav": "總覽",
+      "switch_aria": "切換派系",
+      "cta": "進入專頁",
+      "h_compare": "四派對照",
+      "h_factions": "派系專頁",
+      "h_tree": "科技路線",
+      "h_buildings": "建築",
+      "h_research": "研究",
+      "h_notes": "備註",
+      "col_faction": "派系",
+      "col_gate": "升級門檻",
+      "col_hq": "總部",
+      "col_outpost": "據點建築",
+      "col_research_bldg": "研究建築",
+      "col_superheavy": "超重型",
+      "col_building": "建築",
+      "col_category": "類別",
+      "col_tier": "階段",
+      "col_cost": "造價",
+      "col_stats": "數值",
+      "col_unlocks": "解鎖",
+      "col_tech": "研究",
+      "col_source_bldg": "出處建築",
+      "col_time": "時間",
+      "col_effect": "效果",
+      "prereq": "前提",
+      "unlocks": "解鎖",
+      "unresearchable_summary": "此版本無法研究",
+      "link_overview": "回到總覽",
+      "link_codex": "單位圖鑑",
+      "link_pvp": "PvP 專頁",
+      "link_factions": "派系入門",
+      "data_badge": "Hotfix 1.0.3",
+      "cats": {
+        "headquarters": "總部",
+        "production": "生產",
+        "attachment": "附加模組",
+        "economy": "經濟",
+        "research": "研究",
+        "fortification": "防禦工事",
+        "utility": "功能",
+        "superheavy": "超重型"
+      }
+    },
+    "zh-Hans": {
+      "overview_title": "建筑与科技",
+      "overview_nav": "总览",
+      "switch_aria": "切换阵营",
+      "cta": "进入专页",
+      "h_compare": "四派对照",
+      "h_factions": "阵营专页",
+      "h_tree": "科技路线",
+      "h_buildings": "建筑",
+      "h_research": "研究",
+      "h_notes": "备注",
+      "col_faction": "阵营",
+      "col_gate": "升级门槛",
+      "col_hq": "总部",
+      "col_outpost": "据点建筑",
+      "col_research_bldg": "研究建筑",
+      "col_superheavy": "超重型",
+      "col_building": "建筑",
+      "col_category": "类别",
+      "col_tier": "阶段",
+      "col_cost": "造价",
+      "col_stats": "数值",
+      "col_unlocks": "解锁",
+      "col_tech": "研究",
+      "col_source_bldg": "出处建筑",
+      "col_time": "时间",
+      "col_effect": "效果",
+      "prereq": "前提",
+      "unlocks": "解锁",
+      "unresearchable_summary": "此版本无法研究",
+      "link_overview": "回到总览",
+      "link_codex": "单位图鉴",
+      "link_pvp": "PvP 专页",
+      "link_factions": "阵营入门",
+      "data_badge": "Hotfix 1.0.3",
+      "cats": {
+        "headquarters": "总部",
+        "production": "生产",
+        "attachment": "附加模块",
+        "economy": "经济",
+        "research": "研究",
+        "fortification": "防御工事",
+        "utility": "功能",
+        "superheavy": "超重型"
+      }
+    },
+    "en": {
+      "overview_title": "Buildings and tech",
+      "overview_nav": "Overview",
+      "switch_aria": "Switch faction",
+      "cta": "Open page",
+      "h_compare": "Four-faction comparison",
+      "h_factions": "Faction pages",
+      "h_tree": "Tech path",
+      "h_buildings": "Buildings",
+      "h_research": "Research",
+      "h_notes": "Notes",
+      "col_faction": "Faction",
+      "col_gate": "Gate",
+      "col_hq": "HQ",
+      "col_outpost": "Outpost",
+      "col_research_bldg": "Research building",
+      "col_superheavy": "Super-heavy",
+      "col_building": "Building",
+      "col_category": "Category",
+      "col_tier": "Tier",
+      "col_cost": "Cost",
+      "col_stats": "Stats",
+      "col_unlocks": "Unlocks",
+      "col_tech": "Research",
+      "col_source_bldg": "From",
+      "col_time": "Time",
+      "col_effect": "Effect",
+      "prereq": "Prerequisite",
+      "unlocks": "Unlocks",
+      "unresearchable_summary": "Cannot be researched in this build",
+      "link_overview": "Back to overview",
+      "link_codex": "Unit codex",
+      "link_pvp": "PvP page",
+      "link_factions": "Faction primers",
+      "data_badge": "Hotfix 1.0.3",
+      "cats": {
+        "headquarters": "Headquarters",
+        "production": "Production",
+        "attachment": "Attachment",
+        "economy": "Economy",
+        "research": "Research",
+        "fortification": "Fortification",
+        "utility": "Utility",
+        "superheavy": "Super-heavy"
+      }
+    },
+    "ja": {
+      "overview_title": "建築とテック",
+      "overview_nav": "概要",
+      "switch_aria": "勢力を切り替える",
+      "cta": "ページを開く",
+      "h_compare": "4勢力の比較",
+      "h_factions": "勢力ページ",
+      "h_tree": "テック進行",
+      "h_buildings": "建築",
+      "h_research": "研究",
+      "h_notes": "注記",
+      "col_faction": "勢力",
+      "col_gate": "進行条件",
+      "col_hq": "司令部",
+      "col_outpost": "前哨",
+      "col_research_bldg": "研究建築",
+      "col_superheavy": "超重装甲",
+      "col_building": "建築",
+      "col_category": "分類",
+      "col_tier": "段階",
+      "col_cost": "コスト",
+      "col_stats": "性能",
+      "col_unlocks": "解放",
+      "col_tech": "研究",
+      "col_source_bldg": "研究元",
+      "col_time": "時間",
+      "col_effect": "効果",
+      "prereq": "前提",
+      "unlocks": "解放",
+      "unresearchable_summary": "このビルドでは研究不可",
+      "link_overview": "概要に戻る",
+      "link_codex": "ユニット図鑑",
+      "link_pvp": "PvP ページ",
+      "link_factions": "勢力入門",
+      "data_badge": "Hotfix 1.0.3",
+      "cats": {
+        "headquarters": "司令部",
+        "production": "生産",
+        "attachment": "アタッチメント",
+        "economy": "経済",
+        "research": "研究",
+        "fortification": "防衛施設",
+        "utility": "ユーティリティ",
+        "superheavy": "超重装甲"
+      }
+    },
+    "ko": {
+      "overview_title": "건물과 테크",
+      "overview_nav": "개요",
+      "switch_aria": "진영 전환",
+      "cta": "페이지 열기",
+      "h_compare": "4진영 비교",
+      "h_factions": "진영 페이지",
+      "h_tree": "테크 진행",
+      "h_buildings": "건물",
+      "h_research": "연구",
+      "h_notes": "참고",
+      "col_faction": "진영",
+      "col_gate": "진행 조건",
+      "col_hq": "본부",
+      "col_outpost": "전초",
+      "col_research_bldg": "연구 건물",
+      "col_superheavy": "초중장갑",
+      "col_building": "건물",
+      "col_category": "분류",
+      "col_tier": "단계",
+      "col_cost": "비용",
+      "col_stats": "수치",
+      "col_unlocks": "해금",
+      "col_tech": "연구",
+      "col_source_bldg": "연구 건물",
+      "col_time": "시간",
+      "col_effect": "효과",
+      "prereq": "선행 조건",
+      "unlocks": "해금",
+      "unresearchable_summary": "이 빌드에서는 연구 불가",
+      "link_overview": "개요로",
+      "link_codex": "유닛 도감",
+      "link_pvp": "PvP 페이지",
+      "link_factions": "진영 입문",
+      "data_badge": "Hotfix 1.0.3",
+      "cats": {
+        "headquarters": "본부",
+        "production": "생산",
+        "attachment": "부착물",
+        "economy": "경제",
+        "research": "연구",
+        "fortification": "방어 시설",
+        "utility": "유틸리티",
+        "superheavy": "초중장갑"
+      }
+    }
+  },
+  "overview": {
+    "lede": {
+      "zh-Hant": "Hotfix 1.0.3 已核對的四派建築與研究。四派的門檻不一樣：星際戰士靠 Attachment，歐克獸人靠 Waaagh!，太空死靈靠 Tomb Citadel，機械修會靠 Noosphere。表上的「—」是尚未公開或未核實，不是 0。",
+      "zh-Hans": "Hotfix 1.0.3 已核对的四派建筑与研究。四派的门槛不一样：星际战士靠 Attachment，欧克兽人靠 Waaagh!，太空死灵靠 Tomb Citadel，机械修会靠 Noosphere。表上的「—」是尚未公开或未核实，不是 0。",
+      "en": "Buildings and research checked against Hotfix 1.0.3. The four factions do not share a tier ladder: Space Marines use attachments, Orks use Waaagh!, Necrons use the Tomb Citadel, and Adeptus Mechanicus uses the Noosphere. A dash means unpublished or unverified, not zero.",
+      "ja": "Hotfix 1.0.3 で確認した 4 勢力の建築と研究。進行条件は勢力ごとに違う。Space Marines は Attachment、Orks は Waaagh!、Necrons は Tomb Citadel、Adeptus Mechanicus は Noosphere。表の「—」は未公開または未確認で、0 ではない。",
+      "ko": "Hotfix 1.0.3에서 확인한 4진영 건물과 연구. 진행 조건은 진영마다 다르다. 스페이스 마린은 Attachment, 오크는 Waaagh!, 네크론은 Tomb Citadel, 아뎁투스 메카니쿠스는 Noosphere. 표의 「—」는 미공개이거나 미확인이며 0이 아니다."
+    },
+    "compare_rows": [
+      {
+        "slug": "tech-space-marines",
+        "key": "space-marines",
+        "short": "spm",
+        "name": {
+          "zh-Hant": "星際戰士",
+          "zh-Hans": "星际战士",
+          "en": "Space Marines",
+          "ja": "Space Marines",
+          "ko": "스페이스 마린"
+        },
+        "gate": {
+          "zh-Hant": "沒有全域 Tier。單位門檻是三座生產建築上的 Attachment。",
+          "zh-Hans": "没有全域 Tier。单位门槛是三座生产建筑上的 Attachment。",
+          "en": "No global tier. Unit gates are attachments on the three production buildings.",
+          "ja": "全体 Tier はない。ユニット解放は 3 つの生産建築の Attachment。",
+          "ko": "전역 티어는 없다. 유닛 관문은 생산 건물 3개의 Attachment."
+        },
+        "hq": "Chapter Keep",
+        "outpost": "Auspex Shrine (I–III)",
+        "research_bldg": "Strategium",
+        "superheavy": "Repulsor Executioner"
+      },
+      {
+        "slug": "tech-orks",
+        "key": "orks",
+        "short": "ork",
+        "name": {
+          "zh-Hant": "歐克獸人",
+          "zh-Hans": "欧克兽人",
+          "en": "Orks",
+          "ja": "Orks",
+          "ko": "오크"
+        },
+        "gate": {
+          "zh-Hant": "Waaagh! 量表，不是生產建築 Tier。",
+          "zh-Hans": "Waaagh! 量表，不是生产建筑 Tier。",
+          "en": "Waaagh! meter, not production-building tiers.",
+          "ja": "Waaagh! メーター。生産建築の Tier ではない。",
+          "ko": "Waaagh! 게이지. 생산 건물 티어가 아니다."
+        },
+        "hq": "Mega Bossbunka",
+        "outpost": "Listenin' Shack (I–III)",
+        "research_bldg": "Mekboy Workshop",
+        "superheavy": "Gorkanaut"
+      },
+      {
+        "slug": "tech-necrons",
+        "key": "necrons",
+        "short": "nec",
+        "name": {
+          "zh-Hant": "太空死靈",
+          "zh-Hans": "太空死灵",
+          "en": "Necrons",
+          "ja": "Necrons",
+          "ko": "네크론"
+        },
+        "gate": {
+          "zh-Hant": "Tomb Citadel I–IV。資源是 Dominion。",
+          "zh-Hans": "Tomb Citadel I–IV。资源是 Dominion。",
+          "en": "Tomb Citadel I–IV. Dominion replaces Requisition and Power.",
+          "ja": "Tomb Citadel I–IV。資源は Dominion。",
+          "ko": "Tomb Citadel I–IV. 자원은 Dominion."
+        },
+        "hq": "Tomb Citadel",
+        "outpost": "Protocol Relay (I–III)",
+        "research_bldg": "Citadel / Foundry / Crypt / Gallery",
+        "superheavy": "Monolith / C'tan Shard of the Void Dragon"
+      },
+      {
+        "slug": "tech-adeptus-mechanicus",
+        "key": "adeptus-mechanicus",
+        "short": "adm",
+        "name": {
+          "zh-Hant": "機械修會",
+          "zh-Hans": "机械修会",
+          "en": "Adeptus Mechanicus",
+          "ja": "Adeptus Mechanicus",
+          "ko": "아뎁투스 메카니쿠스"
+        },
+        "gate": {
+          "zh-Hant": "Noosphere 等級。建築要連回總部才計點。",
+          "zh-Hans": "Noosphere 等级。建筑要连回总部才计点。",
+          "en": "Noosphere level. A structure counts only while linked back to the headquarters.",
+          "ja": "Noosphere レベル。司令部まで繋がっている建築だけが点になる。",
+          "ko": "Noosphere 레벨. 본부와 연결된 건물만 점수에 들어간다."
+        },
+        "hq": "Dominus Forgeshrine",
+        "outpost": "Sensorium (I–III)",
+        "research_bldg": "Forgeshrine / Altar / Cult / Armoury",
+        "superheavy": "Knight Castellan"
+      }
+    ]
+  },
+  "factions": [
+    {
+      "slug": "tech-space-marines",
+      "key": "space-marines",
+      "short": "spm",
+      "pvp_slug": "pvp-space-marines",
+      "name": {
+        "zh-Hant": "星際戰士",
+        "zh-Hans": "星际战士",
+        "en": "Space Marines",
+        "ja": "Space Marines",
+        "ko": "스페이스 마린"
+      },
+      "title": {
+        "zh-Hant": "星際戰士建築與科技",
+        "zh-Hans": "星际战士建筑与科技",
+        "en": "Space Marines buildings and tech",
+        "ja": "Space Marines の建築とテック",
+        "ko": "스페이스 마린 건물과 테크"
+      },
+      "lede": {
+        "zh-Hant": "星際戰士沒有公開的全域進階研究。建築從軌道降落，離 Chapter Keep 越遠越慢，落點會被看見。單位門檻是 Chapel Barracks、Sanctum、Armoury 上買下的 Attachment，拆不掉。",
+        "zh-Hans": "星际战士没有公开的全域进阶研究。建筑从轨道降落，离 Chapter Keep 越远越慢，落点会被看见。单位门槛是 Chapel Barracks、Sanctum、Armoury 上买下的 Attachment，拆不掉。",
+        "en": "Space Marines have no published global Advance-to-Tier research. Structures drop from orbit; drops farther from the Chapter Keep take longer, and the landing point is visible. Unit gates are attachments bought on Chapel Barracks, Sanctum and Armoury. They cannot be removed.",
+        "ja": "Space Marines に公開された全体テック研究はない。建築は軌道から降下し、Chapter Keep から遠いほど遅く、着地点は見える。ユニット解放は Chapel Barracks、Sanctum、Armoury に買う Attachment で、外せない。",
+        "ko": "스페이스 마린에는 공개된 전역 티어 연구가 없다. 건물은 궤도에서 떨어지며, Chapter Keep에서 멀수록 느리고 착지점은 보인다. 유닛 관문은 Chapel Barracks, Sanctum, Armoury에 사는 Attachment이며 제거할 수 없다."
+      },
+      "mechanic": {
+        "zh-Hant": "軌道預備。部隊可在軌道上準備，再用 Drop Pod 落地。Thunderhawk Relay 能把已進駐的單位再調走，大圖尤其有用。研究只花時間，不花 Req 或 Power。",
+        "zh-Hans": "轨道预备。部队可在轨道上准备，再用 Drop Pod 落地。Thunderhawk Relay 能把已进驻的单位再调走，大图尤其有用。研究只花时间，不花 Req 或 Power。",
+        "en": "Orbital reserve. Squads can be readied in orbit and landed by Drop Pod. A Thunderhawk Relay can redeploy units sent into it, which matters on large maps. Research costs time only, not Requisition or Power.",
+        "ja": "軌道予備。部隊は軌道で準備し、Drop Pod で着陸できる。Thunderhawk Relay は収容したユニットを再配置でき、広いマップで効く。研究は時間だけで、Req も Power も要らない。",
+        "ko": "궤도 예비. 분대는 궤도에서 준비한 뒤 Drop Pod로 착지할 수 있다. Thunderhawk Relay는 들어간 유닛을 다시 배치하며, 큰 맵에서 특히 중요하다. 연구는 시간만 들고 Req나 Power는 들지 않는다."
+      },
+      "tiers": [
+        {
+          "gate": "Opening",
+          "title": {
+            "zh-Hant": "開局，沒有全域科技門檻",
+            "zh-Hans": "开局，没有全域科技门槛",
+            "en": "Opening — no global tech gate",
+            "ja": "開幕。全体テック条件はない",
+            "ko": "오프닝. 전역 테크 관문 없음"
+          },
+          "prereq": {
+            "zh-Hant": "Chapter Keep 是總部。沒有公開的 Advance to Tier 2 或 Tier 3。",
+            "zh-Hans": "Chapter Keep 是总部。没有公开的 Advance to Tier 2 或 Tier 3。",
+            "en": "Chapter Keep is the headquarters. No source documents an Advance to Tier 2 or Tier 3 button.",
+            "ja": "Chapter Keep が司令部。Advance to Tier 2 / 3 は公開されていない。",
+            "ko": "Chapter Keep가 본부다. Advance to Tier 2 또는 Tier 3 버튼은 공개되지 않았다."
+          },
+          "unlocks": [
+            "Chapter Keep",
+            "Chapel Barracks",
+            "Intercessor Squad",
+            "Assault Intercessor Squad",
+            "Infiltrator Squad",
+            "Auspex Shrine I",
+            "Power Node",
+            "Power Generator",
+            "Tarantula Turret",
+            "Hammerfall Bunker",
+            "Thunderhawk Relay",
+            "Strategium",
+            "Take And Hold",
+            "Enhanced Physiology",
+            "Vanguard Tactics"
+          ]
+        },
+        {
+          "gate": "Attachment",
+          "title": {
+            "zh-Hant": "第二座生產建築與 Attachment",
+            "zh-Hans": "第二座生产建筑与 Attachment",
+            "en": "Second production buildings and attachments",
+            "ja": "第二生産建築と Attachment",
+            "ko": "두 번째 생산 건물과 Attachment"
+          },
+          "prereq": {
+            "zh-Hant": "Sanctum 與 Armoury 沒有科技前提，只看資源。Attachment 買在對應建築上，不能拆除。這些階段是單座建築的，不是全派等級。",
+            "zh-Hans": "Sanctum 与 Armoury 没有科技前提，只看资源。Attachment 买在对应建筑上，不能拆除。这些阶段是单座建筑的，不是全派等级。",
+            "en": "Sanctum and Armoury have no tech prerequisite. They are resource-gated. Attachments are bought on the matching building and cannot be removed. These tiers are per building, not a faction-wide level.",
+            "ja": "Sanctum と Armoury にテック前提はない。資源だけ。Attachment は対応建築で買い、外せない。段階はその建築ごとで、勢力全体のレベルではない。",
+            "ko": "Sanctum과 Armoury에는 테크 선행 조건이 없다. 자원만 본다. Attachment는 해당 건물에서 사고 제거할 수 없다. 단계는 건물마다이며, 진영 전체 레벨이 아니다."
+          },
+          "unlocks": [
+            "Sanctum",
+            "Armoury",
+            "Vanguard Attachment",
+            "Heavy Elites Attachment",
+            "Heavy Armour Attachment",
+            "Eliminator Squad",
+            "Invictor Tactical Warsuit",
+            "Terminator Squad",
+            "Redemptor Dreadnought",
+            "Gladiator Reaper",
+            "Repulsor Executioner",
+            "Auspex Shrine II",
+            "Auspex Shrine III"
+          ]
+        },
+        {
+          "gate": "Strategium",
+          "title": {
+            "zh-Hant": "Strategium 的門檻",
+            "zh-Hans": "Strategium 的门槛",
+            "en": "Strategium gates",
+            "ja": "Strategium の条件",
+            "ko": "Strategium 관문"
+          },
+          "prereq": {
+            "zh-Hant": "Strategium 本身沒有建築前提。Not One Backwards Step 沒有前提。其餘研究需要兩種不同的生產建築。容量提升的幅度未公開。",
+            "zh-Hans": "Strategium 本身没有建筑前提。Not One Backwards Step 没有前提。其余研究需要两种不同的生产建筑。容量提升的幅度未公开。",
+            "en": "The Strategium itself has no building prerequisite. Not One Backwards Step has none. The other researches need two different production structures. The capacity increases are not published.",
+            "ja": "Strategium 自体に建築前提はない。Not One Backwards Step にもない。他の研究は異なる生産建築が 2 つ必要。容量増加の幅は未公開。",
+            "ko": "Strategium 자체에는 건물 선행 조건이 없다. Not One Backwards Step도 없다. 나머지 연구는 서로 다른 생산 건물 둘이 필요하다. 수용량 증가 폭은 공개되지 않았다."
+          },
+          "unlocks": [
+            "Not One Backwards Step",
+            "Lightning Deployment",
+            "Battle Drill Recall",
+            "Orbital Onslaught",
+            "Rapid Embarkation"
+          ]
+        }
+      ],
+      "buildings": [
+        {
+          "name": "Chapter Keep",
+          "category": "headquarters",
+          "tier": "Tier 1",
+          "cost": "550 Req, 20 Power, 45s",
+          "stats": "HP 10000 · Armour 10",
+          "unlocks": "Captain · Chief Librarian · Chaplain · Company Master · Infiltrator Squad",
+          "role": {
+            "zh-Hant": "總部。生產大廳選定的一位指揮官，以及 Infiltrator Squad。附近建築建造較快。",
+            "zh-Hans": "总部。生产大厅选定的一位指挥官，以及 Infiltrator Squad。附近建筑建造较快。",
+            "en": "Headquarters. Produces the one Skirmish commander chosen in the lobby, plus Infiltrators. Nearby structures are built faster.",
+            "ja": "司令部。ロビーで選んだ指揮官 1 人と Infiltrator Squad を出す。近くの建築は早く建つ。",
+            "ko": "본부. 로비에서 고른 지휘관 1명과 Infiltrator Squad를 생산한다. 근처 건물은 더 빨리 지어진다."
+          }
+        },
+        {
+          "name": "Chapel Barracks",
+          "category": "production",
+          "tier": "Tier 1",
+          "cost": "200 Req, 0 Power, 40s",
+          "stats": "HP 1500 · Armour 5",
+          "unlocks": "Intercessor Squad · Assault Intercessor Squad · Infiltrator Squad · Eliminator Squad · Invictor Tactical Warsuit · Take And Hold · Enhanced Physiology · Vanguard Tactics · Adaptive Strategy · Guerilla Tactics",
+          "role": {
+            "zh-Hant": "核心步兵生產與前期研究。Vanguard Attachment 解鎖 Eliminator、Invictor，以及兩項後續研究。",
+            "zh-Hans": "核心步兵生产与前期研究。Vanguard Attachment 解锁 Eliminator、Invictor，以及两项后续研究。",
+            "en": "Core infantry production and early research. The Vanguard Attachment unlocks Eliminators, the Invictor, and two more researches.",
+            "ja": "主力歩兵の生産と序盤研究。Vanguard Attachment で Eliminator、Invictor と研究 2 つが開く。",
+            "ko": "핵심 보병 생산과 초반 연구. Vanguard Attachment가 Eliminator, Invictor와 연구 2개를 연다."
+          }
+        },
+        {
+          "name": "Vanguard Attachment",
+          "category": "attachment",
+          "tier": "Tier 2",
+          "cost": "200 Req, 10 Power, 10s",
+          "stats": "—",
+          "unlocks": "Eliminator Squad · Invictor Tactical Warsuit · Adaptive Strategy · Guerilla Tactics · Host HP 2200 · Armour 5",
+          "role": {
+            "zh-Hant": "Chapel Barracks 的升級，不能拆除。解鎖狙擊手、Invictor，以及該建築的後續研究。",
+            "zh-Hans": "Chapel Barracks 的升级，不能拆除。解锁狙击手、Invictor，以及该建筑的后续研究。",
+            "en": "Chapel Barracks upgrade. Cannot be removed. Unlocks snipers, the Invictor, and the attachment-gated Barracks research.",
+            "ja": "Chapel Barracks の強化。取り外せない。狙撃、Invictor、Barracks の後続研究を開く。",
+            "ko": "Chapel Barracks 업그레이드. 제거할 수 없다. 저격수, Invictor, Barracks의 후속 연구를 연다."
+          }
+        },
+        {
+          "name": "Sanctum",
+          "category": "production",
+          "tier": "Tier 1",
+          "cost": "400 Req, 25 Power, 40s",
+          "stats": "HP 3300 · Armour 7",
+          "unlocks": "Bladeguard Veteran Squad · Eradicator Squad · Terminator Squad · Redemptor Dreadnought · Burning Hatred · Heroes of the Chapter · Fury of the First Company · Terrifying Efficiency",
+          "role": {
+            "zh-Hant": "老兵步兵。Heavy Elites Attachment 解鎖 Terminator 與 Redemptor。",
+            "zh-Hans": "老兵步兵。Heavy Elites Attachment 解锁 Terminator 与 Redemptor。",
+            "en": "Veteran infantry. The Heavy Elites Attachment unlocks Terminators and the Redemptor.",
+            "ja": "古参歩兵。Heavy Elites Attachment で Terminator と Redemptor が開く。",
+            "ko": "베테랑 보병. Heavy Elites Attachment가 Terminator와 Redemptor를 연다."
+          }
+        },
+        {
+          "name": "Heavy Elites Attachment",
+          "category": "attachment",
+          "tier": "Tier 2",
+          "cost": "250 Req, 30 Power, 10s",
+          "stats": "—",
+          "unlocks": "Terminator Squad · Redemptor Dreadnought · Fury of the First Company · Terrifying Efficiency · Host HP 4200 · Armour 7",
+          "role": {
+            "zh-Hant": "Sanctum 的升級，不能拆除。解鎖 Terminator、Redemptor，以及該建築的後續研究。",
+            "zh-Hans": "Sanctum 的升级，不能拆除。解锁 Terminator、Redemptor，以及该建筑的后续研究。",
+            "en": "Sanctum upgrade. Cannot be removed. Unlocks Terminators, the Redemptor, and the attachment-gated Sanctum research.",
+            "ja": "Sanctum の強化。取り外せない。Terminator、Redemptor と後続研究を開く。",
+            "ko": "Sanctum 업그레이드. 제거할 수 없다. Terminator, Redemptor와 후속 연구를 연다."
+          }
+        },
+        {
+          "name": "Armoury",
+          "category": "production",
+          "tier": "Tier 1",
+          "cost": "400 Req, 45 Power, 50s",
+          "stats": "HP 5000 · Armour 8",
+          "unlocks": "Outrider Squad · Gladiator Reaper · Repulsor Executioner · Devastating Charge · Reinforced Bulwarks · Armoured Wrath · Ancient Fury · Armoured Spearhead",
+          "role": {
+            "zh-Hant": "基礎可出 Outrider。Heavy Armour Attachment 解鎖 Gladiator Reaper 與 Repulsor Executioner。",
+            "zh-Hans": "基础可出 Outrider。Heavy Armour Attachment 解锁 Gladiator Reaper 与 Repulsor Executioner。",
+            "en": "Bikes at base. The Heavy Armour Attachment unlocks the Gladiator Reaper and Repulsor Executioner.",
+            "ja": "初期は Outrider。Heavy Armour Attachment で Gladiator Reaper と Repulsor Executioner が開く。",
+            "ko": "기본은 Outrider. Heavy Armour Attachment가 Gladiator Reaper와 Repulsor Executioner를 연다."
+          }
+        },
+        {
+          "name": "Heavy Armour Attachment",
+          "category": "attachment",
+          "tier": "Tier 2",
+          "cost": "350 Req, 40 Power, 20s",
+          "stats": "—",
+          "unlocks": "Gladiator Reaper · Repulsor Executioner · Armoured Wrath · Ancient Fury · Armoured Spearhead · Host HP 6000 · Armour 9",
+          "role": {
+            "zh-Hant": "Armoury 的升級，不能拆除。解鎖重型載具，以及該建築的後續研究。",
+            "zh-Hans": "Armoury 的升级，不能拆除。解锁重型载具，以及该建筑的后续研究。",
+            "en": "Armoury upgrade. Cannot be removed. Unlocks heavy vehicles and the attachment-gated Armoury research.",
+            "ja": "Armoury の強化。取り外せない。重車両と後続研究を開く。",
+            "ko": "Armoury 업그레이드. 제거할 수 없다. 중차량과 후속 연구를 연다."
+          }
+        },
+        {
+          "name": "Strategium",
+          "category": "research",
+          "tier": "Tier 1",
+          "cost": "100 Req, 5 Power, 35s",
+          "stats": "HP 2000 · Armour 4",
+          "unlocks": "Not One Backwards Step · Lightning Deployment · Battle Drill Recall · Orbital Onslaught · Rapid Embarkation",
+          "role": {
+            "zh-Hant": "全軍研究。蓋出並升級生產建築，會打開更多研究。沒有叫做 Research Center 的玩家建築。",
+            "zh-Hans": "全军研究。盖出并升级生产建筑，会打开更多研究。没有叫做 Research Center 的玩家建筑。",
+            "en": "Army-wide research. Building and upgrading production structures unlocks more of its queue. There is no player-facing Research Center.",
+            "ja": "軍全体の研究。生産建築を建て、強化するとキューが増える。Research Center というプレイヤー向け建築はない。",
+            "ko": "군 전체 연구. 생산 건물을 짓고 업그레이드하면 대기열이 더 열린다. Research Center라는 플레이어용 건물은 없다."
+          }
+        },
+        {
+          "name": "Thunderhawk Relay",
+          "category": "utility",
+          "tier": "Tier 1",
+          "cost": "150 Req, 15 Power, 30s",
+          "stats": "HP 3000 · Armour 6",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "收納部隊，再用 Thunderhawk 重新部署。需要視野，容量有上限。Rapid Embarkation 會提高上限，幅度未公開。",
+            "zh-Hans": "收纳部队，再用 Thunderhawk 重新部署。需要视野，容量有上限。Rapid Embarkation 会提高上限，幅度未公开。",
+            "en": "Holds squads and redeploys them by Thunderhawk. Needs vision. Capacity is capped. Rapid Embarkation raises that cap by an unpublished amount.",
+            "ja": "部隊を収容し、Thunderhawk で再配置する。視界が必要で、容量に上限がある。Rapid Embarkation がその上限を上げるが、幅は未公開。",
+            "ko": "분대를 넣고 Thunderhawk로 재배치한다. 시야가 필요하고 수용량에 한계가 있다. Rapid Embarkation이 그 한계를 올리지만, 폭은 공개되지 않았다."
+          }
+        },
+        {
+          "name": "Auspex Shrine",
+          "category": "economy",
+          "tier": "Tier 1",
+          "cost": "50 Req, 15 Power, 30s",
+          "stats": "HP 2000 · Armour 4 · 130 Req/min",
+          "unlocks": "Auspex Shrine II: 70 Req, 30 Power, 40s, HP 3700, Twin Heavy Onslaught Gatling Cannon · Auspex Shrine III: 100 Req, 40 Power, 50s, HP 6000, Twin Las-Talon",
+          "role": {
+            "zh-Hant": "徵召點升級。阻止敵人佔領。後續階段加上武器與更高收入。II、III 是這座建築的升級，不是另蓋。",
+            "zh-Hans": "征召点升级。阻止敌人占领。后续阶段加上武器与更高收入。II、III 是这座建筑的升级，不是另盖。",
+            "en": "Requisition-point upgrade. Blocks enemy capture. Later tiers add a weapon and more income. II and III upgrade this structure; they are not separate buildings.",
+            "ja": "徴募ポイントの強化。敵の占領を止める。後の段階で武装と収入が増える。II と III はこの建築の強化で、別建築ではない。",
+            "ko": "징집 지점 업그레이드. 적의 점령을 막는다. 이후 단계는 무기와 수입을 더한다. II와 III는 이 건물의 업그레이드이며 별도 건물이 아니다."
+          }
+        },
+        {
+          "name": "Power Node",
+          "category": "economy",
+          "tier": "Tier 1",
+          "cost": "Free, 5s",
+          "stats": "15 Power/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "可佔領的 Power 點，不是蓋出來的建築。Power Generator 蓋在上面。",
+            "zh-Hans": "可占领的 Power 点，不是盖出来的建筑。Power Generator 盖在上面。",
+            "en": "Capturable Power point. Not a constructed building. Power Generators are built on it.",
+            "ja": "占領できる Power 地点。建設する建築ではない。ここに Power Generator を建てる。",
+            "ko": "점령하는 Power 지점. 짓는 건물이 아니다. 그 위에 Power Generator를 짓는다."
+          }
+        },
+        {
+          "name": "Power Generator",
+          "category": "economy",
+          "tier": "Tier 1",
+          "cost": "150 Req, 0 Power, 5s",
+          "stats": "HP 2000 · Armour 3 · 10 Power/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "Power 點升級。耐久低。在已佔領的 Power Node 上增加 Power 收入。",
+            "zh-Hans": "Power 点升级。耐久低。在已占领的 Power Node 上增加 Power 收入。",
+            "en": "Power-point upgrade. Low durability. Adds Power income on a captured Power Node.",
+            "ja": "Power 地点の強化。耐久は低い。占領済み Power Node の Power 収入を増やす。",
+            "ko": "Power 지점 업그레이드. 내구가 낮다. 점령한 Power Node의 Power 수입을 늘린다."
+          }
+        },
+        {
+          "name": "Tarantula Turret",
+          "category": "fortification",
+          "tier": "Tier 1",
+          "cost": "250 Req, 20 Power, 20s",
+          "stats": "HP 2000 · Armour 4",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "輕型砲塔。對步兵好、射速高、耐久低。可換成另一種武器。",
+            "zh-Hans": "轻型炮塔。对步兵好、射速高、耐久低。可换成另一种武器。",
+            "en": "Light turret. Anti-infantry, high fire rate, low durability. An upgrade swaps the weapon.",
+            "ja": "軽タレット。対歩兵、射撃速度が高く、耐久は低い。強化で武装を換える。",
+            "ko": "경포탑. 대보병, 연사력이 높고 내구는 낮다. 업그레이드로 무기가 바뀐다."
+          }
+        },
+        {
+          "name": "Tarantula Turret Twin Lascannon",
+          "category": "attachment",
+          "tier": "Tier 2",
+          "cost": "50 Req, 25 Power, 15s",
+          "stats": "—",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "Tarantula 的武器升級。對各類目標都好，射速低於基礎砲塔。名稱另有 Twin Las-Talon 的寫法，此處不合併。",
+            "zh-Hans": "Tarantula 的武器升级。对各类目标都好，射速低于基础炮塔。名称另有 Twin Las-Talon 的写法，此处不合并。",
+            "en": "Weapon upgrade. Good against all targets, with a lower fire rate than the base turret. A second source names it Twin Las-Talon; the names are not merged.",
+            "ja": "武器の強化。あらゆる対象に有効で、基礎タレットより射撃速度は低い。別資料は Twin Las-Talon と呼ぶ。名称は統合していない。",
+            "ko": "무기 업그레이드. 모든 대상에 좋고, 기본 포탑보다 연사력이 낮다. 다른 자료는 Twin Las-Talon으로 부른다. 이름은 합치지 않았다."
+          }
+        },
+        {
+          "name": "Hammerfall Bunker",
+          "category": "fortification",
+          "tier": "Tier 1",
+          "cost": "450 Req, 80 Power, 10s",
+          "stats": "HP 3000 · Armour 8",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "重型砲塔。建造快、耐久高，描述為對各類目標都好。沒有公開的升級。",
+            "zh-Hans": "重型炮塔。建造快、耐久高，描述为对各类目标都好。没有公开的升级。",
+            "en": "Heavy turret. Fast to build, high durability, described as good against all targets. No published upgrade.",
+            "ja": "重タレット。建設が速く、耐久が高い。あらゆる対象に有効とある。公開された強化はない。",
+            "ko": "중포탑. 건설이 빠르고 내구가 높다. 모든 대상에 좋다고 되어 있다. 공개된 업그레이드는 없다."
+          }
+        },
+        {
+          "name": "Storm Bolter Drop Pod",
+          "category": "utility",
+          "tier": "Tier 1",
+          "cost": "Free",
+          "stats": "HP 1000 · Armour 4",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "投放預備隊的 Drop Pod。不是建造選單裡蓋的基地建築。",
+            "zh-Hans": "投放预备队的 Drop Pod。不是建造选单里盖的基地建筑。",
+            "en": "Drop Pod that delivers reserves. Not a base building the player constructs from the build menu.",
+            "ja": "予備を届ける Drop Pod。建設メニューで建てる拠点建築ではない。",
+            "ko": "예비대를 내리는 Drop Pod. 건설 메뉴로 짓는 기지 건물이 아니다."
+          }
+        }
+      ],
+      "research": [
+        {
+          "name": "Take And Hold",
+          "building": "Chapel Barracks",
+          "tier": "Tier 1",
+          "cost": "60s (time only)",
+          "effect": {
+            "zh-Hant": "所有步兵佔領速度 +100%，佔領點快一倍。",
+            "zh-Hans": "所有步兵占领速度 +100%，占领点快一倍。",
+            "en": "All infantry capture speed +100%. Capture points twice as fast.",
+            "ja": "全歩兵の占領速度 +100%。占領地点が 2 倍速になる。",
+            "ko": "모든 보병 점령 속도 +100%. 지점을 두 배로 빨리 점령한다."
+          },
+          "available": true
+        },
+        {
+          "name": "Enhanced Physiology",
+          "building": "Chapel Barracks",
+          "tier": "Tier 1",
+          "cost": "60s (time only)",
+          "effect": {
+            "zh-Hant": "Infiltrator Squad 護甲 3 到 4。Intercessor Squad 護甲 4 到 6。",
+            "zh-Hans": "Infiltrator Squad 护甲 3 到 4。Intercessor Squad 护甲 4 到 6。",
+            "en": "Infiltrator Squad armour 3 to 4. Intercessor Squad armour 4 to 6.",
+            "ja": "Infiltrator Squad の装甲が 3 から 4。Intercessor Squad の装甲が 4 から 6。",
+            "ko": "Infiltrator Squad 장갑 3에서 4. Intercessor Squad 장갑 4에서 6."
+          },
+          "available": true
+        },
+        {
+          "name": "Vanguard Tactics",
+          "building": "Chapel Barracks",
+          "tier": "Tier 1",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "隱匿單位受到的遠程傷害 −20%，被發現的距離更短。那個距離未公開。",
+            "zh-Hans": "隐匿单位受到的远程伤害 −20%，被发现的距离更短。那个距离未公开。",
+            "en": "Stealthed units take 20% less ranged damage and are revealed from a shorter range. That range is not published.",
+            "ja": "ステルスユニットの被射撃 −20%。発見される距離が短くなる。その距離は未公開。",
+            "ko": "은신 유닛이 받는 원거리 피해 −20%. 발각 거리가 짧아진다. 그 거리는 공개되지 않았다."
+          },
+          "available": true
+        },
+        {
+          "name": "Adaptive Strategy",
+          "building": "Chapel Barracks",
+          "tier": "Tier 2",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Chapel Barracks 生產時間 −25%。建築仍是 1 階時需要 Vanguard Attachment；該 Barracks 升到 2 階後沒有額外條件。",
+            "zh-Hans": "Chapel Barracks 生产时间 −25%。建筑仍是 1 阶时需要 Vanguard Attachment；该 Barracks 升到 2 阶后没有额外条件。",
+            "en": "Chapel Barracks production time −25%. Needs the Vanguard Attachment while that Barracks is tier 1. No extra requirement once it is tier 2.",
+            "ja": "Chapel Barracks の生産時間 −25%。その Barracks が Tier 1 の間は Vanguard Attachment が必要。Tier 2 なら追加条件はない。",
+            "ko": "Chapel Barracks 생산 시간 −25%. 그 Barracks가 1단계인 동안은 Vanguard Attachment가 필요하다. 2단계가 되면 추가 조건은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Guerilla Tactics",
+          "building": "Chapel Barracks",
+          "tier": "Tier 2",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Infiltrator Squad、Eliminator Squad、Invictor Tactical Warsuit 最大生命 +10%。建築仍是 1 階時需要 Vanguard Attachment；升到 2 階後沒有額外條件。",
+            "zh-Hans": "Infiltrator Squad、Eliminator Squad、Invictor Tactical Warsuit 最大生命 +10%。建筑仍是 1 阶时需要 Vanguard Attachment；升到 2 阶后没有额外条件。",
+            "en": "Maximum HP +10% for Infiltrator Squad, Eliminator Squad and Invictor Tactical Warsuit. Needs the Vanguard Attachment while that Barracks is tier 1. No extra requirement once it is tier 2.",
+            "ja": "Infiltrator Squad、Eliminator Squad、Invictor Tactical Warsuit の最大 HP +10%。Barracks が Tier 1 の間は Vanguard Attachment が必要。Tier 2 なら追加条件はない。",
+            "ko": "Infiltrator Squad, Eliminator Squad, Invictor Tactical Warsuit 최대 생명력 +10%. Barracks가 1단계인 동안은 Vanguard Attachment가 필요하다. 2단계가 되면 추가 조건은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Burning Hatred",
+          "building": "Sanctum",
+          "tier": "Tier 1",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "所有單位的 Armour of Contempt 獲取 +50%。",
+            "zh-Hans": "所有单位的 Armour of Contempt 获取 +50%。",
+            "en": "Armour of Contempt gain +50% for all units.",
+            "ja": "全ユニットの Armour of Contempt 獲得 +50%。",
+            "ko": "모든 유닛의 Armour of Contempt 획득 +50%."
+          },
+          "available": true
+        },
+        {
+          "name": "Heroes of the Chapter",
+          "building": "Sanctum",
+          "tier": "Tier 1",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "Sanctum 生產的單位經驗獲取 +10%。",
+            "zh-Hans": "Sanctum 生产的单位经验获取 +10%。",
+            "en": "XP gain +10% for units produced from Sanctums.",
+            "ja": "Sanctum で生産したユニットの経験値獲得 +10%。",
+            "ko": "Sanctum에서 생산한 유닛의 경험치 획득 +10%."
+          },
+          "available": true
+        },
+        {
+          "name": "Fury of the First Company",
+          "building": "Sanctum",
+          "tier": "Tier 2",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Terminator Squad 的生產時間與預備隊部署時間 −50%。建築仍是 1 階時需要 Heavy Elites Attachment；Sanctum 升到 2 階後沒有額外條件。",
+            "zh-Hans": "Terminator Squad 的生产时间与预备队部署时间 −50%。建筑仍是 1 阶时需要 Heavy Elites Attachment；Sanctum 升到 2 阶后没有额外条件。",
+            "en": "Terminator Squad production time and Reserve deployment time −50%. Needs the Heavy Elites Attachment while that Sanctum is tier 1. No extra requirement once it is tier 2.",
+            "ja": "Terminator Squad の生産時間と予備展開時間 −50%。Sanctum が Tier 1 の間は Heavy Elites Attachment が必要。Tier 2 なら追加条件はない。",
+            "ko": "Terminator Squad 생산 시간과 예비대 배치 시간 −50%. Sanctum이 1단계인 동안은 Heavy Elites Attachment가 필요하다. 2단계가 되면 추가 조건은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Terrifying Efficiency",
+          "building": "Sanctum",
+          "tier": "Tier 2",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Sanctum 生產的單位造成傷害 +15%。建築仍是 1 階時需要 Heavy Elites Attachment；升到 2 階後沒有額外條件。",
+            "zh-Hans": "Sanctum 生产的单位造成伤害 +15%。建筑仍是 1 阶时需要 Heavy Elites Attachment；升到 2 阶后没有额外条件。",
+            "en": "Damage dealt +15% for units produced from Sanctums. Needs the Heavy Elites Attachment while that Sanctum is tier 1. No extra requirement once it is tier 2.",
+            "ja": "Sanctum で生産したユニットの与ダメージ +15%。Sanctum が Tier 1 の間は Heavy Elites Attachment が必要。Tier 2 なら追加条件はない。",
+            "ko": "Sanctum에서 생산한 유닛의 가한 피해 +15%. Sanctum이 1단계인 동안은 Heavy Elites Attachment가 필요하다. 2단계가 되면 추가 조건은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Devastating Charge",
+          "building": "Armoury",
+          "tier": "Tier 1",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Outrider Squad 近戰傷害 +20%。",
+            "zh-Hans": "Outrider Squad 近战伤害 +20%。",
+            "en": "Outrider Squad melee damage +20%.",
+            "ja": "Outrider Squad の近接ダメージ +20%。",
+            "ko": "Outrider Squad 근접 피해 +20%."
+          },
+          "available": true
+        },
+        {
+          "name": "Reinforced Bulwarks",
+          "building": "Armoury",
+          "tier": "Tier 1",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Auspex Shrine 最大生命 +1000。載具最大生命 +10%。",
+            "zh-Hans": "Auspex Shrine 最大生命 +1000。载具最大生命 +10%。",
+            "en": "Auspex Shrine maximum HP +1000. Vehicle maximum HP +10%.",
+            "ja": "Auspex Shrine の最大 HP +1000。車両の最大 HP +10%。",
+            "ko": "Auspex Shrine 최대 생명력 +1000. 차량 최대 생명력 +10%."
+          },
+          "available": true
+        },
+        {
+          "name": "Armoured Wrath",
+          "building": "Armoury",
+          "tier": "Tier 2",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "Armoury 生產的單位以精銳等級 1 開始。建築仍是 1 階時需要 Heavy Armour Attachment；升到 2 階後沒有額外條件。",
+            "zh-Hans": "Armoury 生产的单位以精锐等级 1 开始。建筑仍是 1 阶时需要 Heavy Armour Attachment；升到 2 阶后没有额外条件。",
+            "en": "Units produced from Armouries start at Veterancy 1. Needs the Heavy Armour Attachment while that Armoury is tier 1. No extra requirement once it is tier 2.",
+            "ja": "Armoury で生産したユニットは精鋭レベル 1 で始まる。Armoury が Tier 1 の間は Heavy Armour Attachment が必要。Tier 2 なら追加条件はない。",
+            "ko": "Armoury에서 생산한 유닛은 베테랑 1로 시작한다. Armoury가 1단계인 동안은 Heavy Armour Attachment가 필요하다. 2단계가 되면 추가 조건은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Ancient Fury",
+          "building": "Armoury",
+          "tier": "Tier 2",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Invictor Tactical Warsuit 與 Redemptor Dreadnought 最大生命 +15%。Invictor 是 Barracks 單位，研究仍在 Armoury 購買。需要 Heavy Armour Attachment，或該 Armoury 已是 2 階。",
+            "zh-Hans": "Invictor Tactical Warsuit 与 Redemptor Dreadnought 最大生命 +15%。Invictor 是 Barracks 单位，研究仍在 Armoury 购买。需要 Heavy Armour Attachment，或该 Armoury 已是 2 阶。",
+            "en": "Maximum HP +15% for Invictor Tactical Warsuit and Redemptor Dreadnought. The Invictor is a Barracks unit; the research is still bought at the Armoury. Needs the Heavy Armour Attachment, or that Armoury already at tier 2.",
+            "ja": "Invictor Tactical Warsuit と Redemptor Dreadnought の最大 HP +15%。Invictor は Barracks のユニットだが、研究は Armoury で買う。Heavy Armour Attachment、またはその Armoury が Tier 2 であること。",
+            "ko": "Invictor Tactical Warsuit와 Redemptor Dreadnought 최대 생명력 +15%. Invictor는 Barracks 유닛이지만 연구는 Armoury에서 산다. Heavy Armour Attachment가 필요하거나, 그 Armoury가 이미 2단계여야 한다."
+          },
+          "available": true
+        },
+        {
+          "name": "Armoured Spearhead",
+          "building": "Armoury",
+          "tier": "Tier 2",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Redemptor Dreadnought、Gladiator、Repulsor Executioner 的無敵豁免 +15%。需要 Heavy Armour Attachment，或該 Armoury 已是 2 階。",
+            "zh-Hans": "Redemptor Dreadnought、Gladiator、Repulsor Executioner 的无敌豁免 +15%。需要 Heavy Armour Attachment，或该 Armoury 已是 2 阶。",
+            "en": "Invulnerable save +15% for Redemptor Dreadnought, Gladiator and Repulsor Executioner. Needs the Heavy Armour Attachment, or that Armoury already at tier 2.",
+            "ja": "Redemptor Dreadnought、Gladiator、Repulsor Executioner の無敵セーヴ +15%。Heavy Armour Attachment、またはその Armoury が Tier 2 であること。",
+            "ko": "Redemptor Dreadnought, Gladiator, Repulsor Executioner의 무적 세이브 +15%. Heavy Armour Attachment가 필요하거나, 그 Armoury가 이미 2단계여야 한다."
+          },
+          "available": true
+        },
+        {
+          "name": "Not One Backwards Step",
+          "building": "Strategium",
+          "tier": "Tier 1",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "所有單位受到的近戰傷害 −15%。沒有前提。",
+            "zh-Hans": "所有单位受到的近战伤害 −15%。没有前提。",
+            "en": "Every unit takes 15% less melee damage. No prerequisite.",
+            "ja": "全ユニットの被近接ダメージ −15%。前提はない。",
+            "ko": "모든 유닛이 받는 근접 피해 −15%. 선행 조건은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Lightning Deployment",
+          "building": "Strategium",
+          "tier": "Tier 3",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "預備隊部署時間 −25%，Thunderhawk 再部署時間 −25%，並取消 Chapter Keep 範圍外建築的額外部署時間。需要 Chapel Barracks、Armoury、Sanctum 中的兩種不同生產建築。",
+            "zh-Hans": "预备队部署时间 −25%，Thunderhawk 再部署时间 −25%，并取消 Chapter Keep 范围外建筑的额外部署时间。需要 Chapel Barracks、Armoury、Sanctum 中的两种不同生产建筑。",
+            "en": "Reserve deployment time −25%. Thunderhawk redeployment time −25%. Removes the extra deployment time for structures outside Chapter Keep range. Needs two different production structures among Chapel Barracks, Armoury and Sanctum.",
+            "ja": "予備展開時間 −25%。Thunderhawk 再配置時間 −25%。Chapter Keep 範囲外の建築にかかる追加展開時間を消す。Chapel Barracks、Armoury、Sanctum のうち異なる生産建築が 2 つ必要。",
+            "ko": "예비대 배치 시간 −25%. Thunderhawk 재배치 시간 −25%. Chapter Keep 범위 밖 건물의 추가 배치 시간을 없앤다. Chapel Barracks, Armoury, Sanctum 중 서로 다른 생산 건물 둘이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Battle Drill Recall",
+          "building": "Strategium",
+          "tier": "Tier 3",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "Chapel Barracks 與 Sanctum 生產的單位以精銳等級 1 開始。不適用於 Redemptor Dreadnought。需要上述三座生產建築中的兩種。",
+            "zh-Hans": "Chapel Barracks 与 Sanctum 生产的单位以精锐等级 1 开始。不适用于 Redemptor Dreadnought。需要上述三座生产建筑中的两种。",
+            "en": "Units produced from Chapel Barracks and Sanctums start at Veterancy 1. Does not apply to the Redemptor Dreadnought. Needs two different production structures among Chapel Barracks, Armoury and Sanctum.",
+            "ja": "Chapel Barracks と Sanctum で生産したユニットは精鋭レベル 1 で始まる。Redemptor Dreadnought には効かない。3 つの生産建築のうち 2 種が必要。",
+            "ko": "Chapel Barracks와 Sanctum에서 생산한 유닛은 베테랑 1로 시작한다. Redemptor Dreadnought에는 적용되지 않는다. 생산 건물 세 종 중 둘이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Orbital Onslaught",
+          "building": "Strategium",
+          "tier": "Tier 3",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "提高預備隊容量，幅度未公開。前提有衝突：派系頁寫兩座已升級的生產建築，研究表寫 Chapel Barracks、Armoury、Sanctum 中任意兩種。兩邊都在同一資料站。",
+            "zh-Hans": "提高预备队容量，幅度未公开。前提有冲突：派系页写两座已升级的生产建筑，研究表写 Chapel Barracks、Armoury、Sanctum 中任意两种。两边都在同一资料站。",
+            "en": "Increases Reserve capacity. The amount is not published. Prerequisite conflict on the same site: the faction page says two upgraded production structures; the research table says any two different structures among Chapel Barracks, Armoury and Sanctum.",
+            "ja": "予備容量を増やす。幅は未公開。前提が食い違う。派閥ページは強化済み生産建築 2 つ、研究表は Chapel Barracks、Armoury、Sanctum のどれか 2 種。どちらも同じサイトの記述。",
+            "ko": "예비대 수용량을 늘린다. 폭은 공개되지 않았다. 선행 조건이 충돌한다. 진영 페이지는 업그레이드된 생산 건물 둘, 연구표는 Chapel Barracks, Armoury, Sanctum 중 서로 다른 둘. 둘 다 같은 자료 사이트의 문장이다."
+          },
+          "available": true
+        },
+        {
+          "name": "Rapid Embarkation",
+          "building": "Strategium",
+          "tier": "Tier 3",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "提高 Thunderhawk Relay 容量，幅度未公開。前提衝突與 Orbital Onslaught 相同：兩座已升級的生產建築，或任意兩種不同生產建築。",
+            "zh-Hans": "提高 Thunderhawk Relay 容量，幅度未公开。前提冲突与 Orbital Onslaught 相同：两座已升级的生产建筑，或任意两种不同生产建筑。",
+            "en": "Increases Thunderhawk Relay capacity. The amount is not published. Same prerequisite conflict as Orbital Onslaught: two upgraded production structures, or any two different production structures.",
+            "ja": "Thunderhawk Relay の容量を増やす。幅は未公開。前提の食い違いは Orbital Onslaught と同じ。強化済み生産建築 2 つか、異なる生産建築 2 種。",
+            "ko": "Thunderhawk Relay 수용량을 늘린다. 폭은 공개되지 않았다. 선행 조건 충돌은 Orbital Onslaught와 같다. 업그레이드된 생산 건물 둘, 또는 서로 다른 생산 건물 둘."
+          },
+          "available": true
+        },
+        {
+          "name": "Blitzing Fusillade",
+          "building": "—",
+          "tier": "—",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "所有單位移動時造成更多傷害。百分比未公開。此版本無法研究。",
+            "zh-Hans": "所有单位移动时造成更多伤害。百分比未公开。此版本无法研究。",
+            "en": "More damage while moving for all units. No percent is published. Cannot be researched in this build.",
+            "ja": "全ユニットが移動中により多くのダメージを与える。割合は未公開。このビルドでは研究できない。",
+            "ko": "모든 유닛이 이동 중 더 많은 피해를 준다. 비율은 공개되지 않았다. 이 빌드에서는 연구할 수 없다."
+          },
+          "available": false
+        },
+        {
+          "name": "War-Tempered Artifice",
+          "building": "—",
+          "tier": "—",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "所有生產建築自動免費升級。研究表寫需要上述三座中的兩種，但此版本仍然無法研究。",
+            "zh-Hans": "所有生产建筑自动免费升级。研究表写需要上述三座中的两种，但此版本仍然无法研究。",
+            "en": "All production structures are automatically upgraded for free. The research table lists two different structures among Chapel Barracks, Armoury and Sanctum, but it still cannot be researched in this build.",
+            "ja": "全生産建築が自動で無料強化される。研究表は 3 建築のうち 2 種を前提に書くが、このビルドでは研究できない。",
+            "ko": "모든 생산 건물이 자동으로 무료 업그레이드된다. 연구표는 세 건물 중 둘을 전제로 적지만, 이 빌드에서는 여전히 연구할 수 없다."
+          },
+          "available": false
+        }
+      ],
+      "notes": {
+        "zh-Hant": [
+          "沒有公開的 Advance to Tier 2 / 3。dawnofwar4planner 的進階樹用的是 Dawn of War 1 單位名，已排除。",
+          "研究只花時間。19 項可以研究。Blitzing Fusillade 與 War-Tempered Artifice 在資料裡，此版本無法研究。倉庫資料有 49 個研究鍵，那是內部識別碼，不是 49 個公開名稱，沒有從鍵名推測效果。",
+          "Attachment 研究在建築仍是 1 階時需要 Attachment；該建築升到 2 階後沒有額外條件。這是單座建築的階段，不是全派科技等級。Sanctum 與 Armoury 不必先蓋 Chapel Barracks。",
+          "Orbital Onslaught 與 Rapid Embarkation：派系頁寫兩座已升級的生產建築，研究表寫任意兩種不同生產建築。容量提升的幅度未公開。",
+          "Chapel Barracks 的上市造價是 200 Req。舊資料中的 300 Req 是 2026 年 10 月封測數字，已過時。沒有叫做 Research Center 的玩家建築，研究建築是 Strategium。",
+          "Auspex Shrine III 的護甲有衝突（9 對一份合併列的 7），這裡不寫成定論。II 的 195 Req/分只有一份指南，表內省略。Tarantula 升級後 2500 HP 只有一個來源，表內不寫。Relay 免費補老兵是封測習慣，不是上市建築效果。"
+        ],
+        "zh-Hans": [
+          "没有公开的 Advance to Tier 2 / 3。dawnofwar4planner 的进阶树用的是 Dawn of War 1 单位名，已排除。",
+          "研究只花时间。19 项可以研究。Blitzing Fusillade 与 War-Tempered Artifice 在资料里，此版本无法研究。仓库资料有 49 个研究键，那是内部识别码，不是 49 个公开名称，没有从键名推测效果。",
+          "Attachment 研究在建筑仍是 1 阶时需要 Attachment；该建筑升到 2 阶后没有额外条件。这是单座建筑的阶段，不是全派科技等级。Sanctum 与 Armoury 不必先盖 Chapel Barracks。",
+          "Orbital Onslaught 与 Rapid Embarkation：派系页写两座已升级的生产建筑，研究表写任意两种不同生产建筑。容量提升的幅度未公开。",
+          "Chapel Barracks 的上市造价是 200 Req。旧资料中的 300 Req 是 2026 年 10 月封测数字，已过时。没有叫做 Research Center 的玩家建筑，研究建筑是 Strategium。",
+          "Auspex Shrine III 的护甲有冲突（9 对一份合并列的 7），这里不写成定论。II 的 195 Req/分只有一份指南，表内省略。Tarantula 升级后 2500 HP 只有一个来源，表内不写。Relay 免费补老兵是封测习惯，不是上市建筑效果。"
+        ],
+        "en": [
+          "No published Advance to Tier 2 or Tier 3. dawnofwar4planner's tree uses Dawn of War 1 unit names and was excluded.",
+          "Research is time only. 19 can be researched. Blitzing Fusillade and War-Tempered Artifice are in the data and cannot be researched. The repo lists 49 research keys. Those are internal identifiers, not 49 published names. Effects were not inferred from the key strings.",
+          "Attachment-gated research needs the attachment while that building is tier 1, and has no extra requirement once the building is tier 2. These tiers are per building, not a faction-wide tech level. Sanctum and Armoury are not locked behind Chapel Barracks.",
+          "Orbital Onslaught and Rapid Embarkation: the faction page says two upgraded production structures; the research table says any two different production structures. The capacity increase is not published.",
+          "Chapel Barracks at launch is 200 Req. The repo's 300 Req figure is the October 2026 closed beta. Do not use it. There is no player-facing Research Center. The research structure is the Strategium.",
+          "Auspex Shrine III armour is contested (9 versus a collapsed row of 7) and is not printed as settled. II income of 195 Req/min is one guide and is omitted. Upgraded Tarantula HP 2500 is one source and is not in the table. A free veteran refill from the Relay is a closed-beta note, not a published launch building effect."
+        ],
+        "ja": [
+          "公開された Advance to Tier 2 / 3 はない。dawnofwar4planner のツリーは Dawn of War 1 のユニット名なので除外した。",
+          "研究は時間だけ。19 件が研究できる。Blitzing Fusillade と War-Tempered Artifice はデータにあるが、このビルドでは研究できない。リポジトリには研究キーが 49 件ある。内部識別子であり、公開名 49 件ではない。キー文字列から効果は推測していない。",
+          "Attachment 研究は、その建築が Tier 1 の間は Attachment が必要で、Tier 2 なら追加条件はない。段階はその建築ごとで、勢力全体のテックではない。Sanctum と Armoury は Chapel Barracks の後ろにロックされない。",
+          "Orbital Onslaught と Rapid Embarkation。派閥ページは強化済み生産建築 2 つ、研究表は異なる生産建築 2 種。容量増加の幅は未公開。",
+          "Chapel Barracks の発売時コストは 200 Req。リポジトリの 300 Req は 2026 年 10 月のクローズドベータなので使わない。Research Center というプレイヤー向け建築はなく、研究建築は Strategium。",
+          "Auspex Shrine III の装甲は 9 と、まとめ行の 7 が食い違うので、確定値としては書いていない。II の 195 Req/分はガイド 1 件なので表から省いた。Tarantula 強化後の HP 2500 は単一出典なので表に書いていない。Relay の無料ベテラン補充はベータの記述で、発売時の建築効果ではない。"
+        ],
+        "ko": [
+          "공개된 Advance to Tier 2 / 3는 없다. dawnofwar4planner의 트리는 Dawn of War 1 유닛 이름을 써서 제외했다.",
+          "연구는 시간만 든다. 19개를 연구할 수 있다. Blitzing Fusillade와 War-Tempered Artifice는 데이터에 있지만 이 빌드에서는 연구할 수 없다. 저장소에 연구 키 49개가 있다. 내부 식별자이며, 공개 이름 49개가 아니다. 키 문자열로 효과를 추정하지 않았다.",
+          "Attachment 연구는 그 건물이 1단계인 동안 Attachment가 필요하고, 2단계가 되면 추가 조건이 없다. 단계는 건물마다이며 진영 전체 테크가 아니다. Sanctum과 Armoury는 Chapel Barracks 뒤에 잠기지 않는다.",
+          "Orbital Onslaught와 Rapid Embarkation. 진영 페이지는 업그레이드된 생산 건물 둘, 연구표는 서로 다른 생산 건물 둘. 수용량 증가 폭은 공개되지 않았다.",
+          "Chapel Barracks의 출시 비용은 200 Req다. 저장소의 300 Req는 2026년 10월 클로즈 베타 숫자이니 쓰지 않는다. Research Center라는 플레이어용 건물은 없고, 연구 건물은 Strategium이다.",
+          "Auspex Shrine III 장갑은 9와, 합쳐 적은 7이 충돌해서 확정값으로 적지 않았다. II의 195 Req/분은 가이드 한 곳뿐이라 표에서 뺐다. Tarantula 업그레이드 후 생명력 2500은 단일 출처라 표에 넣지 않았다. Relay의 무료 베테랑 보충은 베타 습관이며, 출시 건물 효과가 아니다."
+        ]
+      },
+      "sources": [
+        "https://www.dawnofwar4db.com/structures/space-marines",
+        "https://www.dawnofwar4db.com/structures",
+        "https://www.dawnofwar4db.com/factions/space-marines",
+        "https://www.dawnofwar4db.com/research/space-marines",
+        "https://metabot.gg/en/dawn-of-war-4/research",
+        "https://metabot.gg/en/dawn-of-war-4/buildings",
+        "https://metabot.gg/en/dawn-of-war-4/guides/space-marines-build-order",
+        "https://allthings.how/dawn-of-war-4-units/",
+        "https://dawnofwar4.wiki.fextralife.com/Upgrades_and_Research",
+        "https://dawnofwar4.wikitactics.com/upgrades/",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines",
+        "https://game.wiki/dawn-of-war-4/space-marines",
+        "https://guides-factory.com/guides/dawn-of-war-4-space-marine-build-order"
+      ]
+    },
+    {
+      "slug": "tech-orks",
+      "key": "orks",
+      "short": "ork",
+      "pvp_slug": "pvp-orks",
+      "name": {
+        "zh-Hant": "歐克獸人",
+        "zh-Hans": "欧克兽人",
+        "en": "Orks",
+        "ja": "Orks",
+        "ko": "오크"
+      },
+      "title": {
+        "zh-Hant": "歐克獸人建築與科技",
+        "zh-Hans": "欧克兽人建筑与科技",
+        "en": "Orks buildings and tech",
+        "ja": "Orks の建築とテック",
+        "ko": "오크 건물과 테크"
+      },
+      "lede": {
+        "zh-Hant": "歐克獸人靠 Waaagh! 量表推進，不是靠生產建築升級。唯一分階的玩家建築是 Listenin' Shack I–III。步兵幾乎都能建造。建築便宜，而且自帶武器。",
+        "zh-Hans": "欧克兽人靠 Waaagh! 量表推进，不是靠生产建筑升级。唯一分阶的玩家建筑是 Listenin' Shack I–III。步兵几乎都能建造。建筑便宜，而且自带武器。",
+        "en": "Orks advance on a Waaagh! meter, not by upgrading production buildings. Listenin' Shack I–III is the only tiered player structure. Almost any infantry can build. Buildings are cheap and armed.",
+        "ja": "Orks は生産建築の Tier ではなく Waaagh! メーターで進む。段階があるプレイヤー建築は Listenin' Shack I–III だけ。歩兵のほとんどが建築できる。建築は安く、武装している。",
+        "ko": "오크는 생산 건물 티어가 아니라 Waaagh! 게이지로 진행한다. 단계가 있는 플레이어 건물은 Listenin' Shack I–III뿐이다. 보병 거의 전부가 건설할 수 있다. 건물은 싸고 무장되어 있다."
+      },
+      "mechanic": {
+        "zh-Hant": "Waaagh! 由場上的歐克、擊殺、造成的傷害，以及 Waaagh! Banner 填充。等級打開單位、建築與研究。量表拉滿時，Slugga Boyz 與 Shoota Boyz 免費，且可手動觸發一段更強的狂暴。上限數字、狂暴時長與每殺填充量都未公開。",
+        "zh-Hans": "Waaagh! 由场上的欧克、击杀、造成的伤害，以及 Waaagh! Banner 填充。等级打开单位、建筑与研究。量表拉满时，Slugga Boyz 与 Shoota Boyz 免费，且可手动触发一段更强的狂暴。上限数字、狂暴时长与每杀填充量都未公开。",
+        "en": "Waaagh! fills from Orks on the field, kills, damage dealt, and Waaagh! Banners. Its level opens units, structures and research. At maximum, Slugga Boyz and Shoota Boyz are free, and the player can trigger a stronger berserk. The numeric cap, the berserk duration, and the fill rate per kill are not published.",
+        "ja": "Waaagh! はフィールド上の Ork、キル、与ダメージ、Waaagh! Banner で溜まる。レベルがユニット、建築、研究を開く。最大時は Slugga Boyz と Shoota Boyz が無料になり、より強いバーサークを手動で発動できる。上限値、持続、キルごとの増加量は未公開。",
+        "ko": "Waaagh!는 필드의 오크, 처치, 가한 피해, Waaagh! Banner로 찬다. 레벨이 유닛, 건물, 연구를 연다. 최대일 때 Slugga Boyz와 Shoota Boyz는 무료이고, 더 강한 광폭을 직접 발동할 수 있다. 상한 숫자, 지속 시간, 처치당 충전량은 공개되지 않았다."
+      },
+      "tiers": [
+        {
+          "gate": "Opening",
+          "title": {
+            "zh-Hant": "開局，沒有 Waaagh! 門檻",
+            "zh-Hans": "开局，没有 Waaagh! 门槛",
+            "en": "Opening / no Waaagh! gate",
+            "ja": "開幕。Waaagh! 条件なし",
+            "ko": "오프닝. Waaagh! 관문 없음"
+          },
+          "prereq": {
+            "zh-Hant": "起始 Mega Bossbunka。下列建築與單位不需要 Waaagh!。",
+            "zh-Hans": "起始 Mega Bossbunka。下列建筑与单位不需要 Waaagh!。",
+            "en": "Starting Mega Bossbunka. The buildings and units below need no Waaagh!.",
+            "ja": "開始時の Mega Bossbunka。以下の建築とユニットに Waaagh! は不要。",
+            "ko": "시작 Mega Bossbunka. 아래 건물과 유닛은 Waaagh!가 필요 없다."
+          },
+          "unlocks": [
+            "Boyz Fort",
+            "Beast Snagga Hut",
+            "Cuvva",
+            "Waaagh! Banner",
+            "Power Node",
+            "Generata",
+            "Listenin' Shack I",
+            "Gretchin",
+            "Slugga Boyz",
+            "Shoota Boyz",
+            "Stormboyz",
+            "Beast Snagga Boyz",
+            "Squighog Boyz",
+            "Bomb Squig Horde"
+          ]
+        },
+        {
+          "gate": "Waaagh! 5",
+          "title": {
+            "zh-Hant": "Waaagh! 5",
+            "zh-Hans": "Waaagh! 5",
+            "en": "Waaagh! 5",
+            "ja": "Waaagh! 5",
+            "ko": "Waaagh! 5"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 5。這是研究建築的門檻，不是全派科技等級。",
+            "zh-Hans": "Waaagh! 量表到达 5。这是研究建筑的门槛，不是全派科技等级。",
+            "en": "Waaagh! meter at 5. This is the research building's gate, not a faction tech tier.",
+            "ja": "Waaagh! が 5。研究建築の条件であり、勢力テック段階ではない。",
+            "ko": "Waaagh! 5. 연구 건물의 관문이며, 진영 테크 단계가 아니다."
+          },
+          "unlocks": [
+            "Mekboy Workshop",
+            "Bigga Waaagh!",
+            "Dakka Storm",
+            "Ded Choppy!",
+            "Mob Rule",
+            "Da Green Tide"
+          ]
+        },
+        {
+          "gate": "Waaagh! 10",
+          "title": {
+            "zh-Hant": "Waaagh! 10",
+            "zh-Hans": "Waaagh! 10",
+            "en": "Waaagh! 10",
+            "ja": "Waaagh! 10",
+            "ko": "Waaagh! 10"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 10。",
+            "zh-Hans": "Waaagh! 量表到达 10。",
+            "en": "Waaagh! meter at 10.",
+            "ja": "Waaagh! が 10。",
+            "ko": "Waaagh! 10."
+          },
+          "unlocks": [
+            "Scrap 'Eap",
+            "Mek Gun",
+            "Beastboss",
+            "Flash Gitz",
+            "Beastly Intervention"
+          ]
+        },
+        {
+          "gate": "Waaagh! 18",
+          "title": {
+            "zh-Hant": "Waaagh! 18",
+            "zh-Hans": "Waaagh! 18",
+            "en": "Waaagh! 18",
+            "ja": "Waaagh! 18",
+            "ko": "Waaagh! 18"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 18。",
+            "zh-Hans": "Waaagh! 量表到达 18。",
+            "en": "Waaagh! meter at 18.",
+            "ja": "Waaagh! が 18。",
+            "ko": "Waaagh! 18."
+          },
+          "unlocks": [
+            "Additional Mega Bossbunka",
+            "Bomb Squig Pen",
+            "Warboss",
+            "Buzzsnap",
+            "Beastboss on Squigosaur",
+            "Meganobz",
+            "Wurrboy",
+            "Feral Intervention"
+          ]
+        },
+        {
+          "gate": "Waaagh! 20",
+          "title": {
+            "zh-Hant": "Waaagh! 20",
+            "zh-Hans": "Waaagh! 20",
+            "en": "Waaagh! 20",
+            "ja": "Waaagh! 20",
+            "ko": "Waaagh! 20"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 20，而且要有 Warboss。",
+            "zh-Hans": "Waaagh! 量表到达 20，而且要有 Warboss。",
+            "en": "Waaagh! meter at 20, and a Warboss.",
+            "ja": "Waaagh! が 20、かつ Warboss。",
+            "ko": "Waaagh! 20, 그리고 Warboss."
+          },
+          "unlocks": [
+            "Dakka! Dakka! Dakka!"
+          ]
+        },
+        {
+          "gate": "Waaagh! 28",
+          "title": {
+            "zh-Hant": "Waaagh! 28",
+            "zh-Hans": "Waaagh! 28",
+            "en": "Waaagh! 28",
+            "ja": "Waaagh! 28",
+            "ko": "Waaagh! 28"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 28。下列研究把 28 Waaagh! 當作資源花費，不只是門檻。",
+            "zh-Hans": "Waaagh! 量表到达 28。下列研究把 28 Waaagh! 当作资源花费，不只是门槛。",
+            "en": "Waaagh! meter at 28. The researches below spend 28 Waaagh! as a resource cost, not only a gate.",
+            "ja": "Waaagh! が 28。以下の研究は 28 Waaagh! を資源として消費する。門だけでなくコスト。",
+            "ko": "Waaagh! 28. 아래 연구는 28 Waaagh!를 자원 비용으로 쓴다. 관문만이 아니다."
+          },
+          "unlocks": [
+            "Deff Dread",
+            "Rok Drop",
+            "Monster Hunterz",
+            "Get Stuck In!",
+            "Extra Teef",
+            "Beast Snagga Teef",
+            "Skarboyz"
+          ]
+        },
+        {
+          "gate": "Waaagh! 40",
+          "title": {
+            "zh-Hant": "Waaagh! 40",
+            "zh-Hans": "Waaagh! 40",
+            "en": "Waaagh! 40",
+            "ja": "Waaagh! 40",
+            "ko": "Waaagh! 40"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 40。此階的研究花費 40 Waaagh!。",
+            "zh-Hans": "Waaagh! 量表到达 40。此阶的研究花费 40 Waaagh!。",
+            "en": "Waaagh! meter at 40. Researches at this step spend 40 Waaagh!.",
+            "ja": "Waaagh! が 40。この段の研究は 40 Waaagh! を消費する。",
+            "ko": "Waaagh! 40. 이 단계의 연구는 40 Waaagh!를 쓴다."
+          },
+          "unlocks": [
+            "Gunwagon",
+            "Bomb Squig Stampede",
+            "Mob Rule",
+            "'Ard Case",
+            "Da Green Tide"
+          ]
+        },
+        {
+          "gate": "Waaagh! 70",
+          "title": {
+            "zh-Hant": "Waaagh! 70",
+            "zh-Hans": "Waaagh! 70",
+            "en": "Waaagh! 70",
+            "ja": "Waaagh! 70",
+            "ko": "Waaagh! 70"
+          },
+          "prereq": {
+            "zh-Hant": "Waaagh! 量表到達 70。",
+            "zh-Hans": "Waaagh! 量表到达 70。",
+            "en": "Waaagh! meter at 70.",
+            "ja": "Waaagh! が 70。",
+            "ko": "Waaagh! 70."
+          },
+          "unlocks": [
+            "Gorkanaut"
+          ]
+        },
+        {
+          "gate": "Maximum",
+          "title": {
+            "zh-Hant": "Waaagh! 拉滿",
+            "zh-Hans": "Waaagh! 拉满",
+            "en": "Maximum Waaagh!",
+            "ja": "Waaagh! 最大",
+            "ko": "Waaagh! 최대"
+          },
+          "prereq": {
+            "zh-Hant": "量表拉滿。數字上限未公開。",
+            "zh-Hans": "量表拉满。数字上限未公开。",
+            "en": "Waaagh! meter at maximum. The numeric cap is not published.",
+            "ja": "メーター最大。数値の上限は未公開。",
+            "ko": "게이지 최대. 숫자 상한은 공개되지 않았다."
+          },
+          "unlocks": [
+            "Slugga Boyz free",
+            "Shoota Boyz free",
+            "Player-triggered berserk"
+          ]
+        }
+      ],
+      "buildings": [
+        {
+          "name": "Mega Bossbunka",
+          "category": "headquarters",
+          "tier": "Waaagh! 18",
+          "cost": "300 Req, 20 Power",
+          "stats": "HP 8000 · Armour 8",
+          "unlocks": "Gretchin · Slugga Boyz · Shoota Boyz · Warboss · Beastboss · Beastboss on Squigosaur · Buzzsnap",
+          "role": {
+            "zh-Hant": "總部。生產基礎步兵與指揮官，自帶武器。起始總部已放好；再蓋一座需要 Waaagh! 18。",
+            "zh-Hans": "总部。生产基础步兵与指挥官，自带武器。起始总部已放好；再盖一座需要 Waaagh! 18。",
+            "en": "Headquarters. Produces basic infantry and commanders. Has mounted weapons. The starting HQ is already placed; another needs Waaagh! 18.",
+            "ja": "司令部。基本歩兵と指揮官を出す。武装がある。開始時の司令部は配置済み。追加は Waaagh! 18。",
+            "ko": "본부. 기본 보병과 지휘관을 생산한다. 장착 무기가 있다. 시작 본부는 이미 놓여 있다. 추가 건설은 Waaagh! 18."
+          }
+        },
+        {
+          "name": "Boyz Fort",
+          "category": "production",
+          "tier": "Opening",
+          "cost": "150 Req, 0 Power",
+          "stats": "HP 2700 · Armour 4",
+          "unlocks": "Slugga Boyz · Shoota Boyz · Stormboyz · Flash Gitz · Meganobz · Ded 'Ard · More Dakka! · Extra Teef · Get Stuck In! · Skarboyz",
+          "role": {
+            "zh-Hant": "步兵生產與研究。武裝為 Big Shoota。沒有 Waaagh! 門檻。",
+            "zh-Hans": "步兵生产与研究。武装为 Big Shoota。没有 Waaagh! 门槛。",
+            "en": "Infantry production and research. Armed with a Big Shoota. No Waaagh! gate.",
+            "ja": "歩兵の生産と研究。Big Shoota で武装。Waaagh! 条件はない。",
+            "ko": "보병 생산과 연구. Big Shoota로 무장한다. Waaagh! 관문은 없다."
+          }
+        },
+        {
+          "name": "Beast Snagga Hut",
+          "category": "production",
+          "tier": "Opening",
+          "cost": "100 Req, 5 Power",
+          "stats": "HP 3000 · Armour 4",
+          "unlocks": "Beast Snagga Boyz · Bomb Squig Horde · Squighog Boyz · Wurrboy · 'Arder Armour · Orky Outriderz · Monster Hunterz · Beast Snagga Teef",
+          "role": {
+            "zh-Hant": "Beast Snagga 生產與研究。武裝為 Big Shoota。沒有 Waaagh! 門檻。",
+            "zh-Hans": "Beast Snagga 生产与研究。武装为 Big Shoota。没有 Waaagh! 门槛。",
+            "en": "Beast Snagga production and research. Armed with a Big Shoota. No Waaagh! gate.",
+            "ja": "Beast Snagga の生産と研究。Big Shoota で武装。Waaagh! 条件はない。",
+            "ko": "Beast Snagga 생산과 연구. Big Shoota로 무장한다. Waaagh! 관문은 없다."
+          }
+        },
+        {
+          "name": "Scrap 'Eap",
+          "category": "production",
+          "tier": "Waaagh! 10",
+          "cost": "200 Req, 35 Power",
+          "stats": "HP 5000 · Armour 7",
+          "unlocks": "Mekboy · Deffkoptas · Deff Dread · Gunwagon · Loadsa Scrap! · Extra Gubbinz · 'Ard Case",
+          "role": {
+            "zh-Hant": "載具生產與研究。武裝為 Big Shootas。需要 Waaagh! 10。",
+            "zh-Hans": "载具生产与研究。武装为 Big Shootas。需要 Waaagh! 10。",
+            "en": "Vehicle production and research. Armed with Big Shootas. Needs Waaagh! 10.",
+            "ja": "車両の生産と研究。Big Shootas で武装。Waaagh! 10 が必要。",
+            "ko": "차량 생산과 연구. Big Shootas로 무장한다. Waaagh! 10이 필요하다."
+          }
+        },
+        {
+          "name": "Mekboy Workshop",
+          "category": "research",
+          "tier": "Waaagh! 5",
+          "cost": "150 Req, 35 Power",
+          "stats": "HP 3000 · Armour 5",
+          "unlocks": "Bigga Waaagh! · Dakka Storm · Ded Choppy! · Mob Rule · Da Green Tide",
+          "role": {
+            "zh-Hant": "全軍研究，不生產單位。武裝為 Big Shootas 與 Kustom Mega-blasta。需要 Waaagh! 5。",
+            "zh-Hans": "全军研究，不生产单位。武装为 Big Shootas 与 Kustom Mega-blasta。需要 Waaagh! 5。",
+            "en": "Army research. Does not produce units. Armed with Big Shootas and a Kustom Mega-blasta. Needs Waaagh! 5.",
+            "ja": "軍の研究。ユニットは出さない。Big Shootas と Kustom Mega-blasta で武装。Waaagh! 5 が必要。",
+            "ko": "군 연구. 유닛은 생산하지 않는다. Big Shootas와 Kustom Mega-blasta로 무장한다. Waaagh! 5가 필요하다."
+          }
+        },
+        {
+          "name": "Waaagh! Banner",
+          "category": "fortification",
+          "tier": "Opening",
+          "cost": "70 Req, 0 Power",
+          "stats": "HP 1200 · Armour 3 · 0.656 Waaagh!/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "蓋下就提高 Waaagh!。武裝為 Big Shoota。耐久低。沒有 Waaagh! 門檻。",
+            "zh-Hans": "盖下就提高 Waaagh!。武装为 Big Shoota。耐久低。没有 Waaagh! 门槛。",
+            "en": "Raises Waaagh! when built. Armed with a Big Shoota. Low durability. No Waaagh! gate.",
+            "ja": "建てると Waaagh! が上がる。Big Shoota で武装。耐久は低い。Waaagh! 条件はない。",
+            "ko": "지으면 Waaagh!가 오른다. Big Shoota로 무장한다. 내구가 낮다. Waaagh! 관문은 없다."
+          }
+        },
+        {
+          "name": "Cuvva",
+          "category": "fortification",
+          "tier": "Opening",
+          "cost": "50 Req, 0 Power",
+          "stats": "HP 2000 · Armour 2",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "玩家自建的掩體。降低掩體內單位受到的遠程傷害。近戰與側襲仍然有效。歐克是唯一能自建掩體的派系。",
+            "zh-Hans": "玩家自建的掩体。降低掩体内单位受到的远程伤害。近战与侧袭仍然有效。欧克是唯一能自建掩体的阵营。",
+            "en": "Player-built cover. Reduces ranged damage to occupants. Still vulnerable to melee and flanking. Orks are the only faction that can build their own cover.",
+            "ja": "プレイヤーが建てるカバー。中のユニットが受ける射撃ダメージを下げる。近接と側面には弱い。自前のカバーを建てられるのは Orks だけ。",
+            "ko": "플레이어가 짓는 엄폐. 안의 유닛이 받는 원거리 피해를 줄인다. 근접과 측면에는 약하다. 엄폐를 직접 짓는 진영은 오크뿐이다."
+          }
+        },
+        {
+          "name": "Bomb Squig Pen",
+          "category": "fortification",
+          "tier": "Waaagh! 18",
+          "cost": "250 Req, 40 Power",
+          "stats": "HP 2500 · Armour 7",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "自己放出 Bomb Squig。對載具好，充能長。建築資料把它標成生產，但它不在單位生產表裡。需要 Waaagh! 18。",
+            "zh-Hans": "自己放出 Bomb Squig。对载具好，充能长。建筑资料把它标成生产，但它不在单位生产表里。需要 Waaagh! 18。",
+            "en": "Deploys Bomb Squigs on its own. Good versus vehicles. Long recharge. The structures page labels it Production, but it is not in the unit-production table. Needs Waaagh! 18.",
+            "ja": "自力で Bomb Squig を出す。対車両に有効。再充填は長い。構造データは Production だが、ユニット生産表にはない。Waaagh! 18 が必要。",
+            "ko": "스스로 Bomb Squig를 내보낸다. 차량에 좋다. 재충전은 길다. 구조 자료는 Production으로 부르지만 유닛 생산표에는 없다. Waaagh! 18이 필요하다."
+          }
+        },
+        {
+          "name": "Mek Gun",
+          "category": "fortification",
+          "tier": "Waaagh! 10",
+          "cost": "400 Req, 35 Power",
+          "stats": "HP 2500 · Armour 4",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "重型砲塔。對各類目標都好，有範圍傷害。建築頁稱耐久高。需要 Waaagh! 10。",
+            "zh-Hans": "重型炮塔。对各类目标都好，有范围伤害。建筑页称耐久高。需要 Waaagh! 10。",
+            "en": "Heavy turret. Good versus all targets. Area damage. The structures page calls durability high. Needs Waaagh! 10.",
+            "ja": "重タレット。あらゆる対象に有効。範囲ダメージ。構造ページは耐久が高いとする。Waaagh! 10 が必要。",
+            "ko": "중포탑. 모든 대상에 좋다. 범위 피해. 구조 페이지는 내구가 높다고 한다. Waaagh! 10이 필요하다."
+          }
+        },
+        {
+          "name": "Listenin' Shack",
+          "category": "economy",
+          "tier": "I–III",
+          "cost": "100 Req, 10 Power, 45s",
+          "stats": "HP 3000 · Armour 2 · 130 Req/min",
+          "unlocks": "Listenin' Shack II: 200 Req, 10 Power, 45s, HP 5000, Armour 5, Rokkit Launcha · Listenin' Shack III: 300 Req, 30 Power, 45s, HP 8000, Armour 7, Kustom Mega-kannon",
+          "role": {
+            "zh-Hant": "徵召點升級，防止敵人佔領。I 階就有武裝。II、III 提高 Req 收入，增幅未公開。拼寫是 Listenin' Shack。",
+            "zh-Hans": "征召点升级，防止敌人占领。I 阶就有武装。II、III 提高 Req 收入，增幅未公开。拼写是 Listenin' Shack。",
+            "en": "Requisition-point upgrade. Prevents enemy capture. Armed from level I. II and III raise Requisition income by an unpublished amount. The spelling is Listenin' Shack.",
+            "ja": "徴募ポイントの強化。敵の占領を防ぐ。I から武装している。II と III は Req 収入を増やすが、増分は未公開。表記は Listenin' Shack。",
+            "ko": "징집 지점 업그레이드. 적의 점령을 막는다. I부터 무장한다. II와 III는 Req 수입을 올리지만, 증가량은 공개되지 않았다. 표기는 Listenin' Shack."
+          }
+        },
+        {
+          "name": "Power Node",
+          "category": "economy",
+          "tier": "Opening",
+          "cost": "Free, 5s",
+          "stats": "15 Power/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "可佔領的 Power 點。步兵可以佔領。再用 Generata 增加 Power。不是蓋出來的發電機。",
+            "zh-Hans": "可占领的 Power 点。步兵可以占领。再用 Generata 增加 Power。不是盖出来的发电机。",
+            "en": "Capturable Power point. Infantry can capture it. Upgrade with a Generata for more Power. Not a constructed generator.",
+            "ja": "占領できる Power 地点。歩兵が占領できる。Generata で Power を増やす。建設する発電機ではない。",
+            "ko": "점령하는 Power 지점. 보병이 점령할 수 있다. Generata로 Power를 늘린다. 짓는 발전기가 아니다."
+          }
+        },
+        {
+          "name": "Generata",
+          "category": "economy",
+          "tier": "Opening",
+          "cost": "150 Req, 0 Power, 5s",
+          "stats": "HP 2000 · Armour 2 · 10 Power/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "歐克的 Power 升級，不叫 Power Generator。耐久低。是否取代節點原有收入，資料沒有寫明，此處不合併。",
+            "zh-Hans": "欧克的 Power 升级，不叫 Power Generator。耐久低。是否取代节点原有收入，资料没有写明，此处不合并。",
+            "en": "The Ork power-point upgrade. It is not named Power Generator. Low durability. Whether its income replaces the node's is not stated, so the rates are not combined.",
+            "ja": "Ork の Power 強化。Power Generator とは呼ばない。耐久は低い。地点の収入を置き換えるかは書かれていないので、合算しない。",
+            "ko": "오크의 Power 업그레이드. Power Generator가 아니다. 내구가 낮다. 지점 수입을 대체하는지는 적혀 있지 않아 합산하지 않는다."
+          }
+        },
+        {
+          "name": "Gate",
+          "category": "fortification",
+          "tier": "—",
+          "cost": "Free",
+          "stats": "HP 1000 · Armour 5",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "擋住單位移動，打掉才開新路。列在 13 座遭遇戰建築裡，讀起來像地圖障礙。玩家能否建造，資料沒有寫。",
+            "zh-Hans": "挡住单位移动，打掉才开新路。列在 13 座遭遇战建筑里，读起来像地图障碍。玩家能否建造，资料没有写。",
+            "en": "Blocks unit movement. Destroy it to open a path. Listed among the 13 Skirmish structures, but it reads as a map obstacle. Whether players can build it is not stated.",
+            "ja": "ユニットの移動を遮る。壊すと新しい道が開く。13 のスカーミッシュ建築に載るが、地図の障害に読める。プレイヤーが建てられるかは未記載。",
+            "ko": "유닛 이동을 막는다. 부수면 새 길이 열린다. 13개 스커미시 건물에 들어 있지만, 맵 장애물로 읽힌다. 플레이어가 지을 수 있는지는 적혀 있지 않다."
+          }
+        },
+        {
+          "name": "Gorkanaut",
+          "category": "superheavy",
+          "tier": "Waaagh! 70",
+          "cost": "1000 Req, 120 Power",
+          "stats": "HP 10000 · Armour 8",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "超重步行機。造價按建築計算，Loadsa Scrap! 不打折。遭遇戰沒有建築能生產它。需要 Waaagh! 70。",
+            "zh-Hans": "超重步行机。造价按建筑计算，Loadsa Scrap! 不打折。遭遇战没有建筑能生产它。需要 Waaagh! 70。",
+            "en": "Super-heavy walker. Paid as a structure: Loadsa Scrap! does not discount it. No Skirmish building recruits it. Needs Waaagh! 70.",
+            "ja": "超重ウォーカー。建築として支払う。Loadsa Scrap! の割引は効かない。スカーミッシュでこれを出す建築はない。Waaagh! 70 が必要。",
+            "ko": "초중 워커. 건물로 값을 낸다. Loadsa Scrap! 할인이 적용되지 않는다. 스커미시에서 이것을 생산하는 건물은 없다. Waaagh! 70이 필요하다."
+          }
+        }
+      ],
+      "research": [
+        {
+          "name": "Ded 'Ard",
+          "building": "Boyz Fort",
+          "tier": "Opening",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "Slugga Boyz 與 Stormboyz 護甲 +2。",
+            "zh-Hans": "Slugga Boyz 与 Stormboyz 护甲 +2。",
+            "en": "Slugga Boyz and Stormboyz armour +2.",
+            "ja": "Slugga Boyz と Stormboyz の装甲 +2。",
+            "ko": "Slugga Boyz와 Stormboyz 장갑 +2."
+          },
+          "available": true
+        },
+        {
+          "name": "More Dakka!",
+          "building": "Boyz Fort",
+          "tier": "Opening",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "Shoota Boyz 與 Flash Gitz 武器傷害 +25%。",
+            "zh-Hans": "Shoota Boyz 与 Flash Gitz 武器伤害 +25%。",
+            "en": "Shoota Boyz and Flash Gitz weapon damage +25%.",
+            "ja": "Shoota Boyz と Flash Gitz の武器ダメージ +25%。",
+            "ko": "Shoota Boyz와 Flash Gitz 무기 피해 +25%."
+          },
+          "available": true
+        },
+        {
+          "name": "Extra Teef",
+          "building": "Boyz Fort",
+          "tier": "Waaagh! 28",
+          "cost": "150s, 28 Waaagh!",
+          "effect": {
+            "zh-Hant": "Flash Gitz 與 Meganobz 生產費用 −25%。28 Waaagh! 是研究資源花費，不是另列的前提。",
+            "zh-Hans": "Flash Gitz 与 Meganobz 生产费用 −25%。28 Waaagh! 是研究资源花费，不是另列的前提。",
+            "en": "Flash Gitz and Meganobz production cost −25%. The 28 Waaagh! is a resource cost, not a separate prerequisite.",
+            "ja": "Flash Gitz と Meganobz の生産費 −25%。28 Waaagh! は研究の資源コストで、別前提ではない。",
+            "ko": "Flash Gitz와 Meganobz 생산 비용 −25%. 28 Waaagh!는 연구 자원 비용이며, 별도 선행 조건이 아니다."
+          },
+          "available": true
+        },
+        {
+          "name": "Get Stuck In!",
+          "building": "Boyz Fort",
+          "tier": "Waaagh! 28",
+          "cost": "150s, 28 Waaagh!",
+          "effect": {
+            "zh-Hant": "Boyz Fort 的單位生產時間 −35%。",
+            "zh-Hans": "Boyz Fort 的单位生产时间 −35%。",
+            "en": "Production time −35% for units from Boyz Forts.",
+            "ja": "Boyz Fort のユニット生産時間 −35%。",
+            "ko": "Boyz Fort 유닛 생산 시간 −35%."
+          },
+          "available": true
+        },
+        {
+          "name": "Skarboyz",
+          "building": "Boyz Fort",
+          "tier": "Waaagh! 28",
+          "cost": "150s, 28 Waaagh!",
+          "effect": {
+            "zh-Hant": "Slugga Boyz 與 Shoota Boyz 以精銳等級 1 開始。",
+            "zh-Hans": "Slugga Boyz 与 Shoota Boyz 以精锐等级 1 开始。",
+            "en": "Slugga Boyz and Shoota Boyz start at veterancy 1.",
+            "ja": "Slugga Boyz と Shoota Boyz は精鋭レベル 1 で始まる。",
+            "ko": "Slugga Boyz와 Shoota Boyz는 베테랑 1로 시작한다."
+          },
+          "available": true
+        },
+        {
+          "name": "'Arder Armour",
+          "building": "Beast Snagga Hut",
+          "tier": "Opening",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "歐克步兵護甲 +1。不適用於 Squighog Boyz、Meganobz、Deffkoptas。",
+            "zh-Hans": "欧克步兵护甲 +1。不适用于 Squighog Boyz、Meganobz、Deffkoptas。",
+            "en": "Ork infantry armour +1. Does not apply to Squighog Boyz, Meganobz or Deffkoptas.",
+            "ja": "Ork 歩兵の装甲 +1。Squighog Boyz、Meganobz、Deffkoptas には効かない。",
+            "ko": "오크 보병 장갑 +1. Squighog Boyz, Meganobz, Deffkoptas에는 적용되지 않는다."
+          },
+          "available": true
+        },
+        {
+          "name": "Orky Outriderz",
+          "building": "Beast Snagga Hut",
+          "tier": "Opening",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "Squighog Boyz 佔領快 150%。",
+            "zh-Hans": "Squighog Boyz 占领快 150%。",
+            "en": "Squighog Boyz capture 150% faster.",
+            "ja": "Squighog Boyz の占領が 150% 速い。",
+            "ko": "Squighog Boyz 점령이 150% 더 빠르다."
+          },
+          "available": true
+        },
+        {
+          "name": "Monster Hunterz",
+          "building": "Beast Snagga Hut",
+          "tier": "Waaagh! 28",
+          "cost": "120s, 28 Waaagh!",
+          "effect": {
+            "zh-Hant": "Beast Snagga Boyz 與 Squighog Boyz 護甲穿透 +4。派系頁寫 Beast Snagga Boyz 的卡面從 2 到 6。",
+            "zh-Hans": "Beast Snagga Boyz 与 Squighog Boyz 护甲穿透 +4。派系页写 Beast Snagga Boyz 的卡面从 2 到 6。",
+            "en": "Beast Snagga Boyz and Squighog Boyz armour penetration +4. The faction page shows the Beast Snagga Boyz card going from 2 to 6.",
+            "ja": "Beast Snagga Boyz と Squighog Boyz の装甲貫通 +4。派閥ページでは Beast Snagga Boyz のカードが 2 から 6。",
+            "ko": "Beast Snagga Boyz와 Squighog Boyz 장갑 관통 +4. 진영 페이지는 Beast Snagga Boyz 카드가 2에서 6으로 간다고 적는다."
+          },
+          "available": true
+        },
+        {
+          "name": "Beast Snagga Teef",
+          "building": "Beast Snagga Hut",
+          "tier": "Waaagh! 28",
+          "cost": "150s, 28 Waaagh!",
+          "effect": {
+            "zh-Hant": "Beast Snagga Hut 的單位生產費用 −25%。",
+            "zh-Hans": "Beast Snagga Hut 的单位生产费用 −25%。",
+            "en": "Production cost −25% for units from Beast Snagga Huts.",
+            "ja": "Beast Snagga Hut のユニット生産費 −25%。",
+            "ko": "Beast Snagga Hut 유닛 생산 비용 −25%."
+          },
+          "available": true
+        },
+        {
+          "name": "Loadsa Scrap!",
+          "building": "Scrap 'Eap",
+          "tier": "Opening",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "建築建造費用 −20%。不適用於 Gorkanaut。",
+            "zh-Hans": "建筑建造费用 −20%。不适用于 Gorkanaut。",
+            "en": "Structure build cost −20%. Does not apply to the Gorkanaut.",
+            "ja": "建築の建設費 −20%。Gorkanaut には効かない。",
+            "ko": "건물 건설 비용 −20%. Gorkanaut에는 적용되지 않는다."
+          },
+          "available": true
+        },
+        {
+          "name": "Extra Gubbinz",
+          "building": "Scrap 'Eap",
+          "tier": "Opening",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "Deffkoptas、Deff Dread、Gunwagon、Gorkanaut 護甲 +2。",
+            "zh-Hans": "Deffkoptas、Deff Dread、Gunwagon、Gorkanaut 护甲 +2。",
+            "en": "Deffkoptas, Deff Dread, Gunwagon and Gorkanaut armour +2.",
+            "ja": "Deffkoptas、Deff Dread、Gunwagon、Gorkanaut の装甲 +2。",
+            "ko": "Deffkoptas, Deff Dread, Gunwagon, Gorkanaut 장갑 +2."
+          },
+          "available": true
+        },
+        {
+          "name": "'Ard Case",
+          "building": "Scrap 'Eap",
+          "tier": "Waaagh! 40",
+          "cost": "180s, 40 Waaagh!",
+          "effect": {
+            "zh-Hant": "Gunwagon 最大生命 +30%。",
+            "zh-Hans": "Gunwagon 最大生命 +30%。",
+            "en": "Gunwagon maximum HP +30%.",
+            "ja": "Gunwagon の最大 HP +30%。",
+            "ko": "Gunwagon 최대 생명력 +30%."
+          },
+          "available": true
+        },
+        {
+          "name": "Bigga Waaagh!",
+          "building": "Mekboy Workshop",
+          "tier": "Opening",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "對敵人造成傷害時，Waaagh! 獲取 +10%。",
+            "zh-Hans": "对敌人造成伤害时，Waaagh! 获取 +10%。",
+            "en": "Waaagh! gain +10% when damaging enemies.",
+            "ja": "敵にダメージを与えたときの Waaagh! 獲得 +10%。",
+            "ko": "적에게 피해를 줄 때 Waaagh! 획득 +10%."
+          },
+          "available": true
+        },
+        {
+          "name": "Dakka Storm",
+          "building": "Mekboy Workshop",
+          "tier": "Opening",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "所有建築造成的傷害 +10%。",
+            "zh-Hans": "所有建筑造成的伤害 +10%。",
+            "en": "Damage dealt by all structures +10%.",
+            "ja": "全建築の与ダメージ +10%。",
+            "ko": "모든 건물이 가하는 피해 +10%."
+          },
+          "available": true
+        },
+        {
+          "name": "Ded Choppy!",
+          "building": "Mekboy Workshop",
+          "tier": "Opening",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "所有單位近戰傷害 +15%。",
+            "zh-Hans": "所有单位近战伤害 +15%。",
+            "en": "Melee damage +15% for all units.",
+            "ja": "全ユニットの近接ダメージ +15%。",
+            "ko": "모든 유닛 근접 피해 +15%."
+          },
+          "available": true
+        },
+        {
+          "name": "Mob Rule",
+          "building": "Mekboy Workshop",
+          "tier": "Waaagh! 40",
+          "cost": "120s, 40 Waaagh!",
+          "effect": {
+            "zh-Hant": "所有單位經驗獲取 +10%。",
+            "zh-Hans": "所有单位经验获取 +10%。",
+            "en": "XP gain +10% for all units.",
+            "ja": "全ユニットの経験値獲得 +10%。",
+            "ko": "모든 유닛 경험치 획득 +10%."
+          },
+          "available": true
+        },
+        {
+          "name": "Da Green Tide",
+          "building": "Mekboy Workshop",
+          "tier": "Waaagh! 40",
+          "cost": "180s, 40 Waaagh!",
+          "effect": {
+            "zh-Hant": "所有單位生產時間 −15%。",
+            "zh-Hans": "所有单位生产时间 −15%。",
+            "en": "Production time −15% for all units.",
+            "ja": "全ユニットの生産時間 −15%。",
+            "ko": "모든 유닛 생산 시간 −15%."
+          },
+          "available": true
+        },
+        {
+          "name": "Boyz To Da Front!",
+          "building": "—",
+          "tier": "Waaagh! 28",
+          "cost": "120s, 28 Waaagh!",
+          "effect": {
+            "zh-Hant": "Slugga Boyz 與 Shoota Boyz 生產時間 −25%。資料裡有這項，Hotfix 1.0.3 無法研究。",
+            "zh-Hans": "Slugga Boyz 与 Shoota Boyz 生产时间 −25%。资料里有这项，Hotfix 1.0.3 无法研究。",
+            "en": "Slugga Boyz and Shoota Boyz production time −25%. Present in the data. Cannot be researched in Hotfix 1.0.3.",
+            "ja": "Slugga Boyz と Shoota Boyz の生産時間 −25%。データにはある。Hotfix 1.0.3 では研究できない。",
+            "ko": "Slugga Boyz와 Shoota Boyz 생산 시간 −25%. 데이터에는 있다. Hotfix 1.0.3에서는 연구할 수 없다."
+          },
+          "available": false
+        },
+        {
+          "name": "Orky Know-Wotz",
+          "building": "—",
+          "tier": "—",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "條目寫的是提高 Gretchin 與 Mekboy 的修理速度。研究頁寫沒有配置效果。此版本無法研究。",
+            "zh-Hans": "条目写的是提高 Gretchin 与 Mekboy 的修理速度。研究页写没有配置效果。此版本无法研究。",
+            "en": "Listed as increasing repair speed for Gretchin and Mekboyz. The research page says no effect is configured. Cannot be researched in this build.",
+            "ja": "Gretchin と Mekboy の修理速度を上げると記載。研究ページは効果が未設定とする。このビルドでは研究できない。",
+            "ko": "Gretchin과 Mekboy의 수리 속도를 올린다고 적혀 있다. 연구 페이지는 효과가 설정되지 않았다고 한다. 이 빌드에서는 연구할 수 없다."
+          },
+          "available": false
+        },
+        {
+          "name": "Unstoppable Momentum",
+          "building": "—",
+          "tier": "Waaagh! 55",
+          "cost": "180s, 55 Waaagh!",
+          "effect": {
+            "zh-Hant": "條目寫的是縮短所有戰略的冷卻。研究頁寫沒有配置效果。此版本無法研究。",
+            "zh-Hans": "条目写的是缩短所有战略的冷却。研究页写没有配置效果。此版本无法研究。",
+            "en": "Listed as reducing cooldowns for all Stratagems. The research page says no effect is configured. Cannot be researched in this build.",
+            "ja": "全ストラテジェムのクールダウンを短くすると記載。研究ページは効果が未設定とする。このビルドでは研究できない。",
+            "ko": "모든 전략의 재사용 대기시간을 줄인다고 적혀 있다. 연구 페이지는 효과가 설정되지 않았다고 한다. 이 빌드에서는 연구할 수 없다."
+          },
+          "available": false
+        },
+        {
+          "name": "Grot Oilers",
+          "building": "Scrap 'Eap",
+          "tier": "—",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "載具在脫戰時修得更快或回血更快。速率未公開。派系指南有這項，Hotfix 1.0.3 研究資料庫沒有，因此不當作本版本可研究。",
+            "zh-Hans": "载具在脱战时修得更快或回血更快。速率未公开。派系指南有这项，Hotfix 1.0.3 研究资料库没有，因此不当作本版本可研究。",
+            "en": "Vehicles repair or regain HP faster out of combat. No rate is published. Listed on the faction guide, absent from the Hotfix 1.0.3 research database, so this page does not treat it as researchable.",
+            "ja": "車両が非戦闘時により速く修理、または HP を回復する。速度は未公開。派閥ガイドにはあるが、Hotfix 1.0.3 の研究データにはない。このページでは研究可能としない。",
+            "ko": "차량이 비전투 시 더 빨리 수리하거나 생명력을 회복한다. 속도는 공개되지 않았다. 진영 가이드에는 있고 Hotfix 1.0.3 연구 자료에는 없다. 이 페이지에서는 연구 가능으로 보지 않는다."
+          },
+          "available": false
+        }
+      ],
+      "notes": {
+        "zh-Hant": [
+          "推進靠 Waaagh! 量表。Listenin' Shack I–III 是唯一分階的玩家建築。生產建築不會依階段升級。",
+          "17 項可以購買。Boyz To Da Front!、Orky Know-Wotz、Unstoppable Momentum 在資料裡，此版本無法研究。Grot Oilers 在派系指南，不在 Hotfix 1.0.3 研究資料庫，不當作可研究。",
+          "50 個內部研究鍵沒有公開效果，已從表中省略，也沒有從鍵名推測效果。",
+          "單位卡把欄位寫成 Waaagh! needed。那是門檻，不是花掉的費用。研究資料庫另行列出 Waaagh! 資源花費的，才算花費。",
+          "Deff Dread 的 Hotfix 卡是 430 Req、40 Power、Waaagh! needed 28。舊表是 45 Power。Gunwagon 的 Hotfix 卡是 500 Req、50 Power、Waaagh! needed 40。舊表是 70 Power。此頁用 Hotfix 卡。",
+          "Gorkanaut 按建築計價，Loadsa Scrap! 不打折，遭遇戰也沒有建築生產它。封測 800 Req / 100 Power 已過時。上市價是 1000 Req / 120 Power，Waaagh! needed 70。Healing Post 只有內部鍵，沒有核實的顯示名或數值，已省略。Gate 列在 13 座遭遇戰建築裡，但是否能建造沒有寫明。",
+          "Listenin' Shack II 與 III 會提高 Req，增幅未公開，沒有填數。Generata 的 10 Power/分是否取代節點的 15，資料沒有寫明，不合併。"
+        ],
+        "zh-Hans": [
+          "推进靠 Waaagh! 量表。Listenin' Shack I–III 是唯一分阶的玩家建筑。生产建筑不会依阶段升级。",
+          "17 项可以购买。Boyz To Da Front!、Orky Know-Wotz、Unstoppable Momentum 在资料里，此版本无法研究。Grot Oilers 在派系指南，不在 Hotfix 1.0.3 研究资料库，不当作可研究。",
+          "50 个内部研究键没有公开效果，已从表中省略，也没有从键名推测效果。",
+          "单位卡把栏位写成 Waaagh! needed。那是门槛，不是花掉的费用。研究资料库另行列出 Waaagh! 资源花费的，才算花费。",
+          "Deff Dread 的 Hotfix 卡是 430 Req、40 Power、Waaagh! needed 28。旧表是 45 Power。Gunwagon 的 Hotfix 卡是 500 Req、50 Power、Waaagh! needed 40。旧表是 70 Power。此页用 Hotfix 卡。",
+          "Gorkanaut 按建筑计价，Loadsa Scrap! 不打折，遭遇战也没有建筑生产它。封测 800 Req / 100 Power 已过时。上市价是 1000 Req / 120 Power，Waaagh! needed 70。Healing Post 只有内部键，没有核实的显示名或数值，已省略。Gate 列在 13 座遭遇战建筑里，但是否能建造没有写明。",
+          "Listenin' Shack II 与 III 会提高 Req，增幅未公开，没有填数。Generata 的 10 Power/分是否取代节点的 15，资料没有写明，不合并。"
+        ],
+        "en": [
+          "Progression is the Waaagh! meter. Listenin' Shack I–III is the only tiered player structure. Production buildings do not upgrade through tiers.",
+          "17 researches can be bought. Boyz To Da Front!, Orky Know-Wotz and Unstoppable Momentum are in the data and cannot be researched. Grot Oilers is on the faction guide and absent from the Hotfix 1.0.3 research database, so it is not treated as available.",
+          "50 internal research keys have no published effect. They are omitted from the table. Effects were not inferred from the key strings.",
+          "Unit cards label the field Waaagh! needed. That is a gate, not a spent cost, except where the research database lists Waaagh! as a resource cost.",
+          "The Deff Dread hotfix card is 430 Req, 40 Power, Waaagh! needed 28. An older table lists 45 Power. The Gunwagon hotfix card is 500 Req, 50 Power, Waaagh! needed 40. An older table lists 70 Power. This page uses the hotfix cards.",
+          "The Gorkanaut is priced as a structure. Loadsa Scrap! does not discount it, and no Skirmish building recruits it. Closed-beta 800 Req / 100 Power is outdated. Launch price is 1000 Req / 120 Power, Waaagh! needed 70. Healing Post is an internal key only, with no verified display name or stats, so it is omitted. Gate is listed among the 13 Skirmish structures; whether players can build it is not stated.",
+          "Listenin' Shack II and III raise Requisition by an unpublished amount. That increase is not filled in. Whether the Generata's 10 Power/min replaces the node's 15 is not stated, so the rates are not combined."
+        ],
+        "ja": [
+          "進行は Waaagh! メーター。段階があるプレイヤー建築は Listenin' Shack I–III だけ。生産建築は段階強化しない。",
+          "17 件が買える。Boyz To Da Front!、Orky Know-Wotz、Unstoppable Momentum はデータにあり、このビルドでは研究できない。Grot Oilers は派閥ガイドにあり、Hotfix 1.0.3 の研究データにはないので、研究可能としない。",
+          "公開効果のない内部研究キー 50 件は表から省いた。キー文字列から効果は推測していない。",
+          "ユニットカードの欄は Waaagh! needed。これは門で、消費コストではない。研究データが Waaagh! を資源コストとして書くものだけが消費。",
+          "Deff Dread の Hotfix カードは 430 Req、40 Power、Waaagh! needed 28。古い表は 45 Power。Gunwagon の Hotfix カードは 500 Req、50 Power、Waaagh! needed 40。古い表は 70 Power。このページは Hotfix カードを使う。",
+          "Gorkanaut は建築として支払う。Loadsa Scrap! は効かず、スカーミッシュでこれを出す建築もない。クローズドベータの 800 Req / 100 Power は古い。発売価格は 1000 Req / 120 Power、Waaagh! needed 70。Healing Post は内部キーだけで、確認された表示名も数値もないので省いた。Gate は 13 のスカーミッシュ建築に載るが、プレイヤーが建てられるかは未記載。",
+          "Listenin' Shack II と III は Req を増やすが、増分は未公開なので埋めていない。Generata の 10 Power/分が地点の 15 を置き換えるかは未記載なので、合算しない。"
+        ],
+        "ko": [
+          "진행은 Waaagh! 게이지다. 단계가 있는 플레이어 건물은 Listenin' Shack I–III뿐이다. 생산 건물은 단계로 업그레이드되지 않는다.",
+          "17개를 살 수 있다. Boyz To Da Front!, Orky Know-Wotz, Unstoppable Momentum는 데이터에 있고 이 빌드에서는 연구할 수 없다. Grot Oilers는 진영 가이드에 있고 Hotfix 1.0.3 연구 자료에는 없어서, 연구 가능으로 보지 않는다.",
+          "공개 효과가 없는 내부 연구 키 50개는 표에서 뺐다. 키 문자열로 효과를 추정하지 않았다.",
+          "유닛 카드의 칸은 Waaagh! needed다. 관문이지, 소모 비용이 아니다. 연구 자료가 Waaagh!를 자원 비용으로 적은 것만 소모다.",
+          "Deff Dread Hotfix 카드는 430 Req, 40 Power, Waaagh! needed 28이다. 옛 표는 45 Power. Gunwagon Hotfix 카드는 500 Req, 50 Power, Waaagh! needed 40이다. 옛 표는 70 Power. 이 페이지는 Hotfix 카드를 쓴다.",
+          "Gorkanaut는 건물로 값을 매긴다. Loadsa Scrap! 할인이 없고, 스커미시에서 이것을 생산하는 건물도 없다. 클로즈 베타 800 Req / 100 Power는 오래됐다. 출시 가격은 1000 Req / 120 Power, Waaagh! needed 70이다. Healing Post는 내부 키뿐이고 확인된 표시 이름이나 수치가 없어 뺐다. Gate는 13개 스커미시 건물에 있지만, 플레이어가 지을 수 있는지는 적혀 있지 않다.",
+          "Listenin' Shack II와 III는 Req를 올리지만, 증가량은 공개되지 않아 채우지 않았다. Generata의 10 Power/분이 지점의 15를 대체하는지는 적혀 있지 않아 합산하지 않는다."
+        ]
+      },
+      "sources": [
+        "https://www.dawnofwar4db.com/structures/orks",
+        "https://www.dawnofwar4db.com/structures",
+        "https://www.dawnofwar4db.com/research/orks",
+        "https://www.dawnofwar4db.com/factions/orks",
+        "https://www.dawnofwar4db.com/stratagems",
+        "https://www.dawnofwar4db.com/units/gorkanaut",
+        "https://www.dawnofwar4db.com/units/meganobz",
+        "https://www.dawnofwar4db.com/units/flash-gitz",
+        "https://www.dawnofwar4db.com/units/deff-dread",
+        "https://www.dawnofwar4db.com/units/gunwagon",
+        "https://www.dawnofwar4db.com/units/beastboss",
+        "https://www.dawnofwar4db.com/units/wurrboy",
+        "https://metabot.gg/en/dawn-of-war-4/research",
+        "https://metabot.gg/en/dawn-of-war-4/buildings",
+        "https://metabot.gg/en/dawn-of-war-4/guides/orks-build-order",
+        "https://game.wiki/dawn-of-war-4/listenin-shack-i",
+        "https://game.wiki/dawn-of-war-4/boyz-fort",
+        "https://allthings.how/dawn-of-war-4-orks/",
+        "https://gamerblurb.com/dawn-of-war-4/dawn-of-war-4-orks-guide-best-units-builds-waaagh-strategy",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-orks",
+        "https://thegameswiki.com/dawn-of-war-4/wiki/orks"
+      ]
+    },
+    {
+      "slug": "tech-necrons",
+      "key": "necrons",
+      "short": "nec",
+      "pvp_slug": "pvp-necrons",
+      "name": {
+        "zh-Hant": "太空死靈",
+        "zh-Hans": "太空死灵",
+        "en": "Necrons",
+        "ja": "Necrons",
+        "ko": "네크론"
+      },
+      "title": {
+        "zh-Hant": "太空死靈建築與科技",
+        "zh-Hans": "太空死灵建筑与科技",
+        "en": "Necrons buildings and tech",
+        "ja": "Necrons の建築とテック",
+        "ko": "네크론 건물과 테크"
+      },
+      "lede": {
+        "zh-Hant": "太空死靈用 Dominion 支付生產、建築與研究時間門檻，不用 Req 與 Power。可升級的 Tomb Citadel 是總部，也是主要生產建築。多數建築必須蓋在 Power Matrix 上，同時也會把 Matrix 鋪出去。",
+        "zh-Hans": "太空死灵用 Dominion 支付生产、建筑与研究时间门槛，不用 Req 与 Power。可升级的 Tomb Citadel 是总部，也是主要生产建筑。多数建筑必须盖在 Power Matrix 上，同时也会把 Matrix 铺出去。",
+        "en": "Necrons pay for production, buildings and research time-gates with Dominion, not Requisition and Power. The upgradeable Tomb Citadel is the headquarters and the main production engine. Most structures must sit on the Power Matrix, and they spread it.",
+        "ja": "Necrons は生産、建築、研究の時間門を Dominion で払う。Req と Power は使わない。強化できる Tomb Citadel が司令部であり、主な生産建築でもある。多くの建築は Power Matrix 上に置き、同時に Matrix を広げる。",
+        "ko": "네크론은 생산, 건물, 연구 시간 관문을 Dominion으로 낸다. Req와 Power는 쓰지 않는다. 업그레이드되는 Tomb Citadel이 본부이자 주 생산 건물이다. 대부분 건물은 Power Matrix 위에 지어야 하고, 동시에 Matrix를 넓힌다."
+      },
+      "mechanic": {
+        "zh-Hant": "沒有專門的研究建築。研究在 Tomb Citadel、Canoptek Foundry、Destroyer Crypt、Resurrection Gallery 購買。單位脫戰會回血；在 Power Matrix 上回得更快，也更耐打。這兩項的幅度未公開。",
+        "zh-Hans": "没有专门的研究建筑。研究在 Tomb Citadel、Canoptek Foundry、Destroyer Crypt、Resurrection Gallery 购买。单位脱战会回血；在 Power Matrix 上回得更快，也更耐打。这两项的幅度未公开。",
+        "en": "There is no dedicated research building. Research is bought at the Tomb Citadel, Canoptek Foundry, Destroyer Crypt and Resurrection Gallery. Units heal out of combat. On the Power Matrix they heal faster and get tougher. Those magnitudes are not published.",
+        "ja": "専用の研究建築はない。研究は Tomb Citadel、Canoptek Foundry、Destroyer Crypt、Resurrection Gallery で買う。ユニットは非戦闘で回復し、Power Matrix 上では回復が速く、より硬い。その幅は未公開。",
+        "ko": "전용 연구 건물은 없다. 연구는 Tomb Citadel, Canoptek Foundry, Destroyer Crypt, Resurrection Gallery에서 산다. 유닛은 비전투 시 회복하고, Power Matrix 위에서는 더 빨리 회복하고 더 단단해진다. 그 수치는 공개되지 않았다."
+      },
+      "tiers": [
+        {
+          "gate": "Citadel I",
+          "title": {
+            "zh-Hant": "Tomb Citadel I",
+            "zh-Hans": "Tomb Citadel I",
+            "en": "Tomb Citadel I",
+            "ja": "Tomb Citadel I",
+            "ko": "Tomb Citadel I"
+          },
+          "prereq": {
+            "zh-Hant": "起始總部。升級費用為 0。",
+            "zh-Hans": "起始总部。升级费用为 0。",
+            "en": "Starting headquarters. No upgrade cost.",
+            "ja": "開始時の司令部。強化費はない。",
+            "ko": "시작 본부. 업그레이드 비용은 없다."
+          },
+          "unlocks": [
+            "Necron Warriors",
+            "Canoptek Scarabs",
+            "Chronomancer",
+            "Skorpekh Lord",
+            "Engrammatic Imprinting",
+            "Territorial Imperative",
+            "Protocol Relay I",
+            "Power Crucible",
+            "Convergence of Dominion",
+            "Canoptek Foundry",
+            "Resurrection Gallery",
+            "Tomb Pylon"
+          ]
+        },
+        {
+          "gate": "Citadel II",
+          "title": {
+            "zh-Hant": "Tomb Citadel II",
+            "zh-Hans": "Tomb Citadel II",
+            "en": "Tomb Citadel II",
+            "ja": "Tomb Citadel II",
+            "ko": "Tomb Citadel II"
+          },
+          "prereq": {
+            "zh-Hant": "從 Citadel I 升級，15 Dominion，20 秒。",
+            "zh-Hans": "从 Citadel I 升级，15 Dominion，20 秒。",
+            "en": "Upgrade from Tomb Citadel I for 15 Dominion, 20 seconds.",
+            "ja": "Citadel I から強化。15 Dominion、20 秒。",
+            "ko": "Citadel I에서 업그레이드. 15 Dominion, 20초."
+          },
+          "unlocks": [
+            "Immortals",
+            "Deathmarks",
+            "Triarch Stalker",
+            "Destroyer Crypt",
+            "Canoptek Wraiths",
+            "Sentry Pylon",
+            "Protocol Relay II",
+            "Relentless Expansion",
+            "Superior Necrodermis"
+          ]
+        },
+        {
+          "gate": "Citadel III",
+          "title": {
+            "zh-Hant": "Tomb Citadel III",
+            "zh-Hans": "Tomb Citadel III",
+            "en": "Tomb Citadel III",
+            "ja": "Tomb Citadel III",
+            "ko": "Tomb Citadel III"
+          },
+          "prereq": {
+            "zh-Hant": "從 Citadel II 升級，55 Dominion，20 秒。",
+            "zh-Hans": "从 Citadel II 升级，55 Dominion，20 秒。",
+            "en": "Upgrade from Tomb Citadel II for 55 Dominion, 20 seconds.",
+            "ja": "Citadel II から強化。55 Dominion、20 秒。",
+            "ko": "Citadel II에서 업그레이드. 55 Dominion, 20초."
+          },
+          "unlocks": [
+            "Lychguards",
+            "Lokhust Heavy Destroyer",
+            "Gauss Pylon",
+            "Protocol Relay III"
+          ]
+        },
+        {
+          "gate": "Citadel IV",
+          "title": {
+            "zh-Hant": "Tomb Citadel IV",
+            "zh-Hans": "Tomb Citadel IV",
+            "en": "Tomb Citadel IV",
+            "ja": "Tomb Citadel IV",
+            "ko": "Tomb Citadel IV"
+          },
+          "prereq": {
+            "zh-Hant": "從 Citadel III 升級，80 Dominion，20 秒。",
+            "zh-Hans": "从 Citadel III 升级，80 Dominion，20 秒。",
+            "en": "Upgrade from Tomb Citadel III for 80 Dominion, 20 seconds.",
+            "ja": "Citadel III から強化。80 Dominion、20 秒。",
+            "ko": "Citadel III에서 업그레이드. 80 Dominion, 20초."
+          },
+          "unlocks": [
+            "Monolith",
+            "C'tan Shard of the Void Dragon",
+            "Canoptek Doomstalker",
+            "Two units at once"
+          ]
+        }
+      ],
+      "buildings": [
+        {
+          "name": "Tomb Citadel",
+          "category": "headquarters",
+          "tier": "Citadel I–IV",
+          "cost": "Rebuild 30s",
+          "stats": "HP 8000 · Armour 7",
+          "unlocks": "Necron Warriors · Canoptek Scarabs · Chronomancer (limit 1) · Skorpekh Lord (limit 1) · Immortals (Citadel II) · Deathmarks (Citadel II) · Triarch Stalker (Citadel II) · Lychguards (Citadel III) · Monolith (Citadel IV) · C'tan Shard of the Void Dragon (Citadel IV, one at a time) · Citadel II: 15 Dominion, 20s · Citadel III: 55 Dominion, 20s · Citadel IV: 80 Dominion, 20s",
+          "role": {
+            "zh-Hant": "可升級的總部與生產核心。進駐的單位可以再部署。IV 階可以同時生產兩個單位。",
+            "zh-Hans": "可升级的总部与生产核心。进驻的单位可以再部署。IV 阶可以同时生产两个单位。",
+            "en": "Upgradeable headquarters and production engine. Entered units can be redeployed. Tier IV can produce two units at once.",
+            "ja": "強化できる司令部であり生産の核。入ったユニットは再配置できる。IV ではユニットを 2 つ同時に出せる。",
+            "ko": "업그레이드되는 본부이자 생산 핵심. 들어간 유닛은 다시 배치할 수 있다. IV에서는 유닛 둘을 동시에 생산한다."
+          }
+        },
+        {
+          "name": "Protocol Relay",
+          "category": "economy",
+          "tier": "I–III",
+          "cost": "10 Dominion, 30s",
+          "stats": "HP 2000 · Armour 4 · 6 Dominion/min",
+          "unlocks": "Relay II: 15 Dominion, 40s, HP 3700, Tesla Cannon, 8 Dominion/min, Tomb Citadel II · Relay III: 15 Dominion, 50s, Gauss Cannon, 10 Dominion/min, Tomb Citadel III",
+          "role": {
+            "zh-Hant": "徵召點升級。增加 Dominion、縮短單位生產時間，並阻止敵人佔領。II 需要 Citadel II，III 需要 Citadel III。",
+            "zh-Hans": "征召点升级。增加 Dominion、缩短单位生产时间，并阻止敌人占领。II 需要 Citadel II，III 需要 Citadel III。",
+            "en": "Requisition-point upgrade. Adds Dominion, shortens unit production time, and stops the enemy capturing the point. II needs Citadel II. III needs Citadel III.",
+            "ja": "徴募ポイントの強化。Dominion を増やし、ユニット生産を短くし、敵の占領を止める。II は Citadel II、III は Citadel III が必要。",
+            "ko": "징집 지점 업그레이드. Dominion을 더하고, 유닛 생산을 줄이며, 적의 점령을 막는다. II는 Citadel II, III는 Citadel III가 필요하다."
+          }
+        },
+        {
+          "name": "Power Node",
+          "category": "economy",
+          "tier": "Opening",
+          "cost": "Free, 5s",
+          "stats": "—",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "可佔領的 Power 點。降低生產費用。步兵可以佔領。再用 Power Crucible 升級。",
+            "zh-Hans": "可占领的 Power 点。降低生产费用。步兵可以占领。再用 Power Crucible 升级。",
+            "en": "Capturable Power point. Reduces production costs. Infantry can capture it. Upgrade it with a Power Crucible.",
+            "ja": "占領できる Power 地点。生産費を下げる。歩兵が占領できる。Power Crucible でさらに強化する。",
+            "ko": "점령하는 Power 지점. 생산 비용을 낮춘다. 보병이 점령할 수 있다. Power Crucible로 더 업그레이드한다."
+          }
+        },
+        {
+          "name": "Power Crucible",
+          "category": "economy",
+          "tier": "Opening",
+          "cost": "10 Dominion, 5s",
+          "stats": "HP 2000 · Armour 3",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "Power 點的發電機。降低生產與建造費用。耐久低。折扣不是一個已公開的固定百分比。",
+            "zh-Hans": "Power 点的发电机。降低生产与建造费用。耐久低。折扣不是一个已公开的固定百分比。",
+            "en": "Power-point generator. Lowers production and build costs. Low durability. The discount is not a published fixed percent.",
+            "ja": "Power 地点の発電機。生産と建設の費用を下げる。耐久は低い。割引は公開された固定割合ではない。",
+            "ko": "Power 지점 발전기. 생산과 건설 비용을 낮춘다. 내구가 낮다. 할인은 공개된 고정 비율이 아니다."
+          }
+        },
+        {
+          "name": "Convergence of Dominion",
+          "category": "utility",
+          "tier": "Opening",
+          "cost": "7 Dominion, 25s",
+          "stats": "HP 1800 · Armour 4",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "鋪開 Power Matrix。必須蓋在 Matrix 上。耐久低。不生產單位。",
+            "zh-Hans": "铺开 Power Matrix。必须盖在 Matrix 上。耐久低。不生产单位。",
+            "en": "Spreads the Power Matrix. Must be built on the Power Matrix. Low durability. Produces no units.",
+            "ja": "Power Matrix を広げる。Matrix 上に建てる必要がある。耐久は低い。ユニットは出さない。",
+            "ko": "Power Matrix를 넓힌다. Matrix 위에 지어야 한다. 내구가 낮다. 유닛은 생산하지 않는다."
+          }
+        },
+        {
+          "name": "Canoptek Foundry",
+          "category": "production",
+          "tier": "Opening",
+          "cost": "20 Dominion, 30s",
+          "stats": "HP 2500 · Armour 5",
+          "unlocks": "Canoptek Scarabs · Canoptek Spyder · Canoptek Wraiths (Citadel II) · Canoptek Doomstalker (Citadel IV)",
+          "role": {
+            "zh-Hant": "生產 Canoptek 單位。鋪開 Power Matrix，且必須蓋在 Matrix 上。建築本身沒有 Citadel 門檻；Wraith 與 Doomstalker 有。",
+            "zh-Hans": "生产 Canoptek 单位。铺开 Power Matrix，且必须盖在 Matrix 上。建筑本身没有 Citadel 门槛；Wraith 与 Doomstalker 有。",
+            "en": "Produces Canoptek units. Spreads the Power Matrix and must be built on it. The building itself has no Citadel gate. Wraiths and the Doomstalker do.",
+            "ja": "Canoptek を出す。Power Matrix を広げ、Matrix 上に建てる。建築自体に Citadel 条件はない。Wraith と Doomstalker にはある。",
+            "ko": "Canoptek 유닛을 생산한다. Power Matrix를 넓히고 Matrix 위에 지어야 한다. 건물 자체에는 Citadel 관문이 없다. Wraith와 Doomstalker에는 있다."
+          }
+        },
+        {
+          "name": "Destroyer Crypt",
+          "category": "production",
+          "tier": "Citadel II",
+          "cost": "15 Dominion, 35s",
+          "stats": "HP 3500 · Armour 6",
+          "unlocks": "Skorpekh Destroyers (Citadel II) · Lokhust Heavy Destroyer (Citadel III)",
+          "role": {
+            "zh-Hant": "生產 Destroyer。鋪開 Power Matrix，且必須蓋在 Matrix 上。需要 Tomb Citadel II。",
+            "zh-Hans": "生产 Destroyer。铺开 Power Matrix，且必须盖在 Matrix 上。需要 Tomb Citadel II。",
+            "en": "Produces Destroyer units. Spreads the Power Matrix and must be built on it. Needs Tomb Citadel II.",
+            "ja": "Destroyer を出す。Power Matrix を広げ、Matrix 上に建てる。Tomb Citadel II が必要。",
+            "ko": "Destroyer를 생산한다. Power Matrix를 넓히고 Matrix 위에 지어야 한다. Tomb Citadel II가 필요하다."
+          }
+        },
+        {
+          "name": "Tomb Pylon",
+          "category": "utility",
+          "tier": "Opening",
+          "cost": "Free, 30s",
+          "stats": "HP 2500 · Armour 5",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "預備隊部署點，也是一塊新的 Power Matrix。離開 Tomb Citadel 的單位可傳送到這裡。由 Canoptek Spyder 建造。",
+            "zh-Hans": "预备队部署点，也是一块新的 Power Matrix。离开 Tomb Citadel 的单位可传送到这里。由 Canoptek Spyder 建造。",
+            "en": "Reserve deployment point and a new Power Matrix patch. Teleport target for units leaving the Tomb Citadel. Built by a Canoptek Spyder.",
+            "ja": "予備の展開地点であり、新しい Power Matrix の区画。Tomb Citadel を出るユニットの転送先。Canoptek Spyder が建てる。",
+            "ko": "예비대 배치 지점이자 새 Power Matrix 구역. Tomb Citadel을 떠난 유닛의 순간이동 대상. Canoptek Spyder가 짓는다."
+          }
+        },
+        {
+          "name": "Resurrection Gallery",
+          "category": "utility",
+          "tier": "Opening",
+          "cost": "25 Dominion, 50s",
+          "stats": "HP 2500 · Armour 5",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "指定一種單位。該種單位陣亡時免費回來。一次只復活一個。鋪開 Power Matrix，且必須蓋在上面。",
+            "zh-Hans": "指定一种单位。该种单位阵亡时免费回来。一次只复活一个。铺开 Power Matrix，且必须盖在上面。",
+            "en": "Pick one unit type. When a unit of that type is lost, it returns for free. One resurrection at a time. Spreads the Power Matrix and must be built on it.",
+            "ja": "ユニット種を 1 つ選ぶ。その種が失われると無料で戻る。復活は同時に 1 つ。Power Matrix を広げ、その上に建てる。",
+            "ko": "유닛 종류를 하나 고른다. 그 종류가 죽으면 무료로 돌아온다. 부활은 한 번에 하나. Power Matrix를 넓히고 그 위에 지어야 한다."
+          }
+        },
+        {
+          "name": "Sentry Pylon",
+          "category": "fortification",
+          "tier": "Citadel II",
+          "cost": "50 Dominion, 20s",
+          "stats": "HP 2500 · Armour 4",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "小型砲塔。對各類目標都好。可蓋在視野內任何地方，也能傳送。需要 Tomb Citadel II。不必蓋在 Power Matrix 上。",
+            "zh-Hans": "小型炮塔。对各类目标都好。可盖在视野内任何地方，也能传送。需要 Tomb Citadel II。不必盖在 Power Matrix 上。",
+            "en": "Small turret. Good versus all targets. Can be built anywhere in vision and can teleport. Needs Tomb Citadel II. Does not have to sit on the Power Matrix.",
+            "ja": "小型タレット。あらゆる対象に有効。視界内のどこにでも建てられ、転送もできる。Tomb Citadel II が必要。Power Matrix 上でなくてよい。",
+            "ko": "소형 포탑. 모든 대상에 좋다. 시야 안 어디에나 지을 수 있고 순간이동도 한다. Tomb Citadel II가 필요하다. Power Matrix 위에 있을 필요는 없다."
+          }
+        },
+        {
+          "name": "Gauss Pylon",
+          "category": "fortification",
+          "tier": "Citadel III",
+          "cost": "120 Dominion, 25s",
+          "stats": "HP 10000 · Armour 8",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "重型砲塔。對各類目標都強。鋪開 Power Matrix，且必須蓋在上面。需要 Tomb Citadel III。",
+            "zh-Hans": "重型炮塔。对各类目标都强。铺开 Power Matrix，且必须盖在上面。需要 Tomb Citadel III。",
+            "en": "Heavy turret. Excels versus all targets. Spreads the Power Matrix and must be built on it. Needs Tomb Citadel III.",
+            "ja": "重タレット。あらゆる対象に優れる。Power Matrix を広げ、その上に建てる。Tomb Citadel III が必要。",
+            "ko": "중포탑. 모든 대상에 뛰어나다. Power Matrix를 넓히고 그 위에 지어야 한다. Tomb Citadel III가 필요하다."
+          }
+        }
+      ],
+      "research": [
+        {
+          "name": "Engrammatic Imprinting",
+          "building": "Tomb Citadel",
+          "tier": "Citadel I",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "Necron Warrior 造成的全部傷害 +25%。沒有階段要求。內部鍵未確認，沒有用鍵名補效果。",
+            "zh-Hans": "Necron Warrior 造成的全部伤害 +25%。没有阶段要求。内部键未确认，没有用键名补效果。",
+            "en": "All damage dealt by Necron Warriors +25%. No tier requirement. The internal key is not confirmed, so no extra effect was taken from a key name.",
+            "ja": "Necron Warrior の全与ダメージ +25%。段階条件はない。内部キーは未確認なので、キー名から効果は足していない。",
+            "ko": "Necron Warrior가 가하는 모든 피해 +25%. 단계 조건은 없다. 내부 키는 확인되지 않아, 키 이름으로 효과를 보태지 않았다."
+          },
+          "available": true
+        },
+        {
+          "name": "Territorial Imperative",
+          "building": "Tomb Citadel",
+          "tier": "Citadel I",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "Protocol Relay 造成的傷害 +25%。研究表沒有 Citadel 階段要求。",
+            "zh-Hans": "Protocol Relay 造成的伤害 +25%。研究表没有 Citadel 阶段要求。",
+            "en": "Damage dealt by Protocol Relays +25%. The research table lists no Citadel tier requirement.",
+            "ja": "Protocol Relay の与ダメージ +25%。研究表に Citadel 段階の条件はない。",
+            "ko": "Protocol Relay가 가하는 피해 +25%. 연구표에는 Citadel 단계 조건이 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Superior Necrodermis",
+          "building": "Tomb Citadel",
+          "tier": "Citadel II",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "所有單位受到的範圍傷害 −25%。dawnofwar4db 寫需要 Tomb Citadel II 或更高；metabot 把它放在 I。此處用 II。",
+            "zh-Hans": "所有单位受到的范围伤害 −25%。dawnofwar4db 写需要 Tomb Citadel II 或更高；metabot 把它放在 I。此处用 II。",
+            "en": "All units take 25% less area damage. dawnofwar4db gates it at Tomb Citadel II or higher. metabot lists it at I. This page uses II.",
+            "ja": "全ユニットの被範囲ダメージ −25%。dawnofwar4db は Tomb Citadel II 以上。metabot は I。このページは II を採る。",
+            "ko": "모든 유닛이 받는 범위 피해 −25%. dawnofwar4db는 Tomb Citadel II 이상. metabot는 I에 둔다. 이 페이지는 II를 쓴다."
+          },
+          "available": true
+        },
+        {
+          "name": "Relentless Expansion",
+          "building": "Tomb Citadel",
+          "tier": "Citadel II",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "建築伸出的 Power Matrix 範圍 +50%。dawnofwar4db 寫需要 Citadel II 或更高；metabot 把它放在 I。此處用 II。",
+            "zh-Hans": "建筑伸出的 Power Matrix 范围 +50%。dawnofwar4db 写需要 Citadel II 或更高；metabot 把它放在 I。此处用 II。",
+            "en": "Power Matrix range from structures +50%. dawnofwar4db gates it at Citadel II or higher. metabot lists it at I. This page uses II.",
+            "ja": "建築から伸びる Power Matrix の範囲 +50%。dawnofwar4db は Citadel II 以上。metabot は I。このページは II を採る。",
+            "ko": "건물에서 뻗는 Power Matrix 범위 +50%. dawnofwar4db는 Citadel II 이상. metabot는 I에 둔다. 이 페이지는 II를 쓴다."
+          },
+          "available": true
+        },
+        {
+          "name": "Nanoassembly Protocols",
+          "building": "Canoptek Foundry",
+          "tier": "Citadel II",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "Canoptek Foundry 生產的單位護甲 +2。需要 Tomb Citadel II 或更高。",
+            "zh-Hans": "Canoptek Foundry 生产的单位护甲 +2。需要 Tomb Citadel II 或更高。",
+            "en": "Units from Canoptek Foundries armour +2. Needs Tomb Citadel II or higher.",
+            "ja": "Canoptek Foundry のユニットの装甲 +2。Tomb Citadel II 以上。",
+            "ko": "Canoptek Foundry 유닛 장갑 +2. Tomb Citadel II 이상이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Accelerated Wakening",
+          "building": "Canoptek Foundry",
+          "tier": "Citadel II",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "Canoptek Foundry 的單位生產時間 −25%。需要 Tomb Citadel II 或更高。",
+            "zh-Hans": "Canoptek Foundry 的单位生产时间 −25%。需要 Tomb Citadel II 或更高。",
+            "en": "Canoptek Foundry unit production time −25%. Needs Tomb Citadel II or higher.",
+            "ja": "Canoptek Foundry のユニット生産時間 −25%。Tomb Citadel II 以上。",
+            "ko": "Canoptek Foundry 유닛 생산 시간 −25%. Tomb Citadel II 이상이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Unyielding Armaments",
+          "building": "Canoptek Foundry",
+          "tier": "—",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "提高 Canoptek Spyder、Triarch Stalker、Canoptek Doomstalker、Monolith 的脫戰回血。幅度未公開。metabot 與 Fextralife 有這項，dawnofwar4db 的 13 項清單沒有。",
+            "zh-Hans": "提高 Canoptek Spyder、Triarch Stalker、Canoptek Doomstalker、Monolith 的脱战回血。幅度未公开。metabot 与 Fextralife 有这项，dawnofwar4db 的 13 项清单没有。",
+            "en": "Increases out-of-combat HP regain for Canoptek Spyder, Triarch Stalker, Canoptek Doomstalker and Monolith. Magnitude not published. Present on metabot and Fextralife. Absent from the dawnofwar4db list of 13.",
+            "ja": "Canoptek Spyder、Triarch Stalker、Canoptek Doomstalker、Monolith の非戦闘 HP 回復を上げる。幅は未公開。metabot と Fextralife にあり、dawnofwar4db の 13 件リストにはない。",
+            "ko": "Canoptek Spyder, Triarch Stalker, Canoptek Doomstalker, Monolith의 비전투 생명력 회복을 높인다. 폭은 공개되지 않았다. metabot와 Fextralife에는 있고, dawnofwar4db의 13개 목록에는 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Oblivion's Call",
+          "building": "Destroyer Crypt",
+          "tier": "Citadel II",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Destroyer Crypt 生產時間 −25%。需要 Tomb Citadel II 或更高。",
+            "zh-Hans": "Destroyer Crypt 生产时间 −25%。需要 Tomb Citadel II 或更高。",
+            "en": "Destroyer Crypt production time −25%. Needs Tomb Citadel II or higher.",
+            "ja": "Destroyer Crypt の生産時間 −25%。Tomb Citadel II 以上。",
+            "ko": "Destroyer Crypt 생산 시간 −25%. Tomb Citadel II 이상이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Relentless Onslaught",
+          "building": "Destroyer Crypt",
+          "tier": "Citadel II",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Skorpekh Destroyer 與 Lokhust Heavy Destroyer 在近戰中回血更快。研究頁的數值是每次脈衝 +1 HP。派系頁只確認單位與近戰回血，沒有印出脈衝值。需要 Citadel II 或更高。",
+            "zh-Hans": "Skorpekh Destroyer 与 Lokhust Heavy Destroyer 在近战中回血更快。研究页的数值是每次脉冲 +1 HP。派系页只确认单位与近战回血，没有印出脉冲值。需要 Citadel II 或更高。",
+            "en": "Skorpekh Destroyers and Lokhust Heavy Destroyers regain health faster in melee. The research page value is +1 HP per pulse. The faction page confirms the units and the melee regain, and does not print the pulse value. Needs Citadel II or higher.",
+            "ja": "Skorpekh Destroyer と Lokhust Heavy Destroyer が近接中により速く HP を回復する。研究ページの値はパルスごと +1 HP。派閥ページは対象と近接回復のみで、パルス値は印刷していない。Citadel II 以上。",
+            "ko": "Skorpekh Destroyer와 Lokhust Heavy Destroyer가 근접 중에 생명력을 더 빨리 회복한다. 연구 페이지 수치는 펄스당 +1 HP. 진영 페이지는 대상과 근접 회복만 확인하고 펄스 값은 적지 않는다. Citadel II 이상이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Rapid Reanimation",
+          "building": "Resurrection Gallery",
+          "tier": "Citadel II",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "正在復活的那種單位再陣亡時，復活速度加成 +60%。需要 Tomb Citadel II 或更高。",
+            "zh-Hans": "正在复活的那种单位再阵亡时，复活速度加成 +60%。需要 Tomb Citadel II 或更高。",
+            "en": "Resurrection speed bonus +60% when a unit matching the unit currently being resurrected is lost. Needs Tomb Citadel II or higher.",
+            "ja": "復活中のユニットと同じ種が失われると、復活速度ボーナス +60%。Tomb Citadel II 以上。",
+            "ko": "지금 부활 중인 유닛과 같은 종류가 죽으면 부활 속도 보너스 +60%. Tomb Citadel II 이상이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Undying Legions",
+          "building": "Resurrection Gallery",
+          "tier": "Citadel II",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "生產與復活的單位以精銳等級 1 開始。不適用於 Monolith 與 C'tan Shard of the Void Dragon。需要 Tomb Citadel II 或更高。同名的裝備是加模型，不是這項研究。",
+            "zh-Hans": "生产与复活的单位以精锐等级 1 开始。不适用于 Monolith 与 C'tan Shard of the Void Dragon。需要 Tomb Citadel II 或更高。同名的装备是加模型，不是这项研究。",
+            "en": "Produced and resurrected units start at veterancy 1. Does not apply to the Monolith or the C'tan Shard of the Void Dragon. Needs Tomb Citadel II or higher. Separate wargear of the same name adds models and is not this research.",
+            "ja": "生産と復活したユニットは精鋭レベル 1 で始まる。Monolith と C'tan Shard of the Void Dragon には効かない。Tomb Citadel II 以上。同名の装備はモデル追加で、この研究ではない。",
+            "ko": "생산되고 부활한 유닛은 베테랑 1로 시작한다. Monolith와 C'tan Shard of the Void Dragon에는 적용되지 않는다. Tomb Citadel II 이상이 필요하다. 같은 이름의 장비는 모델을 더하는 것이며 이 연구가 아니다."
+          },
+          "available": true
+        },
+        {
+          "name": "Justified Cruelty",
+          "building": "—",
+          "tier": "Citadel II",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Skorpekh Destroyer 或 Lokhust Heavy Destroyer 擊殺敵人時，增加指揮點獲取。沒有配置數值。資料寫需要 Citadel II 或更高，但此版本無法研究。",
+            "zh-Hans": "Skorpekh Destroyer 或 Lokhust Heavy Destroyer 击杀敌人时，增加指挥点获取。没有配置数值。资料写需要 Citadel II 或更高，但此版本无法研究。",
+            "en": "Increases Command Point gain when Skorpekh Destroyers or Lokhust Heavy Destroyers kill an enemy. No value is configured. Data lists Citadel II or higher, but it cannot be researched in this build.",
+            "ja": "Skorpekh Destroyer か Lokhust Heavy Destroyer が敵を倒すと指揮点が増える。数値は未設定。データは Citadel II 以上と書くが、このビルドでは研究できない。",
+            "ko": "Skorpekh Destroyer나 Lokhust Heavy Destroyer가 적을 처치하면 지휘 점수 획득이 늘어난다. 수치는 설정되지 않았다. 자료는 Citadel II 이상으로 적지만, 이 빌드에서는 연구할 수 없다."
+          },
+          "available": false
+        },
+        {
+          "name": "Reanimation Prioritisation",
+          "building": "—",
+          "tier": "Citadel III–IV",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "提高 Power Matrix 上所有單位的回血速度。沒有配置數值。資料寫需要 Citadel III 或 IV，但此版本無法研究。",
+            "zh-Hans": "提高 Power Matrix 上所有单位的回血速度。没有配置数值。资料写需要 Citadel III 或 IV，但此版本无法研究。",
+            "en": "Increases the HP regain rate for all units on the Power Matrix. No value is configured. Data lists Citadel III or IV, but it cannot be researched in this build.",
+            "ja": "Power Matrix 上の全ユニットの HP 回復速度を上げる。数値は未設定。データは Citadel III または IV と書くが、このビルドでは研究できない。",
+            "ko": "Power Matrix 위 모든 유닛의 생명력 회복 속도를 높인다. 수치는 설정되지 않았다. 자료는 Citadel III 또는 IV로 적지만, 이 빌드에서는 연구할 수 없다."
+          },
+          "available": false
+        },
+        {
+          "name": "Contra-Mortis Protocol",
+          "building": "—",
+          "tier": "Citadel III–IV",
+          "cost": "—",
+          "effect": {
+            "zh-Hant": "提高所有建築的脫戰回血。沒有配置數值。需要 Tomb Citadel III 或 IV。此版本無法研究。檔案裡另一列「基地建築援助 +10%」沒有確認就是這項，不合併。",
+            "zh-Hans": "提高所有建筑的脱战回血。没有配置数值。需要 Tomb Citadel III 或 IV。此版本无法研究。档案里另一列「基地建筑援助 +10%」没有确认就是这项，不合并。",
+            "en": "Increases out-of-combat HP regain for all structures. No value is configured. Needs Tomb Citadel III or IV. Cannot be researched in this build. A separate file row of +10% aid for base buildings is not confirmed as this research and is not merged.",
+            "ja": "全建築の非戦闘 HP 回復を上げる。数値は未設定。Tomb Citadel III または IV。このビルドでは研究できない。別のファイル行「拠点建築の援助 +10%」がこれだとは確認されていないので、統合しない。",
+            "ko": "모든 건물의 비전투 생명력 회복을 높인다. 수치는 설정되지 않았다. Tomb Citadel III 또는 IV가 필요하다. 이 빌드에서는 연구할 수 없다. 파일의 다른 행인 기지 건물 원조 +10%가 이 연구인지는 확인되지 않아 합치지 않았다."
+          },
+          "available": false
+        },
+        {
+          "name": "Awakening Level 1",
+          "building": "—",
+          "tier": "—",
+          "cost": "20s",
+          "effect": {
+            "zh-Hant": "檔案效果是起始總部收入 +0.0833。任何建築都不賣。不是 15 Dominion 的 Citadel II 升級。數值只有一個來源。",
+            "zh-Hans": "档案效果是起始总部收入 +0.0833。任何建筑都不卖。不是 15 Dominion 的 Citadel II 升级。数值只有一个来源。",
+            "en": "File effect: starter HQ income +0.0833. Not sold at any building. Not the 15 Dominion Citadel II upgrade. The figure is single-source.",
+            "ja": "ファイル上の効果は開始司令部の収入 +0.0833。どの建築でも売っていない。15 Dominion の Citadel II 強化ではない。数値は単一出典。",
+            "ko": "파일상 효과는 시작 본부 수입 +0.0833. 어떤 건물에서도 팔지 않는다. 15 Dominion Citadel II 업그레이드가 아니다. 수치는 단일 출처다."
+          },
+          "available": false
+        },
+        {
+          "name": "Awakening Level 2",
+          "building": "—",
+          "tier": "—",
+          "cost": "30s",
+          "effect": {
+            "zh-Hant": "檔案效果是起始總部收入 +0.0833。不出售。不是 55 Dominion 的 Citadel III 升級。數值只有一個來源。",
+            "zh-Hans": "档案效果是起始总部收入 +0.0833。不出售。不是 55 Dominion 的 Citadel III 升级。数值只有一个来源。",
+            "en": "File effect: starter HQ income +0.0833. Not sold. Not the 55 Dominion Citadel III upgrade. The figure is single-source.",
+            "ja": "ファイル上の効果は開始司令部の収入 +0.0833。非売。55 Dominion の Citadel III 強化ではない。数値は単一出典。",
+            "ko": "파일상 효과는 시작 본부 수입 +0.0833. 판매하지 않는다. 55 Dominion Citadel III 업그레이드가 아니다. 수치는 단일 출처다."
+          },
+          "available": false
+        },
+        {
+          "name": "Awakening Level 3",
+          "building": "—",
+          "tier": "—",
+          "cost": "30s",
+          "effect": {
+            "zh-Hant": "檔案效果是起始總部收入 +0.0833。不出售。不是 80 Dominion 的 Citadel IV 升級。數值只有一個來源。",
+            "zh-Hans": "档案效果是起始总部收入 +0.0833。不出售。不是 80 Dominion 的 Citadel IV 升级。数值只有一个来源。",
+            "en": "File effect: starter HQ income +0.0833. Not sold. Not the 80 Dominion Citadel IV upgrade. The figure is single-source.",
+            "ja": "ファイル上の効果は開始司令部の収入 +0.0833。非売。80 Dominion の Citadel IV 強化ではない。数値は単一出典。",
+            "ko": "파일상 효과는 시작 본부 수입 +0.0833. 판매하지 않는다. 80 Dominion Citadel IV 업그레이드가 아니다. 수치는 단일 출처다."
+          },
+          "available": false
+        }
+      ],
+      "notes": {
+        "zh-Hant": [
+          "太空死靈用 Dominion，不用 Req 與 Power。沒有專門的研究建築。研究在 Tomb Citadel、Canoptek Foundry、Destroyer Crypt、Resurrection Gallery 購買。",
+          "Tomb Citadel II / III / IV 是 15 / 55 / 80 Dominion，各 20 秒。畫面生命依階是 8,000 / 10,500 / 13,000 / 16,000。建築資料檔只公開了 8,000 與護甲 7。後面的生命是畫面數字。",
+          "Justified Cruelty、Reanimation Prioritisation、Contra-Mortis Protocol 此版本無法研究。Awakening Level 1–3 是檔案研究，不是 Citadel 升級，也不出售。+0.0833 收入只有一個來源。",
+          "7 個內部鍵沒有公開名稱或效果，已省略。另有 6 列檔案有效果但沒有顯示名（Tomb Pylon 護甲 +6、Destroyer 傷害 +20%、三列建造時間、基地建築援助 +10%），不進主表。+10% 那列沒有確認就是 Contra-Mortis Protocol。",
+          "Engrammatic Imprinting 與 Unyielding Armaments 是公開名稱。內部鍵未確認，沒有用鍵名補數值。Unyielding Armaments 沒有公開幅度，也不在 dawnofwar4db 的 13 項清單裡。",
+          "Solar Harvester 是戰役建築，吸取 Kronus 恆星的能量，不是遭遇戰生產建築，已省略。Protocol Relay II / III 的升級時間與 +8 / +10 Dominion 每分鐘來自一份測量。III 的生命與升級後護甲未公開。",
+          "對戰中看到的建築價格若和資料檔不同（Foundry 17 對 20、Crypt 13 對 15、Gallery 20 對 25），那是對戰中的觀察，不是基礎造價。此頁用資料檔造價。Sentry Pylon 畫面表寫 3,000 生命，資料檔是 2,500，這裡用資料檔。"
+        ],
+        "zh-Hans": [
+          "太空死灵用 Dominion，不用 Req 与 Power。没有专门的研究建筑。研究在 Tomb Citadel、Canoptek Foundry、Destroyer Crypt、Resurrection Gallery 购买。",
+          "Tomb Citadel II / III / IV 是 15 / 55 / 80 Dominion，各 20 秒。画面生命依阶是 8,000 / 10,500 / 13,000 / 16,000。建筑资料档只公开了 8,000 与护甲 7。后面的生命是画面数字。",
+          "Justified Cruelty、Reanimation Prioritisation、Contra-Mortis Protocol 此版本无法研究。Awakening Level 1–3 是档案研究，不是 Citadel 升级，也不出售。+0.0833 收入只有一个来源。",
+          "7 个内部键没有公开名称或效果，已省略。另有 6 列档案有效果但没有显示名（Tomb Pylon 护甲 +6、Destroyer 伤害 +20%、三列建造时间、基地建筑援助 +10%），不进主表。+10% 那列没有确认就是 Contra-Mortis Protocol。",
+          "Engrammatic Imprinting 与 Unyielding Armaments 是公开名称。内部键未确认，没有用键名补数值。Unyielding Armaments 没有公开幅度，也不在 dawnofwar4db 的 13 项清单里。",
+          "Solar Harvester 是战役建筑，吸取 Kronus 恒星的能量，不是遭遇战生产建筑，已省略。Protocol Relay II / III 的升级时间与 +8 / +10 Dominion 每分钟来自一份测量。III 的生命与升级后护甲未公开。",
+          "对战中看到的建筑价格若和资料档不同（Foundry 17 对 20、Crypt 13 对 15、Gallery 20 对 25），那是对战中的观察，不是基础造价。此页用资料档造价。Sentry Pylon 画面表写 3,000 生命，资料档是 2,500，这里用资料档。"
+        ],
+        "en": [
+          "Necrons pay with Dominion, not Requisition and Power. There is no dedicated research building. Research is bought at the Tomb Citadel, Canoptek Foundry, Destroyer Crypt and Resurrection Gallery.",
+          "Tomb Citadel II / III / IV cost 15 / 55 / 80 Dominion and 20 seconds each. On-screen health by tier is 8,000 / 10,500 / 13,000 / 16,000. Only 8,000 and armour 7 are in the structures data-file table. Later health figures are on-screen only.",
+          "Justified Cruelty, Reanimation Prioritisation and Contra-Mortis Protocol cannot be researched in this build. Awakening Level 1–3 are file researches, not the Citadel upgrades, and are not sold. The +0.0833 income is single-source.",
+          "7 internal keys have no published name or effect and are omitted. 6 further file rows have an effect but no display name (Tomb Pylon armour +6, Destroyer damage +20%, three build-time rows, base-building aid +10%). They are not in the table. The +10% row is not confirmed as Contra-Mortis Protocol.",
+          "Engrammatic Imprinting and Unyielding Armaments are published names. Their internal keys are not confirmed, so no extra stats were taken from a key. Unyielding Armaments has no published magnitude and is absent from the dawnofwar4db list of 13.",
+          "Solar Harvester is a campaign structure that draws power from Kronus' star. It is not a Skirmish production building and is omitted. Protocol Relay II / III upgrade times and +8 / +10 Dominion per minute come from one measurement source. III health and upgraded armour are not published.",
+          "On-screen building prices that differ from the data-file table (Foundry 17 versus 20, Crypt 13 versus 15, Gallery 20 versus 25) are in-match observations, not the base cost. This page uses the data-file costs. The Sentry Pylon on-screen table says 3,000 health; the data file says 2,500. This page uses the data file."
+        ],
+        "ja": [
+          "Necrons は Dominion で払い、Req と Power は使わない。専用の研究建築はない。研究は Tomb Citadel、Canoptek Foundry、Destroyer Crypt、Resurrection Gallery で買う。",
+          "Tomb Citadel II / III / IV は 15 / 55 / 80 Dominion、各 20 秒。画面上の HP は段階ごとに 8,000 / 10,500 / 13,000 / 16,000。構造データファイルが公開しているのは 8,000 と装甲 7 だけ。以降の HP は画面上の数字。",
+          "Justified Cruelty、Reanimation Prioritisation、Contra-Mortis Protocol はこのビルドで研究できない。Awakening Level 1–3 はファイル上の研究で、Citadel 強化ではなく、売ってもいない。+0.0833 の収入は単一出典。",
+          "公開名も効果もない内部キー 7 件は省いた。効果はあるが表示名がないファイル行がさらに 6 件ある（Tomb Pylon 装甲 +6、Destroyer ダメージ +20%、建設時間 3 行、拠点建築の援助 +10%）。主表には入れない。+10% の行が Contra-Mortis Protocol だとは確認されていない。",
+          "Engrammatic Imprinting と Unyielding Armaments は公開名。内部キーは未確認なので、キーから数値は足していない。Unyielding Armaments に公開された幅はなく、dawnofwar4db の 13 件リストにもない。",
+          "Solar Harvester はキャンペーン建築で、Kronus の星から動力を引く。スカーミッシュの生産建築ではないので省いた。Protocol Relay II / III の強化時間と分あたり +8 / +10 Dominion は測定 1 件。III の HP と強化後の装甲は未公開。",
+          "対局中の建築価格がデータファイルと違うもの（Foundry 17 対 20、Crypt 13 対 15、Gallery 20 対 25）は対局中の観察で、基本コストではない。このページはデータファイルのコストを使う。Sentry Pylon の画面表は HP 3,000、データファイルは 2,500。こちらはデータファイルを使う。"
+        ],
+        "ko": [
+          "네크론은 Dominion으로 내고 Req와 Power는 쓰지 않는다. 전용 연구 건물은 없다. 연구는 Tomb Citadel, Canoptek Foundry, Destroyer Crypt, Resurrection Gallery에서 산다.",
+          "Tomb Citadel II / III / IV는 15 / 55 / 80 Dominion, 각 20초다. 화면 생명력은 단계별로 8,000 / 10,500 / 13,000 / 16,000이다. 구조 데이터 파일이 공개한 것은 8,000과 장갑 7뿐이다. 이후 생명력은 화면 숫자다.",
+          "Justified Cruelty, Reanimation Prioritisation, Contra-Mortis Protocol는 이 빌드에서 연구할 수 없다. Awakening Level 1–3은 파일 연구이며 Citadel 업그레이드가 아니고, 팔지도 않는다. +0.0833 수입은 단일 출처다.",
+          "공개 이름도 효과도 없는 내부 키 7개는 뺐다. 효과는 있지만 표시 이름이 없는 파일 행이 6개 더 있다 (Tomb Pylon 장갑 +6, Destroyer 피해 +20%, 건설 시간 3행, 기지 건물 원조 +10%). 본표에 넣지 않았다. +10% 행이 Contra-Mortis Protocol인지는 확인되지 않았다.",
+          "Engrammatic Imprinting과 Unyielding Armaments는 공개 이름이다. 내부 키는 확인되지 않아 키로 수치를 보태지 않았다. Unyielding Armaments는 공개된 폭이 없고, dawnofwar4db의 13개 목록에도 없다.",
+          "Solar Harvester는 캠페인 건물로, Kronus의 별에서 동력을 끌어온다. 스커미시 생산 건물이 아니라 뺐다. Protocol Relay II / III 업그레이드 시간과 분당 +8 / +10 Dominion은 측정 한 곳이다. III 생명력과 업그레이드 후 장갑은 공개되지 않았다.",
+          "대전 중 건물 가격이 데이터 파일과 다른 것(Foundry 17 대 20, Crypt 13 대 15, Gallery 20 대 25)은 대전 중 관찰이며 기본 비용이 아니다. 이 페이지는 데이터 파일 비용을 쓴다. Sentry Pylon 화면표는 생명력 3,000, 데이터 파일은 2,500이다. 여기는 데이터 파일을 쓴다."
+        ]
+      },
+      "sources": [
+        "https://www.dawnofwar4db.com/structures/necrons",
+        "https://www.dawnofwar4db.com/research/necrons",
+        "https://www.dawnofwar4db.com/factions/necrons",
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
+        "https://dow4guides.com/factions/necrons/",
+        "https://metabot.gg/en/dawn-of-war-4/research",
+        "https://metabot.gg/en/dawn-of-war-4/guides/necrons-build-order",
+        "https://dow4stats.com/factions/necrons",
+        "https://dawnofwar4.wiki.fextralife.com/Upgrades_and_Research",
+        "https://game.wiki/dawn-of-war-4/necrons",
+        "https://allthings.how/dawn-of-war-4-deterrence/"
+      ]
+    },
+    {
+      "slug": "tech-adeptus-mechanicus",
+      "key": "adeptus-mechanicus",
+      "short": "adm",
+      "pvp_slug": "pvp-adeptus-mechanicus",
+      "name": {
+        "zh-Hant": "機械修會",
+        "zh-Hans": "机械修会",
+        "en": "Adeptus Mechanicus",
+        "ja": "Adeptus Mechanicus",
+        "ko": "아뎁투스 메카니쿠스"
+      },
+      "title": {
+        "zh-Hant": "機械修會建築與科技",
+        "zh-Hans": "机械修会建筑与科技",
+        "en": "Adeptus Mechanicus buildings and tech",
+        "ja": "Adeptus Mechanicus の建築とテック",
+        "ko": "아뎁투스 메카니쿠스 건물과 테크"
+      },
+      "lede": {
+        "zh-Hant": "機械修會的科技是 Noosphere Network，不是 T1–T3 的 Attachment 階梯。Dominus Forgeshrine 建立網路。建築只有連回這座總部才計點；沒連上或蓋到一半都不計。等級提高會解鎖單位、建築與研究，網路內的單位也更強、更便宜。",
+        "zh-Hans": "机械修会的科技是 Noosphere Network，不是 T1–T3 的 Attachment 阶梯。Dominus Forgeshrine 建立网络。建筑只有连回这座总部才计点；没连上或盖到一半都不计。等级提高会解锁单位、建筑与研究，网络内的单位也更强、更便宜。",
+        "en": "Adeptus Mechanicus tech is the Noosphere Network, not a T1–T3 attachment ladder. The Dominus Forgeshrine creates the network. A structure adds its points only when a chain links it back to that headquarters. An unlinked or half-built structure adds nothing. Higher levels unlock units, buildings and research, and units inside the network are stronger and cheaper.",
+        "ja": "Adeptus Mechanicus のテックは Noosphere Network で、T1–T3 の Attachment 階段ではない。Dominus Forgeshrine がネットワークを作る。建築は司令部まで鎖で繋がっているときだけ点になる。未接続や建設途中は 0。レベルが上がるとユニット、建築、研究が開き、ネットワーク内のユニットは強く、安くなる。",
+        "ko": "아뎁투스 메카니쿠스의 테크는 Noosphere Network다. T1–T3 Attachment 사다리가 아니다. Dominus Forgeshrine이 네트워크를 만든다. 건물은 본부와 사슬로 연결될 때만 점수가 된다. 연결되지 않았거나 건설 중이면 0이다. 레벨이 오르면 유닛, 건물, 연구가 열리고, 네트워크 안의 유닛은 더 강하고 더 싸다."
+      },
+      "mechanic": {
+        "zh-Hant": "網路點數的各級門檻未公開。等級 5 等於 22 點只出現在一份建造順序，不當作規則。Skitarii 基礎造價是 100 Req，已公開的價格列每點少 5 Req，等級 10 時為 50。缺的列沒有用這個公式補上。",
+        "zh-Hans": "网络点数的各级门槛未公开。等级 5 等于 22 点只出现在一份建造顺序，不当作规则。Skitarii 基础造价是 100 Req，已公开的价格列每点少 5 Req，等级 10 时为 50。缺的列没有用这个公式补上。",
+        "en": "Point thresholds for each Noosphere level are not published. One build-order line says level 5 is 22 points; that is single-source and not a rule. Skitarii base cost is 100 Req. Published price rows lose 5 Req per network point and reach 50 at level 10. Missing rows were not filled from that formula.",
+        "ja": "各 Noosphere レベルの必要点数は未公開。レベル 5 が 22 点という記述はビルド順 1 件だけで、規則にはしない。Skitarii の基本コストは 100 Req。公開済みの価格行はネットワーク点ごとに 5 Req 下がり、レベル 10 で 50。欠けた行はこの式で埋めていない。",
+        "ko": "Noosphere 레벨별 필요 점수는 공개되지 않았다. 레벨 5가 22점이라는 말은 빌드 오더 한 줄뿐이라 규칙으로 쓰지 않는다. Skitarii 기본 비용은 100 Req다. 공개된 가격 행은 네트워크 점수마다 5 Req씩 내려 레벨 10에서 50이 된다. 빈 행은 이 식으로 채우지 않았다."
+      },
+      "tiers": [
+        {
+          "gate": "Noosphere Lv.0",
+          "title": {
+            "zh-Hant": "Noosphere 等級 0",
+            "zh-Hans": "Noosphere 等级 0",
+            "en": "Noosphere level 0",
+            "ja": "Noosphere レベル 0",
+            "ko": "Noosphere 레벨 0"
+          },
+          "prereq": {
+            "zh-Hant": "Dominus Forgeshrine 存在並建立網路。",
+            "zh-Hans": "Dominus Forgeshrine 存在并建立网络。",
+            "en": "The Dominus Forgeshrine exists and creates the network.",
+            "ja": "Dominus Forgeshrine があり、ネットワークを作る。",
+            "ko": "Dominus Forgeshrine이 있고 네트워크를 만든다."
+          },
+          "unlocks": [
+            "War Cohort Altar",
+            "Omnissian Cult",
+            "Cogitator Relay",
+            "Emanatus Field Generator",
+            "Cognis Weapon Platform",
+            "Sensorium",
+            "Thermic Plasma Regulator",
+            "Skitarii Rangers",
+            "Skitarii Vanguards",
+            "Sicarian Ruststalkers",
+            "Kataphron Breachers",
+            "Kataphron Destroyers",
+            "Cybernetica Datasmith",
+            "Skitarii Marshal",
+            "Technoarcheologist",
+            "Scriptural Prognosis",
+            "Battle Codifier I"
+          ]
+        },
+        {
+          "gate": "Noosphere Lv.2",
+          "title": {
+            "zh-Hant": "Noosphere 等級 2",
+            "zh-Hans": "Noosphere 等级 2",
+            "en": "Noosphere level 2",
+            "ja": "Noosphere レベル 2",
+            "ko": "Noosphere 레벨 2"
+          },
+          "prereq": {
+            "zh-Hant": "連回總部的建築點數達到等級 2。確切點數門檻未公開。",
+            "zh-Hans": "连回总部的建筑点数达到等级 2。确切点数门槛未公开。",
+            "en": "Enough linked structures to reach network level 2. The point threshold is not published.",
+            "ja": "司令部まで繋がった点数がレベル 2。必要点数は未公開。",
+            "ko": "본부와 연결된 점수가 레벨 2. 필요 점수는 공개되지 않았다."
+          },
+          "unlocks": [
+            "Optimised Fabrication",
+            "Battle Codifier II",
+            "Inloaded Lethality",
+            "Canticles of Battle",
+            "Battle Maniple Mobilisation",
+            "Battle Servitor Production"
+          ]
+        },
+        {
+          "gate": "Noosphere Lv.4",
+          "title": {
+            "zh-Hant": "Noosphere 等級 4",
+            "zh-Hans": "Noosphere 等级 4",
+            "en": "Noosphere level 4",
+            "ja": "Noosphere レベル 4",
+            "ko": "Noosphere 레벨 4"
+          },
+          "prereq": {
+            "zh-Hant": "網路等級 4。點數門檻未公開。",
+            "zh-Hans": "网络等级 4。点数门槛未公开。",
+            "en": "Network level 4. The point threshold is not published.",
+            "ja": "ネットワークレベル 4。必要点数は未公開。",
+            "ko": "네트워크 레벨 4. 필요 점수는 공개되지 않았다."
+          },
+          "unlocks": [
+            "Corpuscarii Electro-priests",
+            "Battle Codifier III",
+            "Autosermon of Deployment",
+            "Bulwark Imperative",
+            "Greater Battle Maniple Mobilisation",
+            "Sicarian Cohort Expansion",
+            "Electromartyrs",
+            "Sanctified Electromartyrs",
+            "Greater Battle Servitor Production",
+            "Enhanced Bionics"
+          ]
+        },
+        {
+          "gate": "Noosphere Lv.5",
+          "title": {
+            "zh-Hant": "Noosphere 等級 5",
+            "zh-Hans": "Noosphere 等级 5",
+            "en": "Noosphere level 5",
+            "ja": "Noosphere レベル 5",
+            "ko": "Noosphere 레벨 5"
+          },
+          "prereq": {
+            "zh-Hant": "網路等級 5。點數門檻未公開。",
+            "zh-Hans": "网络等级 5。点数门槛未公开。",
+            "en": "Network level 5. The point threshold is not published.",
+            "ja": "ネットワークレベル 5。必要点数は未公開。",
+            "ko": "네트워크 레벨 5. 필요 점수는 공개되지 않았다."
+          },
+          "unlocks": [
+            "Ironstrider Ballistarius",
+            "Kastelan Robot Maniple",
+            "War Cohort Armoury",
+            "Onager Dunecrawler"
+          ]
+        },
+        {
+          "gate": "Noosphere Lv.6",
+          "title": {
+            "zh-Hant": "Noosphere 等級 6",
+            "zh-Hans": "Noosphere 等级 6",
+            "en": "Noosphere level 6",
+            "ja": "Noosphere レベル 6",
+            "ko": "Noosphere 레벨 6"
+          },
+          "prereq": {
+            "zh-Hant": "網路等級 6。研究門檻到此為止。單位與建築門檻繼續到 7 與 9。",
+            "zh-Hans": "网络等级 6。研究门槛到此为止。单位与建筑门槛继续到 7 与 9。",
+            "en": "Network level 6. Research gates top out here. Unit and building gates continue to 7 and 9.",
+            "ja": "ネットワークレベル 6。研究の条件はここまで。ユニットと建築は 7 と 9 まで続く。",
+            "ko": "네트워크 레벨 6. 연구 관문은 여기까지다. 유닛과 건물 관문은 7과 9까지 이어진다."
+          },
+          "unlocks": [
+            "Repair Protocols",
+            "Hardened Machine Spirit",
+            "Greater Sicarian Cohort Expansion",
+            "Maniple Expansion",
+            "Greater Maniple Expansion",
+            "Auto-Divinatory Targeting",
+            "Autosavant Spirits"
+          ]
+        },
+        {
+          "gate": "Noosphere Lv.7",
+          "title": {
+            "zh-Hant": "Noosphere 等級 7",
+            "zh-Hans": "Noosphere 等级 7",
+            "en": "Noosphere level 7",
+            "ja": "Noosphere レベル 7",
+            "ko": "Noosphere 레벨 7"
+          },
+          "prereq": {
+            "zh-Hant": "網路等級 7。點數門檻未公開。",
+            "zh-Hans": "网络等级 7。点数门槛未公开。",
+            "en": "Network level 7. The point threshold is not published.",
+            "ja": "ネットワークレベル 7。必要点数は未公開。",
+            "ko": "네트워크 레벨 7. 필요 점수는 공개되지 않았다."
+          },
+          "unlocks": [
+            "Skorpius Disintegrator"
+          ]
+        },
+        {
+          "gate": "Noosphere Lv.9",
+          "title": {
+            "zh-Hant": "Noosphere 等級 9",
+            "zh-Hans": "Noosphere 等级 9",
+            "en": "Noosphere level 9",
+            "ja": "Noosphere レベル 9",
+            "ko": "Noosphere 레벨 9"
+          },
+          "prereq": {
+            "zh-Hant": "網路等級 9。點數門檻未公開。",
+            "zh-Hans": "网络等级 9。点数门槛未公开。",
+            "en": "Network level 9. The point threshold is not published.",
+            "ja": "ネットワークレベル 9。必要点数は未公開。",
+            "ko": "네트워크 레벨 9. 필요 점수는 공개되지 않았다."
+          },
+          "unlocks": [
+            "Knight Castellan",
+            "Drop Keep",
+            "Void Shield Generator"
+          ]
+        }
+      ],
+      "buildings": [
+        {
+          "name": "Dominus Forgeshrine",
+          "category": "headquarters",
+          "tier": "Noosphere Lv.0",
+          "cost": "400 Req",
+          "stats": "HP 8000 · Armour 8",
+          "unlocks": "Cybernetica Datasmith · Skitarii Marshal · Technoarcheologist · Knight Castellan (Lv.9)",
+          "role": {
+            "zh-Hant": "總部。建立 Noosphere Network。生產指揮官、負責建造的 Datasmith，以及等級 9 的 Knight Castellan。失掉它會讓網路停擺。",
+            "zh-Hans": "总部。建立 Noosphere Network。生产指挥官、负责建造的 Datasmith，以及等级 9 的 Knight Castellan。失掉它会让网络停摆。",
+            "en": "Headquarters. Creates the Noosphere Network. Produces commanders, the Datasmith builder, and, at Noosphere level 9, the Knight Castellan. Losing it disables the network.",
+            "ja": "司令部。Noosphere Network を作る。指揮官、建設担当の Datasmith、そしてレベル 9 で Knight Castellan を出す。失うとネットワークが止まる。",
+            "ko": "본부. Noosphere Network를 만든다. 지휘관, 건설 담당 Datasmith, 그리고 레벨 9에서 Knight Castellan을 생산한다. 잃으면 네트워크가 멈춘다."
+          }
+        },
+        {
+          "name": "War Cohort Altar",
+          "category": "production",
+          "tier": "Noosphere Lv.0",
+          "cost": "85 Req",
+          "stats": "HP 2500 · Armour 3",
+          "unlocks": "Skitarii Rangers · Skitarii Vanguards · Sicarian Ruststalkers · Ironstrider Ballistarius (Lv.5)",
+          "role": {
+            "zh-Hant": "Skitarii 生產與研究。Noosphere 等級 0 就能蓋。強化網路。Ironstrider 需要等級 5。",
+            "zh-Hans": "Skitarii 生产与研究。Noosphere 等级 0 就能盖。强化网络。Ironstrider 需要等级 5。",
+            "en": "Skitarii production and research. Can be built at Noosphere 0. Strengthens the network. The Ironstrider needs level 5.",
+            "ja": "Skitarii の生産と研究。Noosphere 0 で建てられる。ネットワークを強める。Ironstrider はレベル 5。",
+            "ko": "Skitarii 생산과 연구. Noosphere 0에서 지을 수 있다. 네트워크를 강화한다. Ironstrider는 레벨 5."
+          }
+        },
+        {
+          "name": "Omnissian Cult",
+          "category": "production",
+          "tier": "Noosphere Lv.0",
+          "cost": "120 Req, 10 Power",
+          "stats": "HP 2500 · Armour 6",
+          "unlocks": "Cybernetica Datasmith · Kataphron Breachers · Kataphron Destroyers · Corpuscarii Electro-priests (Lv.4) · Kastelan Robot Maniple (Lv.5)",
+          "role": {
+            "zh-Hant": "Cult Mechanicus 生產與研究。等級 0 可蓋。Electro-Priest 需要等級 4，Kastelan 需要等級 5。",
+            "zh-Hans": "Cult Mechanicus 生产与研究。等级 0 可盖。Electro-Priest 需要等级 4，Kastelan 需要等级 5。",
+            "en": "Cult Mechanicus production and research. Buildable at Noosphere 0. Electro-Priests need level 4. Kastelans need level 5.",
+            "ja": "Cult Mechanicus の生産と研究。レベル 0 で建てられる。Electro-Priest はレベル 4、Kastelan はレベル 5。",
+            "ko": "Cult Mechanicus 생산과 연구. 레벨 0에서 지을 수 있다. Electro-Priest는 레벨 4, Kastelan은 레벨 5."
+          }
+        },
+        {
+          "name": "War Cohort Armoury",
+          "category": "production",
+          "tier": "Noosphere Lv.5",
+          "cost": "275 Req, 25 Power",
+          "stats": "HP 5000 · Armour 8",
+          "unlocks": "Onager Dunecrawler · Skorpius Disintegrator (Lv.7)",
+          "role": {
+            "zh-Hant": "載具生產。建築本身需要 Noosphere 等級 5。Skorpius 另需等級 7。",
+            "zh-Hans": "载具生产。建筑本身需要 Noosphere 等级 5。Skorpius 另需等级 7。",
+            "en": "Vehicle production. The building itself requires Noosphere level 5. The Skorpius additionally requires level 7.",
+            "ja": "車両生産。建築自体が Noosphere レベル 5。Skorpius はさらにレベル 7。",
+            "ko": "차량 생산. 건물 자체가 Noosphere 레벨 5. Skorpius는 추가로 레벨 7."
+          }
+        },
+        {
+          "name": "Drop Keep",
+          "category": "fortification",
+          "tier": "Noosphere Lv.9",
+          "cost": "1000 Req, 380 Power, 17s",
+          "stats": "HP 5000 · Armour 10",
+          "unlocks": "Knight Castellan (Lv.9)",
+          "role": {
+            "zh-Hant": "Noosphere 等級 9 的投放建築。可落在視野內任何地方，投放前造成範圍傷害，並投放一名 Knight Castellan。",
+            "zh-Hans": "Noosphere 等级 9 的投放建筑。可落在视野内任何地方，投放前造成范围伤害，并投放一名 Knight Castellan。",
+            "en": "Noosphere level 9 deployment structure. Lands anywhere in vision, deals area damage before deploying, and deploys a Knight Castellan.",
+            "ja": "Noosphere レベル 9 の展開建築。視界内のどこへでも降り、展開前に範囲ダメージを与え、Knight Castellan を出す。",
+            "ko": "Noosphere 레벨 9 배치 건물. 시야 안 어디에나 착지하고, 배치 전에 범위 피해를 준 뒤 Knight Castellan을 내보낸다."
+          }
+        },
+        {
+          "name": "Cogitator Relay",
+          "category": "utility",
+          "tier": "Noosphere Lv.0",
+          "cost": "50 Req",
+          "stats": "HP 1600 · Armour 4",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "把 Noosphere 補過空隙。耐久低。連回 Dominus Forgeshrine 之後計 1 點。Optimised Fabrication 把它降到 25 Req。",
+            "zh-Hans": "把 Noosphere 补过空隙。耐久低。连回 Dominus Forgeshrine 之后计 1 点。Optimised Fabrication 把它降到 25 Req。",
+            "en": "Extends the Noosphere across gaps. Low durability. Counts as 1 network point once linked back to the Dominus Forgeshrine. Optimised Fabrication cuts it to 25 Req.",
+            "ja": "隙間を越えて Noosphere を延ばす。耐久は低い。Dominus Forgeshrine まで繋がると 1 点。Optimised Fabrication で 25 Req になる。",
+            "ko": "틈을 넘어 Noosphere를 늘린다. 내구가 낮다. Dominus Forgeshrine까지 연결되면 1점. Optimised Fabrication으로 25 Req가 된다."
+          }
+        },
+        {
+          "name": "Emanatus Field Generator",
+          "category": "fortification",
+          "tier": "Noosphere Lv.0",
+          "cost": "45 Req, 10 Power",
+          "stats": "HP 4500 · Armour 6",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "駐守碉堡。降低駐軍受到的遠程傷害，並吸收打在他們身上的近戰傷害。容納一隊。強化 Noosphere。沒有等級門檻。",
+            "zh-Hans": "驻守碉堡。降低驻军受到的远程伤害，并吸收打在他们身上的近战伤害。容纳一队。强化 Noosphere。没有等级门槛。",
+            "en": "Garrison bunker. Reduces ranged damage to occupants and absorbs melee damage to them. Shelters one squad. Strengthens the Noosphere. No level gate.",
+            "ja": "駐屯バンカー。中のユニットの被射撃を下げ、近接ダメージを肩代わりする。1 分隊。Noosphere を強める。レベル条件はない。",
+            "ko": "주둔 벙커. 안의 유닛이 받는 원거리 피해를 줄이고, 그들에게 가는 근접 피해를 대신 받는다. 한 분대. Noosphere를 강화한다. 레벨 관문은 없다."
+          }
+        },
+        {
+          "name": "Void Shield Generator",
+          "category": "fortification",
+          "tier": "Noosphere Lv.9",
+          "cost": "425 Req, 75 Power",
+          "stats": "HP 2200 · Armour 8",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "Noosphere 等級 9 的護盾。護盾強度耗盡前，抵消射入的遠程攻擊。敵人可以走進來，不能從外面射進來。友軍可以走出去。",
+            "zh-Hans": "Noosphere 等级 9 的护盾。护盾强度耗尽前，抵消射入的远程攻击。敌人可以走进来，不能从外面射进来。友军可以走出去。",
+            "en": "Noosphere level 9 shield. Negates incoming ranged attacks until Shield Strength is depleted. Enemies can walk in; they cannot shoot in from outside. Friendly units can walk out.",
+            "ja": "Noosphere レベル 9 のシールド。Shield Strength が尽きるまで、外からの射撃を無効にする。敵は歩いて入れるが、外から撃ち込めない。味方は外へ出られる。",
+            "ko": "Noosphere 레벨 9 보호막. Shield Strength가 떨어지기 전까지 들어오는 원거리 공격을 막는다. 적은 걸어 들어올 수 있고, 밖에서 쏠 수는 없다. 아군은 걸어 나갈 수 있다."
+          }
+        },
+        {
+          "name": "Cognis Weapon Platform",
+          "category": "fortification",
+          "tier": "Noosphere Lv.0",
+          "cost": "200 Req, 20 Power",
+          "stats": "HP 1800 · Armour 5",
+          "unlocks": "Cognis Heavy Stubbers: 100 Req, 15s · Plasma Culverins: 100 Req, 10 Power, 15s · Cognis Flamers: 150 Req, 5 Power, 15s · Cognis Lascannons: 50 Req, 20 Power, 15s",
+          "role": {
+            "zh-Hant": "可升級的砲塔。強化 Noosphere。基礎平台對輕甲好、射速高。預設武器未公開。",
+            "zh-Hans": "可升级的炮塔。强化 Noosphere。基础平台对轻甲好、射速高。默认武器未公开。",
+            "en": "Upgradable turret. Strengthens the Noosphere. The base platform is good versus light armour, with a high fire rate. The default weapon is not published.",
+            "ja": "強化できるタレット。Noosphere を強める。基礎は軽装甲に有効で射撃速度が高い。初期武装は未公開。",
+            "ko": "업그레이드되는 포탑. Noosphere를 강화한다. 기본 플랫폼은 경장갑에 좋고 연사력이 높다. 기본 무기는 공개되지 않았다."
+          }
+        },
+        {
+          "name": "Sensorium",
+          "category": "economy",
+          "tier": "Noosphere Lv.0",
+          "cost": "150 Req, 10 Power, 30s",
+          "stats": "HP 2100 · Armour 6 · 130 Req/min",
+          "unlocks": "Sensorium II: 150 Req, 20 Power, HP 3200, Heavy Stubber · Sensorium III: 150 Req, 30 Power, HP 5700, Heavy Phosphor Blaster",
+          "role": {
+            "zh-Hant": "徵召點升級。計入 Noosphere。失掉一座會降低網路，單位造價跟著上升。II、III 是升級。",
+            "zh-Hans": "征召点升级。计入 Noosphere。失掉一座会降低网络，单位造价跟着上升。II、III 是升级。",
+            "en": "Requisition-point upgrade. Counts toward the Noosphere. Losing one lowers the network, so unit costs rise. II and III are upgrades.",
+            "ja": "徴募ポイントの強化。Noosphere に数える。失うとネットワークが下がり、ユニット費用が上がる。II と III は強化。",
+            "ko": "징집 지점 업그레이드. Noosphere에 센다. 잃으면 네트워크가 내려가 유닛 비용이 오른다. II와 III는 업그레이드다."
+          }
+        },
+        {
+          "name": "Power Node",
+          "category": "economy",
+          "tier": "Noosphere Lv.0",
+          "cost": "Free, 10s",
+          "stats": "15 Power/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "可佔領的 Power 點。免費。步兵可以佔領。用 Thermic Plasma Regulator 增加 Power。",
+            "zh-Hans": "可占领的 Power 点。免费。步兵可以占领。用 Thermic Plasma Regulator 增加 Power。",
+            "en": "Capturable Power point. Free. Infantry can capture it. Upgrade with a Thermic Plasma Regulator for more Power.",
+            "ja": "占領できる Power 地点。無料。歩兵が占領できる。Thermic Plasma Regulator で Power を増やす。",
+            "ko": "점령하는 Power 지점. 무료. 보병이 점령할 수 있다. Thermic Plasma Regulator로 Power를 늘린다."
+          }
+        },
+        {
+          "name": "Thermic Plasma Regulator",
+          "category": "economy",
+          "tier": "Noosphere Lv.0",
+          "cost": "150 Req, 5s",
+          "stats": "HP 2000 · Armour 3 · 10 Power/min",
+          "unlocks": "—",
+          "role": {
+            "zh-Hant": "Power 點升級。增加 Power，並強化 Noosphere。耐久低。不叫 Power Generator。Repair Protocols 對它無效。",
+            "zh-Hans": "Power 点升级。增加 Power，并强化 Noosphere。耐久低。不叫 Power Generator。Repair Protocols 对它无效。",
+            "en": "Power-point upgrade. Adds Power and strengthens the Noosphere. Low durability. Not named Power Generator. Repair Protocols does not apply to it.",
+            "ja": "Power 地点の強化。Power を増やし、Noosphere を強める。耐久は低い。Power Generator とは呼ばない。Repair Protocols は効かない。",
+            "ko": "Power 지점 업그레이드. Power를 더하고 Noosphere를 강화한다. 내구가 낮다. Power Generator가 아니다. Repair Protocols는 적용되지 않는다."
+          }
+        }
+      ],
+      "research": [
+        {
+          "name": "Scriptural Prognosis",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.0",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "Auger Vision 範圍 +75%。基礎範圍未公開。沒有 Noosphere 門檻。",
+            "zh-Hans": "Auger Vision 范围 +75%。基础范围未公开。没有 Noosphere 门槛。",
+            "en": "Auger Vision range +75%. The base range is not published. No Noosphere gate.",
+            "ja": "Auger Vision の範囲 +75%。基礎範囲は未公開。Noosphere 条件はない。",
+            "ko": "Auger Vision 범위 +75%. 기본 범위는 공개되지 않았다. Noosphere 관문은 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Battle Codifier I",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.0",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "場上 Datasmith 在 2 名或以下時，可快速免費生產。資料站的效果值是生產費用 −100%。「快速」的倍率未公開。",
+            "zh-Hans": "场上 Datasmith 在 2 名或以下时，可快速免费生产。资料站的效果值是生产费用 −100%。「快速」的倍率未公开。",
+            "en": "Cybernetica Datasmiths can be rapidly produced for free while 2 or fewer are on the field. The database value is −100% production cost. The speed multiplier is not published.",
+            "ja": "フィールド上の Datasmith が 2 体以下なら、高速で無料生産できる。データベースの値は生産費 −100%。速度倍率は未公開。",
+            "ko": "필드의 Datasmith가 2명 이하일 때 빠르게 무료로 생산할 수 있다. 자료 값은 생산 비용 −100%. 속도 배수는 공개되지 않았다."
+          },
+          "available": true
+        },
+        {
+          "name": "Battle Codifier II",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.2",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "場上 Datasmith 在 4 名或以下時，可快速免費生產。生產費用 −100%。需要 Battle Codifier I 與 Noosphere 等級 2。速度倍率未公開。",
+            "zh-Hans": "场上 Datasmith 在 4 名或以下时，可快速免费生产。生产费用 −100%。需要 Battle Codifier I 与 Noosphere 等级 2。速度倍率未公开。",
+            "en": "Cybernetica Datasmiths can be rapidly produced for free while 4 or fewer are on the field. Production cost −100%. Needs Battle Codifier I and Noosphere level 2. The speed multiplier is not published.",
+            "ja": "フィールド上の Datasmith が 4 体以下なら、高速で無料生産できる。生産費 −100%。Battle Codifier I と Noosphere レベル 2 が必要。速度倍率は未公開。",
+            "ko": "필드의 Datasmith가 4명 이하일 때 빠르게 무료로 생산할 수 있다. 생산 비용 −100%. Battle Codifier I과 Noosphere 레벨 2가 필요하다. 속도 배수는 공개되지 않았다."
+          },
+          "available": true
+        },
+        {
+          "name": "Battle Codifier III",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.4",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "場上 Datasmith 在 8 名或以下時，可快速免費生產。生產費用 −100%。需要 Battle Codifier II 與 Noosphere 等級 4。速度倍率未公開。",
+            "zh-Hans": "场上 Datasmith 在 8 名或以下时，可快速免费生产。生产费用 −100%。需要 Battle Codifier II 与 Noosphere 等级 4。速度倍率未公开。",
+            "en": "Cybernetica Datasmiths can be rapidly produced for free while 8 or fewer are on the field. Production cost −100%. Needs Battle Codifier II and Noosphere level 4. The speed multiplier is not published.",
+            "ja": "フィールド上の Datasmith が 8 体以下なら、高速で無料生産できる。生産費 −100%。Battle Codifier II と Noosphere レベル 4 が必要。速度倍率は未公開。",
+            "ko": "필드의 Datasmith가 8명 이하일 때 빠르게 무료로 생산할 수 있다. 생산 비용 −100%. Battle Codifier II와 Noosphere 레벨 4가 필요하다. 속도 배수는 공개되지 않았다."
+          },
+          "available": true
+        },
+        {
+          "name": "Optimised Fabrication",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.2",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "Cogitator Relay 費用 −50%（50 Req 變為 25 Req）。Cognis Weapon Platform、Emanatus Field Generator、Void Shield Generator 費用 −25%。需要 Noosphere 等級 2。",
+            "zh-Hans": "Cogitator Relay 费用 −50%（50 Req 变为 25 Req）。Cognis Weapon Platform、Emanatus Field Generator、Void Shield Generator 费用 −25%。需要 Noosphere 等级 2。",
+            "en": "Cogitator Relays cost 50% less (50 Req becomes 25 Req). Cognis Weapon Platform, Emanatus Field Generator and Void Shield Generator cost 25% less. Needs Noosphere level 2.",
+            "ja": "Cogitator Relay の費用 −50%（50 Req が 25 Req）。Cognis Weapon Platform、Emanatus Field Generator、Void Shield Generator は −25%。Noosphere レベル 2。",
+            "ko": "Cogitator Relay 비용 −50% (50 Req가 25 Req). Cognis Weapon Platform, Emanatus Field Generator, Void Shield Generator는 −25%. Noosphere 레벨 2가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Autosermon of Deployment",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.4",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "所有單位的 Req 補給費用 −20%。派系頁寫成 upkeep −20%。需要 Noosphere 等級 4。",
+            "zh-Hans": "所有单位的 Req 补给费用 −20%。派系页写成 upkeep −20%。需要 Noosphere 等级 4。",
+            "en": "Requisition supply cost of all units −20%. The faction page words the same upgrade as 20% less upkeep. Needs Noosphere level 4.",
+            "ja": "全ユニットの Req 補給費 −20%。派閥ページは同じ強化を upkeep −20% と書く。Noosphere レベル 4。",
+            "ko": "모든 유닛의 Req 보급 비용 −20%. 진영 페이지는 같은 업그레이드를 upkeep −20%로 적는다. Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Repair Protocols",
+          "building": "Dominus Forgeshrine",
+          "tier": "Noosphere Lv.6",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "提高建築回血速度。不適用於 Sensorium、Thermic Plasma Regulator、Emanatus Field Generator、Void Shield Generator。速率未公開。需要 Noosphere 等級 6。",
+            "zh-Hans": "提高建筑回血速度。不适用于 Sensorium、Thermic Plasma Regulator、Emanatus Field Generator、Void Shield Generator。速率未公开。需要 Noosphere 等级 6。",
+            "en": "Increases the HP regain rate for structures. Does not apply to Sensorium, Thermic Plasma Regulator, Emanatus Field Generator or Void Shield Generator. No rate is published. Needs Noosphere level 6.",
+            "ja": "建築の HP 回復速度を上げる。Sensorium、Thermic Plasma Regulator、Emanatus Field Generator、Void Shield Generator には効かない。速度は未公開。Noosphere レベル 6。",
+            "ko": "건물 생명력 회복 속도를 높인다. Sensorium, Thermic Plasma Regulator, Emanatus Field Generator, Void Shield Generator에는 적용되지 않는다. 속도는 공개되지 않았다. Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Inloaded Lethality",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.2",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "War Cohort Altar 與 War Cohort Armoury 生產的單位造成的全部傷害 +10%。需要 Noosphere 等級 2。",
+            "zh-Hans": "War Cohort Altar 与 War Cohort Armoury 生产的单位造成的全部伤害 +10%。需要 Noosphere 等级 2。",
+            "en": "All damage dealt by units from War Cohort Altars and War Cohort Armouries +10%. Needs Noosphere level 2.",
+            "ja": "War Cohort Altar と War Cohort Armoury のユニットの全与ダメージ +10%。Noosphere レベル 2。",
+            "ko": "War Cohort Altar와 War Cohort Armoury 유닛이 가하는 모든 피해 +10%. Noosphere 레벨 2가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Battle Maniple Mobilisation",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.2",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "為 Skitarii Rangers 與 Skitarii Vanguards 解鎖 Force Augmentation I 裝備。需要 Noosphere 等級 2。加模型的數量不在研究提示裡。",
+            "zh-Hans": "为 Skitarii Rangers 与 Skitarii Vanguards 解锁 Force Augmentation I 装备。需要 Noosphere 等级 2。加模型的数量不在研究提示里。",
+            "en": "Unlocks Force Augmentation I wargear for Skitarii Rangers and Skitarii Vanguards. Needs Noosphere level 2. The extra-model count is not in the research tooltip.",
+            "ja": "Skitarii Rangers と Skitarii Vanguards の Force Augmentation I 装備を解放。Noosphere レベル 2。追加モデル数は研究ツールチップにない。",
+            "ko": "Skitarii Rangers와 Skitarii Vanguards의 Force Augmentation I 장비를 연다. Noosphere 레벨 2. 추가 모델 수는 연구 툴팁에 없다."
+          },
+          "available": true
+        },
+        {
+          "name": "Greater Battle Maniple Mobilisation",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.4",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "為 Skitarii Rangers 與 Skitarii Vanguards 解鎖 Force Augmentation II 裝備。需要 Battle Maniple Mobilisation 與 Noosphere 等級 4。",
+            "zh-Hans": "为 Skitarii Rangers 与 Skitarii Vanguards 解锁 Force Augmentation II 装备。需要 Battle Maniple Mobilisation 与 Noosphere 等级 4。",
+            "en": "Unlocks Force Augmentation II wargear for Skitarii Rangers and Skitarii Vanguards. Needs Battle Maniple Mobilisation and Noosphere level 4.",
+            "ja": "Skitarii Rangers と Skitarii Vanguards の Force Augmentation II 装備を解放。Battle Maniple Mobilisation と Noosphere レベル 4。",
+            "ko": "Skitarii Rangers와 Skitarii Vanguards의 Force Augmentation II 장비를 연다. Battle Maniple Mobilisation과 Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Sicarian Cohort Expansion",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.4",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "為 Sicarian Ruststalkers 解鎖 Force Augmentation I 裝備。需要 Noosphere 等級 4。",
+            "zh-Hans": "为 Sicarian Ruststalkers 解锁 Force Augmentation I 装备。需要 Noosphere 等级 4。",
+            "en": "Unlocks Force Augmentation I wargear for Sicarian Ruststalkers. Needs Noosphere level 4.",
+            "ja": "Sicarian Ruststalkers の Force Augmentation I 装備を解放。Noosphere レベル 4。",
+            "ko": "Sicarian Ruststalkers의 Force Augmentation I 장비를 연다. Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Greater Sicarian Cohort Expansion",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.6",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "為 Sicarian Ruststalkers 解鎖 Force Augmentation II 裝備。需要 Sicarian Cohort Expansion 與 Noosphere 等級 6。",
+            "zh-Hans": "为 Sicarian Ruststalkers 解锁 Force Augmentation II 装备。需要 Sicarian Cohort Expansion 与 Noosphere 等级 6。",
+            "en": "Unlocks Force Augmentation II wargear for Sicarian Ruststalkers. Needs Sicarian Cohort Expansion and Noosphere level 6.",
+            "ja": "Sicarian Ruststalkers の Force Augmentation II 装備を解放。Sicarian Cohort Expansion と Noosphere レベル 6。",
+            "ko": "Sicarian Ruststalkers의 Force Augmentation II 장비를 연다. Sicarian Cohort Expansion과 Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Bulwark Imperative",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.4",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "掩體或駐守中的所有單位造成傷害 +25%。需要 Noosphere 等級 4。",
+            "zh-Hans": "掩体或驻守中的所有单位造成伤害 +25%。需要 Noosphere 等级 4。",
+            "en": "Damage dealt by all units in cover or garrisons +25%. Needs Noosphere level 4.",
+            "ja": "カバー内または駐屯中の全ユニットの与ダメージ +25%。Noosphere レベル 4。",
+            "ko": "엄폐나 주둔 중인 모든 유닛의 가한 피해 +25%. Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Hardened Machine Spirit",
+          "building": "War Cohort Altar",
+          "tier": "Noosphere Lv.6",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "Ironstrider Ballistarii 最大生命 +30%。需要 Noosphere 等級 6。",
+            "zh-Hans": "Ironstrider Ballistarii 最大生命 +30%。需要 Noosphere 等级 6。",
+            "en": "Ironstrider Ballistarii maximum HP +30%. Needs Noosphere level 6.",
+            "ja": "Ironstrider Ballistarii の最大 HP +30%。Noosphere レベル 6。",
+            "ko": "Ironstrider Ballistarii 최대 생명력 +30%. Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Canticles of Battle",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.2",
+          "cost": "90s (time only)",
+          "effect": {
+            "zh-Hant": "Omnissian Cult 生產的單位造成的全部傷害 +10%。需要 Noosphere 等級 2。",
+            "zh-Hans": "Omnissian Cult 生产的单位造成的全部伤害 +10%。需要 Noosphere 等级 2。",
+            "en": "All damage dealt by units from Omnissian Cults +10%. Needs Noosphere level 2.",
+            "ja": "Omnissian Cult のユニットの全与ダメージ +10%。Noosphere レベル 2。",
+            "ko": "Omnissian Cult 유닛이 가하는 모든 피해 +10%. Noosphere 레벨 2가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Battle Servitor Production",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.2",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "為 Kataphron Breachers 與 Kataphron Destroyers 解鎖 Force Augmentation I 裝備。需要 Noosphere 等級 2。",
+            "zh-Hans": "为 Kataphron Breachers 与 Kataphron Destroyers 解锁 Force Augmentation I 装备。需要 Noosphere 等级 2。",
+            "en": "Unlocks Force Augmentation I wargear for Kataphron Breachers and Kataphron Destroyers. Needs Noosphere level 2.",
+            "ja": "Kataphron Breachers と Kataphron Destroyers の Force Augmentation I 装備を解放。Noosphere レベル 2。",
+            "ko": "Kataphron Breachers와 Kataphron Destroyers의 Force Augmentation I 장비를 연다. Noosphere 레벨 2가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Greater Battle Servitor Production",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.4",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "為 Kataphron Breachers 與 Kataphron Destroyers 解鎖 Force Augmentation II 裝備。需要 Battle Servitor Production 與 Noosphere 等級 4。",
+            "zh-Hans": "为 Kataphron Breachers 与 Kataphron Destroyers 解锁 Force Augmentation II 装备。需要 Battle Servitor Production 与 Noosphere 等级 4。",
+            "en": "Unlocks Force Augmentation II wargear for Kataphron Breachers and Kataphron Destroyers. Needs Battle Servitor Production and Noosphere level 4.",
+            "ja": "Kataphron Breachers と Kataphron Destroyers の Force Augmentation II 装備を解放。Battle Servitor Production と Noosphere レベル 4。",
+            "ko": "Kataphron Breachers와 Kataphron Destroyers의 Force Augmentation II 장비를 연다. Battle Servitor Production과 Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Electromartyrs",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.4",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "Corpuscarii Electro-Priests 最大生命 +25%，並解鎖 Force Augmentation I 裝備。需要 Noosphere 等級 4。",
+            "zh-Hans": "Corpuscarii Electro-Priests 最大生命 +25%，并解锁 Force Augmentation I 装备。需要 Noosphere 等级 4。",
+            "en": "Corpuscarii Electro-Priests maximum HP +25%, and unlocks Force Augmentation I wargear for them. Needs Noosphere level 4.",
+            "ja": "Corpuscarii Electro-Priests の最大 HP +25%。Force Augmentation I 装備も解放。Noosphere レベル 4。",
+            "ko": "Corpuscarii Electro-Priests 최대 생명력 +25%, 그리고 Force Augmentation I 장비를 연다. Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Sanctified Electromartyrs",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.4",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "為 Corpuscarii Electro-Priests 解鎖 Force Augmentation II 裝備。需要 Electromartyrs 與 Noosphere 等級 4。",
+            "zh-Hans": "为 Corpuscarii Electro-Priests 解锁 Force Augmentation II 装备。需要 Electromartyrs 与 Noosphere 等级 4。",
+            "en": "Unlocks Force Augmentation II wargear for Corpuscarii Electro-Priests. Needs Electromartyrs and Noosphere level 4.",
+            "ja": "Corpuscarii Electro-Priests の Force Augmentation II 装備を解放。Electromartyrs と Noosphere レベル 4。",
+            "ko": "Corpuscarii Electro-Priests의 Force Augmentation II 장비를 연다. Electromartyrs와 Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Enhanced Bionics",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.4",
+          "cost": "180s (time only)",
+          "effect": {
+            "zh-Hant": "新的 Cybernetica Datasmith 以精銳等級 3 開始。Omnissian Cult 生產的其他單位以精銳等級 1 開始。需要 Noosphere 等級 4。",
+            "zh-Hans": "新的 Cybernetica Datasmith 以精锐等级 3 开始。Omnissian Cult 生产的其他单位以精锐等级 1 开始。需要 Noosphere 等级 4。",
+            "en": "New Cybernetica Datasmiths start at veterancy 3. All other units produced from Omnissian Cults start at veterancy 1. Needs Noosphere level 4.",
+            "ja": "新しい Cybernetica Datasmith は精鋭レベル 3 で始まる。Omnissian Cult の他のユニットは精鋭レベル 1。Noosphere レベル 4。",
+            "ko": "새 Cybernetica Datasmith는 베테랑 3으로 시작한다. Omnissian Cult에서 생산한 다른 유닛은 베테랑 1. Noosphere 레벨 4가 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Maniple Expansion",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.6",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "為 Kastelan Robot Maniple 解鎖 Force Augmentation I 裝備。需要 Noosphere 等級 6。",
+            "zh-Hans": "为 Kastelan Robot Maniple 解锁 Force Augmentation I 装备。需要 Noosphere 等级 6。",
+            "en": "Unlocks Force Augmentation I wargear for Kastelan Robot Maniples. Needs Noosphere level 6.",
+            "ja": "Kastelan Robot Maniple の Force Augmentation I 装備を解放。Noosphere レベル 6。",
+            "ko": "Kastelan Robot Maniple의 Force Augmentation I 장비를 연다. Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Greater Maniple Expansion",
+          "building": "Omnissian Cult",
+          "tier": "Noosphere Lv.6",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "為 Kastelan Robot Maniple 解鎖 Force Augmentation II 裝備。需要 Maniple Expansion 與 Noosphere 等級 6。",
+            "zh-Hans": "为 Kastelan Robot Maniple 解锁 Force Augmentation II 装备。需要 Maniple Expansion 与 Noosphere 等级 6。",
+            "en": "Unlocks Force Augmentation II wargear for Kastelan Robot Maniples. Needs Maniple Expansion and Noosphere level 6.",
+            "ja": "Kastelan Robot Maniple の Force Augmentation II 装備を解放。Maniple Expansion と Noosphere レベル 6。",
+            "ko": "Kastelan Robot Maniple의 Force Augmentation II 장비를 연다. Maniple Expansion과 Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Auto-Divinatory Targeting",
+          "building": "War Cohort Armoury",
+          "tier": "Noosphere Lv.6",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "Onager Dunecrawler 與 Skorpius Disintegrator 造成的傷害 +15%。需要 Noosphere 等級 6。",
+            "zh-Hans": "Onager Dunecrawler 与 Skorpius Disintegrator 造成的伤害 +15%。需要 Noosphere 等级 6。",
+            "en": "Damage dealt by Onager Dunecrawlers and Skorpius Disintegrators +15%. Needs Noosphere level 6.",
+            "ja": "Onager Dunecrawler と Skorpius Disintegrator の与ダメージ +15%。Noosphere レベル 6。",
+            "ko": "Onager Dunecrawler와 Skorpius Disintegrator가 가하는 피해 +15%. Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Autosavant Spirits",
+          "building": "War Cohort Armoury",
+          "tier": "Noosphere Lv.6",
+          "cost": "150s (time only)",
+          "effect": {
+            "zh-Hant": "提高所有載具的脫戰回血速度。速率未公開。需要 Noosphere 等級 6。",
+            "zh-Hans": "提高所有载具的脱战回血速度。速率未公开。需要 Noosphere 等级 6。",
+            "en": "Increases the HP regain rate for all vehicles while out of combat. No rate is published. Needs Noosphere level 6.",
+            "ja": "全車両の非戦闘時 HP 回復速度を上げる。速度は未公開。Noosphere レベル 6。",
+            "ko": "모든 차량의 비전투 생명력 회복 속도를 높인다. 속도는 공개되지 않았다. Noosphere 레벨 6이 필요하다."
+          },
+          "available": true
+        },
+        {
+          "name": "Acquisition At Any Cost",
+          "building": "—",
+          "tier": "Noosphere Lv.2",
+          "cost": "120s (time only)",
+          "effect": {
+            "zh-Hant": "所有步兵佔領速度 +100%。資料裡有這項，需要 Noosphere 等級 2，但本版本無法研究。",
+            "zh-Hans": "所有步兵占领速度 +100%。资料里有这项，需要 Noosphere 等级 2，但本版本无法研究。",
+            "en": "Capture speed +100% for all infantry. Present in the data at Noosphere level 2. Cannot be researched in this build.",
+            "ja": "全歩兵の占領速度 +100%。データにはあり、Noosphere レベル 2。このビルドでは研究できない。",
+            "ko": "모든 보병 점령 속도 +100%. 데이터에는 있고 Noosphere 레벨 2. 이 빌드에서는 연구할 수 없다."
+          },
+          "available": false
+        }
+      ],
+      "notes": {
+        "zh-Hant": [
+          "門檻是 Noosphere 等級，不是 T1–T3。建築只有連回 Dominus Forgeshrine 才計點。沒連上或蓋到一半都不計。等級 1–10 的確切點數門檻未公開。",
+          "24 項可以購買。Acquisition At Any Cost 在資料裡（步兵佔領 +100%，Noosphere 等級 2，120 秒），此版本無法研究。32 個內部鍵沒有核實的名稱或效果，已省略。",
+          "等級 3 及等級 10 有價格列，沒有找到獨有的單位或研究門檻，不另開階段。Skitarii 基礎是 100 Req，已公開的列每點少 5 Req，等級 10 為 50。缺的列沒有用公式補上。等級 5 等於 22 點只出現在一份建造順序，不當作規則。",
+          "Repair Protocols 與 Autosavant Spirits 沒有公開回血速率。Battle Codifier 的「快速」倍率未公開。Auger Vision 只公開 +75%，基礎範圍未公開。",
+          "Sensorium III 的護甲與各階收入增幅未公開。Cognis 的預設武器未公開。砲塔傷害隨 Noosphere 提高尚未確認，不寫進表。",
+          "一份指南的單位價格和上市基礎造價不同，沒有採用。把 Omnissian Cult 叫做 T2 是非正式說法，不是建築門檻。生產建築各 +3 點、Void Shield +3 點只有單一來源，不寫成定論。Relay 的 1 點有多個來源。",
+          "Knight Castellan 可在 Forgeshrine 訓練（1000 Req、380 Power、15 秒），或由 Drop Keep 投放（同樣的資源，建築建造 17 秒）。兩者都要 Noosphere 等級 9。"
+        ],
+        "zh-Hans": [
+          "门槛是 Noosphere 等级，不是 T1–T3。建筑只有连回 Dominus Forgeshrine 才计点。没连上或盖到一半都不计。等级 1–10 的确切点数门槛未公开。",
+          "24 项可以购买。Acquisition At Any Cost 在资料里（步兵占领 +100%，Noosphere 等级 2，120 秒），此版本无法研究。32 个内部键没有核实的名称或效果，已省略。",
+          "等级 3 与等级 10 有价格列，没有找到独有的单位或研究门槛，不另开阶段。Skitarii 基础是 100 Req，已公开的列每点少 5 Req，等级 10 为 50。缺的列没有用公式补上。等级 5 等于 22 点只出现在一份建造顺序，不当作规则。",
+          "Repair Protocols 与 Autosavant Spirits 没有公开回血速率。Battle Codifier 的「快速」倍率未公开。Auger Vision 只公开 +75%，基础范围未公开。",
+          "Sensorium III 的护甲与各阶收入增幅未公开。Cognis 的默认武器未公开。炮塔伤害随 Noosphere 提高尚未确认，不写进表。",
+          "一份指南的单位价格和上市基础造价不同，没有采用。把 Omnissian Cult 叫做 T2 是非正式说法，不是建筑门槛。生产建筑各 +3 点、Void Shield +3 点只有单一来源，不写成定论。Relay 的 1 点有多个来源。",
+          "Knight Castellan 可在 Forgeshrine 训练（1000 Req、380 Power、15 秒），或由 Drop Keep 投放（同样的资源，建筑建造 17 秒）。两者都要 Noosphere 等级 9。"
+        ],
+        "en": [
+          "The gate is Noosphere level, not a T1–T3 ladder. A structure adds points only while a chain links it back to the Dominus Forgeshrine. An unlinked or half-built structure adds nothing. Exact point thresholds for levels 1–10 are not published.",
+          "24 researches can be bought. Acquisition At Any Cost is in the data (infantry capture +100%, Noosphere level 2, 120s) and cannot be researched. 32 internal keys have no verified name or effect and are omitted.",
+          "Level 3 and level 10 have price-table rows and no unique unit or research gate, so they are not separate steps. Skitarii base cost is 100 Req. Published rows lose 5 Req per network point and reach 50 at level 10. Missing rows were not filled from that formula. Level 5 equals 22 points in one build-order line only, and that is not a rule.",
+          "Repair Protocols and Autosavant Spirits have no published regen rate. Battle Codifier's rapid multiplier is not published. Auger Vision's base range is not published, only +75%.",
+          "Sensorium III armour and per-tier income increases are unpublished. The default Cognis weapon is unpublished. Turret damage scaling with the Noosphere is not confirmed and is not in the table.",
+          "One guide's unit prices differ from launch base costs and were not used. Calling the Omnissian Cult T2 is informal, not a building gate. +3 points per production building and +3 for the Void Shield are single-source and not treated as settled. The Relay's 1 point has more than one source.",
+          "The Knight Castellan can be trained at the Forgeshrine (1000 Req, 380 Power, 15s) or deployed by a Drop Keep (same resource cost, 17s structure build). Both need Noosphere level 9."
+        ],
+        "ja": [
+          "条件は Noosphere レベルで、T1–T3 ではない。建築は Dominus Forgeshrine まで繋がっているときだけ点になる。未接続や建設途中は 0。レベル 1–10 の必要点数は未公開。",
+          "24 件が買える。Acquisition At Any Cost はデータにある（歩兵の占領 +100%、Noosphere レベル 2、120 秒）が、このビルドでは研究できない。確認された名前も効果もない内部キー 32 件は省いた。",
+          "レベル 3 と 10 には価格行があるが、固有のユニットや研究条件は見つかっていないので、別段階にはしない。Skitarii の基本は 100 Req。公開行は点ごとに 5 Req 下がり、レベル 10 で 50。欠けた行は式で埋めていない。レベル 5 が 22 点というのはビルド順 1 件だけで、規則にしない。",
+          "Repair Protocols と Autosavant Spirits に公開された回復速度はない。Battle Codifier の「高速」倍率は未公開。Auger Vision は +75% だけで、基礎範囲は未公開。",
+          "Sensorium III の装甲と段階ごとの収入増は未公開。Cognis の初期武装は未公開。タレットダメージが Noosphere で伸びることは未確認なので、表に書いていない。",
+          "あるガイドのユニット価格は発売時の基本コストと違うので使っていない。Omnissian Cult を T2 と呼ぶのは非正式で、建築条件ではない。生産建築 +3 点、Void Shield +3 点は単一出典なので確定値にしない。Relay の 1 点は複数出典がある。",
+          "Knight Castellan は Forgeshrine で生産できる（1000 Req、380 Power、15 秒）。Drop Keep でも展開できる（同じ資源、建築の建設 17 秒）。どちらも Noosphere レベル 9。"
+        ],
+        "ko": [
+          "관문은 Noosphere 레벨이며 T1–T3가 아니다. 건물은 Dominus Forgeshrine까지 연결될 때만 점수가 된다. 연결되지 않았거나 건설 중이면 0이다. 레벨 1–10의 정확한 필요 점수는 공개되지 않았다.",
+          "24개를 살 수 있다. Acquisition At Any Cost는 데이터에 있다 (보병 점령 +100%, Noosphere 레벨 2, 120초). 이 빌드에서는 연구할 수 없다. 확인된 이름이나 효과가 없는 내부 키 32개는 뺐다.",
+          "레벨 3과 10에는 가격 행이 있지만, 고유한 유닛이나 연구 관문은 찾지 못해 별도 단계로 두지 않았다. Skitarii 기본은 100 Req다. 공개된 행은 점수마다 5 Req씩 내려 레벨 10에서 50이 된다. 빈 행은 식으로 채우지 않았다. 레벨 5가 22점이라는 말은 빌드 오더 한 줄뿐이라 규칙으로 쓰지 않는다.",
+          "Repair Protocols와 Autosavant Spirits에는 공개된 회복 속도가 없다. Battle Codifier의 빠름 배수는 공개되지 않았다. Auger Vision은 +75%만 공개되고, 기본 범위는 공개되지 않았다.",
+          "Sensorium III 장갑과 단계별 수입 증가는 공개되지 않았다. Cognis 기본 무기는 공개되지 않았다. 포탑 피해가 Noosphere에 따라 오르는 것은 확인되지 않아 표에 넣지 않았다.",
+          "한 가이드의 유닛 가격은 출시 기본 비용과 달라 쓰지 않았다. Omnissian Cult를 T2로 부르는 것은 비공식이며 건물 관문이 아니다. 생산 건물당 +3점, Void Shield +3점은 단일 출처라 확정값으로 두지 않는다. Relay의 1점은 출처가 둘 이상이다.",
+          "Knight Castellan은 Forgeshrine에서 훈련할 수 있다 (1000 Req, 380 Power, 15초). Drop Keep로도 배치할 수 있다 (같은 자원, 건물 건설 17초). 둘 다 Noosphere 레벨 9가 필요하다."
+        ]
+      },
+      "sources": [
+        "https://www.dawnofwar4db.com/structures/adeptus-mechanicus",
+        "https://www.dawnofwar4db.com/research/adeptus-mechanicus",
+        "https://www.dawnofwar4db.com/factions/adeptus-mechanicus",
+        "https://www.dawnofwar4db.com/beginners-guide",
+        "https://metabot.gg/en/dawn-of-war-4/research",
+        "https://metabot.gg/en/dawn-of-war-4/guides/adeptus-mechanicus-build-order",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/dominus-forgeshrine",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/war-cohort-altar",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/omnissian-cult",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/war-cohort-armoury",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/drop-keep",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/cogitator-relay",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/emanatus-field-generator",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/void-shield-generator",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/cognis-weapon-platform",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/sensorium-ii",
+        "https://metabot.gg/en/dawn-of-war-4/buildings/thermic-plasma-regulator",
+        "https://allthings.how/dawn-of-war-4-resources/",
+        "https://guides-factory.com/guides/dawn-of-war-4-adeptus-mechanicus-guide",
+        "https://dow4stats.com/factions/adeptus-mechanicus"
+      ]
+    }
+  ]
+}

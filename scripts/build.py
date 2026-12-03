@@ -56,10 +56,17 @@ LANG_NAME = {
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pvp_faction_pages import PVP_FACTION_SLUGS, pvp_portal_html, render_pvp_faction
+from tech_pages import (
+    TECH_FACTION_SLUGS,
+    TECH_OVERVIEW_SLUG,
+    render_tech_faction,
+    render_tech_overview,
+    tech_updated,
+)
 
 PLAY = ["gameplay-basics", "controls", "competitive", *PVP_FACTION_SLUGS, "skirmish-multiplayer"]
 STORY = ["characters-story", "campaign"]
-FACTIONS = ["factions", "commanders-equipment", "units-codex"]
+FACTIONS = ["factions", "commanders-equipment", "units-codex", TECH_OVERVIEW_SLUG, *TECH_FACTION_SLUGS]
 MODES = ["last-stand", "army-painter"]
 REF = ["achievements-database", "official-updates", "dev-diaries", "developer-ama", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
 GROUP_SLUGS = {
@@ -85,6 +92,8 @@ SUBLINKS = {
     "pvp-orks",
     "pvp-necrons",
     "pvp-adeptus-mechanicus",
+    TECH_OVERVIEW_SLUG,
+    *TECH_FACTION_SLUGS,
     "achievements-database",
 }
 LEARNING_PATH = [
@@ -104,6 +113,8 @@ LEARNING_PATH = [
     "factions",
     "commanders-equipment",
     "units-codex",
+    TECH_OVERVIEW_SLUG,
+    *TECH_FACTION_SLUGS,
     "last-stand",
     "army-painter",
 ]
@@ -3946,6 +3957,7 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
     if archive is None:
         archive = load_archive()
     stamp = codex_stamp()
+    tech_stamp = tech_updated()
     for locale in LOCALES:
         updates_html, updates_note = render_official_updates(locale)
         comp_html, comp_note = render_competitive(locale)
@@ -3982,6 +3994,25 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
                 "h2s": faction_h2s,
                 "plain": plain_text(faction_html),
                 "sources_note": "",
+            }
+        overview_html, overview_h2s, overview_title, overview_note = render_tech_overview(locale)
+        pages[locale][TECH_OVERVIEW_SLUG] = {
+            "title": overview_title,
+            "updated": tech_stamp,
+            "html": overview_html,
+            "h2s": overview_h2s,
+            "plain": plain_text(overview_html),
+            "sources_note": overview_note,
+        }
+        for tech_slug in TECH_FACTION_SLUGS:
+            tech_html, tech_h2s, tech_title, tech_note = render_tech_faction(locale, tech_slug)
+            pages[locale][tech_slug] = {
+                "title": tech_title,
+                "updated": tech_stamp,
+                "html": tech_html,
+                "h2s": tech_h2s,
+                "plain": plain_text(tech_html),
+                "sources_note": tech_note,
             }
         codex_html, codex_note, codex_h2s, codex_plain = render_codex(locale, pages, archive)
         pages[locale]["units-codex"] = {
@@ -4842,17 +4873,41 @@ def self_check(pages: dict, archive: dict) -> None:
         assert 'aria-current="page"' in faction_page
         assert f"{BASE}/zh-Hant/competitive/" in faction_page
         assert 'id="pvp-identity"' in faction_page and 'id="pvp-build"' in faction_page
+    tech_home = (DIST / "zh-Hant" / TECH_OVERVIEW_SLUG / "index.html").read_text(encoding="utf-8")
+    assert 'class="pvp-switch"' in tech_home and 'class="pvp-portal-grid"' in tech_home
+    assert 'id="tech-compare"' in tech_home and 'id="tech-factions"' in tech_home
+    assert 'class="tech-table-wrap"' in tech_home and 'class="sources-note"' in tech_home
+    assert not article_has_bare_url(tech_home)
+    for tech_slug in TECH_FACTION_SLUGS:
+        assert f"{BASE}/zh-Hant/{tech_slug}/" in tech_home
+        tech_page = (DIST / "zh-Hant" / tech_slug / "index.html").read_text(encoding="utf-8")
+        assert 'class="tech-flow ' in tech_page and 'class="tech-step"' in tech_page
+        assert 'class="tech-table-wrap"' in tech_page
+        assert 'class="pvp-switch"' in tech_page and 'aria-current="page"' in tech_page
+        assert 'id="tech-tree"' in tech_page and 'id="tech-buildings"' in tech_page
+        assert 'id="tech-research"' in tech_page and 'id="tech-notes"' in tech_page
+        assert f"{BASE}/zh-Hant/{TECH_OVERVIEW_SLUG}/" in tech_page
+        assert "/assets/icons/pvp/crest_" in tech_page
+        assert 'class="sources-note"' in tech_page
+        assert not article_has_bare_url(tech_page)
     for loc in LOCALES:
         side = (DIST / loc / "controls" / "index.html").read_text(encoding="utf-8")
         play = (DIST / loc / "gameplay-basics" / "index.html").read_text(encoding="utf-8")
         for faction_slug in PVP_FACTION_SLUGS:
             assert f"{BASE}/{loc}/{faction_slug}/" in side, (loc, faction_slug)
             assert f"{BASE}/{loc}/{faction_slug}/" in play, (loc, faction_slug)
+        assert f"{BASE}/{loc}/{TECH_OVERVIEW_SLUG}/" in side, loc
+        for tech_slug in TECH_FACTION_SLUGS:
+            assert f"{BASE}/{loc}/{tech_slug}/" in side, (loc, tech_slug)
         sitemap = (DIST / "sitemap.xml").read_text(encoding="utf-8")
         assert f"{ORIGIN}/{loc}/pvp-space-marines/" in sitemap
+        assert f"{ORIGIN}/{loc}/{TECH_OVERVIEW_SLUG}/" in sitemap
+        assert f"{ORIGIN}/{loc}/tech-space-marines/" in sitemap
         loc_idx = json.loads((DIST / "assets" / f"search-index-{loc}.json").read_text(encoding="utf-8"))
         urls = {row.get("url") for row in loc_idx}
         assert f"{BASE}/{loc}/pvp-adeptus-mechanicus/" in urls
+        assert f"{BASE}/{loc}/{TECH_OVERVIEW_SLUG}/" in urls
+        assert f"{BASE}/{loc}/tech-adeptus-mechanicus/" in urls
     updates_page = (DIST / "zh-Hant" / "official-updates" / "index.html").read_text(encoding="utf-8")
     if has_patch:
         assert "更新說明" in updates_page
