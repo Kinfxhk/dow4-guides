@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: overview
 title: 概览
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Warhammer 40,000: Dawn of War IV　概览
@@ -10,6 +10,11 @@ updated: 2026-12-01
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。站点说明见 [非官方粉丝攻略声明](disclaimer.md)。
 
 截至 2026-12-01（香港时间），发行商已宣布 Commander Edition 提前解锁可玩；Steam 标准版页面仍显示 2026-12-03 解锁。各语言 Steam 商店页的游戏标题都保留英文原名。
+
+**【官方】** 2026-12-04 00:02（香港时间）Steam 与 Deep Silver 的 Out Now 公告写明，游戏已可在 Steam 游玩。上文是 2026-12-01 的商店页状态，不是现况。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## 基本资料
 

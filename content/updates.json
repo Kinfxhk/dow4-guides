@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "at": "2026-12-04T00:02:45+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄 Steam／Deep Silver「Out Now」公告（遊戲現已可在 Steam 遊玩；Angels of Death 管弦樂致敬演出。不是補丁）。",
+        "zh-Hans": "收录 Steam／Deep Silver「Out Now」公告（游戏现已可在 Steam 游玩；Angels of Death 管弦乐致敬演出。不是补丁）。",
+        "en": "Added the Steam and Deep Silver Out Now announcement (the game is available now on Steam; orchestral Angels of Death tribute. Not a patch).",
+        "ja": "Steam／Deep Silver の Out Now 告知（Steam で遊べる状態。Angels of Death の管弦楽。パッチではない）を追加した。",
+        "ko": "Steam／Deep Silver Out Now 공지를 추가했다(지금 Steam에서 플레이 가능. Angels of Death 관현악. 패치 아님)."
+      }
+    },
+    {
+      "at": "2026-12-04T00:02:45+08:00",
+      "category": "reference",
+      "slug": "overview",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "依 Out Now 公告，寫明遊戲現已可在 Steam 遊玩；2026-12-01 的標準版未解鎖寫法保留為當時紀錄。",
+        "zh-Hans": "依 Out Now 公告，写明游戏现已可在 Steam 游玩；2026-12-01 的标准版未解锁写法保留为当时纪录。",
+        "en": "Noted from the Out Now post that the game is available now on Steam, and kept the 2026-12-01 standard-edition snapshot as a dated record.",
+        "ja": "Out Now 告知に合わせ、Steam で遊べる状態を記し、2026-12-01 の通常版未解除は当時の記録として残した。",
+        "ko": "Out Now 공지에 맞춰 지금 Steam에서 플레이 가능하다고 적고, 2026-12-01 일반판 미해금 서술은 당시 기록으로 남겼다."
+      }
+    },
+    {
+      "at": "2026-12-04T00:02:45+08:00",
+      "category": "reference",
+      "slug": "release-editions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 Out Now 的現況與 Angels of Death 管弦樂演出，以及 Blood Ravens 訂製主機抽獎的參加方式與五名入圍人偶。",
+        "zh-Hans": "补上 Out Now 的现况与 Angels of Death 管弦乐演出，以及 Blood Ravens 定制主机抽奖的参加方式与五名入围人偶。",
+        "en": "Added the Out Now status, the Angels of Death orchestral tribute, and the Blood Ravens PC draw's entry method plus five runner-up figures.",
+        "ja": "Out Now の現状、Angels of Death の管弦楽、Blood Ravens PC 懸賞の参加方法と次点5名のフィギュアを補った。",
+        "ko": "Out Now 현황, Angels of Death 관현악, Blood Ravens PC 경품의 참가 방법과 차점 5명 피규어를 보탰다."
+      }
+    },
+    {
+      "at": "2026-12-03T23:59:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄 Deep Silver 抽獎公告（Win a Custom Space Marines Gaming PC — Blood Ravens 主題訂製主機，五名入圍得 Captain Cyrus Elite Edition；無補丁或平衡改動）。",
+        "zh-Hans": "收录 Deep Silver 抽奖公告（Win a Custom Space Marines Gaming PC — Blood Ravens 主题定制主机，五名入围得 Captain Cyrus Elite Edition；无补丁或平衡改动）。",
+        "en": "Added Deep Silver's giveaway (Win a Custom Space Marines Gaming PC — Blood Ravens custom PC; five runners-up get a Captain Cyrus Elite Edition figure; no patch or balance changes).",
+        "ja": "Deep Silver の懸賞告知（Win a Custom Space Marines Gaming PC — Blood Ravens カスタム PC、次点5名に Captain Cyrus Elite Edition。パッチ・バランス変更なし）を追加した。",
+        "ko": "Deep Silver 경품 공지를 추가했다(Win a Custom Space Marines Gaming PC — Blood Ravens 커스텀 PC, 차점 5명 Captain Cyrus Elite Edition. 패치·밸런스 변경 없음)."
+      }
+    },
+    {
       "at": "2026-12-03T22:37:00+08:00",
       "category": "reference",
       "slug": "reviews",

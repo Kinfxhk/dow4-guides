@@ -2,7 +2,7 @@
 locale: en
 slug: overview
 title: Overview
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Warhammer 40,000: Dawn of War IV · Overview
@@ -10,6 +10,11 @@ updated: 2026-12-01
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). See the [Unofficial fan-guide disclaimer](disclaimer.md).
 
 As of 2026-12-01 (Hong Kong time), the publisher had announced that the Commander Edition early unlock was playable. The Steam standard listing still showed an unlock on 2026-12-03. The game title stays in English on every Steam store language checked.
+
+**[Official]** At 00:02 on 2026-12-04 (Hong Kong time), the Steam and Deep Silver Out Now posts said the game is available now on Steam. The paragraph above is the 2026-12-01 store snapshot, not the current state.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## Basics
 

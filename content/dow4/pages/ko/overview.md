@@ -2,7 +2,7 @@
 locale: ko
 slug: overview
 title: 개요
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 # Warhammer 40,000: Dawn of War IV　개요
@@ -10,6 +10,11 @@ updated: 2026-12-01
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
 2026-12-01（홍콩 시간） 기준, 퍼블리셔는 Commander Edition 조기 해금이 플레이 가능하다고 발표했습니다. Steam 일반판 페이지는 여전히 2026-12-03 해금 예정이었습니다. 확인한 모든 언어의 Steam 상점 페이지에서 게임 제목은 영어 그대로입니다.
+
+**【공식】** 2026-12-04 00:02（홍콩 시간） Steam과 Deep Silver의 Out Now 공지는 게임을 지금 Steam에서 플레이할 수 있다고 적습니다. 위 문단은 2026-12-01 상점 상태이며 현재가 아닙니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567573698
+https://www.deepsilver.com/games/dawn-of-war-iv/news/out-now
 
 ## 기본 정보
 
