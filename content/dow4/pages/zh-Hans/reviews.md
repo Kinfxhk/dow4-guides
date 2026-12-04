@@ -9,13 +9,14 @@ updated: 2026-12-04
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是非官方粉丝攻略，声明见 [非官方粉丝攻略声明](disclaimer.md)。
 
-数字会变。下面是截至 2026-12-04 17:06（香港时间）核对到的记录。标准版已于 12 月 3 日 16:00 UTC（香港时间 12 月 4 日 00:00）全球解锁，Steam 玩家评价现阶段同时包含 Commander Edition 早解锁与标准版玩家。
+数字会变。下面是截至 2026-12-04 23:16（香港时间）核对到的记录。标准版已于 12 月 3 日 16:00 UTC（香港时间 12 月 4 日 00:00）全球解锁，Steam 玩家评价现阶段同时包含 Commander Edition 早解锁与标准版玩家。
 
 ## 一览
 
 | 出处 | 分数或评语 | 日期 |
 |---|---|---|
-| Steam | Very Positive；3,781 则中 83% 正面（2026-12-04 17:06 商店记录）；SteamDB 报上市当日最高同时在线 69,232 | 2026-12-04 |
+| Steam | Very Positive；4,036 则中 82% 正面（2026-12-04 23:16 商店记录）；SteamDB 报上市当日最高同时在线 69,232 | 2026-12-04 |
+| IGN | 9／10（Editors' Choice） | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性；OpenCritic 列为 4.5／5 | 2026-11-30 |
 | TechRadar | 定性；称“光荣回归”并赞新手引导与战斗 | 2026-11-30 |
@@ -29,7 +30,7 @@ updated: 2026-12-04
 
 来源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【第三方】** SteamDB（2026-12-04 04:35 香港时间）报道，游戏于 12 月 3 日全球上市当日，Steam 最高同时在线人数达 **69,232**，刷新早前 Commander Edition 早解锁期间的 42,992 纪录，并超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262。2026-12-04 17:06 香港时间核对，Steam 商店页显示 Very Positive，3,781 则玩家评价中 83% 为正面。
+**【第三方】** SteamDB（2026-12-04 04:35 香港时间）报道，游戏于 12 月 3 日全球上市当日，Steam 最高同时在线人数达 **69,232**，刷新早前 Commander Edition 早解锁期间的 42,992 纪录，并超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262。2026-12-04 23:16 香港时间核对，Steam 商店页显示 Very Positive，4,036 则玩家评价中 82% 为正面。
 
 来源：https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -37,6 +38,11 @@ https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 ## 媒体评测
 
 **【第三方】**
+
+- IGN（Hayes Madsen，2026-12-04）：**9／10**（Amazing／Editors' Choice）。评价为“系列盛大回归，近十年最佳即时战略游戏之一”，大赞大规模战斗节奏、四阵营高度不对称设计、70+ 关战役以及 Last Stand 模式（称其为“最大惊喜”，但目前仅一张地图）；主要小缺点为偶发的单位寻路与性能卡顿。
+
+来源：https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review
+https://www.ign.com/games/warhammer-40000-dawn-of-war-iv/reviews
 
 - PC Gamer（Fraser Brown，2026-11-30）：**93**。标题 "The best RTS since StarCraft 2"。测试机 RTX 4090、i9-13900k、32GB。多数任务 80–100 fps，个别超大规模战役降至 40。主要抱怨是极端性能，以及 UI 配色不好读。
 

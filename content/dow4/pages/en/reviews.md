@@ -9,13 +9,14 @@ updated: 2026-12-04
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect what the pages showed through 2026-12-04 17:06 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
+Figures change. The notes below reflect what the pages showed through 2026-12-04 23:16 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
 
 ## At a glance
 
 | Outlet | Score or verdict | Date |
 |---|---|---|
-| Steam | Very Positive; 83% of 3,781 reviews positive (2026-12-04 17:06 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-04 |
+| Steam | Very Positive; 82% of 4,036 reviews positive (2026-12-04 23:16 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-04 |
+| IGN | 9/10 (Editors' Choice) | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | Qualitative; OpenCritic lists 4.5/5 | 2026-11-30 |
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
@@ -29,7 +30,7 @@ Figures change. The notes below reflect what the pages showed through 2026-12-04
 
 Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-04 17:06 HKT, the Steam store page shows Very Positive, with 83% of 3,781 user reviews positive.
+**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-04 23:16 HKT, the Steam store page shows Very Positive, with 82% of 4,036 user reviews positive.
 
 Source: https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -37,6 +38,11 @@ https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 ## Press reviews
 
 **[Third-party]**
+
+- IGN (Hayes Madsen, 4 December 2026): **9/10** (Amazing / Editors' Choice). Calls it “a grand return for the series, and one of the best real-time strategy games of the last decade,” praising its large-scale battles, strong asymmetric faction design, 70+ mission campaign, and Last Stand mode (“by far the best surprise,” though currently with only one map). Minor issues noted: occasional unit pathfinding quirks and performance hitches.
+
+Source: https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review
+https://www.ign.com/games/warhammer-40000-dawn-of-war-iv/reviews
 
 - PC Gamer (Fraser Brown, 30 November 2026): **93**. Headline: “The best RTS since StarCraft 2.” Test rig: RTX 4090, i9-13900k, 32 GB. Most missions ran at 80–100 fps. A couple of huge campaign battles dropped to 40. Main complaints: extreme-case performance, and UI colours that are hard to read.
 

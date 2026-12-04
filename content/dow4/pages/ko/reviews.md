@@ -9,13 +9,14 @@ updated: 2026-12-04
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
-숫자는 변합니다. 아래는 2026-12-04 17:06（홍콩 시간） 기준으로 확인한 기록입니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
+숫자는 변합니다. 아래는 2026-12-04 23:16（홍콩 시간） 기준으로 확인한 기록입니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
 
 ## 한눈에 보기
 
 | 매체 | 점수 또는 평 | 날짜 |
 |---|---|---|
-| Steam | Very Positive. 3,781건 중 83% 긍정（2026-12-04 17:06 상점 기록）. SteamDB는 출시 당일 최대 동시 접속 69,232명 보도 | 2026-12-04 |
+| Steam | Very Positive. 4,036건 중 82% 긍정（2026-12-04 23:16 상점 기록）. SteamDB는 출시 당일 최대 동시 접속 69,232명 보도 | 2026-12-04 |
+| IGN | 9／10（Editors' Choice） | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 정성 평가. OpenCritic은 4.5／5 | 2026-11-30 |
 | TechRadar | 정성 평가. 시리즈의 화려한 귀환이라 평하며 입문 지원과 전투를 호평 | 2026-11-30 |
@@ -29,7 +30,7 @@ updated: 2026-12-04
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【제3자】** SteamDB（2026-12-04 04:35 홍콩 시간）는 12월 3일 글로벌 출시 당일 Steam 최대 동시 접속자가 **69,232명**에 도달해 Commander Edition 조기 해금 기간의 42,992명을 갱신하고, 2017년 Dawn of War III（25,676명）와 2025년 Definitive Edition（18,262명）을 넘어섰다고 보도했습니다. 2026-12-04 17:06 홍콩 시간 확인 시점, Steam 상점 페이지는 Very Positive를 표시하며 3,781건의 사용자 평가 중 83%가 긍정입니다.
+**【제3자】** SteamDB（2026-12-04 04:35 홍콩 시간）는 12월 3일 글로벌 출시 당일 Steam 최대 동시 접속자가 **69,232명**에 도달해 Commander Edition 조기 해금 기간의 42,992명을 갱신하고, 2017년 Dawn of War III（25,676명）와 2025년 Definitive Edition（18,262명）을 넘어섰다고 보도했습니다. 2026-12-04 23:16 홍콩 시간 확인 시점, Steam 상점 페이지는 Very Positive를 표시하며 4,036건의 사용자 평가 중 82%가 긍정입니다.
 
 출처: https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -37,6 +38,11 @@ https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 ## 언론 리뷰
 
 **【제3자】**
+
+- IGN（Hayes Madsen, 2026-12-04）: **9／10**（Amazing／Editors' Choice）. 「시리즈의 화려한 귀환이자 지난 10년 최고의 RTS 중 하나」라 평하며 대규모 전투, 네 진영의 비대칭 설계, 70개 이상의 캠페인 임무, 그리고 Last Stand（「단연 최고의 놀라움」이나 현재 맵은 1종）를 높게 평가합니다. 소소한 단점으로 간헐적인 유닛 길찾기와 성능 끊김을 꼽습니다.
+
+출처: https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review
+https://www.ign.com/games/warhammer-40000-dawn-of-war-iv/reviews
 
 - PC Gamer（Fraser Brown, 2026-11-30）: **93**. 제목 "The best RTS since StarCraft 2". 테스트 기기 RTX 4090, i9-13900k, 32GB. 대부분 임무 80–100 fps, 일부 초대형 캠페인 전투는 40까지 하락. 주요 불만은 극단적 성능과 UI 색 가독성입니다.
 
