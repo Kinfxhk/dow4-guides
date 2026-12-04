@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: army-painter
 title: Army Painter
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Army Painter
@@ -52,6 +52,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+**【官方】** Hotfix Update 1.0.5（2026-12-05，香港时间）修正 Painter user schemes（玩家自定义方案）在 Multiplayer 与 Last Stand 不显示的问题。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## 开发者 AMA 补充（官方陈述，第三方转写）
 

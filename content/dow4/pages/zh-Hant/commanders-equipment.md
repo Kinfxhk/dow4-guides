@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: commanders-equipment
 title: 指揮官與裝備
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # 指揮官與裝備
@@ -94,3 +94,15 @@ Jan：戰役要符合 lore；多人、Skirmish 與 Last Stand 則不必。他舉
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Hotfix Update 1.0.5
+
+**【官方】** Hotfix Update 1.0.5（2026-12-05，香港時間）列出的是 Skirmish 與多人裡的指揮官修正，以及 Technoarcheologist、Skitarii Marshal、Chronomancer 的 wargear 與 Attach Effect 調整。公告沒有寫戰役配裝改動，也沒有寫具體數字。
+
+- Commanders：修正指揮官與其依附單位使用同一把 Melee-weapon、傷害高於預期。修正依附單位期間切換武器會提高指揮官最大 HP。
+- Technoarcheologist：Stratagem「Litany of the Electromancer」傷害大幅降低，對 Vehicles 與 Structures 尤其明顯。
+- Skitarii Marshal：調整多項減傷效果，避免該單位在特定 wargear 組合下變得無法擊殺。Attach Effect「Directed Binharic Entanglement」不再被套用兩次，並按 tooltip 正確給予 Armour Penetration，給予的減傷也下調。Wargear「Cantic Thrallnet」給予的減傷下調。Wargear「Battlefield Processing Cortex」修正指揮官無法受到傷害。
+- Chronomancer：下調部分增益的 Invulnerable Save，避免依附特定單位時變得無法擊殺。Attach Effect「Timesplitter Mantle」與 Wargear「Autodivinator」給予的 Invulnerable Save 都降低。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105

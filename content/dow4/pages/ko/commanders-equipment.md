@@ -2,7 +2,7 @@
 locale: ko
 slug: commanders-equipment
 title: 커맨더와 장비
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # 커맨더와 장비
@@ -94,3 +94,20 @@ Jan: 캠페인은 lore에 맞아야 합니다. 멀티, 스커미시, Last Stand�
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Hotfix Update 1.0.5
+
+**【공식】** Hotfix Update 1.0.5（2026-12-05, 홍콩 시간）는 Skirmish와 멀티의 커맨더 버그를 고치고, Technoarcheologist, Skitarii Marshal, Chronomancer의 wargear와 Attach Effect를 조정했습니다.
+
+- Commanders: 커맨더와 부착 유닛이 같은 Melee-weapon을 써서, 의도보다 큰 피해를 주던 버그를 고쳤습니다. 유닛에 부착된 채로 무기를 바꾸면 커맨더의 최대 HP가 오르던 버그도 고쳤습니다.
+- Technoarcheologist: Stratagem 「Litany of the Electromancer」의 피해를 크게 낮췄습니다. 차량（Vehicles）과 구조물（Structures）에 특히 그렇습니다.
+- Skitarii Marshal: 특정 wargear 조합에서 유닛이 사실상 죽지 않던 피해 감소를 조정했습니다.
+- Skitarii Marshal, Attach Effect Directed Binharic Entanglement: 효과가 두 번 적용되던 버그를 고쳤습니다. 이제 툴팁에 적힌 대로 Armour Penetration을 올바르게 부여하고, 부여하는 피해 감소는 낮췄습니다.
+- Skitarii Marshal, Wargear Cantic Thrallnet: 부여하는 피해 감소를 낮췄습니다.
+- Skitarii Marshal, Wargear Battlefield Processing Cortex: 커맨더가 피해를 받지 않던 버그를 고쳤습니다.
+- Chronomancer: 특정 유닛에 부착하면 사실상 죽지 않던 문제를 막으려고, 일부 버프의 Invulnerable Save를 낮췄습니다.
+- Chronomancer, Attach Effect Timesplitter Mantle: 부여하는 Invulnerable Save를 낮췄습니다.
+- Chronomancer, Wargear Autodivinator: 부여하는 Invulnerable Save를 낮췄습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105

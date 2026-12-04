@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Skirmish and multiplayer
@@ -124,6 +124,24 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**[Official]** Hotfix Update 1.0.5 (2026-12-05, Hong Kong time). The studio is actively taking action against players found cheating, including bans and removing their leaderboard entries. Report cheaters, with supporting evidence, to official Player Support.
+
+The note fixed longer loading times in the Lobby Browser for Multiplayer and Last Stand, and reduced server load. It also fixed Painter user schemes that were not visible in Multiplayer or Last Stand. See [Army Painter](army-painter.md) and [Last Stand](last-stand.md).
+
+Skirmish and multiplayer unit changes in the same note. The note does not give the new numbers. Commander lines are also on [Commanders and equipment](commanders-equipment.md).
+
+- Commanders: fixed a bug that made Commanders and their attached units use the same melee weapon, dealing more damage than intended. Fixed a bug that increased a Commander's maximum HP when switching a weapon while attached to a unit.
+- Technoarcheologist: Stratagem "Litany of the Electromancer" damage significantly reduced, especially versus Vehicles and Structures.
+- Skitarii Marshal: damage reduction adjusted to prevent the unit becoming unkillable with certain wargear combinations. Attach effect Directed Binharic Entanglement was applied twice; it now applies once, grants Armour Penetration as the tooltip states, and grants less damage reduction. Wargear Cantic Thrallnet grants less damage reduction. Wargear Battlefield Processing Cortex had a bug that prevented the Commander from receiving damage. That is fixed.
+- Chronomancer: Invulnerable Save on certain buffs reduced, to prevent the unit becoming unkillable when attached to certain units. Attach effect Timesplitter Mantle and wargear Autodivinator both grant less Invulnerable Save.
+- Space Marines: Reserve production costs reduced for the Redemptor Dreadnought, Terminator Squad, and Eradicator Squad, to bring them in line with a cost increase for other units.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+https://to.plaion.com/DOWIVHELP
 
 ## 1v1 / 2v2 / 3v3 Mode Differences & Team Roles
 

@@ -2,7 +2,7 @@
 locale: ja
 slug: skirmish-multiplayer
 title: Skirmish とマルチプレイ
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Skirmish とマルチプレイ
@@ -137,6 +137,26 @@ Elliott のプレイアブル勢力の好みは Necrons です。仕組みが変
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**【公式】** Hotfix Update 1.0.5（2026-12-05、香港時間）は、チートが確認されたプレイヤーに対し、BAN の発行とリーダーボードからの記録削除を含む対応を進めています。証拠を添えたチーターの報告を、公式の Player Support へ送るよう勧めています。
+
+同じ告知は、マルチと Last Stand の Lobby Browser で読み込み時間が長くなる問題を修正し、サーバー負荷も下げています。ペインターの user schemes がマルチまたは Last Stand で表示されない問題も直しています。
+
+Skirmish とマルチのユニット修正・調整は、次のとおりです。
+
+- Commanders：Commander と、それに付随するユニットが同じ Melee-weapon を使い、意図したより大きいダメージを与えていた不具合を修正しました。ユニットに付随した状態で武器を切り替えると、Commander の最大 HP が増えていた不具合も修正しました。
+- Technoarcheologist：Stratagem「Litany of the Electromancer」のダメージを大幅に下げました。車両と建物に対して、とくに下げています。
+- Skitarii Marshal：特定の wargear の組み合わせで倒せなくなるのを防ぐため、各種のダメージ軽減を調整しました。Attach Effect「Directed Binharic Entanglement」は、効果が二重に適用されていた不具合を修正し、ツールチップの記載どおり Armour Penetration を付与するようにしました。付与するダメージ軽減は下げています。Wargear「Cantic Thrallnet」のダメージ軽減も下げています。Wargear「Battlefield Processing Cortex」は、Commander がダメージを受けなかった不具合を修正しました。
+- Chronomancer：特定のユニットへ付随したときに倒せなくなるのを防ぐため、一部バフの Invulnerable Save を下げました。Attach Effect「Timesplitter Mantle」と Wargear「Autodivinator」が付与する Invulnerable Save を、それぞれ下げています。
+- Space Marines：他ユニットのコスト上昇に合わせ、一部ユニットの Reserve 生産コストを下げました。対象は Redemptor Dreadnought、Terminator Squad、Eradicator Squad です。
+
+下げ幅などの具体的な数値は、告知に書かれていません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+https://to.plaion.com/DOWIVHELP
 
 ## 1v1 / 2v2 / 3v3 の違いと役割分担
 

@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Army Painter
@@ -51,6 +51,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+**【公式】** Hotfix Update 1.0.5（2026-12-05、香港時間）は、ペインターの user schemes がマルチまたは Last Stand で表示されない問題を修正しました。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 

@@ -2,7 +2,7 @@
 locale: ko
 slug: skirmish-multiplayer
 title: 스커미시와 멀티플레이
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 스커미시와 멀티플레이
@@ -131,6 +131,27 @@ Veterancy는 진영마다 다릅니다. 능력치가 오르기도 하고, 유닛
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**【공식】** Hotfix Update 1.0.5（2026-12-05, 홍콩 시간）는 치트가 확인된 플레이어를 제재하고 있다고 적습니다. 밴과 리더보드 기록 삭제가 포함됩니다. 증거가 있으면 공식 Player Support에 신고할 수 있습니다.
+
+- Lobby Browser: 멀티와 Last Stand에서 로딩이 길어지던 문제를 고치고, 서버 부하도 낮췄습니다.
+- Painter: 사용자 도색（user schemes）이 멀티와 Last Stand에서 보이지 않던 문제를 고쳤습니다.
+- Commanders: 커맨더와 부착 유닛이 같은 Melee-weapon을 써서, 의도보다 큰 피해를 주던 버그를 고쳤습니다. 유닛에 부착된 채로 무기를 바꾸면 커맨더의 최대 HP가 오르던 버그도 고쳤습니다.
+- Technoarcheologist: Stratagem 「Litany of the Electromancer」의 피해를 크게 낮췄습니다. 차량（Vehicles）과 구조물（Structures）에 특히 그렇습니다.
+- Skitarii Marshal: 특정 wargear 조합에서 유닛이 사실상 죽지 않던 피해 감소를 조정했습니다.
+- Skitarii Marshal, Attach Effect Directed Binharic Entanglement: 효과가 두 번 적용되던 버그를 고쳤습니다. 이제 툴팁에 적힌 대로 Armour Penetration을 올바르게 부여하고, 부여하는 피해 감소는 낮췄습니다.
+- Skitarii Marshal, Wargear Cantic Thrallnet: 부여하는 피해 감소를 낮췄습니다.
+- Skitarii Marshal, Wargear Battlefield Processing Cortex: 커맨더가 피해를 받지 않던 버그를 고쳤습니다.
+- Chronomancer: 특정 유닛에 부착하면 사실상 죽지 않던 문제를 막으려고, 일부 버프의 Invulnerable Save를 낮췄습니다.
+- Chronomancer, Attach Effect Timesplitter Mantle: 부여하는 Invulnerable Save를 낮췄습니다.
+- Chronomancer, Wargear Autodivinator: 부여하는 Invulnerable Save를 낮췄습니다.
+- Space Marines: 다른 유닛의 비용 인상에 맞추어, Redemptor Dreadnought, Terminator Squad, Eradicator Squad의 Reserve（예비군） 생산 비용을 낮췄습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+https://to.plaion.com/DOWIVHELP
 
 ## 1v1 / 2v2 / 3v3 모드 차이 및 역할 분담
 

@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: skirmish-multiplayer
 title: Skirmish 與多人
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Skirmish 與多人
@@ -127,6 +127,26 @@ Elliott 個人偏好 Necrons。Jan 當時多半偏 AdMech：基地建設像城�
 
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**【官方】** Hotfix Update 1.0.5（2026-12-05，香港時間）。官方正在處理被查到作弊的玩家，包括封禁，並從排行榜移除其紀錄。鼓勵玩家附上證據，向官方 Player Support 檢舉。
+
+同一則修正一項令 Multiplayer 與 Last Stand 的 Lobby Browser 載入時間變長的問題，同時降低伺服器負載；亦修正 Painter user schemes（玩家自訂方案）在這兩個模式不顯示。
+
+Skirmish 與多人的單位修正與平衡：
+
+- Commanders：修正指揮官與其依附單位使用同一把 Melee-weapon、傷害高於預期。修正依附單位期間切換武器會提高指揮官最大 HP。
+- Technoarcheologist：Stratagem「Litany of the Electromancer」傷害大幅降低，對 Vehicles 與 Structures 尤其明顯。
+- Skitarii Marshal：調整多項減傷效果，避免該單位在特定 wargear 組合下變得無法擊殺。Attach Effect「Directed Binharic Entanglement」不再被套用兩次，並按 tooltip 正確給予 Armour Penetration，給予的減傷也下調。Wargear「Cantic Thrallnet」給予的減傷下調。Wargear「Battlefield Processing Cortex」修正指揮官無法受到傷害。
+- Chronomancer：下調部分增益的 Invulnerable Save，避免依附特定單位時變得無法擊殺。Attach Effect「Timesplitter Mantle」與 Wargear「Autodivinator」給予的 Invulnerable Save 都降低。
+- Space Marines：下調部分單位的 Reserve 生產成本，以對齊其他單位已提高的成本。受影響單位是 Redemptor Dreadnought、Terminator Squad、Eradicator Squad。
+
+公告沒有寫具體數字。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+https://to.plaion.com/DOWIVHELP
 
 ## 尚未確認
 

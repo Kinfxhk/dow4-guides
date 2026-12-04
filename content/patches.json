@@ -1,6 +1,118 @@
 {
   "entries": [
     {
+      "at": "2026-12-05T00:33:35+08:00",
+      "kind": "patch",
+      "version": "1.0.5",
+      "title": "Warhammer 40,000: Dawn of War IV – Hotfix Update 1.0.5",
+      "gid": "1851095567578884",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1851095567578884",
+      "support_url": "https://to.plaion.com/DOWIVHELP",
+      "changes": [
+        {
+          "unit": "Commanders (All Factions)",
+          "faction": "All Factions",
+          "verdict": "unchanged",
+          "summary": "Fixed a bug where Commanders and their attached units used the same melee weapon (dealing more damage than intended), and fixed a bug increasing Commander max HP when switching weapons while attached.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        },
+        {
+          "unit": "Technoarcheologist",
+          "faction": "Adeptus Mechanicus",
+          "verdict": "nerf",
+          "summary": "Stratagem \"Litany of the Electromancer\": significantly reduced damage dealt, especially versus Vehicles and Structures.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        },
+        {
+          "unit": "Skitarii Marshal",
+          "faction": "Adeptus Mechanicus",
+          "verdict": "nerf",
+          "summary": "Adjusted damage reduction to prevent becoming unkillable: Directed Binharic Entanglement (fixed double application, now grants Armour Penetration per tooltip, reduced damage reduction); Cantic Thrallnet (reduced damage reduction); Battlefield Processing Cortex (fixed bug preventing Commander from taking damage).",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        },
+        {
+          "unit": "Chronomancer",
+          "faction": "Necrons",
+          "verdict": "nerf",
+          "summary": "Reduced Invulnerable Save values on Attach Effect Timesplitter Mantle and Wargear Autodivinator to prevent becoming unkillable when attached to certain units.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        },
+        {
+          "unit": "Redemptor Dreadnought",
+          "faction": "Space Marines",
+          "verdict": "buff",
+          "summary": "Reduced Reserve production costs to bring it in line with the cost increase for other units.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        },
+        {
+          "unit": "Terminator Squad",
+          "faction": "Space Marines",
+          "verdict": "buff",
+          "summary": "Reduced Reserve production costs to bring it in line with the cost increase for other units.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        },
+        {
+          "unit": "Eradicator Squad",
+          "faction": "Space Marines",
+          "verdict": "buff",
+          "summary": "Reduced Reserve production costs to bring it in line with the cost increase for other units.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+        }
+      ],
+      "highlights": {
+        "zh-Hant": [
+          "反作弊執法：官方正對作弊玩家採取行動，包括封禁帳號與移除排行榜紀錄，並呼籲玩家透過玩家支援提交證據舉報。",
+          "Lobby Browser：修正多人與 Last Stand 大廳瀏覽器載入過慢的問題，同時降低伺服器負載。",
+          "Painter：修正自訂塗裝方案在多人對戰或 Last Stand 無法顯示的問題。",
+          "指揮官（Skirmish／多人）：修正指揮官與附屬單位共用同一把近戰武器導致傷害超標，以及附屬狀態切換武器時提升最大血量的錯誤。",
+          "Technoarcheologist（削弱）：Stratagem「Litany of the Electromancer」傷害大幅下調，對載具與建築尤甚。",
+          "Skitarii Marshal（削弱與修正）：下調 Directed Binharic Entanglement（並修正重複套用及補回說明所載穿甲效果）與 Cantic Thrallnet 的減傷幅度；修正 Battlefield Processing Cortex 令指揮官免受傷害的錯誤，防止特定配裝組合無法擊殺。",
+          "Chronomancer（削弱）：下調 Timesplitter Mantle 與 Autodivinator 的無敵豁免（Invulnerable Save）數值，防止附屬特定單位時無法擊殺。",
+          "Space Marines（加強）：下調 Redemptor Dreadnought、Terminator Squad 與 Eradicator Squad 的預備隊（Reserve）生產成本，與其他單位的成本調整對齊。"
+        ],
+        "zh-Hans": [
+          "反作弊执法：官方正对作弊玩家采取行动，包括封禁账号与移除排行榜纪录，并呼吁玩家通过玩家支持提交证据举报。",
+          "Lobby Browser：修正多人与 Last Stand 大厅浏览器加载过慢的问题，同时降低服务器负载。",
+          "Painter：修正自定义涂装方案在多人对战或 Last Stand 无法显示的问题。",
+          "指挥官（Skirmish／多人）：修正指挥官与附属单位共用同一把近战武器导致伤害超标，以及附属状态切换武器时提升最大血量的错误。",
+          "Technoarcheologist（削弱）：Stratagem「Litany of the Electromancer」伤害大幅下调，对载具与建筑尤甚。",
+          "Skitarii Marshal（削弱与修正）：下调 Directed Binharic Entanglement（并修正重复套用及补回说明所载穿甲效果）与 Cantic Thrallnet 的减伤幅度；修正 Battlefield Processing Cortex 令指挥官免受伤害的错误，防止特定配装组合无法击杀。",
+          "Chronomancer（削弱）：下调 Timesplitter Mantle 与 Autodivinator 的无敌豁免（Invulnerable Save）数值，防止附属特定单位时无法击杀。",
+          "Space Marines（加强）：下调 Redemptor Dreadnought、Terminator Squad 与 Eradicator Squad 的预备队（Reserve）生产成本，与其他单位的成本调整对齐。"
+        ],
+        "en": [
+          "Anti-cheat enforcement: actively banning players found cheating and removing their leaderboard entries; players are encouraged to report cheaters with evidence via official Player Support.",
+          "Lobby Browser: fixed longer loading times for Multiplayer and The Last Stand while reducing server load.",
+          "Painter: fixed user schemes not appearing in Multiplayer or The Last Stand.",
+          "Commanders (Skirmish/MP): fixed Commanders and attached units sharing the same melee weapon (dealing unintended extra damage) and fixed max HP increasing when switching weapons while attached.",
+          "Technoarcheologist (nerf): significantly reduced damage dealt by Stratagem \"Litany of the Electromancer\", especially versus Vehicles and Structures.",
+          "Skitarii Marshal (nerf/bugfixes): reduced damage reduction on Directed Binharic Entanglement (also fixed double application and restored tooltip Armour Penetration) and Cantic Thrallnet, and fixed Battlefield Processing Cortex preventing damage to the Commander.",
+          "Chronomancer (nerf): reduced Invulnerable Save values on Timesplitter Mantle and Autodivinator to prevent becoming unkillable when attached to certain units.",
+          "Space Marines (buff): reduced Reserve production costs for Redemptor Dreadnought, Terminator Squad, and Eradicator Squad to align with cost increases for other units."
+        ],
+        "ja": [
+          "チート対策：不正が確認されたプレイヤーのアカウント停止とリーダーボードからの削除を進めており、証拠を添えて公式プレイヤーサポートへ通報するよう案内している。",
+          "Lobby Browser：マルチプレイヤーと Last Stand のロビーブラウザ読み込み遅延を修正し、サーバー負荷も軽減した。",
+          "Painter：マルチプレイヤーや Last Stand でユーザー作成の配色が表示されない不具合を修正した。",
+          "指揮官（Skirmish／マルチ）：指揮官と合流先ユニットが同じ近接武器を使って想定以上のダメージを与える不具合と、合流中の武器切替で最大 HP が増加する不具合を修正した。",
+          "Technoarcheologist（弱体化）：Stratagem「Litany of the Electromancer」のダメージを大幅に引き下げた（特にビークル・建造物に対して）。",
+          "Skitarii Marshal（弱体化・修正）：Directed Binharic Entanglement（二重適用を修正しツールチップ通りの装甲貫通を付与、ダメージ軽減を低下）と Cantic Thrallnet のダメージ軽減を低下させ、Battlefield Processing Cortex で指揮官がダメージを受けなくなる不具合を修正した。",
+          "Chronomancer（弱体化）：特定ユニット合流時に倒せなくなるのを防ぐため、Timesplitter Mantle と Autodivinator の Invulnerable Save 値を引き下げた。",
+          "Space Marines（強化）：他ユニットのコスト引き上げとの整合を取るため、Redemptor Dreadnought、Terminator Squad、Eradicator Squad の Reserve 生産コストを引き下げた。"
+        ],
+        "ko": [
+          "치트 단속: 부정행위가 확인된 플레이어에 대해 계정 정지 및 리더보드 기록 삭제를 진행 중이며, 증거와 함께 공식 플레이어 지원팀에 신고해 달라고 안내했다.",
+          "Lobby Browser: 멀티플레이어와 Last Stand 로비 브라우저의 긴 로딩 시간을 수정하고 서버 부하도 줄였다.",
+          "Painter: 멀티플레이어나 Last Stand에서 사용자 도색 스킴이 보이지 않던 문제를 수정했다.",
+          "커맨더(Skirmish/멀티): 커맨더와 합류 유닛이 같은 근접 무기를 사용해 의도보다 높은 피해를 주던 버그와, 합류 중 무기 교체 시 최대 HP가 늘어나던 버그를 수정했다.",
+          "Technoarcheologist(너프): Stratagem 'Litany of the Electromancer'의 피해량을 크게 줄였으며, 특히 차량과 건물 대상 피해가 크게 감소했다.",
+          "Skitarii Marshal(너프·수정): Directed Binharic Entanglement(중복 적용 수정, 툴팁대로 방어구 관통 정상 부여, 피해 감소 하향)와 Cantic Thrallnet의 피해 감소를 낮추고, Battlefield Processing Cortex가 커맨더 피해를 막던 버그를 수정했다.",
+          "Chronomancer(너프): 특정 유닛에 합류했을 때 불사 상태가 되는 것을 막기 위해 Timesplitter Mantle과 Autodivinator의 Invulnerable Save 수치를 낮췄다.",
+          "Space Marines(버프): 다른 유닛의 비용 인상에 맞춰 Redemptor Dreadnought, Terminator Squad, Eradicator Squad의 Reserve 생산 비용을 낮췄다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-04T01:20:51+08:00",
       "kind": "announcement",
       "title": "Win a Custom Space Marines Gaming PC!",

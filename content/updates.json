@@ -1,6 +1,84 @@
 {
   "entries": [
     {
+      "at": "2026-12-05T00:33:35+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄官方熱修 Hotfix Update 1.0.5（反作弊封禁與排行榜清理、大廳載入與 Painter 顯示修正，以及首輪 Skirmish／多人單位平衡：Technoarcheologist／Skitarii Marshal／Chronomancer 削弱、Space Marines 三單位預備隊成本下調）。",
+        "zh-Hans": "收录官方热修 Hotfix Update 1.0.5（反作弊封禁与排行榜清理、大厅加载与 Painter 显示修正，以及首轮 Skirmish／多人单位平衡：Technoarcheologist／Skitarii Marshal／Chronomancer 削弱、Space Marines 三单位预备队成本下调）。",
+        "en": "Added Hotfix Update 1.0.5 (anti-cheat bans and leaderboard removals, Lobby Browser and Painter fixes, plus the first Skirmish/MP unit balance pass: Technoarcheologist, Skitarii Marshal, and Chronomancer nerfs, and Space Marines Reserve cost reductions).",
+        "ja": "公式ホットフィックス Hotfix Update 1.0.5（チート対策とリーダーボード削除、ロビー・Painter 修正、初の Skirmish／マルチバランス調整：Technoarcheologist・Skitarii Marshal・Chronomancer 弱体化、Space Marines 3 ユニットの Reserve コスト引き下げ）を追加した。",
+        "ko": "공식 핫픽스 Hotfix Update 1.0.5(치트 단속·리더보드 삭제, 로비·Painter 수정 및 첫 Skirmish/멀티 밸런스 패치: Technoarcheologist·Skitarii Marshal·Chronomancer 너프, Space Marines 3유닛 Reserve 비용 인하)를 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-05T00:33:35+08:00",
+      "category": "play",
+      "slug": "competitive",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "單位變化表同步 Hotfix Update 1.0.5（Commanders 錯誤修正；Technoarcheologist、Skitarii Marshal、Chronomancer 削弱；Redemptor Dreadnought、Terminator Squad、Eradicator Squad 預備隊成本下調）。",
+        "zh-Hans": "单位变化表同步 Hotfix Update 1.0.5（Commanders 错误修正；Technoarcheologist、Skitarii Marshal、Chronomancer 削弱；Redemptor Dreadnought、Terminator Squad、Eradicator Squad 预备队成本下调）。",
+        "en": "Updated the unit-changes table with Hotfix Update 1.0.5 (Commander bugfixes; Technoarcheologist, Skitarii Marshal, and Chronomancer nerfs; Reserve cost reductions for Redemptor Dreadnought, Terminator Squad, and Eradicator Squad).",
+        "ja": "ユニット変更表を Hotfix Update 1.0.5 に同期した（指揮官バグ修正、Technoarcheologist・Skitarii Marshal・Chronomancer 弱体化、Redemptor Dreadnought・Terminator Squad・Eradicator Squad の Reserve コスト引き下げ）。",
+        "ko": "유닛 변경 표를 Hotfix Update 1.0.5 기준으로 갱신했다(커맨더 버그 수정, Technoarcheologist·Skitarii Marshal·Chronomancer 너프, Redemptor Dreadnought·Terminator Squad·Eradicator Squad Reserve 비용 인하)."
+      }
+    },
+    {
+      "at": "2026-12-05T00:33:35+08:00",
+      "category": "play",
+      "slug": "skirmish-multiplayer",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 Hotfix Update 1.0.5 大廳載入修正、反作弊執法，以及 Skirmish／多人指揮官與單位平衡改動。",
+        "zh-Hans": "补上 Hotfix Update 1.0.5 大厅加载修正、反作弊执法，以及 Skirmish／多人指挥官与单位平衡改动。",
+        "en": "Added Hotfix Update 1.0.5 Lobby Browser fixes, anti-cheat enforcement, and Skirmish/multiplayer commander and unit balance changes.",
+        "ja": "Hotfix Update 1.0.5 のロビー修正、チート対策、Skirmish／マルチの指揮官・ユニットバランス調整を追記した。",
+        "ko": "Hotfix Update 1.0.5의 로비 수정, 치트 단속, Skirmish/멀티 커맨더 및 유닛 밸런스 변경을 반영했다."
+      }
+    },
+    {
+      "at": "2026-12-05T00:33:35+08:00",
+      "category": "factions",
+      "slug": "commanders-equipment",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 Hotfix Update 1.0.5 指揮官錯誤修正與 Technoarcheologist、Skitarii Marshal、Chronomancer 裝備／附屬效果平衡調整。",
+        "zh-Hans": "补上 Hotfix Update 1.0.5 指挥官错误修正与 Technoarcheologist、Skitarii Marshal、Chronomancer 装备／附属效果平衡调整。",
+        "en": "Added Hotfix Update 1.0.5 Commander bugfixes and balance changes for Technoarcheologist, Skitarii Marshal, and Chronomancer wargear and attach effects.",
+        "ja": "Hotfix Update 1.0.5 の指揮官バグ修正と、Technoarcheologist・Skitarii Marshal・Chronomancer の装備・合流効果バランス調整を追記した。",
+        "ko": "Hotfix Update 1.0.5의 커맨더 버그 수정과 Technoarcheologist·Skitarii Marshal·Chronomancer 장비·합류 효과 밸런스 조정을 반영했다."
+      }
+    },
+    {
+      "at": "2026-12-05T00:33:35+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Hotfix Update 1.0.5 修正 Last Stand 大廳載入過慢與 Painter 自訂塗裝無法顯示的問題。",
+        "zh-Hans": "Hotfix Update 1.0.5 修正 Last Stand 大厅加载过慢与 Painter 自定义涂装无法显示的问题。",
+        "en": "Hotfix Update 1.0.5 fixed longer Lobby Browser loading times and invisible Painter user schemes in The Last Stand.",
+        "ja": "Hotfix Update 1.0.5 で Last Stand のロビー読み込み遅延と Painter ユーザー配色非表示を修正した。",
+        "ko": "Hotfix Update 1.0.5로 Last Stand 로비 로딩 지연과 Painter 사용자 도색 미표시 문제를 수정했다."
+      }
+    },
+    {
+      "at": "2026-12-05T00:33:35+08:00",
+      "category": "modes",
+      "slug": "army-painter",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Hotfix Update 1.0.5 修正自訂塗裝方案在多人與 Last Stand 無法顯示的問題。",
+        "zh-Hans": "Hotfix Update 1.0.5 修正自定义涂装方案在多人与 Last Stand 无法显示的问题。",
+        "en": "Hotfix Update 1.0.5 fixed Painter user schemes not being visible in Multiplayer or The Last Stand.",
+        "ja": "Hotfix Update 1.0.5 でマルチプレイヤーと Last Stand にユーザー作成配色が表示されない不具合を修正した。",
+        "ko": "Hotfix Update 1.0.5로 멀티플레이어와 Last Stand에서 사용자 도색 스킴이 보이지 않던 문제를 수정했다."
+      }
+    },
+    {
       "at": "2026-12-04T23:16:00+08:00",
       "category": "reference",
       "slug": "reviews",

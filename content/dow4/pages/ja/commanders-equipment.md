@@ -2,7 +2,7 @@
 locale: ja
 slug: commanders-equipment
 title: 指揮官と装備
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # 指揮官と装備
@@ -94,3 +94,16 @@ Jan：キャンペーンは lore に沿う必要があります。マルチ、Sk
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Hotfix Update 1.0.5
+
+**【公式】** Hotfix Update 1.0.5（2026-12-05、香港時間）は、Skirmish とマルチの Commander 不具合と、wargear／Attach Effect の調整です。Commander と、それに付随するユニットが同じ Melee-weapon を使い、意図したより大きいダメージを与えていた不具合を修正しました。ユニットに付随した状態で武器を切り替えると、Commander の最大 HP が増えていた不具合も修正しました。
+
+- Technoarcheologist：Stratagem「Litany of the Electromancer」のダメージを大幅に下げました。車両と建物に対して、とくに下げています。
+- Skitarii Marshal：特定の wargear の組み合わせで倒せなくなるのを防ぐため、各種のダメージ軽減を調整しました。Attach Effect「Directed Binharic Entanglement」は、効果が二重に適用されていた不具合を修正し、ツールチップの記載どおり Armour Penetration を付与するようにしました。付与するダメージ軽減は下げています。Wargear「Cantic Thrallnet」のダメージ軽減も下げています。Wargear「Battlefield Processing Cortex」は、Commander がダメージを受けなかった不具合を修正しました。
+- Chronomancer：特定のユニットへ付随したときに倒せなくなるのを防ぐため、一部バフの Invulnerable Save を下げました。Attach Effect「Timesplitter Mantle」と Wargear「Autodivinator」が付与する Invulnerable Save を、それぞれ下げています。
+
+下げ幅などの具体的な数値は、告知に書かれていません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
