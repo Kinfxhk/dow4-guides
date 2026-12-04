@@ -2,6 +2,28 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-04T23:16:00+08:00",
+      "author": "u/Donmcglass",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家回報，在 Adeptus Mechanicus 戰役最終關崩潰重啟後，主選單完全消失（無法繼續戰役、開 Skirmish 或載入個人檔案），嘗試加入 Last Stand 則顯示「index is out of range」；留言提供暫時解法為關閉 Steam Cloud 並刪除「文件／Dawn of War 4」資料夾（會清除自訂塗裝）。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家回报，在 Adeptus Mechanicus 战役最终关崩溃重启后，主菜单完全消失（无法继续战役、开 Skirmish 或载入个人档案），尝试加入 Last Stand 则显示「index is out of range」；留言提供暂时解法为关闭 Steam Cloud 并删除「文档／Dawn of War 4」文件夹（会清除自定义涂装）。",
+        "en": "A Reddit r/dawnofwar player reports that after a crash during the final Adeptus Mechanicus campaign mission and restarting, the main menu disappeared completely (unable to continue campaign, start Skirmish, or load profile), while attempting to join Last Stand triggers an 'index is out of range' error. A commenter suggests disabling Steam Cloud Save and deleting the Documents/Dawn of War 4 folder (which erases custom color schemes) as a workaround.",
+        "ja": "Reddit r/dawnofwar の投稿で、Adeptus Mechanicus キャンペーン最終任務でのクラッシュ後に再起動するとメインメニューが消失し（キャンペーン続行・Skirmish 開始・プロフィール読込が不可）、Last Stand 参加時に「index is out of range」が出ると報告されている。コメントでは Steam クラウドセーブを無効にして Documents 内の Dawn of War 4 フォルダを削除する暫定対処（カスタム配色は消去）が挙げられている。",
+        "ko": "Reddit r/dawnofwar 게시물에서 Adeptus Mechanicus 캠페인 마지막 임무 중 크래시 후 재시작하자 메인 메뉴가 완전히 사라지고(캠페인 이어하기·Skirmish·프로필 불러오기 불가), Last Stand 참가 시 'index is out of range' 오류가 난다고 보고됐다. 댓글에서는 Steam 클라우드 저장을 끄고 문서의 Dawn of War 4 폴더를 삭제하는 임시 해결책(커스텀 도색 초기화)을 제시했다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報的崩潰後設定檔／主選單損毀問題，官方尚未列入已知問題或更新說明，待實機與後續熱修核實。",
+        "zh-Hans": "属社区回报的崩溃后配置文件／主菜单损坏问题，官方尚未列入已知问题或更新说明，待实机与后续热修核实。",
+        "en": "Community-reported post-crash profile/main-menu corruption issue not yet listed in official known issues or patch notes; awaiting verification and an official fix.",
+        "ja": "コミュニティ発のクラッシュ後プロフィール／メインメニュー破損の報告であり、公式の既知の問題やパッチノートに未記載のため確認待ち。",
+        "ko": "커뮤니티에서 제보된 크래시 후 프로필·메인 메뉴 손상 문제로 공식 알려진 문제나 패치 노트에 미등재되어 추가 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-04T17:06:00+08:00",
       "author": "@Praetorian115",
       "claim": {

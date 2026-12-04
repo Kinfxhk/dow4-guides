@@ -9,13 +9,14 @@ updated: 2026-12-04
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
-数値は変動します。以下は 2026-12-04 17:06（香港時間）時点で確認した記録です。通常版は 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）に世界解禁済みで、Steam ユーザー評価は Commander Edition の早期解除プレイヤーと通常版プレイヤーの両方を含みます。
+数値は変動します。以下は 2026-12-04 23:16（香港時間）時点で確認した記録です。通常版は 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）に世界解禁済みで、Steam ユーザー評価は Commander Edition の早期解除プレイヤーと通常版プレイヤーの両方を含みます。
 
 ## 一覧
 
 | 媒体 | 点数または評 | 日付 |
 |---|---|---|
-| Steam | Very Positive。3,781件中83%が好評（2026-12-04 17:06 ストア記録）。SteamDB は発売当日の最大同時接続 69,232 人を報道 | 2026-12-04 |
+| Steam | Very Positive。4,036件中82%が好評（2026-12-04 23:16 ストア記録）。SteamDB は発売当日の最大同時接続 69,232 人を報道 | 2026-12-04 |
+| IGN | 9／10（Editors' Choice） | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性。OpenCritic は 4.5／5 | 2026-11-30 |
 | TechRadar | 定性。「華麗な復活」と評し、導入支援と戦闘を評価 | 2026-11-30 |
@@ -29,7 +30,7 @@ updated: 2026-12-04
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【第三者】** SteamDB（2026-12-04 04:35 香港時間）は、12 月 3 日の世界同時発売当日に Steam 最大同時接続プレイヤー数が **69,232 人**に達し、Commander Edition 早期解除期間の 42,992 人を更新し、2017 年の Dawn of War III（25,676 人）と 2025 年の Definitive Edition（18,262 人）を上回ったと報じました。2026-12-04 17:06 香港時間確認時点で、Steam ストアページは Very Positive を表示し、3,781 件のユーザー評価のうち 83% が好評です。
+**【第三者】** SteamDB（2026-12-04 04:35 香港時間）は、12 月 3 日の世界同時発売当日に Steam 最大同時接続プレイヤー数が **69,232 人**に達し、Commander Edition 早期解除期間の 42,992 人を更新し、2017 年の Dawn of War III（25,676 人）と 2025 年の Definitive Edition（18,262 人）を上回ったと報じました。2026-12-04 23:16 香港時間確認時点で、Steam ストアページは Very Positive を表示し、4,036 件のユーザー評価のうち 82% が好評です。
 
 出典：https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -37,6 +38,11 @@ https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 ## メディアレビュー
 
 **【第三者】**
+
+- IGN（Hayes Madsen、2026-12-04）：**9／10**（Amazing／Editors' Choice）。「シリーズの華麗な復活であり、過去 10 年で最高の RTS のひとつ」と評し、大規模戦闘、4 勢力の非対称設計、70 以上のキャンペーン任務、そして Last Stand（「最大の驚き」としつつ、現時点では 1 マップのみ）を高く評価しています。細かな課題として、時折起きるユニットの経路探索の問題とフレームの引っかかりを挙げています。
+
+出典：https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review
+https://www.ign.com/games/warhammer-40000-dawn-of-war-iv/reviews
 
 - PC Gamer（Fraser Brown、2026-11-30）：**93**。見出しは "The best RTS since StarCraft 2"。検証機は RTX 4090、i9-13900k、32GB。多くのミッションは 80–100 fps、ごく大規模なキャンペーン戦闘では 40 まで低下。主な不満は、極端な負荷時の性能と、UI 配色の読みにくさです。
 

@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-04T23:16:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "新增 IGN 正式評測（9／10，Editors' Choice），並更新 Steam 商店評價至 Very Positive（4,036 則中 82% 正面）；Metacritic（84，48 則計分）與 OpenCritic（85，41 則）暫無變動。",
+        "zh-Hans": "新增 IGN 正式评测（9／10，Editors' Choice），并更新 Steam 商店评价至 Very Positive（4,036 则中 82% 正面）；Metacritic（84，48 则计分）与 OpenCritic（85，41 则）暂无变动。",
+        "en": "Added IGN's final review (9/10, Editors' Choice) and updated Steam store reviews to Very Positive (82% of 4,036 positive); Metacritic (84 across 48 scored) and OpenCritic (85 across 41) remain unchanged.",
+        "ja": "IGN の本レビュー（9／10、Editors' Choice）を追加し、Steam ストア評価を Very Positive（4,036 件中 82% 好評）へ更新。Metacritic（84、48 件採点）と OpenCritic（85、41 件）は変動なし。",
+        "ko": "IGN 정식 리뷰(9/10, Editors' Choice)를 추가하고 Steam 상점 평가를 Very Positive(4,036건 중 82% 긍정)로 갱신했다. Metacritic(84, 48건 반영)과 OpenCritic(85, 41건)은 변동 없다."
+      }
+    },
+    {
+      "at": "2026-12-04T23:16:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增 Reddit 玩家回報的崩潰後主選單消失與「index is out of range」錯誤線索。",
+        "zh-Hans": "待核实清单新增 Reddit 玩家回报的崩溃后主菜单消失与「index is out of range」错误线索。",
+        "en": "Added a Reddit report of a post-crash missing main menu and 'index is out of range' error to the unconfirmed inbox.",
+        "ja": "未確認リストに、クラッシュ後のメインメニュー消失および「index is out of range」エラーに関する Reddit 報告を追加した。",
+        "ko": "미확인 목록에 크래시 후 메인 메뉴 사라짐 및 'index is out of range' 오류에 관한 Reddit 제보를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-04T17:06:00+08:00",
       "category": "reference",
       "slug": "reviews",
