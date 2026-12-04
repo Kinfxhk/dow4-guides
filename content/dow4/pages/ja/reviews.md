@@ -9,18 +9,18 @@ updated: 2026-12-04
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
-数値は変動します。以下は 2026-12-04 04:40（香港時間）時点で確認した記録です。通常版は 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）に世界解禁済みで、Steam ユーザー評価は Commander Edition の早期解除プレイヤーと通常版プレイヤーの両方を含みます。
+数値は変動します。以下は 2026-12-04 11:00（香港時間）時点で確認した記録です。通常版は 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）に世界解禁済みで、Steam ユーザー評価は Commander Edition の早期解除プレイヤーと通常版プレイヤーの両方を含みます。
 
 ## 一覧
 
 | 媒体 | 点数または評 | 日付 |
 |---|---|---|
-| Steam | Very Positive。3,057件中85%が好評（2026-12-04 04:40 ストア記録）。SteamDB は発売当日の最大同時接続 69,232 人を報道 | 2026-12-04 |
+| Steam | Very Positive。3,490件中84%が好評（2026-12-04 11:00 ストア記録）。SteamDB は発売当日の最大同時接続 69,232 人を報道 | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性。OpenCritic は 4.5／5 | 2026-11-30 |
 | TechRadar | 定性。「華麗な復活」と評し、導入支援と戦闘を評価 | 2026-11-30 |
 | PC Games | 同誌にとって今年最高の RTS。数字の点数なし | 2026-11-30 |
-| OpenCritic | Top Critic Average 85（データ 84.76）。40 件（Top Critic 22 件）。メインページ推薦 88%（データ 87.5%）。93 パーセンタイル | 2026-12-04 |
+| OpenCritic | Top Critic Average 85（データ 84.55）。41 件（Top Critic 23 件）。メインページ推薦 88%（データ 87.80%）。93 パーセンタイル | 2026-12-04 |
 | Metacritic | Metascore 84（Generally Favorable）。PC 採点 44 件（掲載 44 件）：40 好評／93%、3 混合／7%、0 否定 | 2026-12-04 |
 
 ## Steam（ストア表示と早期アクセス記録）
@@ -29,7 +29,7 @@ updated: 2026-12-04
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【第三者】** SteamDB（2026-12-04 04:35 香港時間）は、12 月 3 日の世界同時発売当日に Steam 最大同時接続プレイヤー数が **69,232 人**に達し、Commander Edition 早期解除期間の 42,992 人を更新し、2017 年の Dawn of War III（25,676 人）と 2025 年の Definitive Edition（18,262 人）を上回ったと報じました。2026-12-04 04:40 香港時間確認時点で、Steam ストアページは Very Positive を表示し、3,057 件のユーザー評価のうち 85% が好評です。
+**【第三者】** SteamDB（2026-12-04 04:35 香港時間）は、12 月 3 日の世界同時発売当日に Steam 最大同時接続プレイヤー数が **69,232 人**に達し、Commander Edition 早期解除期間の 42,992 人を更新し、2017 年の Dawn of War III（25,676 人）と 2025 年の Definitive Edition（18,262 人）を上回ったと報じました。2026-12-04 11:00 香港時間確認時点で、Steam ストアページは Very Positive を表示し、3,490 件のユーザー評価のうち 84% が好評です。
 
 出典：https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -57,7 +57,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 集計サイト
 
-**【第三者】** OpenCritic（2026-12-04 04:40 香港時間確認）：Top Critic Average は **85**（ページ内データ 84.76）に上昇し、収録レビューは **40 件**（うち Top Critic 22 件）に増加。メインページの Critics Recommend は **88%**、ページ内データは 87.5%。レビュー一覧ページでは **93 パーセンタイル**に上昇。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。
+**【第三者】** OpenCritic（2026-12-04 11:00 香港時間確認）：Top Critic Average は **85**（ページ内データ 84.55）を維持し、収録レビューは **41 件**（うち Top Critic 23 件）に増加。メインページの Critics Recommend は **88%**、ページ内データは 87.80%。レビュー一覧ページでは **93 パーセンタイル**を維持。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。
 
 出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
