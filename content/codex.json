@@ -2277,7 +2277,7 @@
       },
       "role": {
         "zh-Hant": "星際戰士核心萬用步兵，可升級爆彈武器與手榴彈。",
-        "zh-Hans": "星際战士核心万用步兵，可升級爆彈武器与手榴彈。",
+        "zh-Hans": "星际战士核心万用步兵，可升级爆弹武器与手榴弹。",
         "en": "Core all-purpose line infantry with bolter upgrades and grenades.",
         "ja": "Core all-purpose line infantry with bolter upgrades and grenades.",
         "ko": "Core all-purpose line infantry with bolter upgrades and grenades."
@@ -2288,8 +2288,8 @@
           "可依戰況升級輔助榴彈發射器或多種爆彈槍。"
         ],
         "zh-Hans": [
-          "標準前線火力，可投擲手榴彈。",
-          "可依战況升級輔助榴彈發射器或多種爆彈槍。"
+          "标准前线火力，可投掷手榴弹。",
+          "可依战况升级辅助榴弹发射器或多种爆弹枪。"
         ],
         "en": [
           "Core ranged line infantry with frag grenades.",
@@ -2306,7 +2306,7 @@
       },
       "counterplay": {
         "zh-Hant": "單價高，適合用重武器或群體火力消耗其人數。",
-        "zh-Hans": "單價高，適合用重武器或群体火力消耗其人數。",
+        "zh-Hans": "单价高，适合用重武器或群体火力消耗其人数。",
         "en": "Expensive per squad; punish with heavy anti-infantry fire or force retreats.",
         "ja": "Expensive per squad; punish with heavy anti-infantry fire or force retreats.",
         "ko": "Expensive per squad; punish with heavy anti-infantry fire or force retreats."
@@ -2358,7 +2358,7 @@
       },
       "role": {
         "zh-Hant": "高血量近戰步兵，可裝備跳躍背包切入後排。",
-        "zh-Hans": "高血量近战步兵，可装备跳躍背包切入後排。",
+        "zh-Hans": "高血量近战步兵，可装备跳跃背包切入后排。",
         "en": "Durable melee infantry able to equip Jump Packs for backline dives.",
         "ja": "Durable melee infantry able to equip Jump Packs for backline dives.",
         "ko": "Durable melee infantry able to equip Jump Packs for backline dives."
@@ -2369,8 +2369,8 @@
           "可升級跳躍背包與士官動力武器／電漿手槍。"
         ],
         "zh-Hans": [
-          "配备鏈鋸劍与重型爆彈手槍，擅長鎖死敵方远程。",
-          "可升級跳躍背包与士官動力武器／电漿手槍。"
+          "配备链锯剑与重型爆弹手枪，擅长锁死敌方远程。",
+          "可升级跳跃背包与士官动力武器／电浆手枪。"
         ],
         "en": [
           "Chainsword melee specialists that tie down ranged squads.",
@@ -2387,7 +2387,7 @@
       },
       "counterplay": {
         "zh-Hant": "利用反步兵火力風箏或用近戰菁英正面反打。",
-        "zh-Hans": "利用反步兵火力風箏或用近战菁英正面反打。",
+        "zh-Hans": "利用反步兵火力风筝或用近战菁英正面反打。",
         "en": "Kite before Jump Packs or counter with heavy melee elites.",
         "ja": "Kite before Jump Packs or counter with heavy melee elites.",
         "ko": "Kite before Jump Packs or counter with heavy melee elites."
@@ -2418,7 +2418,7 @@
       "id": "spm-invictor",
       "name": {
         "zh-Hant": "Invictor Tactical Warsuit（戰術機甲）",
-        "zh-Hans": "Invictor Tactical Warsuit（战術机甲）",
+        "zh-Hans": "Invictor Tactical Warsuit（战术机甲）",
         "en": "Invictor Tactical Warsuit",
         "ja": "Invictor Tactical Warsuit",
         "ko": "Invictor Tactical Warsuit"
@@ -2439,7 +2439,7 @@
       },
       "role": {
         "zh-Hant": "兵營唯一需要電力的前中期反步兵重型機甲。",
-        "zh-Hans": "兵營唯一需要电力的前中期反步兵重型机甲。",
+        "zh-Hans": "兵营唯一需要电力的前中期反步兵重型机甲。",
         "en": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power.",
         "ja": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power.",
         "ko": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power."
@@ -2450,8 +2450,8 @@
           "可搭配前線推進拆毀輕甲與防禦工事。"
         ],
         "zh-Hans": [
-          "强大反步兵掃蕩火力，具高机動压迫力。",
-          "可搭配前線推进拆毀輕甲与防禦工事。"
+          "强大反步兵扫荡火力，具高机动压迫力。",
+          "可搭配前线推进拆毁轻甲与防御工事。"
         ],
         "en": [
           "High anti-infantry firepower for early pressure.",
@@ -2468,7 +2468,7 @@
       },
       "counterplay": {
         "zh-Hant": "使用反裝甲步兵或破甲武器集中擊毀。",
-        "zh-Hans": "使用反装甲步兵或破甲武器集中击毀。",
+        "zh-Hans": "使用反装甲步兵或破甲武器集中击毁。",
         "en": "Focus down with dedicated anti-armour infantry or walkers.",
         "ja": "Focus down with dedicated anti-armour infantry or walkers.",
         "ko": "Focus down with dedicated anti-armour infantry or walkers."
@@ -2499,7 +2499,7 @@
       "id": "spm-bladeguard",
       "name": {
         "zh-Hant": "Bladeguard Veteran Squad（劍衛老兵）",
-        "zh-Hans": "Bladeguard Veteran Squad（劍卫老兵）",
+        "zh-Hans": "Bladeguard Veteran Squad（剑卫老兵）",
         "en": "Bladeguard Veteran Squad",
         "ja": "Bladeguard Veteran Squad",
         "ko": "Bladeguard Veteran Squad"
@@ -2520,7 +2520,7 @@
       },
       "role": {
         "zh-Hant": "配備風暴護盾的頂級近戰抗線菁英（50% 無敵豁免）。",
-        "zh-Hans": "配备風暴护盾的頂級近战抗線菁英（50% 无敵豁免）。",
+        "zh-Hans": "配备风暴护盾的顶级近战抗线菁英（50% 无敌豁免）。",
         "en": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save.",
         "ja": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save.",
         "ko": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save."
@@ -2531,8 +2531,8 @@
           "適合以空投艙直接空降戰場核心。"
         ],
         "zh-Hans": [
-          "極高近战坦度，被纏住的敵军无法使用远程武器与技能。",
-          "適合以空投艙直接空降战場核心。"
+          "极高近战坦度，被缠住的敌军无法使用远程武器与技能。",
+          "适合以空投舱直接空降战场核心。"
         ],
         "en": [
           "50% save makes them extremely hard to remove; locks enemies out of ranged attacks.",
@@ -2549,7 +2549,7 @@
       },
       "counterplay": {
         "zh-Hant": "避免讓遠程主力被近身，集中高爆發或範圍傷害清除。",
-        "zh-Hans": "避免讓远程主力被近身，集中高爆發或範圍傷害清除。",
+        "zh-Hans": "避免让远程主力被近身，集中高爆发或范围伤害清除。",
         "en": "Keep ranged lines screened and focus with heavy burst or AOE.",
         "ja": "Keep ranged lines screened and focus with heavy burst or AOE.",
         "ko": "Keep ranged lines screened and focus with heavy burst or AOE."
@@ -2601,7 +2601,7 @@
       },
       "role": {
         "zh-Hant": "星際戰士最強反裝甲步兵，專殺載具與超重巨獸。",
-        "zh-Hans": "星際战士最强反装甲步兵，專杀載具与超重巨獸。",
+        "zh-Hans": "星际战士最强反装甲步兵，专杀载具与超重巨兽。",
         "en": "Highest anti-armour damage infantry in the Space Marine roster.",
         "ja": "Highest anti-armour damage infantry in the Space Marine roster.",
         "ko": "Highest anti-armour damage infantry in the Space Marine roster."
@@ -2612,8 +2612,8 @@
           "推薦優先升級重型熱熔步槍。"
         ],
         "zh-Hans": [
-          "熱熔武器对載具与建筑具毀灭性穿甲傷害。",
-          "推薦優先升級重型熱熔步槍。"
+          "热熔武器对载具与建筑具毁灭性穿甲伤害。",
+          "推荐优先升级重型热熔步枪。"
         ],
         "en": [
           "Melta weaponry melts tanks, walkers, and structures.",
@@ -2630,7 +2630,7 @@
       },
       "counterplay": {
         "zh-Hant": "小隊僅 3 人且機動偏慢，用反步兵或近戰刺客貼身壓制。",
-        "zh-Hans": "小队僅 3 人且机動偏慢，用反步兵或近战刺客貼身压制。",
+        "zh-Hans": "小队仅 3 人且机动偏慢，用反步兵或近战刺客贴身压制。",
         "en": "Only 3 models and slow; tie up in melee or focus with anti-infantry.",
         "ja": "Only 3 models and slow; tie up in melee or focus with anti-infantry.",
         "ko": "Only 3 models and slow; tie up in melee or focus with anti-infantry."
@@ -2682,7 +2682,7 @@
       },
       "role": {
         "zh-Hant": "重裝菁英步兵，兼顧抗線與重火力深打。",
-        "zh-Hans": "重装菁英步兵，兼顧抗線与重火力深打。",
+        "zh-Hans": "重装菁英步兵，兼顾抗线与重火力深打。",
         "en": "Heavily armoured elite infantry excelling at deep-strike pressure.",
         "ja": "Heavily armoured elite infantry excelling at deep-strike pressure.",
         "ko": "Heavily armoured elite infantry excelling at deep-strike pressure."
@@ -2694,7 +2694,7 @@
         ],
         "zh-Hans": [
           "高血量重甲，能承受大量普通步兵火力。",
-          "可配合连長阿斯托蘭組成重装突击核心。"
+          "可配合连长阿斯托兰组成重装突击核心。"
         ],
         "en": [
           "High durability against small arms.",
@@ -2711,7 +2711,7 @@
       },
       "counterplay": {
         "zh-Hant": "使用高穿甲（AP）反重甲武器並拉開距離消耗。",
-        "zh-Hans": "使用高穿甲（AP）反重甲武器並拉开距離消耗。",
+        "zh-Hans": "使用高穿甲（AP）反重甲武器并拉开距离消耗。",
         "en": "Bring high-AP weapons and kite their slower movement.",
         "ja": "Bring high-AP weapons and kite their slower movement.",
         "ko": "Bring high-AP weapons and kite their slower movement."
@@ -2742,7 +2742,7 @@
       "id": "spm-redemptor",
       "name": {
         "zh-Hant": "Redemptor Dreadnought（救贖者無畏機兵）",
-        "zh-Hans": "Redemptor Dreadnought（救贖者无畏机兵）",
+        "zh-Hans": "Redemptor Dreadnought（救赎者无畏机兵）",
         "en": "Redemptor Dreadnought",
         "ja": "Redemptor Dreadnought",
         "ko": "Redemptor Dreadnought"
@@ -2763,7 +2763,7 @@
       },
       "role": {
         "zh-Hant": "全能重型無畏步行機甲，可由軌道儲備空投進場。",
-        "zh-Hans": "全能重型无畏步行机甲，可由軌道儲备空投进場。",
+        "zh-Hans": "全能重型无畏步行机甲，可由轨道储备空投进场。",
         "en": "All-purpose heavy walker deployable from orbital reserves.",
         "ja": "All-purpose heavy walker deployable from orbital reserves.",
         "ko": "All-purpose heavy walker deployable from orbital reserves."
@@ -2774,8 +2774,8 @@
           "可從軌道預備隊空投切入關鍵戰局。"
         ],
         "zh-Hans": [
-          "兼备远程重火力与毀灭性近战重拳。",
-          "可從軌道預备队空投切入關鍵战局。"
+          "兼备远程重火力与毁灭性近战重拳。",
+          "可从轨道预备队空投切入关键战局。"
         ],
         "en": [
           "Heavy ranged firepower plus crushing melee.",
@@ -2792,7 +2792,7 @@
       },
       "counterplay": {
         "zh-Hant": "消耗大量電力，優先以反甲火力集火擊破。",
-        "zh-Hans": "消耗大量电力，優先以反甲火力集火击破。",
+        "zh-Hans": "消耗大量电力，优先以反甲火力集火击破。",
         "en": "High Power investment; counter with dedicated anti-armour.",
         "ja": "High Power investment; counter with dedicated anti-armour.",
         "ko": "High Power investment; counter with dedicated anti-armour."
@@ -2823,7 +2823,7 @@
       "id": "spm-outrider",
       "name": {
         "zh-Hant": "Outrider Squad（先鋒摩托小隊）",
-        "zh-Hans": "Outrider Squad（先鋒摩托小队）",
+        "zh-Hans": "Outrider Squad（先锋摩托小队）",
         "en": "Outrider Squad",
         "ja": "Outrider Squad",
         "ko": "Outrider Squad"
@@ -2844,7 +2844,7 @@
       },
       "role": {
         "zh-Hant": "極高速突擊摩托車小隊，搶點與切後排首選。",
-        "zh-Hans": "極高速突击摩托车小队，搶点与切後排首選。",
+        "zh-Hans": "极高速突击摩托车小队，抢点与切后排首选。",
         "en": "Ultra-fast melee bikes prized for raiding and flanking.",
         "ja": "Ultra-fast melee bikes prized for raiding and flanking.",
         "ko": "Ultra-fast melee bikes prized for raiding and flanking."
@@ -2855,8 +2855,8 @@
           "與牧師埃茲拉爾搭配發揮極強機動優勢。"
         ],
         "zh-Hans": [
-          "高速衝鋒切斷敵方資源点与远程火線。",
-          "与牧師埃茲拉爾搭配發揮極强机動優勢。"
+          "高速冲锋切断敌方资源点与远程火线。",
+          "与牧师埃兹拉尔搭配发挥极强机动优势。"
         ],
         "en": [
           "Blistering map speed for raiding Power points and backlines.",
@@ -2873,7 +2873,7 @@
       },
       "counterplay": {
         "zh-Hant": "設防反裝甲單位或以重型近戰截擊其衝鋒路線。",
-        "zh-Hans": "設防反装甲單位或以重型近战截击其衝鋒路線。",
+        "zh-Hans": "设防反装甲单位或以重型近战截击其冲锋路线。",
         "en": "Screen flanks with anti-armour or heavy melee counters.",
         "ja": "Screen flanks with anti-armour or heavy melee counters.",
         "ko": "Screen flanks with anti-armour or heavy melee counters."
@@ -2904,7 +2904,7 @@
       "id": "spm-gladiator",
       "name": {
         "zh-Hant": "Gladiator Reaper（角鬥士收割者戰車）",
-        "zh-Hans": "Gladiator Reaper（角鬥士收割者战车）",
+        "zh-Hans": "Gladiator Reaper（角斗士收割者战车）",
         "en": "Gladiator Reaper",
         "ja": "Gladiator Reaper",
         "ko": "Gladiator Reaper"
@@ -2925,7 +2925,7 @@
       },
       "role": {
         "zh-Hant": "重型反步兵戰車，專治獸人與護教軍海兵。",
-        "zh-Hans": "重型反步兵战车，專治獸人与护教军海兵。",
+        "zh-Hans": "重型反步兵战车，专治兽人与护教军海兵。",
         "en": "Heavy anti-infantry tank built to shred infantry swarms.",
         "ja": "Heavy anti-infantry tank built to shred infantry swarms.",
         "ko": "Heavy anti-infantry tank built to shred infantry swarms."
@@ -2936,7 +2936,7 @@
           "6800 血量提供可靠裝甲推進核心。"
         ],
         "zh-Hans": [
-          "双聯重型突击炮高速清空成群輕中甲步兵。",
+          "双联重型突击炮高速清空成群轻中甲步兵。",
           "6800 血量提供可靠装甲推进核心。"
         ],
         "en": [
@@ -2954,7 +2954,7 @@
       },
       "counterplay": {
         "zh-Hant": "對重甲坦克較弱，派反甲載具或破甲步兵迎擊。",
-        "zh-Hans": "对重甲坦克較弱，派反甲載具或破甲步兵迎击。",
+        "zh-Hans": "对重甲坦克较弱，派反甲载具或破甲步兵迎击。",
         "en": "Counter with anti-armour walkers or heavy tanks.",
         "ja": "Counter with anti-armour walkers or heavy tanks.",
         "ko": "Counter with anti-armour walkers or heavy tanks."
@@ -2985,7 +2985,7 @@
       "id": "spm-repulsor",
       "name": {
         "zh-Hant": "Repulsor Executioner（斥力劊子手超重戰車）",
-        "zh-Hans": "Repulsor Executioner（斥力劊子手超重战车）",
+        "zh-Hans": "Repulsor Executioner（斥力刽子手超重战车）",
         "en": "Repulsor Executioner",
         "ja": "Repulsor Executioner",
         "ko": "Repulsor Executioner"
@@ -3006,7 +3006,7 @@
       },
       "role": {
         "zh-Hant": "星際戰士最昂貴的超重型主戰載具（9500 HP）。",
-        "zh-Hans": "星際战士最昂貴的超重型主战載具（9500 HP）。",
+        "zh-Hans": "星际战士最昂贵的超重型主战载具（9500 HP）。",
         "en": "Space Marine super-heavy main battle tank with 9500 HP.",
         "ja": "Space Marine super-heavy main battle tank with 9500 HP.",
         "ko": "Space Marine super-heavy main battle tank with 9500 HP."
@@ -3017,8 +3017,8 @@
           "極高電力造價代表後期終極王牌。"
         ],
         "zh-Hans": [
-          "毀灭性主炮配合多組副武器，統治後期正面战場。",
-          "極高电力造價代表後期终極王牌。"
+          "毁灭性主炮配合多组副武器，统治后期正面战场。",
+          "极高电力造价代表后期终极王牌。"
         ],
         "en": [
           "Devastating main cannon plus layered secondary weapons.",
@@ -3035,7 +3035,7 @@
       },
       "counterplay": {
         "zh-Hant": "前期切斷星際戰士電力點防止成型，後期集結多組反甲單位圍剿。",
-        "zh-Hans": "前期切斷星際战士电力点防止成型，後期集结多組反甲單位圍剿。",
+        "zh-Hans": "前期切断星际战士电力点防止成型，后期集结多组反甲单位围剿。",
         "en": "Deny Power points early; focus fire with multiple anti-armour units late.",
         "ja": "Deny Power points early; focus fire with multiple anti-armour units late.",
         "ko": "Deny Power points early; focus fire with multiple anti-armour units late."
@@ -3066,7 +3066,7 @@
       "id": "ork-beastboss-squigosaur",
       "name": {
         "zh-Hant": "Beastboss on Squigosaur（騎乘野獸頭目）",
-        "zh-Hans": "Beastboss on Squigosaur（騎乘野獸頭目）",
+        "zh-Hans": "Beastboss on Squigosaur（骑乘野兽头目）",
         "en": "Beastboss on Squigosaur",
         "ja": "Beastboss on Squigosaur",
         "ko": "Beastboss on Squigosaur"
@@ -3087,7 +3087,7 @@
       },
       "role": {
         "zh-Hant": "古茲卡塔的史奎格龍騎乘型指揮官，高機動強突擊。",
-        "zh-Hans": "古茲卡塔的史奎格龍騎乘型指揮官，高机動强突击。",
+        "zh-Hans": "古兹卡塔的史奎格龙骑乘型指挥官，高机动强突击。",
         "en": "Mounted Guzcutta commander form with high speed and devastating melee charge.",
         "ja": "Mounted Guzcutta commander form with high speed and devastating melee charge.",
         "ko": "Mounted Guzcutta commander form with high speed and devastating melee charge."
@@ -3098,8 +3098,8 @@
           "實戰評價比徒步形態更具壓迫力。"
         ],
         "zh-Hans": [
-          "高速衝鋒撕裂陣線並召喚炸彈史奎格支援。",
-          "實战評價比徒步形態更具压迫力。"
+          "高速冲锋撕裂阵线并召唤炸弹史奎格支援。",
+          "实战评价比徒步形态更具压迫力。"
         ],
         "en": [
           "High-mobility charge with bomb squig support.",
@@ -3116,7 +3116,7 @@
       },
       "counterplay": {
         "zh-Hant": "集火高穿甲遠程在其衝臉前削血，避免讓脆皮後排落單。",
-        "zh-Hans": "集火高穿甲远程在其衝臉前削血，避免讓脆皮後排落單。",
+        "zh-Hans": "集火高穿甲远程在其冲脸前削血，避免让脆皮后排落单。",
         "en": "Focus with high-AP fire on approach and guard ranged backlines.",
         "ja": "Focus with high-AP fire on approach and guard ranged backlines.",
         "ko": "Focus with high-AP fire on approach and guard ranged backlines."
@@ -3168,7 +3168,7 @@
       },
       "role": {
         "zh-Hant": "全遊戲最便宜（50 Req）的建築、探圖與搶點工具人。",
-        "zh-Hans": "全遊戲最便宜（50 Req）的建筑、探圖与搶点工具人。",
+        "zh-Hans": "全游戏最便宜（50 Req）的建筑、探图与抢点工具人。",
         "en": "Cheapest unit in the game (50 Req) for scouting, capping, and building.",
         "ja": "Cheapest unit in the game (50 Req) for scouting, capping, and building.",
         "ko": "Cheapest unit in the game (50 Req) for scouting, capping, and building."
@@ -3179,8 +3179,8 @@
           "可建造與維修獸人武裝建築。"
         ],
         "zh-Hans": [
-          "極低維持費，开局量產 3–4 队迅速鋪滿資源点。",
-          "可建造与維修獸人武装建筑。"
+          "极低维持费，开局量产 3–4 队迅速铺满资源点。",
+          "可建造与维修兽人武装建筑。"
         ],
         "en": [
           "Ultra-low upkeep; open with 3–4 squads to flood resource points.",
@@ -3197,7 +3197,7 @@
       },
       "counterplay": {
         "zh-Hant": "極度脆皮，任何偵察單位即可輕鬆清剿阻斷獸人經濟。",
-        "zh-Hans": "極度脆皮，任何偵察單位即可輕鬆清剿阻斷獸人经濟。",
+        "zh-Hans": "极度脆皮，任何侦察单位即可轻松清剿阻断兽人经济。",
         "en": "Very fragile; harass early with scouts to stall Ork map control.",
         "ja": "Very fragile; harass early with scouts to stall Ork map control.",
         "ko": "Very fragile; harass early with scouts to stall Ork map control."
@@ -3249,7 +3249,7 @@
       },
       "role": {
         "zh-Hant": "廉價遠程人海步兵，滿 Waaagh! 時免費生產。",
-        "zh-Hans": "廉價远程人海步兵，滿 Waaagh! 時免費生產。",
+        "zh-Hans": "廉价远程人海步兵，满 Waaagh! 时免费生产。",
         "en": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!.",
         "ja": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!.",
         "ko": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!."
@@ -3260,8 +3260,8 @@
           "Waaagh! 滿條時可免費爆兵淹沒地圖。"
         ],
         "zh-Hans": [
-          "10 人大編制，累積老兵升級速度極快。",
-          "Waaagh! 滿條時可免費爆兵淹沒地圖。"
+          "10 人大编制，累积老兵升级速度极快。",
+          "Waaagh! 满条时可免费爆兵淹没地图。"
         ],
         "en": [
           "10-model squads that gain veterancy quickly.",
@@ -3278,7 +3278,7 @@
       },
       "counterplay": {
         "zh-Hant": "單兵火力偏弱，用重型反步兵戰車或範圍傷害清理。",
-        "zh-Hans": "單兵火力偏弱，用重型反步兵战车或範圍傷害清理。",
+        "zh-Hans": "单兵火力偏弱，用重型反步兵战车或范围伤害清理。",
         "en": "Weak individually; shred with anti-infantry vehicles or AOE.",
         "ja": "Weak individually; shred with anti-infantry vehicles or AOE.",
         "ko": "Weak individually; shred with anti-infantry vehicles or AOE."
@@ -3330,7 +3330,7 @@
       },
       "role": {
         "zh-Hant": "廉價近戰人海主力，滿 Waaagh! 時免費生產。",
-        "zh-Hans": "廉價近战人海主力，滿 Waaagh! 時免費生產。",
+        "zh-Hans": "廉价近战人海主力，满 Waaagh! 时免费生产。",
         "en": "Cheap melee swarm backbone; free to produce at maximum Waaagh!.",
         "ja": "Cheap melee swarm backbone; free to produce at maximum Waaagh!.",
         "ko": "Cheap melee swarm backbone; free to produce at maximum Waaagh!."
@@ -3341,8 +3341,8 @@
           "可就地建置掩體與前線建築。"
         ],
         "zh-Hans": [
-          "10 人近战压線，开 Waaagh! 後爆發力大增。",
-          "可就地建置掩体与前線建筑。"
+          "10 人近战压线，开 Waaagh! 后爆发力大增。",
+          "可就地建置掩体与前线建筑。"
         ],
         "en": [
           "10-model melee rush squads that spike hard during Waaagh!.",
@@ -3359,7 +3359,7 @@
       },
       "counterplay": {
         "zh-Hant": "保持陣型火力集火或以重甲近戰菁英正面壓制。",
-        "zh-Hans": "保持陣型火力集火或以重甲近战菁英正面压制。",
+        "zh-Hans": "保持阵型火力集火或以重甲近战菁英正面压制。",
         "en": "Use concentrated anti-infantry fire or elite melee blockers.",
         "ja": "Use concentrated anti-infantry fire or elite melee blockers.",
         "ko": "Use concentrated anti-infantry fire or elite melee blockers."
@@ -3390,7 +3390,7 @@
       "id": "ork-stormboyz",
       "name": {
         "zh-Hant": "Stormboyz（風暴小子）",
-        "zh-Hans": "Stormboyz（風暴小子）",
+        "zh-Hans": "Stormboyz（风暴小子）",
         "en": "Stormboyz",
         "ja": "Stormboyz",
         "ko": "Stormboyz"
@@ -3411,7 +3411,7 @@
       },
       "role": {
         "zh-Hant": "10 人火箭背包跳躍步兵，高血量突襲後排。",
-        "zh-Hans": "10 人火箭背包跳躍步兵，高血量突襲後排。",
+        "zh-Hans": "10 人火箭背包跳跃步兵，高血量突袭后排。",
         "en": "10-model jump-pack infantry for fast backline disruption.",
         "ja": "10-model jump-pack infantry for fast backline disruption.",
         "ko": "10-model jump-pack infantry for fast backline disruption."
@@ -3422,8 +3422,8 @@
           "專門越過前線切入狙擊手與砲兵陣地。"
         ],
         "zh-Hans": [
-          "低电力造價即可獲得 2500 HP 跳躍突击队。",
-          "專門越過前線切入狙击手与炮兵陣地。"
+          "低电力造价即可获得 2500 HP 跳跃突击队。",
+          "专门越过前线切入狙击手与炮兵阵地。"
         ],
         "en": [
           "2500 HP jump squad for minimal Power cost.",
@@ -3440,7 +3440,7 @@
       },
       "counterplay": {
         "zh-Hant": "保留近戰反制單位或防空／反步兵砲台護衛後排。",
-        "zh-Hans": "保留近战反制單位或防空／反步兵炮台护卫後排。",
+        "zh-Hans": "保留近战反制单位或防空／反步兵炮台护卫后排。",
         "en": "Guard backlines with melee screens or anti-infantry fire.",
         "ja": "Guard backlines with melee screens or anti-infantry fire.",
         "ko": "Guard backlines with melee screens or anti-infantry fire."
@@ -3471,7 +3471,7 @@
       "id": "ork-flash-gitz",
       "name": {
         "zh-Hant": "Flash Gitz（閃亮佬）",
-        "zh-Hans": "Flash Gitz（閃亮佬）",
+        "zh-Hans": "Flash Gitz（闪亮佬）",
         "en": "Flash Gitz",
         "ja": "Flash Gitz",
         "ko": "Flash Gitz"
@@ -3492,7 +3492,7 @@
       },
       "role": {
         "zh-Hant": "獸人重型遠程反裝甲步兵，提供珍貴破甲火力。",
-        "zh-Hans": "獸人重型远程反装甲步兵，提供珍貴破甲火力。",
+        "zh-Hans": "兽人重型远程反装甲步兵，提供珍贵破甲火力。",
         "en": "Heavy anti-armour ranged infantry supplying Ork fire support.",
         "ja": "Heavy anti-armour ranged infantry supplying Ork fire support.",
         "ko": "Heavy anti-armour ranged infantry supplying Ork fire support."
@@ -3503,8 +3503,8 @@
           "搭配前排小子掩護可持續傾瀉火力。"
         ],
         "zh-Hans": [
-          "高威力重槍对重甲步兵与載具威脅極大。",
-          "搭配前排小子掩护可持續傾瀉火力。"
+          "高威力重枪对重甲步兵与载具威胁极大。",
+          "搭配前排小子掩护可持续倾泻火力。"
         ],
         "en": [
           "Heavy ranged firepower against armoured targets.",
@@ -3521,7 +3521,7 @@
       },
       "counterplay": {
         "zh-Hant": "近戰貼身即可大幅壓制其遠程輸出。",
-        "zh-Hans": "近战貼身即可大幅压制其远程輸出。",
+        "zh-Hans": "近战贴身即可大幅压制其远程输出。",
         "en": "Dive into melee to shut down their heavy shooting.",
         "ja": "Dive into melee to shut down their heavy shooting.",
         "ko": "Dive into melee to shut down their heavy shooting."
@@ -3573,7 +3573,7 @@
       },
       "role": {
         "zh-Hant": "4800 HP 超硬菁英重裝步兵，可自由切換遠程火箭或近距噴火。",
-        "zh-Hans": "4800 HP 超硬菁英重装步兵，可自由切換远程火箭或近距噴火。",
+        "zh-Hans": "4800 HP 超硬菁英重装步兵，可自由切换远程火箭或近距喷火。",
         "en": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts.",
         "ja": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts.",
         "ko": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts."
@@ -3584,8 +3584,8 @@
           "可依對手切換反裝甲火箭或反步兵火焰噴射器。"
         ],
         "zh-Hans": [
-          "3 人小队高達 4800 HP，正面推进極難撼動。",
-          "可依对手切換反装甲火箭或反步兵火焰噴射器。"
+          "3 人小队高达 4800 HP，正面推进极难撼动。",
+          "可依对手切换反装甲火箭或反步兵火焰喷射器。"
         ],
         "en": [
           "Massive 4800 HP durability for frontline breakthroughs.",
@@ -3602,7 +3602,7 @@
       },
       "counterplay": {
         "zh-Hant": "移速較慢，用高穿甲遠程拉打消耗。",
-        "zh-Hans": "移速較慢，用高穿甲远程拉打消耗。",
+        "zh-Hans": "移速较慢，用高穿甲远程拉打消耗。",
         "en": "Slow movement; kite with high-AP anti-armour firepower.",
         "ja": "Slow movement; kite with high-AP anti-armour firepower.",
         "ko": "Slow movement; kite with high-AP anti-armour firepower."
@@ -3633,7 +3633,7 @@
       "id": "ork-beast-snagga-boyz",
       "name": {
         "zh-Hant": "Beast Snagga Boyz（狩獸小子）",
-        "zh-Hans": "Beast Snagga Boyz（狩獸小子）",
+        "zh-Hans": "Beast Snagga Boyz（狩兽小子）",
         "en": "Beast Snagga Boyz",
         "ja": "Beast Snagga Boyz",
         "ko": "Beast Snagga Boyz"
@@ -3654,7 +3654,7 @@
       },
       "role": {
         "zh-Hant": "血量為普通小子兩倍（3000 HP），武器能傷載具與建築。",
-        "zh-Hans": "血量为普通小子兩倍（3000 HP），武器能傷載具与建筑。",
+        "zh-Hans": "血量为普通小子两倍（3000 HP），武器能伤载具与建筑。",
         "en": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings.",
         "ja": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings.",
         "ko": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings."
@@ -3665,8 +3665,8 @@
           "對載具與建築均具有效傷害。"
         ],
         "zh-Hans": [
-          "極高性價比全能前線主力，开局速出表現突出。",
-          "对載具与建筑均具有效傷害。"
+          "极高性价比全能前线主力，开局速出表现突出。",
+          "对载具与建筑均具有效伤害。"
         ],
         "en": [
           "Outstanding value frontline squad; 3000 HP for 150 Req + 15 Power.",
@@ -3683,7 +3683,7 @@
       },
       "counterplay": {
         "zh-Hant": "以重型反步兵單位或遠程風箏處理。",
-        "zh-Hans": "以重型反步兵單位或远程風箏处理。",
+        "zh-Hans": "以重型反步兵单位或远程风筝处理。",
         "en": "Counter with dedicated anti-infantry fire before they close in.",
         "ja": "Counter with dedicated anti-infantry fire before they close in.",
         "ko": "Counter with dedicated anti-infantry fire before they close in."
@@ -3714,7 +3714,7 @@
       "id": "ork-bomb-squig",
       "name": {
         "zh-Hant": "Bomb Squig Horde（炸彈史奎格群）",
-        "zh-Hans": "Bomb Squig Horde（炸彈史奎格群）",
+        "zh-Hans": "Bomb Squig Horde（炸弹史奎格群）",
         "en": "Bomb Squig Horde",
         "ja": "Bomb Squig Horde",
         "ko": "Bomb Squig Horde"
@@ -3735,7 +3735,7 @@
       },
       "role": {
         "zh-Hant": "高速廉價自爆生物群，專炸聚集步兵與掩體。",
-        "zh-Hans": "高速廉價自爆生物群，專炸聚集步兵与掩体。",
+        "zh-Hans": "高速廉价自爆生物群，专炸聚集步兵与掩体。",
         "en": "Cheap explosive beasts that detonate on clumped squads and cover.",
         "ja": "Cheap explosive beasts that detonate on clumped squads and cover.",
         "ko": "Cheap explosive beasts that detonate on clumped squads and cover."
@@ -3746,8 +3746,8 @@
           "適合衝散敵方遠程陣型與護教軍火線。"
         ],
         "zh-Hans": [
-          "僅 50 Req 即可製造極高範圍爆發与心理压迫。",
-          "適合衝散敵方远程陣型与护教军火線。"
+          "仅 50 Req 即可制造极高范围爆发与心理压迫。",
+          "适合冲散敌方远程阵型与护教军火线。"
         ],
         "en": [
           "Low Requisition explosive disruption.",
@@ -3764,7 +3764,7 @@
       },
       "counterplay": {
         "zh-Hant": "分散隊形並優先以遠程提前點殺。",
-        "zh-Hans": "分散队形並優先以远程提前点杀。",
+        "zh-Hans": "分散队形并优先以远程提前点杀。",
         "en": "Spread squads out and shoot them down before impact.",
         "ja": "Spread squads out and shoot them down before impact.",
         "ko": "Spread squads out and shoot them down before impact."
@@ -3795,7 +3795,7 @@
       "id": "ork-squighog-boyz",
       "name": {
         "zh-Hant": "Squighog Boyz（史奎格騎兵）",
-        "zh-Hans": "Squighog Boyz（史奎格騎兵）",
+        "zh-Hans": "Squighog Boyz（史奎格骑兵）",
         "en": "Squighog Boyz",
         "ja": "Squighog Boyz",
         "ko": "Squighog Boyz"
@@ -3816,7 +3816,7 @@
       },
       "role": {
         "zh-Hant": "高速突擊反載具騎兵，專拆電力點與坦克。",
-        "zh-Hans": "高速突击反載具騎兵，專拆电力点与坦克。",
+        "zh-Hans": "高速突击反载具骑兵，专拆电力点与坦克。",
         "en": "Fast raiding cavalry whose spears shred vehicles and Power points.",
         "ja": "Fast raiding cavalry whose spears shred vehicles and Power points.",
         "ko": "Fast raiding cavalry whose spears shred vehicles and Power points."
@@ -3827,8 +3827,8 @@
           "對裝甲載具具高破甲傷害。"
         ],
         "zh-Hans": [
-          "机動性極强，擅長繞後拆除敵方电力發电机。",
-          "对装甲載具具高破甲傷害。"
+          "机动性极强，擅长绕后拆除敌方电力发电机。",
+          "对装甲载具具高破甲伤害。"
         ],
         "en": [
           "Fast flankers ideal for destroying enemy Power points.",
@@ -3876,7 +3876,7 @@
       "id": "ork-wurrboy",
       "name": {
         "zh-Hant": "Wurrboy（獸群薩滿）",
-        "zh-Hans": "Wurrboy（獸群薩滿）",
+        "zh-Hans": "Wurrboy（兽群萨满）",
         "en": "Wurrboy",
         "ja": "Wurrboy",
         "ko": "Wurrboy"
@@ -3897,7 +3897,7 @@
       },
       "role": {
         "zh-Hant": "獸人靈能支援步兵，提供 Waaagh! 靈能輸出與強化。",
-        "zh-Hans": "獸人靈能支援步兵，提供 Waaagh! 靈能輸出与强化。",
+        "zh-Hans": "兽人灵能支援步兵，提供 Waaagh! 灵能输出与强化。",
         "en": "Ork psyker infantry delivering psychic AOE and army buffs.",
         "ja": "Ork psyker infantry delivering psychic AOE and army buffs.",
         "ko": "Ork psyker infantry delivering psychic AOE and army buffs."
@@ -3908,8 +3908,8 @@
           "可隨獸群步兵推進支援團戰。"
         ],
         "zh-Hans": [
-          "利用 Waaagh! 能量施放强力靈能攻击。",
-          "可隨獸群步兵推进支援團战。"
+          "利用 Waaagh! 能量施放强力灵能攻击。",
+          "可随兽群步兵推进支援团战。"
         ],
         "en": [
           "Channels Waaagh! energy into psychic attacks.",
@@ -3926,7 +3926,7 @@
       },
       "counterplay": {
         "zh-Hant": "單人目標易被狙擊手（Eliminators / Deathmarks）優先點殺。",
-        "zh-Hans": "單人目標易被狙击手（Eliminators / Deathmarks）優先点杀。",
+        "zh-Hans": "单人目标易被狙击手（Eliminators / Deathmarks）优先点杀。",
         "en": "Single-model psyker vulnerable to snipers and focus fire.",
         "ja": "Single-model psyker vulnerable to snipers and focus fire.",
         "ko": "Single-model psyker vulnerable to snipers and focus fire."
@@ -3957,7 +3957,7 @@
       "id": "ork-buzzsnap",
       "name": {
         "zh-Hant": "Buzzsnap（巴茲斯納普）",
-        "zh-Hans": "Buzzsnap（巴茲斯納普）",
+        "zh-Hans": "Buzzsnap（巴兹斯纳普）",
         "en": "Buzzsnap",
         "ja": "Buzzsnap",
         "ko": "Buzzsnap"
@@ -3978,7 +3978,7 @@
       },
       "role": {
         "zh-Hant": "高階靈能英雄單位，於主堡生產的高爆發靈能者。",
-        "zh-Hans": "高階靈能英雄單位，於主堡生產的高爆發靈能者。",
+        "zh-Hans": "高阶灵能英雄单位，于主堡生产的高爆发灵能者。",
         "en": "High-tier Ork psyker trained from the Mega Bossbunka.",
         "ja": "High-tier Ork psyker trained from the Mega Bossbunka.",
         "ko": "High-tier Ork psyker trained from the Mega Bossbunka."
@@ -3989,8 +3989,8 @@
           "與前排重甲單位搭配發揮最大生存力。"
         ],
         "zh-Hans": [
-          "强大範圍靈能技能，專破密集陣型。",
-          "与前排重甲單位搭配發揮最大生存力。"
+          "强大范围灵能技能，专破密集阵型。",
+          "与前排重甲单位搭配发挥最大生存力。"
         ],
         "en": [
           "High-impact psychic abilities against dense formations.",
@@ -4007,7 +4007,7 @@
       },
       "counterplay": {
         "zh-Hant": "優先集火或以潛行刺客／狙擊手清除。",
-        "zh-Hans": "優先集火或以潛行刺客／狙击手清除。",
+        "zh-Hans": "优先集火或以潜行刺客／狙击手清除。",
         "en": "Focus down quickly with snipers or stealth melee.",
         "ja": "Focus down quickly with snipers or stealth melee.",
         "ko": "Focus down quickly with snipers or stealth melee."
@@ -4038,7 +4038,7 @@
       "id": "ork-mekboy",
       "name": {
         "zh-Hant": "Mekboy（技師小子）",
-        "zh-Hans": "Mekboy（技師小子）",
+        "zh-Hans": "Mekboy（技师小子）",
         "en": "Mekboy",
         "ja": "Mekboy",
         "ko": "Mekboy"
@@ -4059,7 +4059,7 @@
       },
       "role": {
         "zh-Hant": "高速載具維修支援工兵，砲車與機甲必備搭檔。",
-        "zh-Hans": "高速載具維修支援工兵，炮车与机甲必备搭檔。",
+        "zh-Hans": "高速载具维修支援工兵，炮车与机甲必备搭档。",
         "en": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts.",
         "ja": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts.",
         "ko": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts."
@@ -4070,8 +4070,8 @@
           "造價低廉（100 Req），後期載具流必帶。"
         ],
         "zh-Hans": [
-          "極速修复受損載具与机甲，大幅延長前線續战力。",
-          "造價低廉（100 Req），後期載具流必帶。"
+          "极速修复受损载具与机甲，大幅延长前线续战力。",
+          "造价低廉（100 Req），后期载具流必带。"
         ],
         "en": [
           "Rapid field repairs keep Ork vehicles alive through heavy fights.",
@@ -4088,7 +4088,7 @@
       },
       "counterplay": {
         "zh-Hant": "先狙殺後方維修的技師小子，再集火擊毀重型載具。",
-        "zh-Hans": "先狙杀後方維修的技師小子，再集火击毀重型載具。",
+        "zh-Hans": "先狙杀后方维修的技师小子，再集火击毁重型载具。",
         "en": "Snipe the Mekboy first before trying to burn down a Gunwagon.",
         "ja": "Snipe the Mekboy first before trying to burn down a Gunwagon.",
         "ko": "Snipe the Mekboy first before trying to burn down a Gunwagon."
@@ -4140,7 +4140,7 @@
       },
       "role": {
         "zh-Hant": "3 架編組飛行騷擾單位，跨地形快速反甲與偷襲。",
-        "zh-Hans": "3 架編組飛行騷擾單位，跨地形快速反甲与偷襲。",
+        "zh-Hans": "3 架编组飞行骚扰单位，跨地形快速反甲与偷袭。",
         "en": "3-model flying raiders for rapid terrain-ignoring harassment.",
         "ja": "3-model flying raiders for rapid terrain-ignoring harassment.",
         "ko": "3-model flying raiders for rapid terrain-ignoring harassment."
@@ -4151,8 +4151,8 @@
           "可升級重型反甲武器強化威脅。"
         ],
         "zh-Hans": [
-          "无視地形障礙，快速襲击後方经濟与孤立目標。",
-          "可升級重型反甲武器强化威脅。"
+          "无视地形障碍，快速袭击后方经济与孤立目标。",
+          "可升级重型反甲武器强化威胁。"
         ],
         "en": [
           "Ignores terrain to raid backline economy and isolated units.",
@@ -4221,7 +4221,7 @@
       },
       "role": {
         "zh-Hant": "4000 HP 多用途獸人步行機甲，偏向功能與近戰支援。",
-        "zh-Hans": "4000 HP 多用途獸人步行机甲，偏向功能与近战支援。",
+        "zh-Hans": "4000 HP 多用途兽人步行机甲，偏向功能与近战支援。",
         "en": "4000 HP all-purpose Ork walker serving as a midgame brawler.",
         "ja": "4000 HP all-purpose Ork walker serving as a midgame brawler.",
         "ko": "4000 HP all-purpose Ork walker serving as a midgame brawler."
@@ -4232,8 +4232,8 @@
           "定位偏功能型步行機甲，前期不宜過早裸出。"
         ],
         "zh-Hans": [
-          "可搭配多組近战巨爪或远程武器。",
-          "定位偏功能型步行机甲，前期不宜過早裸出。"
+          "可搭配多组近战巨爪或远程武器。",
+          "定位偏功能型步行机甲，前期不宜过早裸出。"
         ],
         "en": [
           "Configurable melee claws and heavy ranged mounts.",
@@ -4250,7 +4250,7 @@
       },
       "counterplay": {
         "zh-Hant": "容易被反甲步兵集火，救贖者無畏機兵對其具顯著優勢。",
-        "zh-Hans": "容易被反甲步兵集火，救贖者无畏机兵对其具顯著優勢。",
+        "zh-Hans": "容易被反甲步兵集火，救赎者无畏机兵对其具显著优势。",
         "en": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts.",
         "ja": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts.",
         "ko": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts."
@@ -4281,7 +4281,7 @@
       "id": "ork-gunwagon",
       "name": {
         "zh-Hant": "Gunwagon（獸人砲車）",
-        "zh-Hans": "Gunwagon（獸人炮车）",
+        "zh-Hans": "Gunwagon（兽人炮车）",
         "en": "Gunwagon",
         "ja": "Gunwagon",
         "ko": "Gunwagon"
@@ -4302,7 +4302,7 @@
       },
       "role": {
         "zh-Hant": "6500 HP 厚甲主力重型戰車，搭技師小子極難摧毀。",
-        "zh-Hans": "6500 HP 厚甲主力重型战车，搭技師小子極難摧毀。",
+        "zh-Hans": "6500 HP 厚甲主力重型战车，搭技师小子极难摧毁。",
         "en": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy.",
         "ja": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy.",
         "ko": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy."
@@ -4313,8 +4313,8 @@
           "搭配技師小子維修可長期稱霸正面戰場。"
         ],
         "zh-Hans": [
-          "極高血量与重炮火力，務必升級主炮强化輸出。",
-          "搭配技師小子維修可長期稱霸正面战場。"
+          "极高血量与重炮火力，务必升级主炮强化输出。",
+          "搭配技师小子维修可长期称霸正面战场。"
         ],
         "en": [
           "High 6500 HP pool with powerful upgradable cannon.",
@@ -4331,7 +4331,7 @@
       },
       "counterplay": {
         "zh-Hant": "先清掉維修的技師小子，再以反裝甲步兵與重砲集火。",
-        "zh-Hans": "先清掉維修的技師小子，再以反装甲步兵与重炮集火。",
+        "zh-Hans": "先清掉维修的技师小子，再以反装甲步兵与重炮集火。",
         "en": "Kill accompanying Mekboys first, then focus with heavy anti-armour.",
         "ja": "Kill accompanying Mekboys first, then focus with heavy anti-armour.",
         "ko": "Kill accompanying Mekboys first, then focus with heavy anti-armour."
@@ -4383,7 +4383,7 @@
       },
       "role": {
         "zh-Hant": "10000 HP 獸人終極超重型步行巨獸。",
-        "zh-Hans": "10000 HP 獸人终極超重型步行巨獸。",
+        "zh-Hans": "10000 HP 兽人终极超重型步行巨兽。",
         "en": "10,000 HP super-heavy Ork walker and late-game centerpiece.",
         "ja": "10,000 HP super-heavy Ork walker and late-game centerpiece.",
         "ko": "10,000 HP super-heavy Ork walker and late-game centerpiece."
@@ -4394,8 +4394,8 @@
           "需累積 70 Waaagh! 方可召喚部署。"
         ],
         "zh-Hans": [
-          "全遊戲最高血量階級（10000 HP），远近火力毀天灭地。",
-          "需累積 70 Waaagh! 方可召喚部署。"
+          "全游戏最高血量阶级（10000 HP），远近火力毁天灭地。",
+          "需累积 70 Waaagh! 方可召唤部署。"
         ],
         "en": [
           "Tied for highest base HP (10,000) with overwhelming firepower.",
@@ -4412,7 +4412,7 @@
       },
       "counterplay": {
         "zh-Hant": "動用全軍反甲核心與策略技能集火，優先拆掉身邊維修單位。",
-        "zh-Hans": "動用全军反甲核心与策略技能集火，優先拆掉身邊維修單位。",
+        "zh-Hans": "动用全军反甲核心与策略技能集火，优先拆掉身边维修单位。",
         "en": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys.",
         "ja": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys.",
         "ko": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys."
@@ -4443,7 +4443,7 @@
       "id": "adm-datasmith",
       "name": {
         "zh-Hant": "Cybernetica Datasmith（數據鐵匠）",
-        "zh-Hans": "Cybernetica Datasmith（數據铁匠）",
+        "zh-Hans": "Cybernetica Datasmith（数据铁匠）",
         "en": "Cybernetica Datasmith",
         "ja": "Cybernetica Datasmith",
         "ko": "Cybernetica Datasmith"
@@ -4464,7 +4464,7 @@
       },
       "role": {
         "zh-Hant": "機械修會建造、維修與卡斯特蘭機器人協議切換專家。",
-        "zh-Hans": "机械修會建造、維修与卡斯特蘭机器人協議切換專家。",
+        "zh-Hans": "机械修会建造、维修与卡斯特兰机器人协议切换专家。",
         "en": "Builder, repairer, and Kastelan Robot protocol controller.",
         "ja": "Builder, repairer, and Kastelan Robot protocol controller.",
         "ko": "Builder, repairer, and Kastelan Robot protocol controller."
@@ -4475,8 +4475,8 @@
           "不消耗電力，科技研究可進一步提供免費鐵匠支援。"
         ],
         "zh-Hans": [
-          "可建造建筑、維修机械單位，並可附属卡斯特蘭机器人切換战鬥協議。",
-          "不消耗电力，科技研究可进一步提供免費铁匠支援。"
+          "可建造建筑、维修机械单位，并可附属卡斯特兰机器人切换战斗协议。",
+          "不消耗电力，科技研究可进一步提供免费铁匠支援。"
         ],
         "en": [
           "Constructs buildings, repairs constructs, and attaches to Kastelan Robots.",
@@ -4493,7 +4493,7 @@
       },
       "counterplay": {
         "zh-Hant": "僅 500 HP，優先狙殺可切斷機器人協議切換與前線維修。",
-        "zh-Hans": "僅 500 HP，優先狙杀可切斷机器人協議切換与前線維修。",
+        "zh-Hans": "仅 500 HP，优先狙杀可切断机器人协议切换与前线维修。",
         "en": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps.",
         "ja": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps.",
         "ko": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps."
@@ -4524,7 +4524,7 @@
       "id": "adm-skitarii-rangers",
       "name": {
         "zh-Hant": "Skitarii Rangers（護教軍遊俠）",
-        "zh-Hans": "Skitarii Rangers（护教军遊俠）",
+        "zh-Hans": "Skitarii Rangers（护教军游侠）",
         "en": "Skitarii Rangers",
         "ja": "Skitarii Rangers",
         "ko": "Skitarii Rangers"
@@ -4545,7 +4545,7 @@
       },
       "role": {
         "zh-Hant": "超長射程遠程主力，心智空間等級越高造價越便宜（最低約 30–50 Req）。",
-        "zh-Hans": "超長射程远程主力，心智空間等級越高造價越便宜（最低約 30–50 Req）。",
+        "zh-Hans": "超长射程远程主力，心智空间等级越高造价越便宜（最低约 30–50 Req）。",
         "en": "Long-range core firing line whose cost drops drastically as Noosphere levels up.",
         "ja": "Long-range core firing line whose cost drops drastically as Noosphere levels up.",
         "ko": "Long-range core firing line whose cost drops drastically as Noosphere levels up."
@@ -4556,8 +4556,8 @@
           "隨心智空間等級提升可降價至約 30–50 Req。"
         ],
         "zh-Hans": [
-          "長射程电弧／狙击步槍，駐守發散力場內發揮極致火力。",
-          "隨心智空間等級提升可降價至約 30–50 Req。"
+          "长射程电弧／狙击步枪，驻守发散力场内发挥极致火力。",
+          "随心智空间等级提升可降价至约 30–50 Req。"
         ],
         "en": [
           "Superior long-range firepower, especially inside Emanatus shields.",
@@ -4574,7 +4574,7 @@
       },
       "counterplay": {
         "zh-Hant": "用高速近戰單位貼身卡位並拆毀中繼塔削弱心智空間。",
-        "zh-Hans": "用高速近战單位貼身卡位並拆毀中繼塔削弱心智空間。",
+        "zh-Hans": "用高速近战单位贴身卡位并拆毁中继塔削弱心智空间。",
         "en": "Pin them in melee and destroy Cogitator Relays to raise their cost.",
         "ja": "Pin them in melee and destroy Cogitator Relays to raise their cost.",
         "ko": "Pin them in melee and destroy Cogitator Relays to raise their cost."
@@ -4605,7 +4605,7 @@
       "id": "adm-skitarii-vanguards",
       "name": {
         "zh-Hant": "Skitarii Vanguards（護教軍先鋒）",
-        "zh-Hans": "Skitarii Vanguards（护教军先鋒）",
+        "zh-Hans": "Skitarii Vanguards（护教军先锋）",
         "en": "Skitarii Vanguards",
         "ja": "Skitarii Vanguards",
         "ko": "Skitarii Vanguards"
@@ -4626,7 +4626,7 @@
       },
       "role": {
         "zh-Hant": "低價輕步兵，鐳射武器可削弱敵軍護甲。",
-        "zh-Hans": "低價輕步兵，鐳射武器可削弱敵军护甲。",
+        "zh-Hans": "低价轻步兵，镭射武器可削弱敌军护甲。",
         "en": "Cheap frontline infantry whose radium weapons reduce enemy armour.",
         "ja": "Cheap frontline infantry whose radium weapons reduce enemy armour.",
         "ko": "Cheap frontline infantry whose radium weapons reduce enemy armour."
@@ -4637,8 +4637,8 @@
           "同樣享有心智空間大幅降價加成。"
         ],
         "zh-Hans": [
-          "輻射減甲效果讓全军远程火力傷害倍增。",
-          "同樣享有心智空間大幅降價加成。"
+          "辐射减甲效果让全军远程火力伤害倍增。",
+          "同样享有心智空间大幅降价加成。"
         ],
         "en": [
           "Lowers enemy armour to amplify friendly gunline damage.",
@@ -4655,7 +4655,7 @@
       },
       "counterplay": {
         "zh-Hant": "血量較薄（1100 HP），範圍傷害與重型反步兵可快速蒸發。",
-        "zh-Hans": "血量較薄（1100 HP），範圍傷害与重型反步兵可快速蒸發。",
+        "zh-Hans": "血量较薄（1100 HP），范围伤害与重型反步兵可快速蒸发。",
         "en": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire.",
         "ja": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire.",
         "ko": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire."
@@ -4686,7 +4686,7 @@
       "id": "adm-sicarian-ruststalkers",
       "name": {
         "zh-Hant": "Sicarian Ruststalkers（西卡里安鏽蝕行者）",
-        "zh-Hans": "Sicarian Ruststalkers（西卡里安鏽蝕行者）",
+        "zh-Hans": "Sicarian Ruststalkers（西卡里安锈蚀行者）",
         "en": "Sicarian Ruststalkers",
         "ja": "Sicarian Ruststalkers",
         "ko": "Sicarian Ruststalkers"
@@ -4707,7 +4707,7 @@
       },
       "role": {
         "zh-Hant": "高速隱形近戰刺客，前中期切後排與掩護火線核心。",
-        "zh-Hans": "高速隱形近战刺客，前中期切後排与掩护火線核心。",
+        "zh-Hans": "高速隐形近战刺客，前中期切后排与掩护火线核心。",
         "en": "Fast stealth melee assassins; strong early flankers and gunline protectors.",
         "ja": "Fast stealth melee assassins; strong early flankers and gunline protectors.",
         "ko": "Fast stealth melee assassins; strong early flankers and gunline protectors."
@@ -4718,8 +4718,8 @@
           "前期壓制力極強，後期血量偏脆。"
         ],
         "zh-Hans": [
-          "高速潛行切入，專門鎖住敵方远程为己方遊俠爭取輸出空間。",
-          "前期压制力極强，後期血量偏脆。"
+          "高速潜行切入，专门锁住敌方远程为己方游侠争取输出空间。",
+          "前期压制力极强，后期血量偏脆。"
         ],
         "en": [
           "Stealth melee divers that lock enemy gunlines for Rangers.",
@@ -4736,7 +4736,7 @@
       },
       "counterplay": {
         "zh-Hant": "保持視野反隱並用重型近戰或範圍傷害反制。",
-        "zh-Hans": "保持視野反隱並用重型近战或範圍傷害反制。",
+        "zh-Hans": "保持视野反隐并用重型近战或范围伤害反制。",
         "en": "Keep detection up and punish their 1000 HP pool with burst fire.",
         "ja": "Keep detection up and punish their 1000 HP pool with burst fire.",
         "ko": "Keep detection up and punish their 1000 HP pool with burst fire."
@@ -4788,7 +4788,7 @@
       },
       "role": {
         "zh-Hant": "高爆發電弧步兵，實戰極剋太空死靈。",
-        "zh-Hans": "高爆發电弧步兵，實战極剋太空死靈。",
+        "zh-Hans": "高爆发电弧步兵，实战极克太空死灵。",
         "en": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons.",
         "ja": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons.",
         "ko": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons."
@@ -4799,8 +4799,8 @@
           "可升級增加小隊人數擴大火力。"
         ],
         "zh-Hans": [
-          "極高持續电弧輸出，能快速集火秒杀死靈高血量單位。",
-          "可升級增加小队人數擴大火力。"
+          "极高持续电弧输出，能快速集火秒杀死灵高血量单位。",
+          "可升级增加小队人数扩大火力。"
         ],
         "en": [
           "Heavy burst damage ideal for finishing off Necrons before healing.",
@@ -4817,7 +4817,7 @@
       },
       "counterplay": {
         "zh-Hant": "移速偏慢且射程中短，利用長程狙擊或砲兵風箏。",
-        "zh-Hans": "移速偏慢且射程中短，利用長程狙击或炮兵風箏。",
+        "zh-Hans": "移速偏慢且射程中短，利用长程狙击或炮兵风筝。",
         "en": "Slow movement; kite from long range or focus with artillery.",
         "ja": "Slow movement; kite from long range or focus with artillery.",
         "ko": "Slow movement; kite from long range or focus with artillery."
@@ -4848,7 +4848,7 @@
       "id": "adm-kataphron-breachers",
       "name": {
         "zh-Hant": "Kataphron Breachers（卡塔夫隆破陣者）",
-        "zh-Hans": "Kataphron Breachers（卡塔夫隆破陣者）",
+        "zh-Hans": "Kataphron Breachers（卡塔夫隆破阵者）",
         "en": "Kataphron Breachers",
         "ja": "Kataphron Breachers",
         "ko": "Kataphron Breachers"
@@ -4869,7 +4869,7 @@
       },
       "role": {
         "zh-Hant": "履帶重甲反裝甲步兵，高性價比破甲核心。",
-        "zh-Hans": "履帶重甲反装甲步兵，高性價比破甲核心。",
+        "zh-Hans": "履带重甲反装甲步兵，高性价比破甲核心。",
         "en": "Tracked anti-armour heavy infantry with strong cost efficiency.",
         "ja": "Tracked anti-armour heavy infantry with strong cost efficiency.",
         "ko": "Tracked anti-armour heavy infantry with strong cost efficiency."
@@ -4880,8 +4880,8 @@
           "1800 HP 履帶底盤可兼作中距離盾牌。"
         ],
         "zh-Hans": [
-          "重型电弧步槍与扭力炮專打載具与高护甲目標。",
-          "1800 HP 履帶底盤可兼作中距離盾牌。"
+          "重型电弧步枪与扭力炮专打载具与高护甲目标。",
+          "1800 HP 履带底盘可兼作中距离盾牌。"
         ],
         "en": [
           "Heavy Arc Rifles and Torsion Cannons shred vehicles.",
@@ -4898,7 +4898,7 @@
       },
       "counterplay": {
         "zh-Hant": "轉向與移速偏慢，側翼包抄或用近戰菁英纏鬥。",
-        "zh-Hans": "轉向与移速偏慢，側翼包抄或用近战菁英纏鬥。",
+        "zh-Hans": "转向与移速偏慢，侧翼包抄或用近战菁英缠斗。",
         "en": "Slow turning and movement; flank or tie down in melee.",
         "ja": "Slow turning and movement; flank or tie down in melee.",
         "ko": "Slow turning and movement; flank or tie down in melee."
@@ -4929,7 +4929,7 @@
       "id": "adm-kataphron-destroyers",
       "name": {
         "zh-Hant": "Kataphron Destroyers（卡塔夫隆毀滅者）",
-        "zh-Hans": "Kataphron Destroyers（卡塔夫隆毀灭者）",
+        "zh-Hans": "Kataphron Destroyers（卡塔夫隆毁灭者）",
         "en": "Kataphron Destroyers",
         "ja": "Kataphron Destroyers",
         "ko": "Kataphron Destroyers"
@@ -4950,7 +4950,7 @@
       },
       "role": {
         "zh-Hant": "履帶重火力步兵，裝備重力砲或電漿重砲洗地。",
-        "zh-Hans": "履帶重火力步兵，装备重力炮或电漿重炮洗地。",
+        "zh-Hans": "履带重火力步兵，装备重力炮或电浆重炮洗地。",
         "en": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins.",
         "ja": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins.",
         "ko": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins."
@@ -4961,8 +4961,8 @@
           "可升級裝備切換對重甲或範圍電漿輸出。"
         ],
         "zh-Hans": [
-          "远程重炮覆蓋敵方重步兵与陣地。",
-          "可升級装备切換对重甲或範圍电漿輸出。"
+          "远程重炮覆盖敌方重步兵与阵地。",
+          "可升级装备切换对重甲或范围电浆输出。"
         ],
         "en": [
           "Grav-Cannons and Plasma Culverins punish heavy infantry.",
@@ -4979,7 +4979,7 @@
       },
       "counterplay": {
         "zh-Hant": "被近戰突入即失輸出，派快速近戰單位切入。",
-        "zh-Hans": "被近战突入即失輸出，派快速近战單位切入。",
+        "zh-Hans": "被近战突入即失输出，派快速近战单位切入。",
         "en": "Shut down their ranged output by diving into melee.",
         "ja": "Shut down their ranged output by diving into melee.",
         "ko": "Shut down their ranged output by diving into melee."
@@ -5010,7 +5010,7 @@
       "id": "adm-kastelan",
       "name": {
         "zh-Hant": "Kastelan Robot Maniple（卡斯特蘭機器人）",
-        "zh-Hans": "Kastelan Robot Maniple（卡斯特蘭机器人）",
+        "zh-Hans": "Kastelan Robot Maniple（卡斯特兰机器人）",
         "en": "Kastelan Robot Maniple",
         "ja": "Kastelan Robot Maniple",
         "ko": "Kastelan Robot Maniple"
@@ -5031,7 +5031,7 @@
       },
       "role": {
         "zh-Hant": "2 機編組菁英戰鬥機器人，可透過鐵匠切換神盾／保護者協議。",
-        "zh-Hans": "2 机編組菁英战鬥机器人，可透過铁匠切換神盾／保护者協議。",
+        "zh-Hans": "2 机编组菁英战斗机器人，可透过铁匠切换神盾／保护者协议。",
         "en": "2-model elite combat constructs with switchable Aegis and Protector protocols.",
         "ja": "2-model elite combat constructs with switchable Aegis and Protector protocols.",
         "ko": "2-model elite combat constructs with switchable Aegis and Protector protocols."
@@ -5042,8 +5042,8 @@
           "搭配數據鐵匠附屬可持續維修與強化。"
         ],
         "zh-Hans": [
-          "可切換「神盾協議」（防禦）或「保护者協議」（强化火力）。",
-          "搭配數據铁匠附属可持續維修与强化。"
+          "可切换「神盾协议」（防御）或「保护者协议」（强化火力）。",
+          "搭配数据铁匠附属可持续维修与强化。"
         ],
         "en": [
           "Switches between Aegis (defense) and Protector (firepower) protocols.",
@@ -5060,7 +5060,7 @@
       },
       "counterplay": {
         "zh-Hant": "優先狙殺附屬的數據鐵匠，並用高穿甲反裝甲火力擊毀。",
-        "zh-Hans": "優先狙杀附属的數據铁匠，並用高穿甲反装甲火力击毀。",
+        "zh-Hans": "优先狙杀附属的数据铁匠，并用高穿甲反装甲火力击毁。",
         "en": "Snipe the attached Datasmith and focus with anti-armour.",
         "ja": "Snipe the attached Datasmith and focus with anti-armour.",
         "ko": "Snipe the attached Datasmith and focus with anti-armour."
@@ -5112,7 +5112,7 @@
       },
       "role": {
         "zh-Hant": "高機動反步兵／反甲步行機甲，機動火力平台。",
-        "zh-Hans": "高机動反步兵／反甲步行机甲，机動火力平台。",
+        "zh-Hans": "高机动反步兵／反甲步行机甲，机动火力平台。",
         "en": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons.",
         "ja": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons.",
         "ko": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons."
@@ -5123,8 +5123,8 @@
           "適合拉扯敵方慢速重步兵。"
         ],
         "zh-Hans": [
-          "極高机動性，可快速轉場支援战線並升級双聯雷射炮反甲。",
-          "適合拉扯敵方慢速重步兵。"
+          "极高机动性，可快速转场支援战线并升级双联雷射炮反甲。",
+          "适合拉扯敌方慢速重步兵。"
         ],
         "en": [
           "High mobility for flanking and fast response.",
@@ -5141,7 +5141,7 @@
       },
       "counterplay": {
         "zh-Hant": "2000 HP 在機甲中偏薄，抓準走位集火即可擊毀。",
-        "zh-Hans": "2000 HP 在机甲中偏薄，抓準走位集火即可击毀。",
+        "zh-Hans": "2000 HP 在机甲中偏薄，抓准走位集火即可击毁。",
         "en": "Lighter 2000 HP hull; punish aggressively if caught out.",
         "ja": "Lighter 2000 HP hull; punish aggressively if caught out.",
         "ko": "Lighter 2000 HP hull; punish aggressively if caught out."
@@ -5193,7 +5193,7 @@
       },
       "role": {
         "zh-Hant": "四足全能重型步行載具，可換中子雷射或防空導彈。",
-        "zh-Hans": "四足全能重型步行載具，可換中子雷射或防空導彈。",
+        "zh-Hans": "四足全能重型步行载具，可换中子雷射或防空导弹。",
         "en": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles.",
         "ja": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles.",
         "ko": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles."
@@ -5204,8 +5204,8 @@
           "穩固支撐機械修會中後期火力網。"
         ],
         "zh-Hans": [
-          "可改装中子雷射專杀坦克，或發射導彈反制空军与輕甲。",
-          "穩固支撐机械修會中後期火力网。"
+          "可改装中子雷射专杀坦克，或发射导弹反制空军与轻甲。",
+          "稳固支撑机械修会中后期火力网。"
         ],
         "en": [
           "Highly versatile weapon swaps including Neutron Laser and Daedalus missiles.",
@@ -5222,7 +5222,7 @@
       },
       "counterplay": {
         "zh-Hant": "以重型反裝甲武器集火，或利用近戰載具貼身壓迫。",
-        "zh-Hans": "以重型反装甲武器集火，或利用近战載具貼身压迫。",
+        "zh-Hans": "以重型反装甲武器集火，或利用近战载具贴身压迫。",
         "en": "Focus with anti-armour units or rush down in close quarters.",
         "ja": "Focus with anti-armour units or rush down in close quarters.",
         "ko": "Focus with anti-armour units or rush down in close quarters."
@@ -5253,7 +5253,7 @@
       "id": "adm-skorpius",
       "name": {
         "zh-Hant": "Skorpius Disintegrator（蠍式解體者戰車）",
-        "zh-Hans": "Skorpius Disintegrator（蠍式解体者战车）",
+        "zh-Hans": "Skorpius Disintegrator（蝎式解体者战车）",
         "en": "Skorpius Disintegrator",
         "ja": "Skorpius Disintegrator",
         "ko": "Skorpius Disintegrator"
@@ -5274,7 +5274,7 @@
       },
       "role": {
         "zh-Hant": "機械修會主力重型懸浮戰車，可選迫擊曲射砲或直瞄重砲。",
-        "zh-Hans": "机械修會主力重型懸浮战车，可選迫击曲射炮或直瞄重炮。",
+        "zh-Hans": "机械修会主力重型悬浮战车，可选迫击曲射炮或直瞄重炮。",
         "en": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon.",
         "ja": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon.",
         "ko": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon."
@@ -5285,8 +5285,8 @@
           "亦可切換直瞄重砲對抗敵方主戰坦克。"
         ],
         "zh-Hans": [
-          "超远程曲射重炮能隔著掩体轟炸敵军陣地。",
-          "亦可切換直瞄重炮对抗敵方主战坦克。"
+          "超远程曲射重炮能隔著掩体轰炸敌军阵地。",
+          "亦可切换直瞄重炮对抗敌方主战坦克。"
         ],
         "en": [
           "Belleros Energy Cannon shells enemies behind cover.",
@@ -5303,7 +5303,7 @@
       },
       "counterplay": {
         "zh-Hant": "缺乏近距自衛能力，派高速騎兵或飛行單位切入擊破。",
-        "zh-Hans": "缺乏近距自卫能力，派高速騎兵或飛行單位切入击破。",
+        "zh-Hans": "缺乏近距自卫能力，派高速骑兵或飞行单位切入击破。",
         "en": "Weak if flanked; dive with fast bikes, jump troops, or flyers.",
         "ja": "Weak if flanked; dive with fast bikes, jump troops, or flyers.",
         "ko": "Weak if flanked; dive with fast bikes, jump troops, or flyers."
@@ -5334,7 +5334,7 @@
       "id": "nec-warriors",
       "name": {
         "zh-Hant": "Necron Warriors（太空死靈武士）",
-        "zh-Hans": "Necron Warriors（太空死靈武士）",
+        "zh-Hans": "Necron Warriors（太空死灵武士）",
         "en": "Necron Warriors",
         "ja": "Necron Warriors",
         "ko": "Necron Warriors"
@@ -5355,7 +5355,7 @@
       },
       "role": {
         "zh-Hant": "10 人高斯核心戰線步兵，低價耐打且可自癒復活。",
-        "zh-Hans": "10 人高斯核心战線步兵，低價耐打且可自癒复活。",
+        "zh-Hans": "10 人高斯核心战线步兵，低价耐打且可自愈复活。",
         "en": "10-model Gauss core infantry with high durability and self-repair.",
         "ja": "10-model Gauss core infantry with high durability and self-repair.",
         "ko": "10-model Gauss core infantry with high durability and self-repair."
@@ -5366,8 +5366,8 @@
           "站在電力矩陣上大幅強化回血與生存力。"
         ],
         "zh-Hans": [
-          "僅需 12 Dominion 即可部署 2100 HP 核心火力線。",
-          "站在电力矩陣上大幅强化回血与生存力。"
+          "仅需 12 Dominion 即可部署 2100 HP 核心火力线。",
+          "站在电力矩阵上大幅强化回血与生存力。"
         ],
         "en": [
           "2100 HP frontline core for just 12 Dominion.",
@@ -5384,7 +5384,7 @@
       },
       "counterplay": {
         "zh-Hant": "務必集火徹底消滅全隊，避免殘血撤回矩陣免費回滿。",
-        "zh-Hans": "務必集火徹底消灭全队，避免殘血撤回矩陣免費回滿。",
+        "zh-Hans": "务必集火彻底消灭全队，避免残血撤回矩阵免费回满。",
         "en": "Focus fire to wipe squads completely rather than leaving wounded survivors.",
         "ja": "Focus fire to wipe squads completely rather than leaving wounded survivors.",
         "ko": "Focus fire to wipe squads completely rather than leaving wounded survivors."
@@ -5436,7 +5436,7 @@
       },
       "role": {
         "zh-Hant": "重裝遠程精英步兵，射程與破甲火力皆優於武士。",
-        "zh-Hans": "重装远程精英步兵，射程与破甲火力皆優於武士。",
+        "zh-Hans": "重装远程精英步兵，射程与破甲火力皆优于武士。",
         "en": "Heavy ranged infantry with stronger range and armour penetration than Warriors.",
         "ja": "Heavy ranged infantry with stronger range and armour penetration than Warriors.",
         "ko": "Heavy ranged infantry with stronger range and armour penetration than Warriors."
@@ -5447,8 +5447,8 @@
           "與計時術士 Thothmek 搭配組成極難瓦解的陣線。"
         ],
         "zh-Hans": [
-          "2000 HP 搭配高斯／特斯拉武器，中距離对槍優勢極大。",
-          "与計時術士 Thothmek 搭配組成極難瓦解的陣線。"
+          "2000 HP 搭配高斯／特斯拉武器，中距离对枪优势极大。",
+          "与计时术士 Thothmek 搭配组成极难瓦解的阵线。"
         ],
         "en": [
           "Superior range and AP firepower compared to Warriors.",
@@ -5465,7 +5465,7 @@
       },
       "counterplay": {
         "zh-Hant": "移速緩慢且不用掩體，以重型範圍傷害或近戰菁英突破。",
-        "zh-Hans": "移速緩慢且不用掩体，以重型範圍傷害或近战菁英突破。",
+        "zh-Hans": "移速缓慢且不用掩体，以重型范围伤害或近战菁英突破。",
         "en": "Slow and ignores cover; break them with heavy AOE or elite melee.",
         "ja": "Slow and ignores cover; break them with heavy AOE or elite melee.",
         "ko": "Slow and ignores cover; break them with heavy AOE or elite melee."
@@ -5496,7 +5496,7 @@
       "id": "nec-triarch-stalker",
       "name": {
         "zh-Hant": "Triarch Stalker（三聖機甲）",
-        "zh-Hans": "Triarch Stalker（三聖机甲）",
+        "zh-Hans": "Triarch Stalker（三圣机甲）",
         "en": "Triarch Stalker",
         "ja": "Triarch Stalker",
         "ko": "Triarch Stalker"
@@ -5517,7 +5517,7 @@
       },
       "role": {
         "zh-Hant": "六足全能步行機甲，能標記目標強化全軍命中與傷害。",
-        "zh-Hans": "六足全能步行机甲，能標記目標强化全军命中与傷害。",
+        "zh-Hans": "六足全能步行机甲，能标记目标强化全军命中与伤害。",
         "en": "All-purpose walker that marks targets to amplify Necron army firepower.",
         "ja": "All-purpose walker that marks targets to amplify Necron army firepower.",
         "ko": "All-purpose walker that marks targets to amplify Necron army firepower."
@@ -5528,8 +5528,8 @@
           "機動性優於多數死靈步兵。"
         ],
         "zh-Hans": [
-          "3000 HP 兼顧重火力支援与战場目標標記增益。",
-          "机動性優於多數死靈步兵。"
+          "3000 HP 兼顾重火力支援与战场目标标记增益。",
+          "机动性优于多数死灵步兵。"
         ],
         "en": [
           "3000 HP versatile walker with targeting relay buffs.",
@@ -5546,7 +5546,7 @@
       },
       "counterplay": {
         "zh-Hant": "優先集火擊破以消除其對死靈火線的增傷增益。",
-        "zh-Hans": "優先集火击破以消除其对死靈火線的增傷增益。",
+        "zh-Hans": "优先集火击破以消除其对死灵火线的增伤增益。",
         "en": "Focus down with anti-armour to remove its targeting buffs.",
         "ja": "Focus down with anti-armour to remove its targeting buffs.",
         "ko": "Focus down with anti-armour to remove its targeting buffs."
@@ -5598,7 +5598,7 @@
       },
       "role": {
         "zh-Hant": "頂級重甲近戰護衛，極度耐打的死靈前排壁壘。",
-        "zh-Hans": "頂級重甲近战护卫，極度耐打的死靈前排壁壘。",
+        "zh-Hans": "顶级重甲近战护卫，极度耐打的死灵前排壁垒。",
         "en": "Elite melee bodyguards forming an immovable Necron frontline.",
         "ja": "Elite melee bodyguards forming an immovable Necron frontline.",
         "ko": "Elite melee bodyguards forming an immovable Necron frontline."
@@ -5609,8 +5609,8 @@
           "在電力矩陣內極難被正面擊倒。"
         ],
         "zh-Hans": [
-          "2750 HP 配备分散护盾／战鐮，为後方脆弱火力線扛傷。",
-          "在电力矩陣內極難被正面击倒。"
+          "2750 HP 配备分散护盾／战镰，为后方脆弱火力线扛伤。",
+          "在电力矩阵内极难被正面击倒。"
         ],
         "en": [
           "2750 HP heavy melee wall protecting ranged Necrons.",
@@ -5627,7 +5627,7 @@
       },
       "counterplay": {
         "zh-Hant": "切勿硬拚，拉開距離離開電力矩陣風箏消滅。",
-        "zh-Hans": "切勿硬拚，拉开距離離开电力矩陣風箏消灭。",
+        "zh-Hans": "切勿硬拼，拉开距离离开电力矩阵风筝消灭。",
         "en": "Draw them off the Power Matrix and kite with high-AP fire.",
         "ja": "Draw them off the Power Matrix and kite with high-AP fire.",
         "ko": "Draw them off the Power Matrix and kite with high-AP fire."
@@ -5658,7 +5658,7 @@
       "id": "nec-monolith",
       "name": {
         "zh-Hant": "Monolith（夜石／巨石陣）",
-        "zh-Hans": "Monolith（夜石／巨石陣）",
+        "zh-Hans": "Monolith（夜石／巨石阵）",
         "en": "Monolith",
         "ja": "Monolith",
         "ko": "Monolith"
@@ -5679,7 +5679,7 @@
       },
       "role": {
         "zh-Hant": "7000 HP 超重型傳送堡壘，具「永恆之門」前線部署能力。",
-        "zh-Hans": "7000 HP 超重型传送堡壘，具「永恆之門」前線部署能力。",
+        "zh-Hans": "7000 HP 超重型传送堡垒，具「永恒之门」前线部署能力。",
         "en": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment.",
         "ja": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment.",
         "ko": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment."
@@ -5690,8 +5690,8 @@
           "兼具重型粒子武器火力與移動基地功能。"
         ],
         "zh-Hans": [
-          "可传送至战場要衝，直接透過永恆之門拉出主堡預备队。",
-          "兼具重型粒子武器火力与移動基地功能。"
+          "可传送至战场要冲，直接透过永恒之门拉出主堡预备队。",
+          "兼具重型粒子武器火力与移动基地功能。"
         ],
         "en": [
           "Teleports across the map and deploys reserves via its Eternity Gate.",
@@ -5708,7 +5708,7 @@
       },
       "counterplay": {
         "zh-Hant": "屬於高價值戰略核心，集中全軍反甲單位與重型策略摧毀。",
-        "zh-Hans": "属於高價值战略核心，集中全军反甲單位与重型策略摧毀。",
+        "zh-Hans": "属于高价值战略核心，集中全军反甲单位与重型策略摧毁。",
         "en": "High-priority target; commit anti-armour and heavy stratagems immediately.",
         "ja": "High-priority target; commit anti-armour and heavy stratagems immediately.",
         "ko": "High-priority target; commit anti-armour and heavy stratagems immediately."
@@ -5739,7 +5739,7 @@
       "id": "nec-void-dragon",
       "name": {
         "zh-Hant": "C'tan Shard of the Void Dragon（虛空巨龍星神碎片）",
-        "zh-Hans": "C'tan Shard of the Void Dragon（虛空巨龍星神碎片）",
+        "zh-Hans": "C'tan Shard of the Void Dragon（虚空巨龙星神碎片）",
         "en": "C'tan Shard of the Void Dragon",
         "ja": "C'tan Shard of the Void Dragon",
         "ko": "C'tan Shard of the Void Dragon"
@@ -5760,7 +5760,7 @@
       },
       "role": {
         "zh-Hant": "10000 HP 飛行終極星神巨獸，死靈最強決戰王牌。",
-        "zh-Hans": "10000 HP 飛行终極星神巨獸，死靈最强決战王牌。",
+        "zh-Hans": "10000 HP 飞行终极星神巨兽，死灵最强决战王牌。",
         "en": "10,000 HP flying monster and the ultimate Necron endgame powerhouse.",
         "ja": "10,000 HP flying monster and the ultimate Necron endgame powerhouse.",
         "ko": "10,000 HP flying monster and the ultimate Necron endgame powerhouse."
@@ -5771,8 +5771,8 @@
           "飛行機動彌補死靈全軍慢速缺點。"
         ],
         "zh-Hans": [
-          "全遊戲並列最高 10000 HP，兼具毀灭性雷霆与反載具能力。",
-          "飛行机動彌补死靈全军慢速缺点。"
+          "全游戏并列最高 10000 HP，兼具毁灭性雷霆与反载具能力。",
+          "飞行机动弥补死灵全军慢速缺点。"
         ],
         "en": [
           "Tied for highest base HP (10,000) with devastating anti-vehicle lightning.",
@@ -5789,7 +5789,7 @@
       },
       "counterplay": {
         "zh-Hant": "前期壓制死靈電力矩陣阻止其累積 150 Dominion；成型後必須全軍集火。",
-        "zh-Hans": "前期压制死靈电力矩陣阻止其累積 150 Dominion；成型後必須全军集火。",
+        "zh-Hans": "前期压制死灵电力矩阵阻止其累积 150 Dominion；成型后必须全军集火。",
         "en": "Deny Power Matrix expansion early; focus all heavy fire if deployed.",
         "ja": "Deny Power Matrix expansion early; focus all heavy fire if deployed.",
         "ko": "Deny Power Matrix expansion early; focus all heavy fire if deployed."
@@ -5820,7 +5820,7 @@
       "id": "nec-skorpekh-destroyers",
       "name": {
         "zh-Hant": "Skorpekh Destroyers（毀滅者小隊）",
-        "zh-Hans": "Skorpekh Destroyers（毀灭者小队）",
+        "zh-Hans": "Skorpekh Destroyers（毁灭者小队）",
         "en": "Skorpekh Destroyers",
         "ja": "Skorpekh Destroyers",
         "ko": "Skorpekh Destroyers"
@@ -5841,7 +5841,7 @@
       },
       "role": {
         "zh-Hant": "2550 HP 瘋狂近戰收割菁英，近距撕裂步兵與輕甲。",
-        "zh-Hans": "2550 HP 瘋狂近战收割菁英，近距撕裂步兵与輕甲。",
+        "zh-Hans": "2550 HP 疯狂近战收割菁英，近距撕裂步兵与轻甲。",
         "en": "2550 HP melee killers that carve through infantry and armour.",
         "ja": "2550 HP melee killers that carve through infantry and armour.",
         "ko": "2550 HP melee killers that carve through infantry and armour."
@@ -5852,8 +5852,8 @@
           "機動性高於一般死靈步兵。"
         ],
         "zh-Hans": [
-          "超高近战爆發与旋風斬，搭配阿姆諾克领主極具威脅。",
-          "机動性高於一般死靈步兵。"
+          "超高近战爆发与旋风斩，搭配阿姆诺克领主极具威胁。",
+          "机动性高于一般死灵步兵。"
         ],
         "en": [
           "Brutal melee burst damage and cleave.",
@@ -5870,7 +5870,7 @@
       },
       "counterplay": {
         "zh-Hant": "在接觸前以遠程高傷害壓血，避免陷入近戰亂鬥。",
-        "zh-Hans": "在接觸前以远程高傷害压血，避免陷入近战亂鬥。",
+        "zh-Hans": "在接触前以远程高伤害压血，避免陷入近战乱斗。",
         "en": "Weaken with ranged fire before contact and avoid prolonged melee.",
         "ja": "Weaken with ranged fire before contact and avoid prolonged melee.",
         "ko": "Weaken with ranged fire before contact and avoid prolonged melee."
@@ -5901,7 +5901,7 @@
       "id": "nec-lokhust-heavy",
       "name": {
         "zh-Hant": "Lokhust Heavy Destroyer（洛庫斯特重型毀滅者）",
-        "zh-Hans": "Lokhust Heavy Destroyer（洛庫斯特重型毀灭者）",
+        "zh-Hans": "Lokhust Heavy Destroyer（洛库斯特重型毁灭者）",
         "en": "Lokhust Heavy Destroyer",
         "ja": "Lokhust Heavy Destroyer",
         "ko": "Lokhust Heavy Destroyer"
@@ -5922,7 +5922,7 @@
       },
       "role": {
         "zh-Hant": "懸浮重型反裝甲狙擊平台，專殺坦克與超重巨獸。",
-        "zh-Hans": "懸浮重型反装甲狙击平台，專杀坦克与超重巨獸。",
+        "zh-Hans": "悬浮重型反装甲狙击平台，专杀坦克与超重巨兽。",
         "en": "Hovering heavy anti-armour specialist built to snipe tanks and walkers.",
         "ja": "Hovering heavy anti-armour specialist built to snipe tanks and walkers.",
         "ko": "Hovering heavy anti-armour specialist built to snipe tanks and walkers."
@@ -5933,8 +5933,8 @@
           "懸浮機動方便拉打與重新站位。"
         ],
         "zh-Hans": [
-          "超远程高斯毀灭炮对載具造成致命穿甲傷害。",
-          "懸浮机動方便拉打与重新站位。"
+          "超远程高斯毁灭炮对载具造成致命穿甲伤害。",
+          "悬浮机动方便拉打与重新站位。"
         ],
         "en": [
           "Long-range Gauss Destructor shreds enemy tanks and walkers.",
@@ -5951,7 +5951,7 @@
       },
       "counterplay": {
         "zh-Hant": "單一目標 2000 HP，以快速近戰或飛行單位貼身擊殺。",
-        "zh-Hans": "單一目標 2000 HP，以快速近战或飛行單位貼身击杀。",
+        "zh-Hans": "单一目标 2000 HP，以快速近战或飞行单位贴身击杀。",
         "en": "Single 2000 HP model; dive with fast melee or flyers.",
         "ja": "Single 2000 HP model; dive with fast melee or flyers.",
         "ko": "Single 2000 HP model; dive with fast melee or flyers."
@@ -6003,7 +6003,7 @@
       },
       "role": {
         "zh-Hant": "4000 HP 超遠程重砲步行機甲，死靈核心砲兵火力。",
-        "zh-Hans": "4000 HP 超远程重炮步行机甲，死靈核心炮兵火力。",
+        "zh-Hans": "4000 HP 超远程重炮步行机甲，死灵核心炮兵火力。",
         "en": "4000 HP long-range artillery walker providing devastating Doomsday blasts.",
         "ja": "4000 HP long-range artillery walker providing devastating Doomsday blasts.",
         "ko": "4000 HP long-range artillery walker providing devastating Doomsday blasts."
@@ -6014,8 +6014,8 @@
           "站在電力矩陣內可獲額外加成與掩護。"
         ],
         "zh-Hans": [
-          "末日衝击炮超远距離轟炸敵军陣地与集群步兵。",
-          "站在电力矩陣內可獲額外加成与掩护。"
+          "末日冲击炮超远距离轰炸敌军阵地与集群步兵。",
+          "站在电力矩阵内可获额外加成与掩护。"
         ],
         "en": [
           "Long-range Doomsday Blaster punishes static armies and structures.",
@@ -6032,7 +6032,7 @@
       },
       "counterplay": {
         "zh-Hant": "切入其近身盲區，以反甲近戰或空降部隊優先解決。",
-        "zh-Hans": "切入其近身盲區，以反甲近战或空降部队優先解決。",
+        "zh-Hans": "切入其近身盲区，以反甲近战或空降部队优先解决。",
         "en": "Close the distance with drop pods, bikes, or stealth melee.",
         "ja": "Close the distance with drop pods, bikes, or stealth melee.",
         "ko": "Close the distance with drop pods, bikes, or stealth melee."
@@ -6063,7 +6063,7 @@
       "id": "nec-wraiths",
       "name": {
         "zh-Hant": "Canoptek Wraiths（冥工幽靈）",
-        "zh-Hans": "Canoptek Wraiths（冥工幽靈）",
+        "zh-Hans": "Canoptek Wraiths（冥工幽灵）",
         "en": "Canoptek Wraiths",
         "ja": "Canoptek Wraiths",
         "ko": "Canoptek Wraiths"
@@ -6084,7 +6084,7 @@
       },
       "role": {
         "zh-Hant": "2400 HP 高機動穿牆近戰構造體，專治敵方後排。",
-        "zh-Hans": "2400 HP 高机動穿牆近战构造体，專治敵方後排。",
+        "zh-Hans": "2400 HP 高机动穿墙近战构造体，专治敌方后排。",
         "en": "2400 HP fast phase-shifting melee constructs built to raid backlines.",
         "ja": "2400 HP fast phase-shifting melee constructs built to raid backlines.",
         "ko": "2400 HP fast phase-shifting melee constructs built to raid backlines."
@@ -6095,8 +6095,8 @@
           "極強機動與生存能力，擅長打亂敵方陣型。"
         ],
         "zh-Hans": [
-          "死靈少見的高速突襲單位，專打狙击手、炮兵与資源点。",
-          "極强机動与生存能力，擅長打亂敵方陣型。"
+          "死灵少见的高速突袭单位，专打狙击手、炮兵与资源点。",
+          "极强机动与生存能力，擅长打乱敌方阵型。"
         ],
         "en": [
           "Rare high-speed Necron flankers ideal for backline disruption.",
@@ -6113,7 +6113,7 @@
       },
       "counterplay": {
         "zh-Hant": "以重型近戰單位護衛後排並集火清除。",
-        "zh-Hans": "以重型近战單位护卫後排並集火清除。",
+        "zh-Hans": "以重型近战单位护卫后排并集火清除。",
         "en": "Screen ranged units with melee counters and focus fire.",
         "ja": "Screen ranged units with melee counters and focus fire.",
         "ko": "Screen ranged units with melee counters and focus fire."
@@ -6144,7 +6144,7 @@
       "id": "imp-guardsman",
       "name": {
         "zh-Hant": "Guardsman Squad（帝國衛隊防暴步兵）",
-        "zh-Hans": "Guardsman Squad（帝國卫队防暴步兵）",
+        "zh-Hans": "Guardsman Squad（帝国卫队防暴步兵）",
         "en": "Astra Militarum Guardsmen",
         "ja": "Astra Militarum Guardsmen",
         "ko": "Astra Militarum Guardsmen"
@@ -6164,7 +6164,7 @@
       },
       "role": {
         "zh-Hant": "序章「人類之盾」與戰役限定登場的帝國衛隊基礎步兵，不可於多人對戰選擇。",
-        "zh-Hans": "序章「人類之盾」与战役限定登場的帝國卫队基礎步兵，不可於多人对战選擇。",
+        "zh-Hans": "序章「人类之盾」与战役限定登场的帝国卫队基础步兵，不可于多人对战选择。",
         "en": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer.",
         "ja": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer.",
         "ko": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer."
@@ -6175,8 +6175,8 @@
           "僅限戰役與序章使用，無法於多人模式選用。"
         ],
         "zh-Hans": [
-          "於序章教學關卡登場，配备雷射步槍並可升級火焰噴射器。",
-          "僅限战役与序章使用，无法於多人模式選用。"
+          "于序章教学关卡登场，配备雷射步枪并可升级火焰喷射器。",
+          "仅限战役与序章使用，无法于多人模式选用。"
         ],
         "en": [
           "Featured in the Prologue and Campaign with lasguns and flamer upgrades.",
@@ -6193,7 +6193,7 @@
       },
       "counterplay": {
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
-        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
         "ja": "Campaign-only unit with no Multiplayer matchup role.",
         "ko": "Campaign-only unit with no Multiplayer matchup role."
@@ -6224,7 +6224,7 @@
       "id": "imp-veteran",
       "name": {
         "zh-Hant": "Astra Militarum Veterans（帝國衛隊老兵）",
-        "zh-Hans": "Astra Militarum Veterans（帝國卫队老兵）",
+        "zh-Hans": "Astra Militarum Veterans（帝国卫队老兵）",
         "en": "Astra Militarum Veterans",
         "ja": "Astra Militarum Veterans",
         "ko": "Astra Militarum Veterans"
@@ -6244,7 +6244,7 @@
       },
       "role": {
         "zh-Hant": "戰役限定帝國衛隊精銳步兵，具更強裝備與火力。",
-        "zh-Hans": "战役限定帝國卫队精銳步兵，具更强装备与火力。",
+        "zh-Hans": "战役限定帝国卫队精锐步兵，具更强装备与火力。",
         "en": "Campaign-only veteran Astra Militarum infantry with upgraded wargear.",
         "ja": "Campaign-only veteran Astra Militarum infantry with upgraded wargear.",
         "ko": "Campaign-only veteran Astra Militarum infantry with upgraded wargear."
@@ -6255,8 +6255,8 @@
           "不可於小規模衝突與多人對戰中建造。"
         ],
         "zh-Hans": [
-          "在序章与战役協助防守克羅諾斯前線。",
-          "不可於小規模衝突与多人对战中建造。"
+          "在序章与战役协助防守克罗诺斯前线。",
+          "不可于小规模冲突与多人对战中建造。"
         ],
         "en": [
           "Veteran Imperial Guard infantry featured in story missions.",
@@ -6273,7 +6273,7 @@
       },
       "counterplay": {
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
-        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
         "ja": "Campaign-only unit with no Multiplayer matchup role.",
         "ko": "Campaign-only unit with no Multiplayer matchup role."
@@ -6304,7 +6304,7 @@
       "id": "imp-sentinel",
       "name": {
         "zh-Hant": "Armoured Sentinel（帝國哨兵步行機）",
-        "zh-Hans": "Armoured Sentinel（帝國哨兵步行机）",
+        "zh-Hans": "Armoured Sentinel（帝国哨兵步行机）",
         "en": "Astra Militarum Sentinel",
         "ja": "Astra Militarum Sentinel",
         "ko": "Astra Militarum Sentinel"
@@ -6324,7 +6324,7 @@
       },
       "role": {
         "zh-Hant": "戰役限定輕型雙足偵察支援機甲。",
-        "zh-Hans": "战役限定輕型双足偵察支援机甲。",
+        "zh-Hans": "战役限定轻型双足侦察支援机甲。",
         "en": "Campaign-only light bipedal reconnaissance and fire-support walker.",
         "ja": "Campaign-only light bipedal reconnaissance and fire-support walker.",
         "ko": "Campaign-only light bipedal reconnaissance and fire-support walker."
@@ -6335,8 +6335,8 @@
           "僅限戰役模式登場，不屬於四大可玩對戰派系。"
         ],
         "zh-Hans": [
-          "为序章帝國卫队提供机動重火力支援。",
-          "僅限战役模式登場，不属於四大可玩对战派系。"
+          "为序章帝国卫队提供机动重火力支援。",
+          "仅限战役模式登场，不属于四大可玩对战派系。"
         ],
         "en": [
           "Provides mobile fire support in the Astra Militarum Prologue.",
@@ -6353,7 +6353,7 @@
       },
       "counterplay": {
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
-        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
         "ja": "Campaign-only unit with no Multiplayer matchup role.",
         "ko": "Campaign-only unit with no Multiplayer matchup role."
@@ -6404,7 +6404,7 @@
       },
       "role": {
         "zh-Hant": "戰役限定帝國衛隊固定重型砲兵支援班組。",
-        "zh-Hans": "战役限定帝國卫队固定重型炮兵支援班組。",
+        "zh-Hans": "战役限定帝国卫队固定重型炮兵支援班组。",
         "en": "Campaign-only heavy artillery crew providing long-range bombardment.",
         "ja": "Campaign-only heavy artillery crew providing long-range bombardment.",
         "ko": "Campaign-only heavy artillery crew providing long-range bombardment."
@@ -6415,8 +6415,8 @@
           "僅限戰役模式登場，不可於多人對戰建造。"
         ],
         "zh-Hans": [
-          "於序章与防禦战役提供远程火力压制。",
-          "僅限战役模式登場，不可於多人对战建造。"
+          "于序章与防御战役提供远程火力压制。",
+          "仅限战役模式登场，不可于多人对战建造。"
         ],
         "en": [
           "Delivers heavy artillery fire in Prologue and defense missions.",
@@ -6433,7 +6433,7 @@
       },
       "counterplay": {
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
-        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
         "ja": "Campaign-only unit with no Multiplayer matchup role.",
         "ko": "Campaign-only unit with no Multiplayer matchup role."
@@ -6464,7 +6464,7 @@
       "id": "imp-rogal-dorn",
       "name": {
         "zh-Hant": "Rogal Dorn Battle Tank（羅格多恩主戰坦克）",
-        "zh-Hans": "Rogal Dorn Battle Tank（羅格多恩主战坦克）",
+        "zh-Hans": "Rogal Dorn Battle Tank（罗格多恩主战坦克）",
         "en": "Rogal Dorn Battle Tank",
         "ja": "Rogal Dorn Battle Tank",
         "ko": "Rogal Dorn Battle Tank"
@@ -6484,7 +6484,7 @@
       },
       "role": {
         "zh-Hant": "戰役限定帝國衛隊重型主戰坦克，不可於多人對戰使用。",
-        "zh-Hans": "战役限定帝國卫队重型主战坦克，不可於多人对战使用。",
+        "zh-Hans": "战役限定帝国卫队重型主战坦克，不可于多人对战使用。",
         "en": "Campaign-only Astra Militarum heavy battle tank featured in story missions.",
         "ja": "Campaign-only Astra Militarum heavy battle tank featured in story missions.",
         "ko": "Campaign-only Astra Militarum heavy battle tank featured in story missions."
@@ -6495,8 +6495,8 @@
           "僅限戰役登場，不屬於多人可選派系。"
         ],
         "zh-Hans": [
-          "重甲双炮管主战載具，於战役劇情中支援帝國防線。",
-          "僅限战役登場，不属於多人可選派系。"
+          "重甲双炮管主战载具，于战役剧情中支援帝国防线。",
+          "仅限战役登场，不属于多人可选派系。"
         ],
         "en": [
           "Heavily armoured Imperial Guard battle tank in Campaign missions.",
@@ -6513,7 +6513,7 @@
       },
       "counterplay": {
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
-        "zh-Hans": "战役限定單位，无多人对战定位。",
+        "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
         "ja": "Campaign-only unit with no Multiplayer matchup role.",
         "ko": "Campaign-only unit with no Multiplayer matchup role."

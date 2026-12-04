@@ -1856,7 +1856,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   align-items: center;
   gap: 0.4rem;
   padding: 0.55rem 1.05rem;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: #fffbf2 !important;
   font-weight: 800;
   font-size: 0.92rem;
@@ -2088,7 +2088,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   font-size: 0.85rem;
   cursor: pointer;
 }
-.pvp-mtab.is-active { background: var(--accent); border-color: var(--accent); color: #fffbf2; }
+.pvp-mtab.is-active { background: var(--accent-fill); border-color: var(--accent); color: #fffbf2; }
 .pvp-m-controls {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
@@ -2574,6 +2574,19 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   margin: 0.15rem 0 0;
   font-size: 0.78rem;
   line-height: 1.35;
+}
+@media (max-width: 720px) {
+  .rts-tree-board,
+  .rts-tree-board.tech-flow {
+    max-height: none;
+    overscroll-behavior-y: auto;
+  }
+  .prose .rts-prereq,
+  .rts-prereq {
+    -webkit-line-clamp: unset;
+    display: block;
+    overflow: visible;
+  }
 }
 .rts-nodes { display: flex; flex-direction: column; gap: 0.4rem; }
 .rts-node-bldg {

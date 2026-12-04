@@ -12,9 +12,9 @@
 
 | 作品 | Metacritic<br>（Wikipedia 引用） | IGN<br>（Wikipedia 引用） | 其他<br>（Wikipedia 引用） | 所引 |
 |---|---|---|---|---|
-| Dawn of War（2004） | 86/100 | 8.8/10 | GameRankings 87%；Game Informer 9.25/10 | http://uk.pc.ign.com/articles/549/549795p3.html （Wikipedia 列出 2004-09-21） |
+| Dawn of War（2004） | 86/100 | 8.8/10 | GameRankings 87%；Game Informer 9.25/10 | https://www.ign.com/articles/2004/09/21/warhammer-40000-dawn-of-war-review （Wikipedia 列出 2004-09-21） |
 | Winter Assault | 85/100 | 8.5/10 | GameSpot 8.3/10；GameRankings 85.67%；Eurogamer 8/10 | Wikipedia 條目列了分數 |
-| Dark Crusade | （Wikipedia 條目列了分數） | 8.7/10 | 作者 Dan Adams。Wikipedia 列出 2006-10-09 | http://pc.ign.com/articles/738/738032p1.html （archive 2006-10-18） |
+| Dark Crusade | （Wikipedia 條目列了分數） | 8.7/10 | 作者 Dan Adams。Wikipedia 列出 2006-10-09 | https://www.ign.com/articles/2006/10/09/warhammer-40000-dawn-of-war-dark-crusade-review （archive 2006-10-18） |
 | Soulstorm | （Wikipedia 列出該分數） | 7/10 | Eurogamer 6/10；GameRankings 74.26% | https://www.ign.com/articles/2008/03/14/warhammer-40000-dawn-of-war-soulstorm-review （Charles Onyett，2008-03-14） |
 | DoW II: Retribution | （Wikipedia 列出該分數） | 8.5/10 | PC Gamer US 88/100；Destructoid 8.5；GameSpot 8.5 | https://www.ign.com/articles/2011/02/25/warhammer-40k-dawn-of-war-2-retribution-review （Anthony Gallegos，2011-02-25） |
 | Dawn of War III | 77（Wikipedia 列出 77%） | 7.6/10 | GameSpot 8/10 | Wikipedia 條目列了分數 |

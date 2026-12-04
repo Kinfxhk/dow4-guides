@@ -156,7 +156,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/win-a-necrons-custom-pc
 
 Captain Cyrus のフィギュア5体のニュースレター懸賞は、当選者が抽選され、連絡済みです。
 
-Youtooz のビニールフィギュアは、Warhammer Skulls 2026 で公開されています。Thothmek the Chronomancer、Skitarii Marshal Sek-Ix-23、Gorgutz 'Ead 'Unter、Chief Librarian Jonah です。
+Youtooz のビニールフィギュアは、Warhammer Skulls 2026 で公開されています。Thothmek the Chronomancer、Skitarii Marshal Sek-IX-23、Gorgutz 'Ead 'Unter、Chief Librarian Jonah です。
 
 Displate には、4勢力（Space Marines、Orks、Necrons、Adeptus Mechanicus）の公式アートがあります。4枚組を7名に渡す懸賞は、当選者が抽選され、連絡済みです。
 

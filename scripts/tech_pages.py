@@ -256,11 +256,12 @@ def _links(locale: str, labels: dict, item: dict | None = None) -> str:
     return f'<div class="pvp-links">{bits}</div>'
 
 
-def _table(headers: list[str], rows: list[list[str]]) -> str:
+def _table(headers: list[str], rows: list[list[str]], label: str) -> str:
     head = "".join(f"<th>{esc(name)}</th>" for name in headers)
     body = "".join("<tr>" + "".join(f"<td>{cell}</td>" for cell in row) + "</tr>" for row in rows)
     return (
-        f'<div class="tech-table-wrap"><table class="tech-table">'
+        f'<div class="tech-table-wrap" tabindex="0" role="region" aria-label="{esc(label)}">'
+        f'<table class="tech-table">'
         f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>"
     )
 
@@ -344,12 +345,12 @@ def _research(locale: str, labels: dict, research: list) -> str:
     headers = _research_headers(labels, include_time)
     parts = []
     if playable:
-        parts.append(_table(headers, [_research_row(locale, item, include_time) for item in playable]))
+        parts.append(_table(headers, [_research_row(locale, item, include_time) for item in playable], _lab(labels, "h_research")))
     if locked:
         summary = _lab(labels, "unresearchable_summary")
         parts.append(
             f'<details class="tech-unavail"><summary>{esc(summary)} ({len(locked)})</summary>'
-            + _table(headers, [_research_row(locale, item, include_time) for item in locked])
+            + _table(headers, [_research_row(locale, item, include_time) for item in locked], summary)
             + "</details>"
         )
     return "".join(parts)
@@ -387,7 +388,7 @@ def _compare(locale: str, labels: dict, rows: list) -> str:
                 _dash(_plain(row.get("superheavy"), locale)),
             ]
         )
-    return _table(headers, body)
+    return _table(headers, body, _lab(labels, "h_compare"))
 
 
 def _portals(locale: str, labels: dict, factions: list) -> str:
@@ -453,7 +454,7 @@ def _faction_page(locale: str, slug: str, pack: dict) -> tuple[str, list[tuple[s
         + f'<h2 id="tech-tree">{esc(h2s[0][1])}</h2>'
         + _flow(locale, labels, item)
         + f'<h2 id="tech-buildings">{esc(h2s[1][1])}</h2>'
-        + _table(building_headers, _building_rows(locale, labels, item.get("buildings") or []))
+        + _table(building_headers, _building_rows(locale, labels, item.get("buildings") or []), h2s[1][1])
         + f'<h2 id="tech-research">{esc(h2s[2][1])}</h2>'
         + _research(locale, labels, item.get("research") or [])
         + f'<h2 id="tech-notes">{esc(h2s[3][1])}</h2>'

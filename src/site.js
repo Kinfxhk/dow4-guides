@@ -1105,9 +1105,22 @@
         + '<div class="pvp-vs-units">' + uHtml + '</div>';
     }
 
-    function pickRow(row) {
+    function focusCardTab() {
+      var tab = root.querySelector('[data-m-mode="card"]');
+      if (tab) tab.focus();
+    }
+
+    function pickRow(row, viaKeyboard) {
       var parts = (row.getAttribute("data-m-pick") || "").split(":");
-      if (parts.length === 2) { me = parts[0]; vs = parts[1]; render(); setMode("card"); }
+      if (parts.length !== 2) return;
+      var listPane = root.querySelector('[data-m-pane="table"]');
+      var active = document.activeElement;
+      var focusInList = !!(listPane && active && listPane.contains(active));
+      me = parts[0];
+      vs = parts[1];
+      render();
+      setMode("card");
+      if (viaKeyboard || focusInList) focusCardTab();
     }
 
     root.addEventListener("click", function (e) {
@@ -1127,14 +1140,14 @@
         return;
       }
       var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
-      if (row) pickRow(row);
+      if (row) pickRow(row, false);
     });
     root.addEventListener("keydown", function (e) {
       if (e.key !== "Enter" && e.key !== " ") return;
       var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
       if (!row || !root.contains(row)) return;
       e.preventDefault();
-      pickRow(row);
+      pickRow(row, true);
     });
   });
 })();
