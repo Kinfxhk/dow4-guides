@@ -9,7 +9,7 @@ updated: 2026-12-04
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). See the [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Prices and Steam labels change. The dates and prices below are what official pages showed on 2026-12-01 (Hong Kong time).
+Prices and Steam labels change. Post-launch prices reflect the Steam store API on 2026-12-04 (Hong Kong time); the pre-launch store comparison below preserves the 2026-12-01 snapshot.
 
 ## Dates
 
@@ -52,15 +52,16 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/release-date-update
 
 ## Prices
 
-What Steam showed on 2026-12-01 (Hong Kong time). They will change.
+What the Steam store API showed on 2026-12-04 09:00 (Hong Kong time), after launch. The 10% pre-launch discount has ended; prices remain subject to change.
 
-| Edition | USD (API, no region set) | HKD (cc=hk) |
+| Edition | USD (cc=us) | HKD (cc=hk) |
 |---|---|---|
-| Standard | $59.99, $53.99 at 10% off | HK$449, HK$404.10 at 10% off |
-| Commander Edition | $89.99, $80.99 at 10% off | HK$678, HK$610.20 at 10% off |
+| Standard | $59.99 (full price, 0% off) | HK$ 449.00 (full price, 0% off) |
+| Commander Edition | $89.99 (full price, 0% off) | HK$ 678.00 (full price, 0% off) |
+
+Before full launch (2026-12-01 snapshot), both editions had a 10% discount: $53.99 / HK$404.10 for Standard and $80.99 / HK$610.20 for Commander Edition.
 
 Sources: https://store.steampowered.com/app/2272360/?l=english
-https://store.steampowered.com/app/2272360/?l=english
 
 ## Commander Edition and Year One
 
