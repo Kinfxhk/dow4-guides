@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-05T05:27:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Steam 至 Very Positive（4,240 則中 82% 正面）；OpenCritic 維持 85（數據 84.78，增至 42 則評論／Top Critic 24 則、推薦 88%／數據 88.10%）；Metacritic 維持 84（49 則 PC 評論：46 正面／94%、3 混合／6%、0 負面；玩家評分已開放，現 3 則正面、滿 4 則顯示分數）。",
+        "zh-Hans": "更新 Steam 至 Very Positive（4,240 则中 82% 正面）；OpenCritic 维持 85（数据 84.78，增至 42 则评论／Top Critic 24 则、推荐 88%／数据 88.10%）；Metacritic 维持 84（49 则 PC 评论：46 正面／94%、3 混合／6%、0 负面；玩家评分已开放，现 3 则正面、满 4 则显示分数）。",
+        "en": "Updated Steam to Very Positive (82% of 4,240 reviews positive); OpenCritic holds at 85 (data 84.78 across 42 reviews / 24 Top Critic, 88% recommend / data 88.10%); Metacritic holds at 84 across 49 PC critic reviews (46 positive / 94%, 3 mixed / 6%, 0 negative) with User Score now open (3 positive ratings, tbd until 4).",
+        "ja": "Steam を Very Positive（4,240 件中 82% 好評）へ更新。OpenCritic は 85 を維持（データ 84.78、42 件／Top Critic 24 件、推薦 88%／データ 88.10%）。Metacritic は 84 を維持（PC 49 件：46 好評／94%、3 混合／6%、0 否定；ユーザー評価解禁済み、現在 3 件好評・4 件以上で表示）。",
+        "ko": "Steam을 Very Positive(4,240건 중 82% 긍정)로 갱신했다. OpenCritic은 85 유지(데이터 84.78, 42건/Top Critic 24건, 추천 88%/데이터 88.10%). Metacritic은 84 유지(PC 49건: 46 긍정/94%, 3 혼합/6%, 0 부정)이며 사용자 평가가 개방됐다(현재 긍정 3건, 4건 이상 시 표시)."
+      }
+    },
+    {
       "at": "2026-12-05T00:33:35+08:00",
       "category": "reference",
       "slug": "official-updates",
