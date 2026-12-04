@@ -9,18 +9,18 @@ updated: 2026-12-04
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect what the pages showed through 2026-12-04 04:40 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
+Figures change. The notes below reflect what the pages showed through 2026-12-04 11:00 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
 
 ## At a glance
 
 | Outlet | Score or verdict | Date |
 |---|---|---|
-| Steam | Very Positive; 85% of 3,057 reviews positive (2026-12-04 04:40 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-04 |
+| Steam | Very Positive; 84% of 3,490 reviews positive (2026-12-04 11:00 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | Qualitative; OpenCritic lists 4.5/5 | 2026-11-30 |
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
-| OpenCritic | Top Critic Average 85 (data 84.76); 40 reviews (22 Top Critic); main-page recommend 88% (data 87.5%); 93rd percentile | 2026-12-04 |
+| OpenCritic | Top Critic Average 85 (data 84.55); 41 reviews (23 Top Critic); main-page recommend 88% (data 87.80%); 93rd percentile | 2026-12-04 |
 | Metacritic | Metascore 84 (Generally Favorable); 44 scored PC reviews (44 listed): 40 positive / 93%, 3 mixed / 7%, 0 negative | 2026-12-04 |
 
 ## Steam (store display & early-access milestone)
@@ -29,7 +29,7 @@ Figures change. The notes below reflect what the pages showed through 2026-12-04
 
 Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-04 04:40 HKT, the Steam store page shows Very Positive, with 85% of 3,057 user reviews positive.
+**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-04 11:00 HKT, the Steam store page shows Very Positive, with 84% of 3,490 user reviews positive.
 
 Source: https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -57,7 +57,7 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 
 ## Aggregator
 
-**[Third-party]** OpenCritic (checked 2026-12-04 04:40 HKT): Top Critic Average rose to **85** (page data 84.76) across **40 critic reviews** (22 of them Top Critic). The main page shows Critics Recommend at **88%**; the page data is 87.5%. The reviews list ranks it in the **93rd percentile**. The page header still shows the wrong release date, Sep 17, 2026.
+**[Third-party]** OpenCritic (checked 2026-12-04 11:00 HKT): Top Critic Average holds at **85** (page data 84.55) across **41 critic reviews** (23 of them Top Critic). The main page shows Critics Recommend at **88%**; the page data is 87.80%. The reviews list holds in the **93rd percentile**. The page header still shows the wrong release date, Sep 17, 2026.
 
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
