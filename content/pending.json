@@ -2,6 +2,29 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-04T17:06:00+08:00",
+      "author": "@Praetorian115",
+      "claim": {
+        "zh-Hant": "X 玩家與第三方攻略站（DawnOfWar4DB）均指，Last Stand（The Crucible of Blood）第 16 波會出現各玩家指揮官的複製體，第 20 波最終首領為 Dark Angels 原體 Lion El'Jonson，並伴隨全派系重裝單位登場。",
+        "zh-Hans": "X 玩家与第三方攻略站（DawnOfWar4DB）均指，Last Stand（The Crucible of Blood）第 16 波会出现各玩家指挥官的复制体，第 20 波最终首领为 Dark Angels 原体 Lion El'Jonson，并伴随全阵营重装单位登场。",
+        "en": "An X player post and third-party guide site DawnOfWar4DB both report that in Last Stand (The Crucible of Blood), Wave 16 spawns clones of each player's Commander and Wave 20 features Dark Angels Primarch Lion El'Jonson as the final boss alongside heavy units from all factions.",
+        "ja": "X のプレイヤー投稿と第三者攻略サイト DawnOfWar4DB が、Last Stand（The Crucible of Blood）の第 16 波に各プレイヤー指揮官の複製が出現し、第 20 波の最終ボスとして Dark Angels の総主長 Lion El'Jonson が全勢力の重装ユニットと共に登場すると報告している。",
+        "ko": "X 플레이어 게시물과 제3자 공략 사이트 DawnOfWar4DB는 Last Stand(The Crucible of Blood) 16웨이브에 각 플레이어 커맨더의 복제체가 등장하고, 20웨이브 최종 보스로 Dark Angels 프라이마크 Lion El'Jonson이 전 진영 중장갑 유닛과 함께 나타난다고 보고했다."
+      },
+      "urls": [
+        "https://x.com/Praetorian115/status/2128777493700039078",
+        "https://www.dawnofwar4db.com/last-stand"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報與第三方遊戲檔案整理，官方未公開完整 Last Stand 波次表；待實機通關第 16 與第 20 波核對後再納入攻略頁。",
+        "zh-Hans": "属社区回报与第三方游戏档案整理，官方未公开完整 Last Stand 波次表；待实机通关第 16 与第 20 波核对后再纳入攻略页。",
+        "en": "Community report and third-party data-file compilation; official guides do not publish the full Last Stand wave roster, so this awaits live in-game verification before entering the guide.",
+        "ja": "コミュニティ報告および第三者のデータ整理であり、公式は Last Stand の全波次表を公開していないため、実機での第 16・20 波確認待ち。",
+        "ko": "커뮤니티 제보 및 제3자 데이터 정리로 공식 전체 웨이브 표가 공개되지 않아 실기 16·20웨이브 확인 후 공략 반영 여부를 결정한다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-04T11:00:00+08:00",
       "author": "u/IcastFireIV",
       "claim": {
