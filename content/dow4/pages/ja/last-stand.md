@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Last Stand
@@ -49,6 +49,13 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**【公式】** Hotfix Update 1.0.5（2026-12-05、香港時間）は、マルチと Last Stand の Lobby Browser で読み込み時間が長くなる問題を修正し、サーバー負荷も下げています。同じ告知は、ペインターの user schemes がマルチまたは Last Stand で表示されない問題も直しています。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## ソロと2人
 

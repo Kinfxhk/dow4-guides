@@ -2,7 +2,7 @@
 locale: en
 slug: commanders-equipment
 title: Commanders and equipment
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # Commanders and equipment
@@ -69,6 +69,37 @@ Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-daw
 
 Sources: https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/
+
+## Hotfix Update 1.0.5
+
+**[Official]** Hotfix Update 1.0.5 (2026-12-05, Hong Kong time) lists Skirmish and multiplayer Commander fixes, plus wargear and attach-effect changes. The note does not give the new numbers. Mode context: [Skirmish and multiplayer](skirmish-multiplayer.md).
+
+### Commanders
+
+- Fixed a bug that made Commanders and their attached units use the same melee weapon, dealing more damage than intended.
+- Fixed a bug that increased a Commander's maximum HP when switching a weapon while attached to a unit.
+
+### Technoarcheologist
+
+- Stratagem "Litany of the Electromancer": damage significantly reduced, especially versus Vehicles and Structures.
+
+### Skitarii Marshal
+
+Damage reduction was adjusted to prevent the unit becoming unkillable with certain wargear combinations.
+
+- Attach effect Directed Binharic Entanglement: fixed a bug that applied the effect twice. It now grants Armour Penetration as the tooltip states, and grants less damage reduction.
+- Wargear Cantic Thrallnet: grants less damage reduction.
+- Wargear Battlefield Processing Cortex: fixed a bug that prevented the Commander from receiving damage.
+
+### Chronomancer
+
+Invulnerable Save on certain buffs was reduced, to prevent the unit becoming unkillable when attached to certain units.
+
+- Attach effect Timesplitter Mantle: Invulnerable Save reduced.
+- Wargear Autodivinator: Invulnerable Save reduced.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## Developer AMA: loadout rules
 

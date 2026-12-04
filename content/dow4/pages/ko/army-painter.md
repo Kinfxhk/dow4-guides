@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Army Painter
@@ -44,6 +44,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+**【공식】** Hotfix Update 1.0.5（2026-12-05, 홍콩 시간）는 Painter 사용자 도색（user schemes）이 멀티와 Last Stand에서 보이지 않던 문제를 고쳤습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## 캠페인 밖
 

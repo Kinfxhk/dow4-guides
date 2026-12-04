@@ -2,7 +2,7 @@
 locale: ko
 slug: last-stand
 title: 라스트 스탠드（Last Stand）
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # 라스트 스탠드（Last Stand）
@@ -49,6 +49,13 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**【공식】** Hotfix Update 1.0.5（2026-12-05, 홍콩 시간）는 멀티와 Last Stand의 Lobby Browser에서 로딩이 길어지던 문제를 고치고, 서버 부하도 낮췄습니다. 같은 공지는 Painter 사용자 도색（user schemes）이 멀티와 Last Stand에서 보이지 않던 문제도 고쳤습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## 솔로와 2인
 

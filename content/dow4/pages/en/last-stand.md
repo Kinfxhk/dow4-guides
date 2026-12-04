@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Last Stand
@@ -49,6 +49,13 @@ Source: https://game.wiki/dawn-of-war-4/last-stand
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**[Official]** Hotfix Update 1.0.5 (2026-12-05, Hong Kong time) fixed longer loading times in the Lobby Browser for Multiplayer and Last Stand, and reduced server load. The same note fixed Painter user schemes that were not visible in Multiplayer or Last Stand.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## Solo and duo
 

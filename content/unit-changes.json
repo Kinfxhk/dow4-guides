@@ -1,6 +1,62 @@
 {
   "rows": [
     {
+      "unit": "Commanders (All Factions)",
+      "faction": "All Factions",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "unchanged",
+      "summary": "Hotfix 1.0.5: fixed Commanders and attached units sharing the same melee weapon (excess damage), and fixed max HP increasing when switching weapons while attached.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
+      "unit": "Technoarcheologist",
+      "faction": "Adeptus Mechanicus",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "nerf",
+      "summary": "Hotfix 1.0.5: significantly reduced damage of Stratagem \"Litany of the Electromancer\", especially versus Vehicles and Structures.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
+      "unit": "Skitarii Marshal",
+      "faction": "Adeptus Mechanicus",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "nerf",
+      "summary": "Hotfix 1.0.5: reduced damage reduction on Directed Binharic Entanglement (fixed double-apply, restored tooltip Armour Penetration) and Cantic Thrallnet; fixed Battlefield Processing Cortex preventing Commander damage.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
+      "unit": "Chronomancer",
+      "faction": "Necrons",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "nerf",
+      "summary": "Hotfix 1.0.5: reduced Invulnerable Save values on Timesplitter Mantle and Autodivinator to prevent becoming unkillable when attached.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
+      "unit": "Redemptor Dreadnought",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "buff",
+      "summary": "Hotfix 1.0.5: reduced Reserve production costs to align with cost increases for other units.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
+      "unit": "Terminator Squad",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "buff",
+      "summary": "Hotfix 1.0.5: reduced Reserve production costs to align with cost increases for other units.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
+      "unit": "Eradicator Squad",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-05T00:33:35+08:00",
+      "verdict": "buff",
+      "summary": "Hotfix 1.0.5: reduced Reserve production costs to align with cost increases for other units.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851095567578884"
+    },
+    {
       "unit": "Space Marine Terminators",
       "faction": "Space Marines",
       "patch_at": "2026-12-03T21:27:17+08:00",

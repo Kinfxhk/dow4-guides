@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: last-stand
 title: Last Stand（背水一戰）
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Last Stand（背水一戰）
@@ -49,6 +49,13 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.5
+
+**【官方】** Hotfix Update 1.0.5（2026-12-05，香港時間）修正一項令 Multiplayer 與 Last Stand 的 Lobby Browser 載入時間變長的問題，同時降低伺服器負載。同一則亦修正 Painter user schemes（玩家自訂方案）在這兩個模式不顯示。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## 單人與雙人
 

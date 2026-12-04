@@ -2,7 +2,7 @@
 locale: en
 slug: army-painter
 title: Army Painter
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # Army Painter
@@ -54,6 +54,11 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+**[Official]** Hotfix Update 1.0.5 (2026-12-05, Hong Kong time) fixed Painter user schemes that were not visible in Multiplayer or Last Stand.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851095567578884
+https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
