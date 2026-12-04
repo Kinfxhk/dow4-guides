@@ -3854,6 +3854,8 @@ def render_codex(
 def breadcrumb_group_href(locale: str, kind: str, slug: str) -> str:
     if kind in ("archive", "archive-index"):
         return f"{BASE}/{locale}/archive/"
+    if slug in PVP_FACTION_SLUGS:
+        return page_url(locale, "competitive")
     return page_url(locale, GROUP_HUBS.get(group_for(slug), "overview"))
 
 
@@ -3953,17 +3955,28 @@ def codex_stamp() -> str:
     return raw[:10] or "2026-12-01"
 
 
+def official_updates_stamp() -> str:
+    days: list[str] = []
+    for item in load_patch_entries():
+        raw = str(item.get("date") or item.get("at") or "").strip()
+        day = raw[:10]
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+            days.append(day)
+    return max(days) if days else "2026-12-01"
+
+
 def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
     if archive is None:
         archive = load_archive()
     stamp = codex_stamp()
     tech_stamp = tech_updated()
+    updates_stamp = official_updates_stamp()
     for locale in LOCALES:
         updates_html, updates_note = render_official_updates(locale)
         comp_html, comp_note = render_competitive(locale)
         pages[locale]["official-updates"] = {
             "title": OFFICIAL_COPY[locale]["page"],
-            "updated": "2026-12-01",
+            "updated": updates_stamp,
             "html": updates_html,
             "h2s": [],
             "plain": plain_text(updates_html),
@@ -4882,6 +4895,7 @@ def self_check(pages: dict, archive: dict) -> None:
         assert f"{BASE}/zh-Hant/{tech_slug}/" in tech_home
         tech_page = (DIST / "zh-Hant" / tech_slug / "index.html").read_text(encoding="utf-8")
         assert 'class="tech-flow ' in tech_page and 'class="tech-step"' in tech_page
+        assert "rts-tree-board" in tech_page and "rts-legend" in tech_page
         assert 'class="tech-table-wrap"' in tech_page
         assert 'class="pvp-switch"' in tech_page and 'aria-current="page"' in tech_page
         assert 'id="tech-tree"' in tech_page and 'id="tech-buildings"' in tech_page

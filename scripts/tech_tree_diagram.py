@@ -528,7 +528,7 @@ def _unit_tile(locale: str, unit: dict, label: str) -> str:
     href = page_url(locale, "units-codex") + "#unit-" + unit["id"]
     return (
         f'<a class="rts-node-unit" href="{esc(href)}">'
-        f'<img src="{esc(unit["url"])}" alt="{esc(label)}" width="36" height="36" loading="lazy">'
+        f'<img src="{esc(unit["url"])}" alt="" width="36" height="36" loading="lazy">'
         f"<span>{esc(label)}</span></a>"
     )
 
@@ -588,7 +588,7 @@ def _super_card(locale: str, rec: dict, buildings: list[dict]) -> str:
     href = page_url(locale, "units-codex") + "#unit-" + unit["id"]
     return (
         f'<a class="rts-node-super" href="{esc(href)}">'
-        f'<img src="{esc(unit["url"])}" alt="{esc(label)}" width="48" height="48" loading="lazy">'
+        f'<img src="{esc(unit["url"])}" alt="" width="48" height="48" loading="lazy">'
         f'<span class="rts-super-copy"><span class="rts-super-kicker">{esc(_ui(locale, "super"))}</span>'
         f"<strong>{esc(label)}</strong>{cost_html}</span></a>"
     )
@@ -665,7 +665,7 @@ def _column(locale: str, labels: dict, tier: dict, board: dict, buildings: list[
         chips = "".join(f"<li>{esc(chip)}</li>" for chip in board["chips"])
         body.append(f'<p class="rts-kicker">{esc(_lab(labels, "unlocks"))}</p><ul class="rts-misc">{chips}</ul>')
     body.append("</div>")
-    return f'<article class="tech-step"><div class="rts-col">{head}{"".join(body)}</div></article>'
+    return f'<section class="tech-step"><div class="rts-col">{head}{"".join(body)}</div></section>'
 
 
 def render_faction_tree(locale: str, labels: dict, item: dict) -> str:
