@@ -2,6 +2,72 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-06T06:07:00+08:00",
+      "author": "Coupec / P£S@D£L0 / wart0night",
+      "claim": {
+        "zh-Hant": "Steam 討論區多名玩家回報《Dawn of War IV》序章硬崩潰，甚至整部電腦凍結：Coupec 稱序章第 2 關要重打三次後放棄，並出現整機凍結（Ryzen 7 5800XT、32GB、RX 9070 XT）；P£S@D£L0 稱連續三天無法打完序章、遊戲自行關閉，但幀數穩定在 60；wart0night 稱畫面轉黑、音樂仍在、只能重開電腦，多人對戰亦會發生，還原出廠亦無效。",
+        "zh-Hans": "Steam 讨论区多名玩家回报《Dawn of War IV》序章硬崩溃，甚至整部电脑冻结：Coupec 称序章第 2 关要重打三次后放弃，并出现整机冻结（Ryzen 7 5800XT、32GB、RX 9070 XT）；P£S@D£L0 称连续三天无法打完序章、游戏自行关闭，但帧数稳定在 60；wart0night 称画面转黑、音乐仍在、只能重启电脑，多人对战亦会发生，还原出厂亦无效。",
+        "en": "Multiple Steam Discussions players report hard crashes in the Dawn of War IV prologue, including full-PC freezes: Coupec says prologue mission 2 had to be repeated three times before giving up and the whole PC froze (Ryzen 7 5800XT, 32GB, RX 9070 XT); P£S@D£L0 says the prologue still cannot be finished after three days because the game closes itself while FPS stays at 60; wart0night says the screen goes black while music continues, only a PC restart helps, it also happens in multiplayer, and a factory reset did not help.",
+        "ja": "Steam 掲示板で、序章のハードクラッシュや PC 全体のフリーズが複数報告されている。Coupec は序章ミッション 2 を 3 回やり直して諦め、PC 全体が固まったと書き（Ryzen 7 5800XT、32GB、RX 9070 XT）、P£S@D£L0 は 3 日間序章をクリアできずゲームが自行終了するが FPS は 60 で安定していると書き、wart0night は画面が黒くなり音楽だけ続き、PC 再起動しか効かずマルチでも起き、初期化しても直らなかったと書いている。",
+        "ko": "Steam 토론장에서 프롤로그 하드 크래시와 PC 전체 멈춤이 여러 건 보고됐다. Coupec은 프롤로그 2미션을 세 번 다시 하다 포기했고 PC 전체가 멈췄다고 적었으며(Ryzen 7 5800XT, 32GB, RX 9070 XT), P£S@D£L0는 사흘째 프롤로그를 끝내지 못하고 게임이 스스로 꺼지지만 FPS는 60으로 안정적이라고 했다. wart0night는 화면이 검게 변하고 음악만 이어지며 PC 재시작만 통하고 멀티에서도 발생하며 공장 초기화도 소용없었다고 적었다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136551205/"
+      ],
+      "why": {
+        "zh-Hant": "屬同一討論串內多名玩家的序章硬崩潰與整機凍結回報，沒有已核實解法，官方 Hotfix 1.0.5 亦未點名；不寫成系統需求頁的已確認避坑。",
+        "zh-Hans": "属同一讨论串内多名玩家的序章硬崩溃与整机冻结回报，没有已核实解法，官方 Hotfix 1.0.5 亦未点名；不写成系统需求页的已确认避坑。",
+        "en": "Several players in one thread report prologue hard crashes and full-PC freezes, with no verified workaround and no mention in official Hotfix 1.0.5 notes; not written up as a confirmed system-requirements fix.",
+        "ja": "同一スレ内の複数プレイヤーによる序章ハードクラッシュと PC フリーズの報告であり、確認済みの回避策はなく公式 Hotfix 1.0.5 にも記載がないため、システム要件頁の確定対処にはしない。",
+        "ko": "같은 토론 스레드의 여러 플레이어가 프롤로그 하드 크래시와 PC 전체 멈춤을 제보했으나 확인된 우회법이 없고 공식 Hotfix 1.0.5에도 언급이 없어 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-06T06:07:00+08:00",
+      "author": "u/ohhelp_",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家稱，多人對戰選取單位要等伺服器往返，畫面上超過 200 毫秒才顯示已選取；選取後立刻下的指令（例如攻擊移動）會被略過，而剛選取後建立的編隊會保留先前的選取而非新選取。作者稱已向官方開支援單，並自行做了一個縮短延遲的模組。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家称，多人对战选取单位要等服务器往返，画面上超过 200 毫秒才显示已选取；选取后立刻下的指令（例如攻击移动）会被略过，而刚选取后建立的编队会保留先前的选取而非新选取。作者称已向官方开支持单，并自行做了一个缩短延迟的模组。",
+        "en": "A Reddit r/dawnofwar player says multiplayer unit selection waits on a server round-trip, so units take over 200 milliseconds to show as selected; orders issued immediately after selecting (such as attack-move) are dropped, and a control group created right after selecting keeps the previous selection. The author says they filed a support ticket and made a mod to remove the delay.",
+        "ja": "Reddit r/dawnofwar の投稿は、マルチでユニット選択がサーバー往復を待つため、選択表示まで 200 ミリ秒超かかり、選択直後の命令（攻撃移動など）が無視され、選択直後に作ったコントロールグループが新しい選択ではなく以前の選択を保持すると書いている。作者はサポートチケットを送り、遅延を消す MOD を自作したとしている。",
+        "ko": "Reddit r/dawnofwar 게시물은 멀티에서 유닛 선택이 서버 왕복을 기다려 화면에 선택으로 뜨기까지 200밀리초가 넘고, 선택 직후 내린 명령(공격 이동 등)이 무시되며, 선택 직후 만든 부대 지정이 새 선택이 아니라 이전 선택을 유지한다고 적었다. 작성자는 지원 티켓을 넣고 지연을 줄이는 모드를 만들었다고 했다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ydboca/mod_fix_the_unit_selection_delay_in_multiplayer/"
+      ],
+      "why": {
+        "zh-Hant": "屬單一玩家對多人選取延遲的回報，與既有的本機數字鍵疊加選取帖不是同一現象；模組未實機核對，亦不建議玩家安裝多人客戶端模組。待官方回應或實測後再決定是否補入操作頁。",
+        "zh-Hans": "属单一玩家对多人选取延迟的回报，与既有的本机数字键叠加选取帖不是同一现象；模组未实机核对，亦不建议玩家安装多人客户端模组。待官方回应或实测后再决定是否补入操作页。",
+        "en": "Single-player report of multiplayer selection latency, distinct from the existing local 0–9 append-selection report. The mod is not verified here and is not recommended; wait for an official reply or in-game check before adding it to Controls.",
+        "ja": "マルチの選択遅延に関する単一プレイヤー報告で、既存のローカルな 0–9 追加選択の報告とは別件。MOD は未検証であり導入は勧めない。公式返答か実機確認後に操作頁への追記を判断する。",
+        "ko": "멀티 선택 지연에 대한 단일 플레이어 제보로, 기존 로컬 0–9 덧붙임 선택 제보와는 다른 현상이다. 모드는 미검증이며 설치를 권하지 않는다. 공식 답변이나 실기 확인 뒤 조작 페이지 반영 여부를 결정한다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-06T06:07:00+08:00",
+      "author": "u/Ok_Faithlessness7238",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家回報，Adeptus Mechanicus 戰役第一關接近結束、與 Necrons 交戰時崩潰，只能跳過任務；第二關則在首領戰穩定崩潰，同樣被迫跳過。該玩家稱 Ork 戰役沒有遇到同樣問題。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家回报，Adeptus Mechanicus 战役第一关接近结束、与 Necrons 交战时崩溃，只能跳过任务；第二关则在首领战稳定崩溃，同样被迫跳过。该玩家称 Ork 战役没有遇到同样问题。",
+        "en": "A Reddit r/dawnofwar player reports that the first Adeptus Mechanicus campaign mission crashes near the end while fighting Necrons, forcing a mission skip, and the second mission crashes consistently during the boss fight, again forcing a skip. The same player says the Ork campaign did not crash this way.",
+        "ja": "Reddit r/dawnofwar の投稿は、Adeptus Mechanicus キャンペーン第 1 任務が終盤の Necrons 戦でクラッシュしてスキップせざるを得ず、第 2 任務はボス戦で安定してクラッシュし、やはりスキップしたと書いている。同じプレイヤーは Ork キャンペーンでは同種の問題はなかったとしている。",
+        "ko": "Reddit r/dawnofwar 게시물은 Adeptus Mechanicus 캠페인 1미션이 막바지 Necrons 전투에서 크래시되어 임무를 건너뛰어야 했고, 2미션은 보스전에서 반복 크래시되어 역시 건너뛰었다고 적었다. 같은 플레이어는 Ork 캠페인에서는 같은 문제가 없었다고 했다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yddf0o/forced_to_skip_adeptus_mechanicus_campaign/"
+      ],
+      "why": {
+        "zh-Hant": "與既有的機械修會最終關崩潰後主選單消失不是同一現象；屬單一玩家的戰役中途崩潰回報，留言提及的繞過方法尚未開到完整步驟，不寫成戰役頁已確認解法。",
+        "zh-Hans": "与既有的机械修会最终关崩溃后主菜单消失不是同一现象；属单一玩家的战役中途崩溃回报，留言提及的绕过方法尚未开到完整步骤，不写成战役页已确认解法。",
+        "en": "Distinct from the existing final-mission crash that removes the main menu. This is a single-player mid-campaign crash report; comment workarounds were not opened in full, so it is not written as a confirmed campaign fix.",
+        "ja": "既存の最終任務クラッシュ後にメインメニューが消える報告とは別件。キャンペーン途中クラッシュの単一プレイヤー報告であり、コメントの回避手順は全文を開いていないため、キャンペーン頁の確定対処にはしない。",
+        "ko": "기존 최종 임무 크래시 후 메인 메뉴가 사라지는 제보와는 다른 현상이다. 캠페인 중반 크래시의 단일 플레이어 제보이며, 댓글의 우회 절차는 전문을 열지 않아 캠페인 페이지의 확정 해결책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-05T23:57:00+08:00",
       "author": "SilvaTF",
       "claim": {

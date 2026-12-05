@@ -57,6 +57,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
+**【제3자／미확인】** Last Stand에서 사용자 도색이 여전히 보이지 않으면, 같은 Steam 토론 댓글은 Settings, Game, Multiplayer의 Enable Show User Schemes를 켜고 Painter에서 Set As Active Scheme으로 지정하라고 적었다. 공식 업데이트 설명에는 이 경로가 없고, 이 사이트는 실기 미확인이다. 절차는 [Army Painter](army-painter.md).
+
+출처: https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
+
 ## 솔로와 2인
 
 **【제3자】** 베타 이후 인터뷰에서 크리에이티브 디렉터 Jan Theysen은, KING Art가 이후 업데이트에서 솔로와 2인 Last Stand를 더하는 방안을 검토 중이라고 했습니다. AI 팀원도 하나의 가능성입니다. 일정은 약속되지 않았습니다.

@@ -57,6 +57,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
+**【第三方／尚未確認】** 若 Last Stand 仍看不到自訂塗裝，同一則 Steam 討論的留言指要在 Settings、Game、Multiplayer 開啟 Enable Show User Schemes，並在 Painter 把方案設成 Set As Active Scheme。官方更新說明未寫這條路徑，本站未實機核對。步驟見 [Army Painter](army-painter.md)。
+
+來源：https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
+
 ## 單人與雙人
 
 **【第三方】** Beta 之後的訪談裡，創意總監 Jan Theysen 說，KING Art 正在考慮於日後更新加入單人與雙人 Last Stand，其中一種可能是 AI 隊友。沒有承諾時程。

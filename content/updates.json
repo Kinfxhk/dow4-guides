@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "at": "2026-12-06T06:07:00+08:00",
+      "category": "modes",
+      "slug": "army-painter",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "在塗裝頁以【第三方／尚未確認】補上 Steam 討論區留言的 Last Stand 自訂方案顯示步驟（Enable Show User Schemes 與 Set As Active Scheme），並註明官方熱修未寫此路徑。",
+        "zh-Hans": "在涂装页以【第三方／尚未确认】补上 Steam 讨论区留言的 Last Stand 自定义方案显示步骤（Enable Show User Schemes 与 Set As Active Scheme），并注明官方热修未写此路径。",
+        "en": "Added a [Third-party / Unconfirmed] note on Army Painter for the Steam Discussions steps to show a Last Stand scheme (Enable Show User Schemes and Set As Active Scheme), and noted that official hotfix text does not list this path.",
+        "ja": "ペインター頁に、Steam 掲示板の Last Stand 配色表示手順（Enable Show User Schemes と Set As Active Scheme）を【第三者／未確認】で追記し、公式ホットフィックスにこのパスがない旨を記した。",
+        "ko": "페인터 페이지에 Steam 토론의 Last Stand 도색 표시 절차(Enable Show User Schemes, Set As Active Scheme)를 【제3자／미확인】으로 추가하고, 공식 핫픽스에 이 경로가 없다고 적었다."
+      }
+    },
+    {
+      "at": "2026-12-06T06:07:00+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "背水一戰頁補上同一則【第三方／尚未確認】塗裝顯示路徑，並連到塗裝頁。",
+        "zh-Hans": "背水一战页补上同一则【第三方／尚未确认】涂装显示路径，并连到涂装页。",
+        "en": "Added the same [Third-party / Unconfirmed] scheme-visibility path on Last Stand, with a link to Army Painter.",
+        "ja": "Last Stand 頁に同じ【第三者／未確認】の配色表示パスを追記し、ペインター頁へリンクした。",
+        "ko": "Last Stand 페이지에 같은 【제3자／미확인】 도색 표시 경로를 추가하고 페인터 페이지로 링크했다."
+      }
+    },
+    {
+      "at": "2026-12-06T06:07:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增序章硬崩潰與整機凍結、多人選取延遲，以及機械修會戰役中途崩潰被迫跳關三則社群線索。",
+        "zh-Hans": "待核实清单新增序章硬崩溃与整机冻结、多人选取延迟，以及机械修会战役中途崩溃被迫跳关三则社区线索。",
+        "en": "Added three unconfirmed community leads: prologue hard crashes and full-PC freezes, multiplayer selection latency, and mid-campaign Adeptus Mechanicus crashes that forced mission skips.",
+        "ja": "未確認リストに、序章のハードクラッシュと PC フリーズ、マルチの選択遅延、Adeptus Mechanicus キャンペーン途中クラッシュによるスキップの 3 件を追加した。",
+        "ko": "미확인 목록에 프롤로그 하드 크래시·PC 전체 멈춤, 멀티 선택 지연, Adeptus Mechanicus 캠페인 중반 크래시로 인한 임무 건너뛰기 세 건을 추가했다."
+      }
+    },
+    {
       "at": "2026-12-06T00:35:00+08:00",
       "category": "factions",
       "slug": "factions",

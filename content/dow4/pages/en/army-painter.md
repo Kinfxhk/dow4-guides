@@ -2,7 +2,7 @@
 locale: en
 slug: army-painter
 title: Army Painter
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Army Painter
@@ -59,6 +59,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+
+**[Third-party / Unconfirmed]** On Steam Discussions, Soggy Waffle asked why a Last Stand character's colours cannot be changed in the editor. Commenter W0Z, after checking the settings, says to open Settings, then Game, then Multiplayer, and turn on Enable Show User Schemes. In the Basic or Advanced Painter, click the tick beside the chapter name. The hover label is Set As Active Scheme, described as saving that scheme for the faction in every mode except Campaign. A second comment (Pozar) also says to click the check mark on the scheme you want. The official hotfix only says user schemes were not visible; it does not list this settings path. This site has not checked it in-game.
+
+Sources: https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
