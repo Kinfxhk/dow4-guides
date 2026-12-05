@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Army Painter
@@ -56,6 +56,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+
+**【第三者／未確認】** Steam 掲示板で、Last Stand のキャラクター色をエディタから変えられないという質問がある。コメントの W0Z は設定を確認したうえで、Settings、Game、Multiplayer の Enable Show User Schemes をオンにし、Basic または Advanced Painter でチャプター名の横のチェックを押すと書いている。ホバー表示は Set As Active Scheme で、キャンペーン以外の全モードでその勢力に使う、という説明だ。別のコメント（Pozar）も、使いたい配色のチェックを押すよう注意している。公式ホットフィックスはスキーム非表示の修正だけを書き、この設定パスは更新説明にない。当サイトは実機未確認。
+
+出典：https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 

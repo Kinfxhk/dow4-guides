@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: army-painter
 title: Army Painter
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Army Painter
@@ -60,6 +60,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+
+**【第三方／尚未確認】** Steam 討論區有玩家問，Last Stand 的角色顏色無法在編輯器裡改。留言者 W0Z 稱自己核對過設定：到 Settings、Game、Multiplayer 開啟 Enable Show User Schemes；再在 Basic 或 Advanced Painter 點章節名稱旁的勾號（懸停為 Set As Active Scheme，說明是把此方案用於該派系、戰役以外的所有模式）。另一則留言（Pozar）亦提醒要點所選配色的勾號。官方熱修只寫修正方案不顯示，尚未把這條開關路徑寫進更新說明；本站未實機核對。
+
+來源：https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
 
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 

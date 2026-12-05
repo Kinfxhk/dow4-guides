@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Army Painter
@@ -49,6 +49,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
+
+**【제3자／미확인】** Steam 토론장에서 Last Stand 캐릭터 색을 에디터에서 바꿀 수 없다는 질문이 올라왔다. 댓글 작성자 W0Z는 설정을 직접 확인한 뒤, Settings, Game, Multiplayer에서 Enable Show User Schemes를 켜고, Basic 또는 Advanced Painter에서 챕터 이름 옆 체크를 누르라고 적었다. 마우스 오버 문구는 Set As Active Scheme이며, 캠페인을 제외한 모든 모드에서 그 진영에 이 도색을 쓴다는 설명이다. 다른 댓글(Pozar)도 원하는 도색의 체크를 누르라고 했다. 공식 핫픽스는 사용자 도색이 보이지 않던 문제만 적었고, 이 설정 경로는 업데이트 설명에 없다. 이 사이트는 실기 미확인이다.
+
+출처: https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
 
 ## 캠페인 밖
 

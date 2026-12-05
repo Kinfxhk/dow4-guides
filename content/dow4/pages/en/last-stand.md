@@ -57,6 +57,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
+**[Third-party / Unconfirmed]** If a custom scheme still does not show in Last Stand, a Steam Discussions comment says to turn on Enable Show User Schemes under Settings, Game, Multiplayer, and set the Painter scheme to Set As Active Scheme. The official notes do not list this path, and this site has not checked it in-game. Steps: [Army Painter](army-painter.md).
+
+Sources: https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
+
 ## Solo and duo
 
 **[Third-party]** In a post-beta interview, Creative Director Jan Theysen said KING Art is considering adding solo and duo Last Stand play in a future update, possibly with AI teammates. No timeline is promised.

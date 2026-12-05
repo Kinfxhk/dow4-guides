@@ -57,6 +57,10 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884
 https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
+**【第三者／未確認】** Last Stand で自作配色がまだ見えない場合、同じ Steam 掲示板のコメントは Settings、Game、Multiplayer の Enable Show User Schemes をオンにし、ペインターで Set As Active Scheme にすると書いている。公式の更新説明にこのパスはなく、当サイトは実機未確認。手順は [Army Painter](army-painter.md)。
+
+出典：https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
+
 ## ソロと2人
 
 **【第三者】** ベータ後のインタビューで、クリエイティブディレクターの Jan Theysen は、KING Art が将来のアップデートでソロと2人の Last Stand を加えることを検討している、と述べました。AI の味方も一つの可能性です。時期は約束されていません。
