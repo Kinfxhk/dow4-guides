@@ -31,11 +31,11 @@
       "category": "site",
       "scope": "page",
       "note": {
-        "zh-Hant": "修復科技樹頁面於搜尋索引中因圖表文字重複導致的 12,000 字元截斷問題，並調整科技樹總覽橫向捲動條避免手機觸控誤觸跳頁。",
-        "zh-Hans": "修复科技树页面在搜索索引中因图表文字重复导致的 12,000 字符截断问题，并调整科技树总览横向滚动条避免手机触控误触跳页。",
-        "en": "Fixed tech-tree search-index truncation past 12,000 characters by omitting duplicated diagram text from plain-text indexing, and narrowed tech-overview track links to prevent accidental mobile horizontal-scroll taps.",
-        "ja": "テックツリー頁で図表テキスト重複により検索インデックスが 12,000 文字で途切れる問題を修正し、概要横スクロールバーの誤タップを防止した。",
-        "ko": "테크 트리 페이지에서 도표 텍스트 중복으로 검색 인덱스가 12,000자에서 잘리던 문제를 수정하고, 개요 가로 스크롤 영역의 모바일 오작동 클릭을 방지했다."
+        "zh-Hant": "將搜尋索引單頁字元上限由 12,000 提高至 20,000 以免科技樹頁面截斷末尾備註，並調整科技樹總覽橫向捲動條避免手機觸控誤觸跳頁。",
+        "zh-Hans": "将搜索索引单页字符上限由 12,000 提高至 20,000 以免科技树页面截断末尾备注，并调整科技树总览横向滚动条避免手机触控误触跳页。",
+        "en": "Raised the search-index per-page text budget from 12,000 to 20,000 characters so tech-tree pages index both full diagrams and bottom notes, and narrowed tech-overview track links to prevent accidental mobile horizontal-scroll taps.",
+        "ja": "検索インデックスの1ページ文字上限を 12,000 から 20,000 に引き上げてテックツリー末尾の注記切れを解消し、概要横スクロールバーの誤タップを防止した。",
+        "ko": "검색 인덱스 페이지당 글자 상한을 12,000자에서 20,000자로 올려 테크 트리 끝부분 참고 항목 잘림을 해결하고, 개요 가로 스크롤 영역의 모바일 오작동 클릭을 방지했다."
       }
     },
     {
