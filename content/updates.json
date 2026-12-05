@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "at": "2026-12-06T00:35:00+08:00",
+      "category": "factions",
+      "slug": "factions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "同步 Hotfix 1.0.5 派系平衡摘要至派系主頁、PvP 避坑及建築科技頁，並在單位變化頁第三方區補入 WikiTactics Build 27144697 數值比對。",
+        "zh-Hans": "同步 Hotfix 1.0.5 阵营平衡摘要至阵营主页、PvP 避坑及建筑科技页，并在单位变化页第三方区补入 WikiTactics Build 27144697 数值比对。",
+        "en": "Synced Hotfix 1.0.5 faction balance summary to Factions, PvP faction traps, and Buildings & Tech, and added WikiTactics Build 27144697 file-diff reference under third-party notes on Competitive.",
+        "ja": "Hotfix 1.0.5 の勢力バランス調整を勢力ページ・PvP 注意点・建築とテックに同期し、競技ページの第三者欄へ WikiTactics Build 27144697 の差分情報を追記した。",
+        "ko": "Hotfix 1.0.5 진영 밸런스 요약을 진영 메인·PvP 함정·건물과 테크에 동기화하고 경쟁 페이지 제3자 항목에 WikiTactics Build 27144697 비교 자료를 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-06T00:35:00+08:00",
+      "category": "reference",
+      "slug": "overview",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "清理概覽頁發售前舊首段，並在系統需求、戰役、背水一戰及操作頁補充標示【第三方／尚未確認】的高發啟動與崩潰避坑提醒。",
+        "zh-Hans": "清理概览页发售前旧首段，并在系统需求、战役、背水一战及操作页补充标示【第三方／尚未确认】的高发启动与崩溃避坑提醒。",
+        "en": "Cleaned up the pre-launch opening snapshot on Overview and added clearly badged [Third-party / Unconfirmed] crash, launch-block, and hotkey callouts to System Requirements, Campaign, Last Stand, and Controls.",
+        "ja": "概要ページの発売前冒頭記述を整理し、システム要件・キャンペーン・Last Stand・操作ページへ【第三者／未確認】の起動ブロック・クラッシュ警告を追記した。",
+        "ko": "개요 페이지의 출시 전 첫 문단을 정리하고 시스템 요구 사항·캠페인·Last Stand·조작 페이지에 【제3자／미확인】 실행 차단·크래시 주의사항을 추가했다."
+      }
+    },
+    {
+      "at": "2026-12-06T00:35:00+08:00",
+      "category": "site",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "修復科技樹頁面於搜尋索引中因圖表文字重複導致的 12,000 字元截斷問題，並調整科技樹總覽橫向捲動條避免手機觸控誤觸跳頁。",
+        "zh-Hans": "修复科技树页面在搜索索引中因图表文字重复导致的 12,000 字符截断问题，并调整科技树总览横向滚动条避免手机触控误触跳页。",
+        "en": "Fixed tech-tree search-index truncation past 12,000 characters by omitting duplicated diagram text from plain-text indexing, and narrowed tech-overview track links to prevent accidental mobile horizontal-scroll taps.",
+        "ja": "テックツリー頁で図表テキスト重複により検索インデックスが 12,000 文字で途切れる問題を修正し、概要横スクロールバーの誤タップを防止した。",
+        "ko": "테크 트리 페이지에서 도표 텍스트 중복으로 검색 인덱스가 12,000자에서 잘리던 문제를 수정하고, 개요 가로 스크롤 영역의 모바일 오작동 클릭을 방지했다."
+      }
+    },
+    {
       "at": "2026-12-05T23:57:00+08:00",
       "category": "reference",
       "slug": "reviews",

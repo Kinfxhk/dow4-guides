@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: last-stand
 title: Last Stand（背水一战）
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Last Stand（背水一战）
@@ -70,3 +70,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 **官方对AMA：** 较后的官方页写上市有 5 位，涵盖四个阵营，并包括两个 Space Marine Chapter。AMA 当时说的人数，和后来的上市名单不一样。细节见 [开发者 AMA（官方 Discord，Reddit 转写）](developer-ama.md)。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## 社区回报高波次与异常提醒（第三方／尚未确认）
+
+- **【第三方／尚未确认】第 16 波与第 20 波头目**：X 玩家贴文与第三方数据库（DawnOfWar4DB）均指 *The Crucible of Blood* 第 16 波会出现各玩家指挥官复制体，第 20 波最终首领为 Dark Angels 原体 Lion El'Jonson 并伴随全阵营重装单位，仍待官方波次表证实。
+- **【第三方／尚未确认】Adeptus Mechanicus 零伤害错误**：多名 Reddit 玩家回报机械修会于 Last Stand（即使在 Hotfix 1.0.5 后）偶发全军与指挥官技能无法造成伤害，目前仅能重开游戏缓解。
+- **【第三方／尚未确认】阵营等级回退**：另有单一 Reddit 玩家回报 AdMech 升至 15 级后意外回退至 12 级（已装备的 13 级语音仍保留）。
+
+来源：https://x.com/Praetorian115/status/2128777493700039078
+https://www.dawnofwar4db.com/last-stand
+https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/
+https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/

@@ -2,7 +2,7 @@
 locale: ja
 slug: factions
 title: 勢力
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 勢力
@@ -191,3 +191,14 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港時間）
 
 後の公式深掘りで表現が違うときは、AMA のページが二つの言い方を日付つきで並べます。
+
+## Hotfix 1.0.5 勢力バランス調整の要約（2026-12-05）
+
+**【公式】** Hotfix Update 1.0.5 により、Skirmish・マルチプレイ向けに以下の勢力および指揮官の調整が行われた（全ユニット表は [競技 PvP とユニット変更](competitive.md) を参照）：
+
+- **Space Marines（強化）**：他ユニットのコスト調整との整合を取るため、Redemptor Dreadnought、Terminator Squad、Eradicator Squad の Reserve 生産コストを引き下げた。
+- **Adeptus Mechanicus（弱体化／修正）**：Technoarcheologist の Stratagem「Litany of the Electromancer」のダメージを大幅に引き下げ（特に対車両・建造物）。Skitarii Marshal は Directed Binharic Entanglement（二重適用を修正し装甲貫通を正常付与）と Cantic Thrallnet の軽減率を低下させ、Battlefield Processing Cortex で指揮官が無敵になる不具合を修正した。
+- **Necrons（弱体化）**：特定ユニット合流時に不死身化するのを防ぐため、Chronomancer の Timesplitter Mantle と Autodivinator の Invulnerable Save 値を引き下げた。
+- **全勢力の指揮官修正**：指揮官と合流ユニットが同じ近接武器を使う不具合と、合流中の武器切替で最大 HP が増える不具合を修正した。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851095567578884

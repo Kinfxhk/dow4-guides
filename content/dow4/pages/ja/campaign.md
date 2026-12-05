@@ -2,7 +2,7 @@
 locale: ja
 slug: campaign
 title: キャンペーン
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # キャンペーン
@@ -104,3 +104,9 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+
+## コミュニティ報告のキャンペーンクラッシュ注意（第三者／未確認）
+
+**【第三者／未確認】** Reddit で、Adeptus Mechanicus キャンペーン最終任務のクラッシュ後に再起動するとメインメニューが消え、Last Stand 参加時に `index is out of range` が出る事例が報告されている。コメント上の暫定対処は Steam クラウドセーブを無効にして `Documents/Dawn of War 4` フォルダを削除する方法（**カスタム配色や設定が消去されるため事前バックアップ必須**）。公式未確認。
+
+出典：https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/

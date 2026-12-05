@@ -2,7 +2,7 @@
 locale: en
 slug: controls
 title: Controls and hotkeys
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # Controls and hotkeys
@@ -106,3 +106,12 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 Sources: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Post-launch community hotkey & bug notes (Third-party / Unconfirmed)
+
+- **[Third-party / Unconfirmed] Select-all & range selection**: Reddit commenters report that `Ctrl+Shift+A` selects all units and `Shift`-clicking between the first and last squad in the unit bar selects the range (not listed separately in the Standard table).
+- **[Third-party / Unconfirmed] Remap & control-group issues**: Other Reddit reports note build commands remaining locked to `I`, `O`, `P`, `[`, `]` when remapping Standard (no duplicate key or `Shift`/`Ctrl` modifier support), and occasional `0–9` control-group append behavior or unreliable `Ctrl` hotkeys; awaiting official fix or live verification.
+
+Sources: https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
+https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
+https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/

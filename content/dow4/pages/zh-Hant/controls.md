@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: controls
 title: 操作與熱鍵
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 操作與熱鍵
@@ -106,3 +106,12 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## 上市版社群熱鍵與異常回報（第三方／尚未確認）
+
+- **【第三方／尚未確認】全選與區間連選**：Reddit 多則討論指上市版可使用 `Ctrl+Shift+A` 選取全部單位，並在單位列首尾搭配 `Shift` 點選連選區間單位（標準預設表未單獨列出）。
+- **【第三方／尚未確認】按鍵自訂與編隊異常回報**：另有 Reddit 玩家回報自訂「標準」熱鍵時，建造指令仍受限於 `I`、`O`、`P`、`[`、`]`（不可同鍵雙用或搭 `Shift`/`Ctrl`），亦有玩家回報數字鍵 `0–9` 切換編隊偶發疊加而非取代選取及 `Ctrl` 組合鍵失靈，待實機與後續更新核實。
+
+來源：https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
+https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
+https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/

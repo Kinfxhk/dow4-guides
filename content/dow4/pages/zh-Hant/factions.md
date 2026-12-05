@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: factions
 title: 派系
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 派系
@@ -191,3 +191,14 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港時間）
 
 較後的官方深訪若用字不同，AMA 頁會把兩種說法並排，並標日期。
+
+## Hotfix 1.0.5 派系平衡同步（2026-12-05）
+
+**【官方】** Hotfix Update 1.0.5 針對 Skirmish／多人對戰作出下列派系與指揮官調整（詳細對局數值紀錄見 [競技 PVP 與單位變化](competitive.md)）：
+
+- **Space Marines（加強）**：下調 Redemptor Dreadnought、Terminator Squad 與 Eradicator Squad 的 Reserve 生產成本，與其他單位成本調整對齊。
+- **Adeptus Mechanicus（削弱／修正）**：Technoarcheologist 策略「Litany of the Electromancer」大幅降低傷害（對載具與建築尤甚）；Skitarii Marshal 下調 Directed Binharic Entanglement（並修正重複套用及補回穿甲效果）與 Cantic Thrallnet 減傷幅度，並修正 Battlefield Processing Cortex 令指揮官免傷的錯誤。
+- **Necrons（削弱）**：Chronomancer 下調 Timesplitter Mantle 與 Autodivinator 的無敵豁免（Invulnerable Save），防止附屬特定單位時無法擊殺。
+- **全派系指揮官修正**：修正指揮官與附屬單位共用同一近戰武器及附屬狀態切換武器時提升最大血量的錯誤。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851095567578884

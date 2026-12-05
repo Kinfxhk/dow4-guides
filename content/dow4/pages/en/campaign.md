@@ -2,7 +2,7 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # Campaign
@@ -104,3 +104,9 @@ Both are third-party. Neither is an official required order. Mission types and c
 
 Sources: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+
+## Community campaign crash warning (Third-party / Unconfirmed)
+
+**[Third-party / Unconfirmed]** A Reddit player reports that crashing during the final Adeptus Mechanicus campaign mission and restarting can leave the main menu blank (blocking Campaign, Skirmish, and Profile access, with `index is out of range` in Last Stand). A community workaround is disabling Steam Cloud Save and deleting the `Documents/Dawn of War 4` folder (**back up the folder first, as this erases custom Army Painter schemes**). Not yet acknowledged officially.
+
+Source: https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/

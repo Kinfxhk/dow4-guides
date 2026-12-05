@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: controls
 title: 操作与热键
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 操作与热键
@@ -106,3 +106,12 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## 上市版社区热键与异常回报（第三方／尚未确认）
+
+- **【第三方／尚未确认】全选与区间连选**：Reddit 多则讨论指上市版可使用 `Ctrl+Shift+A` 选取全部单位，并在单位栏首尾搭配 `Shift` 点选连选区间单位（标准预设表未单独列出）。
+- **【第三方／尚未确认】按键自定义与编队异常回报**：另有 Reddit 玩家回报自定义「标准」热键时，建造指令仍受限于 `I`、`O`、`P`、`[`、`]`（不可同键双用或搭 `Shift`/`Ctrl`），亦有玩家回报数字键 `0–9` 切换编队偶发叠加而非取代选取及 `Ctrl` 组合键失灵，待实机与后续更新核实。
+
+来源：https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
+https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
+https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/

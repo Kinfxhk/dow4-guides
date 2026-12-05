@@ -4019,12 +4019,19 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
         }
         for tech_slug in TECH_FACTION_SLUGS:
             tech_html, tech_h2s, tech_title, tech_note = render_tech_faction(locale, tech_slug)
+            tech_search_html = re.sub(
+                r'<h2 id="tech-tree">.*?(<h2 id="tech-buildings">)',
+                r"\1",
+                tech_html,
+                count=1,
+                flags=re.DOTALL,
+            )
             pages[locale][tech_slug] = {
                 "title": tech_title,
                 "updated": tech_stamp,
                 "html": tech_html,
                 "h2s": tech_h2s,
-                "plain": plain_text(tech_html),
+                "plain": plain_text(tech_search_html),
                 "sources_note": tech_note,
             }
         codex_html, codex_note, codex_h2s, codex_plain = render_codex(locale, pages, archive)
