@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-05T23:57:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Steam 至 Very Positive（4,819 則中 82% 正面）；Metacritic 維持 Metascore 84（計分 50 則／列表 51 則：47 正面／94%、3 混合／6%、0 負面），玩家評分維持 8.9／10（玩家頁 28 則：24 正面／86%、3 混合／11%、1 負面／4%；主頁 27 則）；OpenCritic 維持 85（42 則）。",
+        "zh-Hans": "更新 Steam 至 Very Positive（4,819 则中 82% 正面）；Metacritic 维持 Metascore 84（计分 50 则／列表 51 则：47 正面／94%、3 混合／6%、0 负面），玩家评分维持 8.9／10（玩家页 28 则：24 正面／86%、3 混合／11%、1 负面／4%；主页 27 则）；OpenCritic 维持 85（42 则）。",
+        "en": "Updated Steam to Very Positive (82% of 4,819 reviews positive); Metacritic holds at Metascore 84 (50 scored / 51 listed PC reviews: 47 positive / 94%, 3 mixed / 6%, 0 negative) with User Score holding at 8.9/10 (28 ratings on user page: 24 positive / 86%, 3 mixed / 11%, 1 negative / 4%; 27 on main page); OpenCritic holds at 85 (42 reviews).",
+        "ja": "Steam を Very Positive（4,819 件中 82% 好評）へ更新。Metacritic は Metascore 84（採点 50 件／掲載 51 件：47 好評／94%、3 混合／6%、0 否定）とユーザースコア 8.9／10（ユーザー頁 28 件：好評 24／86%、混合 3／11%、否定 1／4%；主頁 27 件）を維持。OpenCritic は 85（42 件）を維持。",
+        "ko": "Steam을 Very Positive(4,819건 중 82% 긍정)로 갱신했다. Metacritic은 Metascore 84(반영 50건/목록 51건: 47 긍정/94%, 3 혼합/6%, 0 부정)와 사용자 점수 8.9/10(사용자 페이지 28건: 긍정 24/86%, 혼합 3/11%, 부정 1/4%; 메인 페이지 27건)을 유지한다. OpenCritic은 85(42건)를 유지한다."
+      }
+    },
+    {
+      "at": "2026-12-05T23:57:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增 Steam 討論區回報的 Windows 11 Smart App Control 封鎖啟動（錯誤 0x11C7／Event 3077），以及 Reddit 玩家回報的編隊數字鍵 0–9 疊加選取與 Ctrl 熱鍵異常。",
+        "zh-Hans": "待核实清单新增 Steam 讨论区回报的 Windows 11 Smart App Control 封锁启动（错误 0x11C7／Event 3077），以及 Reddit 玩家回报的编队数字键 0–9 叠加选取与 Ctrl 热键异常。",
+        "en": "Added two verification leads to the unconfirmed inbox: Steam Discussions reports of Windows 11 Smart App Control blocking launch (error 0x11C7 / Event 3077) and a Reddit report of 0–9 control groups appending to selection and Ctrl modifier hotkeys failing.",
+        "ja": "未確認リストに、Steam 掲示板の Windows 11 Smart App Control による起動ブロック（エラー 0x11C7／Event 3077）報告と、Reddit の 0–9 コントロールグループ選択および Ctrl ホットキー不具合報告を追加した。",
+        "ko": "미확인 목록에 Steam 토론장의 Windows 11 Smart App Control 실행 차단(오류 0x11C7/Event 3077) 제보와 Reddit의 0–9 부대 지정 선택 및 Ctrl 단축키 오류 제보를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-05T17:47:00+08:00",
       "category": "reference",
       "slug": "reviews",
