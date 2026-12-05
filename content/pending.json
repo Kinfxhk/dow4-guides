@@ -2,6 +2,50 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-05T17:47:00+08:00",
+      "author": "u/TheMightySweetRoll / u/LightPulsar",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 多名玩家回報，Adeptus Mechanicus 在 Last Stand 模式中會突然出現全軍與指揮官技能完全無法造成傷害的錯誤（有測試指指揮官或單位陣亡復活後觸發，亦有人指無人陣亡亦發生，且在 Hotfix 1.0.5 後仍持續出現，只能重開遊戲解決）。",
+        "zh-Hans": "Reddit r/dawnofwar 多名玩家回报，Adeptus Mechanicus 在 Last Stand 模式中会突然出现全军与指挥官技能完全无法造成伤害的错误（有测试指指挥官或单位阵亡复活后触发，亦有人指无人阵亡亦发生，且在 Hotfix 1.0.5 后仍持续出现，只能重开游戏解决）。",
+        "en": "Multiple Reddit r/dawnofwar players report a Last Stand bug where Adeptus Mechanicus units and commander abilities suddenly stop dealing damage (some testers reproduce it after the commander or a unit dies and revives, while others see it without any deaths; players report it still occurs after Hotfix 1.0.5 and requires restarting the game).",
+        "ja": "Reddit r/dawnofwar の複数プレイヤーが、Last Stand で Adeptus Mechanicus の全ユニットと指揮官アビリティが突然ダメージを与えられなくなる不具合を報告している（指揮官やユニットの撃破・蘇生後に起きるという検証や、無死でも発生し Hotfix 1.0.5 後も再起動しか回避策がないとの報告がある）。",
+        "ko": "Reddit r/dawnofwar의 여러 플레이어가 Last Stand에서 Adeptus Mechanicus 유닛과 커맨더 스킬이 갑자기 피해를 전혀 주지 못하는 버그를 보고했다(커맨더나 유닛이 사망 후 부활할 때 발생한다는 테스트와 사망 없이도 발생하며 Hotfix 1.0.5 이후에도 재시작 외 해결책이 없다는 제보가 이어졌다)."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報的 Last Stand 派系零傷害錯誤，官方尚未列入已知問題或熱修說明，待實機重現與後續補丁核實。",
+        "zh-Hans": "属社区回报的 Last Stand 阵营零伤害错误，官方尚未列入已知问题或热修说明，待实机重现与后续补丁核实。",
+        "en": "Community-reported Last Stand zero-damage bug for Adeptus Mechanicus not yet listed in official known issues or patch notes; awaiting reproduction and an official fix.",
+        "ja": "コミュニティ発の Last Stand における Adeptus Mechanicus 無ダメージ不具合報告であり、公式の既知の問題やパッチノートに未記載のため確認待ち。",
+        "ko": "커뮤니티에서 제보된 Last Stand의 Adeptus Mechanicus 무피해 버그로 공식 알려진 문제나 패치 노트에 미등재되어 추가 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-05T17:47:00+08:00",
+      "author": "u/Diamondeye12",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 討論前作《Dark Crusade》Kronus 舊派系彩蛋時，有玩家留言稱在過往 Tau 首都位置附近可見一座巨大彈坑作為前作呼應。",
+        "zh-Hans": "Reddit r/dawnofwar 讨论前作《Dark Crusade》Kronus 旧阵营彩蛋时，有玩家留言称在过往 Tau 首都位置附近可见一座巨大弹坑作为前作呼应。",
+        "en": "In a Reddit r/dawnofwar thread about callbacks to previous Dark Crusade factions on Kronus, a commenter claims there is a large crater near the site of the former Tau capital city.",
+        "ja": "Reddit r/dawnofwar の『Dark Crusade』旧勢力オマージュに関するスレッドで、旧 Tau 首都跡の近くに巨大なクレーターがあるとのコメントが寄せられている。",
+        "ko": "Reddit r/dawnofwar의 『Dark Crusade』 이전 진영 오마주 관련 스레드에서, 과거 Tau 수도 자리 인근에 거대한 분화구가 보인다는 댓글이 올라왔다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ydc8uh/are_there_any_easter_egg_or_references_to_the/"
+      ],
+      "why": {
+        "zh-Hant": "屬社群留言提及的《Dark Crusade》地形彩蛋線索，尚未實機截圖核對具體位置與細節，不寫成已確認彩蛋。",
+        "zh-Hans": "属社区留言提及的《Dark Crusade》地形彩蛋线索，尚未实机截图核对具体位置与细节，不写成已确认彩蛋。",
+        "en": "Community-comment Easter egg lead referencing Dark Crusade; exact map location and visual details are not yet verified in-game.",
+        "ja": "コミュニティコメント発の『Dark Crusade』地形イースターエッグの手掛かりであり、実機で位置と詳細を未確認のため保留。",
+        "ko": "커뮤니티 댓글로 제보된 『Dark Crusade』 지형 이스터에그 단서로, 실기 위치와 세부 확인 전까지 보류한다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-05T11:36:00+08:00",
       "author": "u/maximooth / Dawn of War 4 Wiki (WikiTactics)",
       "claim": {

@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-05T17:47:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "更新 Steam 至 Very Positive（4,686 則中 82% 正面）；Metacritic 維持 Metascore 84，PC 評論增至 50 則（47 正面／94%、3 混合／6%、0 負面），玩家評分升至 8.9／10（Generally Favorable，20 則：17 正面、2 混合、1 負面）；OpenCritic 維持 85（42 則）。",
+        "zh-Hans": "更新 Steam 至 Very Positive（4,686 则中 82% 正面）；Metacritic 维持 Metascore 84，PC 评论增至 50 则（47 正面／94%、3 混合／6%、0 负面），玩家评分升至 8.9／10（Generally Favorable，20 则：17 正面、2 混合、1 负面）；OpenCritic 维持 85（42 则）。",
+        "en": "Updated Steam to Very Positive (82% of 4,686 reviews positive); Metacritic holds at Metascore 84 across 50 PC critic reviews (47 positive / 94%, 3 mixed / 6%, 0 negative) with User Score rising to 8.9/10 (Generally Favorable across 20 ratings: 17 positive, 2 mixed, 1 negative); OpenCritic holds at 85 (42 reviews).",
+        "ja": "Steam を Very Positive（4,686 件中 82% 好評）へ更新。Metacritic は Metascore 84 を維持し PC 批評 50 件（47 好評／94%、3 混合／6%、0 否定）へ増加、ユーザースコアは 8.9／10（Generally Favorable、20 件：好評 17・混合 2・否定 1）へ上昇。OpenCritic は 85（42 件）を維持。",
+        "ko": "Steam을 Very Positive(4,686건 중 82% 긍정)로 갱신했다. Metacritic은 Metascore 84를 유지하며 PC 평론 50건(47 긍정/94%, 3 혼합/6%, 0 부정)으로 늘었고, 사용자 점수는 8.9/10(Generally Favorable, 20건: 긍정 17·혼합 2·부정 1)으로 상승했다. OpenCritic은 85(42건)를 유지한다."
+      }
+    },
+    {
+      "at": "2026-12-05T17:47:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增 Reddit 玩家回報的 Last Stand 機械修會全軍零傷害錯誤（Hotfix 1.0.5 後仍見回報），以及 Kronus 舊 Tau 首都位置附近巨大彈坑的《Dark Crusade》彩蛋線索。",
+        "zh-Hans": "待核实清单新增 Reddit 玩家回报的 Last Stand 机械修会全军零伤害错误（Hotfix 1.0.5 后仍见回报），以及 Kronus 旧 Tau 首都位置附近巨大弹坑的《Dark Crusade》彩蛋线索。",
+        "en": "Added two verification leads to the unconfirmed inbox: a Reddit report of an Adeptus Mechanicus zero-damage bug in Last Stand (persisting after Hotfix 1.0.5) and a Dark Crusade Easter egg lead mentioning a large crater near the former Tau capital on Kronus.",
+        "ja": "未確認リストに、Last Stand で Adeptus Mechanicus の攻撃がダメージを与えられなくなる不具合報告（Hotfix 1.0.5 後も継続）と、Kronus の旧 Tau 首都跡付近の巨大クレーターに関する『Dark Crusade』小ネタ手掛かりを追加した。",
+        "ko": "미확인 목록에 Last Stand에서 Adeptus Mechanicus 공격이 피해를 주지 못하는 버그 제보(Hotfix 1.0.5 이후에도 지속)와 Kronus 옛 Tau 수도 인근 거대 분화구에 관한 『Dark Crusade』 이스터에그 단서를 추가했다."
+      }
+    },
+    {
       "at": "2026-12-05T11:36:00+08:00",
       "category": "reference",
       "slug": "reviews",

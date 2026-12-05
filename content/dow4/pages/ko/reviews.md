@@ -9,20 +9,20 @@ updated: 2026-12-05
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
-숫자는 변합니다. 아래는 2026-12-05 11:36（홍콩 시간） 기준으로 확인한 기록입니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
+숫자는 변합니다. 아래는 2026-12-05 17:47（홍콩 시간） 기준으로 확인한 기록입니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
 
 ## 한눈에 보기
 
 | 매체 | 점수 또는 평 | 날짜 |
 |---|---|---|
-| Steam | Very Positive. 4,501건 중 82% 긍정（2026-12-05 11:36 상점 기록）. SteamDB는 출시 당일 최대 동시 접속 69,232명 보도 | 2026-12-05 |
+| Steam | Very Positive. 4,686건 중 82% 긍정（2026-12-05 17:47 상점 기록）. SteamDB는 출시 당일 최대 동시 접속 69,232명 보도 | 2026-12-05 |
 | IGN | 9／10（Editors' Choice） | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 정성 평가. OpenCritic은 4.5／5 | 2026-11-30 |
 | TechRadar | 정성 평가. 시리즈의 화려한 귀환이라 평하며 입문 지원과 전투를 호평 | 2026-11-30 |
 | PC Games | 그 매체 기준으로 올해 최고의 RTS. 숫자 점수 없음 | 2026-11-30 |
 | OpenCritic | Top Critic Average 85（데이터 84.78）. 42건（Top Critic 24건）. 메인 페이지 추천 88%（데이터 88.10%）. 93번째 백분위 | 2026-12-05 |
-| Metacritic | Metascore 84（Generally Favorable）. PC 평론 49건: 46 긍정／94%, 3 혼합／6%, 0 부정. 사용자 점수 8.4／10（Generally Favorable, 13건: 10 긍정, 2 혼합, 1 부정） | 2026-12-05 |
+| Metacritic | Metascore 84（Generally Favorable）. PC 평론 50건: 47 긍정／94%, 3 혼합／6%, 0 부정. 사용자 점수 8.9／10（Generally Favorable, 20건: 17 긍정, 2 혼합, 1 부정） | 2026-12-05 |
 
 ## Steam（상점 표시 및 조기 해금 기록）
 
@@ -30,7 +30,7 @@ updated: 2026-12-05
 
 출처: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【제3자】** SteamDB（2026-12-04 04:35 홍콩 시간）는 12월 3일 글로벌 출시 당일 Steam 최대 동시 접속자가 **69,232명**에 도달해 Commander Edition 조기 해금 기간의 42,992명을 갱신하고, 2017년 Dawn of War III（25,676명）와 2025년 Definitive Edition（18,262명）을 넘어섰다고 보도했습니다. 2026-12-05 11:36 홍콩 시간 확인 시점, Steam 상점 페이지는 Very Positive를 표시하며 4,501건의 사용자 평가 중 82%가 긍정입니다.
+**【제3자】** SteamDB（2026-12-04 04:35 홍콩 시간）는 12월 3일 글로벌 출시 당일 Steam 최대 동시 접속자가 **69,232명**에 도달해 Commander Edition 조기 해금 기간의 42,992명을 갱신하고, 2017년 Dawn of War III（25,676명）와 2025년 Definitive Edition（18,262명）을 넘어섰다고 보도했습니다. 2026-12-05 17:47 홍콩 시간 확인 시점, Steam 상점 페이지는 Very Positive를 표시하며 4,686건의 사용자 평가 중 82%가 긍정입니다.
 
 출처: https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -63,12 +63,12 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 집계 사이트
 
-**【제3자】** OpenCritic（2026-12-05 11:36 홍콩 시간 확인）: Top Critic Average는 **85**（페이지 데이터 84.78）를 유지하며 수록 리뷰는 **42건**（그중 Top Critic 24건）입니다. 메인 페이지 Critics Recommend는 **88%**, 페이지 데이터는 88.10%입니다. 리뷰 목록 페이지에서는 **93번째 백분위**를 유지하며, Player Rating은 7／20（20건 이상 시 표시）입니다. 페이지 상단 출시일은 여전히 잘못된 Sep 17, 2026입니다.
+**【제3자】** OpenCritic（2026-12-05 17:47 홍콩 시간 확인）: Top Critic Average는 **85**（페이지 데이터 84.78）를 유지하며 수록 리뷰는 **42건**（그중 Top Critic 24건）입니다. 메인 페이지 Critics Recommend는 **88%**, 페이지 데이터는 88.10%입니다. 리뷰 목록 페이지에서는 **93번째 백분위**를 유지하며, Player Rating은 7／20（20건 이상 시 표시）입니다. 페이지 상단 출시일은 여전히 잘못된 Sep 17, 2026입니다.
 
 출처: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【제3자】** Metacritic PC 리뷰 페이지（2026-12-05 11:36 홍콩 시간 확인）는 **Metascore 84**（Generally Favorable）를 유지하며 평론 반영 수는 **49건**（46건 긍정／94%, 3건 혼합／6%, 부정 0건）입니다. 보이는 점수에는 Eurogamer Germany 100, Destructoid 85（2026-12-02）, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, GRYOnline.pl 60이 포함됩니다. 사용자 점수가 공개되어 **13건** 기준 **8.4／10**（Generally Favorable: 긍정 10건, 혼합 2건, 부정 1건）을 기록 중입니다.
+**【제3자】** Metacritic PC 리뷰 페이지（2026-12-05 17:47 홍콩 시간 확인）는 **Metascore 84**（Generally Favorable）를 유지하며 평론 반영 수는 **50건**（47건 긍정／94%, 3건 혼합／6%, 부정 0건）으로 늘었습니다. 보이는 점수에는 Eurogamer Germany 100, Destructoid 85（2026-12-02）, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, GRYOnline.pl 60이 포함됩니다. 사용자 점수는 **20건** 기준 **8.9／10**（Generally Favorable: 긍정 17건, 혼합 2건, 부정 1건）으로 상승했습니다.
 
 출처: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
