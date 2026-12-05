@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: campaign
 title: 战役
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 战役
@@ -106,3 +106,9 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+
+## 社区回报战役崩溃避坑提醒（第三方／尚未确认）
+
+**【第三方／尚未确认】** Reddit 玩家回报，在 Adeptus Mechanicus 战役最终关发生崩溃后重启游戏，可能出现主菜单消失（无法继续战役、Skirmish 或读取档案，加入 Last Stand 显示 `index is out of range`）。社区留言提供的应急解法为先关闭 Steam 云存档并移除本地 `Documents/Dawn of War 4` 文件夹（**注意：此操作会清除自定义涂装方案与本地设置，请先备份该文件夹再尝试**）。官方尚未确认此问题。
+
+来源：https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/

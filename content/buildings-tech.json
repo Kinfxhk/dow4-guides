@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "patch_label": "Hotfix 1.0.3",
+  "updated": "2026-12-06",
+  "patch_label": "Hotfix 1.0.5",
   "labels": {
     "zh-Hant": {
       "overview_title": "建築與科技",
@@ -36,7 +36,7 @@
       "link_codex": "單位圖鑑",
       "link_pvp": "PvP 專頁",
       "link_factions": "派系入門",
-      "data_badge": "Hotfix 1.0.3",
+      "data_badge": "Hotfix 1.0.5",
       "cats": {
         "headquarters": "總部",
         "production": "生產",
@@ -82,7 +82,7 @@
       "link_codex": "单位图鉴",
       "link_pvp": "PvP 专页",
       "link_factions": "阵营入门",
-      "data_badge": "Hotfix 1.0.3",
+      "data_badge": "Hotfix 1.0.5",
       "cats": {
         "headquarters": "总部",
         "production": "生产",
@@ -128,7 +128,7 @@
       "link_codex": "Unit codex",
       "link_pvp": "PvP page",
       "link_factions": "Faction primers",
-      "data_badge": "Hotfix 1.0.3",
+      "data_badge": "Hotfix 1.0.5",
       "cats": {
         "headquarters": "Headquarters",
         "production": "Production",
@@ -174,7 +174,7 @@
       "link_codex": "ユニット図鑑",
       "link_pvp": "PvP ページ",
       "link_factions": "勢力入門",
-      "data_badge": "Hotfix 1.0.3",
+      "data_badge": "Hotfix 1.0.5",
       "cats": {
         "headquarters": "司令部",
         "production": "生産",
@@ -220,7 +220,7 @@
       "link_codex": "유닛 도감",
       "link_pvp": "PvP 페이지",
       "link_factions": "진영 입문",
-      "data_badge": "Hotfix 1.0.3",
+      "data_badge": "Hotfix 1.0.5",
       "cats": {
         "headquarters": "본부",
         "production": "생산",
@@ -235,11 +235,11 @@
   },
   "overview": {
     "lede": {
-      "zh-Hant": "Hotfix 1.0.3 已核對的四派建築與研究。四派的門檻不一樣：星際戰士靠 Attachment，歐克獸人靠 Waaagh!，太空死靈靠 Tomb Citadel，機械修會靠 Noosphere。表上的「—」是尚未公開或未核實，不是 0。",
-      "zh-Hans": "Hotfix 1.0.3 已核对的四派建筑与研究。四派的门槛不一样：星际战士靠 Attachment，欧克兽人靠 Waaagh!，太空死灵靠 Tomb Citadel，机械修会靠 Noosphere。表上的「—」是尚未公开或未核实，不是 0。",
-      "en": "Buildings and research checked against Hotfix 1.0.3. The four factions do not share a tier ladder: Space Marines use attachments, Orks use Waaagh!, Necrons use the Tomb Citadel, and Adeptus Mechanicus uses the Noosphere. A dash means unpublished or unverified, not zero.",
-      "ja": "Hotfix 1.0.3 で確認した 4 勢力の建築と研究。進行条件は勢力ごとに違う。Space Marines は Attachment、Orks は Waaagh!、Necrons は Tomb Citadel、Adeptus Mechanicus は Noosphere。表の「—」は未公開または未確認で、0 ではない。",
-      "ko": "Hotfix 1.0.3에서 확인한 4진영 건물과 연구. 진행 조건은 진영마다 다르다. 스페이스 마린은 Attachment, 오크는 Waaagh!, 네크론은 Tomb Citadel, 아뎁투스 메카니쿠스는 Noosphere. 표의 「—」는 미공개이거나 미확인이며 0이 아니다."
+      "zh-Hant": "建築與研究基礎表依 Hotfix 1.0.3 核對，並已覆核 Hotfix 1.0.5 官方說明（無新增建築造價或研究改動；單位預備隊與戰甲平衡請見單位變化與 PvP 專頁）。四派的門檻不一樣：星際戰士靠 Attachment，歐克獸人靠 Waaagh!，太空死靈靠 Tomb Citadel，機械修會靠 Noosphere。表上的「—」是尚未公開或未核實，不是 0。",
+      "zh-Hans": "建筑与研究基础表依 Hotfix 1.0.3 核对，并已复核 Hotfix 1.0.5 官方说明（无新增建筑造价或研究改动；单位预备队与战甲平衡请见单位变化与 PvP 专页）。四派的门槛不一样：星际战士靠 Attachment，欧克兽人靠 Waaagh!，太空死灵靠 Tomb Citadel，机械修会靠 Noosphere。表上的「—」是尚未公开或未核实，不是 0。",
+      "en": "Base buildings and research were checked against Hotfix 1.0.3 and reviewed against Hotfix 1.0.5 official notes (no building-cost or research-tree changes; unit Reserve and wargear balance changes are tracked on Unit Changes and PvP pages). The four factions do not share a tier ladder: Space Marines use attachments, Orks use Waaagh!, Necrons use the Tomb Citadel, and Adeptus Mechanicus uses the Noosphere. A dash means unpublished or unverified, not zero.",
+      "ja": "建築と研究の基礎表は Hotfix 1.0.3 で確認し、Hotfix 1.0.5 公式ノートでも照合済み（建築コストや研究ツリーの直接変更はなく、Reserve や装備のバランス調整はユニット変更と PvP ページに記載）。進行条件は勢力ごとに違う。Space Marines は Attachment、Orks は Waaagh!、Necrons は Tomb Citadel、Adeptus Mechanicus は Noosphere。表の「—」は未公開または未確認で、0 ではない。",
+      "ko": "건물과 연구 기본 표는 Hotfix 1.0.3 기준으로 확인했고 Hotfix 1.0.5 공식 노트에서도 대조했습니다(건물 비용·연구 트리 직접 변경은 없으며 Reserve·장비 밸런스 조정은 유닛 변경과 PvP 페이지 참고). 진행 조건은 진영마다 다르다. 스페이스 마린은 Attachment, 오크는 Waaagh!, 네크론은 Tomb Citadel, 아뎁투스 메카니쿠스는 Noosphere. 표의 「—」는 미공개이거나 미확인이며 0이 아니다."
     },
     "compare_rows": [
       {

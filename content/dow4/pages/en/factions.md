@@ -2,7 +2,7 @@
 locale: en
 slug: factions
 title: Factions
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # Factions
@@ -191,3 +191,14 @@ Economy, Waaagh! thresholds and cooldowns, the Necron domain, Armour versus Armo
 - AMA 2: 2025-12-11 (Hong Kong time)
 
 Where a later official deep dive uses different wording, the AMA page puts the two lines side by side, with dates.
+
+## Hotfix 1.0.5 faction balance summary (2026-12-05)
+
+**[Official]** Hotfix Update 1.0.5 introduced the following faction and Commander changes for Skirmish and Multiplayer (see [Competitive PvP & Unit Changes](competitive.md) for the full table):
+
+- **Space Marines (buff)**: Reduced Reserve production costs for Redemptor Dreadnought, Terminator Squad, and Eradicator Squad to align with cost increases on other units.
+- **Adeptus Mechanicus (nerf / bugfixes)**: Significantly reduced damage from Technoarcheologist Stratagem "Litany of the Electromancer" (especially versus Vehicles and Structures); reduced damage reduction on Skitarii Marshal's Directed Binharic Entanglement (also fixing double application and restoring tooltip Armour Penetration) and Cantic Thrallnet, and fixed Battlefield Processing Cortex preventing Commander damage.
+- **Necrons (nerf)**: Reduced Invulnerable Save values on Chronomancer's Timesplitter Mantle and Autodivinator to prevent unkillable attach combos.
+- **All Commanders**: Fixed Commanders and attached units sharing the same melee weapon and max HP increasing when switching weapons while attached.
+
+Source: https://store.steampowered.com/news/app/2272360/view/1851095567578884

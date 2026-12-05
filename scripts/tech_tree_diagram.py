@@ -711,11 +711,11 @@ def render_overview_tracks(locale: str, labels: dict, factions: list) -> str:
             raise SystemExit(f"missing faction crest: {crest_rel}")
         name = esc(_need(item["name"], locale, item["slug"] + " name"))
         rows.append(
-            f'<a class="rts-track faction-{esc(item["key"])}" href="{page_url(locale, item["slug"])}">'
-            f'<span class="rts-track-id"><img src="{esc(crest)}" alt="" width="28" height="28">'
-            f"<strong>{name}</strong></span>"
-            f'<span class="rts-track-rail">{"".join(miles)}</span>'
-            f'<span class="rts-track-go">{esc(_lab(labels, "cta"))}</span></a>'
+            f'<div class="rts-track faction-{esc(item["key"])}">'
+            f'<a class="rts-track-id" href="{page_url(locale, item["slug"])}"><img src="{esc(crest)}" alt="" width="28" height="28">'
+            f"<strong>{name}</strong></a>"
+            f'<div class="rts-track-rail">{"".join(miles)}</div>'
+            f'<a class="rts-track-go" href="{page_url(locale, item["slug"])}">{esc(_lab(labels, "cta"))}</a></div>'
         )
     return (
         f'<div class="rts-tracks" aria-label="{esc(_ui(locale, "tracks"))}">{"".join(rows)}</div>'

@@ -103,6 +103,12 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848665974",
       "opened": "2026-12-01",
       "note": "Advance Access Skirmish/MP unit costs & HP database used to flag beta-vs-launch cost differences."
+    },
+    {
+      "source_name": "Dawn of War 4 Wiki / WikiTactics (Hotfix 1.0.5 Build 27144697 file diff, Dec 5, 2026)",
+      "url": "https://dawnofwar4.wikitactics.com/patch-notes/#27144697",
+      "opened": "2026-12-05",
+      "note": "Third-party game-file diff of Hotfix 1.0.5 omitted numbers: Litany of the Electromancer (x3->x1 vs Heavy, x10->x2 vs Vehicles/Monsters, MP impact 1->0, blast 1.3->0.5, AP 6->2), Skitarii Marshal (Servo-Skull Uplink -35%->-15%, Cantic Thrallnet -25%->-15%, Cortex -100%->-15%), and Chronomancer (Timesplitter Mantle 0.25->0.1, Autodivinator +25%->+15%). Awaiting in-game tooltip/match verification."
     }
   ],
   "counters": [

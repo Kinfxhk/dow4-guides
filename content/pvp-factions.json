@@ -355,27 +355,32 @@
         "zh-Hant": [
           "裸衝 Repulsor 或其他後期載具。前期步兵還在場上時，坦克不是全面上位替代。",
           "砲塔蓋太多。兩座 Tarantula 就吃掉一隊 Intercessors 的資源。",
-          "Outriders 當普通步兵補。他們進不了 Reserve／Relay，斷了就得手動補，否則機動就沒了。"
+          "Outriders 當普通步兵補。他們進不了 Reserve／Relay，斷了就得手動補，否則機動就沒了。",
+          "【官方 Hotfix 1.0.5】Redemptor Dreadnought、Terminator Squad 與 Eradicator Squad 已下調 Reserve 生產成本（見單位變化頁）。"
         ],
         "zh-Hans": [
           "裸冲 Repulsor 或其他后期载具。前期步兵还在场上时，坦克不是全面上位替代。",
           "炮塔盖太多。两座 Tarantula 就吃掉一队 Intercessors 的资源。",
-          "Outriders 当普通步兵补。他们进不了 Reserve／Relay，断了就得手动补，否则机动就没了。"
+          "Outriders 当普通步兵补。他们进不了 Reserve／Relay，断了就得手动补，否则机动就没了。",
+          "【官方 Hotfix 1.0.5】Redemptor Dreadnought、Terminator Squad 与 Eradicator Squad 已下调 Reserve 生产成本（见单位变化页）。"
         ],
         "en": [
           "Rushing a Repulsor or another late vehicle with no army in front of it. Late armour is not a flat upgrade over the infantry that is already winning the map.",
           "Turrets everywhere. Two Tarantulas spend about one Intercessor squad.",
-          "Treating Outriders like line infantry. They cannot use Reserve or the Relay. If they die and you do not reinforce by hand, the raid tool is gone."
+          "Treating Outriders like line infantry. They cannot use Reserve or the Relay. If they die and you do not reinforce by hand, the raid tool is gone.",
+          "[Official Hotfix 1.0.5] Reserve production costs were reduced for Redemptor Dreadnought, Terminator Squad, and Eradicator Squad (see Unit Changes)."
         ],
         "ja": [
           "前に軍隊がない Repulsor や終盤車両の速攻。終盤の装甲は、すでにマップを取っている歩兵の上位互換ではない。",
           "砲塔の置きすぎ。Tarantula 二基で Intercessors 一隊ぶんを使う。",
-          "Outriders を通常歩兵のように補充すること。Reserve にも Relay にも入れない。落ちたまま手で補わないと、襲撃手段がなくなる。"
+          "Outriders を通常歩兵のように補充すること。Reserve にも Relay にも入れない。落ちたまま手で補わないと、襲撃手段がなくなる。",
+          "【公式 Hotfix 1.0.5】Redemptor Dreadnought、Terminator Squad、Eradicator Squad の Reserve 生産コストが引き下げられた（ユニット変更を参照）。"
         ],
         "ko": [
           "앞에 군대 없이 Repulsor나 후반 차량을 급히 뽑는 것. 후반 장갑은 이미 맵을 먹는 보병의 상위 호환이 아니다.",
           "포탑을 너무 많이 짓는 것. Tarantula 두 기면 Intercessors 한 분대 값이다.",
-          "Outriders를 일반 보병처럼 보충하는 것. Reserve와 Relay에 들어가지 않는다. 죽고 손으로 안 채우면 기습 수단이 사라진다."
+          "Outriders를 일반 보병처럼 보충하는 것. Reserve와 Relay에 들어가지 않는다. 죽고 손으로 안 채우면 기습 수단이 사라진다.",
+          "【공식 Hotfix 1.0.5】Redemptor Dreadnought, Terminator Squad, Eradicator Squad의 Reserve 생산 비용이 낮아졌다(유닛 변경 참고)."
         ]
       }
     },
@@ -890,27 +895,32 @@
         "zh-Hant": [
           "Convergence 疊在一起。範圍沒有變大，Dominion 也沒有變多。",
           "復活廊推到前線。被拆不退費，召回就斷了。",
-          "砲灰升滿再送。復活回來是白板，升級和老兵都不在。"
+          "砲灰升滿再送。復活回來是白板，升級和老兵都不在。",
+          "【官方 Hotfix 1.0.5】Chronomancer 的 Timesplitter Mantle 與 Autodivinator 無敵豁免已下調，不再能配出無法擊殺的組合。"
         ],
         "zh-Hans": [
           "Convergence 叠在一起。范围没有变大，Dominion 也没有变多。",
           "复活廊推到前线。被拆不退费，召回就断了。",
-          "炮灰升满再送。复活回来是白板，升级和老兵都不在。"
+          "炮灰升满再送。复活回来是白板，升级和老兵都不在。",
+          "【官方 Hotfix 1.0.5】Chronomancer 的 Timesplitter Mantle 与 Autodivinator 无敌豁免已下调，不再能配出无法击杀的组合。"
         ],
         "en": [
           "Stacking Convergences. The Matrix does not grow, and neither does Dominion.",
           "Pushing the Gallery to the front. Destroyed, it refunds nothing, and the recalls stop.",
-          "Fully upgrading fodder before you throw it away. The revived squad comes back bare: upgrades and veterancy are gone."
+          "Fully upgrading fodder before you throw it away. The revived squad comes back bare: upgrades and veterancy are gone.",
+          "[Official Hotfix 1.0.5] Chronomancer's Timesplitter Mantle and Autodivinator Invulnerable Save values were reduced to remove unkillable attach combos."
         ],
         "ja": [
           "Convergence を重ねること。Matrix は広がらず、Dominion も増えない。",
           "復活廊を前線に出すこと。壊されても返金はなく、召還が止まる。",
-          "捨て駒を上げ切ってから捨てること。復活した分隊は裸で、強化も古参も残らない。"
+          "捨て駒を上げ切ってから捨てること。復活した分隊は裸で、強化も古参も残らない。",
+          "【公式 Hotfix 1.0.5】Chronomancer の Timesplitter Mantle と Autodivinator の Invulnerable Save が引き下げられ、不死身の合流構成が抑えられた。"
         ],
         "ko": [
           "Convergence를 겹쳐 놓는 것. Matrix는 안 넓어지고 Dominion도 안 는다.",
           "부활 회랑을 전선으로 미는 것. 부서져도 환급이 없고, 소환이 끊긴다.",
-          "포격밥을 만렙으로 올린 뒤 버리는 것. 부활한 분대는 맨몸이다. 업그레이드와 베테랑이 없다."
+          "포격밥을 만렙으로 올린 뒤 버리는 것. 부활한 분대는 맨몸이다. 업그레이드와 베테랑이 없다.",
+          "【공식 Hotfix 1.0.5】Chronomancer의 Timesplitter Mantle과 Autodivinator의 Invulnerable Save 수치가 낮아져 불사 합류 조합이 막혔다."
         ]
       }
     },
@@ -1195,27 +1205,32 @@
         "zh-Hant": [
           "狂建 50 Req 的 Cogitator Relay。+1 網絡，還脆。拉線可以，填圖不行。",
           "Datasmith 超過 2 隻，Battle Codifier I 的免費快建就沒了。",
-          "盲目量產 Kataphron Breachers，或在網絡被拆的時候還在出重車。網斷了，貴單位只是貴。"
+          "盲目量產 Kataphron Breachers，或在網絡被拆的時候還在出重車。網斷了，貴單位只是貴。",
+          "【官方 Hotfix 1.0.5】Technoarcheologist 的 Litany of the Electromancer 對載具／建築傷害大幅下調，Skitarii Marshal 減傷與免傷 bug 亦已下修。"
         ],
         "zh-Hans": [
           "狂建 50 Req 的 Cogitator Relay。+1 网络，还脆。拉线可以，填图不行。",
           "Datasmith 超过 2 只，Battle Codifier I 的免费快建就没了。",
-          "盲目量产 Kataphron Breachers，或在网络被拆的时候还在出重车。网断了，贵单位只是贵。"
+          "盲目量产 Kataphron Breachers，或在网络被拆的时候还在出重车。网断了，贵单位只是贵。",
+          "【官方 Hotfix 1.0.5】Technoarcheologist 的 Litany of the Electromancer 对载具／建筑伤害大幅下调，Skitarii Marshal 减伤与免伤 bug 亦已下修。"
         ],
         "en": [
           "Spamming 50 Req Cogitator Relays. That is +1 network on a fragile building. Bridge a gap with one. Do not tile the map.",
           "Fielding more than two Datasmiths and losing Battle Codifier I's free fast build.",
-          "Massing Kataphron Breachers, or building heavy vehicles after the network is already down. With the network gone, an expensive unit is only expensive."
+          "Massing Kataphron Breachers, or building heavy vehicles after the network is already down. With the network gone, an expensive unit is only expensive.",
+          "[Official Hotfix 1.0.5] Technoarcheologist's Litany of the Electromancer damage (especially vs Vehicles/Structures) and Skitarii Marshal damage reduction / invulnerability bugs were nerfed."
         ],
         "ja": [
           "50 Req の Cogitator Relay を乱造すること。脆い建物でネットワーク +1。隙間は繋げる。マップは埋めない。",
           "Datasmith を 2 体より多く出して、Battle Codifier I の無料高速建設を失うこと。",
-          "Kataphron Breachers の量産、またはネットワークが落ちたあとの重車両。ネットワークがなければ、高いユニットは高いだけだ。"
+          "Kataphron Breachers の量産、またはネットワークが落ちたあとの重車両。ネットワークがなければ、高いユニットは高いだけだ。",
+          "【公式 Hotfix 1.0.5】Technoarcheologist の Litany of the Electromancer（特に対車両・建造物）ダメージと Skitarii Marshal の軽減・無敵バグが弱体化・修正された。"
         ],
         "ko": [
           "50 Req Cogitator Relay를 난립하는 것. 약한 건물에 네트워크 +1. 틈은 잇는다. 맵은 채우지 않는다.",
           "Datasmith를 2기보다 많이 내서 Battle Codifier I의 무료 고속 건설을 잃는 것.",
-          "Kataphron Breachers를 대량 생산하거나, 네트워크가 끊긴 뒤에 중차량을 뽑는 것. 네트워크가 없으면 비싼 유닛은 비쌀 뿐이다."
+          "Kataphron Breachers를 대량 생산하거나, 네트워크가 끊긴 뒤에 중차량을 뽑는 것. 네트워크가 없으면 비싼 유닛은 비쌀 뿐이다.",
+          "【공식 Hotfix 1.0.5】Technoarcheologist의 Litany of the Electromancer(특히 차량·건물 대상) 피해와 Skitarii Marshal의 피해 감소 및 무적 버그가 너프·수정됐다."
         ]
       }
     }

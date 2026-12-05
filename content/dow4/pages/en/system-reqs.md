@@ -2,7 +2,7 @@
 locale: en
 slug: system-reqs
 title: System requirements
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # System requirements
@@ -42,3 +42,9 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/prepare-your-system
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Community launch-troubleshooting reports (Third-party / Unconfirmed)
+
+**[Third-party / Unconfirmed]** Multiple players on Steam Discussions report that launching *Dawn of War IV* on Windows 11 with Smart App Control enabled fails with Steam error `0x11C7` (Windows Event Viewer logs Code Integrity Event ID 3077/3089 blocking `DawnOfWar4.exe`). Not yet listed in official known issues or patch notes.
+
+Source: https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/

@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: factions
 title: 阵营
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 阵营
@@ -191,3 +191,14 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港时间）
 
 较后的官方深访若用字不同，AMA 页会把两种说法并排，并标日期。
+
+## Hotfix 1.0.5 阵营平衡同步（2026-12-05）
+
+**【官方】** Hotfix Update 1.0.5 针对 Skirmish／多人对战作出下列阵营与指挥官调整（详细对局数值记录见 [竞技 PVP 与单位变化](competitive.md)）：
+
+- **Space Marines（加强）**：下调 Redemptor Dreadnought、Terminator Squad 与 Eradicator Squad 的 Reserve 生产成本，与其他单位成本调整对齐。
+- **Adeptus Mechanicus（削弱／修正）**：Technoarcheologist 策略「Litany of the Electromancer」大幅降低伤害（对载具与建筑尤甚）；Skitarii Marshal 下调 Directed Binharic Entanglement（并修正重复套用及补回穿甲效果）与 Cantic Thrallnet 减伤幅度，并修正 Battlefield Processing Cortex 令指挥官免伤的错误。
+- **Necrons（削弱）**：Chronomancer 下调 Timesplitter Mantle 与 Autodivinator 的无敌豁免（Invulnerable Save），防止附属特定单位时无法击杀。
+- **全阵营指挥官修正**：修正指挥官与附属单位共用同一近战武器及附属状态切换武器时提升最大血量的错误。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851095567578884

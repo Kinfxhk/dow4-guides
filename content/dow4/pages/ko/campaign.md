@@ -2,7 +2,7 @@
 locale: ko
 slug: campaign
 title: 캠페인
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 캠페인
@@ -104,3 +104,9 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
 https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
+
+## 커뮤니티 캠페인 크래시 주의사항 (제3자／미확인)
+
+**【제3자／미확인】** Reddit에서 Adeptus Mechanicus 캠페인 마지막 임무 중 크래시 후 재시작하면 메인 메뉴가 사라지고 Last Stand에서 `index is out of range` 오류가 뜬다는 제보가 올라왔다. 커뮤니티 댓글의 임시 해결책은 Steam 클라우드 저장을 끄고 `Documents/Dawn of War 4` 폴더를 삭제하는 것(**커스텀 도색과 로컬 설정이 삭제되므로 반드시 백업 후 시도할 것**)이다. 공식 미확인 상태다.
+
+출처: https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/

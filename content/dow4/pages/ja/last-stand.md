@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Last Stand
@@ -70,3 +70,14 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 **公式対AMA：** 後の公式ページは、発売時5人、4勢力をカバーし、二つの Space Marine Chapter を含む、としています。AMA 当時の人数と、後の発売名簿は同じではありません。詳細は [開発者 AMA（公式 Discord、Reddit 書き起こし）](developer-ama.md)。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## コミュニティ報告の高ウェーブ・不具合情報（第三者／未確認）
+
+- **【第三者／未確認】第 16・20 ウェーブのボス**：X 投稿と第三者サイト DawnOfWar4DB の双方が、*The Crucible of Blood* 第 16 波に各プレイヤー指揮官の複製、第 20 波の最終ボスに Dark Angels の総主長 Lion El'Jonson と全勢力重装ユニットが出現すると報告している（公式表未確認）。
+- **【第三者／未確認】Adeptus Mechanicus 無ダメージ不具合**：Reddit の複数プレイヤーが Hotfix 1.0.5 後も Last Stand で AdMech の全攻撃・スキルが無ダメージになる不具合を報告（現状の回避策はゲーム再起動のみ）。
+- **【第三者／未確認】勢力ランク巻き戻し**：AdMech レベル 15 から 12 へ戻った単発報告もある（装備済みのランク 13 ボイスは維持）。
+
+出典：https://x.com/Praetorian115/status/2128777493700039078
+https://www.dawnofwar4db.com/last-stand
+https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/
+https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/

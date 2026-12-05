@@ -4153,7 +4153,7 @@ def build() -> None:
             "title": title,
             "url": url,
             "headings": headings,
-            "text": text[:12000],
+            "text": text[:20000],
             "group": group,
         }
         records.append(record)

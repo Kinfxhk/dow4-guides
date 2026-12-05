@@ -2,7 +2,7 @@
 locale: ko
 slug: factions
 title: 진영
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 진영
@@ -191,3 +191,14 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2: 2025-12-11（홍콩 시간）
 
 이후 공식 심층의 표현이 다르면, AMA 페이지가 두 문장을 날짜와 함께 나란히 둡니다.
+
+## Hotfix 1.0.5 진영 밸런스 조정 요약 (2026-12-05)
+
+**【공식】** Hotfix Update 1.0.5에서 Skirmish 및 멀티플레이어 대상으로 아래 진영·커맨더 조정이 적용됐다(전체 변경 표는 [경쟁 PvP와 유닛 변경](competitive.md) 참고):
+
+- **Space Marines (버프)**: 다른 유닛의 비용 인상에 맞춰 Redemptor Dreadnought, Terminator Squad, Eradicator Squad의 Reserve 생산 비용을 낮췄다.
+- **Adeptus Mechanicus (너프 / 수정)**: Technoarcheologist의 Stratagem 'Litany of the Electromancer' 피해량을 크게 낮췄으며(특히 차량·건물 대상), Skitarii Marshal의 Directed Binharic Entanglement(중복 적용 수정 및 방어구 관통 정상화)와 Cantic Thrallnet 피해 감소를 낮추고 Battlefield Processing Cortex의 커맨더 무적 버그를 수정했다.
+- **Necrons (너프)**: 특정 유닛 합류 시 불사가 되는 문제를 막기 위해 Chronomancer의 Timesplitter Mantle과 Autodivinator의 Invulnerable Save 수치를 낮췄다.
+- **전 진영 커맨더 수정**: 커맨더와 합류 유닛이 같은 근접 무기를 공유하던 버그와 합류 중 무기 교체 시 최대 HP가 증가하던 버그를 수정했다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851095567578884

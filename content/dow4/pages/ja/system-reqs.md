@@ -2,7 +2,7 @@
 locale: ja
 slug: system-reqs
 title: 動作環境
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # 動作環境
@@ -42,3 +42,9 @@ Deep Silver の「Prepare Your Systems」：
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## コミュニティ報告の起動トラブル情報（第三者／未確認）
+
+**【第三者／未確認】** Steam 掲示板で、Smart App Control が有効な Windows 11 環境で『Dawn of War IV』を起動すると Steam エラー `0x11C7`（イベントビューアーに Code Integrity Event ID 3077／3089 による `DawnOfWar4.exe` ブロック記録）が発生すると複数プレイヤーが報告している。公式の既知の問題には未記載。
+
+出典：https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/

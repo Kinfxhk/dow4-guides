@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: system-reqs
 title: 系統需求
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 # 系統需求
@@ -42,3 +42,9 @@ Deep Silver「Prepare Your Systems」：
 
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## 社群回報與啟動疑難（第三方／尚未確認）
+
+**【第三方／尚未確認】** Steam 討論區多名玩家回報，在啟用 Windows 11「Smart App Control（智慧型應用程式控制）」的電腦啟動《Dawn of War IV》時，會出現 Steam 錯誤 `0x11C7`（事件檢視器記錄 Code Integrity Event ID 3077／3089 封鎖 `DawnOfWar4.exe`）。官方目前尚未將此項列入已知問題或發布修正簽章，僅屬社群回報備忘。
+
+來源：https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/

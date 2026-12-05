@@ -235,11 +235,11 @@
         "https://x.com/KingRomstar/status/2128162876388979167"
       ],
       "why": {
-        "zh-Hant": "屬 Hotfix 1.0.3 上線後的單一玩家崩潰日誌回報，官方尚未確認是否為普遍模擬錯誤或將於上市前補丁修正，待後續核實。",
-        "zh-Hans": "属 Hotfix 1.0.3 上线后的单一玩家崩溃日志回报，官方尚未确认是否为普遍模拟错误或将于上市前补丁修正，待后续核实。",
-        "en": "Single-player post-Hotfix 1.0.3 crash log not yet acknowledged as a known issue or addressed in official patch notes; awaiting confirmation.",
-        "ja": "Hotfix 1.0.3 適用後の単一プレイヤーによるクラッシュ報告であり、公式の既知の問題や次期修正対象として未確認のため保留。",
-        "ko": "Hotfix 1.0.3 적용 후 단일 플레이어의 크래시 로그 제보로 공식 알려진 문제나 패치 대상 여부가 확인되지 않아 추가 확인이 필요하다."
+        "zh-Hant": "屬 Hotfix 1.0.3 上線後的單一玩家崩潰日誌回報；Hotfix 1.0.5 官方說明未提及此項，待上市後玩家實測是否仍會重現。",
+        "zh-Hans": "属 Hotfix 1.0.3 上线后的单一玩家崩溃日志回报；Hotfix 1.0.5 官方说明未提及此项，待上市后玩家实测是否仍会重现。",
+        "en": "Single-player post-Hotfix 1.0.3 crash log not listed in official known issues or Hotfix 1.0.5 patch notes; awaiting post-launch confirmation on whether it still reproduces.",
+        "ja": "Hotfix 1.0.3 適用後の単一プレイヤーによるクラッシュ報告であり、Hotfix 1.0.5 公式ノートにも記載がないため、製品版環境での再現有無を確認待ち。",
+        "ko": "Hotfix 1.0.3 적용 후 단일 플레이어의 크래시 로그 제보로 Hotfix 1.0.5 공식 노트에도 언급이 없어 정식 출시 환경 재현 여부 확인이 필요하다."
       }
     },
     {
@@ -345,11 +345,11 @@
         "https://x.com/ShibayanEnjoyer/status/2127583993394831832"
       ],
       "why": {
-        "zh-Hant": "Hotfix Update 1.0.3（2026-12-02）已宣布改善 Last Stand 與伺服器穩定性，但未點名 Connection error 32；待熱修後玩家實測確認是否徹底解決。",
-        "zh-Hans": "Hotfix Update 1.0.3（2026-12-02）已宣布改善 Last Stand 与服务器稳定性，但未点名 Connection error 32；待热修后玩家实测确认是否彻底解决。",
-        "en": "Hotfix Update 1.0.3 (2026-12-02) announced Last Stand and server stability improvements without naming Connection error 32; awaiting post-hotfix player confirmation.",
-        "ja": "Hotfix Update 1.0.3（2026-12-02）で Last Stand とサーバーの安定性改善が発表されたが Connection error 32 への言及はなく、適用後の実機確認待ち。",
-        "ko": "Hotfix Update 1.0.3(2026-12-02)에서 Last Stand 및 서버 안정성 개선이 발표됐으나 Connection error 32 언급은 없어 패치 후 실기 확인이 필요하다."
+        "zh-Hant": "Hotfix 1.0.3（2026-12-02）與 Hotfix 1.0.5（2026-12-05）已分別改善 Last Stand 穩定性與大廳載入速度，但均未點名 Connection error 32；待最新熱修後實測確認。",
+        "zh-Hans": "Hotfix 1.0.3（2026-12-02）与 Hotfix 1.0.5（2026-12-05）已分别改善 Last Stand 稳定性与大厅加载速度，但均未点名 Connection error 32；待最新热修后实测确认。",
+        "en": "Hotfix 1.0.3 (2026-12-02) and Hotfix 1.0.5 (2026-12-05) improved Last Stand stability and lobby loading without naming Connection error 32; awaiting post-1.0.5 confirmation.",
+        "ja": "Hotfix 1.0.3（2026-12-02）と Hotfix 1.0.5（2026-12-05）で Last Stand とロビーの安定性・読み込みが改善されたが Connection error 32 への言及はなく、1.0.5 後の実機確認待ち。",
+        "ko": "Hotfix 1.0.3(2026-12-02)과 Hotfix 1.0.5(2026-12-05)에서 Last Stand 안정성과 로비 로딩이 개선됐으나 Connection error 32 언급은 없어 1.0.5 이후 실기 확인이 필요하다."
       }
     },
     {

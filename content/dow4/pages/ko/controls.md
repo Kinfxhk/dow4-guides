@@ -2,7 +2,7 @@
 locale: ko
 slug: controls
 title: 조작과 단축키
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # 조작과 단축키
@@ -106,3 +106,12 @@ https://www.reddit.com/r/dawnofwar/comments/1xj58nc/dow4_seems_to_be_missing_mod
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## 출시판 커뮤니티 단축키·오류 제보 (제3자／미확인)
+
+- **【제3자／미확인】전체 선택과 구간 선택**: Reddit 댓글에서 출시 빌드 기준 `Ctrl+Shift+A`로 전체 유닛 선택이 가능하며, 유닛 바의 첫 유닛과 마지막 유닛을 `Shift` 클릭해 구간 선택할 수 있다고 보고됐다(표준 표에는 별도 미기재).
+- **【제3자／미확인】단축키 변경 제한 및 부대 지정 오류**: 표준 프리셋 변경 시 중복 지정 및 `Shift`/`Ctrl` 조합 불가로 건설 키가 `I`, `O`, `P`, `[`, `]`에 고정된다는 제보와, 숫자 키 `0–9` 부대 선택 시 기존 선택에 덧붙거나 `Ctrl` 단축키가 불안정하다는 제보도 있어 실기·패치 확인이 필요하다.
+
+출처: https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
+https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
+https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/
