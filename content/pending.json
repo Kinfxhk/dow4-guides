@@ -2,6 +2,50 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-05T11:36:00+08:00",
+      "author": "u/maximooth / Dawn of War 4 Wiki (WikiTactics)",
+      "claim": {
+        "zh-Hant": "第三方攻略站 Dawn of War 4 Wiki（WikiTactics）比對 Hotfix 1.0.5（Build 27144697）遊戲檔案後，公布官方補丁說明未列出的具體數值改動：Litany of the Electromancer 對重裝步兵倍率由 x3 降至 x1、對載具與巨獸由 x10 降至 x2、對建築為 x2，Skirmish／多人每次命中傷害由 1 降至 0、爆裂傷害由 1.3 降至 0.5、護甲穿透由 6 降至 2；Skitarii Marshal 的 Servo-Skull Uplink 減傷由 35% 降至 15%、Cantic Thrallnet 由 25% 降至 15%、Battlefield Processing Cortex 由 100% 修正為 15%、Directed Binharic Entanglement 改為 +1 護甲穿透；Chronomancer 的 Timesplitter Mantle 無敵護甲倍率由 0.25 降至 0.1、Autodivinator 無敵豁免由 +25% 降至 +15%。",
+        "zh-Hans": "第三方攻略站 Dawn of War 4 Wiki（WikiTactics）比对 Hotfix 1.0.5（Build 27144697）游戏档案后，公布官方补丁说明未列出的具体数值改动：Litany of the Electromancer 对重装步兵倍率由 x3 降至 x1、对载具与巨兽由 x10 降至 x2、对建筑为 x2，Skirmish／多人每次命中伤害由 1 降至 0、爆裂伤害由 1.3 降至 0.5、护甲穿透由 6 降至 2；Skitarii Marshal 的 Servo-Skull Uplink 减伤由 35% 降至 15%、Cantic Thrallnet 由 25% 降至 15%、Battlefield Processing Cortex 由 100% 修正为 15%、Directed Binharic Entanglement 改为 +1 护甲穿透；Chronomancer 的 Timesplitter Mantle 无敌护甲倍率由 0.25 降至 0.1、Autodivinator 无敌豁免由 +25% 降至 +15%。",
+        "en": "Third-party site Dawn of War 4 Wiki (WikiTactics) diffed Hotfix 1.0.5 (Build 27144697) game files and published exact figures omitted from official patch notes: Litany of the Electromancer multipliers dropped from x3 to x1 vs Heavy infantry, x10 to x2 vs Vehicles and Monsters (x2 vs Structures), with Skirmish/MP impact damage per tick 1 to 0, blast damage 1.3 to 0.5, and armour penetration 6 to 2; Skitarii Marshal incoming damage reduction changed on Servo-Skull Uplink (-35% to -15%), Cantic Thrallnet (-25% to -15%), Battlefield Processing Cortex (-100% to -15%), and Directed Binharic Entanglement (+1 armour penetration); Chronomancer Timesplitter Mantle invulnerability modifier 0.25 to 0.1 and Autodivinator invulnerable save +25% to +15%.",
+        "ja": "第三者サイト Dawn of War 4 Wiki（WikiTactics）が Hotfix 1.0.5（Build 27144697）のゲームファイル比較から、公式パッチノートに未記載の具体数値を公開した。Litany of the Electromancer は対重装歩兵倍率 x3→x1、対車両・モンスター x10→x2（対建造物 x2）、Skirmish／マルチの衝撃ダメージ 1→0、爆風 1.3→0.5、貫通 6→2。Skitarii Marshal は Servo-Skull Uplink 被ダメージ軽減 35%→15%、Cantic Thrallnet 25%→15%、Battlefield Processing Cortex 100%→15%、Directed Binharic Entanglement が貫通 +1。Chronomancer は Timesplitter Mantle 無敵補正 0.25→0.1、Autodivinator 無敵セーブ +25%→+15%。",
+        "ko": "제3자 사이트 Dawn of War 4 Wiki(WikiTactics)가 Hotfix 1.0.5(Build 27144697) 게임 파일 비교를 통해 공식 패치 노트에 없는 구체 수치를 공개했다. Litany of the Electromancer는 중보병 배율 x3→x1, 차량·괴수 x10→x2(건물 x2), Skirmish/멀티 틱당 충격 피해 1→0, 폭발 피해 1.3→0.5, 방어 관통 6→2로 변경. Skitarii Marshal은 Servo-Skull Uplink 피해 감소 35%→15%, Cantic Thrallnet 25%→15%, Battlefield Processing Cortex 100%→15%, Directed Binharic Entanglement 방어 관통 +1. Chronomancer는 Timesplitter Mantle 무적 배율 0.25→0.1, Autodivinator 무적 세이브 +25%→+15%로 집계됐다."
+      },
+      "urls": [
+        "https://dawnofwar4.wikitactics.com/patch-notes/#27144697",
+        "https://www.reddit.com/r/dawnofwar/comments/1ycytks/dow4_wiki_updated_for_hotfix_105_old_vs_new/"
+      ],
+      "why": {
+        "zh-Hant": "官方 Hotfix 1.0.5 公告未列出具體數值，此組數字屬第三方遊戲檔案比對結果，待實機檢視遊戲內提示與測試核實後再決定是否補入單位變化表。",
+        "zh-Hans": "官方 Hotfix 1.0.5 公告未列出具体数值，此组数字属第三方游戏档案比对结果，待实机检视游戏内提示与测试核实后再决定是否补入单位变化表。",
+        "en": "Official Hotfix 1.0.5 notes do not publish exact numbers; these values come from third-party game-file diffing and await in-game tooltip/testing verification before entering the unit-changes table.",
+        "ja": "公式の Hotfix 1.0.5 パッチノートに具体数値の記載はなく、第三者のファイル比較による集計のため、実機ツールチップ・検証後にユニット変更表への反映を判断する。",
+        "ko": "공식 Hotfix 1.0.5 공지에는 구체 수치가 기재되지 않았으며 제3자 파일 비교 결과이므로, 실기 툴팁과 테스트 확인 뒤 유닛 변경 표 반영 여부를 결정한다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-05T11:36:00+08:00",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家回報，Skirmish 地圖「Labyrinth of Steel」的起始資源收入為徵用點 155、電力 5，低於其他對戰地圖常見的 310／15，尚不確定是地圖設計或錯誤。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家回报，Skirmish 地图「Labyrinth of Steel」的起始资源收入为征用点 155、电力 5，低于其他对战地图常见的 310／15，尚不确定是地图设计或错误。",
+        "en": "A Reddit r/dawnofwar player reports that the Skirmish map 'Labyrinth of Steel' starts with 155 Requisition and 5 Power income instead of the 310/15 seen on other skirmish maps, unsure whether this is intentional or a bug.",
+        "ja": "Reddit r/dawnofwar の投稿で、Skirmish マップ「Labyrinth of Steel」の初期収入が徴用 155・電力 5 となっており、他マップの 310／15 より低く、仕様か不具合か不明と報告されている。",
+        "ko": "Reddit r/dawnofwar 게시물에서 Skirmish 맵 'Labyrinth of Steel'의 시작 수입이 징발 155·전력 5로 다른 맵의 310/15보다 낮으며, 의도된 설계인지 버그인지 불분명하다고 보고됐다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yaqe8u/possible_skirmish_map_bug_labyrinth_of_steel/"
+      ],
+      "why": {
+        "zh-Hant": "屬單一社群玩家回報的地圖資源差異，官方尚未確認為設計或已知錯誤，待實機開局核對。",
+        "zh-Hans": "属单一社区玩家回报的地图资源差异，官方尚未确认为设计或已知错误，待实机开局核对。",
+        "en": "Single-player community report of a skirmish map income discrepancy; not yet verified in-game or acknowledged as intended or a bug.",
+        "ja": "単一プレイヤーによるマップ収入差の報告であり、仕様か不具合か公式未確認のため実機確認待ち。",
+        "ko": "단일 플레이어의 맵 수입 차이 제보로 의도 여부나 버그 여부가 공식 확인되지 않아 실기 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-04T23:16:00+08:00",
       "author": "u/Donmcglass",
       "claim": {
