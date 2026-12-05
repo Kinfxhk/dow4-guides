@@ -2,6 +2,49 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-05T23:57:00+08:00",
+      "author": "SilvaTF",
+      "claim": {
+        "zh-Hant": "Steam 討論區多名玩家回報，在啟用 Smart App Control 的 Windows 11 系統啟動《Dawn of War IV》時，會出現 Steam 錯誤 0x11C7（「An application control policy has blocked this file」），Windows 事件檢視器顯示 Code Integrity Event ID 3077／3089 封鎖了 DawnOfWar4.exe。",
+        "zh-Hans": "Steam 讨论区多名玩家回报，在启用 Smart App Control 的 Windows 11 系统启动《Dawn of War IV》时，会出现 Steam 错误 0x11C7（「An application control policy has blocked this file」），Windows 事件查看器显示 Code Integrity Event ID 3077／3089 封锁了 DawnOfWar4.exe。",
+        "en": "Multiple Steam Discussions players report that launching Dawn of War IV on Windows 11 with Smart App Control enabled fails with Steam error 0x11C7 ('An application control policy has blocked this file'), with Windows Event Viewer logging Code Integrity Event ID 3077/3089 blocking DawnOfWar4.exe.",
+        "ja": "Steam 掲示板で、Smart App Control が有効な Windows 11 環境で『Dawn of War IV』を起動すると Steam エラー 0x11C7（「An application control policy has blocked this file」）が発生し、Windows イベントビューアーに Code Integrity Event ID 3077／3089 による DawnOfWar4.exe のブロックが記録されると報告されている。",
+        "ko": "Steam 토론장에서 Smart App Control이 켜진 Windows 11 환경에서 『Dawn of War IV』 실행 시 Steam 오류 0x11C7('An application control policy has blocked this file')이 발생하며, Windows 이벤트 뷰어에 Code Integrity Event ID 3077/3089로 DawnOfWar4.exe 차단이 기록된다는 제보가 이어졌다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報的 Windows 11 Smart App Control 啟動封鎖錯誤，官方尚未列入已知問題或更新說明，待官方數位簽章修正或正式回應。",
+        "zh-Hans": "属社区回报的 Windows 11 Smart App Control 启动封锁错误，官方尚未列入已知问题或更新说明，待官方数字签名修正或正式回应。",
+        "en": "Community-reported Windows 11 Smart App Control launch block not yet listed in official known issues or patch notes; awaiting official signing fix or acknowledgement.",
+        "ja": "コミュニティ発の Windows 11 Smart App Control による起動ブロック報告であり、公式の既知の問題やパッチノートに未記載のため確認待ち。",
+        "ko": "커뮤니티에서 제보된 Windows 11 Smart App Control 실행 차단 문제로 공식 알려진 문제나 패치 노트에 미등재되어 확인이 필요하다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-05T23:57:00+08:00",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家回報，按下數字鍵 0–9 切換編隊（control groups）時，有時會把編隊加入目前選取而非取代原選取，且部分既有的 Ctrl 組合熱鍵亦未能正常觸發。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家回报，按下数字键 0–9 切换编队（control groups）时，有时会把编队加入当前选取而非取代原选取，且部分既有的 Ctrl 组合热键亦未能正常触发。",
+        "en": "A Reddit r/dawnofwar player reports that pressing 0–9 to select control groups sometimes appends the group to the current selection instead of replacing it, and existing Ctrl modifier hotkeys also fail to trigger reliably.",
+        "ja": "Reddit r/dawnofwar の投稿で、数字キー 0–9 でコントロールグループを呼び出す際に現在の選択を置き換えず追加してしまう場合があり、既存の Ctrl 組み合わせホットキーも正常に動作しないと報告されている。",
+        "ko": "Reddit r/dawnofwar 게시물에서 숫자 키 0–9로 부대 지정(control group)을 선택할 때 기존 선택을 대체하지 않고 덧붙는 경우가 있으며, 기존 Ctrl 조합 단축키도 정상 작동하지 않는다고 보고됐다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/"
+      ],
+      "why": {
+        "zh-Hant": "屬社群回報的編隊選取與 Ctrl 熱鍵異常，尚未實機重現或見於官方已知問題，待核實後再決定是否補入操作與熱鍵頁。",
+        "zh-Hans": "属社区回报的编队选取与 Ctrl 热键异常，尚未实机重现或见于官方已知问题，待核实后再决定是否补入操作与热键页。",
+        "en": "Community-reported control-group selection and Ctrl-hotkey bug not yet reproduced in-game or acknowledged officially; awaiting verification before updating Controls & Hotkeys.",
+        "ja": "コミュニティ発のコントロールグループ選択および Ctrl ホットキー不具合の報告であり、実機検証・公式確認前のため保留。",
+        "ko": "커뮤니티에서 제보된 부대 지정 선택 및 Ctrl 단축키 오류로 실기 재현 및 공식 확인 전까지 보류한다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-05T17:47:00+08:00",
       "author": "u/TheMightySweetRoll / u/LightPulsar",
       "claim": {

@@ -9,20 +9,20 @@ updated: 2026-12-05
 
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
-数値は変動します。以下は 2026-12-05 17:47（香港時間）時点で確認した記録です。通常版は 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）に世界解禁済みで、Steam ユーザー評価は Commander Edition の早期解除プレイヤーと通常版プレイヤーの両方を含みます。
+数値は変動します。以下は 2026-12-05 23:57（香港時間）時点で確認した記録です。通常版は 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）に世界解禁済みで、Steam ユーザー評価は Commander Edition の早期解除プレイヤーと通常版プレイヤーの両方を含みます。
 
 ## 一覧
 
 | 媒体 | 点数または評 | 日付 |
 |---|---|---|
-| Steam | Very Positive。4,686件中82%が好評（2026-12-05 17:47 ストア記録）。SteamDB は発売当日の最大同時接続 69,232 人を報道 | 2026-12-05 |
+| Steam | Very Positive。4,819件中82%が好評（2026-12-05 23:57 ストア記録）。SteamDB は発売当日の最大同時接続 69,232 人を報道 | 2026-12-05 |
 | IGN | 9／10（Editors' Choice） | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性。OpenCritic は 4.5／5 | 2026-11-30 |
 | TechRadar | 定性。「華麗な復活」と評し、導入支援と戦闘を評価 | 2026-11-30 |
 | PC Games | 同誌にとって今年最高の RTS。数字の点数なし | 2026-11-30 |
 | OpenCritic | Top Critic Average 85（データ 84.78）。42 件（Top Critic 24 件）。メインページ推薦 88%（データ 88.10%）。93 パーセンタイル | 2026-12-05 |
-| Metacritic | Metascore 84（Generally Favorable）。PC 批評 50 件：47 好評／94%、3 混合／6%、0 否定。ユーザースコア 8.9／10（Generally Favorable、20 件：17 好評、2 混合、1 否定） | 2026-12-05 |
+| Metacritic | Metascore 84（Generally Favorable）。PC 批評採点 50 件（掲載 51 件：47 好評／94%、3 混合／6%、0 否定）。ユーザースコア 8.9／10（Generally Favorable、ユーザー頁 28 件：24 好評、3 混合、1 否定；主頁表示 27 件） | 2026-12-05 |
 
 ## Steam（ストア表示と早期アクセス記録）
 
@@ -30,7 +30,7 @@ updated: 2026-12-05
 
 出典：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【第三者】** SteamDB（2026-12-04 04:35 香港時間）は、12 月 3 日の世界同時発売当日に Steam 最大同時接続プレイヤー数が **69,232 人**に達し、Commander Edition 早期解除期間の 42,992 人を更新し、2017 年の Dawn of War III（25,676 人）と 2025 年の Definitive Edition（18,262 人）を上回ったと報じました。2026-12-05 17:47 香港時間確認時点で、Steam ストアページは Very Positive を表示し、4,686 件のユーザー評価のうち 82% が好評です。
+**【第三者】** SteamDB（2026-12-04 04:35 香港時間）は、12 月 3 日の世界同時発売当日に Steam 最大同時接続プレイヤー数が **69,232 人**に達し、Commander Edition 早期解除期間の 42,992 人を更新し、2017 年の Dawn of War III（25,676 人）と 2025 年の Definitive Edition（18,262 人）を上回ったと報じました。2026-12-05 23:57 香港時間確認時点で、Steam ストアページは Very Positive を表示し、4,819 件のユーザー評価のうち 82% が好評です。
 
 出典：https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -63,12 +63,12 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 集計サイト
 
-**【第三者】** OpenCritic（2026-12-05 17:47 香港時間確認）：Top Critic Average は **85**（ページ内データ 84.78）を維持し、収録レビューは **42 件**（うち Top Critic 24 件）。メインページの Critics Recommend は **88%**、ページ内データは 88.10%。レビュー一覧ページでは **93 パーセンタイル**を維持し、Player Rating は 7／20（20 件で表示）。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。
+**【第三者】** OpenCritic（2026-12-05 23:57 香港時間確認）：Top Critic Average は **85**（ページ内データ 84.78）を維持し、収録レビューは **42 件**（うち Top Critic 24 件）。メインページの Critics Recommend は **88%**、ページ内データは 88.10%。レビュー一覧ページでは **93 パーセンタイル**を維持し、Player Rating は 7／20（20 件で表示）。ページ上部の発売日はまだ誤って Sep 17, 2026 のままです。
 
 出典：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三者】** Metacritic の PC レビューページ（2026-12-05 17:47 香港時間確認）は **Metascore 84**（Generally Favorable）を維持し、批評採点は **50 件**（47 件が好評／94%、3 件が混合／6%、否定は 0 件）に増加。見える点数には Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60 が含まれる。ユーザースコアは **20 件**の評価に基づき **8.9／10**（Generally Favorable：好評 17 件、混合 2 件、否定 1 件）へ上昇した。
+**【第三者】** Metacritic の PC レビューページ（2026-12-05 23:57 香港時間確認）は **Metascore 84**（Generally Favorable）を維持し、批評採点は **50 件**（掲載 51 件：47 件が好評／94%、3 件が混合／6%、否定は 0 件）。見える点数には Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60 が含まれる。ユーザースコアは **8.9／10**（Generally Favorable）を維持し、ユーザー評価頁は **28 件**（好評 24 件／86%、混合 3 件／11%、否定 1 件／4%；主頁表示は 27 件）。
 
 出典：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
