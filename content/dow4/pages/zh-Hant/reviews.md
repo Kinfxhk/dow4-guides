@@ -9,7 +9,7 @@ updated: 2026-12-06
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是非官方粉絲攻略，聲明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-數字會變。下面是截至 2026-12-06 09:00（香港時間）核對到的記錄。標準版已於 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）全球解鎖，Steam 玩家評價現階段同時包含 Commander Edition 早解鎖與標準版玩家。
+數字會變。下面是截至 2026-12-06 18:45（香港時間）核對到的記錄。Steam 與 OpenCritic 兩節仍是當日 09:00 的核對；Metacritic 於 18:45 重核。標準版已於 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）全球解鎖，Steam 玩家評價現階段同時包含 Commander Edition 早解鎖與標準版玩家。
 
 ## 一覽
 
@@ -22,7 +22,7 @@ updated: 2026-12-06
 | TechRadar | 定性；稱「光榮回歸」並讚新手引導與戰鬥 | 2026-11-30 |
 | PC Games | 該站稱為本年度最佳 RTS，無數字分 | 2026-11-30 |
 | OpenCritic | Top Critic Average 85（數據 84.78）；42 則評論（Top Critic 24 則）；主頁推薦 88%（數據 88.10%）；第 93 百分位 | 2026-12-06 |
-| Metacritic | Metascore 84（Generally Favorable）；50 則計分 PC 評論（列表 51 則：47 正面／94%、3 混合／6%、0 負面）；玩家評分 9.0／10（Universal Acclaim，主頁 37 則：32 正面／86%、4 混合／11%、1 負面／3%） | 2026-12-06 |
+| Metacritic | Metascore 84（Generally Favorable）；50 則計分 PC 評論（列表 51 則：47 正面／94%、3 混合／6%、0 負面）；玩家評分 8.8／10（Generally Favorable，主頁摘要 43 則：37 正面／86%、4 混合／9%、2 負面／5%） | 2026-12-06 |
 
 ## Steam（官方商店與早解鎖紀錄）
 
@@ -68,7 +68,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 來源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 評論頁（2026-12-06 09:00 香港時間核對）維持 **Metascore 84**（Generally Favorable），計分維持 **50 則**（列表顯示 51 則）：47 則正面／94%、3 則混合／6%、0 則負面。可見評分包括 Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60。玩家評分升至 **9.0／10**（Universal Acclaim），主頁顯示 **37 則**評分（32 則正面／86%、4 則混合／11%、1 則負面／3%）。
+**【第三方】** Metacritic PC 評論頁（2026-12-06 18:45 香港時間重核）維持 **Metascore 84**（Generally Favorable），計分維持 **50 則**（列表顯示 51 則）：47 則正面／94%、3 則混合／6%、0 則負面。可見評分包括 Eurogamer Germany 100、Destructoid 85（2026-12-02）、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60。主頁玩家評分摘要降至 **8.8／10**（Generally Favorable），**43 則**（37 則正面／86%、4 則混合／9%、2 則負面／5%）。百分比由這 43 則的正、混、負則數四捨五入，不是頁面另印的一組百分比。
 
 來源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/

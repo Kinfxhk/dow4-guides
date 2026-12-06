@@ -48,3 +48,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 **【第三者／未確認】** Steam 掲示板で、Smart App Control が有効な Windows 11 環境で『Dawn of War IV』を起動すると Steam エラー `0x11C7`（イベントビューアーに Code Integrity Event ID 3077／3089 による `DawnOfWar4.exe` ブロック記録）が発生すると複数プレイヤーが報告している。公式の既知の問題には未記載。
 
 出典：https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
+
+**【第三者／未確認】** GTX 1080 Ti または 10 系 GPU の複数プレイヤーが、Necrons のユニットや演出が出るとゲームがフリーズし、音声が引っかかり、応答なしまたはデスクトップへ落ちると報告している。Archangel はバージョン 1.0.4（2026_11_delivery_day1）で、普段は 60 fps を維持し、スクリプトの Necron イベントでのみ落ち、Player.log 末尾に `d3d11: failed to create buffer`（`0x887A0005`）が繰り返されると書いた。画質を下げ、ファイル検証をし、Smart App Control を切っても直らず、Hardûn も同じだと返信している。別スレでは Commander（GTX 1080 Ti）が Necrons 対戦の第 4 から 5 波付近だけで落ちると書き、Titan of helldriver issues は AdMech 戦は最後まで進み、Necrons、Last Stand の Necron ウェーブ、Chronomancer では落ち、Ork キャンペーンの約 6 割では起きなかったと書いている。TMiR は 10 系カードで 10 回中 8 回、テック完了の約 5 秒以内に落ちたとしている。コメントの Seren は DXVK 2.4.1 の `d3d11.dll` と `dxgi.dll` をゲームフォルダに置くと自分の Necron フリーズは消えたと書き、Commander はその返信を解決策にしたが、それが効いたのか V-Sync を切ったのが効いたのかは分からないと書いている。公式の最低 GPU は GTX 1660 で、10 系は公開された最低要件に含まれない。Hotfix 1.0.5 の説明にもこの件はない。当サイトは実機未確認であり、第三者 DLL を公式の修正とは扱わない。
+
+出典：https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
+https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/

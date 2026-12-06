@@ -9,7 +9,7 @@ updated: 2026-12-06
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect what the pages showed through 2026-12-06 09:00 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
+Figures change. The notes below reflect checks through 2026-12-06 18:45 (Hong Kong time). The Steam and OpenCritic sections are still the 09:00 check; Metacritic was rechecked at 18:45. The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
 
 ## At a glance
 
@@ -22,7 +22,7 @@ Figures change. The notes below reflect what the pages showed through 2026-12-06
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
 | OpenCritic | Top Critic Average 85 (data 84.78); 42 reviews (24 Top Critic); main-page recommend 88% (data 88.10%); 93rd percentile | 2026-12-06 |
-| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 9.0/10 (Universal Acclaim, 37 ratings: 32 positive / 86%, 4 mixed / 11%, 1 negative / 3%) | 2026-12-06 |
+| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 8.8/10 (Generally Favorable, main-page summary 43 ratings: 37 positive / 86%, 4 mixed / 9%, 2 negative / 5%) | 2026-12-06 |
 
 ## Steam (store display & early-access milestone)
 
@@ -68,7 +68,7 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**[Third-party]** Metacritic's PC reviews page (checked 2026-12-06 09:00 HKT) holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The User Score is now **9.0/10** (Universal Acclaim), based on **37 ratings** on the main page (32 positive / 86%, 4 mixed / 11%, 1 negative / 3%).
+**[Third-party]** Metacritic's PC reviews page (rechecked 2026-12-06 18:45 HKT) holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The main-page User Score summary is now **8.8/10** (Generally Favorable), from **43 ratings** (37 positive / 86%, 4 mixed / 9%, 2 negative / 5%). Those percentages are rounded from the 43-rating positive, mixed, and negative counts, not a separate percentage line printed on the page.
 
 Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/

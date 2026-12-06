@@ -2,6 +2,50 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-06T18:45:00+08:00",
+      "author": "insaneruffles",
+      "claim": {
+        "zh-Hant": "Reddit r/dawnofwar 玩家 insaneruffles 稱，在任務中途手動存檔後重新載入，會回到該關最開始，而不是存檔點。帖內沒有其他人複測。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家 insaneruffles 称，在任务中途手动存档后重新载入，会回到该关最开始，而不是存档点。帖内没有其他人复测。",
+        "en": "Reddit r/dawnofwar player insaneruffles says a manual save made mid-mission reloads at the very start of the mission instead of the save point. No one else in the thread retested it.",
+        "ja": "Reddit r/dawnofwar の insaneruffles は、任務の途中で手動セーブしたあと読み込むと、セーブ地点ではなくその任務の最初に戻ると書いている。スレ内に再検証した人はいない。",
+        "ko": "Reddit r/dawnofwar의 insaneruffles는 임무 중간에 수동 저장한 뒤 불러오면 저장 지점이 아니라 그 임무의 맨 처음으로 돌아간다고 적었다. 글에 재확인한 사람은 없다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家回報的戰役中途存檔無效，沒有第二來源或解法；不寫成戰役頁已確認問題。",
+        "zh-Hans": "单一玩家回报的战役中途存档无效，没有第二来源或解法；不写成战役页已确认问题。",
+        "en": "Single-player report of a mid-mission manual save that does not restore the save point, with no second source or workaround; not written as a confirmed campaign issue.",
+        "ja": "任務途中の手動セーブが地点を復元しないという単一プレイヤー報告であり、第二出典も回避策もないため、キャンペーン頁の確定問題にはしない。",
+        "ko": "임무 중 수동 저장이 저장 지점을 복원하지 않는다는 단일 플레이어 제보이며, 두 번째 출처나 우회법이 없어 캠페인 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-06T18:45:00+08:00",
+      "author": "Valyris",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 Valyris 稱，戰役開場登艦過場會隨機轉黑並維持黑畫面，但仍聽得到聲音，不是崩潰；跳過後進入第一關畫面會回來，任務中又會不定時轉黑。電腦沒有凍結，可以 Alt-Tab，畫面有時會自己回來。作者稱已更新顯卡驅動、驗證遊戲檔案、檢查接線、確認使用獨立顯卡，並以系統管理員執行；其他遊戲（包括 Dawn of War 2）沒有同樣問題。帖內沒有其他人複測。",
+        "zh-Hans": "Reddit 玩家 Valyris 称，战役开场登舰过场会随机转黑并维持黑画面，但仍听得到声音，不是崩溃；跳过后进入第一关画面会回来，任务中又会不定时转黑。电脑没有冻结，可以 Alt-Tab，画面有时会自己回来。作者称已更新显卡驱动、验证游戏档案、检查接线、确认使用独立显卡，并以系统管理员运行；其他游戏（包括 Dawn of War 2）没有同样问题。帖内没有其他人复测。",
+        "en": "Reddit player Valyris says the opening campaign boarding cutscene randomly goes black and stays black while the audio continues, so it is not a crash. After skipping into the first mission the picture returns, then goes black again at unpredictable times. The PC is not frozen, Alt-Tab works, and the picture sometimes comes back on its own. The author says they updated the GPU driver, verified game files, checked cables, confirmed the discrete GPU was in use, and ran as administrator; other games, including Dawn of War 2, do not do this. No one else in the thread retested it.",
+        "ja": "Reddit の Valyris は、キャンペーン冒頭の乗船カットシーンがランダムに黒画面のままになり、音声は続くのでクラッシュではないと書いている。スキップして最初の任務に入ると映像は戻り、任務中にまた不定時で黒くなる。PC は固まらず Alt-Tab でき、映像が自ら戻ることもある。作者は GPU ドライバ更新、ファイル検証、配線確認、単体 GPU 使用の確認、管理者実行を試したが、Dawn of War 2 を含む他のゲームでは起きないとしている。スレ内に再検証した人はいない。",
+        "ko": "Reddit의 Valyris는 캠페인 시작 승선 컷신이 무작위로 검은 화면이 된 채 유지되지만 소리는 들려 크래시는 아니라고 했다. 건너뛰고 첫 임무에 들어가면 화면이 돌아왔다가 임무 중 다시 불규칙하게 검게 변한다. PC는 멈추지 않고 Alt-Tab이 되며 화면이 스스로 돌아오기도 한다. 작성자는 GPU 드라이버 업데이트, 파일 검증, 케이블 확인, 외장 GPU 사용 확인, 관리자 실행을 했고 Dawn of War 2를 포함한 다른 게임에서는 같은 문제가 없다고 했다. 글에 재확인한 사람은 없다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ye22y6/dawn_of_war_4_black_screen_game_still_runs_though/"
+      ],
+      "why": {
+        "zh-Hant": "與既有的「畫面轉黑、音樂仍在、只能重開電腦」不是同一描述；這則寫遊戲仍在跑、可以 Alt-Tab、畫面有時回來。單一玩家，無解法，不寫成系統需求頁已確認避坑。",
+        "zh-Hans": "与既有的「画面转黑、音乐仍在、只能重启电脑」不是同一描述；这则写游戏仍在跑、可以 Alt-Tab、画面有时回来。单一玩家，无解法，不写成系统需求页已确认避坑。",
+        "en": "Distinct from the existing report of a black screen with music continuing that required a PC restart. This one says the game keeps running, Alt-Tab works, and the picture sometimes returns. Single player, no workaround, so it is not written as a confirmed system-requirements fix.",
+        "ja": "既存の「画面が黒くなり音楽だけ続き、PC 再起動しか効かない」報告とは別記述。こちらはゲームが動き続け、Alt-Tab でき、映像が戻ることもある。単一プレイヤーで回避策がないため、システム要件頁の確定対処にはしない。",
+        "ko": "기존 '화면이 검게 변하고 음악만 이어지며 PC 재시작만 된다'는 제보와는 다른 서술이다. 이번 제보는 게임이 계속 돌고 Alt-Tab이 되며 화면이 돌아오기도 한다. 단일 플레이어이고 우회법이 없어 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-06T12:31:00+08:00",
       "author": "amills1 / ROFLES",
       "claim": {
