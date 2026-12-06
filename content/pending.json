@@ -3,28 +3,6 @@
     {
       "bucket": "verify",
       "at": "2026-12-06T18:45:00+08:00",
-      "author": "insaneruffles",
-      "claim": {
-        "zh-Hant": "Reddit r/dawnofwar 玩家 insaneruffles 稱，在任務中途手動存檔後重新載入，會回到該關最開始，而不是存檔點。帖內沒有其他人複測。",
-        "zh-Hans": "Reddit r/dawnofwar 玩家 insaneruffles 称，在任务中途手动存档后重新载入，会回到该关最开始，而不是存档点。帖内没有其他人复测。",
-        "en": "Reddit r/dawnofwar player insaneruffles says a manual save made mid-mission reloads at the very start of the mission instead of the save point. No one else in the thread retested it.",
-        "ja": "Reddit r/dawnofwar の insaneruffles は、任務の途中で手動セーブしたあと読み込むと、セーブ地点ではなくその任務の最初に戻ると書いている。スレ内に再検証した人はいない。",
-        "ko": "Reddit r/dawnofwar의 insaneruffles는 임무 중간에 수동 저장한 뒤 불러오면 저장 지점이 아니라 그 임무의 맨 처음으로 돌아간다고 적었다. 글에 재확인한 사람은 없다."
-      },
-      "urls": [
-        "https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/"
-      ],
-      "why": {
-        "zh-Hant": "單一玩家回報的戰役中途存檔無效，沒有第二來源或解法；不寫成戰役頁已確認問題。",
-        "zh-Hans": "单一玩家回报的战役中途存档无效，没有第二来源或解法；不写成战役页已确认问题。",
-        "en": "Single-player report of a mid-mission manual save that does not restore the save point, with no second source or workaround; not written as a confirmed campaign issue.",
-        "ja": "任務途中の手動セーブが地点を復元しないという単一プレイヤー報告であり、第二出典も回避策もないため、キャンペーン頁の確定問題にはしない。",
-        "ko": "임무 중 수동 저장이 저장 지점을 복원하지 않는다는 단일 플레이어 제보이며, 두 번째 출처나 우회법이 없어 캠페인 페이지의 확정 문제로 쓰지 않는다."
-      }
-    },
-    {
-      "bucket": "verify",
-      "at": "2026-12-06T18:45:00+08:00",
       "author": "Valyris",
       "claim": {
         "zh-Hant": "Reddit 玩家 Valyris 稱，戰役開場登艦過場會隨機轉黑並維持黑畫面，但仍聽得到聲音，不是崩潰；跳過後進入第一關畫面會回來，任務中又會不定時轉黑。電腦沒有凍結，可以 Alt-Tab，畫面有時會自己回來。作者稱已更新顯卡驅動、驗證遊戲檔案、檢查接線、確認使用獨立顯卡，並以系統管理員執行；其他遊戲（包括 Dawn of War 2）沒有同樣問題。帖內沒有其他人複測。",

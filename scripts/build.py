@@ -5117,7 +5117,8 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "當時的回答：" in ama
     assert "Ork 深訪寫" in ama
     reviews_hant = (DIST / "zh-Hant" / "reviews" / "index.html").read_text(encoding="utf-8")
-    assert "頁首發行日仍誤標" in reviews_hant
+    # Live aggregator wording (scores, dates) must not be pinned here.
+    assert "opencritic.com/game/20785" in reviews_hant
     equip = (DIST / "zh-Hant" / "archive" / "equipment" / "index.html").read_text(encoding="utf-8")
     assert re.search(
         r"完整表見原文\s*<a class=\"cite\"[^>]*>\(\d+\)</a>。數字以該頁為準",

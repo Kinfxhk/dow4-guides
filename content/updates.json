@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "at": "2026-12-07T00:59:00+08:00",
+      "category": "story",
+      "slug": "campaign",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "在戰役頁以【第三方／尚未確認】補上中途手動存檔與自動存檔重載回到關卡開頭的多則 Reddit 與 Steam 回報，並註明 F5 可用只是一位玩家的說法，不是本站核實的解法。",
+        "zh-Hans": "在战役页以【第三方／尚未确认】补上中途手动存档与自动存档重载回到关卡开头的多则 Reddit 与 Steam 回报，并注明 F5 可用只是一位玩家的说法，不是本站核实的解法。",
+        "en": "Added a [Third-party / Unconfirmed] note on Campaign for Reddit and Steam reports that mid-mission manual saves and an autosave reload at the mission start, and noted that the F5 claim is one player only, not a fix checked here.",
+        "ja": "キャンペーン頁に、任務途中の手動セーブとオートセーブの読み込みが任務の最初に戻るという Reddit と Steam の複数報告を【第三者／未確認】で追記し、F5 が使えるという話は一人の主張で、本サイトが確認した対処ではないと記した。",
+        "ko": "캠페인 페이지에 임무 중 수동 저장과 자동 저장을 불러오면 임무 처음으로 돌아간다는 Reddit·Steam 제보 여러 건을 【제3자／미확인】으로 추가하고, F5가 된다는 말은 한 플레이어의 주장이며 이 사이트가 확인한 해결책이 아니라고 적었다."
+      }
+    },
+    {
+      "at": "2026-12-07T00:59:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核 Metacritic：Metascore 維持 84（計分 50 則／列表 51 則）。主頁玩家評分摘要降至 8.7／10（Generally Favorable，47 則：頁印 40 正面／85%、4 混合／9%、3 負面／6%）。OpenCritic 主分數仍是 85，收錄增至 43 則，推薦數據改為 88.37%，頁首日期現為 12 月 3 日。",
+        "zh-Hans": "重核 Metacritic：Metascore 维持 84（计分 50 则／列表 51 则）。主页玩家评分摘要降至 8.7／10（Generally Favorable，47 则：页印 40 正面／85%、4 混合／9%、3 负面／6%）。OpenCritic 主分数仍是 85，收录增至 43 则，推荐数据改为 88.37%，页首日期现为 12 月 3 日。",
+        "en": "Rechecked Metacritic: Metascore still 84 (50 scored / 51 listed). The main-page User Score summary is now 8.7/10 (Generally Favorable, 47 ratings: page prints 40 positive / 85%, 4 mixed / 9%, 3 negative / 6%). OpenCritic's displayed score is still 85, the review count is now 43, the recommend data is 88.37%, and the header date is now 3 December.",
+        "ja": "Metacritic を再確認。Metascore は 84（採点 50 件／掲載 51 件）のまま。主頁のユーザースコア要約は 8.7／10（Generally Favorable、47 件：ページ印字は好評 40／85%、混合 4／9%、否定 3／6%）。OpenCritic の表示点は 85 のまま、収録は 43 件、推薦データは 88.37%、ページ上部の日付は 12 月 3 日。",
+        "ko": "Metacritic을 다시 확인했다. Metascore는 84(반영 50건/목록 51건)를 유지한다. 메인 페이지 사용자 점수 요약은 8.7/10(Generally Favorable, 47건: 페이지 인쇄 긍정 40/85%, 혼합 4/9%, 부정 3/6%)이다. OpenCritic 표시 점수는 85를 유지하고 수록은 43건, 추천 데이터는 88.37%, 상단 날짜는 12월 3일이다."
+      }
+    },
+    {
+      "at": "2026-12-07T00:59:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單移走中途手動存檔一則，因為已有多名玩家複測，改寫進戰役頁的【第三方／尚未確認】提醒。",
+        "zh-Hans": "待核实清单移走中途手动存档一则，因为已有多名玩家复测，改写进战役页的【第三方／尚未确认】提醒。",
+        "en": "Moved the mid-mission manual-save lead out of the unconfirmed inbox after several players retested it, and wrote it on Campaign as a [Third-party / Unconfirmed] warning.",
+        "ja": "任務途中の手動セーブ報告は複数プレイヤーの再検証が付いたため未確認リストから外し、キャンペーン頁の【第三者／未確認】注意へ移した。",
+        "ko": "임무 중 수동 저장 제보는 여러 플레이어가 재확인했으므로 미확인 목록에서 빼고, 캠페인 페이지의 【제3자／미확인】 주의로 옮겼다."
+      }
+    },
+    {
       "at": "2026-12-06T18:45:00+08:00",
       "category": "reference",
       "slug": "system-reqs",

@@ -2,14 +2,14 @@
 locale: ko
 slug: reviews
 title: 리뷰와 평가
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 리뷰와 평가
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
-숫자는 변합니다. 아래는 2026-12-06 18:45（홍콩 시간）까지 확인한 기록입니다. Steam과 OpenCritic 절은 당일 09:00 확인 그대로이며, Metacritic은 18:45에 다시 확인했습니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
+숫자는 변합니다. 아래는 2026-12-07 00:59（홍콩 시간）까지 확인한 기록입니다. Steam 절은 2026-12-06 09:00 확인 그대로이며, OpenCritic과 Metacritic은 00:59에 다시 확인했습니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
 
 ## 한눈에 보기
 
@@ -21,8 +21,8 @@ updated: 2026-12-06
 | GamesRadar+ | 정성 평가. OpenCritic은 4.5／5 | 2026-11-30 |
 | TechRadar | 정성 평가. 시리즈의 화려한 귀환이라 평하며 입문 지원과 전투를 호평 | 2026-11-30 |
 | PC Games | 그 매체 기준으로 올해 최고의 RTS. 숫자 점수 없음 | 2026-11-30 |
-| OpenCritic | Top Critic Average 85（데이터 84.78）. 42건（Top Critic 24건）. 메인 페이지 추천 88%（데이터 88.10%）. 93번째 백분위 | 2026-12-06 |
-| Metacritic | Metascore 84（Generally Favorable）. PC 평론 반영 50건（목록 51건: 47 긍정／94%, 3 혼합／6%, 0 부정）. 사용자 점수 8.8／10（Generally Favorable, 메인 요약 43건: 37 긍정／86%, 4 혼합／9%, 2 부정／5%） | 2026-12-06 |
+| OpenCritic | Top Critic Average 85（데이터 84.78）. 43건（Top Critic 24건）. 메인 페이지 추천 88%（데이터 88.37%）. 93번째 백분위 | 2026-12-07 |
+| Metacritic | Metascore 84（Generally Favorable）. PC 평론 반영 50건（목록 51건: 47 긍정／94%, 3 혼합／6%, 0 부정）. 사용자 점수 8.7／10（Generally Favorable, 메인 47건: 40 긍정／페이지 인쇄 85%, 4 혼합／페이지 인쇄 9%, 3 부정／페이지 인쇄 6%） | 2026-12-07 |
 
 ## Steam（상점 표시 및 조기 해금 기록）
 
@@ -63,12 +63,12 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 집계 사이트
 
-**【제3자】** OpenCritic（2026-12-06 09:00 홍콩 시간 확인）: Top Critic Average는 **85**（페이지 데이터 84.78）를 유지하며 수록 리뷰는 **42건**（그중 Top Critic 24건）입니다. 메인 페이지 Critics Recommend는 **88%**, 페이지 데이터는 88.10%입니다. 리뷰 목록 페이지에서는 **93번째 백분위**를 유지하며, Player Rating은 7／20（20건 이상 시 표시）입니다. 페이지 상단 출시일은 여전히 잘못된 Sep 17, 2026입니다.
+**【제3자】** OpenCritic（2026-12-07 00:59 홍콩 시간 확인）: Top Critic Average는 **85**（페이지 데이터 84.78）를 유지하고 수록 리뷰는 **43건**（그중 Top Critic은 24건. 09:00 확인 때는 42건）이다. 메인 페이지 Critics Recommend는 **88%**를 유지하고, 페이지 데이터는 88.10%에서 88.37%로 바뀌었다. 리뷰 목록 페이지는 **93번째 백분위**를 유지하며, Player Rating은 7／20（20건 이상 시 표시）이다. 페이지 상단 출시일은 이제 Dec 3, 2026이며, 이전에 잘못 적혀 있던 Sep 17, 2026은 페이지에 없다.
 
 출처: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【제3자】** Metacritic PC 리뷰 페이지（2026-12-06 18:45 홍콩 시간 재확인）는 **Metascore 84**（Generally Favorable）를 유지하며 평론 반영 수는 **50건**（목록 51건: 47건 긍정／94%, 3건 혼합／6%, 부정 0건）입니다. 보이는 점수에는 Eurogamer Germany 100, Destructoid 85（2026-12-02）, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, GRYOnline.pl 60이 포함됩니다. 메인 페이지 사용자 점수 요약은 **8.8／10**（Generally Favorable）으로 내려갔고 **43건**（긍정 37건／86%, 혼합 4건／9%, 부정 2건／5%）입니다. 백분율은 43건의 긍정·혼합·부정 건수를 반올림한 값이며, 페이지가 따로 인쇄한 백분율이 아닙니다.
+**【제3자】** Metacritic PC 리뷰 페이지（2026-12-07 00:59 홍콩 시간 재확인）는 **Metascore 84**（Generally Favorable）를 유지하며 평론 반영 수는 **50건**（목록 51건: 47건 긍정／94%, 3건 혼합／6%, 부정 0건）이다. 보이는 점수에는 Eurogamer Germany 100, Destructoid 85（2026-12-02）, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, GRYOnline.pl 60이 포함된다. 메인 페이지 사용자 점수 요약은 18:45 확인의 8.8／10（43건）에서 **8.7／10**（Generally Favorable）으로 내려갔다. 페이지는 **47**건의 사용자 평가에 기반한다고 적고, 긍정 40건을 85%, 혼합 4건을 9%, 부정 3건을 6%로 인쇄한다. 이 백분율은 메인 페이지에 인쇄된 값이며 이 사이트가 따로 계산한 것이 아니다. 4／47은 약 8.5%지만 페이지는 9%로 인쇄한다.
 
 출처: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
