@@ -111,7 +111,9 @@ https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_develop
 
 - **【第三者／未確認】全選択と範囲選択**：Reddit のコメントでは、製品版で `Ctrl+Shift+A` による全ユニット選択や、ユニット欄の先頭と末尾を `Shift` クリックして範囲選択できると報告されている（標準一覧には未記載）。
 - **【第三者／未確認】キー変更とグループ選択の不具合報告**：標準プリセット変更時に建築キーが `I`、`O`、`P`、`[`、`]` に固定される（重複割当や `Shift`/`Ctrl` 不可）という報告や、数字キー `0–9` 呼出時に選択が置き換わらず追加される・`Ctrl` 系ホットキーが反応しないとの報告もあり、実機・今後の修正待ち。
+- **【第三者／未確認】マルチモニタでカーソルが窓の外へ出る**：Steam 掲示板で、モニタを上下に置き下側をメインにしたプレイヤーが、フルスクリーンでもカーソルが上の画面へ出て、マウスで上端スクロールできないと書いている。コメントは Settings、Game、カメラ設定の **Lock cursor to window** と **Lock edge scrolling to window** を挙げ、別のコメントは似た項目を **Restrict cursor to game window**（既定オフ）と書き、ボーダーレスが必要な場合もあるとしている。トピック作者は設定が効いたと返信している。当サイトはゲーム内の項目名を未確認。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
 https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
 https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/
+https://steamcommunity.com/app/2272360/discussions/0/573808248246041687/

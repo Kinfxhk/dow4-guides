@@ -111,7 +111,9 @@ https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_develop
 
 - **[Third-party / Unconfirmed] Select-all & range selection**: Reddit commenters report that `Ctrl+Shift+A` selects all units and `Shift`-clicking between the first and last squad in the unit bar selects the range (not listed separately in the Standard table).
 - **[Third-party / Unconfirmed] Remap & control-group issues**: Other Reddit reports note build commands remaining locked to `I`, `O`, `P`, `[`, `]` when remapping Standard (no duplicate key or `Shift`/`Ctrl` modifier support), and occasional `0–9` control-group append behavior or unreliable `Ctrl` hotkeys; awaiting official fix or live verification.
+- **[Third-party / Unconfirmed] Cursor leaving the window on a second monitor**: A Steam Discussions player with two monitors stacked vertically, and the bottom screen set as primary, reported that the cursor still leaves the game onto the upper monitor in fullscreen, so the mouse cannot edge-scroll the camera upward. A commenter says Settings, Game, camera settings includes **Lock cursor to window** and **Lock edge scrolling to window**; another describes a similar option as **Restrict cursor to game window** (off by default) and mentions borderless window mode. The original poster replied that the setting worked. This site has not checked the option labels in-game.
 
 Sources: https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
 https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
 https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/
+https://steamcommunity.com/app/2272360/discussions/0/573808248246041687/
