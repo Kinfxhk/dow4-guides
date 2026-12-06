@@ -111,7 +111,9 @@ https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_develop
 
 - **【第三方／尚未確認】全選與區間連選**：Reddit 多則討論指上市版可使用 `Ctrl+Shift+A` 選取全部單位，並在單位列首尾搭配 `Shift` 點選連選區間單位（標準預設表未單獨列出）。
 - **【第三方／尚未確認】按鍵自訂與編隊異常回報**：另有 Reddit 玩家回報自訂「標準」熱鍵時，建造指令仍受限於 `I`、`O`、`P`、`[`、`]`（不可同鍵雙用或搭 `Shift`/`Ctrl`），亦有玩家回報數字鍵 `0–9` 切換編隊偶發疊加而非取代選取及 `Ctrl` 組合鍵失靈，待實機與後續更新核實。
+- **【第三方／尚未確認】雙螢幕游標離開視窗**：Steam 討論區有玩家使用上下排列雙螢幕、並以下方為主畫面時，即使選了全螢幕，滑鼠游標仍會移到上方螢幕，無法靠上緣捲動鏡頭。留言者寫可到 Settings、Game、鏡頭設定開啟 **Lock cursor to window** 與 **Lock edge scrolling to window**；另一則留言形容選項類似 **Restrict cursor to game window**（預設關閉），並提到或需改用無邊框視窗。原帖作者回覆該設定有效。選項原文尚未在實機設定畫面覆核。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
 https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
 https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/
+https://steamcommunity.com/app/2272360/discussions/0/573808248246041687/

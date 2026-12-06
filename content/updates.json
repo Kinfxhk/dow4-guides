@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-06T12:31:00+08:00",
+      "category": "play",
+      "slug": "controls",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "在操作頁以【第三方／尚未確認】補上 Steam 討論區的雙螢幕游標離開視窗設定路徑（Lock cursor to window、Lock edge scrolling to window），並註明選項原文尚未在實機設定畫面覆核。",
+        "zh-Hans": "在操作页以【第三方／尚未确认】补上 Steam 讨论区的双屏幕光标离开窗口设置路径（Lock cursor to window、Lock edge scrolling to window），并注明选项原文尚未在实机设置画面复核。",
+        "en": "Added a [Third-party / Unconfirmed] note on Controls for the Steam Discussions path that keeps the cursor inside the window on a stacked dual-monitor setup (Lock cursor to window and Lock edge scrolling to window), and noted that this site has not checked the option labels in-game.",
+        "ja": "操作ページに、Steam 掲示板のマルチモニタでカーソルが窓外へ出る場合の設定（Lock cursor to window、Lock edge scrolling to window）を【第三者／未確認】で追記し、ゲーム内の項目名は未確認と記した。",
+        "ko": "조작 페이지에 Steam 토론의 듀얼 모니터 커서 이탈 설정(Lock cursor to window, Lock edge scrolling to window)을 【제3자／미확인】으로 추가하고, 게임 안 항목 이름은 확인하지 않았다고 적었다."
+      }
+    },
+    {
+      "at": "2026-12-06T12:31:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增戰役結算語音被截、對戰中途建造選單或操作卡住，以及 Last Stand 技能零傷害與波次間不補充三則社群線索。",
+        "zh-Hans": "待核实清单新增战役结算语音被截、对战中途建造菜单或操作卡住，以及 Last Stand 技能零伤害与波次间不补充三则社区线索。",
+        "en": "Added three unconfirmed community leads: campaign end-of-mission speech cutting off, a mid-match build-menu or control lock, and Last Stand reports of zero-damage abilities plus Skitarii not replenishing between rounds.",
+        "ja": "未確認リストに、キャンペーン決着ボイスの途切れ、対戦途中の建造メニューまたは操作ロック、Last Stand のアビリティ無ダメージとウェーブ間未補充の 3 件を追加した。",
+        "ko": "미확인 목록에 캠페인 결산 대사 끊김, 대전 중 건설 메뉴 또는 조작 고정, Last Stand 스킬 무피해와 웨이브 사이 미보충 세 건을 추가했다."
+      }
+    },
+    {
       "at": "2026-12-06T09:00:00+08:00",
       "category": "reference",
       "slug": "reviews",

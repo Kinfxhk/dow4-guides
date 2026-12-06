@@ -111,7 +111,9 @@ https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_develop
 
 - **【제3자／미확인】전체 선택과 구간 선택**: Reddit 댓글에서 출시 빌드 기준 `Ctrl+Shift+A`로 전체 유닛 선택이 가능하며, 유닛 바의 첫 유닛과 마지막 유닛을 `Shift` 클릭해 구간 선택할 수 있다고 보고됐다(표준 표에는 별도 미기재).
 - **【제3자／미확인】단축키 변경 제한 및 부대 지정 오류**: 표준 프리셋 변경 시 중복 지정 및 `Shift`/`Ctrl` 조합 불가로 건설 키가 `I`, `O`, `P`, `[`, `]`에 고정된다는 제보와, 숫자 키 `0–9` 부대 선택 시 기존 선택에 덧붙거나 `Ctrl` 단축키가 불안정하다는 제보도 있어 실기·패치 확인이 필요하다.
+- **【제3자／미확인】듀얼 모니터에서 커서가 창 밖으로 나감**: Steam 토론에서 모니터를 위아래로 두고 아래를 주 화면으로 쓴 플레이어가, 전체 화면에서도 커서가 위 모니터로 나가 마우스로 위쪽 가장자리 스크롤이 안 된다고 적었다. 댓글은 Settings, Game, 카메라 설정의 **Lock cursor to window**와 **Lock edge scrolling to window**를 가리켰고, 다른 댓글은 비슷한 항목을 **Restrict cursor to game window**(기본 끔)로 적으며 테두리 없는 창이 필요할 수 있다고 했다. 원글 작성자는 설정이 통했다고 답했다. 본 사이트는 게임 안에서 항목 이름을 확인하지 않았다.
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/
 https://www.reddit.com/r/dawnofwar/comments/1ydbro8/dow4_uiux_feels_extremely_unpolished_need_some/
 https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/
+https://steamcommunity.com/app/2272360/discussions/0/573808248246041687/
