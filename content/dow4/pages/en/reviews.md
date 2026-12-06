@@ -2,27 +2,27 @@
 locale: en
 slug: reviews
 title: Reviews
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Reviews
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect what the pages showed through 2026-12-05 23:57 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
+Figures change. The notes below reflect what the pages showed through 2026-12-06 09:00 (Hong Kong time). The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
 
 ## At a glance
 
 | Outlet | Score or verdict | Date |
 |---|---|---|
-| Steam | Very Positive; 82% of 4,819 reviews positive (2026-12-05 23:57 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-05 |
+| Steam | Very Positive; 81% of 5,146 reviews positive (2026-12-06 09:00 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-06 |
 | IGN | 9/10 (Editors' Choice) | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | Qualitative; OpenCritic lists 4.5/5 | 2026-11-30 |
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
-| OpenCritic | Top Critic Average 85 (data 84.78); 42 reviews (24 Top Critic); main-page recommend 88% (data 88.10%); 93rd percentile | 2026-12-05 |
-| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 8.9/10 (Generally Favorable, 28 ratings on user page: 24 positive, 3 mixed, 1 negative; 27 on main page) | 2026-12-05 |
+| OpenCritic | Top Critic Average 85 (data 84.78); 42 reviews (24 Top Critic); main-page recommend 88% (data 88.10%); 93rd percentile | 2026-12-06 |
+| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 9.0/10 (Universal Acclaim, 37 ratings: 32 positive / 86%, 4 mixed / 11%, 1 negative / 3%) | 2026-12-06 |
 
 ## Steam (store display & early-access milestone)
 
@@ -30,7 +30,7 @@ Figures change. The notes below reflect what the pages showed through 2026-12-05
 
 Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-05 23:57 HKT, the Steam store page shows Very Positive, with 82% of 4,819 user reviews positive.
+**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-06 09:00 HKT, the Steam store page shows Very Positive, with 81% of 5,146 user reviews positive.
 
 Source: https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -63,12 +63,12 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 
 ## Aggregator
 
-**[Third-party]** OpenCritic (checked 2026-12-05 23:57 HKT): Top Critic Average holds at **85** (page data 84.78) across **42 critic reviews** (24 of them Top Critic). The main page shows Critics Recommend at **88%**; the page data is 88.10%. The reviews list holds in the **93rd percentile**, and Player Rating stands at 7/20 (visible after 20 ratings). The page header still shows the wrong release date, Sep 17, 2026.
+**[Third-party]** OpenCritic (checked 2026-12-06 09:00 HKT): Top Critic Average holds at **85** (page data 84.78) across **42 critic reviews** (24 of them Top Critic). The main page shows Critics Recommend at **88%**; the page data is 88.10%. The reviews list holds in the **93rd percentile**, and Player Rating stands at 7/20 (visible after 20 ratings). The page header still shows the wrong release date, Sep 17, 2026.
 
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**[Third-party]** Metacritic's PC reviews page (checked 2026-12-05 23:57 HKT) holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The User Score holds at **8.9/10** (Generally Favorable), with **28 ratings** on the user-reviews page (24 positive / 86%, 3 mixed / 11%, 1 negative / 4%; 27 shown on the main page).
+**[Third-party]** Metacritic's PC reviews page (checked 2026-12-06 09:00 HKT) holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The User Score is now **9.0/10** (Universal Acclaim), based on **37 ratings** on the main page (32 positive / 86%, 4 mixed / 11%, 1 negative / 3%).
 
 Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
