@@ -2,7 +2,7 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Campaign
@@ -110,3 +110,10 @@ https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_devel
 **[Third-party / Unconfirmed]** A Reddit player reports that crashing during the final Adeptus Mechanicus campaign mission and restarting can leave the main menu blank (blocking Campaign, Skirmish, and Profile access, with `index is out of range` in Last Stand). A community workaround is disabling Steam Cloud Save and deleting the `Documents/Dawn of War 4` folder (**back up the folder first, as this erases custom Army Painter schemes**). Not yet acknowledged officially.
 
 Source: https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/
+
+## Mid-mission saves not restoring the save point (Third-party / Unconfirmed)
+
+**[Third-party / Unconfirmed]** Official notes through Hotfix 1.0.5 do not mention this. On Reddit, insaneruffles says a manual save made mid-mission reloads at the very start of the mission. flacman says a manual save near the end of an Ork campaign mission loaded as corrupted and had to be replayed. Efficient-Writer2014 says their last manual save also returned to the mission start, while F5 quick save worked for them. On Steam, Widar1988 says loading an autosave about 13 minutes old failed and restarted the mission, losing almost an hour. Commenter i-dot only wrote that loads are broken. LOTSL says saves seem to keep only the mission start. The F5 report is one player's claim. This site has not checked it in-game and does not list it as a fix.
+
+Source: https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
+https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/

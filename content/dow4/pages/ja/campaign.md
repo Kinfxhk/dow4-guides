@@ -2,7 +2,7 @@
 locale: ja
 slug: campaign
 title: キャンペーン
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # キャンペーン
@@ -110,3 +110,10 @@ https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_devel
 **【第三者／未確認】** Reddit で、Adeptus Mechanicus キャンペーン最終任務のクラッシュ後に再起動するとメインメニューが消え、Last Stand 参加時に `index is out of range` が出る事例が報告されている。コメント上の暫定対処は Steam クラウドセーブを無効にして `Documents/Dawn of War 4` フォルダを削除する方法（**カスタム配色や設定が消去されるため事前バックアップ必須**）。公式未確認。
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/
+
+## 任務途中のセーブがセーブ地点に戻らないというコミュニティ報告（第三者／未確認）
+
+**【第三者／未確認】** Hotfix 1.0.5 までの公式更新説明には、この件の記載がない。Reddit では insaneruffles が、任務の途中で手動セーブしたあと読み込むと、その任務の最初に戻ると書いている。flacman は Ork キャンペーンの終盤近くで作った手動セーブが破損して読み込めず、やり直したと書いている。Efficient-Writer2014 は、最後の手動セーブも任務の最初に戻った一方、自分の環境では F5 のクイックセーブが使えたと書いている。Steam 掲示板では Widar1988 が、約 13 分前のオートセーブを読み込んでも成功せず、任務が最初からやり直しになり、ほぼ 1 時間分を失ったと書いている。コメントの i-dot はロードが壊れているとだけ書き、LOTSL はセーブが任務の最初しか残さないように見えると書いている。F5 が使えるという話は一人のプレイヤーの主張であり、本サイトは実機で確認しておらず、対処法としては書かない。
+
+出典：https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
+https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/

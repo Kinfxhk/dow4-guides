@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: campaign
 title: 战役
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # 战役
@@ -112,3 +112,10 @@ https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_devel
 **【第三方／尚未确认】** Reddit 玩家回报，在 Adeptus Mechanicus 战役最终关发生崩溃后重启游戏，可能出现主菜单消失（无法继续战役、Skirmish 或读取档案，加入 Last Stand 显示 `index is out of range`）。社区留言提供的应急解法为先关闭 Steam 云存档并移除本地 `Documents/Dawn of War 4` 文件夹（**注意：此操作会清除自定义涂装方案与本地设置，请先备份该文件夹再尝试**）。官方尚未确认此问题。
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking_bug/
+
+## 社区回报战役中途存档未能回到存档点（第三方／尚未确认）
+
+**【第三方／尚未确认】** 截至 Hotfix 1.0.5 的官方更新说明没有写这项。Reddit 讨论串里，insaneruffles 称任务中途手动存档后重新载入，会回到该关最开始；flacman 称 Ork 战役接近完成时做的手动存档载入后损毁，只能重打；Efficient-Writer2014 称自己最后一次手动存档同样回到关卡开头，但 F5 快速存档在自己这边可以用。Steam 讨论区 Widar1988 称载入约 13 分钟前的自动存档没有成功，关卡被重开，几乎失去 1 小时进度。留言者 i-dot 只写读档坏了；LOTSL 称存档似乎都只停在关卡开头。F5 是否可用只是一位玩家的说法，本站未实机复核，也不把它写成解法。
+
+来源：https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
+https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/
