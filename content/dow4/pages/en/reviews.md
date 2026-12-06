@@ -9,7 +9,7 @@ updated: 2026-12-07
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect checks through 2026-12-07 00:59 (Hong Kong time). The Steam section is still the 2026-12-06 09:00 check; OpenCritic and Metacritic were rechecked at 00:59. The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
+Figures change. The notes below reflect checks through 2026-12-07 07:08 (Hong Kong time). The Steam section is still the 2026-12-06 09:00 check. At 07:08 the OpenCritic main page still showed 85, 43 reviews, 88% recommend, and a player score of 7/20; the decimal fields were not extracted again, so 84.78 and 88.37% remain the 00:59 readings. Metacritic was rechecked at 07:08. The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
 
 ## At a glance
 
@@ -22,7 +22,7 @@ Figures change. The notes below reflect checks through 2026-12-07 00:59 (Hong Ko
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
 | OpenCritic | Top Critic Average 85 (data 84.78); 43 reviews (24 Top Critic); main-page recommend 88% (data 88.37%); 93rd percentile | 2026-12-07 |
-| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 8.7/10 (Generally Favorable, main page 47 ratings: 40 positive / printed 85%, 4 mixed / printed 9%, 3 negative / printed 6%) | 2026-12-07 |
+| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 8.7/10 (Generally Favorable, main page 48 ratings: 40 positive / printed 83%, 5 mixed / printed 10%, 3 negative / printed 6%) | 2026-12-07 |
 
 ## Steam (store display & early-access milestone)
 
@@ -68,7 +68,7 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**[Third-party]** Metacritic's PC reviews page (rechecked 2026-12-07 00:59 HKT) holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The main-page User Score summary is now **8.7/10** (Generally Favorable), down from 8.8/10 at the 18:45 check. The page says it is based on **47 user ratings**: 40 positive, printed as 85%; 4 mixed, printed as 9%; 3 negative, printed as 6%. Those percentages are printed on the main page. Four of 47 is about 8.5%, but the page still prints 9%.
+**[Third-party]** Metacritic's PC reviews page (rechecked 2026-12-07 07:08 HKT) still holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (still 51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores still include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The main-page User Score summary is still **8.7/10** (Generally Favorable); it did not fall again. The page now says it is based on **48 user ratings**: 40 positive, printed as 83%; 5 mixed, printed as 10%; 3 negative, printed as 6%. Those percentages are printed on the main page. Five of 48 is about 10.4%, and the page prints 10%; 40 of 48 is about 83.3%, which matches the printed 83%.
 
 Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/

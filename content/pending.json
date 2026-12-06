@@ -2,6 +2,95 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-07T07:08:00+08:00",
+      "author": "Kims Gambit / The Wanderer / Lucidic / Zumblick",
+      "claim": {
+        "zh-Hant": "Steam 討論區兩則獨立帖裡，多名玩家回報排位配對長時間轉圈或找不到對局。Kims Gambit 問排位隊列是否已停；Гектор、The Wanderer、Sindri Myr、Zumblick 都稱找不到或要等很久。Lucidic 稱美國東岸配對對自己無效，改打大廳對局。另一帖裡 Zumblick 稱快速配對仍然很快。沒有官方公告說配對伺服器故障，亦無已核實解法。",
+        "zh-Hans": "Steam 讨论区两则独立帖里，多名玩家回报排位配对长时间转圈或找不到对局。Kims Gambit 问排位队列是否已停；Гектор、The Wanderer、Sindri Myr、Zumblick 都称找不到或要等很久。Lucidic 称美国东岸配对对自己无效，改打大厅对局。另一帖里 Zumblick 称快速配对仍然很快。没有官方公告说配对服务器故障，亦无已核实解法。",
+        "en": "In two separate Steam Discussions threads, several players report ranked search spinning for a long time or finding no match. Kims Gambit asks whether the ranked queue is down; Гектор, The Wanderer, Sindri Myr, and Zumblick also say they cannot find a game or have to wait a long time. Lucidic says US East matchmaking is not working for them and that they are using lobby games instead. In the other thread, Zumblick says quick match is still very fast. There is no official notice of a matchmaking outage, and no verified fix.",
+        "ja": "Steam 掲示板の別々の 2 スレで、ランク戦の検索が長く回り続ける、または試合が見つからないと複数プレイヤーが書いている。Kims Gambit はランクキューが止まっているのかと問い、Гектор、The Wanderer、Sindri Myr、Zumblick も見つからない、または長く待つと書いている。Lucidic は米国東部のマッチングが自分には効かず、ロビー対戦に切り替えていると書いている。別スレで Zumblick はクイックマッチはまだとても速いと書いている。マッチング障害を告げる公式告知はなく、確認済みの回避策もない。",
+        "ko": "Steam 토론장 서로 다른 두 글에서 여러 플레이어가 랭크 검색이 오래 돌거나 경기를 찾지 못한다고 적었다. Kims Gambit은 랭크 대기열이 멈췄는지 물었고, Гектор, The Wanderer, Sindri Myr, Zumblick도 찾지 못하거나 오래 기다린다고 했다. Lucidic은 미국 동부 매칭이 자신에게 안 되어 로비 경기로 바꾼다고 했다. 다른 글에서 Zumblick은 퀵 매치는 여전히 매우 빠르다고 했다. 매칭 장애를 알리는 공식 공지는 없고 확인된 우회법도 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136666858/",
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136664107/"
+      ],
+      "why": {
+        "zh-Hant": "兩帖、多名玩家都指向排位搜尋很慢或找不到人，但有人說快速配對仍然很快，未必是全站配對停機。沒有錯誤代碼，亦無已核實解法，不寫成多人頁已確認故障。",
+        "zh-Hans": "两帖、多名玩家都指向排位搜寻很慢或找不到人，但有人说快速配对仍然很快，未必是全站配对停机。没有错误代码，亦无已核实解法，不写成多人页已确认故障。",
+        "en": "Two threads and several players point to slow or empty ranked search, but one player says quick match is still fast, so this may not be a site-wide outage. There is no error code and no verified fix, so it is not written as a confirmed multiplayer failure.",
+        "ja": "2 スレの複数プレイヤーがランク検索の遅さや無人を書いているが、クイックマッチは速いという人もおり、サイト全体の障害とは限らない。エラーコードも確認済みの回避策もないため、マルチ頁の確定障害にはしない。",
+        "ko": "두 글의 여러 플레이어가 랭크 검색이 느리거나 비어 있다고 했지만, 퀵 매치는 빠르다는 사람도 있어 사이트 전체 장애로 단정할 수 없다. 오류 코드와 확인된 우회법이 없어 멀티 페이지의 확정 장애로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-07T07:08:00+08:00",
+      "author": "MONZUN / Jeffer'son Airship",
+      "claim": {
+        "zh-Hant": "Steam 玩家 MONZUN 稱，自訂塗裝成就，以及打一場 Skirmish 或多人對戰的成就，打了約五場遭遇戰仍未解鎖。留言者 Jeffer'son Airship 只說成就解鎖極不穩定。沒有已核實解法，官方 Hotfix 1.0.5 未提及。",
+        "zh-Hans": "Steam 玩家 MONZUN 称，自定义涂装成就，以及打一场 Skirmish 或多人对战的成就，打了约五场遭遇战仍未解锁。留言者 Jeffer'son Airship 只说成就解锁极不稳定。没有已核实解法，官方 Hotfix 1.0.5 未提及。",
+        "en": "Steam player MONZUN says the custom Painter scheme achievement, and the achievement for playing one Skirmish or multiplayer match, still had not unlocked after about five skirmishes. Commenter Jeffer'son Airship only says achievements unlock extremely randomly. No verified workaround, and Hotfix 1.0.5 does not mention it.",
+        "ja": "Steam の MONZUN は、カスタム配色の実績と、Skirmish またはマルチを 1 試合プレイする実績が、スカーミッシュを約 5 回やっても解除されないと書いている。コメントの Jeffer'son Airship は、実績の解除が極めて不安定だとだけ書いている。確認済みの回避策はなく、公式 Hotfix 1.0.5 にも記載がない。",
+        "ko": "Steam 플레이어 MONZUN은 커스텀 도색 도전 과제와 Skirmish 또는 멀티 한 판 플레이 과제가 약 다섯 판을 해도 해제되지 않는다고 했다. 댓글의 Jeffer'son Airship은 도전 과제 해제가 매우 불안정하다고만 적었다. 확인된 우회법은 없고 공식 Hotfix 1.0.5에도 언급이 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136676276/"
+      ],
+      "why": {
+        "zh-Hant": "同一討論串兩名玩家提及成就不解鎖或不穩定，沒有具體哪一個成就被複測，亦無解法；不寫成成就頁已確認問題。",
+        "zh-Hans": "同一讨论串两名玩家提及成就不解锁或不稳定，没有具体哪一个成就被复测，亦无解法；不写成成就页已确认问题。",
+        "en": "Two players in one thread mention achievements not unlocking or unlocking unreliably, without a retest of a named achievement or a workaround; not written as a confirmed achievements-page issue.",
+        "ja": "同一スレの 2 人が実績の未解除または不安定な解除に触れているが、特定実績の再検証も回避策もない。実績頁の確定問題にはしない。",
+        "ko": "같은 토론의 두 사람이 도전 과제 미해제 또는 불안정한 해제를 언급했지만, 특정 과제의 재확인이나 우회법은 없다. 도전 과제 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-07T07:08:00+08:00",
+      "author": "deathtiger147 / Devin / Ahriman",
+      "claim": {
+        "zh-Hant": "Steam 玩家 deathtiger147 起初以為戰役難度會不斷重設為普通。留言者 Devin 稱難度選單只適用於新開的戰役，不影響讀取或繼續。Ahriman 稱自 11 月 30 日起與朋友以 Insane 打了數日，難度維持開局所選，該選單只用於新戰役。原帖作者其後同意，並說選單位置容易誤會。本站未在遊戲內覆核。",
+        "zh-Hans": "Steam 玩家 deathtiger147 起初以为战役难度会不断重设为普通。留言者 Devin 称难度菜单只适用于新开的战役，不影响读取或继续。Ahriman 称自 11 月 30 日起与朋友以 Insane 打了数日，难度维持开局所选，该菜单只用于新战役。原帖作者其后同意，并说菜单位置容易误会。本站未在游戏内复核。",
+        "en": "Steam player deathtiger147 first thought campaign difficulty kept resetting to Normal. Commenter Devin says the difficulty selector applies only to a newly started campaign, not to loading or continuing one. Ahriman says that since 30 November they played for several days on Insane with a friend, the difficulty stayed at the one chosen at the start, and the selector is only for a new campaign. The original poster then agreed and said the control is awkwardly placed. This site has not checked it in-game.",
+        "ja": "Steam の deathtiger147 は当初、キャンペーン難度が普通へ戻り続けると思っていた。Devin は難度選択が新規キャンペーンにだけ効き、読み込みや続行には影響しないと書いている。Ahriman は 11 月 30 日から友人と Insane で数日遊び、難度は開始時のまま、その選択は新規キャンペーン用だと書いている。トピック作者はその後同意し、配置が誤解を招くと書いている。本サイトはゲーム内で未確認。",
+        "ko": "Steam 플레이어 deathtiger147는 처음에는 캠페인 난이도가 계속 보통으로 되돌아간다고 생각했다. Devin은 난이도 선택이 새로 시작하는 캠페인에만 적용되고 이어하기에는 영향이 없다고 했다. Ahriman은 11월 30일부터 친구와 Insane으로 여러 날 플레이했으며 난이도는 시작할 때 고른 값이 유지되고 그 선택은 새 캠페인용이라고 했다. 원글 작성자는 이후 동의하며 메뉴 위치가 오해를 부른다고 했다. 이 사이트는 게임 안에서 확인하지 않았다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136565015/"
+      ],
+      "why": {
+        "zh-Hant": "同一帖內已有兩名玩家說這不是重設錯誤，原帖作者亦收回原先理解；仍是單一討論、未經本站實機核對，不寫成戰役頁已確認機制。",
+        "zh-Hans": "同一帖内已有两名玩家说这不是重设错误，原帖作者亦收回原先理解；仍是单一讨论、未经本站实机核对，不写成战役页已确认机制。",
+        "en": "Two players in the same thread say this is not a reset bug, and the original poster withdrew the first reading. It is still one thread and has not been checked in-game here, so it is not written as a confirmed campaign rule.",
+        "ja": "同一スレの 2 人がリセット不具合ではないと書き、トピック作者も当初の理解を撤回している。それでも単一スレであり本サイトは未確認のため、キャンペーン頁の確定仕様にはしない。",
+        "ko": "같은 글의 두 사람이 재설정 버그가 아니라고 했고 원글 작성자도 처음 이해를 거뒀다. 그래도 단일 토론이고 이 사이트가 실기 확인하지 않아 캠페인 페이지의 확정 규칙으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-07T07:08:00+08:00",
+      "author": "ow9812498421 / Elgareth",
+      "claim": {
+        "zh-Hant": "Steam 玩家 ow9812498421 稱打完 Ork 戰役後，仍看見約 10 個上鎖的 Ork 任務，猜測屬於另一條路線。Elgareth 說教學曾提到可再選已完成的戰役，然後在上方任務選單挑選路線沒顯示的任務，但本人尚未核對。原帖作者回覆那些任務看得到，但仍然上鎖。沒有已核實解法，亦不確定是設計還是錯誤。",
+        "zh-Hans": "Steam 玩家 ow9812498421 称打完 Ork 战役后，仍看见约 10 个上锁的 Ork 任务，猜测属于另一条路线。Elgareth 说教学曾提到可再选已完成的战役，然后在上方任务菜单挑选路线没显示的任务，但本人尚未核对。原帖作者回复那些任务看得到，但仍然上锁。没有已核实解法，亦不确定是设计还是错误。",
+        "en": "Steam player ow9812498421 says that after finishing the Ork campaign, about 10 Ork missions are still locked and guesses they belong to another path. Elgareth says a tutorial mentioned selecting the finished campaign again and then picking missions the path did not show, but had not checked. The original poster replies that the missions are visible but still locked. There is no verified way to unlock them, and it is not clear whether this is design or a bug.",
+        "ja": "Steam の ow9812498421 は、Ork キャンペーンを終えても約 10 の Ork 任務がロックされたままで、別ルートのものではないかと書いている。Elgareth は、終了したキャンペーンを選び直して上の任務選択からルートに出なかった任務を選べるとチュートリアルが言っていたと書くが、自分は未確認だとしている。トピック作者は、任務は見えるがまだロックされていると返している。確認済みの解除方法はなく、仕様か不具合かも不明。",
+        "ko": "Steam 플레이어 ow9812498421은 Ork 캠페인을 끝낸 뒤에도 Ork 임무 약 10개가 잠겨 있으며 다른 경로의 임무로 추측한다고 했다. Elgareth은 튜토리얼이 끝난 캠페인을 다시 고른 뒤 위쪽 임무 선택에서 경로에 안 나온 임무를 고를 수 있다고 했다고 적었지만 본인은 확인하지 않았다. 원글 작성자는 그 임무가 보이지만 여전히 잠겨 있다고 답했다. 확인된 해제 방법은 없고 설계인지 오류인지도 알 수 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136673992/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家回報，建議的重選路徑未經留言者核對，原帖作者亦說任務仍然上鎖。不寫成戰役頁已確認解鎖方法，亦不引述任務內容。",
+        "zh-Hans": "单一玩家回报，建议的重选路径未经留言者核对，原帖作者亦说任务仍然上锁。不写成战役页已确认解锁方法，亦不引述任务内容。",
+        "en": "One player's report. The suggested replay path was not checked by the commenter, and the original poster says the missions stay locked. Not written as a confirmed campaign unlock method, and no mission content is quoted.",
+        "ja": "単一プレイヤーの報告で、提案された再選択はコメント投稿者が未確認、トピック作者も任務はロックされたままだと書いている。キャンペーン頁の確定解除手順にはせず、任務内容も引用しない。",
+        "ko": "단일 플레이어 제보다. 제안된 재선택 경로는 댓글 작성자가 확인하지 않았고, 원글 작성자도 임무가 계속 잠겨 있다고 했다. 캠페인 페이지의 확정 해제 방법으로 쓰지 않으며 임무 내용도 인용하지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-06T18:45:00+08:00",
       "author": "Valyris",
       "claim": {

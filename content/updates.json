@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-07T07:08:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核 Metacritic：Metascore 仍是 84（計分 50 則／列表仍 51 則）。主頁玩家評分摘要仍是 8.7／10，但頁面現寫 48 則：40 正面／頁印 83%、5 混合／頁印 10%、3 負面／頁印 6%。OpenCritic 主頁顯示分、則數、推薦百分比與玩家分未變；頁內小數未再抽出。",
+        "zh-Hans": "重核 Metacritic：Metascore 仍是 84（计分 50 则／列表仍 51 则）。主页玩家评分摘要仍是 8.7／10，但页面现写 48 则：40 正面／页印 83%、5 混合／页印 10%、3 负面／页印 6%。OpenCritic 主页显示分、则数、推荐百分比与玩家分未变；页内小数未再抽出。",
+        "en": "Rechecked Metacritic: Metascore is still 84 (50 scored / still 51 listed). The main-page User Score summary is still 8.7/10, but the page now says 48 ratings: 40 positive / printed 83%, 5 mixed / printed 10%, 3 negative / printed 6%. OpenCritic's displayed score, review count, recommend percent, and player score were unchanged; the decimal fields were not extracted again.",
+        "ja": "Metacritic を再確認。Metascore は 84（採点 50 件／掲載はなお 51 件）のまま。主頁のユーザースコア要約は 8.7／10 のままだが、ページは今 48 件と書き、好評 40／印字 83%、混合 5／印字 10%、否定 3／印字 6%。OpenCritic の表示点、件数、推薦率、プレイヤー評価は変わらず、ページ内の小数は再抽出していない。",
+        "ko": "Metacritic을 다시 확인했다. Metascore는 84（반영 50건／목록은 여전히 51건）다. 메인 페이지 사용자 점수 요약은 8.7／10을 유지하지만, 페이지는 이제 48건이라고 적고 긍정 40／인쇄 83%, 혼합 5／인쇄 10%, 부정 3／인쇄 6%다. OpenCritic 표시 점수, 건수, 추천 비율, 플레이어 점수는 그대로이며 페이지 안 소수는 다시 뽑지 않았다."
+      }
+    },
+    {
+      "at": "2026-12-07T07:08:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增排位配對長時間找不到對局、成就解鎖不穩定、戰役難度選單可能只適用於新戰役，以及打完 Ork 戰役後仍見上鎖任務四則社群線索。均未寫成已確認事實。",
+        "zh-Hans": "待核实清单新增排位配对长时间找不到对局、成就解锁不稳定、战役难度菜单可能只适用于新战役，以及打完 Ork 战役后仍见上锁任务四则社区线索。均未写成已确认事实。",
+        "en": "Added four unconfirmed community leads: ranked search finding no match for a long time, unreliable achievement unlocks, a campaign difficulty selector that may apply only to a new campaign, and Ork missions that stayed locked after the campaign was finished. None is written as a confirmed fact.",
+        "ja": "未確認リストに、ランク検索が長く試合を見つけられない報告、実績解除の不安定、キャンペーン難度選択が新規キャンペーンにだけ効くかもしれないという話、Ork キャンペーン完了後も任務がロックされたままという 4 件を追加した。いずれも確定事実にはしていない。",
+        "ko": "미확인 목록에 랭크 검색이 오래 경기를 찾지 못하는 제보, 도전 과제 해제가 불안정하다는 제보, 캠페인 난이도 선택이 새 캠페인에만 적용될 수 있다는 이야기, Ork 캠페인을 끝낸 뒤에도 임무가 잠겨 있다는 제보 네 건을 추가했다. 어느 것도 확정 사실로 쓰지 않았다."
+      }
+    },
+    {
       "at": "2026-12-07T00:59:00+08:00",
       "category": "story",
       "slug": "campaign",
