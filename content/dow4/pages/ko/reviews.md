@@ -9,7 +9,7 @@ updated: 2026-12-07
 
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
-숫자는 변합니다. 아래는 2026-12-07 00:59（홍콩 시간）까지 확인한 기록입니다. Steam 절은 2026-12-06 09:00 확인 그대로이며, OpenCritic과 Metacritic은 00:59에 다시 확인했습니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
+숫자는 변합니다. 아래는 2026-12-07 07:08（홍콩 시간）까지 확인한 기록입니다. Steam 절은 2026-12-06 09:00 확인 그대로입니다. OpenCritic 메인 페이지는 07:08에도 85, 43건, 추천 88%, 플레이어 점수 7／20을 유지했습니다. 페이지 안 소수는 다시 뽑지 않아 84.78과 88.37%는 00:59 기록 그대로입니다. Metacritic은 07:08에 다시 확인했습니다. 일반판은 12월 3일 16:00 UTC（홍콩 시간 12월 4일 00:00）에 전 세계 해금되었으며, Steam 사용자 평가는 Commander Edition 조기 해금 플레이어와 일반판 플레이어를 모두 포함합니다.
 
 ## 한눈에 보기
 
@@ -22,7 +22,7 @@ updated: 2026-12-07
 | TechRadar | 정성 평가. 시리즈의 화려한 귀환이라 평하며 입문 지원과 전투를 호평 | 2026-11-30 |
 | PC Games | 그 매체 기준으로 올해 최고의 RTS. 숫자 점수 없음 | 2026-11-30 |
 | OpenCritic | Top Critic Average 85（데이터 84.78）. 43건（Top Critic 24건）. 메인 페이지 추천 88%（데이터 88.37%）. 93번째 백분위 | 2026-12-07 |
-| Metacritic | Metascore 84（Generally Favorable）. PC 평론 반영 50건（목록 51건: 47 긍정／94%, 3 혼합／6%, 0 부정）. 사용자 점수 8.7／10（Generally Favorable, 메인 47건: 40 긍정／페이지 인쇄 85%, 4 혼합／페이지 인쇄 9%, 3 부정／페이지 인쇄 6%） | 2026-12-07 |
+| Metacritic | Metascore 84（Generally Favorable）. PC 평론 반영 50건（목록 51건: 47 긍정／94%, 3 혼합／6%, 0 부정）. 사용자 점수 8.7／10（Generally Favorable, 메인 48건: 40 긍정／페이지 인쇄 83%, 5 혼합／페이지 인쇄 10%, 3 부정／페이지 인쇄 6%） | 2026-12-07 |
 
 ## Steam（상점 표시 및 조기 해금 기록）
 
@@ -68,7 +68,7 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 출처: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【제3자】** Metacritic PC 리뷰 페이지（2026-12-07 00:59 홍콩 시간 재확인）는 **Metascore 84**（Generally Favorable）를 유지하며 평론 반영 수는 **50건**（목록 51건: 47건 긍정／94%, 3건 혼합／6%, 부정 0건）이다. 보이는 점수에는 Eurogamer Germany 100, Destructoid 85（2026-12-02）, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, GRYOnline.pl 60이 포함된다. 메인 페이지 사용자 점수 요약은 18:45 확인의 8.8／10（43건）에서 **8.7／10**（Generally Favorable）으로 내려갔다. 페이지는 **47**건의 사용자 평가에 기반한다고 적고, 긍정 40건을 85%, 혼합 4건을 9%, 부정 3건을 6%로 인쇄한다. 이 백분율은 메인 페이지에 인쇄된 값이며 이 사이트가 따로 계산한 것이 아니다. 4／47은 약 8.5%지만 페이지는 9%로 인쇄한다.
+**【제3자】** Metacritic PC 리뷰 페이지（2026-12-07 07:08 홍콩 시간 재확인）는 **Metascore 84**（Generally Favorable）를 유지하며 평론 반영 수는 **50건**（목록은 여전히 51건: 47건 긍정／94%, 3건 혼합／6%, 부정 0건）이다. 보이는 점수에는 여전히 Eurogamer Germany 100, Destructoid 85（2026-12-02）, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, GRYOnline.pl 60이 포함된다. 메인 페이지 사용자 점수 요약은 **8.7／10**（Generally Favorable）을 유지하며 더 내려가지 않았다. 페이지는 이제 **48**건의 사용자 평가에 기반한다고 적고, 긍정 40건을 83%, 혼합 5건을 10%, 부정 3건을 6%로 인쇄한다. 이 백분율은 메인 페이지에 인쇄된 값이며 이 사이트가 따로 계산한 것이 아니다. 5／48은 약 10.4%이고 페이지는 10%로 인쇄한다. 40／48은 약 83.3%로 페이지의 83%와 맞다.
 
 출처: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
