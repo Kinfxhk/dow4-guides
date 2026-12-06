@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "at": "2026-12-06T18:45:00+08:00",
+      "category": "reference",
+      "slug": "system-reqs",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "在系統需求頁以【第三方／尚未確認】補上 GTX 1080 Ti／10 系顯卡遇到 Necrons 單位或特效時凍結或崩潰的多則 Steam 討論，並註明 DXVK 做法未經本站覆核、官方最低 GPU 是 GTX 1660。",
+        "zh-Hans": "在系统需求页以【第三方／尚未确认】补上 GTX 1080 Ti／10 系显卡遇到 Necrons 单位或特效时冻结或崩溃的多则 Steam 讨论，并注明 DXVK 做法未经本站复核、官方最低 GPU 是 GTX 1660。",
+        "en": "Added a [Third-party / Unconfirmed] note on System Requirements for Steam Discussions reports of GTX 1080 Ti / 10-series freezes or crashes when Necron units or VFX appear, and noted that the DXVK suggestion is not checked here and that the official minimum GPU is a GTX 1660.",
+        "ja": "システム要件ページに、GTX 1080 Ti／10 系で Necrons のユニットや演出が出るとフリーズまたはクラッシュするという Steam 掲示板の複数報告を【第三者／未確認】で追記し、DXVK の手順は未確認、公式最低 GPU は GTX 1660 だと記した。",
+        "ko": "시스템 요구 사항 페이지에 GTX 1080 Ti/10 시리즈에서 Necrons 유닛이나 효과가 나올 때 멈추거나 튕긴다는 Steam 토론 여러 건을 【제3자／미확인】으로 추가하고, DXVK 방법은 확인하지 않았으며 공식 최소 GPU는 GTX 1660이라고 적었다."
+      }
+    },
+    {
+      "at": "2026-12-06T18:45:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核 Metacritic：Metascore 維持 84（計分 50 則／列表 51 則）。主頁玩家評分摘要降至 8.8／10（Generally Favorable，43 則：37 正面、4 混合、2 負面）。OpenCritic 今次頁面沒有對到分數，未改該節。",
+        "zh-Hans": "重核 Metacritic：Metascore 维持 84（计分 50 则／列表 51 则）。主页玩家评分摘要降至 8.8／10（Generally Favorable，43 则：37 正面、4 混合、2 负面）。OpenCritic 今次页面没有对到分数，未改该节。",
+        "en": "Rechecked Metacritic: Metascore still 84 (50 scored / 51 listed). The main-page User Score summary is now 8.8/10 (Generally Favorable, 43 ratings: 37 positive, 4 mixed, 2 negative). OpenCritic did not return a score this pass, so that section was left unchanged.",
+        "ja": "Metacritic を再確認。Metascore は 84（採点 50 件／掲載 51 件）のまま。主頁のユーザースコア要約は 8.8／10（Generally Favorable、43 件：好評 37、混合 4、否定 2）へ低下。OpenCritic は今回合点を取れなかったため、その節は未変更。",
+        "ko": "Metacritic을 다시 확인했다. Metascore는 84(반영 50건/목록 51건)를 유지한다. 메인 페이지 사용자 점수 요약은 8.8/10(Generally Favorable, 43건: 긍정 37, 혼합 4, 부정 2)으로 내려갔다. OpenCritic은 이번 확인에서 점수를 받지 못해 그 절은 바꾸지 않았다."
+      }
+    },
+    {
+      "at": "2026-12-06T18:45:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增戰役中途手動存檔重載回到關卡開頭，以及戰役開場黑畫面但遊戲仍在跑兩則社群線索。",
+        "zh-Hans": "待核实清单新增战役中途手动存档重载回到关卡开头，以及战役开场黑画面但游戏仍在跑两则社区线索。",
+        "en": "Added two unconfirmed community leads: a mid-mission manual save that reloads at the mission start, and a campaign opening black screen while the game keeps running.",
+        "ja": "未確認リストに、任務途中の手動セーブが任務冒頭に戻る報告と、キャンペーン冒頭が黒画面でもゲームは動き続ける報告の 2 件を追加した。",
+        "ko": "미확인 목록에 임무 중 수동 저장이 임무 처음으로 돌아가는 제보와, 캠페인 시작이 검은 화면이어도 게임은 계속 돈다는 제보 두 건을 추가했다."
+      }
+    },
+    {
       "at": "2026-12-06T12:31:00+08:00",
       "category": "play",
       "slug": "controls",

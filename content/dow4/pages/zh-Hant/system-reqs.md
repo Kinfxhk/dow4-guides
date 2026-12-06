@@ -48,3 +48,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 **【第三方／尚未確認】** Steam 討論區多名玩家回報，在啟用 Windows 11「Smart App Control（智慧型應用程式控制）」的電腦啟動《Dawn of War IV》時，會出現 Steam 錯誤 `0x11C7`（事件檢視器記錄 Code Integrity Event ID 3077／3089 封鎖 `DawnOfWar4.exe`）。官方目前尚未將此項列入已知問題或發布修正簽章，僅屬社群回報備忘。
 
 來源：https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
+
+**【第三方／尚未確認】** 另有多名使用 GTX 1080 Ti 或 10 系顯卡的玩家回報，Necrons 單位或特效出現時，遊戲會凍結、音效卡住，然後無回應或崩潰到桌面。Archangel 在版本 1.0.4（2026_11_delivery_day1）寫到平常可維持 60 幀，只在腳本 Necron 事件崩潰，Player.log 末段重複 `d3d11: failed to create buffer`（`0x887A0005`）；降低畫質、驗證檔案、關閉 Smart App Control 都沒有用，Hardûn 回覆同樣情況。另一討論裡，Commander（GTX 1080 Ti）稱只在對上 Necrons、約第 4 至 5 波崩潰；Titan of helldriver issues 稱對 AdMech 能打完，對 Necrons、Last Stand 的 Necron 波次或 Chronomancer 則崩潰，獸人戰役約六成沒有這問題；TMiR 稱用 10 系卡時，10 次有 8 次在做完一項科技後約 5 秒內崩潰。留言者 Seren 寫把 DXVK 2.4.1 的 `d3d11.dll` 與 `dxgi.dll` 放進遊戲目錄後，自己的 Necron 凍結消失；Commander 把該則標成解答，但寫到不確定是這個做法還是關閉 V-Sync 才停下來。官方最低 GPU 是 GTX 1660，10 系不在公開最低需求內。Hotfix 1.0.5 說明沒有提到這項。本站未實機覆核，亦不把第三方 DLL 當成官方修法。
+
+來源：https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
+https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/

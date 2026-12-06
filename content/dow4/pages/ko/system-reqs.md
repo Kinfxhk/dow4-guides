@@ -48,3 +48,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 **【제3자／미확인】** Steam 토론장에서 Smart App Control이 활성화된 Windows 11 환경에서 『Dawn of War IV』를 실행할 때 Steam 오류 `0x11C7`(이벤트 뷰어 Code Integrity Event ID 3077/3089의 `DawnOfWar4.exe` 차단 기록)가 발생한다는 다수 제보가 올라왔다. 아직 공식 알려진 문제 목록에는 미등재 상태다.
 
 출처: https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
+
+**【제3자／미확인】** GTX 1080 Ti 또는 10 시리즈 그래픽 카드를 쓰는 여러 플레이어가 Necrons 유닛이나 효과가 나올 때 게임이 멈추고 소리가 걸리다가 응답 없음 또는 바탕화면으로 튕긴다고 적었다. Archangel은 버전 1.0.4(2026_11_delivery_day1)에서 평소 60프레임을 유지하고 스크립트 Necron 이벤트에서만 튕기며, Player.log 끝에 `d3d11: failed to create buffer`(`0x887A0005`)가 반복된다고 했다. 그래픽을 낮추고 파일을 검증하고 Smart App Control을 꺼도 소용없었고, Hardûn도 같다고 답했다. 다른 토론에서 Commander(GTX 1080 Ti)는 Necrons 상대의 4에서 5웨이브 근처에서만 튕긴다고 했고, Titan of helldriver issues는 AdMech 전은 끝까지 진행됐지만 Necrons, Last Stand의 Necron 웨이브, Chronomancer에서는 튕겼으며 오크 캠페인 약 60%에서는 없었다고 했다. TMiR은 10 시리즈 카드에서 10번 중 8번, 기술 완료 후 약 5초 안에 튕겼다고 했다. 댓글의 Seren은 DXVK 2.4.1의 `d3d11.dll`과 `dxgi.dll`을 게임 폴더에 넣으니 자신의 Necron 멈춤은 사라졌다고 썼고, Commander는 그 답글을 해결책으로 표시했지만 그 방법인지 V-Sync를 끈 것인지 모르겠다고 했다. 공식 최소 GPU는 GTX 1660이며 10 시리즈는 공개된 최소 사양에 없다. Hotfix 1.0.5 설명에도 이 항목은 없다. 이 사이트는 실기 확인을 하지 않았고, 제3자 DLL을 공식 수정으로 다루지 않는다.
+
+출처: https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
+https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
