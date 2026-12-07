@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-07T09:04:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核 Steam：商店頁仍是 Very Positive，好評由 81%／5,146 則改為 80%／5,840 則。Metacritic Metascore 仍是 84；主頁玩家評分摘要仍是 8.7／10，但改為 44 則：37 正面／頁印 84%、4 混合／頁印 9%、3 負面／頁印 7%。玩家評論列表頁仍印 8.8（37 正面／4 混合／2 負面，合計 43，同主頁 44 則不一致）。OpenCritic 顯示分、則數、推薦率、百分位、玩家分與頁內小數（84.78、88.37%）未變。",
+        "zh-Hans": "重核 Steam：商店页仍是 Very Positive，好评由 81%／5,146 则改为 80%／5,840 则。Metacritic Metascore 仍是 84；主页玩家评分摘要仍是 8.7／10，但改为 44 则：37 正面／页印 84%、4 混合／页印 9%、3 负面／页印 7%。玩家评论列表页仍印 8.8（37 正面／4 混合／2 负面，合计 43，同主页 44 则不一致）。OpenCritic 显示分、则数、推荐率、百分位、玩家分与页内小数（84.78、88.37%）未变。",
+        "en": "Rechecked Steam: the store page is still Very Positive, now 80% of 5,840 reviews positive (was 81% of 5,146). Metacritic Metascore is still 84. The main-page User Score is still 8.7/10, but it is now 44 ratings: 37 positive / printed 84%, 4 mixed / printed 9%, 3 negative / printed 7%. The user-reviews list page still prints 8.8 (37 positive / 4 mixed / 2 negative, total 43, which does not match the main page's 44). OpenCritic's displayed score, review count, recommend percent, percentile, player score, and decimal fields (84.78, 88.37%) were unchanged.",
+        "ja": "Steam を再確認。ストアは Very Positive のまま、好評は 5,146 件中 81% から 5,840 件中 80% になった。Metacritic の Metascore は 84 のまま。主頁のユーザースコア要約は 8.7／10 のままだが、今は 44 件で、好評 37／印字 84%、混合 4／印字 9%、否定 3／印字 7%。ユーザーレビュー一覧はなお 8.8 と印字し、好評 37／混合 4／否定 2（合計 43）で、主頁の 44 件と一致しない。OpenCritic の表示点、件数、推薦率、パーセンタイル、プレイヤー評価、ページ内小数（84.78、88.37%）は変わっていない。",
+        "ko": "Steam을 다시 확인했다. 상점 페이지는 Very Positive를 유지하고, 긍정 비율은 5,146건 중 81%에서 5,840건 중 80%로 바뀌었다. Metacritic Metascore는 84다. 메인 페이지 사용자 점수 요약은 8.7／10을 유지하지만 이제 44건이며, 긍정 37／인쇄 84%, 혼합 4／인쇄 9%, 부정 3／인쇄 7%다. 사용자 리뷰 목록 페이지는 여전히 8.8을 인쇄하고 긍정 37／혼합 4／부정 2（합계 43）라서 메인 페이지의 44건과 맞지 않는다. OpenCritic 표시 점수, 건수, 추천 비율, 백분위, 플레이어 점수, 페이지 안 소수（84.78, 88.37%）는 그대로다."
+      }
+    },
+    {
       "at": "2026-12-07T07:08:00+08:00",
       "category": "reference",
       "slug": "reviews",
