@@ -9,20 +9,20 @@ updated: 2026-12-07
 
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是非官方粉絲攻略，聲明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
-數字會變。下面是截至 2026-12-07 09:04（香港時間）核對到的記錄。Steam 商店頁現為 Very Positive，5,840 則中 80% 正面。OpenCritic 於 09:04 重核，顯示分、則數、推薦率、百分位、玩家分與頁內小數仍是 85（84.78）、43 則（Top Critic 24 則）、88%（88.37%）、第 93 百分位、7／20。Metacritic 主頁玩家評分摘要仍是 8.7／10，但則數與分佈已改。標準版已於 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）全球解鎖，Steam 玩家評價現階段同時包含 Commander Edition 早解鎖與標準版玩家。
+數字會變。下面是截至 2026-12-07 13:32（香港時間）核對到的記錄。Steam 商店頁仍是 Very Positive，好評仍是 80%，則數由 5,840 改為 5,952。OpenCritic 於 13:32 重核，顯示分、則數、推薦率與百分位仍是 85、43 則、88%、第 93 百分位；玩家進度由 7／20 改為 8／20（仍未滿 20 則，未顯示玩家分）。頁內小數今次沒有再抽出。Metacritic Metascore 仍是 84；主頁玩家評分摘要仍是 8.7／10，但改為 50 則，而且玩家評論列表頁現已同主頁對齊。標準版已於 12 月 3 日 16:00 UTC（香港時間 12 月 4 日 00:00）全球解鎖，Steam 玩家評價現階段同時包含 Commander Edition 早解鎖與標準版玩家。
 
 ## 一覽
 
 | 出處 | 分數或評語 | 日期 |
 |---|---|---|
-| Steam | Very Positive；5,840 則中 80% 正面（2026-12-07 09:04 商店記錄）；SteamDB 報上市當日最高同時在線 69,232 | 2026-12-07 |
+| Steam | Very Positive；5,952 則中 80% 正面（2026-12-07 13:32 商店記錄）；SteamDB 報上市當日最高同時在線 69,232 | 2026-12-07 |
 | IGN | 9／10（Editors' Choice） | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | 定性；OpenCritic 列為 4.5／5 | 2026-11-30 |
 | TechRadar | 定性；稱「光榮回歸」並讚新手引導與戰鬥 | 2026-11-30 |
 | PC Games | 該站稱為本年度最佳 RTS，無數字分 | 2026-11-30 |
 | OpenCritic | Top Critic Average 85（數據 84.78）；43 則評論（Top Critic 24 則）；主頁推薦 88%（數據 88.37%）；第 93 百分位 | 2026-12-07 |
-| Metacritic | Metascore 84（Generally Favorable）；50 則計分 PC 評論（列表 51 則：47 正面／94%、3 混合／6%、0 負面）；玩家評分 8.7／10（Generally Favorable，主頁 44 則：37 正面／頁印 84%、4 混合／頁印 9%、3 負面／頁印 7%） | 2026-12-07 |
+| Metacritic | Metascore 84（Generally Favorable）；50 則計分 PC 評論（列表 51 則：47 正面／94%、3 混合／6%、0 負面）；玩家評分 8.7／10（Generally Favorable，主頁與列表頁均為 50 則：42 正面／頁印 84%、5 混合／頁印 10%、3 負面／頁印 6%） | 2026-12-07 |
 
 ## Steam（官方商店與早解鎖紀錄）
 
@@ -30,7 +30,7 @@ updated: 2026-12-07
 
 來源：https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**【第三方】** SteamDB（2026-12-04 04:35 香港時間）報導，遊戲於 12 月 3 日全球上市當日，Steam 最高同時在線人數達 **69,232**，刷新早前 Commander Edition 早解鎖期間的 42,992 紀錄，並超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262。2026-12-07 09:04 香港時間核對，Steam 商店頁顯示 Very Positive，5,840 則玩家評價中 80% 為正面。
+**【第三方】** SteamDB（2026-12-04 04:35 香港時間）報導，遊戲於 12 月 3 日全球上市當日，Steam 最高同時在線人數達 **69,232**，刷新早前 Commander Edition 早解鎖期間的 42,992 紀錄，並超越 2017 年 Dawn of War III 的 25,676 及 2025 年 Definitive Edition 的 18,262。2026-12-07 13:32 香港時間核對，Steam 商店頁顯示 Very Positive，5,952 則玩家評價中 80% 為正面。
 
 來源：https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -63,12 +63,12 @@ https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war
 
 ## 彙整站
 
-**【第三方】** OpenCritic（2026-12-07 00:59 香港時間核對）：Top Critic Average 仍是 **85**（頁內數據 84.78），收錄評論增至 **43 則**（其中 Top Critic 仍是 24 則）。主頁仍顯示 Critics Recommend **88%**；頁內數據由 88.10% 改為 88.37%。評論列表頁仍是第 **93 百分位**；玩家評分仍是 7／20（需滿 20 則才顯示分數）。頁首發行日現為 Dec 3, 2026，先前誤標的 Sep 17, 2026 已不在頁上。
+**【第三方】** OpenCritic（2026-12-07 00:59 香港時間核對）：Top Critic Average 仍是 **85**（頁內數據 84.78），收錄評論增至 **43 則**（其中 Top Critic 仍是 24 則）。主頁仍顯示 Critics Recommend **88%**；頁內數據由 88.10% 改為 88.37%。評論列表頁仍是第 **93 百分位**；當時玩家進度是 7／20（需滿 20 則才顯示分數）。頁首發行日現為 Dec 3, 2026，先前誤標的 Sep 17, 2026 已不在頁上。13:32 再核主頁與評論列表：顯示分仍是 85，收錄仍是 43 則，主頁推薦仍是 88%，列表頁仍是第 93 百分位。玩家進度現為 8／20，仍未滿 20 則，未顯示玩家分。頁內小數今次沒有再抽出。
 
 來源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 評論頁（2026-12-07 09:04 香港時間重核）維持 **Metascore 84**（Generally Favorable），計分維持 **50 則**（列表仍顯示 51 則）：47 則正面／94%、3 則混合／6%、0 則負面。今次可見評分包括 Eurogamer Germany 100、PC Gamer 93、GamesRadar+ 90、DualShockers 90、IGN Deutschland 90、Gamer.no 90、MMORPG.com 90、Uagna.it 90、GRYOnline.pl 60。主頁玩家評分摘要仍是 **8.7／10**（Generally Favorable），沒有再降。頁面現寫基於 **44** 則玩家評分：37 則正面，頁面印 84%；4 則混合，頁面印 9%；3 則負面，頁面印 7%。這組百分比是主頁印出來的，不是本站另算。37／44 約 84.1%，與頁印 84% 相符；4／44 約 9.1%，頁面印 9%；3／44 約 6.8%，頁面印 7%。玩家評論列表頁仍印 **8.8**，並寫 37 則正面／86%、4 則混合／9%、2 則負面／5%（37＋4＋2＝43，同主頁 44 則不一致）。「Showing 15 User Reviews」是分頁，不是總數。本站摘要跟主頁。
+**【第三方】** Metacritic PC 評論頁（2026-12-07 13:32 香港時間重核）維持 **Metascore 84**（Generally Favorable），計分維持 **50 則**（列表仍顯示 51 則）：47 則正面／94%、3 則混合／6%、0 則負面。主頁玩家評分摘要仍是 **8.7／10**（Generally Favorable），沒有再降。頁面現寫基於 **50** 則玩家評分：42 則正面，頁面印 84%；5 則混合，頁面印 10%；3 則負面，頁面印 6%。這組百分比是主頁印出來的，不是本站另算。42／50 是 84%，與頁印 84% 相符；5／50 是 10%，與頁印 10% 相符；3／50 是 6%，與頁印 6% 相符。玩家評論列表頁現亦印 **8.7**，並寫 42 則正面／84%、5 則混合／10%、3 則負面／6%，同主頁 50 則一致。早前列表頁印 8.8、合計 43 則、同主頁不一致的情況，今次已不在頁上。「Showing 18 User Reviews」是分頁，不是總數。本站摘要跟主頁。
 
 來源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
