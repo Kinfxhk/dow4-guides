@@ -2136,6 +2136,20 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .pvp-vs-units { display: grid; grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); gap: 0.55rem; }
 .pvp-m-table-pane tr[data-m-pick] { cursor: pointer; }
 .pvp-m-table-pane tr[data-m-pick]:hover td { background: rgba(255, 32, 49, 0.12); }
+.pvp-row-open {
+  font: inherit;
+  font-weight: 700;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+.pvp-row-open:focus-visible {
+  outline: 2px solid #ffe29e;
+  outline-offset: 2px;
+}
 
 /* Visual Cost Delta Bars */
 .pvp-diff-list { display: flex; flex-direction: column; gap: 0.6rem; margin: 0.75rem 0 1.4rem; }

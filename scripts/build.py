@@ -3102,9 +3102,9 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
             "beta": beta_txt, "official": off_txt, "units": ku,
         })
         m_rows_list.append(
-            f'<tr data-m-pick="{me_k}:{vs_k}" tabindex="0" role="button" '
-            f'aria-label="{esc(t_zh(f"開啟 {pair_str} 對位", f"开启 {pair_str} 对位", f"Open {pair_str} matchup"))}">'
-            f"<td><strong>{esc(pair_str)}</strong></td><td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>"
+            f'<tr data-m-pick="{me_k}:{vs_k}">'
+            f'<td><button type="button" class="pvp-row-open">{esc(pair_str)}</button></td>'
+            f"<td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>"
         )
     m_head = "".join(f"<th>{esc(c)}</th>" for c in g["m_cols"])
     m_json = esc(json.dumps(m_payload, ensure_ascii=False))

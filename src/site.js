@@ -677,6 +677,18 @@
     if (e.target.closest && (e.target.closest(".term") || pop.contains(e.target))) return;
     closePop();
   });
+  function nextTabbable(from, backward) {
+    var nodes = Array.prototype.slice.call(document.querySelectorAll("a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]"));
+    var list = nodes.filter(function (el) {
+      if (pop.contains(el)) return false;
+      if (el.getAttribute("tabindex") === "-1") return false;
+      if (el.closest && el.closest("[hidden]")) return false;
+      return true;
+    });
+    var idx = list.indexOf(from);
+    if (idx < 0) return null;
+    return list[idx + (backward ? -1 : 1)] || null;
+  }
   document.addEventListener("keydown", function (e) {
     var term = e.target.closest ? e.target.closest(".term") : null;
     if (term && (e.key === "Enter" || e.key === " ")) {
@@ -685,20 +697,21 @@
       else openPop(term, true);
       return;
     }
-    if (!pop.hidden && current && e.key === "Tab") {
+    if (!pop.hidden && current && e.key === "Tab" && pop.contains(e.target)) {
       var items = Array.prototype.slice.call(pop.querySelectorAll("a[href], button"));
-      if (items.length) {
-        var onTerm = e.target === current || (current.contains && current.contains(e.target));
-        if (onTerm && !e.shiftKey) {
-          e.preventDefault();
-          items[0].focus();
-          return;
-        }
-        if (pop.contains(e.target) && e.shiftKey && e.target === items[0]) {
-          e.preventDefault();
-          current.focus();
-          return;
-        }
+      if (items.length && e.shiftKey && e.target === items[0]) {
+        e.preventDefault();
+        current.focus();
+        return;
+      }
+      if (items.length && !e.shiftKey && e.target === items[items.length - 1]) {
+        e.preventDefault();
+        var next = nextTabbable(current, false);
+        var back = current;
+        closePop();
+        if (next) next.focus();
+        else if (back) back.focus();
+        return;
       }
     }
     if (e.key === "Escape" && !pop.hidden) {
@@ -1171,6 +1184,7 @@
       if (e.key !== "Enter" && e.key !== " ") return;
       var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
       if (!row || !root.contains(row)) return;
+      if (e.target.closest && e.target.closest("button, a")) return;
       e.preventDefault();
       pickRow(row, true);
     });
