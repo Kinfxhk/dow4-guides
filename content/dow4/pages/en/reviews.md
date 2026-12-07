@@ -9,20 +9,20 @@ updated: 2026-12-07
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
-Figures change. The notes below reflect checks through 2026-12-07 07:08 (Hong Kong time). The Steam section is still the 2026-12-06 09:00 check. At 07:08 the OpenCritic main page still showed 85, 43 reviews, 88% recommend, and a player score of 7/20; the decimal fields were not extracted again, so 84.78 and 88.37% remain the 00:59 readings. Metacritic was rechecked at 07:08. The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
+Figures change. The notes below reflect checks through 2026-12-07 09:04 (Hong Kong time). The Steam store page now shows Very Positive, with 80% of 5,840 user reviews positive. OpenCritic was rechecked at 09:04: the displayed score, review count, recommend percent, percentile, player score, and decimal fields are unchanged at 85 (data 84.78), 43 reviews (24 Top Critic), 88% (data 88.37%), 93rd percentile, and 7/20. Metacritic's main-page User Score is still 8.7/10, but the rating count and mix changed. The standard edition unlocked worldwide at 16:00 UTC on 3 December (00:00 on 4 December, Hong Kong time), so Steam user reviews now include both Commander Edition early-unlock and standard-edition players.
 
 ## At a glance
 
 | Outlet | Score or verdict | Date |
 |---|---|---|
-| Steam | Very Positive; 81% of 5,146 reviews positive (2026-12-06 09:00 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-06 |
+| Steam | Very Positive; 80% of 5,840 reviews positive (2026-12-07 09:04 store snapshot); SteamDB reports a launch-day peak of 69,232 concurrent players | 2026-12-07 |
 | IGN | 9/10 (Editors' Choice) | 2026-12-04 |
 | PC Gamer | 93 | 2026-11-30 |
 | GamesRadar+ | Qualitative; OpenCritic lists 4.5/5 | 2026-11-30 |
 | TechRadar | Qualitative; calls it a “glorious return to form”, praising onboarding and combat | 2026-11-30 |
 | PC Games | Calls it their best RTS of the year; no numeric score | 2026-11-30 |
 | OpenCritic | Top Critic Average 85 (data 84.78); 43 reviews (24 Top Critic); main-page recommend 88% (data 88.37%); 93rd percentile | 2026-12-07 |
-| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 8.7/10 (Generally Favorable, main page 48 ratings: 40 positive / printed 83%, 5 mixed / printed 10%, 3 negative / printed 6%) | 2026-12-07 |
+| Metacritic | Metascore 84 (Generally Favorable); 50 scored PC critic reviews (51 listed: 47 positive / 94%, 3 mixed / 6%, 0 negative); User Score 8.7/10 (Generally Favorable, main page 44 ratings: 37 positive / printed 84%, 4 mixed / printed 9%, 3 negative / printed 7%) | 2026-12-07 |
 
 ## Steam (store display & early-access milestone)
 
@@ -30,7 +30,7 @@ Figures change. The notes below reflect checks through 2026-12-07 07:08 (Hong Ko
 
 Source: https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
 
-**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-06 09:00 HKT, the Steam store page shows Very Positive, with 81% of 5,146 user reviews positive.
+**[Third-party]** SteamDB (2026-12-04 04:35 HKT) reports that on global launch day, 3 December, the game peaked at **69,232 concurrent players** on Steam, surpassing the earlier Commander Edition early-unlock peak of 42,992 and the series records of Dawn of War III (25,676 in 2017) and Dawn of War – Definitive Edition (18,262 in 2025). As of 2026-12-07 09:04 HKT, the Steam store page shows Very Positive, with 80% of 5,840 user reviews positive.
 
 Source: https://steamdb.info/app/2272360/charts/
 https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
@@ -68,7 +68,8 @@ Source: https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisc
 Source: https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**[Third-party]** Metacritic's PC reviews page (rechecked 2026-12-07 07:08 HKT) still holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (still 51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Visible scores still include Eurogamer Germany 100, Destructoid 85 (2 December 2026), PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The main-page User Score summary is still **8.7/10** (Generally Favorable); it did not fall again. The page now says it is based on **48 user ratings**: 40 positive, printed as 83%; 5 mixed, printed as 10%; 3 negative, printed as 6%. Those percentages are printed on the main page. Five of 48 is about 10.4%, and the page prints 10%; 40 of 48 is about 83.3%, which matches the printed 83%.
+**[Third-party]** Metacritic's PC reviews page (rechecked 2026-12-07 09:04 HKT) still holds at **Metascore 84** (Generally Favorable) based on **50 scored critic reviews** (still 51 listed): 47 positive / 94%, 3 mixed / 6%, 0 negative. Scores visible this pass include Eurogamer Germany 100, PC Gamer 93, GamesRadar+ 90, DualShockers 90, IGN Deutschland 90, Gamer.no 90, MMORPG.com 90, Uagna.it 90, and GRYOnline.pl 60. The main-page User Score summary is still **8.7/10** (Generally Favorable); it did not fall again. The page now says it is based on **44 user ratings**: 37 positive, printed as 84%; 4 mixed, printed as 9%; 3 negative, printed as 7%. Those percentages are printed on the main page. 37 of 44 is about 84.1%, which matches the printed 84%; 4 of 44 is about 9.1%, and the page prints 9%; 3 of 44 is about 6.8%, and the page prints 7%. The user-reviews list page still prints **8.8**, with 37 positive / 86%, 4 mixed / 9%, and 2 negative / 5% (37+4+2=43, which does not match the main page's 44). "Showing 15 User Reviews" is pagination, not the total. This site follows the main-page summary.
 
 Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
+https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/user-reviews/
