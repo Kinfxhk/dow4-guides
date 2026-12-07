@@ -678,12 +678,31 @@
     closePop();
   });
   function nextTabbable(from, backward) {
-    var nodes = Array.prototype.slice.call(document.querySelectorAll("a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]"));
-    var list = nodes.filter(function (el) {
-      if (pop.contains(el)) return false;
-      if (el.getAttribute("tabindex") === "-1") return false;
-      if (el.closest && el.closest("[hidden]")) return false;
-      return true;
+    var sel = "a[href], button:not([disabled]), input:not([disabled]):not([type='hidden']), select:not([disabled]), textarea:not([disabled]), summary, [tabindex]";
+    var nodes = Array.prototype.slice.call(document.querySelectorAll(sel));
+    function shown(el) {
+      if (!el || pop.contains(el) || el.disabled) return false;
+      if (el.closest && el.closest("[hidden], [inert]")) return false;
+      if (el.getAttribute("tabindex") === "-1" || el.tabIndex < 0) return false;
+      var closed = el.closest && el.closest("details:not([open])");
+      if (closed && el.tagName !== "SUMMARY") return false;
+      var style = window.getComputedStyle(el);
+      if (style.display === "none" || style.visibility === "hidden") return false;
+      return el.getClientRects().length > 0;
+    }
+    var list = nodes.filter(shown);
+    list.sort(function (a, b) {
+      var at = a.tabIndex > 0 ? a.tabIndex : 0;
+      var bt = b.tabIndex > 0 ? b.tabIndex : 0;
+      if (at !== bt) {
+        if (at === 0) return 1;
+        if (bt === 0) return -1;
+        return at - bt;
+      }
+      var pos = a.compareDocumentPosition(b);
+      if (pos & Node.DOCUMENT_POSITION_FOLLOWING) return -1;
+      if (pos & Node.DOCUMENT_POSITION_PRECEDING) return 1;
+      return 0;
     });
     var idx = list.indexOf(from);
     if (idx < 0) return null;
