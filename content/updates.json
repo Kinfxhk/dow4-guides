@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-07T20:05:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核評分。Steam 仍是 Very Positive，好評仍是 80%，則數由 5,952 改為 6,048。Metacritic Metascore 仍是 84（計分 50／列表 51）。主頁玩家評分摘要由 8.7／10、50 則降至 8.3／10、55 則：42 正面／頁印 76%、8 混合／頁印 15%、5 負面／頁印 9%。玩家評論列表頁亦印 8.3，同主頁一致。OpenCritic 顯示分、則數、推薦率、百分位、玩家進度未變（85、43 則、88%、第 93 百分位、8／20）；頁內小數再抽出仍是 84.78 與 88.37%。",
+        "zh-Hans": "重核评分。Steam 仍是 Very Positive，好评仍是 80%，则数由 5,952 改为 6,048。Metacritic Metascore 仍是 84（计分 50／列表 51）。主页玩家评分摘要由 8.7／10、50 则降至 8.3／10、55 则：42 正面／页印 76%、8 混合／页印 15%、5 负面／页印 9%。玩家评论列表页亦印 8.3，同主页一致。OpenCritic 显示分、则数、推荐率、百分位、玩家进度未变（85、43 则、88%、第 93 百分位、8／20）；页内小数再抽出仍是 84.78 与 88.37%。",
+        "en": "Rechecked scores. Steam is still Very Positive, still 80% positive, now of 6,048 reviews (was 5,952). Metacritic Metascore is still 84 (50 scored / 51 listed). The main-page User Score fell from 8.7/10 across 50 ratings to 8.3/10 across 55: 42 positive / printed 76%, 8 mixed / printed 15%, 5 negative / printed 9%. The user-reviews list page also prints 8.3 and matches the main page. OpenCritic's displayed score, review count, recommend percent, percentile, and player progress were unchanged (85, 43 reviews, 88%, 93rd percentile, 8/20). The decimal fields were extracted again and are still 84.78 and 88.37%.",
+        "ja": "スコアを再確認。Steam は Very Positive のまま、好評は 80% のまま、件数は 5,952 件から 6,048 件。Metacritic の Metascore は 84（採点 50／掲載 51）のまま。主頁のユーザースコア要約は 8.7／10、50 件から 8.3／10、55 件へ下がり、好評 42／印字 76%、混合 8／印字 15%、否定 5／印字 9%。ユーザーレビュー一覧も 8.3 と印字し、主頁と一致する。OpenCritic の表示点、件数、推薦率、パーセンタイル、プレイヤー進捗は変わっていない（85、43 件、88%、93 パーセンタイル、8／20）。ページ内小数を再抽出し、84.78 と 88.37% のままだった。",
+        "ko": "점수를 다시 확인했다. Steam은 Very Positive를 유지하고 긍정 비율은 80%를 유지하며, 건수는 5,952건에서 6,048건이다. Metacritic Metascore는 84（반영 50／목록 51）다. 메인 페이지 사용자 점수 요약은 8.7／10, 50건에서 8.3／10, 55건으로 내려갔고, 긍정 42／인쇄 76%, 혼합 8／인쇄 15%, 부정 5／인쇄 9%다. 사용자 리뷰 목록도 8.3을 인쇄해 메인 페이지와 맞다. OpenCritic 표시 점수, 건수, 추천 비율, 백분위, 플레이어 진행은 그대로다（85, 43건, 88%, 93번째 백분위, 8／20）. 페이지 안 소수를 다시 뽑았고 84.78과 88.37% 그대로다."
+      }
+    },
+    {
+      "at": "2026-12-07T13:32:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核評分。Steam 仍是 Very Positive，好評仍是 80%，則數由 5,840 改為 5,952。Metacritic Metascore 仍是 84；主頁玩家評分摘要仍是 8.7／10，但改為 50 則：42 正面／頁印 84%、5 混合／頁印 10%、3 負面／頁印 6%。玩家評論列表頁現亦印 8.7，同主頁一致；早前列表印 8.8、合計 43 則的不一致已不在頁上。OpenCritic 顯示分、則數、推薦率、百分位未變（85、43 則、88%、第 93 百分位）；玩家進度由 7／20 改為 8／20，仍未顯示玩家分。頁內小數今次沒有再抽出。",
+        "zh-Hans": "重核评分。Steam 仍是 Very Positive，好评仍是 80%，则数由 5,840 改为 5,952。Metacritic Metascore 仍是 84；主页玩家评分摘要仍是 8.7／10，但改为 50 则：42 正面／页印 84%、5 混合／页印 10%、3 负面／页印 6%。玩家评论列表页现亦印 8.7，同主页一致；早前列表印 8.8、合计 43 则的不一致已不在页上。OpenCritic 显示分、则数、推荐率、百分位未变（85、43 则、88%、第 93 百分位）；玩家进度由 7／20 改为 8／20，仍未显示玩家分。页内小数今次没有再抽出。",
+        "en": "Rechecked scores. Steam is still Very Positive, still 80% positive, now of 5,952 reviews (was 5,840). Metacritic Metascore is still 84. The main-page User Score is still 8.7/10, but it is now 50 ratings: 42 positive / printed 84%, 5 mixed / printed 10%, 3 negative / printed 6%. The user-reviews list page now also prints 8.7 and matches the main page; the earlier list-page 8.8 (total 43) mismatch is no longer on the page. OpenCritic's displayed score, review count, recommend percent, and percentile were unchanged (85, 43 reviews, 88%, 93rd percentile). Player progress is now 8/20 (was 7/20); the player score is still hidden. The decimal fields were not extracted again.",
+        "ja": "スコアを再確認。Steam は Very Positive のまま、好評は 80% のまま、件数は 5,840 件から 5,952 件。Metacritic の Metascore は 84 のまま。主頁のユーザースコア要約は 8.7／10 のままだが、今は 50 件で、好評 42／印字 84%、混合 5／印字 10%、否定 3／印字 6%。ユーザーレビュー一覧も 8.7 と印字し、主頁と一致する。以前の一覧が 8.8、合計 43 件で一致しなかった状態はページにない。OpenCritic の表示点、件数、推薦率、パーセンタイルは変わっていない（85、43 件、88%、93 パーセンタイル）。プレイヤー進捗は 7／20 から 8／20 になり、プレイヤー評価は未表示。ページ内の小数は今回再抽出していない。",
+        "ko": "점수를 다시 확인했다. Steam은 Very Positive를 유지하고 긍정 비율은 80%를 유지하며, 건수는 5,840건에서 5,952건이다. Metacritic Metascore는 84다. 메인 페이지 사용자 점수 요약은 8.7／10을 유지하지만 이제 50건이며, 긍정 42／인쇄 84%, 혼합 5／인쇄 10%, 부정 3／인쇄 6%다. 사용자 리뷰 목록도 8.7을 인쇄해 메인 페이지와 맞다. 앞서 목록이 8.8, 합계 43건으로 맞지 않던 상태는 페이지에 없다. OpenCritic 표시 점수, 건수, 추천 비율, 백분위는 그대로다（85, 43건, 88%, 93번째 백분위）. 플레이어 진행은 7／20에서 8／20으로 바뀌었고 플레이어 점수는 아직 표시되지 않는다. 페이지 안 소수는 이번에 다시 뽑지 않았다."
+      }
+    },
+    {
       "at": "2026-12-07T09:04:00+08:00",
       "category": "reference",
       "slug": "reviews",
