@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T02:17:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "收錄 Steam 與 Deep Silver 的官方 Accolades Trailer（Steam 公告 2026-12-08 00:00:21 香港時間；Deep Silver 卡片 12/7/2026，無鐘點）。正文沒有媒體名稱或新分數。不是補丁。",
+        "zh-Hans": "收录 Steam 与 Deep Silver 的官方 Accolades Trailer（Steam 公告 2026-12-08 00:00:21 香港时间；Deep Silver 卡片 12/7/2026，无钟点）。正文没有媒体名称或新分数。不是补丁。",
+        "en": "Added the official Accolades Trailer from Steam and Deep Silver (Steam post 2026-12-08 00:00:21 HKT; Deep Silver card dated 12/7/2026, no clock). The text names no outlets and publishes no new scores. Not a patch.",
+        "ja": "Steam と Deep Silver の公式 Accolades Trailer を追加した（Steam 告知は 2026-12-08 00:00:21 香港時間。Deep Silver のカードは 12/7/2026 で時刻なし）。本文に媒体名も新しい点数もない。パッチではない。",
+        "ko": "Steam과 Deep Silver의 공식 Accolades Trailer를 추가했다（Steam 공지 2026-12-08 00:00:21 홍콩 시간. Deep Silver 카드는 12/7/2026, 시각 없음）. 본문에 매체 이름이나 새 점수는 없다. 패치가 아니다."
+      }
+    },
+    {
+      "at": "2026-12-08T02:17:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核彙整站。Steam 商店評價今次沒有重核。OpenCritic 顯示分仍是 85，收錄由 43 則改為 44 則，推薦由 88% 改為 89%，百分位仍是第 93，玩家進度仍是 8／20。頁內小數今次沒有再抽出。Metacritic Metascore 仍是 84（主頁仍寫 50 則）。主頁玩家評分由 8.3／10、55 則降至 8.2／10、59 則：44 正面／頁印 75%、9 混合／頁印 15%、6 負面／頁印 10%。列表頁印 8.2。",
+        "zh-Hans": "重核汇总站。Steam 商店评价今次没有重核。OpenCritic 显示分仍是 85，收录由 43 则改为 44 则，推荐由 88% 改为 89%，百分位仍是第 93，玩家进度仍是 8／20。页内小数今次没有再抽出。Metacritic Metascore 仍是 84（主页仍写 50 则）。主页玩家评分由 8.3／10、55 则降至 8.2／10、59 则：44 正面／页印 75%、9 混合／页印 15%、6 负面／页印 10%。列表页印 8.2。",
+        "en": "Rechecked aggregators. The Steam store rating was not rechecked. OpenCritic's displayed score is still 85, the review count is now 44 (was 43), recommend is now 89% (was 88%), the percentile is still 93rd, and player progress is still 8/20. The decimal fields were not extracted again. Metacritic Metascore is still 84 (the main page still says 50 critic reviews). The main-page User Score fell from 8.3/10 across 55 ratings to 8.2/10 across 59: 44 positive / printed 75%, 9 mixed / printed 15%, 6 negative / printed 10%. The list page prints 8.2.",
+        "ja": "集計サイトを再確認。Steam ストア評価は今回再確認していない。OpenCritic の表示点は 85 のまま、収録は 43 件から 44 件、推薦は 88% から 89%、パーセンタイルは 93 のまま、プレイヤー進捗は 8／20 のまま。ページ内小数は今回再抽出していない。Metacritic の Metascore は 84 のまま（主頁はなお 50 件）。主頁のユーザースコアは 8.3／10、55 件から 8.2／10、59 件へ下がり、好評 44／印字 75%、混合 9／印字 15%、否定 6／印字 10%。一覧は 8.2 と印字する。",
+        "ko": "집계 사이트를 다시 확인했다. Steam 상점 평가는 이번에 다시 확인하지 않았다. OpenCritic 표시 점수는 85를 유지하고, 수록은 43건에서 44건, 추천은 88%에서 89%, 백분위는 93번째를 유지하며, 플레이어 진행은 8／20 그대로다. 페이지 안 소수는 이번에 다시 뽑지 않았다. Metacritic Metascore는 84다（메인 페이지는 여전히 50건）. 메인 페이지 사용자 점수는 8.3／10, 55건에서 8.2／10, 59건으로 내려갔고, 긍정 44／인쇄 75%, 혼합 9／인쇄 15%, 부정 6／인쇄 10%다. 목록 페이지는 8.2를 인쇄한다."
+      }
+    },
+    {
       "at": "2026-12-07T20:05:00+08:00",
       "category": "reference",
       "slug": "reviews",

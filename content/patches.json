@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T00:00:21+08:00",
+      "kind": "announcement",
+      "title": "Warhammer 40,000: Dawn of War IV - Accolades Trailer",
+      "gid": "1851095567587974",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1851095567587974",
+      "highlights": {
+        "zh-Hant": [
+          "Steam 社區公告於 2026-12-08 00:00:21（香港時間）發布官方 Accolades Trailer。正文只寫要看評測怎麼說、多謝社群上戰場，並以「At last, back to war!」作結。公告內嵌 YouTube，影片編號 WknrQ7oIgdg。",
+          "Deep Silver 新聞頁刊出同一則。列表卡片日期是 12/7/2026，沒有鐘點。正文同樣沒有列出媒體名稱或分數。影片要接受 cookie 才播放，頁內嵌入 Vimeo，編號 1253317606。",
+          "不是補丁或平衡說明。公告正文沒有新的評分數字。"
+        ],
+        "zh-Hans": [
+          "Steam 社区公告于 2026-12-08 00:00:21（香港时间）发布官方 Accolades Trailer。正文只写要看评测怎么说、多谢社群上战场，并以「At last, back to war!」作结。公告内嵌 YouTube，影片编号 WknrQ7oIgdg。",
+          "Deep Silver 新闻页刊出同一则。列表卡片日期是 12/7/2026，没有钟点。正文同样没有列出媒体名称或分数。影片要接受 cookie 才播放，页内嵌入 Vimeo，编号 1253317606。",
+          "不是补丁或平衡说明。公告正文没有新的评分数字。"
+        ],
+        "en": [
+          "The Steam community announcement at 2026-12-08 00:00:21 (Hong Kong time) publishes the official Accolades Trailer. The post only says to see what critics are saying, thanks the community for joining the battlefield, and signs off with \"At last, back to war!\" It embeds a YouTube video, id WknrQ7oIgdg.",
+          "Deep Silver published the same post. The news-index card is dated 12/7/2026, with no clock. That article also does not name outlets or scores. The video plays after accepting cookies, and the page embeds Vimeo id 1253317606.",
+          "Not a patch or balance note. The announcement text does not publish new scores."
+        ],
+        "ja": [
+          "Steam のコミュニティ告知が 2026-12-08 00:00:21（香港時間）に公式 Accolades Trailer を公開した。本文は、批評が何と言っているかを見てほしいこと、戦場に来てくれたコミュニティへの感謝、「At last, back to war!」の結びだけ。告知には YouTube が埋め込まれ、動画 ID は WknrQ7oIgdg。",
+          "Deep Silver のニュース頁も同じ記事を載せている。一覧カードの日付は 12/7/2026 で、時刻はない。本文も媒体名や点数を書いていない。動画は cookie を受け入れると再生され、頁内の埋め込みは Vimeo、ID は 1253317606。",
+          "パッチやバランス調整ではない。告知本文に新しい点数はない。"
+        ],
+        "ko": [
+          "Steam 커뮤니티 공지가 2026-12-08 00:00:21（홍콩 시간）에 공식 Accolades Trailer를 올렸다. 본문은 평론이 뭐라고 하는지 보라는 말, 전장에 함께한 커뮤니티에 대한 감사, 「At last, back to war!」로 끝난다. 공지에 YouTube가 들어가 있고 영상 ID는 WknrQ7oIgdg다.",
+          "Deep Silver 뉴스 페이지도 같은 글을 실었다. 목록 카드 날짜는 12/7/2026이고 시각은 없다. 본문도 매체 이름이나 점수를 적지 않았다. 영상은 쿠키를 수락해야 재생되며, 페이지 안 임베드는 Vimeo, ID는 1253317606이다.",
+          "패치나 밸런스 노트가 아니다. 공지 본문에 새 점수는 없다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-05T00:33:35+08:00",
       "kind": "patch",
       "version": "1.0.5",
