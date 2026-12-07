@@ -81,7 +81,8 @@
 
 新增衝突／用字：S41 官方寫 Potentia Delta-9（中間空格）；部分評測／社區（第三方）寫 Potentia-Delta-9。兩邊並列、各附來源，不要把第三方拼法升成官方，亦不要默認哪個是「錯字」。S42 檔期仍寫 9 月 17 日，屬過時（機制描述仍按該官方文）。預覽／評測在徽章上屬 Third-party，不屬 Official。
 
-
+| ID | 等級 | 打開 | 頁內可見日期 | 本輪打開（香港時間） | URL | 備註 |
+|---|---|---|---|---|---|---|
 | S50 | 官方陳述；第三方 Reddit 轉寫官方 Discord AMA | 是（PullPush 封存投稿正文；非 reddit.com 即時 API） | 轉寫帖 created_utc 1759344018＝2025-10-02 02:40 香港時間 | 2026-12-01 | https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/ | Reddit 用戶 `--Karma` 轉寫「Dawn of War IV AMA. The developers answer your questions」。講者：Grant（Deep Silver 社區）、Jan Theysen（KING Art Creative Director／DoW IV Game Director）、Elliott（KING Art 高級設計師）。本地檔：`/workspace/dow40k-research/raw/reddit-pullpush/submissions-...dow4....json` 及 `comments-1nvgm3z.json`（留言**不**當官方）。要點：戰役選擇與約 50／70 關、合作同一支軍隊、戰役配裝與 Stratagems、Auto／攻擊矩形／近戰綁定／Retreat、經濟與 upkeep、Ork Waaagh! 閾值與冷卻、Necron 領域、潛行偵測、獸性、無士氣、100+ 單位（武器選項不另計）。 |
 | S51 | 官方陳述；第三方 Reddit 轉寫官方 Discord AMA | 是（同上） | 轉寫帖 created_utc 1765402579＝2025-12-11 05:36 香港時間 | 2026-12-01 | https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/ | 同一用戶轉寫「Dawn of War 4 second Developer AMA」，正文結尾寫官方 Discord。嘉賓 Jan Theysen、Elliott。要點：Lion 對 Guilliman（Segmentum Nihilus）；Angelos／Lion 非常規 Commander；約 70 關、一次約 50、互斥任務；至少 30 張地圖；護甲／穿甲；2–4 名具名 Skirmish／MP 指揮官、Last Stand 當時較少；重播／觀察者將會有但當時未定檔期；自訂熱鍵「正在實作」；Painter 將含遊戲內單位。**與較後官方衝突要並列**：Ork Stratagems 免費（深訪）對 AMA 閾值／冷卻；上市 5 位 LS Commander 對 AMA「會少一些」。封存滯後：本包所用 PullPush 裡面 r/dawnofwar 最新投稿為 2026-10-13（香港時間）。官方 reddit.com JSON／RSS 從此電腦為 403／429，無規避。 |
 

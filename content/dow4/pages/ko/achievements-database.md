@@ -2,7 +2,7 @@
 locale: ko
 slug: achievements-database
 title: 도전 과제·전체 유닛 수치·시스템 데이터베이스
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 # 도전 과제·전체 유닛 수치·시스템 데이터베이스
@@ -153,12 +153,12 @@ updated: 2026-12-01
 
 ### 자원 거점 및 경제 규칙 요약
 
-| Faction | Outpost | Economy & Tactical Role |
+| 진영 | 전초기지 | 경제와 전술 역할 |
 |---|---|---|
-| Space Marines | Auspex Shrine | Lv1 pays back in ~50s; build Lv1 early, upgrade Lv3 after maxing Power. |
-| Orks | Listening Shack | +65 Req/min per level (Lv2 ~200 Req + 10 Power, Lv3 ~300 Req + 30 Power). |
-| Necrons | Protocol Relay | 15 Dominion/level (+2 Dominion/min); primary purpose is faster production speed. |
-| Adeptus Mechanicus | Sensorium | ~150 Req/level; feeds Noosphere Network (losing one raises army unit costs). |
+| Space Marines | Auspex Shrine | 1레벨은 약 50초면 본전. 초반에 1레벨을 짓고, Power를 최대로 올린 뒤 3레벨로. |
+| Orks | Listening Shack | 레벨마다 분당 Requisition +65（2레벨 약 200 Req + 10 Power, 3레벨 약 300 Req + 30 Power）. |
+| Necrons | Protocol Relay | 레벨마다 Dominion 15（분당 +2 Dominion）. 핵심은 유닛 생산 속도를 높이는 것. |
+| Adeptus Mechanicus | Sensorium | 레벨마다 약 150 Req. Noosphere를 넓히며, 하나 잃으면 군 전체 유닛 비용이 오른다. |
 
 출처: https://allthings.how/dawn-of-war-4-units/
 https://www.dawnofwar4db.com/beginners-guide

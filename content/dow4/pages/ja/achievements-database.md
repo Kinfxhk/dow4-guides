@@ -2,7 +2,7 @@
 locale: ja
 slug: achievements-database
 title: 実績・全ユニット数値・システムデータベース
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 # 実績・全ユニット数値・システムデータベース
@@ -153,12 +153,12 @@ updated: 2026-12-01
 
 ### 資源拠点と経済システム概要
 
-| Faction | Outpost | Economy & Tactical Role |
+| 勢力 | 前哨 | 経済と戦術上の役割 |
 |---|---|---|
-| Space Marines | Auspex Shrine | Lv1 pays back in ~50s; build Lv1 early, upgrade Lv3 after maxing Power. |
-| Orks | Listening Shack | +65 Req/min per level (Lv2 ~200 Req + 10 Power, Lv3 ~300 Req + 30 Power). |
-| Necrons | Protocol Relay | 15 Dominion/level (+2 Dominion/min); primary purpose is faster production speed. |
-| Adeptus Mechanicus | Sensorium | ~150 Req/level; feeds Noosphere Network (losing one raises army unit costs). |
+| Space Marines | Auspex Shrine | レベル1は約50秒で元が取れる。序盤はレベル1を建て、Powerを最大にしてからレベル3へ。 |
+| Orks | Listening Shack | 1レベルごとに毎分 +65 Requisition（レベル2は約200 Req + 10 Power、レベル3は約300 Req + 30 Power）。 |
+| Necrons | Protocol Relay | 1レベルごとに 15 Dominion（毎分 +2 Dominion）。主な目的はユニット生産を速くすること。 |
+| Adeptus Mechanicus | Sensorium | 1レベルあたり約 150 Req。Noosphere を広げる（1つ失うと軍全体のユニットコストが上がる）。 |
 
 出典：https://allthings.how/dawn-of-war-4-units/
 https://www.dawnofwar4db.com/beginners-guide

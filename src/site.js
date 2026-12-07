@@ -557,7 +557,7 @@
     return x >= left && x <= right && y >= top && y <= bottom;
   }
 
-  function openPop(term) {
+  function openPop(term, focusInside) {
     var info = termData(term.dataset.en || "");
     if (!info || !info.forms || !info.forms.length) return;
     var box = term.getBoundingClientRect();
@@ -617,8 +617,17 @@
       pop.appendChild(guide);
     }
     pop.hidden = false;
+    var label = pop.querySelector(".term-en");
+    if (label) {
+      label.id = "term-pop-label";
+      pop.setAttribute("aria-labelledby", "term-pop-label");
+    }
     bindPopScroll();
     place();
+    if (focusInside) {
+      var first = pop.querySelector(".term-forms a[href], a.term-guide-link, button");
+      if (first) first.focus();
+    }
   }
 
   content.addEventListener("mouseover", function (e) {
@@ -673,8 +682,24 @@
     if (term && (e.key === "Enter" || e.key === " ")) {
       e.preventDefault();
       if (current === term && !pop.hidden) closePop();
-      else openPop(term);
+      else openPop(term, true);
       return;
+    }
+    if (!pop.hidden && current && e.key === "Tab") {
+      var items = Array.prototype.slice.call(pop.querySelectorAll("a[href], button"));
+      if (items.length) {
+        var onTerm = e.target === current || (current.contains && current.contains(e.target));
+        if (onTerm && !e.shiftKey) {
+          e.preventDefault();
+          items[0].focus();
+          return;
+        }
+        if (pop.contains(e.target) && e.shiftKey && e.target === items[0]) {
+          e.preventDefault();
+          current.focus();
+          return;
+        }
+      }
     }
     if (e.key === "Escape" && !pop.hidden) {
       var back = current;

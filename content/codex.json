@@ -2600,11 +2600,11 @@
         "cost": "450 Req, 30 Power"
       },
       "role": {
-        "zh-Hant": "星際戰士最強反裝甲步兵，專殺載具與超重巨獸。",
-        "zh-Hans": "星际战士最强反装甲步兵，专杀载具与超重巨兽。",
-        "en": "Highest anti-armour damage infantry in the Space Marine roster.",
-        "ja": "Highest anti-armour damage infantry in the Space Marine roster.",
-        "ko": "Highest anti-armour damage infantry in the Space Marine roster."
+        "zh-Hant": "星際戰士最強反裝甲步兵，專殺載具與超重巨獸。 官方 Hotfix 1.0.5 已下調此單位的預備隊生產成本，但未公布新數字；造價欄仍是熱修前的第三方數字。",
+        "zh-Hans": "星际战士最强反装甲步兵，专杀载具与超重巨兽。 官方 Hotfix 1.0.5 已下调此单位的预备队生产成本，但未公布新数字；造价栏仍是热修前的第三方数字。",
+        "en": "Highest anti-armour damage infantry in the Space Marine roster. Official Hotfix 1.0.5 reduced this unit's Reserve production cost by an unpublished amount; the cost field is still the pre-hotfix third-party figure.",
+        "ja": "Highest anti-armour damage infantry in the Space Marine roster. 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
+        "ko": "Highest anti-armour damage infantry in the Space Marine roster. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2681,11 +2681,11 @@
         "cost": "550 Req, 60 Power"
       },
       "role": {
-        "zh-Hant": "重裝菁英步兵，兼顧抗線與重火力深打。",
-        "zh-Hans": "重装菁英步兵，兼顾抗线与重火力深打。",
-        "en": "Heavily armoured elite infantry excelling at deep-strike pressure.",
-        "ja": "Heavily armoured elite infantry excelling at deep-strike pressure.",
-        "ko": "Heavily armoured elite infantry excelling at deep-strike pressure."
+        "zh-Hant": "重裝菁英步兵，兼顧抗線與重火力深打。 官方 Hotfix 1.0.5 已下調此單位的預備隊生產成本，但未公布新數字；造價欄仍是熱修前的第三方數字。",
+        "zh-Hans": "重装菁英步兵，兼顾抗线与重火力深打。 官方 Hotfix 1.0.5 已下调此单位的预备队生产成本，但未公布新数字；造价栏仍是热修前的第三方数字。",
+        "en": "Heavily armoured elite infantry excelling at deep-strike pressure. Official Hotfix 1.0.5 reduced this unit's Reserve production cost by an unpublished amount; the cost field is still the pre-hotfix third-party figure.",
+        "ja": "Heavily armoured elite infantry excelling at deep-strike pressure. 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
+        "ko": "Heavily armoured elite infantry excelling at deep-strike pressure. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2762,11 +2762,11 @@
         "cost": "720 Req, 75 Power"
       },
       "role": {
-        "zh-Hant": "全能重型無畏步行機甲，可由軌道儲備空投進場。",
-        "zh-Hans": "全能重型无畏步行机甲，可由轨道储备空投进场。",
-        "en": "All-purpose heavy walker deployable from orbital reserves.",
-        "ja": "All-purpose heavy walker deployable from orbital reserves.",
-        "ko": "All-purpose heavy walker deployable from orbital reserves."
+        "zh-Hant": "全能重型無畏步行機甲，可由軌道儲備空投進場。 官方 Hotfix 1.0.5 已下調此單位的預備隊生產成本，但未公布新數字；造價欄仍是熱修前的第三方數字。",
+        "zh-Hans": "全能重型无畏步行机甲，可由轨道储备空投进场。 官方 Hotfix 1.0.5 已下调此单位的预备队生产成本，但未公布新数字；造价栏仍是热修前的第三方数字。",
+        "en": "All-purpose heavy walker deployable from orbital reserves. Official Hotfix 1.0.5 reduced this unit's Reserve production cost by an unpublished amount; the cost field is still the pre-hotfix third-party figure.",
+        "ja": "All-purpose heavy walker deployable from orbital reserves. 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
+        "ko": "All-purpose heavy walker deployable from orbital reserves. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -5285,7 +5285,7 @@
           "亦可切換直瞄重砲對抗敵方主戰坦克。"
         ],
         "zh-Hans": [
-          "超远程曲射重炮能隔著掩体轰炸敌军阵地。",
+          "超远程曲射重炮能隔着掩体轰炸敌军阵地。",
           "亦可切换直瞄重炮对抗敌方主战坦克。"
         ],
         "en": [

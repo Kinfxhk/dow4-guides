@@ -27,7 +27,7 @@ SRC_HEADING = {
     "ja": "出典",
     "ko": "출처",
 }
-# Keep host labels aligned with scripts/build.py HOST_LABELS.
+# Host labels live in scripts/tech_pages.py (imported as HOST_LABELS).
 HOST_LABELS = {
     "store.steampowered.com": "Steam",
     "api.steampowered.com": "Steam API",
@@ -58,6 +58,24 @@ HOST_LABELS = {
     "www.ign.com": "IGN",
     "www.gamespot.com": "GameSpot",
     "www.metacritic.com": "Metacritic",
+    "www.dawnofwar4db.com": "DawnOfWar4DB",
+    "dawnofwar4db.com": "DawnOfWar4DB",
+    "metabot.gg": "Metabot",
+    "www.metabot.gg": "Metabot",
+    "dawnofwar4.wiki.fextralife.com": "Fextralife",
+    "dawnofwar4.wikitactics.com": "WikiTactics",
+    "allthings.how": "AllThings.How",
+    "www.allthings.how": "AllThings.How",
+    "gamerblurb.com": "GamerBlurb",
+    "www.gamerblurb.com": "GamerBlurb",
+    "guides-factory.com": "Guides Factory",
+    "www.guides-factory.com": "Guides Factory",
+    "thegameswiki.com": "TheGamesWiki",
+    "www.thegameswiki.com": "TheGamesWiki",
+    "dow4guides.com": "DoW4 Guides",
+    "www.dow4guides.com": "DoW4 Guides",
+    "dow4stats.com": "DoW4Stats",
+    "www.dow4stats.com": "DoW4Stats",
 }
 
 

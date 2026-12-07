@@ -57,6 +57,7 @@ LANG_NAME = {
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pvp_faction_pages import PVP_FACTION_SLUGS, pvp_portal_html, render_pvp_faction
 from tech_pages import (
+    HOST_LABELS,
     TECH_FACTION_SLUGS,
     TECH_OVERVIEW_SLUG,
     render_tech_faction,
@@ -719,37 +720,6 @@ SRC_UI = {
         "standing": "연 출처. 공식／제3자／미확인.",
         "legend": "자료 라벨",
     },
-}
-HOST_LABELS = {
-    "store.steampowered.com": "Steam",
-    "api.steampowered.com": "Steam API",
-    "cdn.akamai.steamstatic.com": "Steam manual",
-    "www.deepsilver.com": "Deep Silver",
-    "deepsilver.com": "Deep Silver",
-    "presse.plaion.com": "PLAION",
-    "press.plaion.com": "PLAION",
-    "to.plaion.com": "PLAION",
-    "dawnofwar4.com": "dawnofwar4.com",
-    "www.dawnofwar4.com": "dawnofwar4.com",
-    "www.warhammer-community.com": "Warhammer Community",
-    "dow.fandom.com": "Fandom",
-    "dow4.wiki": "dow4.wiki",
-    "game.wiki": "game.wiki",
-    "www.pcgames.de": "PC Games",
-    "www.gamesradar.com": "GamesRadar+",
-    "www.techradar.com": "TechRadar",
-    "www.pcgamer.com": "PC Gamer",
-    "www.reddit.com": "Reddit",
-    "help.relic.com": "Relic Help",
-    "wh40k.lexicanum.com": "Lexicanum",
-    "en.wikipedia.org": "Wikipedia",
-    "segaretro.org": "Sega Retro",
-    "www.feralinteractive.com": "Feral",
-    "dawnofwar2.wiki.gg": "Dawn of War II wiki",
-    "strategywiki.org": "StrategyWiki",
-    "www.ign.com": "IGN",
-    "www.gamespot.com": "GameSpot",
-    "www.metacritic.com": "Metacritic",
 }
 SRC_LABEL = re.compile(
     r"^(?:社區|社区|コミュニティ|커뮤니티)?\s*"
@@ -3132,7 +3102,9 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
             "beta": beta_txt, "official": off_txt, "units": ku,
         })
         m_rows_list.append(
-            f'<tr data-m-pick="{me_k}:{vs_k}" tabindex="0"><td><strong>{esc(pair_str)}</strong></td><td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>'
+            f'<tr data-m-pick="{me_k}:{vs_k}" tabindex="0" role="button" '
+            f'aria-label="{esc(t_zh(f"開啟 {pair_str} 對位", f"开启 {pair_str} 对位", f"Open {pair_str} matchup"))}">'
+            f"<td><strong>{esc(pair_str)}</strong></td><td>{esc(beta_txt)}</td><td>{esc(off_txt)}</td></tr>"
         )
     m_head = "".join(f"<th>{esc(c)}</th>" for c in g["m_cols"])
     m_json = esc(json.dumps(m_payload, ensure_ascii=False))
@@ -3171,8 +3143,8 @@ def render_competitive(locale: str, data: dict | None = None) -> tuple[str, str]
         f"</div>"
         f'<div class="pvp-m-card-pane" data-m-pane="card">'
         f'<div class="pvp-m-controls">'
-        f'<div class="pvp-m-group"><span class="pvp-m-k">{esc(t_zh("我方陣營", "我方阵营", "My Faction"))}</span><div class="pvp-m-btns">{btn_me}</div></div>'
-        f'<div class="pvp-m-group"><span class="pvp-m-k">{esc(t_zh("敵方陣營", "敌方阵营", "Enemy Faction"))}</span><div class="pvp-m-btns">{btn_vs}</div></div>'
+        f'<div class="pvp-m-group" role="group" aria-labelledby="pvp-m-me-k"><span class="pvp-m-k" id="pvp-m-me-k">{esc(t_zh("我方陣營", "我方阵营", "My Faction"))}</span><div class="pvp-m-btns">{btn_me}</div></div>'
+        f'<div class="pvp-m-group" role="group" aria-labelledby="pvp-m-vs-k"><span class="pvp-m-k" id="pvp-m-vs-k">{esc(t_zh("敵方陣營", "敌方阵营", "Enemy Faction"))}</span><div class="pvp-m-btns">{btn_vs}</div></div>'
         f"</div>"
         f'<div class="pvp-vs-stage" data-m-stage aria-live="polite">'
         f'<div class="pvp-vs-banner"><span class="pvp-vs-side"><img src="{first_m["meCrest"]}" alt="" width="36" height="36">{esc(first_m["meName"])}</span><strong class="pvp-vs-bolt">VS</strong><span class="pvp-vs-side">{esc(first_m["vsName"])}<img src="{first_m["vsCrest"]}" alt="" width="36" height="36"></span></div>'
@@ -4890,6 +4862,8 @@ def self_check(pages: dict, archive: dict) -> None:
     assert 'class="pvp-switch"' in tech_home and 'class="pvp-portal-grid"' in tech_home
     assert 'id="tech-compare"' in tech_home and 'id="tech-factions"' in tech_home
     assert 'class="tech-table-wrap"' in tech_home and 'class="sources-note"' in tech_home
+    assert 'class="rts-track ' in tech_home and 'class="rts-track-id"' in tech_home
+    assert '<a class="rts-track"' not in tech_home
     assert not article_has_bare_url(tech_home)
     for tech_slug in TECH_FACTION_SLUGS:
         assert f"{BASE}/zh-Hant/{tech_slug}/" in tech_home
@@ -4922,6 +4896,22 @@ def self_check(pages: dict, archive: dict) -> None:
         assert f"{BASE}/{loc}/pvp-adeptus-mechanicus/" in urls
         assert f"{BASE}/{loc}/{TECH_OVERVIEW_SLUG}/" in urls
         assert f"{BASE}/{loc}/tech-adeptus-mechanicus/" in urls
+        tech_tail = {
+            "zh-Hant": "回到總覽",
+            "zh-Hans": "回到总览",
+            "en": "Back to overview",
+            "ja": "概要に戻る",
+            "ko": "개요로",
+        }[loc]
+        tech_row = next(
+            (row for row in loc_idx if row.get("url") == f"{BASE}/{loc}/tech-adeptus-mechanicus/"),
+            None,
+        )
+        assert tech_row and tech_tail in tech_row.get("text", ""), (loc, tech_tail)
+        assert len(tech_row.get("text", "")) < 20000, loc
+        for warn_slug in ("system-reqs", "campaign", "controls", "last-stand"):
+            warn_html = (DIST / loc / warn_slug / "index.html").read_text(encoding="utf-8")
+            assert "badge-mixed" in warn_html, (loc, warn_slug)
     updates_page = (DIST / "zh-Hant" / "official-updates" / "index.html").read_text(encoding="utf-8")
     if has_patch:
         assert "更新說明" in updates_page

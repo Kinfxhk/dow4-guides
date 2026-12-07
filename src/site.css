@@ -2567,10 +2567,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 .prose .rts-prereq,
 .rts-prereq {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
   margin: 0.15rem 0 0;
   font-size: 0.78rem;
   line-height: 1.35;
@@ -2580,12 +2576,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .rts-tree-board.tech-flow {
     max-height: none;
     overscroll-behavior-y: auto;
-  }
-  .prose .rts-prereq,
-  .rts-prereq {
-    -webkit-line-clamp: unset;
-    display: block;
-    overflow: visible;
   }
 }
 .rts-nodes { display: flex; flex-direction: column; gap: 0.4rem; }
@@ -2610,6 +2600,14 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .rts-ico img { width: 32px; height: 32px; object-fit: cover; display: block; }
 .rts-bldg-copy { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
 .rts-bldg-copy strong { color: #fff6e4; font-size: 0.86rem; }
+.rts-bldg-role {
+  display: block;
+  margin-top: 0.12rem;
+  color: #ffe29e;
+  font-size: 0.68rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
 .rts-cat {
   font-family: var(--kicker), var(--sans-cjk);
   font-size: 0.68rem;
@@ -2685,7 +2683,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 }
 .rts-node-tech {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.28rem;
   min-width: 0;
   padding: 0.16rem 0.35rem;
@@ -2695,8 +2693,10 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   font-size: 0.72rem;
   line-height: 1.25;
 }
-.rts-node-tech .rts-emblem { width: 16px; height: 16px; flex: 0 0 auto; color: #9ff6ee; }
-.rts-tech-name { flex: 1 1 auto; min-width: 0; }
+.rts-node-tech .rts-emblem { width: 16px; height: 16px; flex: 0 0 auto; color: #9ff6ee; margin-top: 0.08rem; }
+.rts-tech-copy { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; gap: 0.08rem; }
+.rts-tech-name { min-width: 0; }
+.rts-tech-effect { color: #e7fffb; font-size: 0.66rem; line-height: 1.35; }
 .rts-tech-time {
   flex: 0 0 auto;
   color: #bffff6;
@@ -2841,7 +2841,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .rts-mile {
   flex: 0 0 auto;
   min-width: 4.8rem;
-  max-width: 8.5rem;
+  max-width: 12rem;
   padding: 0.22rem 0.4rem;
   text-align: center;
   background: rgba(0, 0, 0, 0.38);
@@ -2859,12 +2859,10 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .rts-mile-title {
   display: block;
   margin-top: 0.08rem;
-  color: var(--ink-dim);
+  color: #ffe29e;
   font-size: 0.66rem;
   line-height: 1.25;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
 }
 .rts-track .rts-col-arrow { margin: 0 0.05rem; align-self: center; }
 .prose a.rts-track-go,
