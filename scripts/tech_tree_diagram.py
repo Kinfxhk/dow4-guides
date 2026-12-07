@@ -548,11 +548,12 @@ def _research_node(locale: str, row: dict) -> str:
     timing = _time_pill(row.get("cost"))
     label = f"{name}. {effect}" if effect else name
     time_html = f'<span class="rts-tech-time">{esc(timing)}</span>' if timing else ""
+    effect_html = f'<span class="rts-tech-effect">{esc(effect)}</span>' if effect else ""
     return (
         "<li>"
-        f'<span class="rts-node-tech" title="{esc(effect)}" aria-label="{esc(label)}">'
+        f'<span class="rts-node-tech" aria-label="{esc(label)}">'
         f'{_emblem("research", 16)}'
-        f'<span class="rts-tech-name">{esc(name)}</span>'
+        f'<span class="rts-tech-copy"><span class="rts-tech-name">{esc(name)}</span>{effect_html}</span>'
         f"{time_html}</span></li>"
     )
 
@@ -629,17 +630,17 @@ def _column(locale: str, labels: dict, tier: dict, board: dict, buildings: list[
         role = _text(building.get("role"), locale)
         cost = _cost_pill(building.get("cost"))
         cat = _cat(labels, building.get("category"), locale)
-        title_attr = f' title="{esc(role)}"' if role else ""
         cost_html = f'<span class="rts-cost">{esc(cost)}</span>' if cost else ""
         cat_html = f'<span class="rts-cat">{esc(cat)}</span>' if cat else ""
+        role_html = f'<span class="rts-bldg-role">{esc(role)}</span>' if role else ""
         children = [rec for rec in board["units"] if rec["parent"] == bindex]
         techs = [rec for rec in board["research"] if rec["parent"] == bindex]
         used_units.update(rec["unit"]["id"] for rec in children)
         used_tech.update(id(rec["row"]) for rec in techs)
         body.append(
-            f'<div class="rts-node-bldg"{title_attr}>'
+            f'<div class="rts-node-bldg">'
             f'<div class="rts-bldg-main"><span class="rts-ico">{_bldg_face(building)}</span>'
-            f'<span class="rts-bldg-copy">{cat_html}<strong>{esc(name)}</strong>{cost_html}</span></div>'
+            f'<span class="rts-bldg-copy">{cat_html}<strong>{esc(name)}</strong>{cost_html}{role_html}</span></div>'
             f"{_branch(locale, children)}{_tech_list(locale, techs)}</div>"
         )
     orphans: dict[str, list] = {}

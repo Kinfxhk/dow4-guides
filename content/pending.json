@@ -479,11 +479,11 @@
         "https://x.com/KingRomstar/status/2128162876388979167"
       ],
       "why": {
-        "zh-Hant": "屬 Hotfix 1.0.3 上線後的單一玩家崩潰日誌回報；Hotfix 1.0.5 官方說明未提及此項，待上市後玩家實測是否仍會重現。",
-        "zh-Hans": "属 Hotfix 1.0.3 上线后的单一玩家崩溃日志回报；Hotfix 1.0.5 官方说明未提及此项，待上市后玩家实测是否仍会重现。",
-        "en": "Single-player post-Hotfix 1.0.3 crash log not listed in official known issues or Hotfix 1.0.5 patch notes; awaiting post-launch confirmation on whether it still reproduces.",
-        "ja": "Hotfix 1.0.3 適用後の単一プレイヤーによるクラッシュ報告であり、Hotfix 1.0.5 公式ノートにも記載がないため、製品版環境での再現有無を確認待ち。",
-        "ko": "Hotfix 1.0.3 적용 후 단일 플레이어의 크래시 로그 제보로 Hotfix 1.0.5 공식 노트에도 언급이 없어 정식 출시 환경 재현 여부 확인이 필요하다."
+        "zh-Hant": "屬 Hotfix 1.0.3 上線後的單一玩家崩潰日誌。全球上市（2026-12-04）後本站未再覆核，Hotfix 1.0.5 官方說明亦未提及 unit_nec_deathmark_disintegrator_default。不標成已修復，亦不寫成仍然重現。",
+        "zh-Hans": "属 Hotfix 1.0.3 上线后的单一玩家崩溃日志。全球上市（2026-12-04）后本站未再复核，Hotfix 1.0.5 官方说明亦未提及 unit_nec_deathmark_disintegrator_default。不标成已修复，亦不写成仍然重现。",
+        "en": "Single-player crash log from after Hotfix 1.0.3. This site has not rechecked it since global launch (2026-12-04), and Hotfix 1.0.5 notes do not mention unit_nec_deathmark_disintegrator_default. Not marked fixed, and not written as still reproducing.",
+        "ja": "Hotfix 1.0.3 適用後の単一プレイヤーによるクラッシュログ。グローバル発売（2026-12-04）後は本サイト未再確認で、Hotfix 1.0.5 公式ノートにも unit_nec_deathmark_disintegrator_default の記載はない。修正済みとも、現在も再現するとも書かない。",
+        "ko": "Hotfix 1.0.3 적용 후 단일 플레이어 크래시 로그다. 글로벌 출시(2026-12-04) 이후 이 사이트는 재확인하지 않았고, Hotfix 1.0.5 공식 노트에도 unit_nec_deathmark_disintegrator_default 언급이 없다. 수정됐다고도, 아직 재현된다고도 쓰지 않는다."
       }
     },
     {
@@ -501,11 +501,11 @@
         "https://www.reddit.com/r/dawnofwar/comments/1yayfrs/the_dow4_hotkey_problem/"
       ],
       "why": {
-        "zh-Hant": "屬社群回報的按鍵自訂限制，尚未經實機測試全預設與熱修後行為，待核實後再決定是否補入操作與熱鍵頁。",
-        "zh-Hans": "属社区回报的按键自定义限制，尚未经实机测试全预设与热修后行为，待核实后再决定是否补入操作与热键页。",
-        "en": "Community-reported keybind restriction not yet verified in-game across presets; awaiting live confirmation before adding to Controls & Hotkeys.",
-        "ja": "コミュニティ発のキー設定制限の報告であり、実機で各プリセットの挙動を確認してから操作・ホットキー頁への追記を判断する。",
-        "ko": "커뮤니티에서 제보된 단축키 설정 제한으로, 실기에서 프리셋별 동작을 확인한 뒤 조작 및 단축키 페이지 반영 여부를 결정한다."
+        "zh-Hant": "標準預設的建造鍵 I、O、P、[ ] 已寫在操作頁。改鍵時不能一鍵兩用、建造不接受 Shift／Ctrl 的說法，亦已以第三方／尚未確認收錄。不再寫成待核實後才補入。不把這則 Reddit 回報升成已核實限制。",
+        "zh-Hans": "标准预设的建造键 I、O、P、[ ] 已写在操作页。改键时不能一键两用、建造不接受 Shift／Ctrl 的说法，亦已以第三方／尚未确认收录。不再写成待核实后才补入。不把这则 Reddit 回报升成已核实限制。",
+        "en": "The Standard preset build keys I, O, P, and [ ] are already on Controls. The claim that remapping rejects duplicate keys and Shift/Ctrl for build commands is already listed there as third-party / unconfirmed. Drop the 'add after verification' wording. Do not treat this Reddit report as a verified restriction.",
+        "ja": "標準プリセットの建築キー I、O、P、[ ] は操作頁に既出。一キー二機能の拒否と、建築が Shift／Ctrl を受け付けないという記述も、第三者／未確認として既に収録済み。『確認後に追記』とは書かない。この Reddit 報告を確認済みの制限にはしない。",
+        "ko": "표준 프리셋 건설 키 I, O, P, [ ]는 이미 조작 페이지에 있다. 한 키에 두 기능을 못 넣고 건설이 Shift/Ctrl을 받지 않는다는 서술도 제3자／미확인으로 이미 적혀 있다. '확인 뒤 추가'라고 쓰지 않는다. 이 Reddit 제보를 확인된 제한으로 올리지 않는다."
       }
     },
     {
@@ -523,11 +523,11 @@
         "https://x.com/toolboxybrown/status/2127895286941143392"
       ],
       "why": {
-        "zh-Hant": "屬單一玩家於早解鎖期間的 Bug 回報，官方尚未列入已知問題清單，待更多玩家與熱修後核實。",
-        "zh-Hans": "属单一玩家于早解锁期间的 Bug 回报，官方尚未列入已知问题清单，待更多玩家与热修后核实。",
-        "en": "Single-player early-access bug report not yet listed as an official known issue; awaiting broader confirmation and post-hotfix verification.",
-        "ja": "早期アクセス期間中の単一プレイヤーによる不具合報告であり、公式の既知の問題一覧には未掲載のため追加確認待ち。",
-        "ko": "조기 해금 기간의 단일 플레이어 버그 제보로 공식 알려진 문제 목록에는 미등재 상태라 추가 확인이 필요하다."
+        "zh-Hant": "單一玩家回報，時間在全球上市之前。Hotfix 1.0.3 與 1.0.5 均未點名游標消失。不寫成已修復，亦不寫成 1.0.5 之後仍然出現。",
+        "zh-Hans": "单一玩家回报，时间在全球上市之前。Hotfix 1.0.3 与 1.0.5 均未点名光标消失。不写成已修复，亦不写成 1.0.5 之后仍然出现。",
+        "en": "Single-player report from before global launch. Hotfix 1.0.3 and 1.0.5 do not name a disappearing cursor. Not written as fixed, and not written as still happening after 1.0.5.",
+        "ja": "グローバル発売前の単一プレイヤー報告。Hotfix 1.0.3 と 1.0.5 はカーソル消失に触れていない。修正済みとも、1.0.5 以降も起きているとも書かない。",
+        "ko": "글로벌 출시 전 단일 플레이어 제보다. Hotfix 1.0.3과 1.0.5는 커서 사라짐을 언급하지 않는다. 수정됐다고도, 1.0.5 이후에도 나타난다고도 쓰지 않는다."
       }
     },
     {
@@ -566,11 +566,11 @@
         "https://www.reddit.com/r/dawnofwar/comments/1y9sby5/some_qol_stuff_id_like_added_to_dow4/"
       ],
       "why": {
-        "zh-Hant": "目前未見於遊戲內「標準」預設按鍵表與官方公告，待實機測試確認後再補充至操作與熱鍵頁。",
-        "zh-Hans": "目前未见于游戏内「标准」预设按键表与官方公告，待实机测试确认后再补充至操作与热键页。",
-        "en": "Not listed in the Standard preset control table or official patch notes; needs in-game testing before adding to Controls & Hotkeys.",
-        "ja": "ゲーム内の「標準」プリセット一覧や公式発表には記載がないため、実機検証後に操作・ホットキー頁への追記を判断する。",
-        "ko": "게임 내 '표준' 프리셋 목록이나 공식 공지에 기재되어 있지 않아 실기 테스트 후 조작 및 단축키 페이지 반영 여부를 결정한다."
+        "zh-Hant": "Ctrl+Shift+A 全選與 Shift 區間選取已以第三方／尚未確認寫在操作頁，並註明不在標準預設表。不再寫成待測試後才補入。不升入官方按鍵表。",
+        "zh-Hans": "Ctrl+Shift+A 全选与 Shift 区间选取已以第三方／尚未确认写在操作页，并注明不在标准预设表。不再写成待测试后才补入。不升入官方按键表。",
+        "en": "Ctrl+Shift+A select-all and Shift range-select are already on Controls as third-party / unconfirmed, and noted as absent from the Standard table. Drop the 'test before adding' wording. Do not move them into the official key table.",
+        "ja": "Ctrl+Shift+A の全選択と Shift の範囲選択は、第三者／未確認として操作頁に既出で、標準プリセット表にはないと注記済み。『検証後に追記』とは書かない。公式キー表には上げない。",
+        "ko": "Ctrl+Shift+A 전체 선택과 Shift 구간 선택은 이미 조작 페이지에 제3자／미확인으로 적혀 있고, 표준 프리셋 표에는 없다고 밝혀 두었다. '테스트 뒤 추가'라고 쓰지 않는다. 공식 키 표로 올리지 않는다."
       }
     },
     {
@@ -611,11 +611,11 @@
         "https://x.com/War0mmr/status/2127760000366084310"
       ],
       "why": {
-        "zh-Hant": "貼文未說明模式、難度、戰役加成或自訂倍率，待實機進遊戲查證實際數值。",
-        "zh-Hans": "贴文未说明模式、难度、战役加成或自定义倍率，待实机进游戏查证实际数值。",
-        "en": "The post does not specify mode, difficulty, campaign buffs, or custom modifiers; needs live in-game check.",
-        "ja": "モード、難易度、キャンペーン補正、カスタム倍率の有無が不明なため、実機での確認待ち。",
-        "ko": "모드, 난이도, 캠페인 보정, 커스텀 배율 여부가 불분명해 실기 확인이 필요하다."
+        "zh-Hant": "貼文未說明模式、難度或加成。Knight Castellan 約 7,000 HP 已見圖鑑官方列；Void Dragon 約 10,000 HP 已見圖鑑第三方列。Lion El'Jonson 約 35,000 HP 仍未入圖鑑（現為非數值標籤 Primarch）。只保留未經核實的 Lion 數字，不把圖鑑列當成這則貼文的確認。",
+        "zh-Hans": "贴文未说明模式、难度或加成。Knight Castellan 约 7,000 HP 已见图鉴官方列；Void Dragon 约 10,000 HP 已见图鉴第三方列。Lion El'Jonson 约 35,000 HP 仍未入图鉴（现为非数值标签 Primarch）。只保留未经核实的 Lion 数字，不把图鉴列当成这则贴文的确认。",
+        "en": "The post does not specify mode, difficulty, or modifiers. Knight Castellan at about 7,000 HP is already an official codex row; Void Dragon at about 10,000 HP is already a third-party codex row. Lion El'Jonson at about 35,000 HP is still not in the codex (the row is the non-numeric label Primarch). Keep only the unverified Lion figure. Do not treat the codex rows as confirmation of this post.",
+        "ja": "投稿はモード、難易度、補正を書いていない。Knight Castellan 約 7,000 HP は図鑑の公式行に既出。Void Dragon 約 10,000 HP は図鑑の第三者行に既出。Lion El'Jonson 約 35,000 HP は未収録（行は数値でない Primarch）。未確認の Lion の数字だけ残し、図鑑の行をこの投稿の確認にはしない。",
+        "ko": "게시물은 모드, 난이도, 보정을 적지 않았다. Knight Castellan 약 7,000 HP는 이미 도감의 공식 행이고, Void Dragon 약 10,000 HP는 이미 도감의 제3자 행이다. Lion El'Jonson 약 35,000 HP는 아직 도감에 없다(행은 숫자가 아닌 Primarch). 미확인 Lion 수치만 남기고, 도감 행을 이 게시물의 확인으로 보지 않는다."
       }
     },
     {

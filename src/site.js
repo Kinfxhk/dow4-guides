@@ -557,7 +557,7 @@
     return x >= left && x <= right && y >= top && y <= bottom;
   }
 
-  function openPop(term) {
+  function openPop(term, focusInside) {
     var info = termData(term.dataset.en || "");
     if (!info || !info.forms || !info.forms.length) return;
     var box = term.getBoundingClientRect();
@@ -617,8 +617,17 @@
       pop.appendChild(guide);
     }
     pop.hidden = false;
+    var label = pop.querySelector(".term-en");
+    if (label) {
+      label.id = "term-pop-label";
+      pop.setAttribute("aria-labelledby", "term-pop-label");
+    }
     bindPopScroll();
     place();
+    if (focusInside) {
+      var first = pop.querySelector(".term-forms a[href], a.term-guide-link, button");
+      if (first) first.focus();
+    }
   }
 
   content.addEventListener("mouseover", function (e) {
@@ -668,13 +677,61 @@
     if (e.target.closest && (e.target.closest(".term") || pop.contains(e.target))) return;
     closePop();
   });
+  function nextTabbable(from, backward) {
+    var sel = "a[href], button:not([disabled]), input:not([disabled]):not([type='hidden']), select:not([disabled]), textarea:not([disabled]), summary, [tabindex]";
+    var nodes = Array.prototype.slice.call(document.querySelectorAll(sel));
+    function shown(el) {
+      if (!el || pop.contains(el) || el.disabled) return false;
+      if (el.closest && el.closest("[hidden], [inert]")) return false;
+      if (el.getAttribute("tabindex") === "-1" || el.tabIndex < 0) return false;
+      var closed = el.closest && el.closest("details:not([open])");
+      if (closed && el.tagName !== "SUMMARY") return false;
+      var style = window.getComputedStyle(el);
+      if (style.display === "none" || style.visibility === "hidden") return false;
+      return el.getClientRects().length > 0;
+    }
+    var list = nodes.filter(shown);
+    list.sort(function (a, b) {
+      var at = a.tabIndex > 0 ? a.tabIndex : 0;
+      var bt = b.tabIndex > 0 ? b.tabIndex : 0;
+      if (at !== bt) {
+        if (at === 0) return 1;
+        if (bt === 0) return -1;
+        return at - bt;
+      }
+      var pos = a.compareDocumentPosition(b);
+      if (pos & Node.DOCUMENT_POSITION_FOLLOWING) return -1;
+      if (pos & Node.DOCUMENT_POSITION_PRECEDING) return 1;
+      return 0;
+    });
+    var idx = list.indexOf(from);
+    if (idx < 0) return null;
+    return list[idx + (backward ? -1 : 1)] || null;
+  }
   document.addEventListener("keydown", function (e) {
     var term = e.target.closest ? e.target.closest(".term") : null;
     if (term && (e.key === "Enter" || e.key === " ")) {
       e.preventDefault();
       if (current === term && !pop.hidden) closePop();
-      else openPop(term);
+      else openPop(term, true);
       return;
+    }
+    if (!pop.hidden && current && e.key === "Tab" && pop.contains(e.target)) {
+      var items = Array.prototype.slice.call(pop.querySelectorAll("a[href], button"));
+      if (items.length && e.shiftKey && e.target === items[0]) {
+        e.preventDefault();
+        current.focus();
+        return;
+      }
+      if (items.length && !e.shiftKey && e.target === items[items.length - 1]) {
+        e.preventDefault();
+        var next = nextTabbable(current, false);
+        var back = current;
+        closePop();
+        if (next) next.focus();
+        else if (back) back.focus();
+        return;
+      }
     }
     if (e.key === "Escape" && !pop.hidden) {
       var back = current;
@@ -1146,6 +1203,7 @@
       if (e.key !== "Enter" && e.key !== " ") return;
       var row = e.target.closest ? e.target.closest("tr[data-m-pick]") : null;
       if (!row || !root.contains(row)) return;
+      if (e.target.closest && e.target.closest("button, a")) return;
       e.preventDefault();
       pickRow(row, true);
     });
