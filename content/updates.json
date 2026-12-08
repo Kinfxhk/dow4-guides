@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T09:05:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核評分。Steam 仍是 Very Positive、80%，則數由 6,048 改為 6,327（09:00 腳本快照 6,303，站內跟實頁）。OpenCritic 顯示分仍是 85，收錄由 44 則改為 45 則，主頁推薦由 89% 改為 87%（頁內 86.66666666666667%），topCriticScore 84.79166666666667，Top Critic 子集 25 則，百分位仍是第 93，玩家進度仍是 8／20。新增那一則沒有點名。Metacritic 與 08:35 相同：Metascore 84、51 則（48／94%、3／6%）、玩家 7.9／10、66 則。一覽表已對齊。",
+        "zh-Hans": "重核评分。Steam 仍是 Very Positive、80%，则数由 6,048 改为 6,327（09:00 脚本快照 6,303，站内跟实页）。OpenCritic 显示分仍是 85，收录由 44 则改为 45 则，主页推荐由 89% 改为 87%（页内 86.66666666666667%），topCriticScore 84.79166666666667，Top Critic 子集 25 则，百分位仍是第 93，玩家进度仍是 8／20。新增那一则没有点名。Metacritic 与 08:35 相同：Metascore 84、51 则（48／94%、3／6%）、玩家 7.9／10、66 则。一览表已对齐。",
+        "en": "Rechecked scores. Steam is still Very Positive, still 80% positive, now of 6,327 reviews (was 6,048). The 09:00 script snapshot was 6,303; the site follows the live page. OpenCritic's displayed score is still 85, the review count is now 45 (was 44), main-page recommend is now 87% (was 89%; page data 86.66666666666667%), topCriticScore is 84.79166666666667, the Top Critic subset is 25, the percentile is still 93rd, and player progress is still 8/20. The newly added outlet was not named. Metacritic matches the 08:35 note: Metascore 84, 51 reviews (48/94%, 3/6%), user score 7.9/10 across 66. The summary table is now aligned.",
+        "ja": "スコアを再確認。Steam は Very Positive、80% のまま、件数は 6,048 件から 6,327 件（09:00 のスクリプト記録は 6,303 件。本サイトは実ページに従う）。OpenCritic の表示点は 85 のまま、収録は 44 件から 45 件、主頁の推薦は 89% から 87%（ページ内 86.66666666666667%）、topCriticScore は 84.79166666666667、Top Critic は 25 件、パーセンタイルは 93 のまま、プレイヤー進捗は 8／20 のまま。追加媒体名は特定していない。Metacritic は 08:35 の記録と同じ：Metascore 84、51 件（48／94%、3／6%）、ユーザー 7.9／10、66 件。一覧表を合わせた。",
+        "ko": "점수를 다시 확인했다. Steam은 Very Positive, 80%를 유지하고 건수는 6,048건에서 6,327건이다（09:00 스크립트 기록 6,303건. 이 사이트는 실페이지를 따른다）. OpenCritic 표시 점수는 85, 수록은 44건에서 45건, 메인 추천은 89%에서 87%（페이지 데이터 86.66666666666667%）, topCriticScore는 84.79166666666667, Top Critic 부분집합은 25건, 백분위는 93번째, 플레이어 진행은 8／20 그대로다. 새로 실린 매체 이름은 특정하지 않았다. Metacritic은 08:35 기록과 같다: Metascore 84, 51건（48／94%, 3／6%）, 사용자 7.9／10, 66건. 요약표를 맞췄다."
+      }
+    },
+    {
       "at": "2026-12-08T08:35:00+08:00",
       "category": "reference",
       "slug": "reviews",
