@@ -2,6 +2,51 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-08T21:03:00+08:00",
+      "author": "HunterZero / jasonipip",
+      "claim": {
+        "zh-Hant": "Steam 討論區多名玩家回報戰役進度與徽章消失。原帖作者 HunterZero 稱打完 Ork、做了一些機械修會任務後去睡，醒來全部重置、存檔不見。留言有人稱徽章與戰役進度都沒了；有人稱本機存檔檔案仍在，但開啟 Steam Cloud 之後進度被清掉，遊戲不再認得那些本機存檔。另有人分別猜是 OneDrive 與 Steam Cloud 衝突、Windows Smart App Control 擋住存檔資料夾，或中途切換 Steam 帳號。這些原因互相不一致，沒有人寫出已成功救回存檔的步驟。一則韓文留言只建議關掉 Steam Cloud，沒有寫結果。香港時間 12 月 8 日晚上仍有留言稱剛失去進度。另一帖 jasonipip 稱重新啟動遊戲後，設定、塗裝同戰役都變回新遊戲，該帖沒有留言複測。沒有官方說明，Hotfix 1.0.5 未提及。與既有「機械修會最終關崩潰後主選單消失」不是同一描述。",
+        "zh-Hans": "Steam 讨论区多名玩家回报战役进度与徽章消失。原帖作者 HunterZero 称打完 Ork、做了一些机械修会任务后去睡，醒来全部重置、存档不见。留言有人称徽章与战役进度都没了；有人称本机存档文件仍在，但开启 Steam Cloud 之后进度被清掉，游戏不再认得那些本机存档。另有人分别猜是 OneDrive 与 Steam Cloud 冲突、Windows Smart App Control 挡住存档文件夹，或中途切换 Steam 账号。这些原因互相不一致，没有人写出已成功救回存档的步骤。一则韩文留言只建议关掉 Steam Cloud，没有写结果。香港时间 12 月 8 日晚上仍有留言称刚失去进度。另一帖 jasonipip 称重新启动游戏后，设置、涂装同战役都变回新游戏，该帖没有留言复测。没有官方说明，Hotfix 1.0.5 未提及。与既有「机械修会最终关崩溃后主菜单消失」不是同一描述。",
+        "en": "Several Steam Discussions players report campaign progress and badges disappearing. The original poster, HunterZero, says they finished the Ork campaign, played some Adeptus Mechanicus missions, went to sleep, and woke to a full reset with the saves gone. Comments say badges and campaign progress were lost; one says the local save files are still on disk, but after Steam Cloud was turned on the progress was erased and the game no longer recognizes those local saves. Other comments guess, separately, at an OneDrive and Steam Cloud conflict, Windows Smart App Control blocking the save folder, or switching Steam accounts in between. Those suggested causes do not agree, and nobody wrote steps that restored a save. One Korean comment only suggests turning Steam Cloud off, with no result. Comments on the evening of 8 December (Hong Kong time) still say progress was just lost. In a separate thread, jasonipip says restarting the game reset settings, paint schemes, and the campaign to a new game; that thread has no retest. No official note, and Hotfix 1.0.5 does not mention it. Distinct from the existing report of a blank main menu after a crash on the final Adeptus Mechanicus mission.",
+        "ja": "Steam 掲示板で、キャンペーン進行とバッジが消えたと複数プレイヤーが書いている。トピック作者 HunterZero は、Ork を終え、Adeptus Mechanicus の任務をいくつかやって寝たあと、起きたら全部リセットされセーブが無いと書いている。コメントには、バッジとキャンペーン進行が消えた、ローカルのセーブファイルは残っているが Steam Cloud を有効にしたあと進行が消され、ゲームがそれらのローカルセーブを認識しなくなった、とある。別のコメントはそれぞれ、OneDrive と Steam Cloud の衝突、Windows Smart App Control がセーブフォルダを塞いだ、途中で Steam アカウントを切り替えた、と推測している。原因の推測は一致せず、セーブを戻せた手順を書いた人はいない。韓国語のコメントは Steam Cloud を切るよう勧めるだけで、結果は書いていない。香港時間 12 月 8 日夜のコメントでも、たった今進行を失ったと書かれている。別スレの jasonipip は、ゲームを再起動すると設定、ペイント、キャンペーンが新ゲームに戻ると書き、そのスレに再検証のコメントはない。公式の記載はなく、Hotfix 1.0.5 にもない。既存の「Adeptus Mechanicus 最終任務のクラッシュ後にメインメニューが消える」報告とは別記述。",
+        "ko": "Steam 토론장에서 여러 플레이어가 캠페인 진행과 배지가 사라졌다고 적었다. 원글 작성자 HunterZero는 Ork를 끝내고 Adeptus Mechanicus 임무를 몇 개 한 뒤 잤다가, 일어나 보니 전부 초기화되고 세이브가 없었다고 했다. 댓글은 배지와 캠페인 진행이 사라졌다고 했고, 한 사람은 로컬 세이브 파일은 남아 있지만 Steam Cloud를 켠 뒤 진행이 지워지고 게임이 그 로컬 세이브를 더 이상 인식하지 못한다고 했다. 다른 댓글은 각각 OneDrive와 Steam Cloud 충돌, Windows Smart App Control이 세이브 폴더를 막음, 도중에 Steam 계정을 바꿈이라고 추측했다. 원인 추측은 서로 같지 않고, 세이브를 되살린 절차를 적은 사람은 없다. 한국어 댓글은 Steam Cloud를 끄라고만 했고 결과는 적지 않았다. 홍콩 시간 12월 8일 저녁 댓글에서도 방금 진행을 잃었다고 했다. 다른 글의 jasonipip은 게임을 다시 시작하면 설정, 도색, 캠페인이 새 게임으로 돌아간다고 했고, 그 글에는 재확인 댓글이 없다. 공식 설명은 없고 Hotfix 1.0.5에도 언급이 없다. 기존 'Adeptus Mechanicus 최종 임무 크래시 후 메인 메뉴가 사라진다'는 제보와는 다른 서술이다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808248245767849/",
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136817025/"
+      ],
+      "why": {
+        "zh-Hant": "多處玩家都指向進度或存檔被清，但原因說法衝突，沒有已核實能救回存檔的步驟。不寫成戰役頁已確認避坑。jasonipip 的「重開後設定、塗裝、戰役一併重置」沒有複測，不併成同一已確認錯誤。",
+        "zh-Hans": "多处玩家都指向进度或存档被清，但原因说法冲突，没有已核实能救回存档的步骤。不写成战役页已确认避坑。jasonipip 的「重开后设置、涂装、战役一并重置」没有复测，不并成同一已确认错误。",
+        "en": "Several players point to lost progress or saves, but the suggested causes conflict and nobody wrote steps that restored a save. Not written as a confirmed campaign fix. jasonipip's restart resetting settings, paint, and campaign together was not retested, so it is not merged into one confirmed bug.",
+        "ja": "複数プレイヤーが進行またはセーブ消失を書いているが、原因の推測は食い違い、セーブを戻せた手順はない。キャンペーン頁の確定対処にはしない。jasonipip の「再起動で設定、ペイント、キャンペーンがまとめて初期化」は再検証がないため、同一の確定不具合にはまとめない。",
+        "ko": "여러 플레이어가 진행 또는 세이브 소실을 가리키지만 원인 추측이 서로 다르고, 세이브를 되살린 절차는 없다. 캠페인 페이지의 확정 대책으로 쓰지 않는다. jasonipip의 '재시작 후 설정, 도색, 캠페인이 함께 초기화'는 재확인이 없어 같은 확정 오류로 합치지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-08T21:03:00+08:00",
+      "author": "Nagumo",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Nagumo 稱，自動施放有時完全不作動。例子是選了 6 個玩家所寫的 Viechfänga，右鍵一座附近沒有其他目標的建築，只有 1 個使用長矛傷害技能，其餘 5 個沒有使用。作者其後手動施放，建築消失得更快。同一帖其他留言談自動施放會打殘血目標或浪費冷卻，沒有複測這次「6 個只有 1 個施放」。沒有官方說明，Hotfix 1.0.5 未提及。",
+        "zh-Hans": "Steam 玩家 Nagumo 称，自动施放有时完全不发动。例子是选了 6 个玩家所写的 Viechfänga，右键一座附近没有其他目标的建筑，只有 1 个使用长矛伤害技能，其余 5 个没有使用。作者其后手动施放，建筑消失得更快。同一帖其他留言谈自动施放会打残血目标或浪费冷却，没有复测这次「6 个只有 1 个施放」。没有官方说明，Hotfix 1.0.5 未提及。",
+        "en": "Steam player Nagumo says auto-cast sometimes does not fire at all. In the example, six units the player calls Viechfänga were selected and right-clicked a building with no other targets nearby; only one used its spear damage ability, and the other five did not. The author then cast manually and the building went down faster. Other comments in the thread discuss auto-cast hitting low-health targets or wasting cooldowns, and do not retest this six-units-one-cast case. No official note, and Hotfix 1.0.5 does not mention it.",
+        "ja": "Steam の Nagumo は、自動発動がまったく働かないことがあると書いている。例では、プレイヤーが Viechfänga と呼ぶユニットを 6 体選び、近くに他の目標がない建物を右クリックしたところ、槍のダメージアビリティを使ったのは 1 体だけで、残り 5 体は使わなかった。作者はその後手動で発動し、建物はより速く消えたとしている。同じスレの他のコメントは、自動発動が残HPの少ない目標を打つ、またはクールダウンを無駄にする、という話で、この「6 体中 1 体だけ発動」は再検証していない。公式の記載はなく、Hotfix 1.0.5 にもない。",
+        "ko": "Steam 플레이어 Nagumo는 자동 시전이 가끔 전혀 작동하지 않는다고 했다. 예는 플레이어가 Viechfänga라고 적은 유닛 6기를 고르고, 근처에 다른 대상이 없는 건물을 우클릭했는데 창 피해 스킬을 쓴 것은 1기뿐이고 나머지 5기는 쓰지 않았다는 것이다. 작성자는 이후 수동으로 시전하자 건물이 더 빨리 사라졌다고 했다. 같은 글의 다른 댓글은 자동 시전이 체력이 낮은 대상을 치거나 재사용 대기시간을 낭비한다는 이야기이고, 이번 '6기 중 1기만 시전'은 재확인하지 않았다. 공식 설명은 없고 Hotfix 1.0.5에도 언급이 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136813592/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家的一次觀察。留言沒有複測 6 個單位只有 1 個自動施放。不寫成操作頁已確認問題，亦不把自動施放的優劣寫成攻略。",
+        "zh-Hans": "单一玩家的一次观察。留言没有复测 6 个单位只有 1 个自动施放。不写成操作页已确认问题，亦不把自动施放的优劣写成攻略。",
+        "en": "One player's single observation. Comments did not retest six units with only one auto-cast. Not written as a confirmed controls issue, and the pros and cons of auto-cast are not written up as a guide.",
+        "ja": "単一プレイヤーの一度の観察。コメントは 6 体中 1 体だけの自動発動を再検証していない。操作頁の確定問題にはせず、自動発動の良し悪しも攻略には書かない。",
+        "ko": "단일 플레이어의 한 차례 관찰이다. 댓글은 6기 중 1기만 자동 시전한 경우를 재확인하지 않았다. 조작 페이지의 확정 문제로 쓰지 않으며, 자동 시전의 장단점도 공략으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-08T14:40:00+08:00",
       "author": "Mr Eos / BokuNoHaram",
       "claim": {
