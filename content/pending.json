@@ -2,6 +2,50 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-08T14:40:00+08:00",
+      "author": "Mr Eos / BokuNoHaram",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Mr Eos 稱，Last Stand 把砲塔放在醫療包生成點上時，舊的醫療包不會被清掉，會一層層疊上去；若 20 波都不用，就會疊出 19 個。作者猜測生成點有碰撞盒，本應在新包出現前刪掉盒內的舊包，砲塔佔位把舊包推出盒外。留言者 BokuNoHaram 稱這是第 20 波的隱藏做法，並說無限 pods 已被拿掉，但沒有逐步複測砲塔疊包。沒有官方說明，Hotfix 1.0.5 未提及。",
+        "zh-Hans": "Steam 玩家 Mr Eos 称，Last Stand 把炮塔放在医疗包生成点上时，旧的医疗包不会被清掉，会一层层叠上去；若 20 波都不用，就会叠出 19 个。作者猜测生成点有碰撞盒，本应在新包出现前删掉盒内的旧包，炮塔占位把旧包推出盒外。留言者 BokuNoHaram 称这是第 20 波的隐藏做法，并说无限 pods 已被拿掉，但没有逐步复测炮塔叠包。没有官方说明，Hotfix 1.0.5 未提及。",
+        "en": "Steam player Mr Eos says that in Last Stand, placing a turret on a medpack spawn stops old medpacks from being cleared, so they stack; leaving them unused for all 20 waves leaves 19 stacked. The author guesses the spawn has a collision box that should delete medpacks inside it before a new one appears, and that the turret's footprint pushes the old pack outside that box. Commenter BokuNoHaram calls this a secret wave-20 crutch and says infinite pods were already removed, but does not retest the turret-stacking steps. No official note, and Hotfix 1.0.5 does not mention it.",
+        "ja": "Steam の Mr Eos は、Last Stand でタレットをメディパックの出現地点に置くと、古いメディパックが消されず積み重なり、20 ウェーブ使わないと 19 個積まれると書いている。作者は、出現地点に当たり判定があり、新しいパックの前に中の古いパックを消すはずだが、タレットの占有が古いパックを外へ押し出すのではないかと推測している。コメントの BokuNoHaram はこれを第 20 ウェーブの隠し手順と呼び、無限 pods は既に削除されたと書くが、タレットで積む手順は再検証していない。公式の記載はなく、Hotfix 1.0.5 にもない。",
+        "ko": "Steam 플레이어 Mr Eos는 Last Stand에서 포탑을 메드팩 생성 지점에 두면 이전 메드팩이 지워지지 않고 쌓이며, 20웨이브 동안 쓰지 않으면 19개가 쌓인다고 했다. 작성자는 생성 지점에 충돌 상자가 있어 새 팩이 나오기 전 안의 옛 팩을 지워야 하는데, 포탑 발자국이 옛 팩을 상자 밖으로 밀어낸다고 추측했다. 댓글의 BokuNoHaram은 이를 20웨이브 숨은 방법이라고 하고 무한 pods는 이미 없어졌다고 했지만, 포탑으로 쌓는 절차는 다시 확인하지 않았다. 공식 설명은 없고 Hotfix 1.0.5에도 언급이 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136793538/"
+      ],
+      "why": {
+        "zh-Hant": "留言把疊包稱為第 20 波隱藏做法，但沒有寫出自己重現砲塔佔位的步驟。同一帖想把中間裂谷改成牆的說法，留言並不同意，不收。不寫成背水一戰頁已確認做法。",
+        "zh-Hans": "留言把叠包称为第 20 波隐藏做法，但没有写出自己复现炮塔占位的步骤。同一帖想把中间裂谷改成墙的说法，留言并不同意，不收。不写成背水一战页已确认做法。",
+        "en": "The comment calls the stack a wave-20 crutch but does not write steps that reproduce the turret placement. The same post's wish to turn the central chasm into a wall is disputed in the comments, so that part is not kept. Not written as a confirmed Last Stand method.",
+        "ja": "コメントは積み重ねを第 20 ウェーブの隠し手順と呼ぶが、タレット占有を自分で再現した手順は書いていない。同じ投稿の中央の裂け目を壁にしたいという希望はコメントが否定しているため採用しない。Last Stand 頁の確定手順にはしない。",
+        "ko": "댓글은 쌓임을 20웨이브 숨은 방법이라고 부르지만, 포탑 점유를 직접 재현한 절차는 적지 않았다. 같은 글의 중앙 협곡을 벽으로 바꾸자는 의견은 댓글이 반대하므로 넣지 않는다. Last Stand 페이지의 확정 방법으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-08T14:40:00+08:00",
+      "author": "Japanish90",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Japanish90 稱，AMD 7600XT、64GB 記憶體的電腦啟動遊戲時只有黑畫面，沒有聲音，工作管理員顯示 GPU 佔用 99%。作者稱已做過基本排查。留言者稱自己也是全 AMD 電腦，沒有同樣的啟動黑畫面或崩潰，並說介面說明卡住似乎已修好、偶爾掉幀。留言沒有在 7600XT 上複測這次黑畫面。沒有已核實解法，官方 Hotfix 1.0.5 未提及。",
+        "zh-Hans": "Steam 玩家 Japanish90 称，AMD 7600XT、64GB 内存的电脑启动游戏时只有黑画面，没有声音，任务管理器显示 GPU 占用 99%。作者称已做过基本排查。留言者称自己也是全 AMD 电脑，没有同样的启动黑画面或崩溃，并说界面说明卡住似乎已修好、偶尔掉帧。留言没有在 7600XT 上复测这次黑画面。没有已核实解法，官方 Hotfix 1.0.5 未提及。",
+        "en": "Steam player Japanish90 says launching the game on an AMD 7600XT with 64GB of RAM shows only a black screen, with no sound, while Task Manager reports the GPU at 99% use. The author says they already tried the basic troubleshooting steps. A commenter with a full AMD PC says they do not get the same launch black screen or crashes, and that a stuck interface-description bug seems fixed, with only occasional frame drops. The comment does not retest this black screen on a 7600XT. No verified workaround, and Hotfix 1.0.5 does not mention it.",
+        "ja": "Steam の Japanish90 は、AMD 7600XT、メモリ 64GB の PC で起動すると黒画面だけで音もなく、タスクマネージャーでは GPU 使用率が 99% だと書いている。作者は基本的な切り分けは試したとしている。コメントは自身もフル AMD の PC だが同じ起動黒画面やクラッシュはなく、界面説明が固まる不具合は直ったように見え、フレーム落ちは時々あると書いている。コメントはこの黒画面を 7600XT で再検証していない。確認済みの回避策はなく、公式 Hotfix 1.0.5 にも記載がない。",
+        "ko": "Steam 플레이어 Japanish90는 AMD 7600XT, 메모리 64GB PC에서 게임을 실행하면 검은 화면만 나오고 소리는 없으며, 작업 관리자에서 GPU 사용률이 99%라고 했다. 작성자는 기본 점검은 해봤다고 했다. 댓글은 자신도 전부 AMD PC지만 같은 실행 검은 화면이나 크래시는 없고, 인터페이스 설명 고정은 고쳐진 듯하며 프레임 드롭은 가끔 있다고 했다. 댓글은 이 검은 화면을 7600XT에서 재확인하지 않았다. 확인된 우회법은 없고 공식 Hotfix 1.0.5에도 언급이 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/573808570136692986/"
+      ],
+      "why": {
+        "zh-Hant": "與既有「畫面轉黑、聲音仍在、遊戲仍在跑」不是同一描述。留言者的 AMD 電腦沒有同樣啟動黑畫面，所以不是全 AMD 的已確認故障。單一玩家，無解法，不寫成系統需求頁已確認避坑。",
+        "zh-Hans": "与既有「画面转黑、声音仍在、游戏仍在跑」不是同一描述。留言者的 AMD 电脑没有同样启动黑画面，所以不是全 AMD 的已确认故障。单一玩家，无解法，不写成系统需求页已确认避坑。",
+        "en": "Distinct from the existing reports of a black screen while audio continues and the game keeps running. The commenter's AMD PC does not show the same launch black screen, so this is not a confirmed all-AMD failure. Single player, no workaround, so it is not written as a confirmed system-requirements fix.",
+        "ja": "既存の「画面が黒くなり音声は続き、ゲームは動き続ける」報告とは別記述。コメント投稿者の AMD PC では同じ起動黒画面が出ないため、AMD 全体の確定障害にはしない。単一プレイヤーで回避策がないため、システム要件頁の確定対処にはしない。",
+        "ko": "기존 '화면이 검게 변하고 소리는 이어지며 게임은 계속 돈다'는 제보와는 다른 서술이다. 댓글 작성자의 AMD PC에서는 같은 실행 검은 화면이 없어 전체 AMD 확정 장애로 단정하지 않는다. 단일 플레이어이고 우회법이 없어 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-08T08:35:00+08:00",
       "author": "pufnstuf360 / HotdogSandwiches69",
       "claim": {
