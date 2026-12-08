@@ -2,6 +2,28 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-08T08:35:00+08:00",
+      "author": "pufnstuf360 / HotdogSandwiches69",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 pufnstuf360 稱，Last Stand 的 Necron 指揮官杖技能有時無法施放，或施放後立刻取消。他又覺得 25 級技能 Cynosure of Eradication 沒有正常運作：Power Matrix 啟動時只顯示 20% 回復，看不到傷害加成；把單位移出矩陣後，傷害也看不出變化。留言者 HotdogSandwiches69 只說整款遊戲充滿小毛病，沒有複測這兩項。沒有已核實解法，官方 Hotfix 1.0.5 未提及。",
+        "zh-Hans": "Reddit 玩家 pufnstuf360 称，Last Stand 的 Necron 指挥官杖技能有时无法施放，或施放后立刻取消。他又觉得 25 级技能 Cynosure of Eradication 没有正常运作：Power Matrix 启动时只显示 20% 回复，看不到伤害加成；把单位移出矩阵后，伤害也看不出变化。留言者 HotdogSandwiches69 只说整款游戏充满小毛病，没有复测这两项。没有已核实解法，官方 Hotfix 1.0.5 未提及。",
+        "en": "Reddit player pufnstuf360 says the Necron commander's stave ability in Last Stand sometimes fails to activate, or activates and cancels immediately. The same post says the level-25 ability Cynosure of Eradication does not seem to work: with the Power Matrix active it only displays 20% regeneration and no damage bonus, and moving a unit off the matrix shows no visible change in damage. Commenter HotdogSandwiches69 only says the whole game is full of glitches, and does not retest either point. No verified workaround, and Hotfix 1.0.5 does not mention it.",
+        "ja": "Reddit の pufnstuf360 は、Last Stand の Necron 指揮官の杖アビリティが発動しない、または発動直後に解除されることがあると書いている。同じ投稿は、レベル 25 の Cynosure of Eradication が正常に働いていないように感じるとも書く。Power Matrix が有効なとき回復 20% しか表示されずダメージ増加は見えず、ユニットをマトリックスから外してもダメージの変化は分からなかったとしている。コメントの HotdogSandwiches69 は、ゲーム全体に不具合が多いとだけ書き、この 2 点は再検証していない。確認済みの回避策はなく、公式 Hotfix 1.0.5 にも記載がない。",
+        "ko": "Reddit 플레이어 pufnstuf360은 Last Stand의 Necron 커맨더 지팡이 스킬이 가끔 시전되지 않거나, 시전 직후 취소된다고 했다. 같은 글은 25레벨 스킬 Cynosure of Eradication이 제대로 작동하지 않는 것 같다고도 했다. Power Matrix가 켜져 있을 때 회복 20%만 표시되고 피해 보너스는 안 보이며, 유닛을 매트릭스 밖으로 옮겨도 피해 변화가 눈에 띄지 않는다고 했다. 댓글의 HotdogSandwiches69는 게임 전체에 버그가 많다고만 했고 두 항목을 재확인하지 않았다. 확인된 우회법은 없고 공식 Hotfix 1.0.5에도 언급이 없다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yfe33g/dow_iv_last_stand_necron_bugged/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家回報。留言沒有複測杖技能或 Cynosure of Eradication，不寫成背水一戰頁已確認問題。",
+        "zh-Hans": "单一玩家回报。留言没有复测杖技能或 Cynosure of Eradication，不写成背水一战页已确认问题。",
+        "en": "One player's report. The comment does not retest the stave ability or Cynosure of Eradication, so it is not written as a confirmed Last Stand issue.",
+        "ja": "単一プレイヤーの報告。コメントは杖アビリティも Cynosure of Eradication も再検証していないため、Last Stand 頁の確定問題にはしない。",
+        "ko": "단일 플레이어 제보다. 댓글이 지팡이 스킬이나 Cynosure of Eradication을 재확인하지 않아 Last Stand 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-07T07:08:00+08:00",
       "author": "Kims Gambit / The Wanderer / Lucidic / Zumblick",
       "claim": {

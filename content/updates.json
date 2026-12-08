@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T08:35:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核彙整站。Steam 商店評價今次沒有重核。OpenCritic 主頁顯示分仍是 85，推薦仍是 89%，玩家進度仍是 8／20，「View All 44 Critic Reviews」仍是 44 則。今次沒有再開評論列表，百分位同頁內小數沒有再抽出。Metacritic Metascore 仍是 84。主頁計分由 50 則改為 51 則：48 正面／頁印 94%、3 混合／頁印 6%、0 負面。48+3+0=51。評論列表頁同樣印 48（94%）、3（6%）、0（0%），並寫 Showing 52 Critic Reviews。今次沒有點名新增的那一則。主頁玩家評分由 8.2／10、59 則降至 7.9／10、66 則：47 正面／頁印 71%、9 混合／頁印 14%、10 負面／頁印 15%。47+9+10=66。列表頁亦印 7.9，分項同主頁。「Showing 23 User Reviews」是分頁。",
+        "zh-Hans": "重核汇总站。Steam 商店评价今次没有重核。OpenCritic 主页显示分仍是 85，推荐仍是 89%，玩家进度仍是 8／20，「View All 44 Critic Reviews」仍是 44 则。今次没有再开评论列表，百分位同页内小数没有再抽出。Metacritic Metascore 仍是 84。主页计分由 50 则改为 51 则：48 正面／页印 94%、3 混合／页印 6%、0 负面。48+3+0=51。评论列表页同样印 48（94%）、3（6%）、0（0%），并写 Showing 52 Critic Reviews。今次没有点名新增的那一则。主页玩家评分由 8.2／10、59 则降至 7.9／10、66 则：47 正面／页印 71%、9 混合／页印 14%、10 负面／页印 15%。47+9+10=66。列表页亦印 7.9，分项同主页。「Showing 23 User Reviews」是分页。",
+        "en": "Rechecked aggregators. The Steam store rating was not rechecked. OpenCritic's main page is still 85, recommend is still 89%, player progress is still 8/20, and \"View All 44 Critic Reviews\" is still 44. The reviews list was not reopened, so the percentile and decimal fields were not extracted again. Metacritic Metascore is still 84. The main page now says 51 critic reviews (was 50): 48 positive / printed 94%, 3 mixed / printed 6%, 0 negative. 48+3+0=51. The critic list prints the same 48 (94%), 3 (6%), and 0 (0%), and says Showing 52 Critic Reviews. This pass did not name the newly listed outlet. The main-page User Score fell from 8.2/10 across 59 ratings to 7.9/10 across 66: 47 positive / printed 71%, 9 mixed / printed 14%, 10 negative / printed 15%. 47+9+10=66. The list page also prints 7.9 with the same split. \"Showing 23 User Reviews\" is pagination.",
+        "ja": "集計サイトを再確認。Steam ストア評価は今回再確認していない。OpenCritic の主頁は 85、推薦 89%、プレイヤー進捗 8／20、「View All 44 Critic Reviews」は 44 件のまま。レビュー一覧は今回開いていないため、パーセンタイルとページ内小数は再抽出していない。Metacritic の Metascore は 84 のまま。主頁の批評は 50 件から 51 件：好評 48／印字 94%、混合 3／印字 6%、否定 0。48+3+0=51。批評一覧も同じ 48（94%）、3（6%）、0（0%）で、Showing 52 Critic Reviews と書く。追加媒体名は特定していない。主頁のユーザースコアは 8.2／10、59 件から 7.9／10、66 件へ下がり、好評 47／印字 71%、混合 9／印字 14%、否定 10／印字 15%。47+9+10=66。一覧も 7.9 と同じ内訳。「Showing 23 User Reviews」はページ分割。",
+        "ko": "집계 사이트를 다시 확인했다. Steam 상점 평가는 이번에 다시 확인하지 않았다. OpenCritic 메인 페이지는 85, 추천 89%, 플레이어 진행 8／20, 「View All 44 Critic Reviews」는 44건 그대로다. 리뷰 목록은 다시 열지 않아 백분위와 페이지 안 소수는 다시 뽑지 않았다. Metacritic Metascore는 84다. 메인 페이지 평론은 50건에서 51건: 긍정 48／인쇄 94%, 혼합 3／인쇄 6%, 부정 0. 48+3+0=51. 평론 목록도 같은 48（94%）, 3（6%）, 0（0%）이고 Showing 52 Critic Reviews라고 적는다. 새로 실린 매체 이름은 특정하지 않았다. 메인 페이지 사용자 점수는 8.2／10, 59건에서 7.9／10, 66건으로 내려갔고, 긍정 47／인쇄 71%, 혼합 9／인쇄 14%, 부정 10／인쇄 15%다. 47+9+10=66. 목록도 7.9와 같은 내역이다. 「Showing 23 User Reviews」는 페이지 나눔이다."
+      }
+    },
+    {
+      "at": "2026-12-08T08:35:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增一則：Reddit 玩家稱 Last Stand 的 Necron 指揮官杖技能有時無法施放或立刻取消，25 級 Cynosure of Eradication 在 Power Matrix 下只見 20% 回復、看不到傷害加成。留言沒有複測。未寫成已確認事實。",
+        "zh-Hans": "待核实清单新增一则：Reddit 玩家称 Last Stand 的 Necron 指挥官杖技能有时无法施放或立刻取消，25 级 Cynosure of Eradication 在 Power Matrix 下只见 20% 回复、看不到伤害加成。留言没有复测。未写成已确认事实。",
+        "en": "Added one unconfirmed lead: a Reddit player says the Necron commander's stave ability in Last Stand sometimes fails to cast or cancels at once, and that level-25 Cynosure of Eradication shows only 20% regeneration on the Power Matrix with no visible damage bonus. The comment did not retest it. Not written as a confirmed fact.",
+        "ja": "未確認リストに 1 件追加した。Reddit のプレイヤーは、Last Stand の Necron 指揮官の杖アビリティが発動しない、またはすぐ解除されることと、レベル 25 の Cynosure of Eradication が Power Matrix 上で回復 20% しか表示されダメージ増加が見えないことを書いている。コメントは再検証していない。確定事実にはしていない。",
+        "ko": "미확인 목록에 한 건을 추가했다. Reddit 플레이어는 Last Stand의 Necron 커맨더 지팡이 스킬이 가끔 시전되지 않거나 바로 취소되고, 25레벨 Cynosure of Eradication이 Power Matrix에서 회복 20%만 보이며 피해 보너스는 안 보인다고 했다. 댓글은 재확인하지 않았다. 확정 사실로 쓰지 않았다."
+      }
+    },
+    {
       "at": "2026-12-08T02:17:00+08:00",
       "category": "reference",
       "slug": "official-updates",
