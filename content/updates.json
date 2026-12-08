@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T21:03:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增兩則：多名玩家稱戰役進度與徽章消失，以及重開後設定、塗裝、戰役變回新遊戲；另一則稱自動施放有時 6 個單位只有 1 個施放。都沒有已核實解法。未寫成已確認事實。",
+        "zh-Hans": "待核实清单新增两则：多名玩家称战役进度与徽章消失，以及重开后设置、涂装、战役变回新游戏；另一则称自动施放有时 6 个单位只有 1 个施放。都没有已核实解法。未写成已确认事实。",
+        "en": "Added two unconfirmed leads: several players say campaign progress and badges disappeared, and that a restart reset settings, paint, and the campaign to a new game; another says auto-cast sometimes fires on only one of six units. No verified fix for either. Not written as confirmed facts.",
+        "ja": "未確認リストに 2 件追加した。複数プレイヤーがキャンペーン進行とバッジの消失、および再起動で設定・ペイント・キャンペーンが新ゲームに戻ることを書いている。もう 1 件は、自動発動が 6 体中 1 体だけになることがあるという話。いずれも確認済みの回避策はない。確定事実にはしていない。",
+        "ko": "미확인 목록에 두 건을 추가했다. 여러 플레이어가 캠페인 진행과 배지가 사라졌다고 했고, 재시작 후 설정·도색·캠페인이 새 게임으로 돌아간다는 제보도 있다. 다른 한 건은 자동 시전이 가끔 6기 중 1기만 발동한다는 제보다. 둘 다 확인된 우회법은 없다. 확정 사실로 쓰지 않았다."
+      }
+    },
+    {
       "at": "2026-12-08T14:40:00+08:00",
       "category": "reference",
       "slug": "not-yet-confirmed",
