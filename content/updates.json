@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-09T03:10:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核評分。Steam 總評級詞仍是 Very Positive，英文提示仍是 80%，則數沒有改表。OpenCritic 顯示分仍是 85，主頁推薦仍是 87%，45 則，頁內小數與 8／20 未變。Metacritic Metascore 仍是 84、51 則。玩家分由 7.9／10、66 則降至 7.8／10、73 則。列表頁印 52 正面／71%、9 混合／12%、12 負面／16%。52＋9＋12＝73。",
+        "zh-Hans": "重核评分。Steam 总评级词仍是 Very Positive，英文提示仍是 80%，则数没有改表。OpenCritic 显示分仍是 85，主页推荐仍是 87%，45 则，页内小数与 8／20 未变。Metacritic Metascore 仍是 84、51 则。玩家分由 7.9／10、66 则降至 7.8／10、73 则。列表页印 52 正面／71%、9 混合／12%、12 负面／16%。52＋9＋12＝73。",
+        "en": "Rechecked scores. Steam's rating label is still Very Positive, the English tooltip is still 80%, and the stored count was not changed. OpenCritic's displayed score is still 85, recommend is still 87%, the count is still 45, and the page-data decimals and 8/20 were unchanged. Metacritic Metascore is still 84 across 51 critic reviews. The User Score fell from 7.9/10 across 66 to 7.8/10 across 73. The list page prints 52 positive / 71%, 9 mixed / 12%, and 12 negative / 16%. 52+9+12=73.",
+        "ja": "スコアを再確認。Steam の総評は Very Positive、英語ツールチップは 80% のまま、件数は表を変えていない。OpenCritic の表示点は 85、主頁の推薦は 87%、45 件のまま、ページ内小数と 8／20 も変わっていない。Metacritic の Metascore は 84、51 件のまま。ユーザースコアは 7.9／10、66 件から 7.8／10、73 件へ下がった。一覧は好評 52／71%、混合 9／12%、否定 12／16%。52＋9＋12＝73。",
+        "ko": "점수를 다시 확인했다. Steam 총평은 Very Positive, 영어 툴팁은 80%를 유지하고 건수는 표를 바꾸지 않았다. OpenCritic 표시 점수는 85, 메인 추천은 87%, 45건 그대로이고 페이지 소수와 8／20도 그대로다. Metacritic Metascore는 84, 51건 그대로다. 사용자 점수는 7.9／10, 66건에서 7.8／10, 73건으로 내려갔다. 목록은 긍정 52／71%, 혼합 9／12%, 부정 12／16%다. 52＋9＋12＝73."
+      }
+    },
+    {
+      "at": "2026-12-09T03:10:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增兩則：第三方站稱 Discord 公布了 Hotfix 1.0.6，但 Steam 與 Deep Silver 沒有這則；另一則是 10 系列顯示卡打 Necrons 崩潰，沒有已核實的同一套步驟。都未寫成已確認事實。",
+        "zh-Hans": "待核实清单新增两则：第三方站称 Discord 公布了 Hotfix 1.0.6，但 Steam 与 Deep Silver 没有这则；另一则是 10 系列显卡打 Necrons 崩溃，没有已核实的同一套步骤。都未写成已确认事实。",
+        "en": "Added two unconfirmed leads: a third-party site says Discord announced Hotfix 1.0.6, but Steam and Deep Silver do not list it; another says 10-series cards crash against Necrons, with no shared steps that were retested. Neither is written as a confirmed fact.",
+        "ja": "未確認リストに 2 件追加した。第三者サイトが Discord で Hotfix 1.0.6 が告知されたと書くが、Steam と Deep Silver にはその告知がない。もう 1 件は、10 シリーズが Necrons 戦でクラッシュするという話で、再検証された同一手順はない。いずれも確定事実にはしていない。",
+        "ko": "미확인 목록에 두 건을 추가했다. 제3자 사이트가 Discord에서 Hotfix 1.0.6이 발표됐다고 했지만 Steam과 Deep Silver에는 그 공지가 없다. 다른 한 건은 10 시리즈가 Necrons전에서 크래시된다는 제보이며, 재확인된 같은 절차는 없다. 둘 다 확정 사실로 쓰지 않았다."
+      }
+    },
+    {
       "at": "2026-12-08T21:03:00+08:00",
       "category": "reference",
       "slug": "not-yet-confirmed",

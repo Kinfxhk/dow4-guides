@@ -2,14 +2,14 @@
 locale: zh-Hans
 slug: reviews
 title: 评测与评价
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # 评测与评价
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是非官方粉丝攻略，声明见 [非官方粉丝攻略声明](disclaimer.md)。
 
-数字会变。下面是截至 2026-12-08 09:05（香港时间）核对到的记录。Steam 商店实页仍是 Very Positive、80%，则数由 6,048 改为 6,327（09:00 脚本快照是 6,303，站内跟实页）。OpenCritic 显示分仍是 85，收录由 44 则改为 45 则，主页推荐由 89% 改为 87%，百分位仍是第 93，玩家进度仍是 8／20。Metacritic 再核与 08:35 相同：Metascore 84，主页 51 则评论，玩家评分 7.9／10、66 则。同日 00:00，Steam 与 Deep Silver 发布官方 Accolades Trailer，正文没有新分数。标准版已于 12 月 3 日 16:00 UTC（香港时间 12 月 4 日 00:00）全球解锁，Steam 玩家评价现阶段同时包含 Commander Edition 早解锁与标准版玩家。
+数字会变。下面是截至 2026-12-09 03:10（香港时间）核对到的记录。Steam 总评级词仍是 Very Positive，英文商店提示仍印 80%。则数没有改表，仍跟 09:05 实页 6,327。OpenCritic 显示分仍是 85，主页推荐仍是 87%，「View All 45 Critic Reviews」仍是 45 则。页内 percentRecommended 仍是 86.66666666666667%，topCriticScore 仍是 84.79166666666667，Top Critic 子集仍是 25 则，百分位仍是 93，页源玩家进度球仍是 8／20。Metacritic Metascore 仍是 84，主页 51 则评论（48 正面／页印 94%、3 混合／页印 6%、0 负面）。玩家评分由 7.9／10、66 则降至 7.8／10、73 则。主页分数块没有印玩家分项。玩家列表页印 7.8，并写 52 正面／页印 71%、9 混合／页印 12%、12 负面／页印 16%。52、9、12 相加是 73。52／73 是 71.23%，页面印成 71%；9／73 是 12.33%，页面印成 12%；12／73 是 16.44%，页面印成 16%。
 
 ## 一览
 
@@ -22,7 +22,7 @@ updated: 2026-12-08
 | TechRadar | 定性；称“光荣回归”并赞新手引导与战斗 | 2026-11-30 |
 | PC Games | 该站称为本年度最佳 RTS，无数字分 | 2026-11-30 |
 | OpenCritic | Top Critic Average 85；45 则评论；主页推荐 87%（页内 86.66666666666667%）；第 93 百分位；玩家进度 8／20。Top Critic 子集 25 则；页内 topCriticScore 84.79166666666667 | 2026-12-08 |
-| Metacritic | Metascore 84（Generally Favorable）；主页 51 则评论（48 正面／页印 94%、3 混合／页印 6%、0 负面）。玩家评分 7.9／10（Generally Favorable，主页 66 则：47 正面／页印 71%、9 混合／页印 14%、10 负面／页印 15%；列表页印 7.9，分项同主页） | 2026-12-08 |
+| Metacritic | Metascore 84（Generally Favorable）；主页 51 则评论（48 正面／页印 94%、3 混合／页印 6%、0 负面）。玩家评分 7.8／10（Generally Favorable，主页 73 则，分数块没有印分项；列表页印 7.8：52 正面／页印 71%、9 混合／页印 12%、12 负面／页印 16%） | 2026-12-09 |
 
 ## Steam（官方商店与早解锁纪录）
 
@@ -75,7 +75,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/accolades-trailer
 来源：https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv
 https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv/reviews
 
-**【第三方】** Metacritic PC 评论页（2026-12-07 20:05 香港时间重核）维持 **Metascore 84**（Generally Favorable），计分维持 **50 则**（列表仍显示 51 则）：47 则正面／94%、3 则混合／6%、0 则负面。主页玩家评分摘要降至 **8.3／10**（Generally Favorable）。页面现写基于 **55** 则玩家评分：42 则正面，页面印 76%；8 则混合，页面印 15%；5 则负面，页面印 9%。这组百分比是主页印出来的，不是本站另算。42／55 是 76.36%，页面印成 76%；8／55 是 14.55%，页面印成 15%；5／55 是 9.09%，页面印成 9%。42、8、5 相加是 55，同主页「Based on 55 User Ratings」相符。玩家评论列表页现亦印 **8.3**，并写 42 则正面／76%、8 则混合／15%、5 则负面／9%，同主页 55 则一致。「Showing 18 User Reviews」是分页，不是总数。本站摘要跟主页。02:17 再核主页：Metascore 仍是 84（Generally Favorable）。页面描述仍写 based on 50 critic reviews。主页 aria 仍是 47 则正面／94%、3 则混合／6%。今次没有再读到列表页「51 则」。玩家评分降至 **8.2／10**（Generally Favorable）。主页写 Based on 59 User Ratings。主页 aria：44 则正面／75%、9 则混合／15%、6 则负面／10%。这组百分比是主页印出来的，不是本站另算。44／59 是 74.58%，页面印成 75%；9／59 是 15.25%，页面印成 15%；6／59 是 10.17%，页面印成 10%。44、9、6 相加是 59，同主页「Based on 59 User Ratings」相符。玩家评论列表页印 User score 8.2 out of 10。「Showing 18 User Reviews」仍是分页，不是总数。今次列表页没有再抽出与主页相同的 44／9／6 分项，摘要跟主页。08:35 再核：Metascore 仍是 84（Generally Favorable）。主页现写 Based on 51 Critic Reviews（先前是 50 则）：48 则正面，页面印 94%；3 则混合，页面印 6%；0 则负面。48、3、0 相加是 51。48／51 是 94.12%，页面印成 94%；3／51 是 5.88%，页面印成 6%。评论列表页印同样的 48（94%）、3（6%）、0（0%），并写 Showing 52 Critic Reviews。今次没有点名新增的那一则。玩家评分由 8.2／10、59 则降至 **7.9／10**、66 则：47 则正面，页面印 71%；9 则混合，页面印 14%；10 则负面，页面印 15%。这组百分比是页面印出来的，不是本站另算。47／66 是 71.21%，页面印成 71%；9／66 是 13.64%，页面印成 14%；10／66 是 15.15%，页面印成 15%。47、9、10 相加是 66，同主页「Based on 66 User Ratings」相符。玩家评论列表页亦印 7.9，并写 47 则正面／71%、9 则混合／14%、10 则负面／15%，同主页一致。「Showing 23 User Reviews」是分页，不是总数。09:05 再核：主页与 08:35 相同。Metascore 仍是 84，Based on 51 Critic Reviews，aria 仍是 48 则正面／94%、3 则混合／6%（48＋3＝51，负面条未出现）。玩家评分仍是 7.9／10、Based on 66 User Ratings：47／71%、9／14%、10／15%。评论列表页仍印 48（94%）、3（6%），并写 Showing 52 Critic Reviews。玩家列表页仍印 7.9，并写 47（71%）、9（14%）、10（15%），Showing 23 User Reviews。
+**【第三方】** Metacritic PC 评论页（2026-12-07 20:05 香港时间重核）维持 **Metascore 84**（Generally Favorable），计分维持 **50 则**（列表仍显示 51 则）：47 则正面／94%、3 则混合／6%、0 则负面。主页玩家评分摘要降至 **8.3／10**（Generally Favorable）。页面现写基于 **55** 则玩家评分：42 则正面，页面印 76%；8 则混合，页面印 15%；5 则负面，页面印 9%。这组百分比是主页印出来的，不是本站另算。42／55 是 76.36%，页面印成 76%；8／55 是 14.55%，页面印成 15%；5／55 是 9.09%，页面印成 9%。42、8、5 相加是 55，同主页「Based on 55 User Ratings」相符。玩家评论列表页现亦印 **8.3**，并写 42 则正面／76%、8 则混合／15%、5 则负面／9%，同主页 55 则一致。「Showing 18 User Reviews」是分页，不是总数。本站摘要跟主页。02:17 再核主页：Metascore 仍是 84（Generally Favorable）。页面描述仍写 based on 50 critic reviews。主页 aria 仍是 47 则正面／94%、3 则混合／6%。今次没有再读到列表页「51 则」。玩家评分降至 **8.2／10**（Generally Favorable）。主页写 Based on 59 User Ratings。主页 aria：44 则正面／75%、9 则混合／15%、6 则负面／10%。这组百分比是主页印出来的，不是本站另算。44／59 是 74.58%，页面印成 75%；9／59 是 15.25%，页面印成 15%；6／59 是 10.17%，页面印成 10%。44、9、6 相加是 59，同主页「Based on 59 User Ratings」相符。玩家评论列表页印 User score 8.2 out of 10。「Showing 18 User Reviews」仍是分页，不是总数。今次列表页没有再抽出与主页相同的 44／9／6 分项，摘要跟主页。08:35 再核：Metascore 仍是 84（Generally Favorable）。主页现写 Based on 51 Critic Reviews（先前是 50 则）：48 则正面，页面印 94%；3 则混合，页面印 6%；0 则负面。48、3、0 相加是 51。48／51 是 94.12%，页面印成 94%；3／51 是 5.88%，页面印成 6%。评论列表页印同样的 48（94%）、3（6%）、0（0%），并写 Showing 52 Critic Reviews。今次没有点名新增的那一则。玩家评分由 8.2／10、59 则降至 **7.9／10**、66 则：47 则正面，页面印 71%；9 则混合，页面印 14%；10 则负面，页面印 15%。这组百分比是页面印出来的，不是本站另算。47／66 是 71.21%，页面印成 71%；9／66 是 13.64%，页面印成 14%；10／66 是 15.15%，页面印成 15%。47、9、10 相加是 66，同主页「Based on 66 User Ratings」相符。玩家评论列表页亦印 7.9，并写 47 则正面／71%、9 则混合／14%、10 则负面／15%，同主页一致。「Showing 23 User Reviews」是分页，不是总数。09:05 再核：主页与 08:35 相同。Metascore 仍是 84，Based on 51 Critic Reviews，aria 仍是 48 则正面／94%、3 则混合／6%（48＋3＝51，负面条未出现）。玩家评分仍是 7.9／10、Based on 66 User Ratings：47／71%、9／14%、10／15%。评论列表页仍印 48（94%）、3（6%），并写 Showing 52 Critic Reviews。玩家列表页仍印 7.9，并写 47（71%）、9（14%）、10（15%），Showing 23 User Reviews。03:10 再核：Metascore 仍是 84（Generally Favorable），主页 Based on 51 Critic Reviews，并印 94% Positive、48 Reviews、6% Mixed、3 Reviews、0% Negative、0 Reviews。48、3、0 相加是 51。评论列表页仍印 positive 48（94%）、mixed 3（6%）、negative 0（0%），并写 Showing 52 Critic Reviews。玩家评分降至 7.8／10（Generally Favorable），主页 Based on 73 User Ratings。主页分数块没有印玩家分项。玩家列表页印 7.8，并写 Positive 52（71%）、Mixed 9（12%）、Negative 12（16%）。52、9、12 相加是 73，同主页 73 则相符。52／73 是 71.23%，页面印成 71%；9／73 是 12.33%，页面印成 12%；12／73 是 16.44%，页面印成 16%。这组百分比是列表页印出来的，不是本站另算。「Showing 26 User Reviews」是分页，不是总数。
 
 来源：https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/
 https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-reviews/
