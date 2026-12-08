@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T14:40:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增兩則：Last Stand 砲塔佔住醫療包生成點會把舊包疊起來，以及 AMD 7600XT 啟動時黑畫面、無聲、GPU 99%。留言都沒有複測。未寫成已確認事實。",
+        "zh-Hans": "待核实清单新增两则：Last Stand 炮塔占住医疗包生成点会把旧包叠起来，以及 AMD 7600XT 启动时黑画面、无声、GPU 99%。留言都没有复测。未写成已确认事实。",
+        "en": "Added two unconfirmed leads: a Last Stand turret on a medpack spawn stacking old packs, and a launch black screen with no audio and 99% GPU use on an AMD 7600XT. Comments did not retest either. Not written as confirmed facts.",
+        "ja": "未確認リストに 2 件追加した。Last Stand でタレットがメディパック出現地点を占めると古いパックが積まれること、AMD 7600XT で起動時に黒画面・無音・GPU 99% になること。コメントはどちらも再検証していない。確定事実にはしていない。",
+        "ko": "미확인 목록에 두 건을 추가했다. Last Stand에서 포탑이 메드팩 생성 지점을 차지하면 옛 팩이 쌓인다는 제보와, AMD 7600XT에서 실행 시 검은 화면·무음·GPU 99%라는 제보다. 댓글은 둘 다 재확인하지 않았다. 확정 사실로 쓰지 않았다."
+      }
+    },
+    {
       "at": "2026-12-08T09:05:00+08:00",
       "category": "reference",
       "slug": "reviews",
