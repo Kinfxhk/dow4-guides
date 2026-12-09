@@ -223,7 +223,7 @@
       title.textContent = entry.title;
       var meta = document.createElement("span");
       meta.className = "r-meta";
-      meta.textContent = (entry.locale || "") + (entry.group ? " · " + entry.group : "");
+      meta.textContent = (entry.locale || "") + (entry.group ? " · " + entry.group : "") + (entry.page && entry.page !== entry.title ? " · " + entry.page : "");
       a.appendChild(title);
       a.appendChild(meta);
       li.appendChild(a);
@@ -264,11 +264,28 @@
       load().then(function (data) {
         var ranked = data
           .map(function (entry) { return { entry: entry, s: score(entry, terms) }; })
-          .filter(function (row) { return row.s > 0; })
+          .filter(function (row) { return row.s > 0; });
+        var best = {};
+        var plain = [];
+        ranked.forEach(function (row) {
+          if (!row.entry.cluster) {
+            plain.push(row);
+            return;
+          }
+          var key = row.entry.cluster;
+          var prev = best[key];
+          var rowHash = String(row.entry.url || "").indexOf("#") !== -1;
+          var prevHash = prev && String(prev.entry.url || "").indexOf("#") !== -1;
+          if (!prev || row.s > prev.s || (row.s === prev.s && prevHash && !rowHash)) {
+            best[key] = row;
+          }
+        });
+        Object.keys(best).forEach(function (key) { plain.push(best[key]); });
+        var top = plain
           .sort(function (a, b) { return b.s - a.s; })
           .slice(0, 12)
           .map(function (row) { return row.entry; });
-        render(ranked, q);
+        render(top, q);
       }).catch(function () {
         render([], q);
       });

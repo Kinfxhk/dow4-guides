@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "at": "2026-12-09T10:00:00+08:00",
+      "category": "site",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "搜尋不再把超過 20,000 字的頁面從中間切斷。成就資料庫後面的建築、科技與遠征章節，以及尚未確認頁的待核實清單，現在可以搜到，並直接打開對應章節。",
+        "zh-Hans": "搜索不再把超过 20,000 字的页面从中间切断。成就数据库后面的建筑、科技与远征章节，以及尚未确认页的待核实清单，现在可以搜到，并直接打开对应章节。",
+        "en": "Search no longer cuts a page off at 20,000 characters. Later chapters on the achievements database, including buildings, research, and Crusade, plus the unconfirmed inbox, can be found and open on the matching section.",
+        "ja": "検索は 20,000 字でページを途中から切らない。実績データベース後半の建物・研究・クルセイドの節と、未確認リストも検索でき、該当の節へ直接開ける。",
+        "ko": "검색이 20,000자에서 페이지를 자르지 않는다. 도전 과제 데이터베이스 뒤쪽의 건물·연구·크루세이드 절과 미확인 목록도 검색되며, 해당 절로 바로 연다."
+      }
+    },
+    {
       "at": "2026-12-09T09:03:00+08:00",
       "category": "reference",
       "slug": "reviews",
