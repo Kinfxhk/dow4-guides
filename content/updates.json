@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-10T04:20:00+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "派系等級回退不再寫成單一回報。太空陸戰隊快到 15 級掉回 12 級，重開沒有回來；另一人遭遇戰由 14 掉到 12。封測留言不計入上市後複測。Hotfix 1.0.6 沒有寫這項，不標成已修復。",
+        "zh-Hans": "阵营等级回退不再写成单一回报。星际战士快到 15 级掉回 12 级，重开没有回来；另一人遭遇战由 14 掉到 12。封测留言不计入上市后复测。Hotfix 1.0.6 没有写这项，不标成已修复。",
+        "en": "Faction rank rollback is no longer written as a single report. Space Marines dropped from near 15 to 12, and a restart did not restore it; another player dropped from 14 to 12 after a skirmish. A beta comment is not counted as a post-launch retest. Hotfix 1.0.6 does not mention it, so it is not marked fixed.",
+        "ja": "勢力ランクの巻き戻しは単発報告とは書かない。Space Marines が 15 目前から 12 へ落ち、再起動でも戻らず、別の人はスカーミッシュ後に 14 から 12 へ落ちた。クローズドベータのコメントは発売後の再検証に数えない。Hotfix 1.0.6 に記載がなく、修正済みにはしない。",
+        "ko": "진영 레벨 롤백을 단일 제보로 쓰지 않는다. Space Marines가 15 직전에서 12로 떨어졌고 재시작해도 돌아오지 않았으며, 다른 사람은 교전 뒤 14에서 12로 떨어졌다. 클로즈드 베타 댓글은 출시 후 재확인으로 세지 않는다. Hotfix 1.0.6에 없어 수정됐다고 표시하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-10T04:20:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增四則：太空陸戰隊 Last Stand 第 5 至第 7 波無錯誤關閉、Defender 刪除 GameAssembly.dll、Gorgutz 忽略近戰偏好、第二總部後建造選單不再出現。都不寫成已確認解法，亦不建議關掉即時保護。",
+        "zh-Hans": "待核实清单新增四则：星际战士 Last Stand 第 5 至第 7 波无错误关闭、Defender 删除 GameAssembly.dll、Gorgutz 忽略近战偏好、第二总部后建造菜单不再出现。都不写成已确认解法，亦不建议关掉实时保护。",
+        "en": "Added four unconfirmed inbox items: a no-error Space Marine Last Stand close around waves 5 to 7, Defender deleting GameAssembly.dll, Gorgutz ignoring melee preference, and the build menu not returning after a second HQ. None is written as a confirmed fix, and turning off real-time protection is not recommended.",
+        "ja": "未確認リストに 4 件を追加した。Space Marines の Last Stand 第 5 から第 7 ウェーブでのエラーなし終了、Defender が GameAssembly.dll を消す件、Gorgutz が近接優先を無視する件、第二 HQ のあと建造メニューが出ない件。いずれも確定対処にはせず、リアルタイム保護を切ることも勧めない。",
+        "ko": "미확인 목록에 네 건을 추가했다. Space Marines Last Stand 5웨이브에서 7웨이브의 무오류 종료, Defender가 GameAssembly.dll을 지우는 건, Gorgutz가 근접 선호를 무시하는 건, 두 번째 본부 뒤 건설 메뉴가 안 나오는 건. 어느 것도 확정 해결책으로 쓰지 않으며 실시간 보호를 끄라고 권하지 않는다."
+      }
+    },
+    {
       "at": "2026-12-09T21:40:00+08:00",
       "category": "reference",
       "slug": "official-updates",

@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: last-stand
 title: Last Stand（背水一战）
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Last Stand（背水一战）
@@ -79,10 +79,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 - **【第三方／尚未确认】第 16 波与第 20 波头目**：X 玩家贴文与第三方数据库（DawnOfWar4DB）均指 *The Crucible of Blood* 第 16 波会出现各玩家指挥官复制体，第 20 波最终首领为 Dark Angels 原体 Lion El'Jonson 并伴随全阵营重装单位，仍待官方波次表证实。
 - **【第三方／尚未确认】Adeptus Mechanicus 零伤害错误**：多名 Reddit 玩家回报机械修会于 Last Stand（即使在 Hotfix 1.0.5 后）偶发全军与指挥官技能无法造成伤害，目前仅能重开游戏缓解。Hotfix 1.0.6 的官方说明没有写这项，不标成已修复。
-- **【第三方／尚未确认】阵营等级回退**：另有单一 Reddit 玩家回报 AdMech 升至 15 级后意外回退至 12 级（已装备的 13 级语音仍保留）。
+- **【第三方／尚未确认】阵营等级回退**：不再是单一回报。早前有玩家称 Last Stand 的 AdMech 升至 15 级后回退至 12 级，已装备的 13 级语音仍保留。2026-12-09 另一帖里，Hour_Magician_9472 称星际战士快升到 15 级，打完一场后掉回 12 级；再打一场同重开游戏都没有回来。留言者 khinote 只说自己也遇到，没有写阵营。Brother-Andy 称遭遇战后由 14 级掉到 12 级，数字不是同一句。另有人只谈封测时期，不计入上市后复测。Hotfix 1.0.6 的官方说明没有写这项，不标成已修复。
 
 来源：https://x.com/Praetorian115/status/2128777493700039078
 https://www.dawnofwar4db.com/last-stand
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/
 https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/
+https://www.reddit.com/r/dawnofwar/comments/1ygtuc4/i_was_just_about_to_become_level_15_with_the/

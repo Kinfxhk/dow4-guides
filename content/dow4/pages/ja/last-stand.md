@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Last Stand
@@ -79,10 +79,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 - **【第三者／未確認】第 16・20 ウェーブのボス**：X 投稿と第三者サイト DawnOfWar4DB の双方が、*The Crucible of Blood* 第 16 波に各プレイヤー指揮官の複製、第 20 波の最終ボスに Dark Angels の総主長 Lion El'Jonson と全勢力重装ユニットが出現すると報告している（公式表未確認）。
 - **【第三者／未確認】Adeptus Mechanicus 無ダメージ不具合**：Reddit の複数プレイヤーが Hotfix 1.0.5 後も Last Stand で AdMech の全攻撃・スキルが無ダメージになる不具合を報告（現状の回避策はゲーム再起動のみ）。Hotfix 1.0.6 の公式説明にはこの件がなく、修正済みにはしない。
-- **【第三者／未確認】勢力ランク巻き戻し**：AdMech レベル 15 から 12 へ戻った単発報告もある（装備済みのランク 13 ボイスは維持）。
+- **【第三者／未確認】勢力ランク巻き戻し**：単発報告ではなくなった。以前のプレイヤーは、Last Stand の AdMech がレベル 15 から 12 へ戻り、装備済みのランク 13 ボイスは残ったと書いている。2026-12-09 の別投稿で Hour_Magician_9472 は、Space Marines が 15 目前で試合後に 12 へ落ち、もう 1 試合と再起動でも戻らなかったと書いている。khinote は自分も同じだとだけ書き、勢力は書いていない。Brother-Andy はスカーミッシュ後に 14 から 12 へ落ちたと書き、数字は同じではない。別のコメントはクローズドベータの話だけで、発売後の再検証には数えない。Hotfix 1.0.6 の公式説明にはこの件がなく、修正済みにはしない。
 
 出典：https://x.com/Praetorian115/status/2128777493700039078
 https://www.dawnofwar4db.com/last-stand
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/
 https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/
+https://www.reddit.com/r/dawnofwar/comments/1ygtuc4/i_was_just_about_to_become_level_15_with_the/
