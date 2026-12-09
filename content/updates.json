@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-09T09:03:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核評分。Steam 仍是 Very Positive、80%，則數由 6,327 改為 6,777（09:00 腳本同 09:03 實頁都是 6,777）。OpenCritic 顯示分仍是 85，主頁推薦仍是 87%，45 則，頁內小數、Top Critic 25 則、第 93 百分位與 8／20 未變。Metacritic Metascore 仍是 84、51 則（48／94%、3／6%）。玩家分由 7.8／10、73 則升至 7.9／10、77 則：56 正面／頁印 73%、9 混合／頁印 12%、12 負面／頁印 16%。56＋9＋12＝77。列表頁同印 7.9 與同一分項。Showing 28 是分頁。",
+        "zh-Hans": "重核评分。Steam 仍是 Very Positive、80%，则数由 6,327 改为 6,777（09:00 脚本同 09:03 实页都是 6,777）。OpenCritic 显示分仍是 85，主页推荐仍是 87%，45 则，页内小数、Top Critic 25 则、第 93 百分位与 8／20 未变。Metacritic Metascore 仍是 84、51 则（48／94%、3／6%）。玩家分由 7.8／10、73 则升至 7.9／10、77 则：56 正面／页印 73%、9 混合／页印 12%、12 负面／页印 16%。56＋9＋12＝77。列表页同印 7.9 与同一分项。Showing 28 是分页。",
+        "en": "Rechecked scores. Steam is still Very Positive and still 80% positive, now of 6,777 reviews (was 6,327). The 09:00 script and the 09:03 live page both say 6,777. OpenCritic's displayed score is still 85, recommend is still 87%, the count is still 45, and the page-data decimals, Top Critic subset of 25, 93rd percentile, and 8/20 were unchanged. Metacritic Metascore is still 84 across 51 critic reviews (48/94%, 3/6%). The User Score rose from 7.8/10 across 73 to 7.9/10 across 77: 56 positive / printed 73%, 9 mixed / printed 12%, 12 negative / printed 16%. 56+9+12=77. The list page prints the same 7.9 and the same split. Showing 28 is pagination.",
+        "ja": "スコアを再確認。Steam は Very Positive、80% のまま、件数は 6,327 件から 6,777 件（09:00 のスクリプトと 09:03 の実ページはどちらも 6,777 件）。OpenCritic の表示点は 85、主頁の推薦は 87%、45 件のまま、ページ内小数、Top Critic 25 件、93 パーセンタイル、8／20 は変わっていない。Metacritic の Metascore は 84、51 件（48／94%、3／6%）のまま。ユーザースコアは 7.8／10、73 件から 7.9／10、77 件へ上がった。好評 56／印字 73%、混合 9／印字 12%、否定 12／印字 16%。56＋9＋12＝77。一覧も 7.9 と同じ内訳。Showing 28 はページ分割。",
+        "ko": "점수를 다시 확인했다. Steam은 Very Positive, 80%를 유지하고 건수는 6,327건에서 6,777건이다（09:00 스크립트와 09:03 실페이지 모두 6,777건）. OpenCritic 표시 점수는 85, 메인 추천은 87%, 45건 그대로이고 페이지 소수, Top Critic 25건, 93번째 백분위, 8／20도 그대로다. Metacritic Metascore는 84, 51건（48／94%, 3／6%）그대로다. 사용자 점수는 7.8／10, 73건에서 7.9／10, 77건으로 올랐다. 긍정 56／인쇄 73%, 혼합 9／인쇄 12%, 부정 12／인쇄 16%. 56＋9＋12＝77. 목록도 7.9와 같은 내역이다. Showing 28은 페이지 나눔이다."
+      }
+    },
+    {
       "at": "2026-12-09T03:10:00+08:00",
       "category": "reference",
       "slug": "reviews",
