@@ -4079,6 +4079,81 @@ QUICK = {
 }
 
 
+SEARCH_TEXT_LIMIT = 20000
+
+
+def _section_inner(html: str, start: int) -> str:
+    """Inner HTML of the <section> whose opening tag ends at start."""
+    depth = 1
+    i = start
+    while i < len(html) and depth:
+        nxt_open = html.find("<section", i)
+        nxt_close = html.find("</section>", i)
+        if nxt_close == -1:
+            return html[start:]
+        if nxt_open != -1 and nxt_open < nxt_close:
+            depth += 1
+            i = nxt_open + 8
+            continue
+        depth -= 1
+        if depth == 0:
+            return html[start:nxt_close]
+        i = nxt_close + len("</section>")
+    return html[start:]
+
+
+def search_section_slices(html: str, h2s: list[tuple[str, str]]) -> list[tuple[str, str, str]]:
+    """(anchor, heading, plain) for the lead-in and each listed section id."""
+    if not html or not h2s:
+        return []
+    found: list[tuple[int, str, str]] = []
+    for hid, title in h2s:
+        match = re.search(rf'<section\b[^>]*\bid="{re.escape(hid)}"', html)
+        if match:
+            found.append((match.start(), hid, title))
+    if not found:
+        return []
+    found.sort()
+    slices: list[tuple[str, str, str]] = []
+    intro = plain_text(html[: found[0][0]])
+    if intro:
+        slices.append(("", "", intro))
+    for start, hid, title in found:
+        open_end = html.find(">", start)
+        if open_end == -1:
+            continue
+        piece = plain_text(_section_inner(html, open_end + 1))
+        if piece:
+            slices.append((hid, title, piece))
+    return slices
+
+
+def chunk_search_text(text: str, limit: int) -> list[str]:
+    text = text.strip()
+    if not text:
+        return []
+    if len(text) <= limit:
+        return [text]
+    chunks: list[str] = []
+    start = 0
+    while start < len(text):
+        end = min(len(text), start + limit)
+        if end < len(text):
+            cut = text.rfind(" ", start + max(0, limit // 2), end)
+            if cut == -1:
+                cut = text.rfind("\n", start + max(0, limit // 2), end)
+            if cut > start:
+                end = cut
+        piece = text[start:end].strip()
+        if piece:
+            chunks.append(piece)
+        if end >= len(text):
+            break
+        nxt = max(end - 80, start + 1)
+        start = nxt if nxt > start else start + 1
+    return chunks
+
+
 def quick_grid(locale: str) -> str:
     spec = QUICK[locale]
     cards = "".join(
@@ -4118,20 +4193,59 @@ def build() -> None:
     records: list[dict] = []
     by_locale: dict[str, list[dict]] = {loc: [] for loc in LOCALES}
     sitemap: list[str] = []
+    seen_sitemap: set[str] = set()
 
-    def remember(locale: str, title: str, url: str, headings: list[str], text: str, group: str, index_only: bool = False) -> None:
-        record = {
-            "locale": locale,
-            "title": title,
-            "url": url,
-            "headings": headings,
-            "text": text[:20000],
-            "group": group,
-        }
-        records.append(record)
-        by_locale[locale].append(record)
-        if not index_only:
-            sitemap.append(abs_url(url.split("#", 1)[0]))
+    def remember(
+        locale: str,
+        title: str,
+        url: str,
+        headings: list[str],
+        text: str,
+        group: str,
+        index_only: bool = False,
+        sections: list[tuple[str, str, str]] | None = None,
+    ) -> None:
+        pieces: list[tuple[str, str, list[str], str, str]] = []
+        over = len(text) > SEARCH_TEXT_LIMIT
+        slices = list(sections) if over and sections else []
+        if over and not slices:
+            slices = [("", "", text)]
+        if over and slices:
+            for hid, sec_title, piece in slices:
+                shown = sec_title or title
+                piece_url = f"{url}#{hid}" if hid else url
+                heads = [sec_title] if sec_title else list(headings)
+                prefix = f"{title}\n" if shown != title else ""
+                room = SEARCH_TEXT_LIMIT - len(prefix)
+                if room < 1000:
+                    prefix = ""
+                    room = SEARCH_TEXT_LIMIT
+                for chunk in chunk_search_text(piece, room):
+                    pieces.append((shown, piece_url, heads, (prefix + chunk)[:SEARCH_TEXT_LIMIT], title if shown != title else ""))
+        if not pieces:
+            pieces.append((title, url, list(headings), text[:SEARCH_TEXT_LIMIT], ""))
+        split = len(pieces) > 1
+        for piece_title, piece_url, piece_heads, piece_text, page_label in pieces:
+            record = {
+                "locale": locale,
+                "title": piece_title,
+                "url": piece_url,
+                "headings": piece_heads,
+                "text": piece_text,
+                "group": group,
+            }
+            if split:
+                record["split"] = True
+                record["cluster"] = url
+            if page_label:
+                record["page"] = page_label
+            records.append(record)
+            by_locale[locale].append(record)
+            if not index_only:
+                loc = abs_url(piece_url.split("#", 1)[0])
+                if loc not in seen_sitemap:
+                    seen_sitemap.add(loc)
+                    sitemap.append(loc)
 
     for locale in LOCALES:
         ui = UI[locale]
@@ -4182,12 +4296,19 @@ def build() -> None:
             page_h2s = list(page["h2s"])
             page_plain = page["plain"]
             sources_note = page.get("sources_note", "")
+            search_html = page.get("html") or ""
             if slug == "not-yet-confirmed":
                 inbox_html, sources_note = render_inbox(locale, sources_note)
+                if inbox_html:
+                    search_html += inbox_html
+                    page_h2s.append(("inbox", INBOX_UI[locale]["title"]))
+                    page_plain = f"{page_plain} {plain_text(inbox_html)}".strip()
             elif slug == "army-painter":
                 painter_html, sources_note, p_h2s, p_plain = render_painter_gallery(locale, sources_note)
                 page_h2s.extend(p_h2s)
                 page_plain = f"{page_plain} {p_plain}".strip()
+                search_html += painter_html
+            sections = search_section_slices(search_html, page_h2s) if len(page_plain) > SEARCH_TEXT_LIMIT else None
             article = (
                 f'<div class="wrap"><div class="layout"><aside class="sidebar">{side}</aside>'
                 f'<article class="article-card">'
@@ -4216,7 +4337,15 @@ def build() -> None:
                     False,
                 ),
             )
-            remember(locale, page["title"], page_url(locale, slug), [t for _, t in page_h2s], page_plain, ui["groups"].get(group, group))
+            remember(
+                locale,
+                page["title"],
+                page_url(locale, slug),
+                [t for _, t in page_h2s],
+                page_plain,
+                ui["groups"].get(group, group),
+                sections=sections,
+            )
 
         # Archive index (full list in zh-Hant, notice + links elsewhere)
         if locale == "zh-Hant":
@@ -4909,6 +5038,26 @@ def self_check(pages: dict, archive: dict) -> None:
         )
         assert tech_row and tech_tail in tech_row.get("text", ""), (loc, tech_tail)
         assert len(tech_row.get("text", "")) < 20000, loc
+        assert not tech_row.get("split"), loc
+        ach_hit = next(
+            (
+                row for row in loc_idx
+                if "achievements-database" in str(row.get("url") or "")
+                and "ancient_gates" in str(row.get("text") or "")
+            ),
+            None,
+        )
+        assert ach_hit and "#" in str(ach_hit.get("url") or ""), (loc, None if not ach_hit else ach_hit.get("url"))
+        assert ach_hit.get("cluster"), loc
+        assert len(ach_hit.get("text") or "") <= 20000, loc
+        assert any(str(row.get("url") or "").endswith("#astra-militarum") for row in loc_idx), loc
+        pending_items = json.loads((CONTENT / "pending.json").read_text(encoding="utf-8")).get("items") or []
+        newest = max(pending_items, key=lambda item: str(item.get("at") or ""))
+        snippet = str((newest.get("claim") or {}).get(loc) or "")[:24]
+        assert snippet and any(
+            snippet in str(row.get("text") or "") and "not-yet-confirmed" in str(row.get("url") or "")
+            for row in loc_idx
+        ), (loc, snippet)
         for warn_slug in ("system-reqs", "campaign", "controls", "last-stand"):
             warn_html = (DIST / loc / warn_slug / "index.html").read_text(encoding="utf-8")
             assert "badge-mixed" in warn_html, (loc, warn_slug)
