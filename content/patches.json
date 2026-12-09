@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "at": "2026-12-08T23:59:00+08:00",
+      "at_precision": "date",
+      "kind": "patch",
+      "version": "1.0.6",
+      "title": "Hotfix Update 1.0.6",
+      "url": "https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6",
+      "changes": [
+        {
+          "unit": "Fights alongside or against Necrons",
+          "faction": "All Factions",
+          "verdict": "unchanged",
+          "summary": "Fixed an issue that could cause crashes when fighting alongside or against Necrons. The note names no GPU and gives no unit, price, or ability numbers.",
+          "source": "https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6"
+        },
+        {
+          "unit": "Connection Error (CPU-specific)",
+          "faction": "All Factions",
+          "verdict": "unchanged",
+          "summary": "Fixed a CPU-specific issue that could result in Connection Error. The note does not name the processor or an error code. No numerical balance change.",
+          "source": "https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6"
+        },
+        {
+          "unit": "Multiplayer spawn exploit",
+          "faction": "All Factions",
+          "verdict": "unchanged",
+          "summary": "Fixed an exploit that allowed players to illegitimately spawn certain units and entities in Multiplayer matches. The note does not name those units. No numerical balance change.",
+          "source": "https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6"
+        }
+      ],
+      "highlights": {
+        "zh-Hant": [
+          "PLAION 玩家支援頁「Hotfix Update 1.0.6」正文只有三項：修正與 Necrons 並肩或對戰時可能崩潰；修正某個處理器會出現 Connection Error，沒有寫型號；修正多人對戰裡不正當生成某些單位與實體的漏洞，沒有寫單位名稱。沒有單位、價格或技能數字。",
+          "支援頁本身沒有印日期或鐘點。PC Games 2026-12-09 的稿（頁上寫 09:30 Uhr，沒有時區）同 Dawn of War 4 DB 都把這則寫成 12 月 8 日，並說先在官方 Discord 公布。本站用 12 月 8 日作日期。23:59 只用於排在同日 Accolades Trailer 之後，不是官方鐘點。",
+          "今次打開的 Steam 社區公告最新仍是 Accolades Trailer。Deep Silver 新聞第 1 至 3 頁沒有 1.0.6。不把這則寫成 Steam 公告。",
+          "第三方站對 Build 編號不一致。WikiTactics 把 Build 27209568 寫成 12 月 7 日、沒有 Steam 開發者說明、文字修改、零平衡改動。另一站把同一編號寫成 1.0.6。官方支援頁沒有 Build 編號。本站不採用。",
+          "不把 10 系顯示卡崩潰或 Connection error 32 標成已修復。本站未實機覆核。"
+        ],
+        "zh-Hans": [
+          "PLAION 玩家支持页「Hotfix Update 1.0.6」正文只有三项：修正与 Necrons 并肩或对战时可能崩溃；修正某个处理器会出现 Connection Error，没有写型号；修正多人对战里不正当生成某些单位与实体的漏洞，没有写单位名称。没有单位、价格或技能数字。",
+          "支持页本身没有印日期或钟点。PC Games 2026-12-09 的稿（页上写 09:30 Uhr，没有时区）同 Dawn of War 4 DB 都把这则写成 12 月 8 日，并说先在官方 Discord 公布。本站用 12 月 8 日作日期。23:59 只用于排在同日 Accolades Trailer 之后，不是官方钟点。",
+          "今次打开的 Steam 社区公告最新仍是 Accolades Trailer。Deep Silver 新闻第 1 至 3 页没有 1.0.6。不把这则写成 Steam 公告。",
+          "第三方站对 Build 编号不一致。WikiTactics 把 Build 27209568 写成 12 月 7 日、没有 Steam 开发者说明、文字修改、零平衡改动。另一站把同一编号写成 1.0.6。官方支持页没有 Build 编号。本站不采用。",
+          "不把 10 系显卡崩溃或 Connection error 32 标成已修复。本站未实机复核。"
+        ],
+        "en": [
+          "The PLAION Player Support page titled Hotfix Update 1.0.6 has three items: a fix for crashes when fighting alongside or against Necrons; a fix for a CPU-specific issue that could result in Connection Error, with no processor named; and a fix for an exploit that let players illegitimately spawn certain units and entities in multiplayer, with no unit names. There are no unit, price, or ability numbers.",
+          "The support page itself prints no date and no clock. A PC Games article dated 2026-12-09 (the page says 09:30 Uhr and no timezone) and Dawn of War 4 DB both date this hotfix 8 December and say it was posted on the official Discord first. This site uses 8 December as the date. 23:59 is only so the row sorts after the same day's Accolades Trailer. It is not an official clock.",
+          "Steam community announcements opened this pass still end at the Accolades Trailer. Deep Silver news pages 1 to 3 have no 1.0.6. This is not written as a Steam announcement.",
+          "Third-party sites disagree on a build number. WikiTactics lists Build 27209568 as a 7 December update with no Steam developer notes, text edits, and zero balance changes. Another site assigns that same build to 1.0.6. The official support page has no build number. This site does not adopt one.",
+          "10-series graphics-card crashes and Connection error 32 are not marked fixed. This site has not checked the note in-game."
+        ],
+        "ja": [
+          "PLAION プレイヤーサポートの「Hotfix Update 1.0.6」は 3 点だけである。Necrons と共闘または対戦したときのクラッシュを修正。一部プロセッサで Connection Error になり得る問題を修正し、型番は書いていない。マルチで一部ユニットやエンティティを不正に生成できる悪用を修正し、ユニット名は書いていない。ユニット、価格、アビリティの数値はない。",
+          "サポート頁自体に日付も時刻もない。PC Games の 2026-12-09 の記事（頁は 09:30 Uhr と書き、タイムゾーンはない）と Dawn of War 4 DB は、このホットフィックスを 12 月 8 日とし、公式 Discord で先に告知されたと書いている。本サイトは 12 月 8 日を日付にする。23:59 は同日の Accolades Trailer の後に並べるためだけで、公式の時刻ではない。",
+          "今回開いた Steam コミュニティ告知の最新は Accolades Trailer のまま。Deep Silver ニュース 1 頁から 3 頁に 1.0.6 はない。Steam 告知としては書かない。",
+          "第三者サイトの Build 番号は一致しない。WikiTactics は Build 27209568 を 12 月 7 日、Steam に開発者ノートなし、テキスト変更、バランス変更ゼロと書いている。別サイトは同じ番号を 1.0.6 としている。公式サポート頁に Build 番号はない。本サイトは採用しない。",
+          "10 シリーズのグラフィックカードのクラッシュと Connection error 32 は修正済みにしない。本サイトは実機未確認。"
+        ],
+        "ko": [
+          "PLAION 플레이어 지원 페이지 「Hotfix Update 1.0.6」 본문은 세 항목뿐이다. Necrons와 함께 또는 맞붙어 싸울 때 날 수 있는 크래시를 수정. 일부 프로세서에서 Connection Error가 날 수 있는 문제를 수정했으며 모델명은 없다. 멀티에서 일부 유닛과 개체를 부정하게 생성하던 악용을 수정했으며 유닛 이름은 없다. 유닛, 가격, 스킬 수치는 없다.",
+          "지원 페이지 자체에는 날짜와 시각이 없다. PC Games의 2026-12-09 기사（페이지는 09:30 Uhr라고 적고 시간대는 없다）와 Dawn of War 4 DB는 이 핫픽스를 12월 8일로 적고, 공식 Discord에 먼저 올렸다고 했다. 이 사이트는 12월 8일을 날짜로 쓴다. 23:59는 같은 날 Accolades Trailer 뒤에 정렬하려고만 쓴 것이고 공식 시각이 아니다.",
+          "이번에 연 Steam 커뮤니티 공지의 최신은 Accolades Trailer다. Deep Silver 뉴스 1페이지부터 3페이지에 1.0.6은 없다. Steam 공지로 쓰지 않는다.",
+          "제3자 사이트의 Build 번호는 서로 다르다. WikiTactics는 Build 27209568을 12월 7일, Steam 개발자 노트 없음, 텍스트 수정, 밸런스 변경 0으로 적었다. 다른 사이트는 같은 번호를 1.0.6으로 적었다. 공식 지원 페이지에는 Build 번호가 없다. 이 사이트는 채택하지 않는다.",
+          "10 시리즈 그래픽 카드 크래시와 Connection error 32는 수정됐다고 표시하지 않는다. 이 사이트는 실기 확인을 하지 않았다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-08T00:00:21+08:00",
       "kind": "announcement",
       "title": "Warhammer 40,000: Dawn of War IV - Accolades Trailer",

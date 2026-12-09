@@ -2,7 +2,7 @@
 locale: ko
 slug: skirmish-multiplayer
 title: 스커미시와 멀티플레이
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 # 스커미시와 멀티플레이
@@ -131,6 +131,20 @@ Veterancy는 진영마다 다릅니다. 능력치가 오르기도 하고, 유닛
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.6
+
+**【공식】** PLAION 플레이어 지원 페이지의 Hotfix Update 1.0.6은 세 항목만 적고, 유닛, 가격, 스킬 수치는 없다. 지원 페이지 자체에는 날짜와 시각이 없다. PC Games의 2026-12-09 기사（페이지는 09:30 Uhr라고 적고 시간대는 없다）와 Dawn of War 4 DB는 이 핫픽스를 12월 8일로 적고, 공식 Discord에 먼저 올렸다고 했다. 이번에 연 Steam 커뮤니티 공지의 최신은 Accolades Trailer이고, Deep Silver 뉴스 1페이지부터 3페이지에 1.0.6은 없다.
+
+- 안정성: Necrons와 함께 또는 맞붙어 싸울 때 날 수 있는 크래시를 수정. 그래픽 카드 모델명은 없다.
+- 안정성: 일부 프로세서에서 Connection Error가 날 수 있는 문제를 수정. 어느 프로세서인지는 없다.
+- 치트 방지: 멀티에서 일부 유닛과 개체를 부정하게 생성하던 악용을 수정. 유닛 이름은 없다.
+
+이 사이트는 실기 확인을 하지 않았다. 10 시리즈 그래픽 카드 크래시나 Connection error 32가 고쳐졌다고 쓰지 않는다. 제3자 사이트의 Build 번호는 서로 다르고 공식 지원 페이지에도 번호가 없어, 이 사이트는 채택하지 않는다.
+
+출처: https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Aerger-mit-Cheatern-King-Art-greift-durch-1562134/
+https://www.dawnofwar4db.com/patch-notes
 
 ## Hotfix Update 1.0.5
 

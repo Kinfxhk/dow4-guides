@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: skirmish-multiplayer
 title: Skirmish 與多人
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 # Skirmish 與多人
@@ -127,6 +127,20 @@ Elliott 個人偏好 Necrons。Jan 當時多半偏 AdMech：基地建設像城�
 
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.6
+
+**【官方】** PLAION 玩家支援頁的 Hotfix Update 1.0.6 寫了三項，沒有單位、價格或技能數字。支援頁本身沒有印日期或鐘點。PC Games 2026-12-09 的稿（頁上寫 09:30 Uhr，沒有時區）同 Dawn of War 4 DB 都把這則寫成 12 月 8 日，並說先在官方 Discord 公布。今次打開的 Steam 社區公告最新仍是 Accolades Trailer，Deep Silver 新聞第 1 至 3 頁沒有這則。
+
+- 穩定性：修正與 Necrons 並肩或對戰時可能崩潰的問題。沒有寫顯示卡型號。
+- 穩定性：修正某個處理器會出現 Connection Error 的問題。沒有寫是哪一款處理器。
+- 防作弊：修正多人對戰裡有人用不正當方法生成某些單位與實體的漏洞。沒有寫單位名稱。
+
+本站未實機覆核。不把這則寫成 10 系顯示卡崩潰或 Connection error 32 已經修好。第三方站對 Build 編號不一致，官方支援頁沒有 Build 編號，本站不採用。
+
+來源：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Aerger-mit-Cheatern-King-Art-greift-durch-1562134/
+https://www.dawnofwar4db.com/patch-notes
 
 ## Hotfix Update 1.0.5
 

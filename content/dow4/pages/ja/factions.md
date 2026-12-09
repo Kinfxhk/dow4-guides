@@ -2,7 +2,7 @@
 locale: ja
 slug: factions
 title: 勢力
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # 勢力
@@ -191,6 +191,12 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港時間）
 
 後の公式深掘りで表現が違うときは、AMA のページが二つの言い方を日付つきで並べます。
+
+## Hotfix Update 1.0.6
+
+**【公式】** PLAION プレイヤーサポートの Hotfix Update 1.0.6 には、ユニット、価格、アビリティの数値がない。公式が書いた最新のバランス説明は、下の Hotfix 1.0.5 のままである。1.0.6 は安定性とマルチの生成悪用だけを書く。サポート頁に日付はない。
+
+出典：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 
 ## Hotfix 1.0.5 勢力バランス調整の要約（2026-12-05）
 
