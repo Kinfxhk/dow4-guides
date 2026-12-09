@@ -2,7 +2,7 @@
 locale: ko
 slug: last-stand
 title: 라스트 스탠드（Last Stand）
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 라스트 스탠드（Last Stand）
@@ -79,10 +79,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 
 - **【제3자／미확인】16·20웨이브 보스**: X 게시물과 제3자 사이트 DawnOfWar4DB 모두 *The Crucible of Blood* 16웨이브에 플레이어 커맨더 복제체, 20웨이브 최종 보스로 Dark Angels 프라이마크 Lion El'Jonson과 전 진영 중장갑 유닛이 등장한다고 보고했다(공식 표 미확인).
 - **【제3자／미확인】Adeptus Mechanicus 무피해 버그**: 다수의 Reddit 사용자가 Hotfix 1.0.5 이후에도 Last Stand에서 AdMech 유닛과 스킬 피해가 0이 되는 현상을 제보했다(현재 알려진 우회법은 게임 재시작뿐). Hotfix 1.0.6 공식 설명에는 이 항목이 없어 수정됐다고 표시하지 않는다.
-- **【제3자／미확인】진영 레벨 롤백**: AdMech 15레벨에서 12레벨로 되돌아갔다는 단일 제보도 있다(장착한 13레벨 음성은 유지).
+- **【제3자／미확인】진영 레벨 롤백**: 단일 제보가 아니다. 앞서 한 플레이어는 Last Stand의 AdMech이 15레벨에서 12레벨로 되돌아가고 장착한 13레벨 음성은 남았다고 했다. 2026-12-09 다른 글에서 Hour_Magician_9472는 Space Marines가 15레벨 직전인데 한 판 뒤 12로 떨어졌고, 한 판을 더 하고 게임을 다시 열어도 돌아오지 않았다고 했다. khinote는 자신도 같았다고만 했고 진영은 적지 않았다. Brother-Andy는 교전 뒤 14에서 12로 떨어졌다고 했으며, 숫자는 같지 않다. 다른 댓글은 클로즈드 베타 이야기뿐이라 출시 후 재확인으로 세지 않는다. Hotfix 1.0.6 공식 설명에는 이 항목이 없어 수정됐다고 표시하지 않는다.
 
 출처: https://x.com/Praetorian115/status/2128777493700039078
 https://www.dawnofwar4db.com/last-stand
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/
 https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/
+https://www.reddit.com/r/dawnofwar/comments/1ygtuc4/i_was_just_about_to_become_level_15_with_the/

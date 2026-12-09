@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Last Stand
@@ -79,10 +79,11 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second
 
 - **[Third-party / Unconfirmed] Wave 16 & Wave 20 bosses**: Both an X player post and third-party site DawnOfWar4DB report that Wave 16 spawns clones of each player's Commander and Wave 20 features Dark Angels Primarch Lion El'Jonson alongside heavy units from all factions; unverified against an official roster.
 - **[Third-party / Unconfirmed] Adeptus Mechanicus zero-damage bug**: Multiple Reddit players report AdMech units and commander abilities suddenly dealing zero damage in Last Stand (even after Hotfix 1.0.5), with restarting the game as the only reported workaround. Hotfix 1.0.6's official note does not mention this, so it is not marked fixed.
-- **[Third-party / Unconfirmed] Faction rank rollback**: A Reddit user also reported AdMech rank rolling back from level 15 to 12 while keeping an already-equipped rank-13 voice line.
+- **[Third-party / Unconfirmed] Faction rank rollback**: No longer a single report. An earlier player said Last Stand Adeptus Mechanicus rank rolled back from 15 to 12 while an equipped rank-13 voice line stayed. On 2026-12-09, Hour_Magician_9472 said Space Marines were about to reach 15 and dropped to 12 after a match; another match and restarting the game did not restore it. Commenter khinote only says they had the same problem and names no faction. Brother-Andy says a skirmish dropped them from 14 to 12, which is not the same pair of numbers. A separate comment only talks about the beta and is not counted as a post-launch retest. Hotfix 1.0.6's official note does not mention this, so it is not marked fixed.
 
 Sources: https://x.com/Praetorian115/status/2128777493700039078
 https://www.dawnofwar4db.com/last-stand
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 https://www.reddit.com/r/dawnofwar/comments/1yagsos/admech_is_broken_in_the_last_stand/
 https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/
+https://www.reddit.com/r/dawnofwar/comments/1ygtuc4/i_was_just_about_to_become_level_15_with_the/

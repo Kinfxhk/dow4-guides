@@ -2,6 +2,94 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-10T04:20:00+08:00",
+      "author": "OSOBIST / AstralLein",
+      "claim": {
+        "zh-Hant": "Steam 玩家 OSOBIST 稱，Last Stand 用太空陸戰隊，約第 5 至第 7 波、沒有 Necrons，開局 15 至 20 分鐘後遊戲直接關閉，沒有錯誤視窗，對局中沒有卡頓。作者稱已降低畫質，沒有幫助，也還沒打戰役。留言者 AstralLein 先問波次同派系，其後說朋友在較好的電腦上，後期波次會隨機崩潰，自己較弱的電腦可以打到第 19 波。兩人描述的波次不一樣。Hotfix 1.0.6 的官方說明沒有寫太空陸戰隊第 5 至第 7 波無錯誤關閉。",
+        "zh-Hans": "Steam 玩家 OSOBIST 称，Last Stand 用星际战士，约第 5 至第 7 波、没有 Necrons，开局 15 至 20 分钟后游戏直接关闭，没有错误窗口，对局中没有卡顿。作者称已降低画质，没有帮助，也还没打战役。留言者 AstralLein 先问波次同阵营，其后说朋友在较好的电脑上，后期波次会随机崩溃，自己较弱的电脑可以打到第 19 波。两人描述的波次不一样。Hotfix 1.0.6 的官方说明没有写星际战士第 5 至第 7 波无错误关闭。",
+        "en": "Steam player OSOBIST says Last Stand as Space Marines, around waves 5 to 7 and with no Necrons, closes the game after 15 to 20 minutes with no error window and no stutter during the match. The author says lowering the graphics settings did not help, and they have not played the campaign. Commenter AstralLein first asks for the wave and faction, then says a friend on a better PC crashes at random on late waves, while their own weaker PC can reach wave 19. The two descriptions do not name the same waves. Hotfix 1.0.6's official note does not mention a no-error Space Marine close on waves 5 to 7.",
+        "ja": "Steam の OSOBIST は、Last Stand を Space Marines で、第 5 から第 7 ウェーブ付近、Necrons なし、開始 15 から 20 分でエラー窓もなく試合中の引っかかりもなくゲームが閉じると書いている。画質を下げても効かず、キャンペーンはまだ遊んでいないとしている。AstralLein はまずウェーブと勢力を尋ね、その後、友人の良い PC では後半ウェーブでランダムにクラッシュし、自分の弱い PC は第 19 ウェーブまで行けると書いている。2 人のウェーブ記述は同じではない。Hotfix 1.0.6 の公式説明に、Space Marines の第 5 から第 7 ウェーブでエラーなし終了、という記載はない。",
+        "ko": "Steam 플레이어 OSOBIST는 Last Stand를 Space Marines로, 약 5웨이브에서 7웨이브, Necrons 없이, 시작 15분에서 20분 뒤 오류 창도 없고 경기 중 끊김도 없이 게임이 꺼진다고 했다. 작성자는 그래픽 품질을 낮춰도 소용없었고 캠페인은 아직 하지 않았다고 했다. AstralLein은 먼저 웨이브와 진영을 묻고, 이후 친구의 더 좋은 PC에서는 후반 웨이브에 무작위로 크래시되며 자신의 더 약한 PC는 19웨이브까지 간다고 했다. 두 사람의 웨이브 서술은 같지 않다. Hotfix 1.0.6 공식 설명에는 Space Marines 5웨이브에서 7웨이브의 무오류 종료가 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721131783/"
+      ],
+      "why": {
+        "zh-Hant": "與既有 Necrons 對戰崩潰、序章硬崩潰不是同一描述。留言者的後期波次隨機崩潰也不是第 5 至第 7 波。單一帖，無解法，不寫成背水一戰頁已確認避坑。",
+        "zh-Hans": "与既有 Necrons 对战崩溃、序章硬崩溃不是同一描述。留言者的后期波次随机崩溃也不是第 5 至第 7 波。单一帖，无解法，不写成背水一战页已确认避坑。",
+        "en": "Distinct from the existing Necron-fight crashes and prologue hard crashes. The commenter's late-wave random crashes are not waves 5 to 7. One thread, no workaround, so it is not written as a confirmed Last Stand fix.",
+        "ja": "既存の対 Necrons クラッシュや序章ハードクラッシュとは別記述。コメントの後半ランダムクラッシュも第 5 から第 7 ウェーブではない。単一スレで回避策がないため、Last Stand 頁の確定対処にはしない。",
+        "ko": "기존 Necrons 전투 크래시나 프롤로그 하드 크래시와는 다른 서술이다. 댓글의 후반 무작위 크래시도 5웨이브에서 7웨이브가 아니다. 단일 글이고 우회법이 없어 Last Stand 페이지의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T04:20:00+08:00",
+      "author": "Willdabosses",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Willdabosses 稱，啟動時出現 Fatal error: Failed to load il2cpp，因為 Windows Defender 把 GameAssembly.dll 標成威脅並悄悄刪掉。驗證遊戲檔案會把檔案放回去，Defender 又立刻刪掉，保護記錄不一定看得到。作者寫了自己用過的步驟：先關即時保護、驗證檔案、把遊戲資料夾加入排除、再打開即時保護。該帖沒有留言複測。這與既有的 Smart App Control 錯誤 0x11C7 不是同一句錯誤。本站不建議玩家關掉即時保護。",
+        "zh-Hans": "Steam 玩家 Willdabosses 称，启动时出现 Fatal error: Failed to load il2cpp，因为 Windows Defender 把 GameAssembly.dll 标成威胁并悄悄删掉。验证游戏档案会把档案放回去，Defender 又立刻删掉，保护记录不一定看得到。作者写了自己用过的步骤：先关实时保护、验证档案、把游戏文件夹加入排除、再打开实时保护。该帖没有留言复测。这与既有的 Smart App Control 错误 0x11C7 不是同一句错误。本站不建议玩家关掉实时保护。",
+        "en": "Steam player Willdabosses says launch fails with Fatal error: Failed to load il2cpp because Windows Defender flags GameAssembly.dll as a threat and deletes it quietly. Verifying game files puts the file back, then Defender deletes it again, and it does not always appear in Protection History. The author lists steps they used: turn real-time protection off, verify files, add the game folder to exclusions, then turn real-time protection back on. The thread has no retest. This is not the same error text as the existing Smart App Control error 0x11C7. This site does not recommend turning real-time protection off.",
+        "ja": "Steam の Willdabosses は、起動時に Fatal error: Failed to load il2cpp が出るのは、Windows Defender が GameAssembly.dll を脅威として静かに消すためだと書いている。ファイル検証で戻しても Defender がすぐ消し、保護履歴に出ないこともあるとしている。作者が試した手順は、リアルタイム保護を切り、ファイルを検証し、ゲームフォルダを除外に入れ、保護を戻す、というもの。スレに再検証はない。既存の Smart App Control エラー 0x11C7 とは同じエラー文ではない。本サイトはリアルタイム保護を切ることを勧めない。",
+        "ko": "Steam 플레이어 Willdabosses는 실행 시 Fatal error: Failed to load il2cpp가 나오며, Windows Defender가 GameAssembly.dll을 위협으로 표시하고 조용히 지운다고 했다. 게임 파일 검사로 파일을 되돌려도 Defender가 바로 다시 지우고, 보호 기록에 안 보일 수도 있다고 했다. 작성자가 쓴 절차는 실시간 보호를 끄고, 파일을 검사하고, 게임 폴더를 제외에 넣은 뒤 실시간 보호를 다시 켜는 것이다. 글에 재확인 댓글은 없다. 기존 Smart App Control 오류 0x11C7과 같은 오류 문장이 아니다. 이 사이트는 실시간 보호를 끄라고 권하지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721132031/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言複測。與 Smart App Control 的 0x11C7 不是同一錯誤代碼。不把關掉即時保護寫成系統需求頁已確認解法。",
+        "zh-Hans": "单一玩家、没有留言复测。与 Smart App Control 的 0x11C7 不是同一错误代码。不把关掉实时保护写成系统需求页已确认解法。",
+        "en": "One player, no retest in the comments. Not the same error code as Smart App Control 0x11C7. Turning off real-time protection is not written as a confirmed system-requirements fix.",
+        "ja": "単一プレイヤーで、コメントの再検証はない。Smart App Control の 0x11C7 と同じエラーコードではない。リアルタイム保護を切る手順は、システム要件頁の確定対処にはしない。",
+        "ko": "단일 플레이어이고 댓글 재확인이 없다. Smart App Control의 0x11C7과 같은 오류 코드가 아니다. 실시간 보호를 끄는 절차를 시스템 요구 사항의 확정 해결책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T04:20:00+08:00",
+      "author": "Latter-Cherry3975 / Androza23",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 Latter-Cherry3975 稱，Gorgutz 會忽略近戰戰鬥偏好，其他單位也見過。收尾時播放的動畫是技能，不是近戰打擊。留言者 Androza23 只說近戰動畫慢、遠程比較好用，並猜日後會改，沒有複測偏好被忽略。",
+        "zh-Hans": "Reddit 玩家 Latter-Cherry3975 称，Gorgutz 会忽略近战战斗偏好，其他单位也见过。收尾时播放的动画是技能，不是近战打击。留言者 Androza23 只说近战动画慢、远程比较好用，并猜日后会改，没有复测偏好被忽略。",
+        "en": "Reddit player Latter-Cherry3975 says Gorgutz ignores the melee combat preference, and that they have seen it on other units too. The animation at the end is the ability being used, not a melee strike. Commenter Androza23 only says the melee animations are slow and ranged is more effective, and guesses it will be changed later. They do not retest the ignored preference.",
+        "ja": "Reddit の Latter-Cherry3975 は、Gorgutz が近接戦闘の優先を無視し、他のユニットでも見たと書いている。終わりに再生されるアニメはスキルで、近接打撃ではないとしている。Androza23 は近接アニメが遅く遠距離の方が有効で、後で直るだろうと書くだけで、優先が無視される点は再検証していない。",
+        "ko": "Reddit 플레이어 Latter-Cherry3975는 Gorgutz가 근접 전투 선호를 무시하고 다른 유닛에서도 봤다고 했다. 마무리에 나오는 애니메이션은 스킬이지 근접 타격이 아니라고 했다. Androza23는 근접 애니메이션이 느리고 원거리가 더 낫다며 나중에 고쳐질 것이라고만 했고, 선호가 무시되는 점은 재확인하지 않았다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ygw5aw/dow4_gorgutz_ignores_melee_combat_preference/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家觀察。留言沒有複測近戰偏好被忽略，只談動畫快慢。不寫成派系頁已確認問題。",
+        "zh-Hans": "单一玩家观察。留言没有复测近战偏好被忽略，只谈动画快慢。不写成阵营页已确认问题。",
+        "en": "One player's observation. The comment does not retest the ignored melee preference and only discusses animation speed. Not written as a confirmed factions-page issue.",
+        "ja": "単一プレイヤーの観察。コメントは近接優先の無視を再検証せず、アニメの速さだけを書いている。勢力頁の確定問題にはしない。",
+        "ko": "단일 플레이어의 관찰이다. 댓글은 근접 선호 무시를 재확인하지 않고 애니메이션 속도만 말한다. 진영 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T04:20:00+08:00",
+      "author": "Zahariell",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 Zahariell 稱，2v2 被大量 Beast Snaggaz 衝家時，及時再建了一座總部；主總部失守後，建造選單再沒有出現。帖內沒有留言複測。",
+        "zh-Hans": "Reddit 玩家 Zahariell 称，2v2 被大量 Beast Snaggaz 冲家时，及时再建了一座总部；主总部失守后，建造菜单再没有出现。帖内没有留言复测。",
+        "en": "Reddit player Zahariell says that in a 2v2, while being base-rushed by a large number of Beast Snaggaz, they built a second HQ in time; after the main HQ was lost, the build menu never appeared again. The thread has no retest.",
+        "ja": "Reddit の Zahariell は、2v2 で大量の Beast Snaggaz に拠点を突かれたとき、間に合ってもう 1 つの HQ を建てたが、メイン HQ を失ったあと建造メニューが二度と出なかったと書いている。スレに再検証はない。",
+        "ko": "Reddit 플레이어 Zahariell은 2v2에서 많은 Beast Snaggaz에게 기지를 돌격당했을 때 제때 본부를 하나 더 지었지만, 주 본부를 잃은 뒤 건설 메뉴가 다시 나오지 않았다고 했다. 글에 재확인은 없다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1ygrosm/lost_hq_but_had_second_one_but_still_couldnt/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言。不確定是第二總部不能繼承建造，還是選單卡住。不寫成多人頁已確認規則。",
+        "zh-Hans": "单一玩家、没有留言。不确定是第二总部不能继承建造，还是菜单卡住。不写成多人页已确认规则。",
+        "en": "One player, no comments. It is not clear whether a second HQ cannot inherit building, or the menu is stuck. Not written as a confirmed multiplayer rule.",
+        "ja": "単一プレイヤーでコメントがない。第二 HQ が建築を引き継げないのか、メニューが固まっているのか不明。マルチ頁の確定仕様にはしない。",
+        "ko": "단일 플레이어이고 댓글이 없다. 두 번째 본부가 건설을 잇지 못하는 것인지, 메뉴가 고정된 것인지 알 수 없다. 멀티 페이지의 확정 규칙으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-09T03:10:00+08:00",
       "author": "Commander / jhonnytess thread",
       "claim": {
@@ -561,21 +649,22 @@
       "at": "2026-12-04T11:00:00+08:00",
       "author": "u/IcastFireIV",
       "claim": {
-        "zh-Hant": "Reddit r/dawnofwar 玩家回報，在 Last Stand 升至 Adeptus Mechanicus 等級 15 後，帳號派系等級意外回退至等級 12，但早前於 13 級解鎖並裝備的語音仍維持啟用狀態。",
-        "zh-Hans": "Reddit r/dawnofwar 玩家回报，在 Last Stand 升至 Adeptus Mechanicus 等级 15 后，账号阵营等级意外回退至等级 12，但早前于 13 级解锁并装备的语音仍维持启用状态。",
-        "en": "A Reddit r/dawnofwar player reports that after reaching Adeptus Mechanicus level 15 in Last Stand, their faction rank unexpectedly rolled back to level 12 while keeping the previously unlocked and equipped rank 13 voice line active.",
-        "ja": "Reddit r/dawnofwar の投稿で、Last Stand で Adeptus Mechanicus をレベル 15 まで上げた後に勢力レベルが 12 へ巻き戻った一方、先に解放して設定していたランク 13 ボイスは有効なままだったと報告されている。",
-        "ko": "Reddit r/dawnofwar 게시물에서 Last Stand에서 Adeptus Mechanicus 레벨 15를 달성한 뒤 진영 레벨이 12로 되돌아갔지만, 앞서 해금해 장착한 랭크 13 음성은 그대로 유지됐다고 보고됐다."
+        "zh-Hant": "Reddit r/dawnofwar 玩家回報，在 Last Stand 升至 Adeptus Mechanicus 等級 15 後，帳號派系等級意外回退至等級 12，但早前於 13 級解鎖並裝備的語音仍維持啟用狀態。2026-12-09 另一帖裡，Hour_Magician_9472 稱太空陸戰隊快升到 15 級，打完一場後掉回 12 級，再打一場同重開遊戲都沒有回來。khinote 只說自己也遇到，沒有寫派系。Brother-Andy 稱遭遇戰後由 14 級掉到 12 級。另有人只談封測，不計入上市後複測。",
+        "zh-Hans": "Reddit r/dawnofwar 玩家回报，在 Last Stand 升至 Adeptus Mechanicus 等级 15 后，账号阵营等级意外回退至等级 12，但早前于 13 级解锁并装备的语音仍维持启用状态。2026-12-09 另一帖里，Hour_Magician_9472 称星际战士快升到 15 级，打完一场后掉回 12 级，再打一场同重开游戏都没有回来。khinote 只说自己也遇到，没有写阵营。Brother-Andy 称遭遇战后由 14 级掉到 12 级。另有人只谈封测，不计入上市后复测。",
+        "en": "A Reddit r/dawnofwar player reports that after reaching Adeptus Mechanicus level 15 in Last Stand, their faction rank unexpectedly rolled back to level 12 while keeping the previously unlocked and equipped rank 13 voice line active. On 2026-12-09, Hour_Magician_9472 said Space Marines were about to reach 15 and dropped to 12 after a match; another match and restarting the game did not restore it. khinote only says they had the same problem and names no faction. Brother-Andy says a skirmish dropped them from 14 to 12. A separate comment only talks about the beta and is not counted as a post-launch retest.",
+        "ja": "Reddit r/dawnofwar の投稿で、Last Stand で Adeptus Mechanicus をレベル 15 まで上げた後に勢力レベルが 12 へ巻き戻った一方、先に解放して設定していたランク 13 ボイスは有効なままだったと報告されている。2026-12-09 の別投稿で Hour_Magician_9472 は、Space Marines が 15 目前で試合後に 12 へ落ち、もう 1 試合と再起動でも戻らなかったと書いている。khinote は自分も同じだとだけ書き、勢力は書いていない。Brother-Andy はスカーミッシュ後に 14 から 12 へ落ちたと書いている。別のコメントはクローズドベータの話だけで、発売後の再検証には数えない。",
+        "ko": "Reddit r/dawnofwar 게시물에서 Last Stand에서 Adeptus Mechanicus 레벨 15를 달성한 뒤 진영 레벨이 12로 되돌아갔지만, 앞서 해금해 장착한 랭크 13 음성은 그대로 유지됐다고 보고됐다. 2026-12-09 다른 글에서 Hour_Magician_9472는 Space Marines가 15레벨 직전인데 한 판 뒤 12로 떨어졌고, 한 판을 더 하고 게임을 다시 열어도 돌아오지 않았다고 했다. khinote는 자신도 같았다고만 했고 진영은 적지 않았다. Brother-Andy는 교전 뒤 14에서 12로 떨어졌다고 했다. 다른 댓글은 클로즈드 베타 이야기뿐이라 출시 후 재확인으로 세지 않는다."
       },
       "urls": [
-        "https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/"
+        "https://www.reddit.com/r/dawnofwar/comments/1yagixp/theres_a_bug_causing_you_to_lose_faction_levels/",
+        "https://www.reddit.com/r/dawnofwar/comments/1ygtuc4/i_was_just_about_to_become_level_15_with_the/"
       ],
       "why": {
-        "zh-Hant": "屬單一玩家回報的 Last Stand 進度回退問題，官方尚未列入已知問題或更新說明，待更多回報與後續熱修核實。",
-        "zh-Hans": "属单一玩家回报的 Last Stand 进度回退问题，官方尚未列入已知问题或更新说明，待更多回报与后续热修核实。",
-        "en": "Single-player Last Stand progression rollback report not yet acknowledged as a known issue or listed in patch notes; awaiting broader confirmation.",
-        "ja": "単一プレイヤーによる Last Stand 進行巻き戻しの報告であり、公式の既知の問題やパッチノートには未掲載のため追加確認待ち。",
-        "ko": "단일 플레이어의 Last Stand 진행도 롤백 제보로 공식 알려진 문제나 패치 노트에 아직 언급되지 않아 추가 확인이 필요하다."
+        "zh-Hant": "已有第二帖同兩則留言指向等級回退，但數字不完全相同：AdMech 15 到 12、太空陸戰隊快到 15 掉回 12、遭遇戰 14 到 12。khinote 沒有寫派系。封測留言不計入上市後複測。沒有已核實能救回等級的步驟。背水一戰頁已改成【第三方／尚未確認】，不標成已修復。",
+        "zh-Hans": "已有第二帖同两则留言指向等级回退，但数字不完全相同：AdMech 15 到 12、星际战士快到 15 掉回 12、遭遇战 14 到 12。khinote 没有写阵营。封测留言不计入上市后复测。没有已核实能救回等级的步骤。背水一战页已改成【第三方／尚未确认】，不标成已修复。",
+        "en": "A second thread and two comments also point to a rank rollback, but the numbers do not fully match: AdMech 15 to 12, Space Marines near 15 down to 12, and a skirmish 14 to 12. khinote names no faction. The beta comment is not counted as a post-launch retest. Nobody wrote steps that restored the rank. The Last Stand page now says third-party / unconfirmed, and it is not marked fixed.",
+        "ja": "別スレと 2 件のコメントもランク巻き戻しを指すが、数字は完全には一致しない。AdMech は 15 から 12、Space Marines は 15 目前から 12、スカーミッシュは 14 から 12。khinote は勢力を書いていない。クローズドベータのコメントは発売後の再検証に数えない。ランクを戻せた手順はない。Last Stand 頁は第三者／未確認に改め、修正済みにはしない。",
+        "ko": "다른 글과 댓글 두 건도 레벨 롤백을 가리키지만 숫자는 완전히 같지 않다. AdMech은 15에서 12, Space Marines는 15 직전에서 12, 교전은 14에서 12다. khinote는 진영을 적지 않았다. 클로즈드 베타 댓글은 출시 후 재확인으로 세지 않는다. 레벨을 되돌린 절차는 없다. Last Stand 페이지는 제3자／미확인으로 고쳤고 수정됐다고 표시하지 않는다."
       }
     },
     {
