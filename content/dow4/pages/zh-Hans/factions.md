@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: factions
 title: 阵营
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # 阵营
@@ -191,6 +191,12 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港时间）
 
 较后的官方深访若用字不同，AMA 页会把两种说法并排，并标日期。
+
+## Hotfix Update 1.0.6
+
+**【官方】** PLAION 玩家支持的 Hotfix Update 1.0.6 没有单位、价格或技能数字。官方写出的最新平衡说明仍是下面的 Hotfix 1.0.5。1.0.6 只写稳定性和多人生成漏洞。支持页没有印日期。
+
+来源：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 
 ## Hotfix 1.0.5 阵营平衡同步（2026-12-05）
 

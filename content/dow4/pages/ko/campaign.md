@@ -2,7 +2,7 @@
 locale: ko
 slug: campaign
 title: 캠페인
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # 캠페인
@@ -113,7 +113,8 @@ https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_devel
 
 ## 임무 중 저장이 저장 지점으로 돌아가지 않는다는 커뮤니티 제보 (제3자／미확인)
 
-**【제3자／미확인】** Hotfix 1.0.5까지의 공식 업데이트 설명에는 이 항목이 없다. Reddit에서 insaneruffles는 임무 중간에 수동 저장한 뒤 불러오면 그 임무의 맨 처음으로 돌아간다고 했다. flacman은 Ork 캠페인에서 거의 끝날 때 만든 수동 저장이 손상되어 불러올 수 없어 다시 해야 했다고 했다. Efficient-Writer2014는 자신의 마지막 수동 저장도 임무 처음으로 돌아갔지만, 자신의 환경에서는 F5 빠른 저장이 됐다고 했다. Steam 토론에서 Widar1988은 약 13분 전 자동 저장을 불러와도 되지 않고 임무가 처음부터 다시 시작되어 거의 1시간을 잃었다고 했다. 댓글의 i-dot은 불러오기가 고장 났다고만 적었고, LOTSL은 저장이 임무 시작만 남기는 것처럼 보인다고 했다. F5가 된다는 말은 한 플레이어의 주장이며, 이 사이트는 실기에서 확인하지 않았고 해결책으로 쓰지 않는다.
+**【제3자／미확인】** Hotfix 1.0.6까지의 공식 업데이트 설명에는 이 항목이 없다. Reddit에서 insaneruffles는 임무 중간에 수동 저장한 뒤 불러오면 그 임무의 맨 처음으로 돌아간다고 했다. flacman은 Ork 캠페인에서 거의 끝날 때 만든 수동 저장이 손상되어 불러올 수 없어 다시 해야 했다고 했다. Efficient-Writer2014는 자신의 마지막 수동 저장도 임무 처음으로 돌아갔지만, 자신의 환경에서는 F5 빠른 저장이 됐다고 했다. Steam 토론에서 Widar1988은 약 13분 전 자동 저장을 불러와도 되지 않고 임무가 처음부터 다시 시작되어 거의 1시간을 잃었다고 했다. 댓글의 i-dot은 불러오기가 고장 났다고만 적었고, LOTSL은 저장이 임무 시작만 남기는 것처럼 보인다고 했다. F5가 된다는 말은 한 플레이어의 주장이며, 이 사이트는 실기에서 확인하지 않았고 해결책으로 쓰지 않는다.
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
 https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/
+https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6

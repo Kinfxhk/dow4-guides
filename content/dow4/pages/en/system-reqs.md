@@ -2,7 +2,7 @@
 locale: en
 slug: system-reqs
 title: System requirements
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # System requirements
@@ -49,7 +49,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 Source: https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
 
-**[Third-party / Unconfirmed]** Several players on a GTX 1080 Ti or other GTX 10-series card report that the game freezes, the audio loops, and it then stops responding or crashes to desktop when Necron units or their VFX appear. Archangel, on version 1.0.4 (2026_11_delivery_day1), says the game otherwise holds 60 fps and crashes only on scripted Necron events; the Player.log ends with repeated `d3d11: failed to create buffer` (`0x887A0005`). Lower presets, verifying files, and turning off Smart App Control did not help, and Hardûn reported the same. In a separate thread, Commander (GTX 1080 Ti) says the crash came only against Necrons, around wave 4 or 5. Titan of helldriver issues says an AdMech match finished, while Necrons, Last Stand Necron waves, or a Chronomancer crashed the game, and about 60% of the Ork campaign did not. TMiR says that on a 10-series card, 8 of 10 tests crashed within about 5 seconds of finishing a tech. Commenter Seren writes that placing DXVK 2.4.1's `d3d11.dll` and `dxgi.dll` in the game folder stopped the Necron freeze for them. Commander marked that reply as the answer but wrote that they were not sure whether it was that step or turning off V-Sync. The official minimum GPU is a GTX 1660; 10-series cards are not in the published minimum. Hotfix 1.0.5 does not mention this. This site has not checked it in-game and does not treat third-party DLLs as an official fix.
+**[Third-party / Unconfirmed]** Several players on a GTX 1080 Ti or other GTX 10-series card report that the game freezes, the audio loops, and it then stops responding or crashes to desktop when Necron units or their VFX appear. Archangel, on version 1.0.4 (2026_11_delivery_day1), says the game otherwise holds 60 fps and crashes only on scripted Necron events; the Player.log ends with repeated `d3d11: failed to create buffer` (`0x887A0005`). Lower presets, verifying files, and turning off Smart App Control did not help, and Hardûn reported the same. In a separate thread, Commander (GTX 1080 Ti) says the crash came only against Necrons, around wave 4 or 5. Titan of helldriver issues says an AdMech match finished, while Necrons, Last Stand Necron waves, or a Chronomancer crashed the game, and about 60% of the Ork campaign did not. TMiR says that on a 10-series card, 8 of 10 tests crashed within about 5 seconds of finishing a tech. Commenter Seren writes that placing DXVK 2.4.1's `d3d11.dll` and `dxgi.dll` in the game folder stopped the Necron freeze for them. Commander marked that reply as the answer but wrote that they were not sure whether it was that step or turning off V-Sync. The official minimum GPU is a GTX 1660; 10-series cards are not in the published minimum. PLAION Player Support's Hotfix Update 1.0.6 says it fixed crashes when fighting alongside or against Necrons, but it names no graphics card and does not mention the 10-series. This site has not checked it in-game, does not treat that note as a fix for 10-series cards, and does not treat third-party DLLs as an official fix.
 
 Sources: https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
+https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6

@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: factions
 title: 派系
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # 派系
@@ -191,6 +191,12 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港時間）
 
 較後的官方深訪若用字不同，AMA 頁會把兩種說法並排，並標日期。
+
+## Hotfix Update 1.0.6
+
+**【官方】** PLAION 玩家支援的 Hotfix Update 1.0.6 沒有單位、價格或技能數字。官方寫出的最新平衡說明仍是下面的 Hotfix 1.0.5。1.0.6 只寫穩定性同多人生成漏洞。支援頁沒有印日期。
+
+來源：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 
 ## Hotfix 1.0.5 派系平衡同步（2026-12-05）
 

@@ -2,7 +2,7 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # Campaign
@@ -113,7 +113,8 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking
 
 ## Mid-mission saves not restoring the save point (Third-party / Unconfirmed)
 
-**[Third-party / Unconfirmed]** Official notes through Hotfix 1.0.5 do not mention this. On Reddit, insaneruffles says a manual save made mid-mission reloads at the very start of the mission. flacman says a manual save near the end of an Ork campaign mission loaded as corrupted and had to be replayed. Efficient-Writer2014 says their last manual save also returned to the mission start, while F5 quick save worked for them. On Steam, Widar1988 says loading an autosave about 13 minutes old failed and restarted the mission, losing almost an hour. Commenter i-dot only wrote that loads are broken. LOTSL says saves seem to keep only the mission start. The F5 report is one player's claim. This site has not checked it in-game and does not list it as a fix.
+**[Third-party / Unconfirmed]** Official notes through Hotfix 1.0.6 do not mention this. On Reddit, insaneruffles says a manual save made mid-mission reloads at the very start of the mission. flacman says a manual save near the end of an Ork campaign mission loaded as corrupted and had to be replayed. Efficient-Writer2014 says their last manual save also returned to the mission start, while F5 quick save worked for them. On Steam, Widar1988 says loading an autosave about 13 minutes old failed and restarted the mission, losing almost an hour. Commenter i-dot only wrote that loads are broken. LOTSL says saves seem to keep only the mission start. The F5 report is one player's claim. This site has not checked it in-game and does not list it as a fix.
 
 Source: https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
 https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/
+https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6

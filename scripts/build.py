@@ -1673,10 +1673,23 @@ def load_updates() -> list[dict]:
     return data["entries"]
 
 
-def format_hk(at: str, locale: str) -> str:
+def format_hk(at: str, locale: str, precision: str = "minute") -> str:
     date, _, rest = at.partition("T")
+    if precision == "date":
+        return f"{date} {UI[locale]['hk_time']}"
     clock = rest[:5]
     return f"{date} {clock} {UI[locale]['hk_time']}"
+
+
+def source_host_label(url: str) -> str:
+    host = url.lower()
+    if "deepsilver.com" in host:
+        return "Deep Silver"
+    if "steampowered.com" in host or "steamcommunity.com" in host:
+        return "Steam"
+    if "plaion.com" in host:
+        return "PLAION"
+    return "Source"
 
 
 def update_target(entry: dict, locale: str, pages: dict, archive: dict, ui: dict) -> tuple[str, str]:
@@ -2639,10 +2652,10 @@ def official_panel(locale: str) -> str:
             f'<p class="eyebrow" id="official-now">{esc(copy["kicker"])}</p>'
             f'<p>{esc(copy["no_patch"])}</p></section>'
         )
-    when = format_hk(shown["at"], locale)
+    when = format_hk(shown["at"], locale, str(shown.get("at_precision") or "minute"))
     tag = copy["patch_word"] if shown.get("kind") == "patch" else copy["announce"]
     link_url = entry_url(shown)
-    link_label = "Deep Silver" if "deepsilver.com" in link_url else "Steam"
+    link_label = source_host_label(link_url)
     return (
         f'<section class="official-panel" aria-labelledby="official-now">'
         f'<p class="eyebrow" id="official-now">{esc(copy["kicker"])}</p>'
@@ -2689,7 +2702,10 @@ def render_official_updates(locale: str) -> tuple[str, str]:
     lines.extend([copy["newer"], ""])
     for item in entries:
         kind = copy["patch_word"] if item.get("kind") == "patch" else copy["announce"]
-        lines.append(f'- {format_hk(item["at"], locale)}{sep}{item["title"]}{sep}{kind}')
+        lines.append(
+            f'- {format_hk(item["at"], locale, str(item.get("at_precision") or "minute"))}'
+            f'{sep}{item["title"]}{sep}{kind}'
+        )
         lines.append(f'  {source_label}{colon}{entry_url(item)}')
         support = str(item.get("support_url") or "").strip()
         if support:

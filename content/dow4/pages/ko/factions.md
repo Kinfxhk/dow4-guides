@@ -2,7 +2,7 @@
 locale: ko
 slug: factions
 title: 진영
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # 진영
@@ -191,6 +191,12 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2: 2025-12-11（홍콩 시간）
 
 이후 공식 심층의 표현이 다르면, AMA 페이지가 두 문장을 날짜와 함께 나란히 둡니다.
+
+## Hotfix Update 1.0.6
+
+**【공식】** PLAION 플레이어 지원의 Hotfix Update 1.0.6에는 유닛, 가격, 스킬 수치가 없다. 공식 글에 적힌 최신 밸런스 설명은 아래 Hotfix 1.0.5가 그대로다. 1.0.6은 안정성과 멀티 생성 악용만 적는다. 지원 페이지에는 날짜가 없다.
+
+출처: https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 
 ## Hotfix 1.0.5 진영 밸런스 조정 요약 (2026-12-05)
 

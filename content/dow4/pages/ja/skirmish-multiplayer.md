@@ -2,7 +2,7 @@
 locale: ja
 slug: skirmish-multiplayer
 title: Skirmish とマルチプレイ
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 # Skirmish とマルチプレイ
@@ -137,6 +137,20 @@ Elliott のプレイアブル勢力の好みは Necrons です。仕組みが変
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.6
+
+**【公式】** PLAION プレイヤーサポートの Hotfix Update 1.0.6 は 3 点だけで、ユニット、価格、アビリティの数値はない。サポート頁自体に日付も時刻もない。PC Games の 2026-12-09 の記事（頁は 09:30 Uhr と書き、タイムゾーンはない）と Dawn of War 4 DB は、このホットフィックスを 12 月 8 日とし、公式 Discord で先に告知されたと書いている。今回開いた Steam コミュニティ告知の最新は Accolades Trailer のままで、Deep Silver ニュース 1 頁から 3 頁に 1.0.6 はない。
+
+- 安定性：Necrons と共闘または対戦したときにクラッシュし得る問題を修正。グラフィックカードの型番はない。
+- 安定性：一部プロセッサで Connection Error になり得る問題を修正。どのプロセッサかは書いていない。
+- チート対策：マルチで一部ユニットやエンティティを不正に生成できる悪用を修正。ユニット名はない。
+
+本サイトは実機未確認。10 シリーズのグラフィックカードのクラッシュや Connection error 32 が直ったとは書かない。第三者サイトの Build 番号は一致せず、公式サポート頁にも番号がないため、本サイトは採用しない。
+
+出典：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Aerger-mit-Cheatern-King-Art-greift-durch-1562134/
+https://www.dawnofwar4db.com/patch-notes
 
 ## Hotfix Update 1.0.5
 

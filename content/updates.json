@@ -1,6 +1,84 @@
 {
   "entries": [
     {
+      "at": "2026-12-09T21:40:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫入 PLAION 玩家支援的 Hotfix Update 1.0.6。支援頁沒有日期。Steam 社區公告同 Deep Silver 新聞第 1 至 3 頁仍然沒有這則。沒有平衡數字，亦不採用第三方 Build 編號。",
+        "zh-Hans": "写入 PLAION 玩家支持的 Hotfix Update 1.0.6。支持页没有日期。Steam 社区公告同 Deep Silver 新闻第 1 至 3 页仍然没有这则。没有平衡数字，亦不采用第三方 Build 编号。",
+        "en": "Added PLAION Player Support's Hotfix Update 1.0.6. The support page has no date. Steam community announcements and Deep Silver news pages 1 to 3 still do not list it. No balance numbers, and no third-party build number is adopted.",
+        "ja": "PLAION プレイヤーサポートの Hotfix Update 1.0.6 を追加した。サポート頁に日付はない。Steam コミュニティ告知と Deep Silver ニュース 1 頁から 3 頁には、まだこの件がない。バランスの数値はなく、第三者の Build 番号は採用しない。",
+        "ko": "PLAION 플레이어 지원의 Hotfix Update 1.0.6을 넣었다. 지원 페이지에는 날짜가 없다. Steam 커뮤니티 공지와 Deep Silver 뉴스 1페이지부터 3페이지에는 아직 이 글이 없다. 밸런스 수치는 없고, 제3자 Build 번호는 채택하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-09T21:40:00+08:00",
+      "category": "modes",
+      "slug": "skirmish-multiplayer",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "多人頁加上 Hotfix 1.0.6：Necrons 對戰崩潰、某個處理器的 Connection Error、多人不正當生成漏洞。沒有單位名稱或數字。不把 10 系崩潰或 Connection error 32 標成已修復。",
+        "zh-Hans": "多人页加上 Hotfix 1.0.6：Necrons 对战崩溃、某个处理器的 Connection Error、多人不正当生成漏洞。没有单位名称或数字。不把 10 系崩溃或 Connection error 32 标成已修复。",
+        "en": "The multiplayer page now includes Hotfix 1.0.6: Necron-fight crashes, a CPU-specific Connection Error, and a multiplayer spawn exploit. No unit names or numbers. 10-series crashes and Connection error 32 are not marked fixed.",
+        "ja": "マルチ頁に Hotfix 1.0.6 を追加。対 Necrons のクラッシュ、一部プロセッサの Connection Error、マルチの不正生成。ユニット名も数値もない。10 シリーズのクラッシュと Connection error 32 は修正済みにしない。",
+        "ko": "멀티 페이지에 Hotfix 1.0.6을 넣었다. Necrons 전투 크래시, 일부 프로세서의 Connection Error, 멀티 부정 생성. 유닛 이름과 수치는 없다. 10 시리즈 크래시와 Connection error 32는 수정됐다고 표시하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-09T21:40:00+08:00",
+      "category": "factions",
+      "slug": "factions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "派系頁註明 Hotfix 1.0.6 沒有平衡數字。官方寫出的最新平衡說明仍是 Hotfix 1.0.5。",
+        "zh-Hans": "阵营页注明 Hotfix 1.0.6 没有平衡数字。官方写出的最新平衡说明仍是 Hotfix 1.0.5。",
+        "en": "The factions page notes that Hotfix 1.0.6 has no balance numbers. The latest published official balance text is still Hotfix 1.0.5.",
+        "ja": "勢力頁に、Hotfix 1.0.6 にはバランスの数値がないと記した。公式が書いた最新のバランス説明は Hotfix 1.0.5 のまま。",
+        "ko": "진영 페이지에 Hotfix 1.0.6에는 밸런스 수치가 없다고 적었다. 공식 글의 최신 밸런스 설명은 Hotfix 1.0.5가 그대로다."
+      }
+    },
+    {
+      "at": "2026-12-09T21:40:00+08:00",
+      "category": "reference",
+      "slug": "system-reqs",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "系統需求頁註明，1.0.6 寫了 Necrons 對戰崩潰，但沒有寫 10 系顯示卡。不標成已修復，亦不把第三方 DLL 當成官方修法。",
+        "zh-Hans": "系统需求页注明，1.0.6 写了 Necrons 对战崩溃，但没有写 10 系显卡。不标成已修复，亦不把第三方 DLL 当成官方修法。",
+        "en": "System requirements now note that 1.0.6 names a Necron-fight crash fix but not 10-series cards. Not marked fixed, and third-party DLLs are not an official fix.",
+        "ja": "動作環境に、1.0.6 は対 Necrons のクラッシュ修正を書くが 10 シリーズは書いていないと記した。修正済みにはせず、第三者 DLL も公式の修正とはしない。",
+        "ko": "시스템 요구 사항에, 1.0.6이 Necrons 전투 크래시 수정을 적지만 10 시리즈는 적지 않았다고 밝혔다. 수정됐다고 표시하지 않으며 제3자 DLL도 공식 수정으로 보지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-09T21:40:00+08:00",
+      "category": "story",
+      "slug": "campaign",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "戰役存檔未能回到存檔點的社群回報，核對至 Hotfix 1.0.6 仍未見於官方說明。不標成已修復。",
+        "zh-Hans": "战役存档未能回到存档点的社区回报，核对至 Hotfix 1.0.6 仍未见于官方说明。不标成已修复。",
+        "en": "The community report of mid-mission saves not restoring the save point is still absent from official notes through Hotfix 1.0.6. Not marked fixed.",
+        "ja": "任務途中のセーブがセーブ地点に戻らないというコミュニティ報告は、Hotfix 1.0.6 までの公式説明にもない。修正済みにはしない。",
+        "ko": "임무 중 저장이 저장 지점으로 돌아가지 않는다는 커뮤니티 제보는 Hotfix 1.0.6까지의 공식 설명에도 없다. 수정됐다고 표시하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-09T21:40:00+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "Last Stand 的機械修會零傷害回報，Hotfix 1.0.6 的官方說明沒有寫。不標成已修復。",
+        "zh-Hans": "Last Stand 的机械修会零伤害回报，Hotfix 1.0.6 的官方说明没有写。不标成已修复。",
+        "en": "The Last Stand Adeptus Mechanicus zero-damage report is not in the Hotfix 1.0.6 note. Not marked fixed.",
+        "ja": "Last Stand の Adeptus Mechanicus 無ダメージ報告は、Hotfix 1.0.6 の公式説明にない。修正済みにはしない。",
+        "ko": "Last Stand의 Adeptus Mechanicus 무피해 제보는 Hotfix 1.0.6 공식 설명에 없다. 수정됐다고 표시하지 않는다."
+      }
+    },
+    {
       "at": "2026-12-09T10:00:00+08:00",
       "category": "site",
       "scope": "page",

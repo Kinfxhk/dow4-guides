@@ -2,7 +2,7 @@
 locale: en
 slug: factions
 title: Factions
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 # Factions
@@ -191,6 +191,12 @@ Economy, Waaagh! thresholds and cooldowns, the Necron domain, Armour versus Armo
 - AMA 2: 2025-12-11 (Hong Kong time)
 
 Where a later official deep dive uses different wording, the AMA page puts the two lines side by side, with dates.
+
+## Hotfix Update 1.0.6
+
+**[Official]** PLAION Player Support's Hotfix Update 1.0.6 has no unit, price, or ability numbers. The latest balance text the studio has published is still the Hotfix 1.0.5 summary below. 1.0.6 only lists stability items and a multiplayer spawn exploit. The support page prints no date.
+
+Sources: https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 
 ## Hotfix 1.0.5 faction balance summary (2026-12-05)
 

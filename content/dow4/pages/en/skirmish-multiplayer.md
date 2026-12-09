@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 # Skirmish and multiplayer
@@ -124,6 +124,20 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Hotfix Update 1.0.6
+
+**[Official]** The PLAION Player Support page for Hotfix Update 1.0.6 lists three items and no unit, price, or ability numbers. The support page itself prints no date and no clock. A PC Games article dated 2026-12-09 (the page says 09:30 Uhr and no timezone) and Dawn of War 4 DB both date this hotfix 8 December and say it was posted on the official Discord first. Steam community announcements opened this pass still end at the Accolades Trailer. Deep Silver news pages 1 to 3 have no 1.0.6.
+
+- Stability: fixed an issue that could cause crashes when fighting alongside or against Necrons. No graphics card is named.
+- Stability: fixed a CPU-specific issue that could result in Connection Error. No processor is named.
+- Cheat prevention: fixed an exploit that allowed players to illegitimately spawn certain units and entities in multiplayer matches. No unit names.
+
+This site has not checked it in-game. It does not treat this note as a fix for 10-series graphics-card crashes or for Connection error 32. Third-party sites disagree on a build number, and the official support page has none, so this site does not adopt one.
+
+Sources: https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Aerger-mit-Cheatern-King-Art-greift-durch-1562134/
+https://www.dawnofwar4db.com/patch-notes
 
 ## Hotfix Update 1.0.5
 
