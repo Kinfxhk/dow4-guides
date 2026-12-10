@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: skirmish-multiplayer
 title: Skirmish 与多人
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Skirmish 与多人
@@ -116,6 +116,33 @@ Elliott：核心之一是阵营要像设定里那样。多人要公平，但对�
 
 来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1（2026-12-11）
+
+**【官方】** Steam 社区公告时间是 2026-12-11 00:26:48（香港时间）。标题是 Patch 1，称为全球上市一周后的第一个主要补丁。没有版本号。Deep Silver 同文页没有印日期或钟点。本站未实机复核。
+
+### 操作与配对
+
+- 全模式（含多人与合作）改善输入与单位选取，以降低输入延迟。
+- 修正全屏时鼠标光标未正确锁定。
+- 修正建造菜单热键在 Stratagem、Wargear 或 Structure 菜单选中时失效。
+- 修正修饰键可能影响数字键盘控制组。
+- 修正热键图标有时不正确。
+- 相近 MMR 的配对：一开始的容差较宽，并在头三分钟更快提高。新增排队计时。对局结束后可用文字聊天。配对偏好会保存。打完回到 Multiplayer 或 Ranked 分页，而不是主菜单。排行榜打开、改筛选或选 My Rank 时会卷到自己。滑过玩家图标会显示其涂装或默认方案。
+
+### 平衡
+
+公告没有新数字。
+
+- Sicarian Ruststalkers：仍是刺客单位，但对载具与建筑较差，大量生产也更贵。降低总伤害、护甲穿透、对载具与建筑的伤害效率，并提高 Requisition 与 Power 生产成本。
+- 总部最大 HP 提高：Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全阶）。
+- 全部 Stratagem 的 anticipation timer 缩短。Translocation Science 只能传到友方 Power Matrix 内。Gravity Pulse 冷却加长。Precognition 移除 Command Point 消耗。公告没有写后两项的阵营。
+- 大量使用 Necron Reserve 时可能出现的意外错误已修正。没有错误代码。
+
+Last Stand 的 Wargear 调整写在 [Last Stand（背水一战）](last-stand.md) 与 [指挥官与装备](commanders-equipment.md)。逐项表在 [竞技 PVP 与单位变化](competitive.md)。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.6
 

@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: last-stand
 title: Last Stand（背水一战）
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Last Stand（背水一战）
@@ -49,6 +49,24 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1（2026-12-11）
+
+**【官方】** Steam 社区公告于 2026-12-11 00:26:48（香港时间）发布 Patch 1。Last Stand 平衡是这则的一部分。多项 Wargear 提高伤害加成，让以指挥官为主的配装更能跟偏重 Companion Units 的配装竞争。没有新数字，也没有版本号。Deep Silver 同文页没有印日期或钟点。本站未实机复核。
+
+- Captain（公告没有写阵营）：Shadow Masters 提高 Infiltrator Squads 与 Eliminator Squads 的总伤害，远程减伤改为适用于所有有 Stealth、且不在近战距离的单位。Armour of Whispers 提高指挥官总伤害，远程减伤的改动相同。Cloaked Position 提高效果启动的 HP 门槛。
+- Chaplain（公告没有写阵营）：Mantra of Strength 与 Angels Defiant 的伤害加成提高。
+- Chronomancer：Ingrained Superiority 伤害加成提高。Hyperphasing 进一步降低被选为目标的机会。
+- Warboss：Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta 的伤害加成提高。Brutal but Kunnin' 略增。
+- 修正 Technoarcheologist 复活后远程伤害大幅下降。
+- 修正未按说明生效的装备：Warboss 的 Kunnin' But Brutal 与 Armour of Brutal Kunnin'，Captain 的 Armour of Deceit，Technoarcheologist 的 Elimination At All Costs。
+
+这则没有写第三方回报的机械修会全军与指挥官技能突然零伤害。那项仍不标成已修复。复活后远程伤害下降是另一项，范围较窄。
+
+装备页见 [指挥官与装备](commanders-equipment.md)。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

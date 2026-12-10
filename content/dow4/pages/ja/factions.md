@@ -2,7 +2,7 @@
 locale: ja
 slug: factions
 title: 勢力
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # 勢力
@@ -143,7 +143,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 - Tomb Citadel は、アップグレード可能な指揮と生産の中核です。
 - 多くの建物は Power Matrix 上にしか置けず、建物は Matrix を広げます。大きいほど Dominion が増えます。
 - 中終盤は転位で遅さを補います。Canoptek Spyders は地図のどこにでも Tomb Pylons を置けます。新しい Matrix であり、Tomb Citadel から来るユニットの転送先でもあります。
-- Stratagem Translocation Science は、最大5ユニットを見える位置へ送ります。
+- Stratagem Translocation Science は、最大5ユニットを見える位置へ送ります。Patch 1（2026-12-11、下の節）は、友軍 Power Matrix 内に限る制限を加える。この以前の深掘りは残す。
 - Monolith の Eternity Gate は、予備隊の出口になり得ます。
 - Scarabs は安く、比較的速く、遠隔を近接で縛れます。Deathmarks は指揮官と精鋭を狙います。
 
@@ -192,9 +192,43 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 
 後の公式深掘りで表現が違うときは、AMA のページが二つの言い方を日付つきで並べます。
 
+## Patch 1（2026-12-11）
+
+**【公式】** Steam のコミュニティ告知は 2026-12-11 00:26:48（香港時間）。タイトルは Patch 1。本文は、グローバル発売から一週間後の最初の主要パッチと呼ぶ。バージョン番号はなく、ユニット、価格、アビリティの新しい数値もない。Deep Silver も同じ記事。その頁に日付も時刻もない。本サイトは実機未確認。
+
+### Skirmish とマルチのバランス
+
+- **Adeptus Mechanicus、Sicarian Ruststalkers（弱体）**：暗殺ユニットのままだが、車両と建造物には効きにくく、大量生産は高くなる。総ダメージ、Armour Penetration、車両と建造物への効果を下げ、Requisition と Power の生産コストを上げた。図鑑のコスト欄はパッチ前の第三者数値のまま。
+- **司令部の最大 HP（強化）**：Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全段階）。新しい HP はない。建築頁の HP 欄はパッチ前の第三者数値のまま。
+- **全 Stratagem**：anticipation timer を短縮。
+- **Translocation Science**：友軍 Power Matrix 内にしか転送できない。以前の公式深掘りは、最大5ユニットを可視位置へ送るとまだ書く。その文は残す。転送先の制限はこの 2026-12-11 の説明。
+- **Gravity Pulse**：クールダウン延長。**Precognition**：Command Point コストを削除。Patch 1 はこの二つに勢力名を書いていない。本頁は補わない。
+
+### Last Stand の装備
+
+いくつかの Wargear のダメージボーナスを上げ、指揮官中心の構成が Companion Units 中心の構成と競えるようにした。新しい数値はない。
+
+- Captain：Shadow Masters（Infiltrator Squads と Eliminator Squads の総ダメージ増加。遠距離ダメージ軽減は、近接距離にいない Stealth 持ちユニット全体に適用）。Armour of Whispers（指揮官の総ダメージ増加。軽減の変更は同じ）。Cloaked Position（効果が起動する HP 閾値が上がった）。
+- Chaplain：Mantra of Strength と Angels Defiant のダメージボーナスが増加。
+- Chronomancer：Ingrained Superiority のダメージボーナスが増加。Hyperphasing は標的になる確率をさらに下げる。
+- Warboss：Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta のダメージボーナスが増加。Brutal but Kunnin' はわずかに増加。
+
+Patch 1 は Captain と Chaplain に勢力名を書いていない。Chronomancer と Warboss は、以前の公式 Necrons／Orks 深掘りですでに使われている名前。
+
+### 同じ告知が名指しした修正
+
+- Necron Reserve を多用すると予期しないエラーになり得る問題。エラーコードはない。
+- Technoarcheologist が蘇生後に遠距離ダメージを大きく落としていた問題。
+- 説明どおり適用されていなかった装備：Warboss の Kunnin' But Brutal と Armour of Brutal Kunnin'、Captain の Armour of Deceit、Technoarcheologist の Elimination At All Costs。
+
+全モード（マルチと協力を含む）で入力遅延を下げた。近い MMR のマッチングは、最初の 3 分で許容を広げ、より速く広げる。詳細は [Skirmish とマルチプレイ](skirmish-multiplayer.md)。Last Stand の装備は [指揮官と装備](commanders-equipment.md) と [Last Stand](last-stand.md)。行ごとの表は [競技 PvP とユニット変更](competitive.md)。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
+
 ## Hotfix Update 1.0.6
 
-**【公式】** PLAION プレイヤーサポートの Hotfix Update 1.0.6 には、ユニット、価格、アビリティの数値がない。公式が書いた最新のバランス説明は、下の Hotfix 1.0.5 のままである。1.0.6 は安定性とマルチの生成悪用だけを書く。サポート頁に日付はない。
+**【公式】** PLAION プレイヤーサポートの Hotfix Update 1.0.6 には、ユニット、価格、アビリティの数値がない。より後の公式バランス説明は、上の Patch 1 である。下の Hotfix 1.0.5 は、それより前の Skirmish・マルチのバランス文である。1.0.6 は安定性とマルチの生成悪用だけを書く。サポート頁に日付はない。
 
 出典：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 

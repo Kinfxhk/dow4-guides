@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Skirmish and multiplayer
@@ -124,6 +124,33 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1 (2026-12-11)
+
+**[Official]** The Steam community announcement is timed 2026-12-11 00:26:48 (Hong Kong time). The title is Patch 1, called the first major patch a week after global launch. No version number. The Deep Silver page of the same note prints no date and no clock. This site has not checked it in-game.
+
+### Controls and matchmaking
+
+- Input and unit selection were improved to reduce input delay across all modes, including multiplayer and co-op.
+- Fixed the mouse cursor not locking correctly in fullscreen.
+- Fixed the Build Menu hotkey failing while the Stratagem, Wargear, or Structure menu was selected.
+- Fixed modifier keys affecting control groups assigned on the number pad.
+- Fixed hotkey icons that did not always show the right icon.
+- Similar-MMR matchmaking starts with a wider tolerance and widens faster during the first three minutes. A queue timer was added. Text chat works after a match. Matchmaking preferences are saved. After a match, players return to the Multiplayer or Ranked tab, not the Main Menu. The leaderboard scrolls to the player's own entry when the screen opens, filters change, or My Rank is selected. Hovering a player icon shows their paint scheme or the default scheme.
+
+### Balance
+
+The note gives no new numbers.
+
+- Sicarian Ruststalkers stay assassin units, but are less effective against vehicles and structures and cost more in large numbers. Less overall damage, less Armour Penetration, less damage effectiveness against vehicles and structures, and higher Requisition and Power production costs.
+- Maximum HP increased for Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, and Tomb Citadel (all tiers).
+- Anticipation timers are shorter on all Stratagems. Translocation Science can teleport only inside a friendly Power Matrix. Gravity Pulse cooldown increased. Precognition no longer costs Command Points. The note does not name a faction for those last two.
+- Fixed an unexpected error when extensively using the Necron Reserve. No error code.
+
+Last Stand Wargear changes are on [Last Stand](last-stand.md) and [Commanders and equipment](commanders-equipment.md). The row-by-row table is on [Competitive PvP & Unit Changes](competitive.md).
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.6
 

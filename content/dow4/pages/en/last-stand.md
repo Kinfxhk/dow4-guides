@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Last Stand
@@ -49,6 +49,24 @@ Source: https://game.wiki/dawn-of-war-4/last-stand
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1 (2026-12-11)
+
+**[Official]** The Steam community announcement at 2026-12-11 00:26:48 (Hong Kong time) publishes Patch 1. Last Stand balance is part of that note. Damage bonuses on several Wargear items were increased so Commander-focused builds compete better with builds that emphasise Companion Units. No new numbers, and no version number. The Deep Silver page prints no date and no clock. This site has not checked it in-game.
+
+- Captain (faction not named in the note): Shadow Masters increases overall damage for Infiltrator Squads and Eliminator Squads, and ranged damage reduction now applies to all units with Stealth if they are not in melee. Armour of Whispers increases overall Commander damage, with the same Stealth change. Cloaked Position raises the HP threshold at which the effect activates.
+- Chaplain (faction not named in the note): Mantra of Strength and Angels Defiant damage bonuses increased.
+- Chronomancer: Ingrained Superiority damage bonus increased. Hyperphasing further reduces the chance of being targeted.
+- Warboss: Fight Proppa!, Raw Strength, and Super-Kustom Mega-Blasta damage bonuses increased. Brutal but Kunnin' was slightly increased.
+- Fixed significantly reduced ranged damage after the Technoarcheologist is revived.
+- Fixed Wargear that was not applied as described: Warboss Kunnin' But Brutal and Armour of Brutal Kunnin', Captain Armour of Deceit, and Technoarcheologist Elimination At All Costs.
+
+The note does not mention the third-party report of Adeptus Mechanicus units and commander abilities suddenly dealing zero damage. That report is still not marked fixed. The revive ranged-damage fix is a narrower, separate item.
+
+Wargear detail is also on [Commanders and equipment](commanders-equipment.md).
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

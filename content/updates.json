@@ -1,6 +1,110 @@
 {
   "entries": [
     {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "reference",
+      "slug": "official-updates",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫入 Steam Patch 1（2026-12-11 00:26:48，香港時間）。沒有版本號，亦沒有新數字。Deep Silver 同文頁沒有印日期。",
+        "zh-Hans": "写入 Steam Patch 1（2026-12-11 00:26:48，香港时间）。没有版本号，亦没有新数字。Deep Silver 同文页没有印日期。",
+        "en": "Added Steam Patch 1 (2026-12-11 00:26:48, Hong Kong time). No version number and no new figures. The Deep Silver page of the same note prints no date.",
+        "ja": "Steam の Patch 1（2026-12-11 00:26:48、香港時間）を追加した。バージョン番号も新しい数値もない。Deep Silver の同じ記事に日付はない。",
+        "ko": "Steam Patch 1（2026-12-11 00:26:48, 홍콩 시간）을 넣었다. 버전 번호도 새 수치도 없다. Deep Silver의 같은 글에는 날짜가 없다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "play",
+      "slug": "competitive",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "單位變化表寫入 Patch 1 點名的單位、總部、Stratagem 與 Last Stand 裝備。沒有把未公布的數字補上。",
+        "zh-Hans": "单位变化表写入 Patch 1 点名的单位、总部、Stratagem 与 Last Stand 装备。没有把未公布的数字补上。",
+        "en": "The unit-change table now lists the units, headquarters, Stratagems, and Last Stand wargear named in Patch 1. Unpublished numbers were not filled in.",
+        "ja": "ユニット変更表に、Patch 1 が名指ししたユニット、司令部、Stratagem、Last Stand の Wargear を入れた。未公表の数値は補っていない。",
+        "ko": "유닛 변경 표에 Patch 1이 지목한 유닛, 본부, Stratagem, Last Stand Wargear를 넣었다. 공개되지 않은 수치는 채우지 않았다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "factions",
+      "slug": "factions",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "派系頁改以 Patch 1 為最新官方平衡說明。1.0.6 仍沒有平衡數字。Translocation Science 的新限制與舊深訪並排。",
+        "zh-Hans": "阵营页改以 Patch 1 为最新官方平衡说明。1.0.6 仍没有平衡数字。Translocation Science 的新限制与旧深访并排。",
+        "en": "The factions page now treats Patch 1 as the latest official balance note. 1.0.6 still has no balance numbers. The new Translocation Science limit sits beside the older deep dive.",
+        "ja": "勢力頁は Patch 1 を最新の公式バランス説明にした。1.0.6 にバランスの数値はまだない。Translocation Science の新しい制限は、以前の深掘りと並べた。",
+        "ko": "진영 페이지는 Patch 1을 최신 공식 밸런스 설명으로 바꿨다. 1.0.6에는 아직 밸런스 수치가 없다. Translocation Science의 새 제한은 이전 심층 글과 나란히 뒀다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "modes",
+      "slug": "skirmish-multiplayer",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫入 Patch 1 的輸入延遲、配對與 Skirmish／多人平衡摘要。沒有新數字。",
+        "zh-Hans": "写入 Patch 1 的输入延迟、配对与 Skirmish／多人平衡摘要。没有新数字。",
+        "en": "Added Patch 1 input-delay, matchmaking, and Skirmish/multiplayer balance summary. No new numbers.",
+        "ja": "Patch 1 の入力遅延、マッチング、Skirmish／マルチのバランス要約を追加した。新しい数値はない。",
+        "ko": "Patch 1의 입력 지연, 매치메이킹, Skirmish／멀티 밸런스 요약을 넣었다. 새 수치는 없다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "factions",
+      "slug": "commanders-equipment",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫入 Patch 1 的 Last Stand Wargear 加成與四項未按說明生效的裝備修正。沒有新數字。Captain 與 Chaplain 的派系仍按公告不代填。",
+        "zh-Hans": "写入 Patch 1 的 Last Stand Wargear 加成与四项未按说明生效的装备修正。没有新数字。Captain 与 Chaplain 的阵营仍按公告不代填。",
+        "en": "Added Patch 1 Last Stand Wargear bonuses and the four Wargear fixes. No new numbers. Captain and Chaplain factions are not filled in, because the note does not name them.",
+        "ja": "Patch 1 の Last Stand Wargear ボーナスと、説明どおり適用されていなかった四つの修正を追加した。新しい数値はない。Captain と Chaplain の勢力は、告知にないので補わない。",
+        "ko": "Patch 1의 Last Stand Wargear 보너스와, 설명대로 적용되지 않던 네 가지 수정을 넣었다. 새 수치는 없다. Captain과 Chaplain의 진영은 공지에 없어 채우지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "modes",
+      "slug": "last-stand",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "寫入 Patch 1 的 Last Stand 裝備調整。Technoarcheologist 復活後遠程傷害是另一項修正，不把第三方全軍零傷害回報標成已修復。",
+        "zh-Hans": "写入 Patch 1 的 Last Stand 装备调整。Technoarcheologist 复活后远程伤害是另一项修正，不把第三方全军零伤害回报标成已修复。",
+        "en": "Added the Patch 1 Last Stand wargear changes. The Technoarcheologist revive ranged-damage fix is a different item. The third-party army-wide zero-damage report is not marked fixed.",
+        "ja": "Patch 1 の Last Stand 装備調整を追加した。Technoarcheologist の蘇生後遠距離ダメージは別件。第三者の全軍無ダメージ報告は修正済みにしない。",
+        "ko": "Patch 1의 Last Stand 장비 조정을 넣었다. Technoarcheologist 부활 후 원거리 피해는 다른 항목이다. 제3자의 전군 무피해 제보는 수정됐다고 표시하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "factions",
+      "slug": "units-codex",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "圖鑑註明 Sicarian Ruststalkers 的 Patch 1 方向，以及 Translocation Science 的新目的地限制。造價與舊深訪字句沒有改成未公布的數字。",
+        "zh-Hans": "图鉴注明 Sicarian Ruststalkers 的 Patch 1 方向，以及 Translocation Science 的新目的地限制。造价与旧深访字句没有改成未公布的数字。",
+        "en": "The codex notes the Patch 1 direction for Sicarian Ruststalkers and the new Translocation Science destination limit. Costs and the older deep-dive wording were not replaced with unpublished numbers.",
+        "ja": "図鑑に Sicarian Ruststalkers の Patch 1 の方向と、Translocation Science の新しい転送先制限を記した。コストと以前の深掘りの文言は、未公表の数値に置き換えていない。",
+        "ko": "도감에 Sicarian Ruststalkers의 Patch 1 방향과 Translocation Science의 새 목적지 제한을 적었다. 비용과 이전 심층 글은 공개되지 않은 수치로 바꾸지 않았다."
+      }
+    },
+    {
+      "at": "2026-12-11T00:39:00+08:00",
+      "category": "factions",
+      "slug": "buildings-tech",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "四個總部的說明註明 Patch 1 提高最大 HP。HP 欄沒有改，因為公告沒有新數字。",
+        "zh-Hans": "四个总部的说明注明 Patch 1 提高最大 HP。HP 栏没有改，因为公告没有新数字。",
+        "en": "The four headquarters notes say Patch 1 increased maximum HP. The HP fields were not changed, because the note gives no new number.",
+        "ja": "四つの司令部の説明に、Patch 1 で最大 HP が上がったと記した。告知に新しい数値がないので、HP 欄は変えていない。",
+        "ko": "네 본부 설명에 Patch 1에서 최대 HP가 올랐다고 적었다. 공지에 새 수치가 없어 HP 칸은 바꾸지 않았다."
+      }
+    },
+    {
       "at": "2026-12-10T16:00:00+08:00",
       "category": "reference",
       "slug": "system-reqs",

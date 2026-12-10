@@ -471,11 +471,11 @@
           "stats": "HP 10000 · Armour 10",
           "unlocks": "Captain · Chief Librarian · Chaplain · Company Master · Infiltrator Squad",
           "role": {
-            "zh-Hant": "總部。生產大廳選定的一位指揮官，以及 Infiltrator Squad。附近建築建造較快。",
-            "zh-Hans": "总部。生产大厅选定的一位指挥官，以及 Infiltrator Squad。附近建筑建造较快。",
-            "en": "Headquarters. Produces the one Skirmish commander chosen in the lobby, plus Infiltrators. Nearby structures are built faster.",
-            "ja": "司令部。ロビーで選んだ指揮官 1 人と Infiltrator Squad を出す。近くの建築は早く建つ。",
-            "ko": "본부. 로비에서 고른 지휘관 1명과 Infiltrator Squad를 생산한다. 근처 건물은 더 빨리 지어진다."
+            "zh-Hant": "總部。生產大廳選定的一位指揮官，以及 Infiltrator Squad。附近建築建造較快。 官方 Patch 1（2026-12-11）提高最大 HP，沒有新數字。HP 欄仍是補丁前的第三方數字。",
+            "zh-Hans": "总部。生产大厅选定的一位指挥官，以及 Infiltrator Squad。附近建筑建造较快。 官方 Patch 1（2026-12-11）提高最大 HP，没有新数字。HP 栏仍是补丁前的第三方数字。",
+            "en": "Headquarters. Produces the one Skirmish commander chosen in the lobby, plus Infiltrators. Nearby structures are built faster. Official Patch 1 (2026-12-11) increased maximum HP and gave no new number. The HP field is still the pre-patch third-party figure.",
+            "ja": "司令部。ロビーで選んだ指揮官 1 人と Infiltrator Squad を出す。近くの建築は早く建つ。 公式 Patch 1（2026-12-11）は最大 HP を上げ、新しい数値はない。HP 欄はパッチ前の第三者数値のまま。",
+            "ko": "본부. 로비에서 고른 지휘관 1명과 Infiltrator Squad를 생산한다. 근처 건물은 더 빨리 지어진다. 공식 Patch 1（2026-12-11）은 최대 HP를 올렸고 새 수치는 없다. HP 칸은 패치 전의 제3자 수치 그대로다."
           }
         },
         {
@@ -1323,11 +1323,11 @@
           "stats": "HP 8000 · Armour 8",
           "unlocks": "Gretchin · Slugga Boyz · Shoota Boyz · Warboss · Beastboss · Beastboss on Squigosaur · Buzzsnap",
           "role": {
-            "zh-Hant": "總部。生產基礎步兵與指揮官，自帶武器。起始總部已放好；再蓋一座需要 Waaagh! 18。",
-            "zh-Hans": "总部。生产基础步兵与指挥官，自带武器。起始总部已放好；再盖一座需要 Waaagh! 18。",
-            "en": "Headquarters. Produces basic infantry and commanders. Has mounted weapons. The starting HQ is already placed; another needs Waaagh! 18.",
-            "ja": "司令部。基本歩兵と指揮官を出す。武装がある。開始時の司令部は配置済み。追加は Waaagh! 18。",
-            "ko": "본부. 기본 보병과 지휘관을 생산한다. 장착 무기가 있다. 시작 본부는 이미 놓여 있다. 추가 건설은 Waaagh! 18."
+            "zh-Hant": "總部。生產基礎步兵與指揮官，自帶武器。起始總部已放好；再蓋一座需要 Waaagh! 18。 官方 Patch 1（2026-12-11）提高最大 HP，沒有新數字。HP 欄仍是補丁前的第三方數字。",
+            "zh-Hans": "总部。生产基础步兵与指挥官，自带武器。起始总部已放好；再盖一座需要 Waaagh! 18。 官方 Patch 1（2026-12-11）提高最大 HP，没有新数字。HP 栏仍是补丁前的第三方数字。",
+            "en": "Headquarters. Produces basic infantry and commanders. Has mounted weapons. The starting HQ is already placed; another needs Waaagh! 18. Official Patch 1 (2026-12-11) increased maximum HP and gave no new number. The HP field is still the pre-patch third-party figure.",
+            "ja": "司令部。基本歩兵と指揮官を出す。武装がある。開始時の司令部は配置済み。追加は Waaagh! 18。 公式 Patch 1（2026-12-11）は最大 HP を上げ、新しい数値はない。HP 欄はパッチ前の第三者数値のまま。",
+            "ko": "본부. 기본 보병과 지휘관을 생산한다. 장착 무기가 있다. 시작 본부는 이미 놓여 있다. 추가 건설은 Waaagh! 18. 공식 Patch 1（2026-12-11）은 최대 HP를 올렸고 새 수치는 없다. HP 칸은 패치 전의 제3자 수치 그대로다."
           }
         },
         {
@@ -2042,11 +2042,11 @@
           "stats": "HP 8000 · Armour 7",
           "unlocks": "Necron Warriors · Canoptek Scarabs · Chronomancer (limit 1) · Skorpekh Lord (limit 1) · Immortals (Citadel II) · Deathmarks (Citadel II) · Triarch Stalker (Citadel II) · Lychguards (Citadel III) · Monolith (Citadel IV) · C'tan Shard of the Void Dragon (Citadel IV, one at a time) · Citadel II: 15 Dominion, 20s · Citadel III: 55 Dominion, 20s · Citadel IV: 80 Dominion, 20s",
           "role": {
-            "zh-Hant": "可升級的總部與生產核心。進駐的單位可以再部署。IV 階可以同時生產兩個單位。",
-            "zh-Hans": "可升级的总部与生产核心。进驻的单位可以再部署。IV 阶可以同时生产两个单位。",
-            "en": "Upgradeable headquarters and production engine. Entered units can be redeployed. Tier IV can produce two units at once.",
-            "ja": "強化できる司令部であり生産の核。入ったユニットは再配置できる。IV ではユニットを 2 つ同時に出せる。",
-            "ko": "업그레이드되는 본부이자 생산 핵심. 들어간 유닛은 다시 배치할 수 있다. IV에서는 유닛 둘을 동시에 생산한다."
+            "zh-Hant": "可升級的總部與生產核心。進駐的單位可以再部署。IV 階可以同時生產兩個單位。 官方 Patch 1（2026-12-11）提高最大 HP，沒有新數字。HP 欄仍是補丁前的第三方數字。",
+            "zh-Hans": "可升级的总部与生产核心。进驻的单位可以再部署。IV 阶可以同时生产两个单位。 官方 Patch 1（2026-12-11）提高最大 HP，没有新数字。HP 栏仍是补丁前的第三方数字。",
+            "en": "Upgradeable headquarters and production engine. Entered units can be redeployed. Tier IV can produce two units at once. Official Patch 1 (2026-12-11) increased maximum HP and gave no new number. The HP field is still the pre-patch third-party figure.",
+            "ja": "強化できる司令部であり生産の核。入ったユニットは再配置できる。IV ではユニットを 2 つ同時に出せる。 公式 Patch 1（2026-12-11）は最大 HP を上げ、新しい数値はない。HP 欄はパッチ前の第三者数値のまま。",
+            "ko": "업그레이드되는 본부이자 생산 핵심. 들어간 유닛은 다시 배치할 수 있다. IV에서는 유닛 둘을 동시에 생산한다. 공식 Patch 1（2026-12-11）은 최대 HP를 올렸고 새 수치는 없다. HP 칸은 패치 전의 제3자 수치 그대로다."
           }
         },
         {
@@ -2726,11 +2726,11 @@
           "stats": "HP 8000 · Armour 8",
           "unlocks": "Cybernetica Datasmith · Skitarii Marshal · Technoarcheologist · Knight Castellan (Lv.9)",
           "role": {
-            "zh-Hant": "總部。建立 Noosphere Network。生產指揮官、負責建造的 Datasmith，以及等級 9 的 Knight Castellan。失掉它會讓網路停擺。",
-            "zh-Hans": "总部。建立 Noosphere Network。生产指挥官、负责建造的 Datasmith，以及等级 9 的 Knight Castellan。失掉它会让网络停摆。",
-            "en": "Headquarters. Creates the Noosphere Network. Produces commanders, the Datasmith builder, and, at Noosphere level 9, the Knight Castellan. Losing it disables the network.",
-            "ja": "司令部。Noosphere Network を作る。指揮官、建設担当の Datasmith、そしてレベル 9 で Knight Castellan を出す。失うとネットワークが止まる。",
-            "ko": "본부. Noosphere Network를 만든다. 지휘관, 건설 담당 Datasmith, 그리고 레벨 9에서 Knight Castellan을 생산한다. 잃으면 네트워크가 멈춘다."
+            "zh-Hant": "總部。建立 Noosphere Network。生產指揮官、負責建造的 Datasmith，以及等級 9 的 Knight Castellan。失掉它會讓網路停擺。 官方 Patch 1（2026-12-11）提高最大 HP，沒有新數字。HP 欄仍是補丁前的第三方數字。",
+            "zh-Hans": "总部。建立 Noosphere Network。生产指挥官、负责建造的 Datasmith，以及等级 9 的 Knight Castellan。失掉它会让网络停摆。 官方 Patch 1（2026-12-11）提高最大 HP，没有新数字。HP 栏仍是补丁前的第三方数字。",
+            "en": "Headquarters. Creates the Noosphere Network. Produces commanders, the Datasmith builder, and, at Noosphere level 9, the Knight Castellan. Losing it disables the network. Official Patch 1 (2026-12-11) increased maximum HP and gave no new number. The HP field is still the pre-patch third-party figure.",
+            "ja": "司令部。Noosphere Network を作る。指揮官、建設担当の Datasmith、そしてレベル 9 で Knight Castellan を出す。失うとネットワークが止まる。 公式 Patch 1（2026-12-11）は最大 HP を上げ、新しい数値はない。HP 欄はパッチ前の第三者数値のまま。",
+            "ko": "본부. Noosphere Network를 만든다. 지휘관, 건설 담당 Datasmith, 그리고 레벨 9에서 Knight Castellan을 생산한다. 잃으면 네트워크가 멈춘다. 공식 Patch 1（2026-12-11）은 최대 HP를 올렸고 새 수치는 없다. HP 칸은 패치 전의 제3자 수치 그대로다."
           }
         },
         {

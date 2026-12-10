@@ -2,7 +2,7 @@
 locale: ko
 slug: skirmish-multiplayer
 title: 스커미시와 멀티플레이
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # 스커미시와 멀티플레이
@@ -131,6 +131,33 @@ Veterancy는 진영마다 다릅니다. 능력치가 오르기도 하고, 유닛
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1（2026-12-11）
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-11 00:26:48（홍콩 시간）이다. 제목은 Patch 1이다. 글로벌 출시 일주일 뒤의 첫 주요 패치라고 부른다. 버전 번호는 없다. Deep Silver의 같은 글에는 날짜와 시각이 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+### 조작과 매치메이킹
+
+- 모든 모드（멀티와 협동 포함）에서 입력과 유닛 선택을 고쳐 입력 지연을 낮췄다.
+- 전체 화면에서 마우스 커서가 제대로 잠기지 않던 문제를 고쳤다.
+- Stratagem, Wargear 또는 Structure 메뉴가 선택된 동안 건설 메뉴 단축키가 안 되던 문제를 고쳤다.
+- 수정자 키가 숫자 패드 컨트롤 그룹에 영향을 주던 문제를 고쳤다.
+- 단축키 아이콘이 잘못 나오던 문제를 고쳤다.
+- 비슷한 MMR 매칭은 처음 허용 범위가 넓고, 처음 3분 동안 더 빨리 넓어진다. 대기 시간 표시가 생겼다. 경기 뒤에도 문자 채팅을 쓸 수 있다. 매치메이킹 설정은 저장된다. 경기 뒤에는 메인 메뉴가 아니라 Multiplayer 또는 Ranked 탭으로 돌아간다. 리더보드는 화면을 열 때, 필터를 바꿀 때, My Rank를 고를 때 자신의 항목으로 스크롤한다. 플레이어 아이콘에 올리면 그 도색 또는 기본 스킴이 나온다.
+
+### 밸런스
+
+공지에 새 수치는 없다.
+
+- Sicarian Ruststalkers는 암살 유닛으로 남지만 차량과 건물에는 덜 세고, 대량 생산은 더 비싸다. 전체 피해, Armour Penetration, 차량·건물 효율을 낮추고 Requisition과 Power 생산 비용을 올렸다.
+- 최대 HP가 오른 본부: Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, Tomb Citadel（모든 단계）.
+- 모든 Stratagem의 anticipation timer가 줄었다. Translocation Science는 아군 Power Matrix 안으로만 보낸다. Gravity Pulse는 재사용 대기시간이 늘었다. Precognition은 Command Point 비용이 없어졌다. 뒤의 둘은 진영이 없다.
+- Necron Reserve를 많이 쓸 때 날 수 있는 예기치 않은 오류를 고쳤다. 오류 코드는 없다.
+
+Last Stand Wargear는 [라스트 스탠드（Last Stand）](last-stand.md)와 [커맨더와 장비](commanders-equipment.md). 항목별 표는 [경쟁 PvP와 유닛 변경](competitive.md).
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.6
 

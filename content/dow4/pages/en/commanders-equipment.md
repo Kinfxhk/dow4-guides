@@ -2,7 +2,7 @@
 locale: en
 slug: commanders-equipment
 title: Commanders and equipment
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # Commanders and equipment
@@ -69,6 +69,53 @@ Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-daw
 
 Sources: https://game.wiki/dawn-of-war-4/campaign
 https://dow4.wiki/guides/campaign-guide/
+
+## Patch 1 (2026-12-11)
+
+**[Official]** Patch 1 (Steam announcement 2026-12-11 00:26:48, Hong Kong time) increased damage bonuses on several Last Stand Wargear items, so Commander-focused builds compete better with builds that emphasise Companion Units. No new numbers. The note prints no version number. The Deep Silver page prints no date and no clock.
+
+### Captain
+
+The note does not name a faction for this heading.
+
+- Shadow Masters: more overall damage for Infiltrator Squads and Eliminator Squads. Ranged damage reduction now applies to all units with Stealth, if they are not in melee.
+- Armour of Whispers: more overall Commander damage. The Stealth change is the same.
+- Cloaked Position: the HP threshold at which the effect activates is higher.
+- Armour of Deceit: the effect was not applied as described. That is fixed.
+
+### Chaplain
+
+The note does not name a faction for this heading.
+
+- Mantra of Strength: damage bonus increased.
+- Angels Defiant: damage bonus increased.
+
+### Chronomancer
+
+This name already appears in the earlier official Necron deep dive. Patch 1 places the following items under Last Stand.
+
+- Ingrained Superiority: damage bonus increased.
+- Hyperphasing: further reduces the chance of being targeted.
+
+### Warboss
+
+This name already appears in the earlier official Ork deep dive. Patch 1 places the following items under Last Stand.
+
+- Fight Proppa!, Raw Strength, and Super-Kustom Mega-Blasta: damage bonus increased.
+- Brutal but Kunnin': damage bonus slightly increased.
+- Kunnin' But Brutal and Armour of Brutal Kunnin': effects were not applied as described. Those are fixed.
+
+### Technoarcheologist
+
+This name already appears in the earlier official Adeptus Mechanicus deep dive.
+
+- Significantly reduced ranged damage after being revived. That is fixed.
+- Elimination At All Costs: the effect was not applied as described. That is fixed.
+
+Patch 1 does not name the third-party report of an army-wide Adeptus Mechanicus zero-damage bug in Last Stand. That report is not marked fixed. See [Last Stand](last-stand.md).
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 
