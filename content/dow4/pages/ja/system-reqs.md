@@ -2,7 +2,7 @@
 locale: ja
 slug: system-reqs
 title: 動作環境
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 動作環境
@@ -54,3 +54,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 出典：https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+
+**【第三者／未確認】** 2026-12-10、Steam の H.R.A.W. は、自分の PC が GTX 1070、Intel Core i5-6500、メモリ 16GB だと書いている。Necrons がいない試合、たとえば Space Marines 対 Orks は安定して最後まで進む。キャンペーン、Skirmish、マルチでは Necrons がマップに出るとフリーズまたはクラッシュする。作者は引き金を、自分の表記である Canoptek-Fertigung、Animationsgalerie、Konvergenz der Herrschaft、Energie-Tegel、および Kanoptech-Spinne、Nekromant、Necron-Krieger、Skarabäen に絞り、これらを避けると試合が長く続くか、クラッシュせずに済むと書いている。Hotfix 1.0.5 も 12 月 8 日の Steam 更新も、完全には止めていないとしている。解像度を最低まで下げ、ウィンドウモードにしても、それらの引き金では落ちた。コメントの KodeMonkey は、CPU とグラフィックカードが公開された最低要件（GTX 1660）を下回る点だけを指摘している。作者はその後、他勢力の 3v3 は最後まで進む一方、Necrons 対 Space Marines の簡単な 1v1 は数分で落ちることがあり、拠点にいて大規模戦闘が始まる前でも落ちると返している。本サイトは実機未確認。それらの建物やユニットを避ける手順は対処として書かず、1.0.6 も 10 シリーズの修正済みにはしない。
+
+出典：https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/

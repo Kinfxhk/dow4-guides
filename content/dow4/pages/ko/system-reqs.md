@@ -2,7 +2,7 @@
 locale: ko
 slug: system-reqs
 title: 시스템 요구 사항
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 시스템 요구 사항
@@ -54,3 +54,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 출처: https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+
+**【제3자／미확인】** 2026-12-10, Steam 플레이어 H.R.A.W.는 자신의 PC가 GTX 1070, Intel Core i5-6500, 메모리 16GB라고 했다. Necrons가 없는 경기, 예를 들어 Space Marines 대 Orks는 안정적으로 끝까지 진행된다. 캠페인, Skirmish, 멀티에서는 Necrons가 맵에 나오면 멈추거나 크래시가 난다. 작성자는 트리거를 자신이 적은 Canoptek-Fertigung, Animationsgalerie, Konvergenz der Herrschaft, Energie-Tegel, 그리고 Kanoptech-Spinne, Nekromant, Necron-Krieger, Skarabäen으로 좁혔고, 이것들을 피하면 경기가 더 오래 가거나 크래시 없이 끝난다고 했다. Hotfix 1.0.5와 12월 8일 Steam 업데이트 모두 완전히 멈추지 못했다고 했다. 해상도를 최저로 내리고 창 모드로 바꿔도 그 트리거에서는 튕겼다. 댓글의 KodeMonkey는 CPU와 그래픽 카드가 공개된 최소 사양(GTX 1660) 아래라는 점만 지적했다. 작성자는 이후 다른 진영 3v3는 끝까지 할 수 있지만, Necrons 대 Space Marines의 간단한 1v1은 몇 분 안에 튕길 수 있고, 기지에 있고 대규모 전투가 시작되기 전에도 튕긴다고 답했다. 이 사이트는 실기 확인을 하지 않았다. 그 건물이나 유닛을 피하는 절차를 해결책으로 쓰지 않으며, 1.0.6도 10 시리즈 수정으로 표시하지 않는다.
+
+출처: https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/

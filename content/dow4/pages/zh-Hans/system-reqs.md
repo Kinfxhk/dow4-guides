@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: system-reqs
 title: 系统需求
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # 系统需求
@@ -54,3 +54,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 来源：https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+
+**【第三方／尚未确认】** 2026-12-10，Steam 玩家 H.R.A.W. 称自己用 GTX 1070、Intel Core i5-6500、16GB 内存。没有 Necrons 的对局，例如星际战士对兽人，可以稳定打完；战役、遭遇战或多人一旦 Necrons 在场，就会冻结或崩溃。作者把触发收窄到自己所写的 Canoptek-Fertigung、Animationsgalerie、Konvergenz der Herrschaft、Energie-Tegel，以及 Kanoptech-Spinne、Nekromant、Necron-Krieger、Skarabäen，并称刻意避开后对局可以更久，甚至不崩溃。作者写 Hotfix 1.0.5 同 12 月 8 日的 Steam 更新都没有完全止住。把分辨率降到最低、改窗口模式仍然会在那些触发上崩溃。留言者 KodeMonkey 只指出这部电脑的处理器同显卡低于公开最低需求（GTX 1660）。作者其后回复，其他阵营的 3v3 可以打完，简单的 1v1、Necrons 对星际战士却可能几分钟内崩溃，甚至人还在基地、大规模战斗未开始也会。本站未实机复核。不把避开那些建筑或单位写成解法，亦不把 1.0.6 标成 10 系已修复。
+
+来源：https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/
