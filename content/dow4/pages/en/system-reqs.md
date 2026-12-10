@@ -2,7 +2,7 @@
 locale: en
 slug: system-reqs
 title: System requirements
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # System requirements
@@ -54,3 +54,7 @@ Source: https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
 Sources: https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+
+**[Third-party / Unconfirmed]** On 2026-12-10, Steam player H.R.A.W. says their PC is a GTX 1070, Intel Core i5-6500, and 16GB of RAM. Matches without Necrons, such as Space Marines versus Orks, finish stably. Campaign, Skirmish, and multiplayer freeze or crash once Necrons are on the map. The author narrows the trigger to buildings and units they name as Canoptek-Fertigung, Animationsgalerie, Konvergenz der Herrschaft, Energie-Tegel, Kanoptech-Spinne, Nekromant, Necron-Krieger, and Skarabäen, and says avoiding those lets a match last longer or finish without a crash. They write that neither Hotfix 1.0.5 nor the 8 December Steam update fully stopped it. Dropping the resolution to the minimum and using windowed mode still crashed on those triggers. Commenter KodeMonkey only points out that the CPU and graphics card are below the published minimum (GTX 1660). The author replies that 3v3 matches with other factions can be finished, while a simple 1v1 of Necrons versus Space Marines can crash within a few minutes, sometimes while they are still in their base and before a large fight starts. This site has not checked it in-game. Avoiding those buildings or units is not written as a fix, and 1.0.6 is not marked as a 10-series fix.
+
+Source: https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/

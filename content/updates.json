@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-10T16:00:00+08:00",
+      "category": "reference",
+      "slug": "system-reqs",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 2026-12-10 的 GTX 1070 複測：H.R.A.W. 稱 1.0.5 同 12 月 8 日更新後，Necrons 在場仍會凍結或崩潰。KodeMonkey 只指出低於最低需求。不把避開單位寫成解法，亦不把 1.0.6 標成 10 系已修復。",
+        "zh-Hans": "补上 2026-12-10 的 GTX 1070 复测：H.R.A.W. 称 1.0.5 同 12 月 8 日更新后，Necrons 在场仍会冻结或崩溃。KodeMonkey 只指出低于最低需求。不把避开单位写成解法，亦不把 1.0.6 标成 10 系已修复。",
+        "en": "Added the 2026-12-10 GTX 1070 retest: H.R.A.W. says freezes or crashes with Necrons on the map continued after 1.0.5 and the 8 December update. KodeMonkey only notes the PC is below the minimum. Avoiding units is not written as a fix, and 1.0.6 is not marked as a 10-series fix.",
+        "ja": "2026-12-10 の GTX 1070 再検証を追加。H.R.A.W. は 1.0.5 と 12 月 8 日の更新後も、Necrons がいるとフリーズまたはクラッシュすると書いている。KodeMonkey は最低要件を下回る点だけを指摘。ユニット回避は対処にせず、1.0.6 も 10 シリーズの修正済みにはしない。",
+        "ko": "2026-12-10 GTX 1070 재확인을 넣었다. H.R.A.W.는 1.0.5와 12월 8일 업데이트 뒤에도 Necrons가 있으면 멈추거나 크래시가 난다고 했다. KodeMonkey는 최소 사양 아래라는 점만 지적했다. 유닛을 피하는 절차는 해결책으로 쓰지 않으며, 1.0.6도 10 시리즈 수정으로 표시하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-10T16:00:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增五則：遭遇戰藍畫面錯誤代碼 50、Unknown error、合作戰役一人觀察者、主選單塗裝錯誤與空白分頁，以及未複測的 Rank 10／8,400 XP 數字。都不寫成已確認解法。不把玩家所說的今天更新寫成新官方版本。",
+        "zh-Hans": "待核实清单新增五则：遭遇战蓝画面错误代码 50、Unknown error、合作战役一人观察者、主菜单涂装错误与空白分页，以及未复测的 Rank 10／8,400 XP 数字。都不写成已确认解法。不把玩家所说的今天更新写成新官方版本。",
+        "en": "Added five unconfirmed inbox items: a skirmish bluescreen error code 50, an Unknown error, one co-op player becoming an observer, a main menu with wrong paint and blank tabs, and an unretested Rank 10 / 8,400 XP figure. None is written as a confirmed fix. The players' update today is not written as a new official build.",
+        "ja": "未確認リストに 5 件を追加した。スカーミッシュのブルースクリーン エラーコード 50、Unknown error、協力で一方が観戦者になる件、メインメニューのペイント違いと空タブ、未再検証の Rank 10／8,400 XP。いずれも確定対処にはしない。プレイヤーの今日の更新は新しい公式ビルドにはしない。",
+        "ko": "미확인 목록에 다섯 건을 추가했다. 교전 블루스크린 오류 코드 50, Unknown error, 협동에서 한 사람이 관전자가 되는 건, 메인 메뉴 도색 오류와 빈 탭, 재확인되지 않은 Rank 10／8,400 XP. 어느 것도 확정 해결책으로 쓰지 않는다. 플레이어가 말한 오늘의 업데이트를 새 공식 빌드로 쓰지 않는다."
+      }
+    },
+    {
       "at": "2026-12-10T09:03:00+08:00",
       "category": "reference",
       "slug": "reviews",

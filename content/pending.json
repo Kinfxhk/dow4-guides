@@ -2,6 +2,118 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-10T16:00:00+08:00",
+      "author": "Zane / RL",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Zane 稱，1v1 遭遇戰時電腦會黑畫面並重啟，戰役沒有遇過。作者寫藍畫面錯誤代碼 50，並稱已更新驅動、檢查記憶體同損壞檔案，都沒有問題，設定仍是安裝預設。規格是 AMD Ryzen AI 9 HX 375、32GB、NVIDIA GeForce RTX 5070 Ti Laptop GPU，另有 AMD Radeon 890M。留言者 RL 只說「Same」，並稱是今天較早的最新更新之後發生。RL 同一帳號也在另一帖說遭遇戰崩潰、玩不了，但沒有重寫錯誤代碼 50。Steam 社區公告最新仍是 Accolades Trailer。Deep Silver 新聞第 1 至 3 頁沒有新熱修。PLAION 的 Hotfix 1.0.6 頁文沒有改。SteamDB 應用頁最後紀錄更新是 2026-12-09 18:54:14 UTC。本站沒有打開一份日期寫 12 月 10 日的新官方更新說明，不把玩家所說的「今天的更新」寫成已確認的新版本。",
+        "zh-Hans": "Steam 玩家 Zane 称，1v1 遭遇战时电脑会黑画面并重启，战役没有遇过。作者写蓝画面错误代码 50，并称已更新驱动、检查内存同损坏档案，都没有问题，设置仍是安装默认。规格是 AMD Ryzen AI 9 HX 375、32GB、NVIDIA GeForce RTX 5070 Ti Laptop GPU，另有 AMD Radeon 890M。留言者 RL 只说「Same」，并称是今天较早的最新更新之后发生。RL 同一账号也在另一帖说遭遇战崩溃、玩不了，但没有重写错误代码 50。Steam 社区公告最新仍是 Accolades Trailer。Deep Silver 新闻第 1 至 3 页没有新热修。PLAION 的 Hotfix 1.0.6 页文没有改。SteamDB 应用页最后纪录更新是 2026-12-09 18:54:14 UTC。本站没有打开一份日期写 12 月 10 日的新官方更新说明，不把玩家所说的「今天的更新」写成已确认的新版本。",
+        "en": "Steam player Zane says a 1v1 skirmish blacks out the PC and restarts it, which did not happen in the campaign. The author names bluescreen error code 50, says drivers, RAM, and corrupt-file checks came back clean, and that settings are still the install defaults. The listed specs are an AMD Ryzen AI 9 HX 375, 32GB of RAM, an NVIDIA GeForce RTX 5070 Ti Laptop GPU, and an AMD Radeon 890M. Commenter RL only says \"Same\" and that it happened after the latest update earlier today. The same RL account also says, in another thread, that skirmish is crashing and unplayable, but does not restate error code 50. The latest Steam community announcement is still the Accolades Trailer. Deep Silver news pages 1 to 3 have no new hotfix. PLAION's Hotfix 1.0.6 page text is unchanged. The SteamDB app page's last record update is 2026-12-09 18:54:14 UTC. This site has not opened a new official note dated 10 December, so the players' \"update today\" is not written as a confirmed new build.",
+        "ja": "Steam の Zane は、1v1 のスカーミッシュで PC が黒画面になって再起動し、キャンペーンでは起きなかったと書いている。作者はブルースクリーンのエラーコード 50 を挙げ、ドライバ更新、メモリと破損ファイルの確認は問題なく、設定はインストール既定のままだとしている。仕様は AMD Ryzen AI 9 HX 375、32GB、NVIDIA GeForce RTX 5070 Ti Laptop GPU、加えて AMD Radeon 890M。コメントの RL は「Same」とだけ書き、今日早めの最新更新のあとだと書いている。同じ RL は別スレでもスカーミッシュがクラッシュして遊べないと書くが、エラーコード 50 は書き直していない。Steam コミュニティ告知の最新は Accolades Trailer のまま。Deep Silver ニュース 1 頁から 3 頁に新しいホットフィックスはない。PLAION の Hotfix 1.0.6 の本文は変わっていない。SteamDB のアプリ頁の最終記録更新は 2026-12-09 18:54:14 UTC。本サイトは 12 月 10 日付の新しい公式更新説明を開いていないため、プレイヤーの「今日の更新」は確認済みの新ビルドにはしない。",
+        "ko": "Steam 플레이어 Zane은 1v1 교전 중 PC가 검은 화면이 되고 다시 시작되며, 캠페인에서는 없었다고 했다. 작성자는 블루스크린 오류 코드 50을 적었고, 드라이버 업데이트와 메모리·손상 파일 검사는 문제없었으며 설정은 설치 기본값이라고 했다. 사양은 AMD Ryzen AI 9 HX 375, 32GB, NVIDIA GeForce RTX 5070 Ti Laptop GPU, 그리고 AMD Radeon 890M이다. 댓글의 RL은 'Same'이라고만 하고, 오늘 일찍의 최신 업데이트 뒤에 일어났다고 했다. 같은 RL 계정은 다른 글에서도 교전이 크래시되어 할 수 없다고 했지만, 오류 코드 50을 다시 적지는 않았다. Steam 커뮤니티 공지 최신은 여전히 Accolades Trailer다. Deep Silver 뉴스 1페이지부터 3페이지에는 새 핫픽스가 없다. PLAION의 Hotfix 1.0.6 본문은 그대로다. SteamDB 앱 페이지의 마지막 기록 업데이트는 2026-12-09 18:54:14 UTC다. 이 사이트는 12월 10일자 새 공식 업데이트 설명을 열지 않았으므로, 플레이어가 말한 '오늘의 업데이트'를 확인된 새 빌드로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721174889/",
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721165667/"
+      ],
+      "why": {
+        "zh-Hant": "Zane 寫了錯誤代碼 50 同整機重啟。RL 說 Same，但沒有重寫代碼，而且同一帳號也在另一帖留言，不算第三名獨立玩家。沒有解法。不寫成系統需求頁已確認避坑，亦不把「今天的更新」寫成新官方版本。",
+        "zh-Hans": "Zane 写了错误代码 50 同整机重启。RL 说 Same，但没有重写代码，而且同一账号也在另一帖留言，不算第三名独立玩家。没有解法。不写成系统需求页已确认避坑，亦不把「今天的更新」写成新官方版本。",
+        "en": "Zane names error code 50 and a full PC restart. RL says Same but does not restate the code, and the same account also comments on another thread, so this is not a third independent player. No workaround. Not written as a confirmed system-requirements fix, and \"the update today\" is not written as a new official build.",
+        "ja": "Zane はエラーコード 50 と PC 再起動を書いている。RL は Same と書くがコードは書き直さず、同じアカウントが別スレにもコメントしているため、3 人目の独立プレイヤーには数えない。回避策はない。動作環境頁の確定対処にはせず、「今日の更新」も新しい公式ビルドにはしない。",
+        "ko": "Zane은 오류 코드 50과 PC 재시작을 적었다. RL은 Same이라고 했지만 코드를 다시 적지 않았고, 같은 계정이 다른 글에도 댓글을 달아 세 번째 독립 플레이어로 세지 않는다. 우회법은 없다. 시스템 요구 사항의 확정 대책으로 쓰지 않으며, '오늘의 업데이트'도 새 공식 빌드로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T16:00:00+08:00",
+      "author": "Captain Facepalm / RL",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Captain Facepalm 的帖題是遭遇戰崩潰並出現 Unknown error。正文只寫沒有錯誤代碼。留言者 RL 稱自己覺得是最新補丁引起，自己的遭遇戰也在崩潰，玩不了。RL 沒有重寫 Unknown error 這句。同一 RL 也在 Zane 的藍畫面帖說 Same。兩帖的錯誤文字不一樣。Hotfix 1.0.6 的官方說明沒有寫 Unknown error。",
+        "zh-Hans": "Steam 玩家 Captain Facepalm 的帖题是遭遇战崩溃并出现 Unknown error。正文只写没有错误代码。留言者 RL 称自己觉得是最新补丁引起，自己的遭遇战也在崩溃，玩不了。RL 没有重写 Unknown error 这句。同一 RL 也在 Zane 的蓝画面帖说 Same。两帖的错误文字不一样。Hotfix 1.0.6 的官方说明没有写 Unknown error。",
+        "en": "Steam player Captain Facepalm's thread title says Skirmish crashes with an Unknown error message. The post body only says there is no error code. Commenter RL says they think it is the latest patch, and that their own skirmish is also crashing and unplayable. RL does not restate the words Unknown error. The same RL also says Same on Zane's bluescreen thread. The two threads do not use the same error text. Hotfix 1.0.6's official note does not mention Unknown error.",
+        "ja": "Steam の Captain Facepalm のスレ題は、スカーミッシュが Unknown error でクラッシュする、というもの。本文はエラーコードがないとだけ書いている。コメントの RL は最新パッチのせいだと思い、自分のスカーミッシュもクラッシュして遊べないと書いている。RL は Unknown error という文言を書き直していない。同じ RL は Zane のブルースクリーンのスレでも Same と書いている。2 スレのエラー文は同じではない。Hotfix 1.0.6 の公式説明に Unknown error はない。",
+        "ko": "Steam 플레이어 Captain Facepalm의 글 제목은 교전이 Unknown error와 함께 크래시된다는 것이다. 본문은 오류 코드가 없다고만 했다. 댓글의 RL은 최신 패치 때문인 것 같고, 자신의 교전도 크래시되어 할 수 없다고 했다. RL은 Unknown error라는 문장을 다시 적지 않았다. 같은 RL은 Zane의 블루스크린 글에서도 Same이라고 했다. 두 글의 오류 문장은 같지 않다. Hotfix 1.0.6 공식 설명에는 Unknown error가 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721165667/"
+      ],
+      "why": {
+        "zh-Hant": "標題同正文只有 Unknown error、沒有錯誤代碼。RL 沒有複測這句錯誤文字。不與藍畫面錯誤代碼 50 併成同一已確認錯誤，亦不寫成遭遇戰頁已確認避坑。",
+        "zh-Hans": "标题同正文只有 Unknown error、没有错误代码。RL 没有复测这句错误文字。不与蓝画面错误代码 50 并成同一已确认错误，亦不写成遭遇战页已确认避坑。",
+        "en": "The title and body only say Unknown error, with no error code. RL does not retest that error text. Not merged with bluescreen error code 50 into one confirmed bug, and not written as a confirmed skirmish fix.",
+        "ja": "題と本文は Unknown error だけで、エラーコードはない。RL はそのエラー文を再検証していない。ブルースクリーンのエラーコード 50 と同一の確定不具合にはまとめず、スカーミッシュ頁の確定対処にもしない。",
+        "ko": "제목과 본문은 Unknown error뿐이고 오류 코드는 없다. RL은 그 오류 문장을 재확인하지 않았다. 블루스크린 오류 코드 50과 같은 확정 오류로 합치지 않으며, 교전 페이지의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T16:00:00+08:00",
+      "author": "Peace_and_Quiet / MADEVIL",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Peace_and_Quiet 稱，合作戰役裡自己或朋友其中一人會一直掌控全軍，另一人變成觀察者。作者是房主，多數時間由朋友掌控，並猜是同步問題。留言者 MADEVIL 稱自己也是房主，約一小時裡大部分時間不能操控單位，能操控時單位也不太聽指令，並希望每人有自己的單位。本站戰役頁已記 AMA 1：合作是兩人操控同一支軍隊，比較接近 StarCraft 2 的 Archon Mode。這兩則描述同該句不完全一樣。Hotfix 1.0.6 沒有寫這項。",
+        "zh-Hans": "Steam 玩家 Peace_and_Quiet 称，合作战役里自己或朋友其中一人会一直掌控全军，另一人变成观察者。作者是房主，多数时间由朋友掌控，并猜是同步问题。留言者 MADEVIL 称自己也是房主，约一小时里大部分时间不能操控单位，能操控时单位也不太听指令，并希望每人有自己的单位。本站战役页已记 AMA 1：合作是两人操控同一支军队，比较接近 StarCraft 2 的 Archon Mode。这两则描述同该句不完全一样。Hotfix 1.0.6 没有写这项。",
+        "en": "Steam player Peace_and_Quiet says that in co-op campaign, one person keeps total control of the army and the other becomes an observer. The author is the host, the friend has control most of the time, and they guess it is a sync issue. Commenter MADEVIL says they were also the host, could not control units for most of about an hour, and that units responded poorly when they could; they also want each player to have their own units. This site's campaign page already records AMA 1: co-op is two players controlling the same army, closer to StarCraft 2 Archon Mode. These two descriptions do not fully match that sentence. Hotfix 1.0.6 does not mention it.",
+        "ja": "Steam の Peace_and_Quiet は、協力キャンペーンでは自分か友人が全軍の操作を持ち続け、もう一方は観戦者になると書いている。作者はホストで、多くの時間は友人が操作し、同期の問題ではないかと推測している。MADEVIL は自分もホストで、約 1 時間の大部分ユニットを操作できず、操作できたときもあまり命令に従わず、各プレイヤーに自分のユニットが欲しいと書いている。本サイトのキャンペーン頁は AMA 1 を既に記している。協力は 2 人が同じ軍隊を操作し、StarCraft 2 の Archon Mode に近い。この 2 件の記述はその文と完全には一致しない。Hotfix 1.0.6 にはこの件がない。",
+        "ko": "Steam 플레이어 Peace_and_Quiet는 협동 캠페인에서 자신이나 친구 중 한 사람이 전군 조작을 계속 갖고, 다른 사람은 관전자가 된다고 했다. 작성자는 방장이고 대부분의 시간은 친구가 조작하며, 동기화 문제로 추측한다고 했다. MADEVIL은 자신도 방장인데 약 한 시간 대부분 유닛을 조작할 수 없었고, 조작할 수 있을 때도 유닛이 명령을 잘 따르지 않았으며, 각자 자기 유닛이 있으면 좋겠다고 했다. 이 사이트의 캠페인 페이지는 이미 AMA 1을 적어 두었다. 협동은 두 사람이 같은 군대를 조작하며 StarCraft 2의 Archon Mode에 가깝다. 두 서술은 그 문장과 완전히 같지 않다. Hotfix 1.0.6에는 이 항목이 없다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721169571/"
+      ],
+      "why": {
+        "zh-Hant": "同一帖兩人都說合作戰役操控不了全軍，但一人寫成觀察者，另一人同時提出想要各自的軍隊。與本站已記的 Archon 式共同操控不完全相同。不寫成戰役頁已確認錯誤，亦不改官方 AMA 那句。",
+        "zh-Hans": "同一帖两人都说合作战役操控不了全军，但一人写成观察者，另一人同时提出想要各自的军队。与本站已记的 Archon 式共同操控不完全相同。不写成战役页已确认错误，亦不改官方 AMA 那句。",
+        "en": "Two people in one thread say they cannot command the whole army in co-op campaign, but one describes an observer and the other also asks for separate armies. That does not fully match the Archon-style shared control already on this site. Not written as a confirmed campaign bug, and the official AMA sentence is not rewritten.",
+        "ja": "同一スレの 2 人が協力キャンペーンで全軍を操作できないと書くが、一方は観戦者、もう一方は各自の軍隊も望んでいる。本サイトが既に記した Archon 型の共同操作と完全には一致しない。キャンペーン頁の確定不具合にはせず、公式 AMA の文も書き換えない。",
+        "ko": "같은 글의 두 사람이 협동 캠페인에서 전군을 조작할 수 없다고 했지만, 한 사람은 관전자라고 했고 다른 사람은 각자 군대를 원하기도 한다. 이 사이트가 이미 적은 Archon식 공동 조작과 완전히 같지 않다. 캠페인 페이지의 확정 오류로 쓰지 않으며, 공식 AMA 문장도 고치지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T16:00:00+08:00",
+      "author": "Meatyloaf911",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 Meatyloaf911 稱，登入後不能玩：軍隊塗裝顯示錯誤，社群分頁空白，其他分頁也空白或少了約九成功能。作者稱已更新驅動、重裝 C++、驗證並重裝遊戲，也刪除並重建 DawnofWar4 資料夾，仍然一樣。帖內沒有留言。這與既有的「機械修會最終關崩潰後主選單消失」，以及「進度、徽章、設定一併被清」不是同一描述。不把刪除資料夾寫成解法。",
+        "zh-Hans": "Reddit 玩家 Meatyloaf911 称，登入后不能玩：军队涂装显示错误，社区分页空白，其他分页也空白或少了约九成功能。作者称已更新驱动、重装 C++、验证并重装游戏，也删除并重建 DawnofWar4 文件夹，仍然一样。帖内没有留言。这与既有的「机械修会最终关崩溃后主菜单消失」，以及「进度、徽章、设置一并被清」不是同一描述。不把删除文件夹写成解法。",
+        "en": "Reddit player Meatyloaf911 says that after logging in they cannot play: the army paint is wrong, the community tab is blank, and the other tabs are blank or missing about 90% of their features. The author says they updated drivers, reinstalled C++, verified and reinstalled the game, and deleted and recreated the DawnofWar4 folder, and it is still the same. The thread has no comments. Distinct from the existing blank main menu after a crash on the final Adeptus Mechanicus mission, and from progress, badges, and settings being wiped together. Deleting the folder is not written as a fix.",
+        "ja": "Reddit の Meatyloaf911 は、ログイン後に遊べないとしている。軍隊のペイントが違い、コミュニティタブは空で、他のタブも空か機能の約 9 割がない。作者はドライバ更新、C++ の再インストール、ファイル検証とゲーム再インストール、DawnofWar4 フォルダの削除と再作成を試しても同じだとしている。スレにコメントはない。既存の「Adeptus Mechanicus 最終任務のクラッシュ後にメインメニューが消える」、および「進行、バッジ、設定がまとめて消える」とは別記述。フォルダ削除は対処として書かない。",
+        "ko": "Reddit 플레이어 Meatyloaf911는 로그인한 뒤 플레이할 수 없다고 했다. 군대 도색이 잘못 보이고, 커뮤니티 탭은 비어 있으며, 다른 탭도 비어 있거나 기능의 약 90%가 없다. 작성자는 드라이버 업데이트, C++ 재설치, 게임 파일 검사와 재설치, DawnofWar4 폴더 삭제 후 다시 만들기를 해도 그대로라고 했다. 글에 댓글은 없다. 기존 'Adeptus Mechanicus 최종 임무 크래시 후 메인 메뉴가 사라짐', 그리고 '진행, 배지, 설정이 함께 지워짐'과는 다른 서술이다. 폴더 삭제를 해결책으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yhd25p/unplayable_from_main_menu/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家，沒有留言複測。刪除資料夾已經試過且沒有幫助。不寫成系統需求頁已確認避坑。",
+        "zh-Hans": "单一玩家，没有留言复测。删除文件夹已经试过且没有帮助。不写成系统需求页已确认避坑。",
+        "en": "One player, no retest in the comments. Deleting the folder was already tried and did not help. Not written as a confirmed system-requirements fix.",
+        "ja": "単一プレイヤーで、コメントの再検証はない。フォルダ削除は既に試して効いていない。動作環境頁の確定対処にはしない。",
+        "ko": "단일 플레이어이고 댓글 재확인이 없다. 폴더 삭제는 이미 해봤고 도움이 되지 않았다. 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-10T16:00:00+08:00",
+      "author": "bob",
+      "claim": {
+        "zh-Hant": "Steam 玩家 bob 的長文稱，每 1 點傷害等於 1 點 XP，Rank 10 令小隊 HP 加倍（+100%）。Ork 的 Beast Snagga Boyz 只要 8,400 XP 就到 Rank 10，並把小隊規模加倍，變成 12,000 HP 的人海；其他派系同樣的成長要最多 56,000 XP。同一帖還寫全圖 Necron Pylon 傳送、無視碰撞的穿射，以及 1 至 5 秒的多人輸入延遲。帖內沒有留言。這不是遊戲檔案比對。WikiTactics 最新比對列仍然是 2026-12-07，沒有新的平衡表。不收入單位變化表，亦不把鏡像對戰寫成解法。既有的多人選取延遲帖寫的是超過 200 毫秒，與此處的 1 至 5 秒不是同一句。",
+        "zh-Hans": "Steam 玩家 bob 的长文称，每 1 点伤害等于 1 点 XP，Rank 10 令小队 HP 加倍（+100%）。Ork 的 Beast Snagga Boyz 只要 8,400 XP 就到 Rank 10，并把小队规模加倍，变成 12,000 HP 的人海；其他阵营同样的成长要最多 56,000 XP。同一帖还写全图 Necron Pylon 传送、无视碰撞的穿射，以及 1 至 5 秒的多人输入延迟。帖内没有留言。这不是游戏档案比对。WikiTactics 最新比对列仍然是 2026-12-07，没有新的平衡表。不收入单位变化表，亦不把镜像对战写成解法。既有的多人选取延迟帖写的是超过 200 毫秒，与此处的 1 至 5 秒不是同一句。",
+        "en": "Steam player bob's long post says every 1 point of damage equals 1 XP, and Rank 10 doubles a squad's HP (+100%). Ork Beast Snagga Boyz need only 8,400 XP to reach Rank 10 and double their squad size, becoming 12,000-HP blobs, while other factions need up to 56,000 XP for the same scaling. The same post also says map-wide Necron Pylon teleportation, shots that ignore collision, and a 1 to 5 second multiplayer input delay. The thread has no comments. This is not a game-file diff. WikiTactics' latest comparison row is still 2026-12-07, with no new balance sheet. Not entered into the unit-changes table, and mirror matching is not written as a fix. The existing multiplayer selection-delay report says over 200 milliseconds, which is not the same figure as 1 to 5 seconds here.",
+        "ja": "Steam の bob の長文は、ダメージ 1 点が XP 1 点で、Rank 10 は小隊の HP を倍にする（+100%）と書いている。Ork の Beast Snagga Boyz は 8,400 XP で Rank 10 に達して小隊規模が倍になり、12,000 HP の群れになる。他勢力の同じ成長には最大 56,000 XP が要るとしている。同じ投稿は、マップ全域の Necron Pylon 転送、衝突を無視する射撃、1 から 5 秒のマルチ入力遅延も書いている。スレにコメントはない。ゲームファイル比較ではない。WikiTactics の最新比較行は 2026-12-07 のままで、新しいバランス表はない。ユニット変化表には入れず、ミラー対戦も対処として書かない。既存のマルチ選択遅延の報告は 200 ミリ秒超であり、ここの 1 から 5 秒と同じ数字ではない。",
+        "ko": "Steam 플레이어 bob의 긴 글은 피해 1점이 XP 1점이고, Rank 10이 분대 HP를 두 배(+100%)로 만든다고 했다. Ork Beast Snagga Boyz는 8,400 XP면 Rank 10에 도달해 분대 규모가 두 배가 되고 12,000 HP 무리가 되며, 다른 진영의 같은 성장에는 최대 56,000 XP가 필요하다고 했다. 같은 글은 맵 전체 Necron Pylon 순간이동, 충돌을 무시하는 사격, 1초에서 5초의 멀티 입력 지연도 적었다. 글에 댓글은 없다. 게임 파일 비교가 아니다. WikiTactics의 최신 비교 행은 여전히 2026-12-07이고 새 밸런스 표는 없다. 유닛 변화 표에 넣지 않으며, 미러 매치도 해결책으로 쓰지 않는다. 기존 멀티 선택 지연 제보는 200밀리초가 넘는다고 했고, 여기의 1초에서 5초와 같은 숫자가 아니다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721166537/",
+        "https://dawnofwar4.wikitactics.com/patch-notes/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家的數字主張，沒有留言複測，也不是解包比對。不升入單位變化表或派系頁。",
+        "zh-Hans": "单一玩家的数字主张，没有留言复测，也不是解包比对。不升入单位变化表或阵营页。",
+        "en": "One player's numeric claims, with no retest and no file diff. Not promoted into the unit-changes table or the factions page.",
+        "ja": "単一プレイヤーの数値主張で、コメントの再検証もファイル比較もない。ユニット変化表や勢力頁には上げない。",
+        "ko": "단일 플레이어의 수치 주장이며 댓글 재확인도 파일 비교도 없다. 유닛 변화 표나 진영 페이지로 올리지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-10T04:20:00+08:00",
       "author": "OSOBIST / AstralLein",
       "claim": {
@@ -93,17 +205,18 @@
       "at": "2026-12-09T03:10:00+08:00",
       "author": "Commander / jhonnytess thread",
       "claim": {
-        "zh-Hant": "Steam 討論區兩帖提到 10 系列顯示卡打 Necrons 會崩潰。原帖作者 Commander 稱 GTX 1080 Ti 打 Necrons，Last Stand 約第 4 或第 5 波崩潰，後來標了一則回覆為解法，但不肯定是那則回覆還是關掉 V-Sync 令問題停止。留言有人稱 1080 Ti 與 10 系列低於最低規格，沒有逐步複測同一解法。另一帖留言稱打 Necrons 時 10 系列會崩潰，打其他派系可以打很久，並有人 +1。同一帖另有人稱 RTX 4070 打 Space Marines 對 Orks 約 15 分鐘後凍結並回到桌面，不是同一描述。帖內另有人貼了把第三方檔案複製進遊戲資料夾的步驟。本站沒有核對那些步驟，亦不建議玩家照做。PLAION 玩家支援的 Hotfix Update 1.0.6 寫，已修正與 Necrons 並肩或對戰時可能崩潰的問題，但沒有寫顯示卡型號，也沒有寫 10 系。PC Games 2026-12-09 的稿寫，Steam 上仍有個別玩家稱更新後仍然崩潰，沒有寫是不是同一項。不標成已修復。",
-        "zh-Hans": "Steam 讨论区两帖提到 10 系列显卡打 Necrons 会崩溃。原帖作者 Commander 称 GTX 1080 Ti 打 Necrons，Last Stand 约第 4 或第 5 波崩溃，后来标了一则回复为解法，但不肯定是那则回复还是关掉 V-Sync 令问题停止。留言有人称 1080 Ti 与 10 系列低于最低规格，没有逐步复测同一解法。另一帖留言称打 Necrons 时 10 系列会崩溃，打其他阵营可以打很久，并有人 +1。同一帖另有人称 RTX 4070 打 Space Marines 对 Orks 约 15 分钟后冻结并回到桌面，不是同一描述。帖内另有人贴了把第三方文件复制进游戏文件夹的步骤。本站没有核对那些步骤，亦不建议玩家照做。PLAION 玩家支持的 Hotfix Update 1.0.6 写，已修正与 Necrons 并肩或对战时可能崩溃的问题，但没有写显卡型号，也没有写 10 系。PC Games 2026-12-09 的稿写，Steam 上仍有个别玩家称更新后仍然崩溃，没有写是不是同一项。不标成已修复。",
-        "en": "Two Steam Discussions threads say 10-series graphics cards crash against Necrons. The original poster, Commander, says a GTX 1080 Ti crashed against Necrons around Last Stand wave 4 or 5. They later marked a reply as the fix but are not sure whether that reply or turning V-Sync off stopped it. Comments say a 1080 Ti and the 10-series are below the minimum spec, and nobody retested the same steps. In the other thread, a comment says 10-series cards crash against Necrons but can play other factions for a long time, and another comment adds a plus-one. A separate comment in that thread says an RTX 4070 froze and returned to the desktop after about 15 minutes of Space Marines versus Orks, which is not the same description. The first thread also posts steps that copy third-party files into the game folder. This site has not checked those steps and does not recommend following them. PLAION Player Support's Hotfix Update 1.0.6 says it fixed crashes when fighting alongside or against Necrons, but it names no graphics card and does not mention the 10-series. A PC Games article dated 2026-12-09 says some Steam players still report crashes after the update, without saying whether it is the same issue. Not marked fixed.",
-        "ja": "Steam 掲示板の 2 スレが、10 シリーズのグラフィックカードで Necrons と戦うとクラッシュすると書いている。トピック作者 Commander は、GTX 1080 Ti で Necrons と戦い、Last Stand の第 4 か第 5 ウェーブ付近でクラッシュしたと書く。その後ある返信を解決策としてマークしたが、その返信なのか V-Sync を切ったのかは分からないとしている。コメントは 1080 Ti と 10 シリーズは最低要件を下回ると書き、同じ手順の再検証はない。別スレのコメントは、Necrons 戦では 10 シリーズがクラッシュするが他勢力とは長く遊べると書き、別の人が +1 と書いている。同じスレの別コメントは、RTX 4070 で Space Marines 対 Orks を約 15 分したあとフリーズしてデスクトップに戻ったと書き、同じ記述ではない。最初のスレには、第三者のファイルをゲームフォルダへコピーする手順もある。本サイトはその手順を確認しておらず、従うことも勧めない。PLAION プレイヤーサポートの Hotfix Update 1.0.6 は、Necrons と共闘または対戦したときのクラッシュを修正したと書くが、グラフィックカードの型番も 10 シリーズも書いていない。PC Games の 2026-12-09 の記事は、更新後も Steam で個別にクラッシュが続くと書くが、同じ件かは書いていない。修正済みにはしない。",
-        "ko": "Steam 토론장 두 글이 10 시리즈 그래픽 카드로 Necrons와 싸우면 크래시가 난다고 적었다. 원글 작성자 Commander는 GTX 1080 Ti로 Necrons와 싸우다 Last Stand 4웨이브 또는 5웨이브쯤 크래시가 났다고 했다. 이후 한 댓글을 해결책으로 표시했지만, 그 댓글 때문인지 V-Sync를 꺼서인지는 모르겠다고 했다. 댓글은 1080 Ti와 10 시리즈가 최소 사양 아래라고 했고, 같은 절차를 다시 확인한 사람은 없다. 다른 글의 댓글은 Necrons전에서는 10 시리즈가 크래시되지만 다른 진영과는 오래 할 수 있다고 했고, 다른 사람이 +1이라고 했다. 같은 글의 다른 댓글은 RTX 4070으로 Space Marines 대 Orks를 약 15분 하다 멈추고 바탕 화면으로 돌아갔다고 했으며, 같은 서술이 아니다. 첫 글에는 제3자 파일을 게임 폴더에 복사하는 절차도 있다. 이 사이트는 그 절차를 확인하지 않았고 따라 하라고 권하지 않는다. PLAION 플레이어 지원의 Hotfix Update 1.0.6은 Necrons와 함께 또는 맞붙어 싸울 때 날 수 있는 크래시를 고쳤다고 적지만, 그래픽 카드 모델명도 10 시리즈도 적지 않았다. PC Games의 2026-12-09 기사는 업데이트 뒤에도 Steam에서 일부 플레이어가 크래시를 겪는다고 했으나, 같은 문제인지는 적지 않았다. 수정됐다고 표시하지 않는다."
+        "zh-Hant": "Steam 討論區兩帖提到 10 系列顯示卡打 Necrons 會崩潰。原帖作者 Commander 稱 GTX 1080 Ti 打 Necrons，Last Stand 約第 4 或第 5 波崩潰，後來標了一則回覆為解法，但不肯定是那則回覆還是關掉 V-Sync 令問題停止。留言有人稱 1080 Ti 與 10 系列低於最低規格，沒有逐步複測同一解法。另一帖留言稱打 Necrons 時 10 系列會崩潰，打其他派系可以打很久，並有人 +1。同一帖另有人稱 RTX 4070 打 Space Marines 對 Orks 約 15 分鐘後凍結並回到桌面，不是同一描述。帖內另有人貼了把第三方檔案複製進遊戲資料夾的步驟。本站沒有核對那些步驟，亦不建議玩家照做。PLAION 玩家支援的 Hotfix Update 1.0.6 寫，已修正與 Necrons 並肩或對戰時可能崩潰的問題，但沒有寫顯示卡型號，也沒有寫 10 系。PC Games 2026-12-09 的稿寫，Steam 上仍有個別玩家稱更新後仍然崩潰，沒有寫是不是同一項。2026-12-10，H.R.A.W.（GTX 1070、i5-6500、16GB）稱 1.0.5 同 12 月 8 日更新後，Necrons 在場仍會凍結或崩潰，沒有 Necrons 則穩定；刻意避開若干建築與單位後對局可以更久。KodeMonkey 只指出低於最低需求。作者回覆其他派系的 3v3 可以打完。不把避開單位寫成解法。系統需求頁已補這則，仍不標成已修復。",
+        "zh-Hans": "Steam 讨论区两帖提到 10 系列显卡打 Necrons 会崩溃。原帖作者 Commander 称 GTX 1080 Ti 打 Necrons，Last Stand 约第 4 或第 5 波崩溃，后来标了一则回复为解法，但不肯定是那则回复还是关掉 V-Sync 令问题停止。留言有人称 1080 Ti 与 10 系列低于最低规格，没有逐步复测同一解法。另一帖留言称打 Necrons 时 10 系列会崩溃，打其他阵营可以打很久，并有人 +1。同一帖另有人称 RTX 4070 打 Space Marines 对 Orks 约 15 分钟后冻结并回到桌面，不是同一描述。帖内另有人贴了把第三方文件复制进游戏文件夹的步骤。本站没有核对那些步骤，亦不建议玩家照做。PLAION 玩家支持的 Hotfix Update 1.0.6 写，已修正与 Necrons 并肩或对战时可能崩溃的问题，但没有写显卡型号，也没有写 10 系。PC Games 2026-12-09 的稿写，Steam 上仍有个别玩家称更新后仍然崩溃，没有写是不是同一项。2026-12-10，H.R.A.W.（GTX 1070、i5-6500、16GB）称 1.0.5 同 12 月 8 日更新后，Necrons 在场仍会冻结或崩溃，没有 Necrons 则稳定；刻意避开若干建筑与单位后对局可以更久。KodeMonkey 只指出低于最低需求。作者回复其他阵营的 3v3 可以打完。不把避开单位写成解法。系统需求页已补这则，仍不标成已修复。",
+        "en": "Two Steam Discussions threads say 10-series graphics cards crash against Necrons. The original poster, Commander, says a GTX 1080 Ti crashed against Necrons around Last Stand wave 4 or 5. They later marked a reply as the fix but are not sure whether that reply or turning V-Sync off stopped it. Comments say a 1080 Ti and the 10-series are below the minimum spec, and nobody retested the same steps. In the other thread, a comment says 10-series cards crash against Necrons but can play other factions for a long time, and another comment adds a plus-one. A separate comment in that thread says an RTX 4070 froze and returned to the desktop after about 15 minutes of Space Marines versus Orks, which is not the same description. The first thread also posts steps that copy third-party files into the game folder. This site has not checked those steps and does not recommend following them. PLAION Player Support's Hotfix Update 1.0.6 says it fixed crashes when fighting alongside or against Necrons, but it names no graphics card and does not mention the 10-series. A PC Games article dated 2026-12-09 says some Steam players still report crashes after the update, without saying whether it is the same issue. On 2026-12-10, H.R.A.W. (GTX 1070, i5-6500, 16GB) says crashes with Necrons on the map continued after 1.0.5 and the 8 December update, while matches without Necrons stayed stable. Avoiding some buildings and units let matches last longer. KodeMonkey only notes the PC is below the minimum. The author replies that 3v3 matches with other factions can be finished. Avoiding units is not written as a fix. The system-requirements page now includes this retest, and it is still not marked fixed.",
+        "ja": "Steam 掲示板の 2 スレが、10 シリーズのグラフィックカードで Necrons と戦うとクラッシュすると書いている。トピック作者 Commander は、GTX 1080 Ti で Necrons と戦い、Last Stand の第 4 か第 5 ウェーブ付近でクラッシュしたと書く。その後ある返信を解決策としてマークしたが、その返信なのか V-Sync を切ったのかは分からないとしている。コメントは 1080 Ti と 10 シリーズは最低要件を下回ると書き、同じ手順の再検証はない。別スレのコメントは、Necrons 戦では 10 シリーズがクラッシュするが他勢力とは長く遊べると書き、別の人が +1 と書いている。同じスレの別コメントは、RTX 4070 で Space Marines 対 Orks を約 15 分したあとフリーズしてデスクトップに戻ったと書き、同じ記述ではない。最初のスレには、第三者のファイルをゲームフォルダへコピーする手順もある。本サイトはその手順を確認しておらず、従うことも勧めない。PLAION プレイヤーサポートの Hotfix Update 1.0.6 は、Necrons と共闘または対戦したときのクラッシュを修正したと書くが、グラフィックカードの型番も 10 シリーズも書いていない。PC Games の 2026-12-09 の記事は、更新後も Steam で個別にクラッシュが続くと書くが、同じ件かは書いていない。2026-12-10、H.R.A.W.（GTX 1070、i5-6500、16GB）は、1.0.5 と 12 月 8 日の更新後も Necrons がいるとフリーズまたはクラッシュし、Necrons がいなければ安定すると書いている。いくつかの建物とユニットを避けると試合が長く続いた。KodeMonkey は最低要件を下回る点だけを指摘している。作者は他勢力の 3v3 は最後まで進むと返している。ユニット回避は対処として書かない。動作環境頁にこの再検証を足したが、修正済みにはしない。",
+        "ko": "Steam 토론장 두 글이 10 시리즈 그래픽 카드로 Necrons와 싸우면 크래시가 난다고 적었다. 원글 작성자 Commander는 GTX 1080 Ti로 Necrons와 싸우다 Last Stand 4웨이브 또는 5웨이브쯤 크래시가 났다고 했다. 이후 한 댓글을 해결책으로 표시했지만, 그 댓글 때문인지 V-Sync를 꺼서인지는 모르겠다고 했다. 댓글은 1080 Ti와 10 시리즈가 최소 사양 아래라고 했고, 같은 절차를 다시 확인한 사람은 없다. 다른 글의 댓글은 Necrons전에서는 10 시리즈가 크래시되지만 다른 진영과는 오래 할 수 있다고 했고, 다른 사람이 +1이라고 했다. 같은 글의 다른 댓글은 RTX 4070으로 Space Marines 대 Orks를 약 15분 하다 멈추고 바탕 화면으로 돌아갔다고 했으며, 같은 서술이 아니다. 첫 글에는 제3자 파일을 게임 폴더에 복사하는 절차도 있다. 이 사이트는 그 절차를 확인하지 않았고 따라 하라고 권하지 않는다. PLAION 플레이어 지원의 Hotfix Update 1.0.6은 Necrons와 함께 또는 맞붙어 싸울 때 날 수 있는 크래시를 고쳤다고 적지만, 그래픽 카드 모델명도 10 시리즈도 적지 않았다. PC Games의 2026-12-09 기사는 업데이트 뒤에도 Steam에서 일부 플레이어가 크래시를 겪는다고 했으나, 같은 문제인지는 적지 않았다. 2026-12-10, H.R.A.W.(GTX 1070, i5-6500, 16GB)는 1.0.5와 12월 8일 업데이트 뒤에도 Necrons가 있으면 멈추거나 크래시가 나고, Necrons가 없으면 안정적이라고 했다. 일부 건물과 유닛을 피하면 경기가 더 오래 갔다. KodeMonkey는 최소 사양 아래라는 점만 지적했다. 작성자는 다른 진영 3v3는 끝까지 할 수 있다고 답했다. 유닛을 피하는 절차는 해결책으로 쓰지 않는다. 시스템 요구 사항 페이지에 이 재확인을 넣었고, 수정됐다고 표시하지 않는다."
       },
       "urls": [
         "https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/",
         "https://steamcommunity.com/app/2272360/discussions/0/573808248245853281/",
         "https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6",
-        "https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Aerger-mit-Cheatern-King-Art-greift-durch-1562134/"
+        "https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/News/Aerger-mit-Cheatern-King-Art-greift-durch-1562134/",
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/"
       ],
       "why": {
         "zh-Hant": "兩帖都指向 10 系列對 Necrons 崩潰，但沒有兩人寫出同一套已成功步驟。不把複製檔案寫成避坑。PLAION 的 Hotfix 1.0.6 寫了 Necrons 對戰崩潰，但沒有寫 10 系，本站未覆核，不標成已修復。",
