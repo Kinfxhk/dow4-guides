@@ -2,7 +2,7 @@
 locale: en
 slug: factions
 title: Factions
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Factions
@@ -143,7 +143,7 @@ They traded mortal bodies for mechanical supremacy and are waking from a slumber
 - The Tomb Citadel is an upgradable command and production core.
 - Most buildings can be placed only on the Power Matrix, and buildings also expand it. A larger Matrix means more Dominion.
 - Later, translocation offsets the slow movement. Canoptek Spyders can place Tomb Pylons anywhere: a new patch of Matrix, and a teleport destination for units arriving from the Tomb Citadel.
-- The stratagem Translocation Science sends up to five units to a visible location.
+- The stratagem Translocation Science sends up to five units to a visible location. Patch 1 (2026-12-11, section below) adds a limit: only to a location inside a friendly Power Matrix. This older deep-dive line is kept.
 - The Monolith's Eternity Gate can serve as a reserves exit.
 - Scarabs are cheap and fairly fast, and can tie up ranged units. Deathmarks snipe commanders and elites.
 
@@ -192,9 +192,43 @@ Economy, Waaagh! thresholds and cooldowns, the Necron domain, Armour versus Armo
 
 Where a later official deep dive uses different wording, the AMA page puts the two lines side by side, with dates.
 
+## Patch 1 (2026-12-11)
+
+**[Official]** The Steam community announcement is timed 2026-12-11 00:26:48 (Hong Kong time). The title is Patch 1. The post calls it the first major patch a week after global launch. It prints no version number, and no new unit, price, or ability numbers. Deep Silver published the same note. That page prints no date and no clock. This site has not checked it in-game.
+
+### Skirmish and multiplayer balance
+
+- **Adeptus Mechanicus, Sicarian Ruststalkers (nerf)**: still assassin units, but less effective against vehicles and structures, and more costly in large numbers. Reduced overall damage, Armour Penetration, and damage effectiveness against vehicles and structures. Increased Requisition and Power production costs. The codex cost field is still the pre-patch third-party figure.
+- **Headquarters, maximum HP (buff)**: Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, and Tomb Citadel (all tiers). No new HP number. The HP fields on the buildings page are still the pre-patch third-party figures.
+- **All Stratagems**: anticipation timer duration reduced.
+- **Translocation Science**: units can now only be teleported to a location within a friendly Power Matrix. The earlier official deep dive still says up to five units to a visible location. That line is kept. The destination limit is this 2026-12-11 note.
+- **Gravity Pulse**: cooldown increased. **Precognition**: Command Point cost removed. Patch 1 does not name a faction for either. This page does not assign one.
+
+### Last Stand wargear
+
+Damage bonuses on several Wargear items were increased so Commander-focused builds compete better with builds that emphasise Companion Units. No new numbers.
+
+- Captain: Shadow Masters (more overall damage for Infiltrator Squads and Eliminator Squads; ranged damage reduction now applies to all units with Stealth, if they are not in melee); Armour of Whispers (more overall Commander damage; the same Stealth change); Cloaked Position (the HP threshold at which the effect activates is higher).
+- Chaplain: Mantra of Strength and Angels Defiant damage bonuses increased.
+- Chronomancer: Ingrained Superiority damage bonus increased; Hyperphasing further reduces the chance of being targeted.
+- Warboss: Fight Proppa!, Raw Strength, and Super-Kustom Mega-Blasta damage bonuses increased; Brutal but Kunnin' slightly increased.
+
+Patch 1 does not name a faction for the Captain or Chaplain headings. Chronomancer and Warboss are names already used in the earlier official Necron and Ork deep dives.
+
+### Fixes named in the same note
+
+- An unexpected error when extensively using the Necron Reserve. No error code.
+- The Technoarcheologist dealt significantly reduced ranged damage after being revived.
+- Wargear effects were not applied as described: Warboss Kunnin' But Brutal, Warboss Armour of Brutal Kunnin', Captain Armour of Deceit, Technoarcheologist Elimination At All Costs.
+
+Input delay was reduced across all modes, including multiplayer and co-op. Matchmaking for similar MMR starts wider and widens faster in the first three minutes. Those lines are on [Skirmish and multiplayer](skirmish-multiplayer.md). Last Stand wargear is also on [Commanders and equipment](commanders-equipment.md) and [Last Stand](last-stand.md). The row-by-row table is on [Competitive PvP & Unit Changes](competitive.md).
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
+
 ## Hotfix Update 1.0.6
 
-**[Official]** PLAION Player Support's Hotfix Update 1.0.6 has no unit, price, or ability numbers. The latest balance text the studio has published is still the Hotfix 1.0.5 summary below. 1.0.6 only lists stability items and a multiplayer spawn exploit. The support page prints no date.
+**[Official]** PLAION Player Support's Hotfix Update 1.0.6 has no unit, price, or ability numbers. Patch 1, in the section above, is the later published balance note. The Hotfix 1.0.5 summary below is the earlier Skirmish and multiplayer balance text. 1.0.6 only lists stability items and a multiplayer spawn exploit. The support page prints no date.
 
 Sources: https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 

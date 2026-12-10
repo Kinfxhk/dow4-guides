@@ -2163,35 +2163,40 @@
           "Resurrection Galleries 可按選定類型免費召回陣亡單位。",
           "Tomb Citadel 是可升級的指揮／生產核心。",
           "Stratagem Translocation Science：把最多五個單位傳到可見位置。",
-          "Monolith 的 Eternity Gate 可作預備隊出口。"
+          "Monolith 的 Eternity Gate 可作預備隊出口。",
+          "Patch 1（2026-12-11）：Translocation Science 現在只能把單位傳到友方 Power Matrix 內。較早官方深訪的「最多五個單位、可見位置」仍保留。公告沒有新數字。"
         ],
         "zh-Hans": [
           "多数建筑只能建在 Power Matrix 上。建筑也会扩张 Matrix。愈大，Dominion 愈多。",
           "Resurrection Galleries 可按选定类型免费召回阵亡单位。",
           "Tomb Citadel 是可升级的指挥／生产核心。",
           "Stratagem Translocation Science：把最多五个单位传到可见位置。",
-          "Monolith 的 Eternity Gate 可作预备队出口。"
+          "Monolith 的 Eternity Gate 可作预备队出口。",
+          "Patch 1（2026-12-11）：Translocation Science 现在只能把单位传到友方 Power Matrix 内。较早官方深访的「最多五个单位、可见位置」仍保留。公告没有新数字。"
         ],
         "en": [
           "Most buildings can be placed only on the Power Matrix, and buildings also expand it. A larger Matrix means more Dominion.",
           "Resurrection Galleries recall fallen units of a chosen type for free.",
           "The Tomb Citadel is an upgradable command and production core.",
           "The stratagem Translocation Science sends up to five units to a visible location.",
-          "The Monolith's Eternity Gate can serve as a reserves exit."
+          "The Monolith's Eternity Gate can serve as a reserves exit.",
+          "Patch 1 (2026-12-11): Translocation Science can now teleport units only to a location within a friendly Power Matrix. The earlier official deep-dive line, up to five units to a visible location, is kept. The note gives no new numbers."
         ],
         "ja": [
           "ほとんどの建物は Power Matrix 上にしか建てられない。建物も Matrix を広げる。大きいほど Dominion が増える。",
           "Resurrection Galleries は選んだ種類の撃破ユニットを無料で召還できる。",
           "Tomb Citadel は強化できる指揮／生産の中核。",
           "Stratagem Translocation Science：最大5ユニットを可視位置へ転送する。",
-          "Monolith の Eternity Gate は予備隊の出口になれる。"
+          "Monolith の Eternity Gate は予備隊の出口になれる。",
+          "Patch 1（2026-12-11）：Translocation Science は友軍 Power Matrix 内にしかユニットを転送できない。以前の公式深掘りの「最大5、可視位置」は残す。新しい数値はない。"
         ],
         "ko": [
           "대부분 건물은 Power Matrix 위에만 지을 수 있다. 건물도 Matrix를 넓힌다. 클수록 Dominion이 늘어난다.",
           "Resurrection Galleries는 고른 종류의 전사 유닛을 무료로 소환할 수 있다.",
           "Tomb Citadel은 업그레이드할 수 있는 지휘／생산 핵심이다.",
           "Stratagem Translocation Science: 최대 다섯 유닛을 보이는 위치로 보낸다.",
-          "Monolith의 Eternity Gate는 예비대 출구가 될 수 있다."
+          "Monolith의 Eternity Gate는 예비대 출구가 될 수 있다.",
+          "Patch 1（2026-12-11）: Translocation Science는 이제 아군 Power Matrix 안의 위치로만 유닛을 보낸다. 이전 공식 심층 글의 「최대 다섯, 보이는 위치」는 남긴다. 새 수치는 없다."
         ]
       },
       "counterplay": {
@@ -2245,7 +2250,8 @@
       "sources": [
         "https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-necrons",
         "https://www.deepsilver.com/games/dawn-of-war-iv",
-        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe"
+        "https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe",
+        "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
       ],
       "modes": [
         "skirmish",
@@ -4706,11 +4712,11 @@
         "cost": "240 Req, 18 Power"
       },
       "role": {
-        "zh-Hant": "高速隱形近戰刺客，前中期切後排與掩護火線核心。",
-        "zh-Hans": "高速隐形近战刺客，前中期切后排与掩护火线核心。",
-        "en": "Fast stealth melee assassins; strong early flankers and gunline protectors.",
-        "ja": "Fast stealth melee assassins; strong early flankers and gunline protectors.",
-        "ko": "Fast stealth melee assassins; strong early flankers and gunline protectors."
+        "zh-Hant": "高速隱形近戰刺客，前中期切後排與掩護火線核心。 官方 Patch 1（2026-12-11）仍稱其為刺客單位，但降低總傷害、護甲穿透，以及對載具與建築的傷害效率，並提高 Requisition 與 Power 生產成本。沒有新數字。造價欄仍是補丁前的第三方數字。",
+        "zh-Hans": "高速隐形近战刺客，前中期切后排与掩护火线核心。 官方 Patch 1（2026-12-11）仍称其为刺客单位，但降低总伤害、护甲穿透，以及对载具与建筑的伤害效率，并提高 Requisition 与 Power 生产成本。没有新数字。造价栏仍是补丁前的第三方数字。",
+        "en": "Fast stealth melee assassins; strong early flankers and gunline protectors. Official Patch 1 (2026-12-11) still calls them assassin units, but reduced overall damage, Armour Penetration, and damage effectiveness against vehicles and structures, and increased Requisition and Power production costs. No new numbers. The cost field is still the pre-patch third-party figure.",
+        "ja": "Fast stealth melee assassins; strong early flankers and gunline protectors. 公式 Patch 1（2026-12-11）は暗殺ユニットのままだが、総ダメージ、Armour Penetration、車両と建造物への効果を下げ、Requisition と Power の生産コストを上げた。新しい数値はない。コスト欄はパッチ前の第三者数値のまま。",
+        "ko": "Fast stealth melee assassins; strong early flankers and gunline protectors. 공식 Patch 1（2026-12-11）은 암살 유닛으로 남기지만, 전체 피해, Armour Penetration, 차량·건물 효율을 낮추고 Requisition과 Power 생산 비용을 올렸다. 새 수치는 없다. 비용 칸은 패치 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4760,7 +4766,8 @@
       ],
       "sources": [
         "https://allthings.how/dawn-of-war-4-units/",
-        "https://www.dawnofwar4db.com/beginners-guide"
+        "https://www.dawnofwar4db.com/beginners-guide",
+        "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
       ]
     },
     {

@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: commanders-equipment
 title: 指揮官與裝備
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # 指揮官與裝備
@@ -94,6 +94,53 @@ Jan：戰役要符合 lore；多人、Skirmish 與 Last Stand 則不必。他舉
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Patch 1（2026-12-11）
+
+**【官方】** Patch 1（Steam 公告 2026-12-11 00:26:48，香港時間）提高多項 Last Stand Wargear 的傷害加成，讓以指揮官為主的配裝更能跟偏重 Companion Units 的配裝競爭。沒有新數字。公告沒有版本號。Deep Silver 同文頁沒有印日期或鐘點。
+
+### Captain
+
+公告沒有寫這個標題的派系。
+
+- Shadow Masters：Infiltrator Squads 與 Eliminator Squads 總傷害提高。遠程減傷現在適用於所有有 Stealth、且不在近戰距離的單位。
+- Armour of Whispers：指揮官總傷害提高。遠程減傷的改動相同。
+- Cloaked Position：效果啟動的 HP 門檻提高。
+- Armour of Deceit：效果未按說明生效，已修正。
+
+### Chaplain
+
+公告沒有寫這個標題的派系。
+
+- Mantra of Strength：傷害加成提高。
+- Angels Defiant：傷害加成提高。
+
+### Chronomancer
+
+這個名字在較早的官方 Necrons 深訪已經出現。Patch 1 把下列項目放在 Last Stand。
+
+- Ingrained Superiority：傷害加成提高。
+- Hyperphasing：進一步降低被選為目標的機會。
+
+### Warboss
+
+這個名字在較早的官方 Orks 深訪已經出現。Patch 1 把下列項目放在 Last Stand。
+
+- Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta：傷害加成提高。
+- Brutal but Kunnin'：傷害加成略增。
+- Kunnin' But Brutal 與 Armour of Brutal Kunnin'：效果未按說明生效，已修正。
+
+### Technoarcheologist
+
+這個名字在較早的官方 Adeptus Mechanicus 深訪已經出現。
+
+- 復活後遠程傷害大幅下降，已修正。
+- Elimination At All Costs：效果未按說明生效，已修正。
+
+Patch 1 沒有把第三方回報的 Last Stand 機械修會全軍零傷害寫進這則。那項不標成已修復。見 [Last Stand（背水一戰）](last-stand.md)。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

@@ -2,7 +2,7 @@
 locale: ko
 slug: commanders-equipment
 title: 커맨더와 장비
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # 커맨더와 장비
@@ -94,6 +94,53 @@ Jan: 캠페인은 lore에 맞아야 합니다. 멀티, 스커미시, Last Stand�
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Patch 1（2026-12-11）
+
+**【공식】** Patch 1（Steam 공지 2026-12-11 00:26:48, 홍콩 시간）은 Last Stand의 여러 Wargear 피해 보너스를 올려, 커맨더 중심 구성이 Companion Units 중심 구성과 경쟁하게 했다. 새 수치는 없다. 버전 번호도 없다. Deep Silver 페이지에는 날짜와 시각이 없다.
+
+### Captain
+
+공지는 이 제목의 진영을 적지 않았다.
+
+- Shadow Masters: Infiltrator Squads와 Eliminator Squads의 전체 피해가 올랐다. 원거리 피해 감소는 근접 거리가 아닌 Stealth 유닛 전체에 적용된다.
+- Armour of Whispers: 커맨더 전체 피해가 올랐다. 감소 변경은 같다.
+- Cloaked Position: 효과가 켜지는 HP 기준이 올라갔다.
+- Armour of Deceit: 효과가 설명대로 적용되지 않았다. 고쳤다.
+
+### Chaplain
+
+공지는 이 제목의 진영을 적지 않았다.
+
+- Mantra of Strength: 피해 보너스가 올랐다.
+- Angels Defiant: 피해 보너스가 올랐다.
+
+### Chronomancer
+
+이 이름은 이전 공식 Necrons 심층 글에 이미 나온다. Patch 1은 다음 항목을 Last Stand에 둔다.
+
+- Ingrained Superiority: 피해 보너스가 올랐다.
+- Hyperphasing: 대상으로 잡힐 확률을 더 낮춘다.
+
+### Warboss
+
+이 이름은 이전 공식 Orks 심층 글에 이미 나온다. Patch 1은 다음 항목을 Last Stand에 둔다.
+
+- Fight Proppa!, Raw Strength, Super-Kustom Mega-Blasta: 피해 보너스가 올랐다.
+- Brutal but Kunnin': 피해 보너스가 조금 올랐다.
+- Kunnin' But Brutal과 Armour of Brutal Kunnin': 효과가 설명대로 적용되지 않았다. 고쳤다.
+
+### Technoarcheologist
+
+이 이름은 이전 공식 Adeptus Mechanicus 심층 글에 이미 나온다.
+
+- 부활 뒤 원거리 피해가 크게 줄던 문제를 고쳤다.
+- Elimination At All Costs: 효과가 설명대로 적용되지 않았다. 고쳤다.
+
+Patch 1은 제3자가 말한 Last Stand Adeptus Mechanicus 전군 무피해를 적지 않았다. 그 제보는 수정됐다고 표시하지 않는다. [라스트 스탠드（Last Stand）](last-stand.md)를 본다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

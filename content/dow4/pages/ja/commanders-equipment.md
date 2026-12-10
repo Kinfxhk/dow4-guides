@@ -2,7 +2,7 @@
 locale: ja
 slug: commanders-equipment
 title: 指揮官と装備
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # 指揮官と装備
@@ -94,6 +94,53 @@ Jan：キャンペーンは lore に沿う必要があります。マルチ、Sk
 
 出典：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Patch 1（2026-12-11）
+
+**【公式】** Patch 1（Steam 告知 2026-12-11 00:26:48、香港時間）は、Last Stand のいくつかの Wargear のダメージボーナスを上げ、指揮官中心の構成が Companion Units 中心の構成と競えるようにした。新しい数値はない。バージョン番号はない。Deep Silver の頁に日付も時刻もない。
+
+### Captain
+
+告知はこの見出しに勢力名を書いていない。
+
+- Shadow Masters：Infiltrator Squads と Eliminator Squads の総ダメージが増加。遠距離ダメージ軽減は、近接距離にいない Stealth 持ちユニット全体に適用される。
+- Armour of Whispers：指揮官の総ダメージが増加。軽減の変更は同じ。
+- Cloaked Position：効果が起動する HP 閾値が上がった。
+- Armour of Deceit：効果が説明どおり適用されていなかった。修正済み。
+
+### Chaplain
+
+告知はこの見出しに勢力名を書いていない。
+
+- Mantra of Strength：ダメージボーナスが増加。
+- Angels Defiant：ダメージボーナスが増加。
+
+### Chronomancer
+
+この名前は以前の公式 Necrons 深掘りにすでに出ている。Patch 1 は次の項目を Last Stand に置いている。
+
+- Ingrained Superiority：ダメージボーナスが増加。
+- Hyperphasing：標的になる確率をさらに下げる。
+
+### Warboss
+
+この名前は以前の公式 Orks 深掘りにすでに出ている。Patch 1 は次の項目を Last Stand に置いている。
+
+- Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta：ダメージボーナスが増加。
+- Brutal but Kunnin'：ダメージボーナスがわずかに増加。
+- Kunnin' But Brutal と Armour of Brutal Kunnin'：効果が説明どおり適用されていなかった。修正済み。
+
+### Technoarcheologist
+
+この名前は以前の公式 Adeptus Mechanicus 深掘りにすでに出ている。
+
+- 蘇生後の遠距離ダメージが大きく落ちていた問題を修正。
+- Elimination At All Costs：効果が説明どおり適用されていなかった。修正済み。
+
+Patch 1 は、第三者の Last Stand における Adeptus Mechanicus 全軍無ダメージ報告を書いていない。その報告は修正済みにしない。[Last Stand](last-stand.md) を参照。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

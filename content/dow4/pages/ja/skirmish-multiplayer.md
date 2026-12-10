@@ -2,7 +2,7 @@
 locale: ja
 slug: skirmish-multiplayer
 title: Skirmish とマルチプレイ
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Skirmish とマルチプレイ
@@ -137,6 +137,33 @@ Elliott のプレイアブル勢力の好みは Necrons です。仕組みが変
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1（2026-12-11）
+
+**【公式】** Steam のコミュニティ告知は 2026-12-11 00:26:48（香港時間）。タイトルは Patch 1。グローバル発売から一週間後の最初の主要パッチと呼ぶ。バージョン番号はない。Deep Silver の同じ記事に日付も時刻もない。本サイトは実機未確認。
+
+### 操作とマッチング
+
+- 全モード（マルチと協力を含む）で入力とユニット選択を改善し、入力遅延を下げた。
+- フルスクリーンでマウスカーソルが正しくロックされない問題を修正。
+- Stratagem、Wargear、または Structure メニュー選択中に建造メニューのホットキーが効かない問題を修正。
+- 修飾キーがテンキーのコントロールグループに影響し得る問題を修正。
+- ホットキーのアイコンが正しく出ないことがある問題を修正。
+- 近い MMR のマッチングは、最初の許容が広く、最初の 3 分でより速く広がる。キュー時間を表示。試合後もテキストチャットが使える。マッチング設定は保存される。試合後はメインメニューではなく Multiplayer または Ranked タブへ戻る。リーダーボードは、画面を開く、フィルタを変える、My Rank を選ぶと自分の行へスクロールする。プレイヤーアイコンに合わせると、そのペイントまたは既定スキームを表示する。
+
+### バランス
+
+告知に新しい数値はない。
+
+- Sicarian Ruststalkers は暗殺ユニットのままだが、車両と建造物には効きにくく、大量生産は高くなる。総ダメージ、Armour Penetration、車両と建造物への効果を下げ、Requisition と Power の生産コストを上げた。
+- 最大 HP を上げた司令部：Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全段階）。
+- 全 Stratagem の anticipation timer を短縮。Translocation Science は友軍 Power Matrix 内にしか転送できない。Gravity Pulse はクールダウン延長。Precognition は Command Point コストを削除。後の二つに勢力名はない。
+- Necron Reserve を多用したときの予期しないエラーを修正。エラーコードはない。
+
+Last Stand の Wargear は [Last Stand](last-stand.md) と [指揮官と装備](commanders-equipment.md)。行ごとの表は [競技 PvP とユニット変更](competitive.md)。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.6
 

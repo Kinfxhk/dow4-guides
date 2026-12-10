@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: factions
 title: 阵营
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # 阵营
@@ -143,7 +143,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 - Tomb Citadel 是可升级的指挥／生产核心。
 - 多数建筑只能建在 Power Matrix 上。建筑也会扩张 Matrix。Matrix 愈大，Dominion 愈多。
 - 中后期用位移补速度。Canoptek Spyders 可在地图任何位置建 Tomb Pylons：新的一片 Matrix，也是从 Tomb Citadel 进场的单位的传送目标。
-- Stratagem Translocation Science：把最多五个单位传到可见位置。
+- Stratagem Translocation Science：把最多五个单位传到可见位置。Patch 1（2026-12-11，见下方专节）加上限制：只能传到友方 Power Matrix 内。这句旧深访保留。
 - Monolith 的 Eternity Gate 可作预备队出口。
 - Scarabs 便宜、较快，可近战缠住远程。Deathmarks 狙击指挥官与精英。
 
@@ -192,9 +192,43 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 
 较后的官方深访若用字不同，AMA 页会把两种说法并排，并标日期。
 
+## Patch 1（2026-12-11）
+
+**【官方】** Steam 社区公告时间是 2026-12-11 00:26:48（香港时间）。标题是 Patch 1，正文称为全球上市一周后的第一个主要补丁。没有版本号，也没有新的单位、价格或技能数字。Deep Silver 刊出同一则，页面没有印日期或钟点。本站未实机复核。
+
+### Skirmish 与多人平衡
+
+- **Adeptus Mechanicus，Sicarian Ruststalkers（削弱）**：仍是刺客单位，但对载具与建筑较差，大量生产也更贵。降低总伤害、护甲穿透、对载具与建筑的伤害效率，并提高 Requisition 与 Power 生产成本。图鉴造价栏仍是补丁前的第三方数字。
+- **总部最大 HP（加强）**：Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全阶）。没有新的 HP 数字。建筑页的 HP 栏仍是补丁前的第三方数字。
+- **全部 Stratagem**：anticipation timer 缩短。
+- **Translocation Science**：现在只能把单位传到友方 Power Matrix 内。较早官方深访仍写最多五个单位、传到可见位置。那句保留。目的地限制是这则 2026-12-11 的说明。
+- **Gravity Pulse**：冷却加长。**Precognition**：移除 Command Point 消耗。Patch 1 没有写这两项属哪个阵营。本页不代填。
+
+### Last Stand 装备
+
+多项 Wargear 提高伤害加成，让以指挥官为主的配装更能跟偏重 Companion Units 的配装竞争。没有新数字。
+
+- Captain：Shadow Masters（Infiltrator Squads 与 Eliminator Squads 总伤害提高；远程减伤现在适用于所有有 Stealth、且不在近战距离的单位）；Armour of Whispers（指挥官总伤害提高；远程减伤的改动相同）；Cloaked Position（效果启动的 HP 门槛提高）。
+- Chaplain：Mantra of Strength 与 Angels Defiant 的伤害加成提高。
+- Chronomancer：Ingrained Superiority 伤害加成提高；Hyperphasing 进一步降低被选为目标的机会。
+- Warboss：Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta 的伤害加成提高；Brutal but Kunnin' 略增。
+
+Patch 1 没有为 Captain 或 Chaplain 写阵营。Chronomancer 与 Warboss 这两个名字，较早的官方深访已经用于 Necrons 与 Orks。
+
+### 同一则点名的修正
+
+- 大量使用 Necron Reserve 时可能出现意外错误。没有错误代码。
+- Technoarcheologist 复活后远程伤害大幅下降。
+- 下列装备效果未按说明生效：Warboss 的 Kunnin' But Brutal、Warboss 的 Armour of Brutal Kunnin'、Captain 的 Armour of Deceit、Technoarcheologist 的 Elimination At All Costs。
+
+全模式（含多人与合作）降低了输入延迟。相近 MMR 的配对在头三分钟放宽，并更快提高容差。这些写在 [Skirmish 与多人](skirmish-multiplayer.md)。Last Stand 装备亦见 [指挥官与装备](commanders-equipment.md) 与 [Last Stand（背水一战）](last-stand.md)。逐项表在 [竞技 PVP 与单位变化](competitive.md)。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
+
 ## Hotfix Update 1.0.6
 
-**【官方】** PLAION 玩家支持的 Hotfix Update 1.0.6 没有单位、价格或技能数字。官方写出的最新平衡说明仍是下面的 Hotfix 1.0.5。1.0.6 只写稳定性和多人生成漏洞。支持页没有印日期。
+**【官方】** PLAION 玩家支持的 Hotfix Update 1.0.6 没有单位、价格或技能数字。较后的官方平衡说明是上方的 Patch 1。下面的 Hotfix 1.0.5 是较早的 Skirmish／多人平衡文字。1.0.6 只写稳定性和多人生成漏洞。支持页没有印日期。
 
 来源：https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
 

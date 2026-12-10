@@ -1,6 +1,239 @@
 {
   "entries": [
     {
+      "at": "2026-12-11T00:26:48+08:00",
+      "kind": "patch",
+      "title": "Warhammer 40,000: Dawn of War IV – Patch 1",
+      "gid": "1851729137115266",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1851729137115266",
+      "changes": [
+        {
+          "unit": "Sicarian Ruststalkers",
+          "faction": "Adeptus Mechanicus",
+          "verdict": "nerf",
+          "summary": "Patch 1: still assassin units, but less effective against vehicles and structures and more costly in large numbers. Reduced overall damage, Armour Penetration, and damage effectiveness against vehicles and structures. Increased Requisition and Power production costs. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Chapter Keep",
+          "faction": "Space Marines",
+          "verdict": "buff",
+          "summary": "Patch 1: increased maximum HP. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Mega Bossbunka",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 1: increased maximum HP. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Dominus Forgeshrine",
+          "faction": "Adeptus Mechanicus",
+          "verdict": "buff",
+          "summary": "Patch 1: increased maximum HP. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Tomb Citadel (all tiers)",
+          "faction": "Necrons",
+          "verdict": "buff",
+          "summary": "Patch 1: increased maximum HP. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "All Stratagems",
+          "faction": "All Factions",
+          "verdict": "buff",
+          "summary": "Patch 1: reduced the anticipation timer duration across all Stratagems. No new duration.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Translocation Science",
+          "faction": "Necrons",
+          "verdict": "nerf",
+          "summary": "Patch 1: units can now only be teleported to locations within a friendly Power Matrix. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Gravity Pulse",
+          "faction": "Not named in Patch 1",
+          "verdict": "nerf",
+          "summary": "Patch 1: increased cooldown duration. The note does not name the faction or a new duration.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Precognition",
+          "faction": "Not named in Patch 1",
+          "verdict": "buff",
+          "summary": "Patch 1: removed Command Point cost. The note does not name the faction.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Shadow Masters",
+          "faction": "Captain (Last Stand; faction not named)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased overall damage for Infiltrator Squads and Eliminator Squads. Ranged damage reduction now applies to all units with Stealth, if they are not in melee. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Armour of Whispers",
+          "faction": "Captain (Last Stand; faction not named)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased overall Commander damage. Ranged damage reduction now applies to all units with Stealth, if they are not in melee. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Cloaked Position",
+          "faction": "Captain (Last Stand; faction not named)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased the HP threshold at which the effect activates. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Mantra of Strength",
+          "faction": "Chaplain (Last Stand; faction not named)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Angels Defiant",
+          "faction": "Chaplain (Last Stand; faction not named)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Ingrained Superiority",
+          "faction": "Chronomancer (Last Stand)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Hyperphasing",
+          "faction": "Chronomancer (Last Stand)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: further reduced the chance of being targeted. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Fight Proppa!",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Raw Strength",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Super-Kustom Mega-Blasta",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Brutal but Kunnin'",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "buff",
+          "summary": "Patch 1 Last Stand: slightly increased damage bonus. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Technoarcheologist",
+          "faction": "Adeptus Mechanicus",
+          "verdict": "unchanged",
+          "summary": "Patch 1 Last Stand: fixed significantly reduced ranged damage after the Technoarcheologist was revived. No numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Kunnin' But Brutal",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Armour of Brutal Kunnin'",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Armour of Deceit",
+          "faction": "Captain (Last Stand; faction not named)",
+          "verdict": "unchanged",
+          "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Elimination At All Costs",
+          "faction": "Technoarcheologist (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        },
+        {
+          "unit": "Necron Reserve",
+          "faction": "Necrons",
+          "verdict": "unchanged",
+          "summary": "Patch 1: fixed an unexpected error when extensively using the Necron Reserve. No error code and no numerical balance change.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+        }
+      ],
+      "highlights": {
+        "zh-Hant": [
+          "Steam 社區公告於 2026-12-11 00:26:48（香港時間）發布 Patch 1，稱為全球上市一週後的第一個主要補丁。正文沒有版本號。Deep Silver 刊出同一則，頁面沒有印日期或鐘點。",
+          "全模式（含多人與合作）改善輸入與選取，以降低輸入延遲。修正全螢幕滑鼠游標未鎖定、建造選單熱鍵在 Stratagem／Wargear／Structure 選單時失效、數字鍵盤控制組被修飾鍵影響，以及熱鍵圖示不正確。",
+          "穩定：大量使用 Necron Reserve 時可能出現意外錯誤，已修正。沒有錯誤代碼。多人：相近 MMR 的配對在頭三分鐘放寬並更快提高容差；新增排隊計時；對局結束後可用文字聊天；配對偏好會保存；打完回到 Multiplayer 或 Ranked 分頁，而不是主選單；排行榜會捲到自己；滑過玩家圖示會顯示塗裝或預設方案。",
+          "平衡沒有新數字。Sicarian Ruststalkers 仍是刺客單位，但對載具與建築較差，大量生產也更貴：降低總傷害、護甲穿透、對載具與建築的傷害效率，並提高 Requisition 與 Power 生產成本。Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全階）提高最大 HP。全部 Stratagem 縮短 anticipation timer。Translocation Science 只能傳到友方 Power Matrix 內。Gravity Pulse 加長冷卻。Precognition 移除 Command Point 消耗。公告沒有寫後兩項屬哪個派系。",
+          "Last Stand：多項 Wargear 提高傷害加成，讓以指揮官為主的配裝更能跟偏重 Companion Units 的配裝競爭。Captain 項下是 Shadow Masters、Armour of Whispers、Cloaked Position。Chaplain 項下是 Mantra of Strength、Angels Defiant。Chronomancer 項下是 Ingrained Superiority、Hyperphasing。Warboss 項下是 Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta，以及略增的 Brutal but Kunnin'。公告沒有為 Captain 或 Chaplain 寫派系。沒有新數字。",
+          "修正 Technoarcheologist 復活後遠程傷害大幅下降。下列裝備效果未按說明生效，已修正：Warboss 的 Kunnin' But Brutal 與 Armour of Brutal Kunnin'，Captain 的 Armour of Deceit，Technoarcheologist 的 Elimination At All Costs。Photo Mode 的 Orbit／Object 載入與 Focus Depth 失焦亦已修正。文末說下週再分享。本站未實機覆核。不把第三方舊冷卻或 Command Point 數字寫成補丁後數值。"
+        ],
+        "zh-Hans": [
+          "Steam 社区公告于 2026-12-11 00:26:48（香港时间）发布 Patch 1，称为全球上市一周后的第一个主要补丁。正文没有版本号。Deep Silver 刊出同一则，页面没有印日期或钟点。",
+          "全模式（含多人与合作）改善输入与选取，以降低输入延迟。修正全屏鼠标光标未锁定、建造菜单热键在 Stratagem／Wargear／Structure 菜单时失效、数字键盘控制组被修饰键影响，以及热键图标不正确。",
+          "稳定：大量使用 Necron Reserve 时可能出现意外错误，已修正。没有错误代码。多人：相近 MMR 的配对在头三分钟放宽并更快提高容差；新增排队计时；对局结束后可用文字聊天；配对偏好会保存；打完回到 Multiplayer 或 Ranked 分页，而不是主菜单；排行榜会卷到自己；滑过玩家图标会显示涂装或默认方案。",
+          "平衡没有新数字。Sicarian Ruststalkers 仍是刺客单位，但对载具与建筑较差，大量生产也更贵：降低总伤害、护甲穿透、对载具与建筑的伤害效率，并提高 Requisition 与 Power 生产成本。Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全阶）提高最大 HP。全部 Stratagem 缩短 anticipation timer。Translocation Science 只能传到友方 Power Matrix 内。Gravity Pulse 加长冷却。Precognition 移除 Command Point 消耗。公告没有写后两项属哪个阵营。",
+          "Last Stand：多项 Wargear 提高伤害加成，让以指挥官为主的配装更能跟偏重 Companion Units 的配装竞争。Captain 项下是 Shadow Masters、Armour of Whispers、Cloaked Position。Chaplain 项下是 Mantra of Strength、Angels Defiant。Chronomancer 项下是 Ingrained Superiority、Hyperphasing。Warboss 项下是 Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta，以及略增的 Brutal but Kunnin'。公告没有为 Captain 或 Chaplain 写阵营。没有新数字。",
+          "修正 Technoarcheologist 复活后远程伤害大幅下降。下列装备效果未按说明生效，已修正：Warboss 的 Kunnin' But Brutal 与 Armour of Brutal Kunnin'，Captain 的 Armour of Deceit，Technoarcheologist 的 Elimination At All Costs。Photo Mode 的 Orbit／Object 载入与 Focus Depth 失焦亦已修正。文末说下周再分享。本站未实机复核。不把第三方旧冷却或 Command Point 数字写成补丁后数值。"
+        ],
+        "en": [
+          "The Steam community announcement at 2026-12-11 00:26:48 (Hong Kong time) publishes Patch 1, called the first major patch a week after global launch. The post prints no version number. Deep Silver published the same note. That page prints no date and no clock.",
+          "Input and unit selection were improved to reduce input delay across all modes, including multiplayer and co-op. Fixes: the mouse cursor was not locked in fullscreen; the Build Menu hotkey failed while the Stratagem, Wargear, or Structure menu was selected; modifier keys could affect number-pad control groups; hotkey icons were sometimes wrong.",
+          "Stability: fixed an unexpected error when extensively using the Necron Reserve. No error code. Multiplayer: similar-MMR matchmaking starts with a wider tolerance and widens faster in the first three minutes; a queue timer was added; text chat works after a match; matchmaking preferences are saved; players return to the Multiplayer or Ranked tab instead of the Main Menu; the leaderboard scrolls to the player's entry; hovering a player icon shows their paint scheme or the default.",
+          "Balance notes give no new numbers. Sicarian Ruststalkers stay assassin units, but are less effective against vehicles and structures and cost more in large numbers: less overall damage, less Armour Penetration, less damage effectiveness against vehicles and structures, higher Requisition and Power production costs. Maximum HP increased for Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, and Tomb Citadel (all tiers). Anticipation timers are shorter on all Stratagems. Translocation Science can teleport only to a friendly Power Matrix. Gravity Pulse cooldown increased. Precognition no longer costs Command Points. The note does not name a faction for those last two.",
+          "Last Stand: damage bonuses on several Wargear items were increased so Commander-focused builds compete better with Companion Unit builds. Under Captain: Shadow Masters, Armour of Whispers, Cloaked Position. Under Chaplain: Mantra of Strength, Angels Defiant. Under Chronomancer: Ingrained Superiority, Hyperphasing. Under Warboss: Fight Proppa!, Raw Strength, Super-Kustom Mega-Blasta, and a slight increase to Brutal but Kunnin'. The note does not name a faction for Captain or Chaplain. No new numbers.",
+          "Fixed significantly reduced ranged damage after the Technoarcheologist is revived. Fixed Wargear that was not applied as described: Warboss Kunnin' But Brutal and Armour of Brutal Kunnin', Captain Armour of Deceit, Technoarcheologist Elimination At All Costs. Photo Mode Orbit/Object loading and a permanent Focus Depth blur were also fixed. The note says more information next week. This site has not checked it in-game. Third-party cooldown or Command Point figures are not written as post-patch numbers."
+        ],
+        "ja": [
+          "Steam のコミュニティ告知が 2026-12-11 00:26:48（香港時間）に Patch 1 を公開した。グローバル発売から一週間後の最初の主要パッチと呼んでいる。本文にバージョン番号はない。Deep Silver も同じ記事を載せている。その頁に日付も時刻もない。",
+          "全モード（マルチと協力を含む）で入力とユニット選択を改善し、入力遅延を下げた。フルスクリーンでマウスカーソルがロックされない問題、Stratagem／Wargear／Structure メニュー選択中に建造メニューのホットキーが効かない問題、修飾キーがテンキーのコントロールグループに影響し得る問題、ホットキーのアイコンが正しく出ない問題を修正。",
+          "安定性：Necron Reserve を多用すると予期しないエラーになり得る問題を修正。エラーコードはない。マルチ：近い MMR のマッチングは最初の 3 分で許容を広げ、より速く広げる。キュー時間の表示、試合後のテキストチャット、マッチング設定の保存、終了後はメインメニューではなく Multiplayer または Ranked タブへ戻る、リーダーボードは自分の行へスクロール、プレイヤーアイコンに合わせるとペイントまたは既定スキームを表示。",
+          "バランスに新しい数値はない。Sicarian Ruststalkers は暗殺ユニットのままだが、車両と建造物には効きにくく、大量生産は高くなる。総ダメージ、Armour Penetration、車両と建造物への効果を下げ、Requisition と Power の生産コストを上げた。Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全段階）の最大 HP を上げた。全 Stratagem の anticipation timer を短縮。Translocation Science は友軍 Power Matrix 内にしか転送できない。Gravity Pulse はクールダウン延長。Precognition は Command Point コストを削除。後の二つに勢力名はない。",
+          "Last Stand：いくつかの Wargear のダメージボーナスを上げ、指揮官中心の構成が Companion Units 中心の構成と競えるようにした。Captain は Shadow Masters、Armour of Whispers、Cloaked Position。Chaplain は Mantra of Strength、Angels Defiant。Chronomancer は Ingrained Superiority、Hyperphasing。Warboss は Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta、そして Brutal but Kunnin' をわずかに増加。Captain と Chaplain に勢力名はない。新しい数値はない。",
+          "Technoarcheologist が蘇生後に遠距離ダメージを大きく落としていた問題を修正。説明どおり適用されていなかった Wargear を修正：Warboss の Kunnin' But Brutal と Armour of Brutal Kunnin'、Captain の Armour of Deceit、Technoarcheologist の Elimination At All Costs。Photo Mode の Orbit／Object 読み込みと Focus Depth のピンぼけも修正。来週さらに知らせる、とある。本サイトは実機未確認。第三者の古いクールダウンや Command Point はパッチ後の数値にしない。"
+        ],
+        "ko": [
+          "Steam 커뮤니티 공지가 2026-12-11 00:26:48（홍콩 시간）에 Patch 1을 올렸다. 글로벌 출시 일주일 뒤의 첫 주요 패치라고 부른다. 본문에 버전 번호는 없다. Deep Silver도 같은 글을 실었다. 그 페이지에는 날짜와 시각이 없다.",
+          "모든 모드（멀티와 협동 포함）에서 입력과 유닛 선택을 고쳐 입력 지연을 낮췄다. 전체 화면에서 마우스 커서가 잠기지 않던 문제, Stratagem／Wargear／Structure 메뉴가 선택된 동안 건설 메뉴 단축키가 안 되던 문제, 수정자 키가 숫자 패드 컨트롤 그룹에 영향을 주던 문제, 단축키 아이콘이 잘못 나오던 문제를 고쳤다.",
+          "안정성: Necron Reserve를 많이 쓸 때 날 수 있는 예기치 않은 오류를 고쳤다. 오류 코드는 없다. 멀티: 비슷한 MMR은 처음 3분 동안 허용 범위를 넓히고 더 빨리 넓힌다. 대기 시간 표시, 경기 후 문자 채팅, 매치메이킹 설정 저장, 종료 후 메인 메뉴가 아니라 Multiplayer 또는 Ranked 탭으로 복귀, 리더보드는 자신의 항목으로 스크롤, 플레이어 아이콘에 올리면 도색 또는 기본 스킴 표시.",
+          "밸런스에 새 수치는 없다. Sicarian Ruststalkers는 암살 유닛으로 남지만 차량과 건물에는 덜 세고, 대량 생산은 더 비싸다. 전체 피해, Armour Penetration, 차량·건물 효율을 낮추고 Requisition과 Power 생산 비용을 올렸다. Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, Tomb Citadel（모든 단계）의 최대 HP를 올렸다. 모든 Stratagem의 anticipation timer를 줄였다. Translocation Science는 아군 Power Matrix 안으로만 순간이동한다. Gravity Pulse는 재사용 대기시간이 늘었다. Precognition은 Command Point 비용이 없어졌다. 뒤의 둘은 진영이 적혀 있지 않다.",
+          "Last Stand: 여러 Wargear의 피해 보너스를 올려, 커맨더 중심 구성이 Companion Units 중심 구성과 경쟁하게 했다. Captain은 Shadow Masters, Armour of Whispers, Cloaked Position. Chaplain은 Mantra of Strength, Angels Defiant. Chronomancer는 Ingrained Superiority, Hyperphasing. Warboss는 Fight Proppa!, Raw Strength, Super-Kustom Mega-Blasta, 그리고 Brutal but Kunnin'를 조금 올렸다. Captain과 Chaplain의 진영은 없다. 새 수치는 없다.",
+          "Technoarcheologist가 부활 뒤 원거리 피해가 크게 줄던 문제를 고쳤다. 설명대로 적용되지 않던 Wargear를 고쳤다. Warboss의 Kunnin' But Brutal과 Armour of Brutal Kunnin', Captain의 Armour of Deceit, Technoarcheologist의 Elimination At All Costs. Photo Mode의 Orbit／Object 불러오기와 Focus Depth 초점 고정도 수정했다. 다음 주에 더 알리겠다고 했다. 이 사이트는 실기 확인을 하지 않았다. 제3자의 옛 재사용 대기시간이나 Command Point를 패치 후 수치로 쓰지 않는다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-08T23:59:00+08:00",
       "at_precision": "date",
       "kind": "patch",

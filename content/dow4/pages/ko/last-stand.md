@@ -2,7 +2,7 @@
 locale: ko
 slug: last-stand
 title: 라스트 스탠드（Last Stand）
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 라스트 스탠드（Last Stand）
@@ -49,6 +49,24 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 출처: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1（2026-12-11）
+
+**【공식】** Steam 커뮤니티 공지가 2026-12-11 00:26:48（홍콩 시간）에 Patch 1을 올렸다. Last Stand 밸런스는 이 글의 일부다. 여러 Wargear의 피해 보너스를 올려, 커맨더 중심 구성이 Companion Units 중심 구성과 경쟁하게 했다. 새 수치도 버전 번호도 없다. Deep Silver 페이지에는 날짜와 시각이 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+- Captain（공지에 진영 없음）: Shadow Masters는 Infiltrator Squads와 Eliminator Squads의 전체 피해를 올리고, 원거리 피해 감소를 근접 거리가 아닌 Stealth 유닛 전체에 적용한다. Armour of Whispers는 커맨더 전체 피해를 올리고, 감소 변경은 같다. Cloaked Position은 효과가 켜지는 HP 기준을 올린다.
+- Chaplain（공지에 진영 없음）: Mantra of Strength와 Angels Defiant의 피해 보너스가 올랐다.
+- Chronomancer: Ingrained Superiority 피해 보너스가 올랐다. Hyperphasing은 대상으로 잡힐 확률을 더 낮춘다.
+- Warboss: Fight Proppa!, Raw Strength, Super-Kustom Mega-Blasta의 피해 보너스가 올랐다. Brutal but Kunnin'는 조금 올랐다.
+- Technoarcheologist가 부활 뒤 원거리 피해가 크게 줄던 문제를 고쳤다.
+- 설명대로 적용되지 않던 장비를 고쳤다. Warboss의 Kunnin' But Brutal과 Armour of Brutal Kunnin', Captain의 Armour of Deceit, Technoarcheologist의 Elimination At All Costs.
+
+이 글은 제3자가 말한 Adeptus Mechanicus 유닛과 커맨더 스킬이 갑자기 피해를 전혀 주지 못하는 제보를 적지 않았다. 그 제보는 아직 수정됐다고 표시하지 않는다. 부활 후 원거리 피해는 더 좁은 별개 항목이다.
+
+장비 설명은 [커맨더와 장비](commanders-equipment.md).
+
+출처: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

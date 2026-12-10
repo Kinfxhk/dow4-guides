@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Last Stand
@@ -49,6 +49,24 @@ https://game.wiki/dawn-of-war-4/last-stand
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 1（2026-12-11）
+
+**【公式】** Steam のコミュニティ告知が 2026-12-11 00:26:48（香港時間）に Patch 1 を公開した。Last Stand のバランスはこの告知の一部。いくつかの Wargear のダメージボーナスを上げ、指揮官中心の構成が Companion Units 中心の構成と競えるようにした。新しい数値もバージョン番号もない。Deep Silver の頁に日付も時刻もない。本サイトは実機未確認。
+
+- Captain（告知に勢力名はない）：Shadow Masters は Infiltrator Squads と Eliminator Squads の総ダメージを上げ、遠距離ダメージ軽減を、近接距離にいない Stealth 持ちユニット全体に適用する。Armour of Whispers は指揮官の総ダメージを上げ、軽減の変更は同じ。Cloaked Position は効果起動の HP 閾値を上げる。
+- Chaplain（告知に勢力名はない）：Mantra of Strength と Angels Defiant のダメージボーナスが増加。
+- Chronomancer：Ingrained Superiority のダメージボーナスが増加。Hyperphasing は標的になる確率をさらに下げる。
+- Warboss：Fight Proppa!、Raw Strength、Super-Kustom Mega-Blasta のダメージボーナスが増加。Brutal but Kunnin' はわずかに増加。
+- Technoarcheologist が蘇生後に遠距離ダメージを大きく落としていた問題を修正。
+- 説明どおり適用されていなかった装備を修正：Warboss の Kunnin' But Brutal と Armour of Brutal Kunnin'、Captain の Armour of Deceit、Technoarcheologist の Elimination At All Costs。
+
+この告知は、第三者の Adeptus Mechanicus 全軍と指揮官アビリティが突然無ダメージになる報告を書いていない。その報告はまだ修正済みにしない。蘇生後の遠距離ダメージは、別の狭い項目。
+
+装備の詳細は [指揮官と装備](commanders-equipment.md)。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Hotfix Update 1.0.5
 

@@ -1,6 +1,214 @@
 {
   "rows": [
     {
+      "unit": "Sicarian Ruststalkers",
+      "faction": "Adeptus Mechanicus",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 1: still assassin units, but less effective against vehicles and structures and more costly in large numbers. Reduced overall damage, Armour Penetration, and damage effectiveness against vehicles and structures. Increased Requisition and Power production costs. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Chapter Keep",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1: increased maximum HP. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Mega Bossbunka",
+      "faction": "Orks",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1: increased maximum HP. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Dominus Forgeshrine",
+      "faction": "Adeptus Mechanicus",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1: increased maximum HP. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Tomb Citadel (all tiers)",
+      "faction": "Necrons",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1: increased maximum HP. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "All Stratagems",
+      "faction": "All Factions",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1: reduced the anticipation timer duration across all Stratagems. No new duration.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Translocation Science",
+      "faction": "Necrons",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 1: units can now only be teleported to locations within a friendly Power Matrix. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Gravity Pulse",
+      "faction": "Not named in Patch 1",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 1: increased cooldown duration. The note does not name the faction or a new duration.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Precognition",
+      "faction": "Not named in Patch 1",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1: removed Command Point cost. The note does not name the faction.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Shadow Masters",
+      "faction": "Captain (Last Stand; faction not named)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased overall damage for Infiltrator Squads and Eliminator Squads. Ranged damage reduction now applies to all units with Stealth, if they are not in melee. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Armour of Whispers",
+      "faction": "Captain (Last Stand; faction not named)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased overall Commander damage. Ranged damage reduction now applies to all units with Stealth, if they are not in melee. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Cloaked Position",
+      "faction": "Captain (Last Stand; faction not named)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased the HP threshold at which the effect activates. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Mantra of Strength",
+      "faction": "Chaplain (Last Stand; faction not named)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Angels Defiant",
+      "faction": "Chaplain (Last Stand; faction not named)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Ingrained Superiority",
+      "faction": "Chronomancer (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Hyperphasing",
+      "faction": "Chronomancer (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: further reduced the chance of being targeted. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Fight Proppa!",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Raw Strength",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Super-Kustom Mega-Blasta",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Brutal but Kunnin'",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "buff",
+      "summary": "Patch 1 Last Stand: slightly increased damage bonus. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Technoarcheologist",
+      "faction": "Adeptus Mechanicus",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 1 Last Stand: fixed significantly reduced ranged damage after the Technoarcheologist was revived. No numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Kunnin' But Brutal",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Armour of Brutal Kunnin'",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Armour of Deceit",
+      "faction": "Captain (Last Stand; faction not named)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Elimination At All Costs",
+      "faction": "Technoarcheologist (Last Stand)",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 1 Last Stand: fixed a Wargear effect that was not applied as described. No numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
+      "unit": "Necron Reserve",
+      "faction": "Necrons",
+      "patch_at": "2026-12-11T00:26:48+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 1: fixed an unexpected error when extensively using the Necron Reserve. No error code and no numerical balance change.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+    },
+    {
       "unit": "Commanders (All Factions)",
       "faction": "All Factions",
       "patch_at": "2026-12-05T00:33:35+08:00",
