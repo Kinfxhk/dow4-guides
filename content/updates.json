@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-11T16:00:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增四則：WikiTactics 的 Patch 1 解包數字（官方沒有公布，不收入單位變化表）、Power Source 任務不完成與未複測的跳過步驟、太空陸戰隊後期工具提示被蓋掉，以及等級還在但 Ork 戰役任務被重置。都不寫成已確認解法。",
+        "zh-Hans": "待核实清单新增四则：WikiTactics 的 Patch 1 解包数字（官方没有公布，不收入单位变化表）、Power Source 任务不完成与未复测的跳过步骤、星际战士后期工具提示被盖掉，以及等级还在但 Ork 战役任务被重置。都不写成已确认解法。",
+        "en": "Added four unconfirmed inbox items: WikiTactics Patch 1 file-diff figures (not in the official note, not entered in the unit-changes table), a Power Source mission that does not complete plus an unretested skip sequence, later Space Marine tooltips being overwritten, and an Ork campaign whose missions reset while the level remained. None is written as a confirmed fix.",
+        "ja": "未確認リストに 4 件を追加した。WikiTactics の Patch 1 ファイル比較の数値（公式は未公表、ユニット変化表には入れない）、完了しない Power Source 任務と未再検証のスキップ手順、後半 Space Marine 任務でツールチップが上書きされる件、レベルは残るが Ork キャンペーンの任務がリセットされた件。いずれも確定対処にはしない。",
+        "ko": "미확인 목록에 네 건을 추가했다. WikiTactics의 Patch 1 파일 비교 수치(공식은 공개하지 않았고 유닛 변화 표에 넣지 않음), 완료되지 않는 Power Source 임무와 재확인되지 않은 건너뛰기 절차, 후반 Space Marine 임무의 도구 설명이 덮이는 건, 레벨은 남고 Ork 캠페인 임무가 초기화된 건. 어느 것도 확정 해결책으로 쓰지 않는다."
+      }
+    },
+    {
       "at": "2026-12-11T09:03:00+08:00",
       "category": "reference",
       "slug": "reviews",
