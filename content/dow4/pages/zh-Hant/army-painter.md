@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: army-painter
 title: Army Painter
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Army Painter
@@ -46,6 +46,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 **【官方】** Launch Changelog（2026-12-01，香港時間）新增 Ctrl+C 與 Ctrl+V，用來把所選 3D 模型部件的樣式複製到另一個部件，並改進部件選擇與視覺一致性。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 閒置動畫
 
 **【官方】** 首個 Hotfix 公告把「在 Painter 暫停閒置動畫」列為後續修復，目標在 12 月 3 日全球上市前部署。它不在該則 Hotfix 已上線的清單裡。已上線的是 Last Stand 穩定、多人大廳效能、Steam Cloud 存檔、伺服器穩定。見 [開發者日誌與專訪](dev-diaries.md)。
 

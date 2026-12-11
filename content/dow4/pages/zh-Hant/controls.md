@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: controls
 title: 操作與熱鍵
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # 操作與熱鍵
@@ -70,6 +70,21 @@ updated: 2026-12-06
 **【官方】** Steam 的 Launch Changelog（2026-12-01，香港時間）確認新增生產（建築、單位）、升級、研究與 Stratagem 熱鍵，並可用 Tab 鍵選擇單位。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Patch 1（2026-12-11）
+
+**【官方】** Steam 社區公告時間是 2026-12-11 00:26:48（香港時間）。標題是 Patch 1，稱為全球上市一週後的第一個主要補丁。沒有版本號。Deep Silver 同文頁沒有印日期或鐘點。本站未實機覆核。
+
+- 全模式（含多人與合作）改善輸入與單位選取，以降低輸入延遲。
+- 修正全螢幕時滑鼠游標未正確鎖定。
+- 修正建造選單熱鍵在 Stratagem、Wargear 或 Structure 選單選中時失效。
+- 修正修飾鍵可能影響數字鍵盤控制組。
+- 修正熱鍵圖示有時不正確。
+
+以上不是本頁下方社群回報的同一句。公告沒有寫雙螢幕、自訂「標準」熱鍵仍鎖在 `I`、`O`、`P`、`[`、`]`，或數字鍵 `0–9` 編隊疊加而非取代。那些回報仍是尚未確認。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## 官方概念與第三方評測補充
 

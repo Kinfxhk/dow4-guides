@@ -2285,8 +2285,8 @@
         "zh-Hant": "星際戰士核心萬用步兵，可升級爆彈武器與手榴彈。",
         "zh-Hans": "星际战士核心万用步兵，可升级爆弹武器与手榴弹。",
         "en": "Core all-purpose line infantry with bolter upgrades and grenades.",
-        "ja": "Core all-purpose line infantry with bolter upgrades and grenades.",
-        "ko": "Core all-purpose line infantry with bolter upgrades and grenades."
+        "ja": "bolter の強化とグレネードを持つ、主力の万能戦列歩兵。",
+        "ko": "핵심 만능 전열 보병. bolter 업그레이드와 수류탄이 있다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2314,8 +2314,8 @@
         "zh-Hant": "單價高，適合用重武器或群體火力消耗其人數。",
         "zh-Hans": "单价高，适合用重武器或群体火力消耗其人数。",
         "en": "Expensive per squad; punish with heavy anti-infantry fire or force retreats.",
-        "ja": "Expensive per squad; punish with heavy anti-infantry fire or force retreats.",
-        "ko": "Expensive per squad; punish with heavy anti-infantry fire or force retreats."
+        "ja": "分隊あたりのコストが高い。重い対歩兵火力で叩くか、退却させる。",
+        "ko": "분대 단가가 비싸다. 대보병 중화력으로 치거나 후퇴시킨다."
       },
       "appearances": [
         {
@@ -2366,8 +2366,8 @@
         "zh-Hant": "高血量近戰步兵，可裝備跳躍背包切入後排。",
         "zh-Hans": "高血量近战步兵，可装备跳跃背包切入后排。",
         "en": "Durable melee infantry able to equip Jump Packs for backline dives.",
-        "ja": "Durable melee infantry able to equip Jump Packs for backline dives.",
-        "ko": "Durable melee infantry able to equip Jump Packs for backline dives."
+        "ja": "耐久の高い近接歩兵。Jump Packs を装備して後方へ切り込める。",
+        "ko": "튼튼한 근접 보병. Jump Pack을 달면 후방으로 파고든다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2395,8 +2395,8 @@
         "zh-Hant": "利用反步兵火力風箏或用近戰菁英正面反打。",
         "zh-Hans": "利用反步兵火力风筝或用近战菁英正面反打。",
         "en": "Kite before Jump Packs or counter with heavy melee elites.",
-        "ja": "Kite before Jump Packs or counter with heavy melee elites.",
-        "ko": "Kite before Jump Packs or counter with heavy melee elites."
+        "ja": "Jump Packs の前に引き離して撃つか、重い近接精鋭で受ける。",
+        "ko": "Jump Pack 전에는 거리를 벌려 소모하고, 아니면 무거운 근접 정예로 맞선다."
       },
       "appearances": [
         {
@@ -2447,8 +2447,8 @@
         "zh-Hant": "兵營唯一需要電力的前中期反步兵重型機甲。",
         "zh-Hans": "兵营唯一需要电力的前中期反步兵重型机甲。",
         "en": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power.",
-        "ja": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power.",
-        "ko": "Early-to-midgame anti-infantry walker; the only Chapel Barracks unit requiring Power."
+        "ja": "序盤から中盤の対歩兵ウォーカー。Power を要する唯一の Chapel Barracks ユニット。",
+        "ko": "초중반 대보병 워커. Chapel Barracks 유닛 가운데 Power가 필요한 것은 이것뿐이다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2476,8 +2476,8 @@
         "zh-Hant": "使用反裝甲步兵或破甲武器集中擊毀。",
         "zh-Hans": "使用反装甲步兵或破甲武器集中击毁。",
         "en": "Focus down with dedicated anti-armour infantry or walkers.",
-        "ja": "Focus down with dedicated anti-armour infantry or walkers.",
-        "ko": "Focus down with dedicated anti-armour infantry or walkers."
+        "ja": "対装甲専門の歩兵かウォーカーで集中砲火する。",
+        "ko": "대차량 전문 보병이나 워커로 집중해서 부순다."
       },
       "appearances": [
         {
@@ -2528,8 +2528,8 @@
         "zh-Hant": "配備風暴護盾的頂級近戰抗線菁英（50% 無敵豁免）。",
         "zh-Hans": "配备风暴护盾的顶级近战抗线菁英（50% 无敌豁免）。",
         "en": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save.",
-        "ja": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save.",
-        "ko": "Top-tier melee veterans with Storm Shields and a 50% invulnerable save."
+        "ja": "最上位の近接古参。Storm Shields と 50% の invulnerable save を持つ。",
+        "ko": "Storm Shields와 50% 무적 세이브가 있는 최상급 근접 베테랑."
       },
       "abilities": {
         "zh-Hant": [
@@ -2557,8 +2557,8 @@
         "zh-Hant": "避免讓遠程主力被近身，集中高爆發或範圍傷害清除。",
         "zh-Hans": "避免让远程主力被近身，集中高爆发或范围伤害清除。",
         "en": "Keep ranged lines screened and focus with heavy burst or AOE.",
-        "ja": "Keep ranged lines screened and focus with heavy burst or AOE.",
-        "ko": "Keep ranged lines screened and focus with heavy burst or AOE."
+        "ja": "遠隔戦列の前に盾を置き、重い瞬発か範囲攻撃で集中砲火する。",
+        "ko": "원거리 전열을 가리고, 강한 순간 화력이나 광역으로 집중한다."
       },
       "appearances": [
         {
@@ -2609,8 +2609,8 @@
         "zh-Hant": "星際戰士最強反裝甲步兵，專殺載具與超重巨獸。 官方 Hotfix 1.0.5 已下調此單位的預備隊生產成本，但未公布新數字；造價欄仍是熱修前的第三方數字。",
         "zh-Hans": "星际战士最强反装甲步兵，专杀载具与超重巨兽。 官方 Hotfix 1.0.5 已下调此单位的预备队生产成本，但未公布新数字；造价栏仍是热修前的第三方数字。",
         "en": "Highest anti-armour damage infantry in the Space Marine roster. Official Hotfix 1.0.5 reduced this unit's Reserve production cost by an unpublished amount; the cost field is still the pre-hotfix third-party figure.",
-        "ja": "Highest anti-armour damage infantry in the Space Marine roster. 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
-        "ko": "Highest anti-armour damage infantry in the Space Marine roster. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
+        "ja": "Space Marines で対装甲ダメージが最も高い歩兵。 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
+        "ko": "스페이스 마린에서 대차량 피해가 가장 높은 보병. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2638,8 +2638,8 @@
         "zh-Hant": "小隊僅 3 人且機動偏慢，用反步兵或近戰刺客貼身壓制。",
         "zh-Hans": "小队仅 3 人且机动偏慢，用反步兵或近战刺客贴身压制。",
         "en": "Only 3 models and slow; tie up in melee or focus with anti-infantry.",
-        "ja": "Only 3 models and slow; tie up in melee or focus with anti-infantry.",
-        "ko": "Only 3 models and slow; tie up in melee or focus with anti-infantry."
+        "ja": "3 体だけで遅い。近接拘束するか、対歩兵で集中砲火する。",
+        "ko": "3명뿐이고 느리다. 근접으로 묶거나 대보병으로 집중한다."
       },
       "appearances": [
         {
@@ -2690,8 +2690,8 @@
         "zh-Hant": "重裝菁英步兵，兼顧抗線與重火力深打。 官方 Hotfix 1.0.5 已下調此單位的預備隊生產成本，但未公布新數字；造價欄仍是熱修前的第三方數字。",
         "zh-Hans": "重装菁英步兵，兼顾抗线与重火力深打。 官方 Hotfix 1.0.5 已下调此单位的预备队生产成本，但未公布新数字；造价栏仍是热修前的第三方数字。",
         "en": "Heavily armoured elite infantry excelling at deep-strike pressure. Official Hotfix 1.0.5 reduced this unit's Reserve production cost by an unpublished amount; the cost field is still the pre-hotfix third-party figure.",
-        "ja": "Heavily armoured elite infantry excelling at deep-strike pressure. 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
-        "ko": "Heavily armoured elite infantry excelling at deep-strike pressure. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
+        "ja": "重装甲の精鋭歩兵。降下して圧力をかけることに優れる。 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
+        "ko": "후방 강습 압박에 강한 중장갑 정예 보병. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2719,8 +2719,8 @@
         "zh-Hant": "使用高穿甲（AP）反重甲武器並拉開距離消耗。",
         "zh-Hans": "使用高穿甲（AP）反重甲武器并拉开距离消耗。",
         "en": "Bring high-AP weapons and kite their slower movement.",
-        "ja": "Bring high-AP weapons and kite their slower movement.",
-        "ko": "Bring high-AP weapons and kite their slower movement."
+        "ja": "高い Armour Penetration の武器を持ち、遅い動きを引き離して撃つ。",
+        "ko": "Armour Penetration이 높은 무기로 상대하고, 느린 이동은 거리를 벌려 소모한다."
       },
       "appearances": [
         {
@@ -2771,8 +2771,8 @@
         "zh-Hant": "全能重型無畏步行機甲，可由軌道儲備空投進場。 官方 Hotfix 1.0.5 已下調此單位的預備隊生產成本，但未公布新數字；造價欄仍是熱修前的第三方數字。",
         "zh-Hans": "全能重型无畏步行机甲，可由轨道储备空投进场。 官方 Hotfix 1.0.5 已下调此单位的预备队生产成本，但未公布新数字；造价栏仍是热修前的第三方数字。",
         "en": "All-purpose heavy walker deployable from orbital reserves. Official Hotfix 1.0.5 reduced this unit's Reserve production cost by an unpublished amount; the cost field is still the pre-hotfix third-party figure.",
-        "ja": "All-purpose heavy walker deployable from orbital reserves. 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
-        "ko": "All-purpose heavy walker deployable from orbital reserves. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
+        "ja": "万能の重ウォーカー。軌道上の Reserve から展開できる。 公式 Hotfix 1.0.5 でこのユニットの Reserve 生産コストは下がったが、新しい数値は未公表。コスト欄はホットフィックス前の第三者数値のまま。",
+        "ko": "궤도 Reserve에서 강하할 수 있는 만능 중워커. 공식 Hotfix 1.0.5에서 이 유닛의 Reserve 생산 비용이 내려갔지만 새 수치는 공개되지 않았다. 비용 칸은 핫픽스 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2800,8 +2800,8 @@
         "zh-Hant": "消耗大量電力，優先以反甲火力集火擊破。",
         "zh-Hans": "消耗大量电力，优先以反甲火力集火击破。",
         "en": "High Power investment; counter with dedicated anti-armour.",
-        "ja": "High Power investment; counter with dedicated anti-armour.",
-        "ko": "High Power investment; counter with dedicated anti-armour."
+        "ja": "Power を多く要する。対装甲専門で受ける。",
+        "ko": "Power 투자가 크다. 대차량 전문 유닛으로 맞선다."
       },
       "appearances": [
         {
@@ -2852,8 +2852,8 @@
         "zh-Hant": "極高速突擊摩托車小隊，搶點與切後排首選。",
         "zh-Hans": "极高速突击摩托车小队，抢点与切后排首选。",
         "en": "Ultra-fast melee bikes prized for raiding and flanking.",
-        "ja": "Ultra-fast melee bikes prized for raiding and flanking.",
-        "ko": "Ultra-fast melee bikes prized for raiding and flanking."
+        "ja": "襲撃と側面回り向けの、極速の近接バイク。",
+        "ko": "매우 빠른 근접 바이크. 기습과 측면이 강점이다."
       },
       "abilities": {
         "zh-Hant": [
@@ -2881,8 +2881,8 @@
         "zh-Hant": "設防反裝甲單位或以重型近戰截擊其衝鋒路線。",
         "zh-Hans": "设防反装甲单位或以重型近战截击其冲锋路线。",
         "en": "Screen flanks with anti-armour or heavy melee counters.",
-        "ja": "Screen flanks with anti-armour or heavy melee counters.",
-        "ko": "Screen flanks with anti-armour or heavy melee counters."
+        "ja": "側面に対装甲か重い近接の受けを置く。",
+        "ko": "측면을 대차량이나 무거운 근접으로 가린다."
       },
       "appearances": [
         {
@@ -2933,8 +2933,8 @@
         "zh-Hant": "重型反步兵戰車，專治獸人與護教軍海兵。",
         "zh-Hans": "重型反步兵战车，专治兽人与护教军海兵。",
         "en": "Heavy anti-infantry tank built to shred infantry swarms.",
-        "ja": "Heavy anti-infantry tank built to shred infantry swarms.",
-        "ko": "Heavy anti-infantry tank built to shred infantry swarms."
+        "ja": "歩兵の群れを削る、重い対歩兵戦車。",
+        "ko": "보병 물량을 찢도록 만든 중형 대보병 탱크."
       },
       "abilities": {
         "zh-Hant": [
@@ -2962,8 +2962,8 @@
         "zh-Hant": "對重甲坦克較弱，派反甲載具或破甲步兵迎擊。",
         "zh-Hans": "对重甲坦克较弱，派反甲载具或破甲步兵迎击。",
         "en": "Counter with anti-armour walkers or heavy tanks.",
-        "ja": "Counter with anti-armour walkers or heavy tanks.",
-        "ko": "Counter with anti-armour walkers or heavy tanks."
+        "ja": "対装甲ウォーカーか重戦車で受ける。",
+        "ko": "대차량 워커나 중전차로 맞선다."
       },
       "appearances": [
         {
@@ -3014,8 +3014,8 @@
         "zh-Hant": "星際戰士最昂貴的超重型主戰載具（9500 HP）。",
         "zh-Hans": "星际战士最昂贵的超重型主战载具（9500 HP）。",
         "en": "Space Marine super-heavy main battle tank with 9500 HP.",
-        "ja": "Space Marine super-heavy main battle tank with 9500 HP.",
-        "ko": "Space Marine super-heavy main battle tank with 9500 HP."
+        "ja": "9500 HP の Space Marine 超重主力戦車。",
+        "ko": "9500 HP의 스페이스 마린 초중 주력 탱크."
       },
       "abilities": {
         "zh-Hant": [
@@ -3043,8 +3043,8 @@
         "zh-Hant": "前期切斷星際戰士電力點防止成型，後期集結多組反甲單位圍剿。",
         "zh-Hans": "前期切断星际战士电力点防止成型，后期集结多组反甲单位围剿。",
         "en": "Deny Power points early; focus fire with multiple anti-armour units late.",
-        "ja": "Deny Power points early; focus fire with multiple anti-armour units late.",
-        "ko": "Deny Power points early; focus fire with multiple anti-armour units late."
+        "ja": "序盤に Power の資源点を断つ。終盤は複数の対装甲で集中砲火する。",
+        "ko": "초반에 Power 지점을 끊고, 후반에는 대차량 여러 기로 집중 사격한다."
       },
       "appearances": [
         {
@@ -3095,8 +3095,8 @@
         "zh-Hant": "古茲卡塔的史奎格龍騎乘型指揮官，高機動強突擊。",
         "zh-Hans": "古兹卡塔的史奎格龙骑乘型指挥官，高机动强突击。",
         "en": "Mounted Guzcutta commander form with high speed and devastating melee charge.",
-        "ja": "Mounted Guzcutta commander form with high speed and devastating melee charge.",
-        "ko": "Mounted Guzcutta commander form with high speed and devastating melee charge."
+        "ja": "高速で、近接チャージが非常に強い、騎乗の Guzcutta 指揮官形態。",
+        "ko": "Guzcutta의 탑승 지휘관 형태. 빠르고, 근접 돌격이 파괴적이다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3124,8 +3124,8 @@
         "zh-Hant": "集火高穿甲遠程在其衝臉前削血，避免讓脆皮後排落單。",
         "zh-Hans": "集火高穿甲远程在其冲脸前削血，避免让脆皮后排落单。",
         "en": "Focus with high-AP fire on approach and guard ranged backlines.",
-        "ja": "Focus with high-AP fire on approach and guard ranged backlines.",
-        "ko": "Focus with high-AP fire on approach and guard ranged backlines."
+        "ja": "接近中に高い Armour Penetration で集中砲火し、遠隔の後方を守る。",
+        "ko": "다가오는 동안 Armour Penetration이 높은 사격으로 집중하고, 원거리 후방을 지킨다."
       },
       "appearances": [
         {
@@ -3176,8 +3176,8 @@
         "zh-Hant": "全遊戲最便宜（50 Req）的建築、探圖與搶點工具人。",
         "zh-Hans": "全游戏最便宜（50 Req）的建筑、探图与抢点工具人。",
         "en": "Cheapest unit in the game (50 Req) for scouting, capping, and building.",
-        "ja": "Cheapest unit in the game (50 Req) for scouting, capping, and building.",
-        "ko": "Cheapest unit in the game (50 Req) for scouting, capping, and building."
+        "ja": "ゲーム最安（50 Req）。偵察、確保、建設用。",
+        "ko": "게임에서 가장 싸다(50 Req). 정찰하고, 점령하고, 건설한다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3205,8 +3205,8 @@
         "zh-Hant": "極度脆皮，任何偵察單位即可輕鬆清剿阻斷獸人經濟。",
         "zh-Hans": "极度脆皮，任何侦察单位即可轻松清剿阻断兽人经济。",
         "en": "Very fragile; harass early with scouts to stall Ork map control.",
-        "ja": "Very fragile; harass early with scouts to stall Ork map control.",
-        "ko": "Very fragile; harass early with scouts to stall Ork map control."
+        "ja": "非常に脆い。序盤に偵察で攪乱し、Ork のマップ支配を遅らせる。",
+        "ko": "매우 약하다. 정찰 유닛으로 초반에 괴롭혀, 오크의 맵 장악을 늦춘다."
       },
       "appearances": [
         {
@@ -3257,8 +3257,8 @@
         "zh-Hant": "廉價遠程人海步兵，滿 Waaagh! 時免費生產。",
         "zh-Hans": "廉价远程人海步兵，满 Waaagh! 时免费生产。",
         "en": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!.",
-        "ja": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!.",
-        "ko": "Cheap ranged swarm infantry; free to produce at maximum Waaagh!."
+        "ja": "安い遠隔の群れ歩兵。Waaagh! が最大のとき無料で生産できる。",
+        "ko": "싼 원거리 물량 보병. Waaagh!가 최대일 때 생산이 무료다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3286,8 +3286,8 @@
         "zh-Hant": "單兵火力偏弱，用重型反步兵戰車或範圍傷害清理。",
         "zh-Hans": "单兵火力偏弱，用重型反步兵战车或范围伤害清理。",
         "en": "Weak individually; shred with anti-infantry vehicles or AOE.",
-        "ja": "Weak individually; shred with anti-infantry vehicles or AOE.",
-        "ko": "Weak individually; shred with anti-infantry vehicles or AOE."
+        "ja": "単体は弱い。対歩兵車両か範囲攻撃で削る。",
+        "ko": "개체는 약하다. 대보병 차량이나 광역으로 찢는다."
       },
       "appearances": [
         {
@@ -3338,8 +3338,8 @@
         "zh-Hant": "廉價近戰人海主力，滿 Waaagh! 時免費生產。",
         "zh-Hans": "廉价近战人海主力，满 Waaagh! 时免费生产。",
         "en": "Cheap melee swarm backbone; free to produce at maximum Waaagh!.",
-        "ja": "Cheap melee swarm backbone; free to produce at maximum Waaagh!.",
-        "ko": "Cheap melee swarm backbone; free to produce at maximum Waaagh!."
+        "ja": "安い近接の群れの主軸。Waaagh! が最大のとき無料で生産できる。",
+        "ko": "싼 근접 물량 주력. Waaagh!가 최대일 때 생산이 무료다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3367,8 +3367,8 @@
         "zh-Hant": "保持陣型火力集火或以重甲近戰菁英正面壓制。",
         "zh-Hans": "保持阵型火力集火或以重甲近战菁英正面压制。",
         "en": "Use concentrated anti-infantry fire or elite melee blockers.",
-        "ja": "Use concentrated anti-infantry fire or elite melee blockers.",
-        "ko": "Use concentrated anti-infantry fire or elite melee blockers."
+        "ja": "集中した対歩兵火力か、精鋭近接の受けで止める。",
+        "ko": "대보병 사격을 모으거나, 정예 근접으로 막는다."
       },
       "appearances": [
         {
@@ -3419,8 +3419,8 @@
         "zh-Hant": "10 人火箭背包跳躍步兵，高血量突襲後排。",
         "zh-Hans": "10 人火箭背包跳跃步兵，高血量突袭后排。",
         "en": "10-model jump-pack infantry for fast backline disruption.",
-        "ja": "10-model jump-pack infantry for fast backline disruption.",
-        "ko": "10-model jump-pack infantry for fast backline disruption."
+        "ja": "後方を素早く攪乱する、10 体の Jump Pack 歩兵。",
+        "ko": "후방을 빠르게 교란하는 10명 Jump Pack 보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -3448,8 +3448,8 @@
         "zh-Hant": "保留近戰反制單位或防空／反步兵砲台護衛後排。",
         "zh-Hans": "保留近战反制单位或防空／反步兵炮台护卫后排。",
         "en": "Guard backlines with melee screens or anti-infantry fire.",
-        "ja": "Guard backlines with melee screens or anti-infantry fire.",
-        "ko": "Guard backlines with melee screens or anti-infantry fire."
+        "ja": "後方は近接の前衛か対歩兵火力で守る。",
+        "ko": "근접 엄호나 대보병 사격으로 후방을 지킨다."
       },
       "appearances": [
         {
@@ -3500,8 +3500,8 @@
         "zh-Hant": "獸人重型遠程反裝甲步兵，提供珍貴破甲火力。",
         "zh-Hans": "兽人重型远程反装甲步兵，提供珍贵破甲火力。",
         "en": "Heavy anti-armour ranged infantry supplying Ork fire support.",
-        "ja": "Heavy anti-armour ranged infantry supplying Ork fire support.",
-        "ko": "Heavy anti-armour ranged infantry supplying Ork fire support."
+        "ja": "Ork の火力支援になる、重い対装甲の遠隔歩兵。",
+        "ko": "오크 화력 지원을 맡는 중형 대차량 원거리 보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -3529,8 +3529,8 @@
         "zh-Hant": "近戰貼身即可大幅壓制其遠程輸出。",
         "zh-Hans": "近战贴身即可大幅压制其远程输出。",
         "en": "Dive into melee to shut down their heavy shooting.",
-        "ja": "Dive into melee to shut down their heavy shooting.",
-        "ko": "Dive into melee to shut down their heavy shooting."
+        "ja": "近接に切り込み、重い射撃を止める。",
+        "ko": "근접으로 파고들어 중화력을 막는다."
       },
       "appearances": [
         {
@@ -3581,8 +3581,8 @@
         "zh-Hant": "4800 HP 超硬菁英重裝步兵，可自由切換遠程火箭或近距噴火。",
         "zh-Hans": "4800 HP 超硬菁英重装步兵，可自由切换远程火箭或近距喷火。",
         "en": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts.",
-        "ja": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts.",
-        "ko": "4800 HP elite armoured infantry with flexible Kombi-Rokkit or Kombi-Skorcha loadouts."
+        "ja": "4800 HP の重装甲精鋭歩兵。Kombi-Rokkit か Kombi-Skorcha を選べる。",
+        "ko": "4800 HP 중장갑 정예 보병. 무장은 Kombi-Rokkit이나 Kombi-Skorcha다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3610,8 +3610,8 @@
         "zh-Hant": "移速較慢，用高穿甲遠程拉打消耗。",
         "zh-Hans": "移速较慢，用高穿甲远程拉打消耗。",
         "en": "Slow movement; kite with high-AP anti-armour firepower.",
-        "ja": "Slow movement; kite with high-AP anti-armour firepower.",
-        "ko": "Slow movement; kite with high-AP anti-armour firepower."
+        "ja": "動きは遅い。高い Armour Penetration の対装甲で引き離して撃つ。",
+        "ko": "이동이 느리다. Armour Penetration이 높은 대차량 화력으로 거리를 벌려 소모한다."
       },
       "appearances": [
         {
@@ -3662,8 +3662,8 @@
         "zh-Hant": "血量為普通小子兩倍（3000 HP），武器能傷載具與建築。",
         "zh-Hans": "血量为普通小子两倍（3000 HP），武器能伤载具与建筑。",
         "en": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings.",
-        "ja": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings.",
-        "ko": "Twice the HP of normal Boyz (3000 HP) with weapons that damage vehicles and buildings."
+        "ja": "通常の Boyz の 2 倍の HP（3000 HP）。武器は車両と建造物を傷つける。",
+        "ko": "일반 Boyz HP의 두 배(3000 HP). 무기는 차량과 건물에 피해를 준다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3691,8 +3691,8 @@
         "zh-Hant": "以重型反步兵單位或遠程風箏處理。",
         "zh-Hans": "以重型反步兵单位或远程风筝处理。",
         "en": "Counter with dedicated anti-infantry fire before they close in.",
-        "ja": "Counter with dedicated anti-infantry fire before they close in.",
-        "ko": "Counter with dedicated anti-infantry fire before they close in."
+        "ja": "接近する前に、対歩兵専門の火力で受ける。",
+        "ko": "붙기 전에 대보병 전문 사격으로 맞선다."
       },
       "appearances": [
         {
@@ -3743,8 +3743,8 @@
         "zh-Hant": "高速廉價自爆生物群，專炸聚集步兵與掩體。",
         "zh-Hans": "高速廉价自爆生物群，专炸聚集步兵与掩体。",
         "en": "Cheap explosive beasts that detonate on clumped squads and cover.",
-        "ja": "Cheap explosive beasts that detonate on clumped squads and cover.",
-        "ko": "Cheap explosive beasts that detonate on clumped squads and cover."
+        "ja": "密集した分隊と掩蔽に当たって爆発する、安い獣。",
+        "ko": "싼 폭발 야수. 뭉친 분대와 엄폐에 터진다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3772,8 +3772,8 @@
         "zh-Hant": "分散隊形並優先以遠程提前點殺。",
         "zh-Hans": "分散队形并优先以远程提前点杀。",
         "en": "Spread squads out and shoot them down before impact.",
-        "ja": "Spread squads out and shoot them down before impact.",
-        "ko": "Spread squads out and shoot them down before impact."
+        "ja": "分隊を散らし、着弾前に撃ち落とす。",
+        "ko": "분대 간격을 벌리고, 닿기 전에 쏴 떨어뜨린다."
       },
       "appearances": [
         {
@@ -3824,8 +3824,8 @@
         "zh-Hant": "高速突擊反載具騎兵，專拆電力點與坦克。",
         "zh-Hans": "高速突击反载具骑兵，专拆电力点与坦克。",
         "en": "Fast raiding cavalry whose spears shred vehicles and Power points.",
-        "ja": "Fast raiding cavalry whose spears shred vehicles and Power points.",
-        "ko": "Fast raiding cavalry whose spears shred vehicles and Power points."
+        "ja": "槍で車両と Power の資源点を削る、速い襲撃騎兵。",
+        "ko": "빠른 기습 기병. 창이 차량과 Power 지점을 찢는다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3853,8 +3853,8 @@
         "zh-Hant": "血量中等（1500 HP），集火反步兵火力可快速消滅。",
         "zh-Hans": "血量中等（1500 HP），集火反步兵火力可快速消灭。",
         "en": "Moderate 1500 HP pool; focus fire with anti-infantry units.",
-        "ja": "Moderate 1500 HP pool; focus fire with anti-infantry units.",
-        "ko": "Moderate 1500 HP pool; focus fire with anti-infantry units."
+        "ja": "1500 HP は中程度。対歩兵ユニットで集中砲火する。",
+        "ko": "HP는 1500으로 중간이다. 대보병으로 집중 사격한다."
       },
       "appearances": [
         {
@@ -3905,8 +3905,8 @@
         "zh-Hant": "獸人靈能支援步兵，提供 Waaagh! 靈能輸出與強化。",
         "zh-Hans": "兽人灵能支援步兵，提供 Waaagh! 灵能输出与强化。",
         "en": "Ork psyker infantry delivering psychic AOE and army buffs.",
-        "ja": "Ork psyker infantry delivering psychic AOE and army buffs.",
-        "ko": "Ork psyker infantry delivering psychic AOE and army buffs."
+        "ja": "サイキックの範囲攻撃と軍の強化を出す、Ork のサイキック歩兵。",
+        "ko": "오크 사이킥 보병. 광역 사이킥과 군 강화를 준다."
       },
       "abilities": {
         "zh-Hant": [
@@ -3934,8 +3934,8 @@
         "zh-Hant": "單人目標易被狙擊手（Eliminators / Deathmarks）優先點殺。",
         "zh-Hans": "单人目标易被狙击手（Eliminators / Deathmarks）优先点杀。",
         "en": "Single-model psyker vulnerable to snipers and focus fire.",
-        "ja": "Single-model psyker vulnerable to snipers and focus fire.",
-        "ko": "Single-model psyker vulnerable to snipers and focus fire."
+        "ja": "単体のサイキック。狙撃と集中砲火に弱い。",
+        "ko": "1명짜리 사이킥이라 저격과 집중 사격에 약하다."
       },
       "appearances": [
         {
@@ -3986,8 +3986,8 @@
         "zh-Hant": "高階靈能英雄單位，於主堡生產的高爆發靈能者。",
         "zh-Hans": "高阶灵能英雄单位，于主堡生产的高爆发灵能者。",
         "en": "High-tier Ork psyker trained from the Mega Bossbunka.",
-        "ja": "High-tier Ork psyker trained from the Mega Bossbunka.",
-        "ko": "High-tier Ork psyker trained from the Mega Bossbunka."
+        "ja": "Mega Bossbunka で養成する、上位の Ork サイキック。",
+        "ko": "Mega Bossbunka에서 뽑는 상위 오크 사이킥."
       },
       "abilities": {
         "zh-Hant": [
@@ -4015,8 +4015,8 @@
         "zh-Hant": "優先集火或以潛行刺客／狙擊手清除。",
         "zh-Hans": "优先集火或以潜行刺客／狙击手清除。",
         "en": "Focus down quickly with snipers or stealth melee.",
-        "ja": "Focus down quickly with snipers or stealth melee.",
-        "ko": "Focus down quickly with snipers or stealth melee."
+        "ja": "狙撃かステルス近接ですぐ集中砲火する。",
+        "ko": "저격이나 잠행 근접으로 빨리 집중해 제거한다."
       },
       "appearances": [
         {
@@ -4067,8 +4067,8 @@
         "zh-Hant": "高速載具維修支援工兵，砲車與機甲必備搭檔。",
         "zh-Hans": "高速载具维修支援工兵，炮车与机甲必备搭档。",
         "en": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts.",
-        "ja": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts.",
-        "ko": "Dedicated vehicle repair specialist; essential alongside Gunwagons and Gorkanauts."
+        "ja": "車両修理の専門。Gunwagons と Gorkanauts の横に必須。",
+        "ko": "차량 수리 전담. Gunwagon과 Gorkanaut 옆에는 필수다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4096,8 +4096,8 @@
         "zh-Hant": "先狙殺後方維修的技師小子，再集火擊毀重型載具。",
         "zh-Hans": "先狙杀后方维修的技师小子，再集火击毁重型载具。",
         "en": "Snipe the Mekboy first before trying to burn down a Gunwagon.",
-        "ja": "Snipe the Mekboy first before trying to burn down a Gunwagon.",
-        "ko": "Snipe the Mekboy first before trying to burn down a Gunwagon."
+        "ja": "Gunwagon を壊す前に、先に Mekboy を狙撃する。",
+        "ko": "Gunwagon을 잡기 전에 Mekboy를 먼저 저격한다."
       },
       "appearances": [
         {
@@ -4148,8 +4148,8 @@
         "zh-Hant": "3 架編組飛行騷擾單位，跨地形快速反甲與偷襲。",
         "zh-Hans": "3 架编组飞行骚扰单位，跨地形快速反甲与偷袭。",
         "en": "3-model flying raiders for rapid terrain-ignoring harassment.",
-        "ja": "3-model flying raiders for rapid terrain-ignoring harassment.",
-        "ko": "3-model flying raiders for rapid terrain-ignoring harassment."
+        "ja": "地形を無視して素早く攪乱する、3 体の飛行襲撃。",
+        "ko": "지형을 무시하고 빠르게 괴롭히는 3기 비행 기습 유닛."
       },
       "abilities": {
         "zh-Hant": [
@@ -4177,8 +4177,8 @@
         "zh-Hant": "以防空／中程遠程主力集火壓制。",
         "zh-Hans": "以防空／中程远程主力集火压制。",
         "en": "Focus with ranged line infantry or anti-air walkers.",
-        "ja": "Focus with ranged line infantry or anti-air walkers.",
-        "ko": "Focus with ranged line infantry or anti-air walkers."
+        "ja": "遠隔の戦列歩兵か対空ウォーカーで集中砲火する。",
+        "ko": "원거리 전열 보병이나 대공 워커로 집중한다."
       },
       "appearances": [
         {
@@ -4229,8 +4229,8 @@
         "zh-Hant": "4000 HP 多用途獸人步行機甲，偏向功能與近戰支援。",
         "zh-Hans": "4000 HP 多用途兽人步行机甲，偏向功能与近战支援。",
         "en": "4000 HP all-purpose Ork walker serving as a midgame brawler.",
-        "ja": "4000 HP all-purpose Ork walker serving as a midgame brawler.",
-        "ko": "4000 HP all-purpose Ork walker serving as a midgame brawler."
+        "ja": "4000 HP の万能 Ork ウォーカー。中盤の乱戦向き。",
+        "ko": "4000 HP 만능 오크 워커. 중반 난전을 맡는다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4258,8 +4258,8 @@
         "zh-Hant": "容易被反甲步兵集火，救贖者無畏機兵對其具顯著優勢。",
         "zh-Hans": "容易被反甲步兵集火，救赎者无畏机兵对其具显著优势。",
         "en": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts.",
-        "ja": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts.",
-        "ko": "Vulnerable to dedicated anti-armour and Redemptor Dreadnoughts."
+        "ja": "対装甲専門と Redemptor Dreadnoughts に弱い。",
+        "ko": "대차량 전문 유닛과 Redemptor Dreadnought에 약하다."
       },
       "appearances": [
         {
@@ -4310,8 +4310,8 @@
         "zh-Hant": "6500 HP 厚甲主力重型戰車，搭技師小子極難摧毀。",
         "zh-Hans": "6500 HP 厚甲主力重型战车，搭技师小子极难摧毁。",
         "en": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy.",
-        "ja": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy.",
-        "ko": "6500 HP heavy Ork battle wagon; brutally durable with a Mekboy."
+        "ja": "6500 HP の重い Ork 戦闘車両。Mekboy が付くと非常に硬い。",
+        "ko": "6500 HP 중형 오크 전투 차량. Mekboy가 있으면 극도로 잘 버틴다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4339,8 +4339,8 @@
         "zh-Hant": "先清掉維修的技師小子，再以反裝甲步兵與重砲集火。",
         "zh-Hans": "先清掉维修的技师小子，再以反装甲步兵与重炮集火。",
         "en": "Kill accompanying Mekboys first, then focus with heavy anti-armour.",
-        "ja": "Kill accompanying Mekboys first, then focus with heavy anti-armour.",
-        "ko": "Kill accompanying Mekboys first, then focus with heavy anti-armour."
+        "ja": "同行の Mekboys を先に倒し、それから重い対装甲で集中砲火する。",
+        "ko": "따라오는 Mekboy를 먼저 죽인 다음, 무거운 대차량으로 집중한다."
       },
       "appearances": [
         {
@@ -4391,8 +4391,8 @@
         "zh-Hant": "10000 HP 獸人終極超重型步行巨獸。",
         "zh-Hans": "10000 HP 兽人终极超重型步行巨兽。",
         "en": "10,000 HP super-heavy Ork walker and late-game centerpiece.",
-        "ja": "10,000 HP super-heavy Ork walker and late-game centerpiece.",
-        "ko": "10,000 HP super-heavy Ork walker and late-game centerpiece."
+        "ja": "10,000 HP の超重 Ork ウォーカー。終盤の中核。",
+        "ko": "10,000 HP 초중 오크 워커. 후반의 중심 전력이다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4420,8 +4420,8 @@
         "zh-Hant": "動用全軍反甲核心與策略技能集火，優先拆掉身邊維修單位。",
         "zh-Hans": "动用全军反甲核心与策略技能集火，优先拆掉身边维修单位。",
         "en": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys.",
-        "ja": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys.",
-        "ko": "Focus all anti-armour firepower and stratagems; clear nearby Mekboys."
+        "ja": "対装甲火力と Stratagem をすべて集中し、近くの Mekboys を消す。",
+        "ko": "대차량 화력과 Stratagem을 전부 모으고, 근처 Mekboy를 치운다."
       },
       "appearances": [
         {
@@ -4472,8 +4472,8 @@
         "zh-Hant": "機械修會建造、維修與卡斯特蘭機器人協議切換專家。",
         "zh-Hans": "机械修会建造、维修与卡斯特兰机器人协议切换专家。",
         "en": "Builder, repairer, and Kastelan Robot protocol controller.",
-        "ja": "Builder, repairer, and Kastelan Robot protocol controller.",
-        "ko": "Builder, repairer, and Kastelan Robot protocol controller."
+        "ja": "建設、修理、そして Kastelan Robot のプロトコル制御。",
+        "ko": "건설하고 수리하며, Kastelan Robot 프로토콜을 조종한다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4501,8 +4501,8 @@
         "zh-Hant": "僅 500 HP，優先狙殺可切斷機器人協議切換與前線維修。",
         "zh-Hans": "仅 500 HP，优先狙杀可切断机器人协议切换与前线维修。",
         "en": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps.",
-        "ja": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps.",
-        "ko": "Only 500 HP; sniping it denies Kastelan repairs and protocol swaps."
+        "ja": "500 HP だけ。狙撃すると Kastelan の修理とプロトコル切替を断てる。",
+        "ko": "HP는 500뿐이다. 저격하면 Kastelan 수리와 프로토콜 교체가 끊긴다."
       },
       "appearances": [
         {
@@ -4553,8 +4553,8 @@
         "zh-Hant": "超長射程遠程主力，心智空間等級越高造價越便宜（最低約 30–50 Req）。",
         "zh-Hans": "超长射程远程主力，心智空间等级越高造价越便宜（最低约 30–50 Req）。",
         "en": "Long-range core firing line whose cost drops drastically as Noosphere levels up.",
-        "ja": "Long-range core firing line whose cost drops drastically as Noosphere levels up.",
-        "ko": "Long-range core firing line whose cost drops drastically as Noosphere levels up."
+        "ja": "長射程の主力射撃線。Noosphere が上がるとコストが大幅に下がる。",
+        "ko": "장거리 주력 사격 전열. Noosphere 레벨이 오를수록 비용이 크게 떨어진다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4582,8 +4582,8 @@
         "zh-Hant": "用高速近戰單位貼身卡位並拆毀中繼塔削弱心智空間。",
         "zh-Hans": "用高速近战单位贴身卡位并拆毁中继塔削弱心智空间。",
         "en": "Pin them in melee and destroy Cogitator Relays to raise their cost.",
-        "ja": "Pin them in melee and destroy Cogitator Relays to raise their cost.",
-        "ko": "Pin them in melee and destroy Cogitator Relays to raise their cost."
+        "ja": "近接拘束し、Cogitator Relays を壊してコストを上げる。",
+        "ko": "근접으로 묶고, Cogitator Relays를 부숴 비용을 올린다."
       },
       "appearances": [
         {
@@ -4634,8 +4634,8 @@
         "zh-Hant": "低價輕步兵，鐳射武器可削弱敵軍護甲。",
         "zh-Hans": "低价轻步兵，镭射武器可削弱敌军护甲。",
         "en": "Cheap frontline infantry whose radium weapons reduce enemy armour.",
-        "ja": "Cheap frontline infantry whose radium weapons reduce enemy armour.",
-        "ko": "Cheap frontline infantry whose radium weapons reduce enemy armour."
+        "ja": "radium 武器で敵の装甲を下げる、安い前線歩兵。",
+        "ko": "싼 전선 보병. radium 무기가 적 장갑을 깎는다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4663,8 +4663,8 @@
         "zh-Hant": "血量較薄（1100 HP），範圍傷害與重型反步兵可快速蒸發。",
         "zh-Hans": "血量较薄（1100 HP），范围伤害与重型反步兵可快速蒸发。",
         "en": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire.",
-        "ja": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire.",
-        "ko": "Fragile 1100 HP squad; clear rapidly with AOE or anti-infantry fire."
+        "ja": "脆い 1100 HP の分隊。範囲攻撃か対歩兵火力ですぐ消す。",
+        "ko": "1100 HP로 약한 분대다. 광역이나 대보병 사격으로 빨리 치운다."
       },
       "appearances": [
         {
@@ -4715,8 +4715,8 @@
         "zh-Hant": "高速隱形近戰刺客，前中期切後排與掩護火線核心。 官方 Patch 1（2026-12-11）仍稱其為刺客單位，但降低總傷害、護甲穿透，以及對載具與建築的傷害效率，並提高 Requisition 與 Power 生產成本。沒有新數字。造價欄仍是補丁前的第三方數字。",
         "zh-Hans": "高速隐形近战刺客，前中期切后排与掩护火线核心。 官方 Patch 1（2026-12-11）仍称其为刺客单位，但降低总伤害、护甲穿透，以及对载具与建筑的伤害效率，并提高 Requisition 与 Power 生产成本。没有新数字。造价栏仍是补丁前的第三方数字。",
         "en": "Fast stealth melee assassins; strong early flankers and gunline protectors. Official Patch 1 (2026-12-11) still calls them assassin units, but reduced overall damage, Armour Penetration, and damage effectiveness against vehicles and structures, and increased Requisition and Power production costs. No new numbers. The cost field is still the pre-patch third-party figure.",
-        "ja": "Fast stealth melee assassins; strong early flankers and gunline protectors. 公式 Patch 1（2026-12-11）は暗殺ユニットのままだが、総ダメージ、Armour Penetration、車両と建造物への効果を下げ、Requisition と Power の生産コストを上げた。新しい数値はない。コスト欄はパッチ前の第三者数値のまま。",
-        "ko": "Fast stealth melee assassins; strong early flankers and gunline protectors. 공식 Patch 1（2026-12-11）은 암살 유닛으로 남기지만, 전체 피해, Armour Penetration, 차량·건물 효율을 낮추고 Requisition과 Power 생산 비용을 올렸다. 새 수치는 없다. 비용 칸은 패치 전의 제3자 수치 그대로다."
+        "ja": "速いステルスの近接暗殺。序盤の側面回りと、射撃線の守りに強い。 公式 Patch 1（2026-12-11）は暗殺ユニットのままだが、総ダメージ、Armour Penetration、車両と建造物への効果を下げ、Requisition と Power の生産コストを上げた。新しい数値はない。コスト欄はパッチ前の第三者数値のまま。",
+        "ko": "빠른 잠행 근접 암살자. 초반 측면 기습과 사격 전열 지키기에 강하다. 공식 Patch 1（2026-12-11）은 암살 유닛으로 남기지만, 전체 피해, Armour Penetration, 차량·건물 효율을 낮추고 Requisition과 Power 생산 비용을 올렸다. 새 수치는 없다. 비용 칸은 패치 전의 제3자 수치 그대로다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4744,8 +4744,8 @@
         "zh-Hant": "保持視野反隱並用重型近戰或範圍傷害反制。",
         "zh-Hans": "保持视野反隐并用重型近战或范围伤害反制。",
         "en": "Keep detection up and punish their 1000 HP pool with burst fire.",
-        "ja": "Keep detection up and punish their 1000 HP pool with burst fire.",
-        "ko": "Keep detection up and punish their 1000 HP pool with burst fire."
+        "ja": "探知を維持し、1000 HP を瞬発火力で叩く。",
+        "ko": "탐지를 유지하고, 1000 HP를 순간 화력으로 친다."
       },
       "appearances": [
         {
@@ -4797,8 +4797,8 @@
         "zh-Hant": "高爆發電弧步兵，實戰極剋太空死靈。",
         "zh-Hans": "高爆发电弧步兵，实战极克太空死灵。",
         "en": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons.",
-        "ja": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons.",
-        "ko": "Heavy-damage electro-gauntlet infantry; premier counter to Necrons."
+        "ja": "高ダメージの electro-gauntlet 歩兵。Necrons への最有力の受け。",
+        "ko": "고피해 전격 건틀릿 보병. 네크론에게 가장 잘 맞선다."
       },
       "abilities": {
         "zh-Hant": [
@@ -4826,8 +4826,8 @@
         "zh-Hant": "移速偏慢且射程中短，利用長程狙擊或砲兵風箏。",
         "zh-Hans": "移速偏慢且射程中短，利用长程狙击或炮兵风筝。",
         "en": "Slow movement; kite from long range or focus with artillery.",
-        "ja": "Slow movement; kite from long range or focus with artillery.",
-        "ko": "Slow movement; kite from long range or focus with artillery."
+        "ja": "動きは遅い。長射程から引き離して撃つか、砲兵で集中砲火する。",
+        "ko": "이동이 느리다. 멀리서 거리를 벌려 소모하거나, 포병으로 집중한다."
       },
       "appearances": [
         {
@@ -4878,8 +4878,8 @@
         "zh-Hant": "履帶重甲反裝甲步兵，高性價比破甲核心。",
         "zh-Hans": "履带重甲反装甲步兵，高性价比破甲核心。",
         "en": "Tracked anti-armour heavy infantry with strong cost efficiency.",
-        "ja": "Tracked anti-armour heavy infantry with strong cost efficiency.",
-        "ko": "Tracked anti-armour heavy infantry with strong cost efficiency."
+        "ja": "履帯の対装甲重歩兵。費用対効果が高い。",
+        "ko": "비용 대비가 좋은 무한궤도 대차량 중보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -4907,8 +4907,8 @@
         "zh-Hant": "轉向與移速偏慢，側翼包抄或用近戰菁英纏鬥。",
         "zh-Hans": "转向与移速偏慢，侧翼包抄或用近战菁英缠斗。",
         "en": "Slow turning and movement; flank or tie down in melee.",
-        "ja": "Slow turning and movement; flank or tie down in melee.",
-        "ko": "Slow turning and movement; flank or tie down in melee."
+        "ja": "旋回も移動も遅い。側面を回るか、近接拘束する。",
+        "ko": "선회와 이동이 느리다. 측면으로 돌거나 근접으로 묶는다."
       },
       "appearances": [
         {
@@ -4959,8 +4959,8 @@
         "zh-Hant": "履帶重火力步兵，裝備重力砲或電漿重砲洗地。",
         "zh-Hans": "履带重火力步兵，装备重力炮或电浆重炮洗地。",
         "en": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins.",
-        "ja": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins.",
-        "ko": "Heavy ranged infantry mounting Grav-Cannons or Plasma Culverins."
+        "ja": "Grav-Cannons か Plasma Culverins を載せた、重い遠隔歩兵。",
+        "ko": "Grav-Cannons나 Plasma Culverins를 단 중형 원거리 보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -4988,8 +4988,8 @@
         "zh-Hant": "被近戰突入即失輸出，派快速近戰單位切入。",
         "zh-Hans": "被近战突入即失输出，派快速近战单位切入。",
         "en": "Shut down their ranged output by diving into melee.",
-        "ja": "Shut down their ranged output by diving into melee.",
-        "ko": "Shut down their ranged output by diving into melee."
+        "ja": "近接に切り込み、遠隔の出力を止める。",
+        "ko": "근접으로 파고들어 원거리 화력을 막는다."
       },
       "appearances": [
         {
@@ -5040,8 +5040,8 @@
         "zh-Hant": "2 機編組菁英戰鬥機器人，可透過鐵匠切換神盾／保護者協議。",
         "zh-Hans": "2 机编组菁英战斗机器人，可透过铁匠切换神盾／保护者协议。",
         "en": "2-model elite combat constructs with switchable Aegis and Protector protocols.",
-        "ja": "2-model elite combat constructs with switchable Aegis and Protector protocols.",
-        "ko": "2-model elite combat constructs with switchable Aegis and Protector protocols."
+        "ja": "2 体の精鋭戦闘機械。Aegis と Protector のプロトコルを切り替えられる。",
+        "ko": "Aegis와 Protector 프로토콜을 바꿀 수 있는 2기 정예 전투 구조체."
       },
       "abilities": {
         "zh-Hant": [
@@ -5069,8 +5069,8 @@
         "zh-Hant": "優先狙殺附屬的數據鐵匠，並用高穿甲反裝甲火力擊毀。",
         "zh-Hans": "优先狙杀附属的数据铁匠，并用高穿甲反装甲火力击毁。",
         "en": "Snipe the attached Datasmith and focus with anti-armour.",
-        "ja": "Snipe the attached Datasmith and focus with anti-armour.",
-        "ko": "Snipe the attached Datasmith and focus with anti-armour."
+        "ja": "Attachment された Datasmith を狙撃し、対装甲で集中砲火する。",
+        "ko": "합류한 Datasmith를 저격하고, 대차량으로 집중한다."
       },
       "appearances": [
         {
@@ -5121,8 +5121,8 @@
         "zh-Hant": "高機動反步兵／反甲步行機甲，機動火力平台。",
         "zh-Hans": "高机动反步兵／反甲步行机甲，机动火力平台。",
         "en": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons.",
-        "ja": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons.",
-        "ko": "Fast walker platform mounting Twin Cognis Autocannons or Lascannons."
+        "ja": "Twin Cognis Autocannons か Lascannons を載せた、速いウォーカー。",
+        "ko": "Twin Cognis Autocannons나 Lascannons를 단 빠른 워커 플랫폼."
       },
       "abilities": {
         "zh-Hant": [
@@ -5150,8 +5150,8 @@
         "zh-Hant": "2000 HP 在機甲中偏薄，抓準走位集火即可擊毀。",
         "zh-Hans": "2000 HP 在机甲中偏薄，抓准走位集火即可击毁。",
         "en": "Lighter 2000 HP hull; punish aggressively if caught out.",
-        "ja": "Lighter 2000 HP hull; punish aggressively if caught out.",
-        "ko": "Lighter 2000 HP hull; punish aggressively if caught out."
+        "ja": "2000 HP の軽めの車体。孤立したら強く叩く。",
+        "ko": "차체는 2000 HP로 가볍다. 노출되면 세게 친다."
       },
       "appearances": [
         {
@@ -5202,8 +5202,8 @@
         "zh-Hant": "四足全能重型步行載具，可換中子雷射或防空導彈。",
         "zh-Hans": "四足全能重型步行载具，可换中子雷射或防空导弹。",
         "en": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles.",
-        "ja": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles.",
-        "ko": "Four-legged heavy walker configurable with Neutron Laser or anti-air missiles."
+        "ja": "四足の重ウォーカー。Neutron Laser か対空ミサイルに換えられる。",
+        "ko": "Neutron Laser나 대공 미사일을 달 수 있는 네 다리 중워커."
       },
       "abilities": {
         "zh-Hant": [
@@ -5231,8 +5231,8 @@
         "zh-Hant": "以重型反裝甲武器集火，或利用近戰載具貼身壓迫。",
         "zh-Hans": "以重型反装甲武器集火，或利用近战载具贴身压迫。",
         "en": "Focus with anti-armour units or rush down in close quarters.",
-        "ja": "Focus with anti-armour units or rush down in close quarters.",
-        "ko": "Focus with anti-armour units or rush down in close quarters."
+        "ja": "対装甲ユニットで集中砲火するか、近距離で押し切る。",
+        "ko": "대차량으로 집중하거나, 근접에서 들이친다."
       },
       "appearances": [
         {
@@ -5283,8 +5283,8 @@
         "zh-Hant": "機械修會主力重型懸浮戰車，可選迫擊曲射砲或直瞄重砲。",
         "zh-Hans": "机械修会主力重型悬浮战车，可选迫击曲射炮或直瞄重炮。",
         "en": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon.",
-        "ja": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon.",
-        "ko": "Heavy hover tank offering indirect Belleros mortar or direct Ferrumite cannon."
+        "ja": "重いホバー戦車。曲射の Belleros Energy Cannon か、直射の Ferrumite Cannon。",
+        "ko": "간접 Belleros 박격포나 직사 Ferrumite 포를 고르는 중형 부양 탱크."
       },
       "abilities": {
         "zh-Hant": [
@@ -5312,8 +5312,8 @@
         "zh-Hant": "缺乏近距自衛能力，派高速騎兵或飛行單位切入擊破。",
         "zh-Hans": "缺乏近距自卫能力，派高速骑兵或飞行单位切入击破。",
         "en": "Weak if flanked; dive with fast bikes, jump troops, or flyers.",
-        "ja": "Weak if flanked; dive with fast bikes, jump troops, or flyers.",
-        "ko": "Weak if flanked; dive with fast bikes, jump troops, or flyers."
+        "ja": "側面を突かれると弱い。速いバイク、ジャンプ兵、または飛行で切り込む。",
+        "ko": "측면에 약하다. 빠른 바이크, 점프 부대, 비행 유닛으로 파고든다."
       },
       "appearances": [
         {
@@ -5364,8 +5364,8 @@
         "zh-Hant": "10 人高斯核心戰線步兵，低價耐打且可自癒復活。",
         "zh-Hans": "10 人高斯核心战线步兵，低价耐打且可自愈复活。",
         "en": "10-model Gauss core infantry with high durability and self-repair.",
-        "ja": "10-model Gauss core infantry with high durability and self-repair.",
-        "ko": "10-model Gauss core infantry with high durability and self-repair."
+        "ja": "耐久が高く自己修復する、10 体の Gauss 主力歩兵。",
+        "ko": "내구가 높고 스스로 고치는 10명 Gauss 주력 보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -5393,8 +5393,8 @@
         "zh-Hant": "務必集火徹底消滅全隊，避免殘血撤回矩陣免費回滿。",
         "zh-Hans": "务必集火彻底消灭全队，避免残血撤回矩阵免费回满。",
         "en": "Focus fire to wipe squads completely rather than leaving wounded survivors.",
-        "ja": "Focus fire to wipe squads completely rather than leaving wounded survivors.",
-        "ko": "Focus fire to wipe squads completely rather than leaving wounded survivors."
+        "ja": "集中砲火で分隊を消し切り、負傷した生き残りを残さない。",
+        "ko": "부상자를 남기지 말고, 집중 사격으로 분대를 완전히 지운다."
       },
       "appearances": [
         {
@@ -5445,8 +5445,8 @@
         "zh-Hant": "重裝遠程精英步兵，射程與破甲火力皆優於武士。",
         "zh-Hans": "重装远程精英步兵，射程与破甲火力皆优于武士。",
         "en": "Heavy ranged infantry with stronger range and armour penetration than Warriors.",
-        "ja": "Heavy ranged infantry with stronger range and armour penetration than Warriors.",
-        "ko": "Heavy ranged infantry with stronger range and armour penetration than Warriors."
+        "ja": "Warriors より射程と Armour Penetration が強い、重い遠隔歩兵。",
+        "ko": "Warriors보다 사거리와 Armour Penetration이 강한 중형 원거리 보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -5474,8 +5474,8 @@
         "zh-Hant": "移速緩慢且不用掩體，以重型範圍傷害或近戰菁英突破。",
         "zh-Hans": "移速缓慢且不用掩体，以重型范围伤害或近战菁英突破。",
         "en": "Slow and ignores cover; break them with heavy AOE or elite melee.",
-        "ja": "Slow and ignores cover; break them with heavy AOE or elite melee.",
-        "ko": "Slow and ignores cover; break them with heavy AOE or elite melee."
+        "ja": "遅く、掩蔽を使わない。重い範囲攻撃か精鋭近接で崩す。",
+        "ko": "느리고 엄폐를 쓰지 않는다. 무거운 광역이나 정예 근접으로 부순다."
       },
       "appearances": [
         {
@@ -5526,8 +5526,8 @@
         "zh-Hant": "六足全能步行機甲，能標記目標強化全軍命中與傷害。",
         "zh-Hans": "六足全能步行机甲，能标记目标强化全军命中与伤害。",
         "en": "All-purpose walker that marks targets to amplify Necron army firepower.",
-        "ja": "All-purpose walker that marks targets to amplify Necron army firepower.",
-        "ko": "All-purpose walker that marks targets to amplify Necron army firepower."
+        "ja": "目標をマークし、Necron 軍の火力を上げる万能ウォーカー。",
+        "ko": "표적을 찍어 네크론 군 화력을 키우는 만능 워커."
       },
       "abilities": {
         "zh-Hant": [
@@ -5555,8 +5555,8 @@
         "zh-Hant": "優先集火擊破以消除其對死靈火線的增傷增益。",
         "zh-Hans": "优先集火击破以消除其对死灵火线的增伤增益。",
         "en": "Focus down with anti-armour to remove its targeting buffs.",
-        "ja": "Focus down with anti-armour to remove its targeting buffs.",
-        "ko": "Focus down with anti-armour to remove its targeting buffs."
+        "ja": "対装甲で集中砲火し、照準の強化を消す。",
+        "ko": "대차량으로 집중해서 부숴 표적 강화를 없앤다."
       },
       "appearances": [
         {
@@ -5607,8 +5607,8 @@
         "zh-Hant": "頂級重甲近戰護衛，極度耐打的死靈前排壁壘。",
         "zh-Hans": "顶级重甲近战护卫，极度耐打的死灵前排壁垒。",
         "en": "Elite melee bodyguards forming an immovable Necron frontline.",
-        "ja": "Elite melee bodyguards forming an immovable Necron frontline.",
-        "ko": "Elite melee bodyguards forming an immovable Necron frontline."
+        "ja": "動かない Necron 前線になる、精鋭の近接護衛。",
+        "ko": "밀리지 않는 네크론 전선을 이루는 정예 근접 호위."
       },
       "abilities": {
         "zh-Hant": [
@@ -5636,8 +5636,8 @@
         "zh-Hant": "切勿硬拚，拉開距離離開電力矩陣風箏消滅。",
         "zh-Hans": "切勿硬拼，拉开距离离开电力矩阵风筝消灭。",
         "en": "Draw them off the Power Matrix and kite with high-AP fire.",
-        "ja": "Draw them off the Power Matrix and kite with high-AP fire.",
-        "ko": "Draw them off the Power Matrix and kite with high-AP fire."
+        "ja": "Power Matrix から引き出し、高い Armour Penetration で引き離して撃つ。",
+        "ko": "Power Matrix 밖으로 끌어낸 뒤, Armour Penetration이 높은 사격으로 거리를 벌려 소모한다."
       },
       "appearances": [
         {
@@ -5688,8 +5688,8 @@
         "zh-Hant": "7000 HP 超重型傳送堡壘，具「永恆之門」前線部署能力。",
         "zh-Hans": "7000 HP 超重型传送堡垒，具「永恒之门」前线部署能力。",
         "en": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment.",
-        "ja": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment.",
-        "ko": "7000 HP super-heavy teleporting fortress with Eternity Gate reserve deployment."
+        "ja": "7000 HP の超重転送要塞。Eternity Gate で Reserve を展開する。",
+        "ko": "7000 HP 초중 순간이동 요새. Eternity Gate로 Reserve를 전개한다."
       },
       "abilities": {
         "zh-Hant": [
@@ -5717,8 +5717,8 @@
         "zh-Hant": "屬於高價值戰略核心，集中全軍反甲單位與重型策略摧毀。",
         "zh-Hans": "属于高价值战略核心，集中全军反甲单位与重型策略摧毁。",
         "en": "High-priority target; commit anti-armour and heavy stratagems immediately.",
-        "ja": "High-priority target; commit anti-armour and heavy stratagems immediately.",
-        "ko": "High-priority target; commit anti-armour and heavy stratagems immediately."
+        "ja": "優先目標。対装甲と重い Stratagem をすぐ入れる。",
+        "ko": "우선 대상이다. 대차량과 무거운 Stratagem을 즉시 투입한다."
       },
       "appearances": [
         {
@@ -5769,8 +5769,8 @@
         "zh-Hant": "10000 HP 飛行終極星神巨獸，死靈最強決戰王牌。",
         "zh-Hans": "10000 HP 飞行终极星神巨兽，死灵最强决战王牌。",
         "en": "10,000 HP flying monster and the ultimate Necron endgame powerhouse.",
-        "ja": "10,000 HP flying monster and the ultimate Necron endgame powerhouse.",
-        "ko": "10,000 HP flying monster and the ultimate Necron endgame powerhouse."
+        "ja": "10,000 HP の飛行怪物。Necron 終盤の頂点。",
+        "ko": "10,000 HP 비행 괴수. 네크론 후반의 최종 전력이다."
       },
       "abilities": {
         "zh-Hant": [
@@ -5798,8 +5798,8 @@
         "zh-Hant": "前期壓制死靈電力矩陣阻止其累積 150 Dominion；成型後必須全軍集火。",
         "zh-Hans": "前期压制死灵电力矩阵阻止其累积 150 Dominion；成型后必须全军集火。",
         "en": "Deny Power Matrix expansion early; focus all heavy fire if deployed.",
-        "ja": "Deny Power Matrix expansion early; focus all heavy fire if deployed.",
-        "ko": "Deny Power Matrix expansion early; focus all heavy fire if deployed."
+        "ja": "序盤に Power Matrix の拡張を断つ。出たら重い火力をすべて集中する。",
+        "ko": "초반에 Power Matrix 확장을 막는다. 배치되면 중화력을 전부 집중한다."
       },
       "appearances": [
         {
@@ -5850,8 +5850,8 @@
         "zh-Hant": "2550 HP 瘋狂近戰收割菁英，近距撕裂步兵與輕甲。",
         "zh-Hans": "2550 HP 疯狂近战收割菁英，近距撕裂步兵与轻甲。",
         "en": "2550 HP melee killers that carve through infantry and armour.",
-        "ja": "2550 HP melee killers that carve through infantry and armour.",
-        "ko": "2550 HP melee killers that carve through infantry and armour."
+        "ja": "2550 HP の近接キラー。歩兵と装甲を切り裂く。",
+        "ko": "보병과 장갑을 찢는 2550 HP 근접 유닛."
       },
       "abilities": {
         "zh-Hant": [
@@ -5879,8 +5879,8 @@
         "zh-Hant": "在接觸前以遠程高傷害壓血，避免陷入近戰亂鬥。",
         "zh-Hans": "在接触前以远程高伤害压血，避免陷入近战乱斗。",
         "en": "Weaken with ranged fire before contact and avoid prolonged melee.",
-        "ja": "Weaken with ranged fire before contact and avoid prolonged melee.",
-        "ko": "Weaken with ranged fire before contact and avoid prolonged melee."
+        "ja": "接触前に遠隔で削り、長い近接は避ける。",
+        "ko": "접촉 전에 원거리로 깎고, 오래 끄는 근접은 피한다."
       },
       "appearances": [
         {
@@ -5931,8 +5931,8 @@
         "zh-Hant": "懸浮重型反裝甲狙擊平台，專殺坦克與超重巨獸。",
         "zh-Hans": "悬浮重型反装甲狙击平台，专杀坦克与超重巨兽。",
         "en": "Hovering heavy anti-armour specialist built to snipe tanks and walkers.",
-        "ja": "Hovering heavy anti-armour specialist built to snipe tanks and walkers.",
-        "ko": "Hovering heavy anti-armour specialist built to snipe tanks and walkers."
+        "ja": "戦車とウォーカーを狙撃する、浮遊の重い対装甲専門。",
+        "ko": "탱크와 워커를 저격하는 부양 중형 대차량 특화 유닛."
       },
       "abilities": {
         "zh-Hant": [
@@ -5960,8 +5960,8 @@
         "zh-Hant": "單一目標 2000 HP，以快速近戰或飛行單位貼身擊殺。",
         "zh-Hans": "单一目标 2000 HP，以快速近战或飞行单位贴身击杀。",
         "en": "Single 2000 HP model; dive with fast melee or flyers.",
-        "ja": "Single 2000 HP model; dive with fast melee or flyers.",
-        "ko": "Single 2000 HP model; dive with fast melee or flyers."
+        "ja": "単体で 2000 HP。速い近接か飛行で切り込む。",
+        "ko": "2000 HP 1기다. 빠른 근접이나 비행 유닛으로 파고든다."
       },
       "appearances": [
         {
@@ -6012,8 +6012,8 @@
         "zh-Hant": "4000 HP 超遠程重砲步行機甲，死靈核心砲兵火力。",
         "zh-Hans": "4000 HP 超远程重炮步行机甲，死灵核心炮兵火力。",
         "en": "4000 HP long-range artillery walker providing devastating Doomsday blasts.",
-        "ja": "4000 HP long-range artillery walker providing devastating Doomsday blasts.",
-        "ko": "4000 HP long-range artillery walker providing devastating Doomsday blasts."
+        "ja": "4000 HP の長射程砲兵ウォーカー。Doomsday Blaster の炸裂を出す。",
+        "ko": "파괴적인 Doomsday 포격을 하는 4000 HP 장거리 포병 워커."
       },
       "abilities": {
         "zh-Hant": [
@@ -6041,8 +6041,8 @@
         "zh-Hant": "切入其近身盲區，以反甲近戰或空降部隊優先解決。",
         "zh-Hans": "切入其近身盲区，以反甲近战或空降部队优先解决。",
         "en": "Close the distance with drop pods, bikes, or stealth melee.",
-        "ja": "Close the distance with drop pods, bikes, or stealth melee.",
-        "ko": "Close the distance with drop pods, bikes, or stealth melee."
+        "ja": "Drop Pod、バイク、またはステルス近接で距離を詰める。",
+        "ko": "Drop Pod, 바이크, 잠행 근접으로 거리를 좁힌다."
       },
       "appearances": [
         {
@@ -6093,8 +6093,8 @@
         "zh-Hant": "2400 HP 高機動穿牆近戰構造體，專治敵方後排。",
         "zh-Hans": "2400 HP 高机动穿墙近战构造体，专治敌方后排。",
         "en": "2400 HP fast phase-shifting melee constructs built to raid backlines.",
-        "ja": "2400 HP fast phase-shifting melee constructs built to raid backlines.",
-        "ko": "2400 HP fast phase-shifting melee constructs built to raid backlines."
+        "ja": "位相をずらして後方を襲う、2400 HP の速い近接構造体。",
+        "ko": "후방 기습용 2400 HP 빠른 위상 이동 근접 구조체."
       },
       "abilities": {
         "zh-Hant": [
@@ -6122,8 +6122,8 @@
         "zh-Hant": "以重型近戰單位護衛後排並集火清除。",
         "zh-Hans": "以重型近战单位护卫后排并集火清除。",
         "en": "Screen ranged units with melee counters and focus fire.",
-        "ja": "Screen ranged units with melee counters and focus fire.",
-        "ko": "Screen ranged units with melee counters and focus fire."
+        "ja": "遠隔の前に近接の受けを置き、集中砲火する。",
+        "ko": "근접 대응 유닛으로 원거리를 가리고 집중 사격한다."
       },
       "appearances": [
         {
@@ -6173,8 +6173,8 @@
         "zh-Hant": "序章「人類之盾」與戰役限定登場的帝國衛隊基礎步兵，不可於多人對戰選擇。",
         "zh-Hans": "序章「人类之盾」与战役限定登场的帝国卫队基础步兵，不可于多人对战选择。",
         "en": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer.",
-        "ja": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer.",
-        "ko": "Prologue and Campaign-only Astra Militarum line infantry; not playable in Skirmish or Multiplayer."
+        "ja": "プロローグとキャンペーン限定の Astra Militarum 戦列歩兵。Skirmish とマルチではプレイできない。",
+        "ko": "프롤로그와 캠페인 전용 아스트라 밀리타룸 전열 보병. 스커미시와 멀티에서는 고를 수 없다."
       },
       "abilities": {
         "zh-Hant": [
@@ -6202,8 +6202,8 @@
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
         "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
-        "ja": "Campaign-only unit with no Multiplayer matchup role.",
-        "ko": "Campaign-only unit with no Multiplayer matchup role."
+        "ja": "キャンペーン限定。マルチの対敵役はない。",
+        "ko": "캠페인 전용이라 멀티 대전 포지션은 없다."
       },
       "appearances": [
         {
@@ -6253,8 +6253,8 @@
         "zh-Hant": "戰役限定帝國衛隊精銳步兵，具更強裝備與火力。",
         "zh-Hans": "战役限定帝国卫队精锐步兵，具更强装备与火力。",
         "en": "Campaign-only veteran Astra Militarum infantry with upgraded wargear.",
-        "ja": "Campaign-only veteran Astra Militarum infantry with upgraded wargear.",
-        "ko": "Campaign-only veteran Astra Militarum infantry with upgraded wargear."
+        "ja": "強化した Wargear を持つ、キャンペーン限定の Astra Militarum 古参歩兵。",
+        "ko": "장비를 강화한 캠페인 전용 아스트라 밀리타룸 베테랑 보병."
       },
       "abilities": {
         "zh-Hant": [
@@ -6282,8 +6282,8 @@
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
         "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
-        "ja": "Campaign-only unit with no Multiplayer matchup role.",
-        "ko": "Campaign-only unit with no Multiplayer matchup role."
+        "ja": "キャンペーン限定。マルチの対敵役はない。",
+        "ko": "캠페인 전용이라 멀티 대전 포지션은 없다."
       },
       "appearances": [
         {
@@ -6333,8 +6333,8 @@
         "zh-Hant": "戰役限定輕型雙足偵察支援機甲。",
         "zh-Hans": "战役限定轻型双足侦察支援机甲。",
         "en": "Campaign-only light bipedal reconnaissance and fire-support walker.",
-        "ja": "Campaign-only light bipedal reconnaissance and fire-support walker.",
-        "ko": "Campaign-only light bipedal reconnaissance and fire-support walker."
+        "ja": "キャンペーン限定の軽い二足ウォーカー。偵察と火力支援。",
+        "ko": "캠페인 전용 가벼운 이족 워커. 정찰과 화력 지원을 한다."
       },
       "abilities": {
         "zh-Hant": [
@@ -6362,8 +6362,8 @@
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
         "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
-        "ja": "Campaign-only unit with no Multiplayer matchup role.",
-        "ko": "Campaign-only unit with no Multiplayer matchup role."
+        "ja": "キャンペーン限定。マルチの対敵役はない。",
+        "ko": "캠페인 전용이라 멀티 대전 포지션은 없다."
       },
       "appearances": [
         {
@@ -6413,8 +6413,8 @@
         "zh-Hant": "戰役限定帝國衛隊固定重型砲兵支援班組。",
         "zh-Hans": "战役限定帝国卫队固定重型炮兵支援班组。",
         "en": "Campaign-only heavy artillery crew providing long-range bombardment.",
-        "ja": "Campaign-only heavy artillery crew providing long-range bombardment.",
-        "ko": "Campaign-only heavy artillery crew providing long-range bombardment."
+        "ja": "長距離砲撃を出す、キャンペーン限定の重砲班。",
+        "ko": "장거리 포격을 하는 캠페인 전용 중포병 조."
       },
       "abilities": {
         "zh-Hant": [
@@ -6442,8 +6442,8 @@
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
         "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
-        "ja": "Campaign-only unit with no Multiplayer matchup role.",
-        "ko": "Campaign-only unit with no Multiplayer matchup role."
+        "ja": "キャンペーン限定。マルチの対敵役はない。",
+        "ko": "캠페인 전용이라 멀티 대전 포지션은 없다."
       },
       "appearances": [
         {
@@ -6493,8 +6493,8 @@
         "zh-Hant": "戰役限定帝國衛隊重型主戰坦克，不可於多人對戰使用。",
         "zh-Hans": "战役限定帝国卫队重型主战坦克，不可于多人对战使用。",
         "en": "Campaign-only Astra Militarum heavy battle tank featured in story missions.",
-        "ja": "Campaign-only Astra Militarum heavy battle tank featured in story missions.",
-        "ko": "Campaign-only Astra Militarum heavy battle tank featured in story missions."
+        "ja": "物語の任務に出る、キャンペーン限定の Astra Militarum 重戦車。",
+        "ko": "스토리 임무에 나오는 캠페인 전용 아스트라 밀리타룸 중전차."
       },
       "abilities": {
         "zh-Hant": [
@@ -6522,8 +6522,8 @@
         "zh-Hant": "戰役限定單位，無多人對戰定位。",
         "zh-Hans": "战役限定单位，无多人对战定位。",
         "en": "Campaign-only unit with no Multiplayer matchup role.",
-        "ja": "Campaign-only unit with no Multiplayer matchup role.",
-        "ko": "Campaign-only unit with no Multiplayer matchup role."
+        "ja": "キャンペーン限定。マルチの対敵役はない。",
+        "ko": "캠페인 전용이라 멀티 대전 포지션은 없다."
       },
       "appearances": [
         {

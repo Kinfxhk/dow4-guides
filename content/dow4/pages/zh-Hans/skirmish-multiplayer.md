@@ -112,6 +112,8 @@ Elliott：核心之一是阵营要像设定里那样。多人要公平，但对�
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
+## Day 1 Patch
+
 **【官方】** Day 1 Patch 修正了 Skirmish 或多人对战中可能出现的意外错误。同一则亦修正 Space Marine Terminators 或 Ork Meganobz 血条归零后仍会存活数秒。这是 bug 修正，公告没有写单位数值或平衡改动。
 
 来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026

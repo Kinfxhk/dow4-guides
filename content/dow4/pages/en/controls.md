@@ -2,7 +2,7 @@
 locale: en
 slug: controls
 title: Controls and hotkeys
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Controls and hotkeys
@@ -70,6 +70,21 @@ updated: 2026-12-06
 **[Official]** The Steam Launch Changelog (2026-12-01, Hong Kong time) confirms new hotkeys for production (buildings and units), upgrades, research, and Stratagems, plus unit cycling with `Tab`.
 
 Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Patch 1 (2026-12-11)
+
+**[Official]** The Steam community announcement is timed 2026-12-11 00:26:48 (Hong Kong time). The title is Patch 1, called the first major patch a week after global launch. No version number. The Deep Silver page of the same note prints no date and no clock. This site has not checked it in-game.
+
+- Input and unit selection were improved to reduce input delay across all modes, including multiplayer and co-op.
+- Fixed the mouse cursor not locking correctly in fullscreen.
+- Fixed the Build Menu hotkey failing while the Stratagem, Wargear, or Structure menu was selected.
+- Fixed modifier keys affecting control groups assigned on the number pad.
+- Fixed hotkey icons that did not always show the right icon.
+
+These lines are not the same as the community notes lower on this page. The note does not mention a second monitor, Standard remap staying on `I`, `O`, `P`, `[`, `]`, or `0–9` groups appending instead of replacing. Those notes stay unconfirmed.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-1
 
 ## Official concepts and third-party review notes
 

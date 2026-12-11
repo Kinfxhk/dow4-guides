@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "patch_label": "Hotfix 1.0.5",
   "labels": {
     "zh-Hant": {
@@ -235,11 +235,11 @@
   },
   "overview": {
     "lede": {
-      "zh-Hant": "建築與研究基礎表依 Hotfix 1.0.3 核對，並已覆核 Hotfix 1.0.5 官方說明（無新增建築造價或研究改動；單位預備隊與戰甲平衡請見單位變化與 PvP 專頁）。四派的門檻不一樣：星際戰士靠 Attachment，歐克獸人靠 Waaagh!，太空死靈靠 Tomb Citadel，機械修會靠 Noosphere。表上的「—」是尚未公開或未核實，不是 0。",
-      "zh-Hans": "建筑与研究基础表依 Hotfix 1.0.3 核对，并已复核 Hotfix 1.0.5 官方说明（无新增建筑造价或研究改动；单位预备队与战甲平衡请见单位变化与 PvP 专页）。四派的门槛不一样：星际战士靠 Attachment，欧克兽人靠 Waaagh!，太空死灵靠 Tomb Citadel，机械修会靠 Noosphere。表上的「—」是尚未公开或未核实，不是 0。",
-      "en": "Base buildings and research were checked against Hotfix 1.0.3 and reviewed against Hotfix 1.0.5 official notes (no building-cost or research-tree changes; unit Reserve and wargear balance changes are tracked on Unit Changes and PvP pages). The four factions do not share a tier ladder: Space Marines use attachments, Orks use Waaagh!, Necrons use the Tomb Citadel, and Adeptus Mechanicus uses the Noosphere. A dash means unpublished or unverified, not zero.",
-      "ja": "建築と研究の基礎表は Hotfix 1.0.3 で確認し、Hotfix 1.0.5 公式ノートでも照合済み（建築コストや研究ツリーの直接変更はなく、Reserve や装備のバランス調整はユニット変更と PvP ページに記載）。進行条件は勢力ごとに違う。Space Marines は Attachment、Orks は Waaagh!、Necrons は Tomb Citadel、Adeptus Mechanicus は Noosphere。表の「—」は未公開または未確認で、0 ではない。",
-      "ko": "건물과 연구 기본 표는 Hotfix 1.0.3 기준으로 확인했고 Hotfix 1.0.5 공식 노트에서도 대조했습니다(건물 비용·연구 트리 직접 변경은 없으며 Reserve·장비 밸런스 조정은 유닛 변경과 PvP 페이지 참고). 진행 조건은 진영마다 다르다. 스페이스 마린은 Attachment, 오크는 Waaagh!, 네크론은 Tomb Citadel, 아뎁투스 메카니쿠스는 Noosphere. 표의 「—」는 미공개이거나 미확인이며 0이 아니다."
+      "zh-Hant": "建築與研究基礎表依 Hotfix 1.0.3 核對，並已覆核 Hotfix 1.0.5 官方說明（無新增建築造價或研究改動；單位預備隊與戰甲平衡請見單位變化與 PvP 專頁）。官方 Patch 1（2026-12-11）提高 Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全階）最大 HP，沒有新數字。HP 欄仍是補丁前的第三方數字，所以頁首徽章仍標 Hotfix 1.0.5。四派的門檻不一樣：星際戰士靠 Attachment，歐克獸人靠 Waaagh!，太空死靈靠 Tomb Citadel，機械修會靠 Noosphere。表上的「—」是尚未公開或未核實，不是 0。",
+      "zh-Hans": "建筑与研究基础表依 Hotfix 1.0.3 核对，并已复核 Hotfix 1.0.5 官方说明（无新增建筑造价或研究改动；单位预备队与战甲平衡请见单位变化与 PvP 专页）。官方 Patch 1（2026-12-11）提高 Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全阶）最大 HP，没有新数字。HP 栏仍是补丁前的第三方数字，所以页首徽章仍标 Hotfix 1.0.5。四派的门槛不一样：星际战士靠 Attachment，欧克兽人靠 Waaagh!，太空死灵靠 Tomb Citadel，机械修会靠 Noosphere。表上的「—」是尚未公开或未核实，不是 0。",
+      "en": "Base buildings and research were checked against Hotfix 1.0.3 and reviewed against Hotfix 1.0.5 official notes (no building-cost or research-tree changes; unit Reserve and wargear balance changes are tracked on Unit Changes and PvP pages). Official Patch 1 (2026-12-11) increased maximum HP for Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, and Tomb Citadel (all tiers), and gave no new number. Those HP fields are still the pre-patch third-party figures, so the page badge stays Hotfix 1.0.5. The four factions do not share a tier ladder: Space Marines use attachments, Orks use Waaagh!, Necrons use the Tomb Citadel, and Adeptus Mechanicus uses the Noosphere. A dash means unpublished or unverified, not zero.",
+      "ja": "建築と研究の基礎表は Hotfix 1.0.3 で確認し、Hotfix 1.0.5 公式ノートでも照合済み（建築コストや研究ツリーの直接変更はなく、Reserve や装備のバランス調整はユニット変更と PvP ページに記載）。公式 Patch 1（2026-12-11）は Chapter Keep、Mega Bossbunka、Dominus Forgeshrine、Tomb Citadel（全段階）の最大 HP を上げ、新しい数値はない。HP 欄はパッチ前の第三者数値のままなので、頁のバッジは Hotfix 1.0.5 のまま。進行条件は勢力ごとに違う。Space Marines は Attachment、Orks は Waaagh!、Necrons は Tomb Citadel、Adeptus Mechanicus は Noosphere。表の「—」は未公開または未確認で、0 ではない。",
+      "ko": "건물과 연구 기본 표는 Hotfix 1.0.3 기준으로 확인했고 Hotfix 1.0.5 공식 노트에서도 대조했습니다(건물 비용·연구 트리 직접 변경은 없으며 Reserve·장비 밸런스 조정은 유닛 변경과 PvP 페이지 참고). 공식 Patch 1（2026-12-11）은 Chapter Keep, Mega Bossbunka, Dominus Forgeshrine, Tomb Citadel（전 단계）의 최대 HP를 올렸고 새 수치는 없다. HP 칸은 패치 전의 제3자 수치 그대로라 페이지 배지는 Hotfix 1.0.5로 둔다. 진행 조건은 진영마다 다르다. 스페이스 마린은 Attachment, 오크는 Waaagh!, 네크론은 Tomb Citadel, 아뎁투스 메카니쿠스는 Noosphere. 표의 「—」는 미공개이거나 미확인이며 0이 아니다."
     },
     "compare_rows": [
       {
