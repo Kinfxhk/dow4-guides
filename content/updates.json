@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "at": "2026-12-11T09:03:00+08:00",
+      "category": "reference",
+      "slug": "reviews",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "重核評分。Steam 仍是 Very Positive、80%，則數由 7,088 改為 7,406（09:00 腳本同實頁 HTML 都是 7,406）。OpenCritic 顯示分仍是 85，主頁推薦仍印 87%，頁內 percentRecommended 仍是 87.2340425531915%，收錄仍是 47，Top Critic 仍是 25，第 93 百分位未變，玩家進度仍是 10／20。Metacritic Metascore 仍是 84，主頁由 52 則改為 53 則（50／94%、3／6%、0）。玩家分由 7.7／10、82 則升至 7.8／10、85 則：60 正面／頁印 71%、12 混合／頁印 14%、13 負面／頁印 15%。60＋12＋13＝85。列表頁同印 7.8 與同一分項。Showing 29 是分頁。Showing 54 多過計分 53，是分頁。",
+        "zh-Hans": "重核评分。Steam 仍是 Very Positive、80%，则数由 7,088 改为 7,406（09:00 脚本同实页 HTML 都是 7,406）。OpenCritic 显示分仍是 85，主页推荐仍印 87%，页内 percentRecommended 仍是 87.2340425531915%，收录仍是 47，Top Critic 仍是 25，第 93 百分位未变，玩家进度仍是 10／20。Metacritic Metascore 仍是 84，主页由 52 则改为 53 则（50／94%、3／6%、0）。玩家分由 7.7／10、82 则升至 7.8／10、85 则：60 正面／页印 71%、12 混合／页印 14%、13 负面／页印 15%。60＋12＋13＝85。列表页同印 7.8 与同一分项。Showing 29 是分页。Showing 54 多过计分 53，是分页。",
+        "en": "Rechecked scores. Steam is still Very Positive and still 80% positive, now of 7,406 reviews (was 7,088). The 09:00 script and the live-page HTML both say 7,406. OpenCritic's displayed score is still 85, recommend still prints 87%, page-data percentRecommended is still 87.2340425531915%, the count is still 47, the Top Critic subset is still 25, the 93rd percentile is unchanged, and player progress is still 10/20. Metacritic Metascore is still 84, now across 53 critic reviews (was 52: 50/94%, 3/6%, 0). The User Score rose from 7.7/10 across 82 to 7.8/10 across 85: 60 positive / printed 71%, 12 mixed / printed 14%, 13 negative / printed 15%. 60+12+13=85. The list page prints the same 7.8 and the same split. Showing 29 is pagination. Showing 54 is higher than the scored 53, so it is pagination.",
+        "ja": "スコアを再確認。Steam は Very Positive、80% のまま、件数は 7,088 件から 7,406 件（09:00 のスクリプトと実ページ HTML はどちらも 7,406 件）。OpenCritic の表示点は 85、主頁の推薦印字は 87%、ページ内 percentRecommended は 87.2340425531915%、収録は 47 件、Top Critic は 25 件、93 パーセンタイルは変わらず、プレイヤー進捗は 10／20 のまま。Metacritic の Metascore は 84、主頁は 52 件から 53 件（50／94%、3／6%、0）。ユーザースコアは 7.7／10、82 件から 7.8／10、85 件へ上がった。好評 60／印字 71%、混合 12／印字 14%、否定 13／印字 15%。60＋12＋13＝85。一覧も 7.8 と同じ内訳。Showing 29 はページ分割。Showing 54 は採点 53 より多く、ページ分割。",
+        "ko": "점수를 다시 확인했다. Steam은 Very Positive, 80%를 유지하고 건수는 7,088건에서 7,406건이다（09:00 스크립트와 실페이지 HTML 모두 7,406건）. OpenCritic 표시 점수는 85, 메인 추천 인쇄는 87%, 페이지 데이터 percentRecommended는 87.2340425531915%, 수록은 47건, Top Critic은 25건 그대로, 93번째 백분위는 그대로, 플레이어 진행은 10／20 그대로다. Metacritic Metascore는 84, 메인 페이지는 52건에서 53건（50／94%, 3／6%, 0）이다. 사용자 점수는 7.7／10, 82건에서 7.8／10, 85건으로 올랐다. 긍정 60／인쇄 71%, 혼합 12／인쇄 14%, 부정 13／인쇄 15%. 60＋12＋13＝85. 목록도 7.8과 같은 내역이다. Showing 29는 페이지 나눔이다. Showing 54는 채점 53보다 많아 페이지 나눔이다."
+      }
+    },
+    {
       "at": "2026-12-11T00:39:00+08:00",
       "category": "reference",
       "slug": "official-updates",
