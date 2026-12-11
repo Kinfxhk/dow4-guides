@@ -2,7 +2,7 @@
 locale: en
 slug: dev-diaries
 title: Dev Diaries & Interviews
-updated: 2026-12-03
+updated: 2026-12-11
 ---
 
 # Dev Diaries & Interviews
@@ -75,9 +75,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-sta
 
 Source: https://store.steampowered.com/news/app/2272360/view/1847920302247757
 
-## Official developer blogs
-
-### Multiplayer AMA
+## Official multiplayer AMA blog
 
 **[Official]** Deep Silver's multiplayer AMA blog. Questions came from the official Discord. Jan Theysen and Elliott Verbiest answered.
 
@@ -88,6 +86,8 @@ Source: https://store.steampowered.com/news/app/2272360/view/1847920302247757
 - At the time of the post, Elliott's playable favourite was Necrons. Jan's was Adeptus Mechanicus. Both said the Army Painter would offer more options than other painters they knew. That was a preview. The later rules are on [Army Painter](army-painter.md).
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+
+## Combat Director and Back to War
 
 ### Combat Director
 
@@ -109,6 +109,8 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/take-a-closer-look-
 - Damaged player buildings collapse. Scenic structures and vehicle wrecks can be reduced to rubble. A Gorkanaut's rokkit barrage does not all land.
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/a-closer-look-at-dawn-of-war-iv-s-back-to-war-in-engine-trailer
+
+## The studio and the first reveal
 
 ### KING Art, the Gamescom reveal, and IGN First
 

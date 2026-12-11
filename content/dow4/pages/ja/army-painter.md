@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Army Painter
@@ -42,6 +42,8 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 **【公式】** Launch Changelog（2026-12-01、香港時間）は、Ctrl+C と Ctrl+V を追加し、選択した 3D モデル部品のスタイルを別の部品へコピーできるようにしました。部品選択と見た目の一貫性も改善しています。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 待機アニメーション
 
 **【公式】** Hotfix Update は、12月3日の世界同時発売より前の投入を目指す項目として、ペインターで待機アニメーションを一時停止できる機能を挙げています。記事の時点では開発中です。その記事が本日入ると書いた修正（Last Stand の安定性、ロビー、Steam Cloud、サーバー）には入っていません。修正の全文は [開発者日誌・インタビュー](dev-diaries.md)。
 

@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: army-painter
 title: Army Painter
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Army Painter
@@ -43,10 +43,13 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 **【官方】** Launch Changelog（2026-12-01，香港时间）新增 Ctrl+C 与 Ctrl+V，用来把所选 3D 模型部件的样式复制到另一个部件，并改进部件选择与视觉一致性。
 
+来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 待机动画
+
 **【官方】** Hotfix Update 把「在 Painter 里暂停待机动画」写进 12 月 3 日全球上市前准备部署的修复。写这篇时，它还不是已上线项。完整热修见 [开发者日志与专访](dev-diaries.md)。
 
-来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
-https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 **【官方】** Day 1 Patch（全球上市当日）已把先前预告的选项实装：编辑配色时可暂停单位动画。同一则亦新增可把 Master Volume 拉到 100 以上。没有写单位数值改动。
 

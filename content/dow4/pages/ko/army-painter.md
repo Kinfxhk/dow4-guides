@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Army Painter
@@ -35,10 +35,13 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
 
 **【공식】** Launch Changelog（2026-12-01, 홍콩 시간）는 Ctrl+C와 Ctrl+V를 추가해, 선택한 3D 모델 부품의 스타일을 다른 부품에 복사할 수 있게 했습니다. 부품 선택과 시각적 일관성도 개선했습니다.
 
+출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 대기 애니메이션
+
 **【공식】** 「Hotfix Update」는 12월 3일 전 세계 출시 전에 넣을 수정으로, Painter에서 대기 애니메이션을 멈추는 기능을 적습니다. 첫 핫픽스 당일 적용 목록에는 없습니다. 핫픽스 전체는 [개발자 일지 및 인터뷰](dev-diaries.md).
 
-출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
-https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 **【공식】** Day 1 Patch(글로벌 출시 당일)는 앞서 예고만 했던 옵션을 넣었습니다. 도색을 편집하는 동안 유닛 애니메이션을 일시정지할 수 있습니다. 같은 공지는 Master Volume을 100 위로 올리는 옵션도 추가했습니다. 유닛 수치 변경은 적혀 있지 않습니다.
 

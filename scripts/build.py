@@ -1273,12 +1273,23 @@ def has_un_word(title: str) -> bool:
     return any(word in title for word in ("尚未", "未確認", "미확인"))
 
 
+def is_official_multiplayer_blog(title: str) -> bool:
+    """Deep Silver's multiplayer blog is not the Reddit Discord AMA transcription."""
+    if re.search(r"^Official multiplayer(?: AMA)?(?: blog)?$", title, re.I):
+        return True
+    if "公式サイトのマルチプレイ AMA" in title or "공식 멀티플레이 AMA" in title:
+        return True
+    return title.startswith("官方多人 AMA")
+
+
 def section_kind(title: str) -> str:
     if re.search(r"新手|初心|초보|beginner|for new players|入門|入门", title, re.I):
         return "beginner"
     if re.search(r"進階|进阶|advanced|hardcore|上級|深入|고급|하드코어", title, re.I):
         return "advanced"
-    if "AMA" in title or any(word in title for word in ("開發者", "开发者", "開発者", "개발자")):
+    if not is_official_multiplayer_blog(title) and (
+        "AMA" in title or any(word in title for word in ("開發者", "开发者", "開発者", "개발자"))
+    ):
         return "ama"
     has_un = has_un_word(title)
     has_third = has_third_word(title)
@@ -5337,6 +5348,10 @@ def self_check(pages: dict, archive: dict) -> None:
     assert "Foo_(bar)" in sample_note
     assert "badge-pair" in badge_from_plain("公式対この AMA")
     assert "badge-ama" in badge_from_plain("公式対この AMA")
+    assert section_kind("Official multiplayer AMA blog") == "official"
+    assert section_kind("官方多人 AMA 網誌") == "official"
+    assert section_kind("Developer AMA addendum") == "ama"
+    assert section_kind("開發者 AMA 補充") == "ama"
     assert "badge-pair" in badge_from_plain("공식 대 이 AMA")
     assert "badge-pair" in badge_from_plain("公式対第三者")
     assert "badge-pair" not in badge_from_plain("第三方（wiki，預覽版 tooltip）")
