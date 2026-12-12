@@ -2,6 +2,95 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-12T16:00:00+08:00",
+      "author": "RoyalUnai / Thairish / Lion Jonson",
+      "claim": {
+        "zh-Hant": "Steam 玩家 RoyalUnai（香港時間 2026-12-12）的帖題是 Translocation Science broken。正文寫 Last Stand 裡這個能力自第一個補丁／更新之後完全不能用。留言者 Thairish 寫 +1，但接著說有時可以用，視該場而定：若一次放不出，整場都放不出，下一場則可能可以。Lion Jonson 只寫 +1、不能用，沒有寫模式，也沒有逐步複測。官方 Patch 1 寫的是目的地必須在友方 Power Matrix 內，沒有寫 Last Stand 完全不能施放。三句不完全相同。不把放不出寫成已確認的能力損壞，亦不改官方那句目的地限制。",
+        "zh-Hans": "Steam 玩家 RoyalUnai（香港时间 2026-12-12）的帖题是 Translocation Science broken。正文写 Last Stand 里这个能力自第一个补丁／更新之后完全不能用。留言者 Thairish 写 +1，但接着说有时可以用，视该场而定：若一次放不出，整场都放不出，下一场则可能可以。Lion Jonson 只写 +1、不能用，没有写模式，也没有逐步复测。官方 Patch 1 写的是目的地必须在友方 Power Matrix 内，没有写 Last Stand 完全不能施放。三句不完全相同。不把放不出写成已确认的能力损坏，亦不改官方那句目的地限制。",
+        "en": "Steam player RoyalUnai (2026-12-12, Hong Kong time) titled the thread Translocation Science broken. The body says that in Last Stand the ability does not work at all anymore since the first patch or update. Commenter Thairish writes +1, then says it does work sometimes and depends on the match: if it cannot be cast once, it will not work for the rest of that match, but it may work in the next one. Lion Jonson only writes +1 and that it is not working, with no mode and no step-by-step retest. Official Patch 1 says the destination must be inside a friendly Power Matrix. It does not say Last Stand cannot cast the ability at all. The three sentences do not fully match. A failed cast is not written as a confirmed broken ability, and the official destination limit is not rewritten.",
+        "ja": "Steam の RoyalUnai（香港時間 2026-12-12）のスレ題は Translocation Science broken。本文は、Last Stand でこのアビリティが最初のパッチ／更新以降まったく使えなくなったと書いている。Thairish は +1 としたうえで、試合によっては使える、一度出せないと試合中はずっと出せないが次の試合では出せることがある、と書いている。Lion Jonson は +1、使えない、とだけ書き、モードも手順の再検証もない。公式 Patch 1 は転送先が友軍 Power Matrix 内でなければならないと書き、Last Stand でまったく発動できないとは書いていない。3 人の文は完全には一致しない。出せないことを確定したアビリティ破損にはせず、公式の転送先制限も書き換えない。",
+        "ko": "Steam 플레이어 RoyalUnai(홍콩 시간 2026-12-12)의 글 제목은 Translocation Science broken이다. 본문은 Last Stand에서 이 능력이 첫 패치／업데이트 이후 전혀 쓸 수 없게 됐다고 했다. Thairish는 +1이라고 한 뒤, 경기마다 다르며 가끔은 되고, 한 번 못 쓰면 그 경기 내내 안 되지만 다음 경기에서는 될 수 있다고 했다. Lion Jonson은 +1, 안 된다고만 했고 모드도 단계별 재확인도 없다. 공식 Patch 1은 목적지가 아군 Power Matrix 안이어야 한다고 적었고, Last Stand에서 전혀 시전할 수 없다고는 적지 않았다. 세 문장은 완전히 같지 않다. 시전 실패를 확정된 능력 파손으로 쓰지 않으며, 공식 목적지 제한도 고치지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721373779/",
+        "https://store.steampowered.com/news/app/2272360/view/1851729137115266"
+      ],
+      "why": {
+        "zh-Hant": "三人不是同一句。Thairish 說有時能放，與「完全不能用」不一致。官方只寫目的地限制。不寫成背水一戰頁已確認錯誤，亦不改派系頁的官方句子。",
+        "zh-Hans": "三人不是同一句。Thairish 说有时能放，与「完全不能用」不一致。官方只写目的地限制。不写成背水一战页已确认错误，亦不改阵营页的官方句子。",
+        "en": "The three reports are not the same sentence. Thairish says it sometimes works, which does not match \"does not work at all.\" The official note only limits the destination. Not written as a confirmed Last Stand bug, and the official sentence on the factions page is not rewritten.",
+        "ja": "3 人は同じ文ではない。Thairish は時々使えるとしており、「まったく使えない」とは一致しない。公式は転送先の制限だけを書いている。Last Stand 頁の確定不具合にはせず、勢力頁の公式の文も書き換えない。",
+        "ko": "세 사람은 같은 문장이 아니다. Thairish는 가끔 된다고 해 '전혀 안 된다'와 같지 않다. 공식은 목적지 제한만 적었다. Last Stand 페이지의 확정 오류로 쓰지 않으며, 진영 페이지의 공식 문장도 고치지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-12T16:00:00+08:00",
+      "author": "Flexecutioner",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Flexecutioner（香港時間 2026-12-12 15:09）稱，2026-12-11 的一場 1v1 裡，對方的 Chronomancer 血量沒有上限。全軍集火可以把血打到 0，它會補滿，然後重複，直到打掉自己的基地。作者寫，作為遠程支援英雄，它比 Company Master 更能扛。帖內沒有留言。沒有寫是哪一個技能。不把它併進既有的 Timesplitter Mantle 解包數字，亦不引成已確認的無敵。",
+        "zh-Hans": "Steam 玩家 Flexecutioner（香港时间 2026-12-12 15:09）称，2026-12-11 的一场 1v1 里，对方的 Chronomancer 血量没有上限。全军集火可以把血打到 0，它会补满，然后重复，直到打掉自己的基地。作者写，作为远程支援英雄，它比 Company Master 更能扛。帖内没有留言。没有写是哪一个技能。不把它并进既有的 Timesplitter Mantle 解包数字，亦不引成已确认的无敌。",
+        "en": "Steam player Flexecutioner (2026-12-12 15:09 Hong Kong time) says that in a 1v1 on 2026-12-11 the opponent's Chronomancer had unlimited health. Focusing it with the whole army brought it to 0, it healed to full, and that repeated until it destroyed the author's base. The author says that, for a ranged support hero, it tanked better than the Company Master. The thread has no comments. No ability is named. Not merged into the existing Timesplitter Mantle file-diff figures, and not written as confirmed invulnerability.",
+        "ja": "Steam の Flexecutioner（香港時間 2026-12-12 15:09）は、2026-12-11 の 1v1 で相手の Chronomancer の HP に上限がなかったと書いている。全軍で集中すると 0 まで減るが全回復し、それが繰り返されて自分の基地を壊された。遠距離支援ヒーローなのに Company Master より耐えたとしている。スレにコメントはない。どのアビリティかは書いていない。既存の Timesplitter Mantle のファイル比較数値にはまとめず、確定した無敵とも書かない。",
+        "ko": "Steam 플레이어 Flexecutioner(홍콩 시간 2026-12-12 15:09)는 2026-12-11의 1v1에서 상대 Chronomancer의 체력에 상한이 없었다고 했다. 전군이 집중하면 0까지 깎이지만 가득 회복하고, 그 일이 반복되어 자신의 기지를 부쉈다고 했다. 원거리 지원 영웅인데 Company Master보다 더 잘 버틴다고 했다. 글에 댓글은 없다. 어느 스킬인지는 적지 않았다. 기존의 Timesplitter Mantle 파일 비교 수치에 합치지 않으며, 확정된 무적으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721390745/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言。打到 0 又補滿，與既有的 Last Stand 全軍零傷害不是同一句，也不是解包表上的無敵倍率。不寫成派系頁已確認問題。",
+        "zh-Hans": "单一玩家、没有留言。打到 0 又补满，与既有的 Last Stand 全军零伤害不是同一句，也不是解包表上的无敌倍率。不写成阵营页已确认问题。",
+        "en": "One player, no comments. Dropping to 0 and healing to full is not the same sentence as the existing Last Stand army-wide zero-damage report, and it is not the file-diff invulnerability modifier. Not written as a confirmed factions-page issue.",
+        "ja": "単一プレイヤーでコメントがない。0 まで減らして全回復、という点は、既存の Last Stand 全軍無ダメージとも、ファイル比較の無敵倍率とも同じ文ではない。勢力頁の確定問題にはしない。",
+        "ko": "단일 플레이어이고 댓글이 없다. 0까지 깎인 뒤 가득 회복된다는 점은 기존의 Last Stand 전군 무피해와도, 파일 비교의 무적 배율과도 같은 문장이 아니다. 진영 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-12T16:00:00+08:00",
+      "author": "Mika / Invictus",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Mika（香港時間 2026-12-12）稱，Necron 戰役成就在合作裡跳給了同伴，自己是房主卻沒有跳。作者寫在結尾重載自動存檔，仍然沒有。留言者 Invictus 寫，自己的戰役完成成就要等下一條戰役的第一個任務打完才跳，沒有寫是 Necron，也沒有寫合作房主。兩句不是同一句。這與既有的自訂塗裝成就、以及打一場 Skirmish 或多人仍不解鎖，不是同一項成就。不引述任務內容。",
+        "zh-Hans": "Steam 玩家 Mika（香港时间 2026-12-12）称，Necron 战役成就在合作里跳给了同伴，自己是房主却没有跳。作者写在结尾重载自动存档，仍然没有。留言者 Invictus 写，自己的战役完成成就要等下一条战役的第一个任务打完才跳，没有写是 Necron，也没有写合作房主。两句不是同一句。这与既有的自定义涂装成就、以及打一场 Skirmish 或多人仍不解锁，不是同一项成就。不引述任务内容。",
+        "en": "Steam player Mika (2026-12-12, Hong Kong time) says the Necron campaign achievement popped for the co-op partner but not for the author, who was hosting. The author says reloading the autosave at the end still did not pop it. Commenter Invictus says their campaign-completion achievements do not pop until the first mission of the next campaign is finished, and does not name Necrons or a co-op host. The two sentences are not the same. Distinct from the existing custom Painter achievement and from the achievement for playing one Skirmish or multiplayer match. No mission content is quoted.",
+        "ja": "Steam の Mika（香港時間 2026-12-12）は、Necron キャンペーンの実績が協力の相方には解除され、ホストである自分には解除されなかったと書いている。終わりでオートセーブを読み直しても解除されなかったとしている。Invictus は、自分のキャンペーン完了実績は次のキャンペーンの最初の任務を終えるまで解除されないと書き、Necron とも協力ホストとも書いていない。2 人の文は同じではない。既存のカスタム配色の実績、および Skirmish またはマルチを 1 試合プレイする実績とは別項目。任務内容は引用しない。",
+        "ko": "Steam 플레이어 Mika(홍콩 시간 2026-12-12)는 Necron 캠페인 도전 과제가 협동의 동료에게는 해제되고, 방장인 자신에게는 해제되지 않았다고 했다. 끝에서 자동 세이브를 다시 불러도 그대로였다고 했다. Invictus는 자신의 캠페인 완료 과제는 다음 캠페인의 첫 임무를 끝내야 해제된다고 했고, Necron도 협동 방장도 적지 않았다. 두 문장은 같지 않다. 기존의 커스텀 도색 과제, 그리고 Skirmish 또는 멀티 한 판 과제와는 다른 항목이다. 임무 내용은 인용하지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721390030/"
+      ],
+      "why": {
+        "zh-Hant": "同一帖兩人都說戰役完成成就沒有即時跳，但一人是合作房主的 Necron 成就，另一人是打完下一條戰役的第一個任務才跳。沒有複測同一句。不寫成戰役頁已確認問題，亦不併進塗裝或遭遇戰成就那一則。",
+        "zh-Hans": "同一帖两人都说战役完成成就没有即时跳，但一人是合作房主的 Necron 成就，另一人是打完下一条战役的第一个任务才跳。没有复测同一句。不写成战役页已确认问题，亦不并进涂装或遭遇战成就那一则。",
+        "en": "Two people in one thread say a campaign-completion achievement did not pop immediately, but one is the host's Necron achievement in co-op and the other waits until the first mission of the next campaign. The same sentence was not retested. Not written as a confirmed campaign issue, and not merged into the Painter or Skirmish achievement item.",
+        "ja": "同一スレの 2 人がキャンペーン完了実績がすぐ解除されないと書くが、一方は協力ホストの Necron 実績、もう一方は次キャンペーンの最初の任務を終えてからだ。同じ文の再検証はない。キャンペーン頁の確定問題にはせず、ペイントまたはスカーミッシュの実績の件にもまとめない。",
+        "ko": "같은 글의 두 사람이 캠페인 완료 과제가 바로 해제되지 않는다고 했지만, 한 사람은 협동 방장의 Necron 과제이고 다른 사람은 다음 캠페인의 첫 임무를 끝내야 한다. 같은 문장의 재확인은 없다. 캠페인 페이지의 확정 문제로 쓰지 않으며, 도색 또는 교전 과제 항목에도 합치지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-12T16:00:00+08:00",
+      "author": "Zalhey",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Zalhey（香港時間 2026-12-12 03:07）稱，Last Stand 裡若自己是有空投艙的 Captain，其他人全滅之後空投艙仍可部署，對局就不算輸掉，因為仍有單位「可用」。作者寫對方掛機，投降要對方也按，自己被困在可能不會結束的對局，最後把遊戲弄崩潰才能再打。留言者 Mr Eos 談的是掛機名單同低等級玩家，沒有複測空投艙仍算存活、對局不結束。不把弄崩潰遊戲寫成解法。",
+        "zh-Hans": "Steam 玩家 Zalhey（香港时间 2026-12-12 03:07）称，Last Stand 里若自己是有空投舱的 Captain，其他人全灭之后空投舱仍可部署，对局就不算输掉，因为仍有单位「可用」。作者写对方挂机，投降要对方也按，自己被困在可能不会结束的对局，最后把游戏弄崩溃才能再打。留言者 Mr Eos 谈的是挂机名单同低等级玩家，没有复测空投舱仍算存活、对局不结束。不把弄崩溃游戏写成解法。",
+        "en": "Steam player Zalhey (2026-12-12 03:07 Hong Kong time) says that in Last Stand, a Captain who still has drop pods to deploy does not count as losing after everyone else is dead, because units are still \"available.\" The author says the other player was AFK, surrender needs that player to click too, and they were stuck in a match that might never end, so they crashed the game to play another. Commenter Mr Eos talks about an AFK list and low-level players, and does not retest drop pods still counting as alive or the match not ending. Crashing the game is not written as a fix.",
+        "ja": "Steam の Zalhey（香港時間 2026-12-12 03:07）は、Last Stand で自分がドロップポッドをまだ展開できる Captain だと、他が全滅したあともポッドを展開できるため、まだユニットが「使える」として試合が敗北にならないと書いている。相手は AFK で、降伏は相手も押す必要があり、終わらないかもしれない試合に閉じ込められ、別の試合に入るためにゲームをクラッシュさせたと書いている。Mr Eos は AFK の名簿と低レベルの話だけで、ポッドが生存扱いで試合が終わらない点は再検証していない。ゲームをクラッシュさせることは対処として書かない。",
+        "ko": "Steam 플레이어 Zalhey(홍콩 시간 2026-12-12 03:07)는 Last Stand에서 자신이 드롭 포드를 아직 배치할 수 있는 Captain이면, 다른 사람이 전멸한 뒤에도 포드를 배치할 수 있어 유닛이 아직 '사용 가능'하므로 경기가 패배로 처리되지 않는다고 했다. 상대는 잠수였고 항복은 상대도 눌러야 해서, 끝나지 않을 수 있는 경기에 갇혔고 다른 경기를 하려면 게임을 크래시시켰다고 했다. Mr Eos는 잠수 명단과 낮은 레벨 이야기만 했고, 포드가 생존으로 남아 경기가 끝나지 않는 점은 재확인하지 않았다. 게임을 크래시시키는 절차는 해결책으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574934781721338731/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家。留言沒有複測空投艙仍算可用、對局不結束。不寫成背水一戰頁已確認規則，亦不把弄崩潰遊戲寫成避坑。",
+        "zh-Hans": "单一玩家。留言没有复测空投舱仍算可用、对局不结束。不写成背水一战页已确认规则，亦不把弄崩溃游戏写成避坑。",
+        "en": "One player. The comment does not retest drop pods still counting as available or the match not ending. Not written as a confirmed Last Stand rule, and crashing the game is not written as a workaround.",
+        "ja": "単一プレイヤー。コメントは、ポッドが使用可能のまま試合が終わらない点を再検証していない。Last Stand 頁の確定仕様にはせず、ゲームをクラッシュさせることも対処にはしない。",
+        "ko": "단일 플레이어다. 댓글은 포드가 사용 가능으로 남아 경기가 끝나지 않는 점을 재확인하지 않았다. Last Stand 페이지의 확정 규칙으로 쓰지 않으며, 게임을 크래시시키는 것도 우회법으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-11T16:00:00+08:00",
       "author": "WikiTactics / dow4guides.com / Razihel",
       "claim": {
@@ -310,11 +399,11 @@
         "https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/"
       ],
       "why": {
-        "zh-Hant": "兩帖都指向 10 系列對 Necrons 崩潰，但沒有兩人寫出同一套已成功步驟。不把複製檔案寫成避坑。PLAION 的 Hotfix 1.0.6 寫了 Necrons 對戰崩潰，但沒有寫 10 系，本站未覆核，不標成已修復。",
-        "zh-Hans": "两帖都指向 10 系列对 Necrons 崩溃，但没有两人写出同一套已成功步骤。不把复制文件写成避坑。PLAION 的 Hotfix 1.0.6 写了 Necrons 对战崩溃，但没有写 10 系，本站未复核，不标成已修复。",
-        "en": "Both threads point to 10-series crashes against Necrons, but two people did not write the same steps that worked. File-copy steps are not written as a workaround. PLAION's Hotfix 1.0.6 names a Necron-fight crash fix but not the 10-series. This site has not retested it, so it is not marked fixed.",
-        "ja": "2 スレとも 10 シリーズの対 Necrons クラッシュを指すが、同じ成功手順を 2 人が書いてはいない。ファイルコピーは対処として書かない。PLAION の Hotfix 1.0.6 は対 Necrons のクラッシュ修正を書くが、10 シリーズは書いていない。本サイトは未再確認で、修正済みにはしない。",
-        "ko": "두 글 모두 10 시리즈의 Necrons 상대 크래시를 가리키지만, 같은 성공 절차를 두 사람이 적지는 않았다. 파일 복사는 우회법으로 쓰지 않는다. PLAION의 Hotfix 1.0.6은 Necrons 전투 크래시 수정을 적지만 10 시리즈는 적지 않았다. 이 사이트는 재확인하지 않아 수정됐다고 표시하지 않는다."
+        "zh-Hant": "兩帖都指向 10 系列對 Necrons 崩潰，但沒有兩人寫出同一套已成功步驟。不把複製檔案寫成避坑。PLAION 的 Hotfix 1.0.6 寫了 Necrons 對戰崩潰，但沒有寫 10 系，本站未覆核，不標成已修復。2026-12-12，nattie 在 Archangel 的帖寫 GTX 1060 3GB 於自己所寫的 Patch 1 客戶端字串之後仍然崩潰。官方 Patch 1 沒有寫這個錯誤碼。不把 1.0.7 寫成官方版本名，亦不把複製 DLL 寫成解法。系統需求頁已補這則，仍不標成已修復。",
+        "zh-Hans": "两帖都指向 10 系列对 Necrons 崩溃，但没有两人写出同一套已成功步骤。不把复制文件写成避坑。PLAION 的 Hotfix 1.0.6 写了 Necrons 对战崩溃，但没有写 10 系，本站未复核，不标成已修复。2026-12-12，nattie 在 Archangel 的帖写 GTX 1060 3GB 于自己所写的 Patch 1 客户端字符串之后仍然崩溃。官方 Patch 1 没有写这个错误码。不把 1.0.7 写成官方版本名，亦不把复制 DLL 写成解法。系统需求页已补这则，仍不标成已修复。",
+        "en": "Both threads point to 10-series crashes against Necrons, but two people did not write the same steps that worked. File-copy steps are not written as a workaround. PLAION's Hotfix 1.0.6 names a Necron-fight crash fix but not the 10-series. This site has not retested it, so it is not marked fixed. On 2026-12-12, nattie wrote in Archangel's thread that a GTX 1060 3GB still crashed after the Patch 1 client string they wrote. Official Patch 1 does not name this error code. 1.0.7 is not written as an official version name, and copying DLLs is not written as a fix. The system-requirements page now includes this retest, and it is still not marked fixed.",
+        "ja": "2 スレとも 10 シリーズの対 Necrons クラッシュを指すが、同じ成功手順を 2 人が書いてはいない。ファイルコピーは対処として書かない。PLAION の Hotfix 1.0.6 は対 Necrons のクラッシュ修正を書くが、10 シリーズは書いていない。本サイトは未再確認で、修正済みにはしない。2026-12-12、nattie は Archangel のスレで、GTX 1060 3GB が自分の書いた Patch 1 のクライアント文字列のあとでもクラッシュすると書いている。公式 Patch 1 にこのエラーコードはない。1.0.7 は公式のバージョン名にはせず、DLL のコピーも対処にはしない。動作環境頁にこの再検証を足したが、修正済みにはしない。",
+        "ko": "두 글 모두 10 시리즈의 Necrons 상대 크래시를 가리키지만, 같은 성공 절차를 두 사람이 적지는 않았다. 파일 복사는 우회법으로 쓰지 않는다. PLAION의 Hotfix 1.0.6은 Necrons 전투 크래시 수정을 적지만 10 시리즈는 적지 않았다. 이 사이트는 재확인하지 않아 수정됐다고 표시하지 않는다. 2026-12-12, nattie는 Archangel의 글에서 GTX 1060 3GB가 자신이 적은 Patch 1 클라이언트 문자열 뒤에도 크래시된다고 했다. 공식 Patch 1에는 이 오류 코드가 없다. 1.0.7을 공식 버전 이름으로 쓰지 않으며, DLL 복사도 해결책으로 쓰지 않는다. 시스템 요구 사항 페이지에 이 재확인을 넣었고, 수정됐다고 표시하지 않는다."
       }
     },
     {

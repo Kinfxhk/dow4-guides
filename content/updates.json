@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-12T16:00:00+08:00",
+      "category": "reference",
+      "slug": "system-reqs",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "補上 2026-12-12 的複測：nattie 稱 GTX 1060 3GB 在自己所寫的 Patch 1 客戶端字串之後，Necron 單位或特效出現時仍然崩潰。djentleman 的 GTX 1060 6GB 沒有重寫該版本字。官方 Patch 1 沒有這個錯誤碼。不把 1.0.7 寫成官方版本名，亦不把複製 DLL 寫成解法。",
+        "zh-Hans": "补上 2026-12-12 的复测：nattie 称 GTX 1060 3GB 在自己所写的 Patch 1 客户端字符串之后，Necron 单位或特效出现时仍然崩溃。djentleman 的 GTX 1060 6GB 没有重写该版本字。官方 Patch 1 没有这个错误码。不把 1.0.7 写成官方版本名，亦不把复制 DLL 写成解法。",
+        "en": "Added the 2026-12-12 retest: nattie says a GTX 1060 3GB still crashes when Necron units or VFX appear, after the Patch 1 client string they wrote. djentleman's GTX 1060 6GB does not restate that version string. Official Patch 1 does not name this error code. 1.0.7 is not written as an official version name, and copying DLLs is not written as a fix.",
+        "ja": "2026-12-12 の再検証を追加。nattie は、自分の書いた Patch 1 のクライアント文字列のあとでも、GTX 1060 3GB は Necron のユニットや演出でクラッシュすると書いている。djentleman の GTX 1060 6GB はそのバージョン文字列を書き直していない。公式 Patch 1 にこのエラーコードはない。1.0.7 は公式のバージョン名にせず、DLL のコピーも対処にしない。",
+        "ko": "2026-12-12 재확인을 넣었다. nattie는 자신이 적은 Patch 1 클라이언트 문자열 뒤에도 GTX 1060 3GB가 Necron 유닛이나 효과에서 크래시된다고 했다. djentleman의 GTX 1060 6GB는 그 버전 문자열을 다시 적지 않았다. 공식 Patch 1에는 이 오류 코드가 없다. 1.0.7을 공식 버전 이름으로 쓰지 않으며, DLL 복사도 해결책으로 쓰지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-12T16:00:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增四則：Last Stand 的 Translocation Science 自第一個補丁後放不出、1v1 的 Chronomancer 打到 0 又補滿、Necron 戰役成就沒有跳給房主，以及空投艙仍可部署時對局不算輸掉。都不寫成已確認解法。不把 1.0.7 寫成官方版本名。",
+        "zh-Hans": "待核实清单新增四则：Last Stand 的 Translocation Science 自第一个补丁后放不出、1v1 的 Chronomancer 打到 0 又补满、Necron 战役成就没有跳给房主，以及空投舱仍可部署时对局不算输掉。都不写成已确认解法。不把 1.0.7 写成官方版本名。",
+        "en": "Added four unconfirmed inbox items: Last Stand Translocation Science not casting since the first patch, a 1v1 Chronomancer that heals to full from 0, a Necron campaign achievement that did not pop for the host, and a match that does not count as a loss while drop pods can still deploy. None is written as a confirmed fix. 1.0.7 is not written as an official version name.",
+        "ja": "未確認リストに 4 件を追加した。最初のパッチ以降 Last Stand で Translocation Science が出せない件、1v1 の Chronomancer が 0 から全回復する件、Necron キャンペーン実績がホストに解除されない件、ドロップポッドをまだ展開できると敗北にならない件。いずれも確定対処にはしない。1.0.7 は公式のバージョン名にしない。",
+        "ko": "미확인 목록에 네 건을 추가했다. 첫 패치 이후 Last Stand에서 Translocation Science를 못 쓰는 건, 1v1 Chronomancer가 0에서 가득 회복하는 건, Necron 캠페인 과제가 방장에게 해제되지 않는 건, 드롭 포드를 아직 배치할 수 있으면 패배가 아닌 건. 어느 것도 확정 해결책으로 쓰지 않는다. 1.0.7을 공식 버전 이름으로 쓰지 않는다."
+      }
+    },
+    {
       "at": "2026-12-12T09:01:00+08:00",
       "category": "reference",
       "slug": "reviews",

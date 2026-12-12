@@ -2,7 +2,7 @@
 locale: ko
 slug: system-reqs
 title: 시스템 요구 사항
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 # 시스템 요구 사항
@@ -49,7 +49,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 출처: https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
 
-**【제3자／미확인】** GTX 1080 Ti 또는 10 시리즈 그래픽 카드를 쓰는 여러 플레이어가 Necrons 유닛이나 효과가 나올 때 게임이 멈추고 소리가 걸리다가 응답 없음 또는 바탕화면으로 튕긴다고 적었다. Archangel은 버전 1.0.4(2026_11_delivery_day1)에서 평소 60프레임을 유지하고 스크립트 Necron 이벤트에서만 튕기며, Player.log 끝에 `d3d11: failed to create buffer`(`0x887A0005`)가 반복된다고 했다. 그래픽을 낮추고 파일을 검증하고 Smart App Control을 꺼도 소용없었고, Hardûn도 같다고 답했다. 다른 토론에서 Commander(GTX 1080 Ti)는 Necrons 상대의 4에서 5웨이브 근처에서만 튕긴다고 했고, Titan of helldriver issues는 AdMech 전은 끝까지 진행됐지만 Necrons, Last Stand의 Necron 웨이브, Chronomancer에서는 튕겼으며 오크 캠페인 약 60%에서는 없었다고 했다. TMiR은 10 시리즈 카드에서 10번 중 8번, 기술 완료 후 약 5초 안에 튕겼다고 했다. 댓글의 Seren은 DXVK 2.4.1의 `d3d11.dll`과 `dxgi.dll`을 게임 폴더에 넣으니 자신의 Necron 멈춤은 사라졌다고 썼고, Commander는 그 답글을 해결책으로 표시했지만 그 방법인지 V-Sync를 끈 것인지 모르겠다고 했다. 공식 최소 GPU는 GTX 1660이며 10 시리즈는 공개된 최소 사양에 없다. PLAION 플레이어 지원의 Hotfix Update 1.0.6은 Necrons와 함께 또는 맞붙어 싸울 때 날 수 있는 크래시를 고쳤다고 적지만, 그래픽 카드 모델명도 10 시리즈도 적지 않았다. 이 사이트는 실기 확인을 하지 않았고, 그 글을 10 시리즈 수정으로 다루지 않으며, 제3자 DLL도 공식 수정으로 다루지 않는다.
+**【제3자／미확인】** GTX 1080 Ti 또는 10 시리즈 그래픽 카드를 쓰는 여러 플레이어가 Necrons 유닛이나 효과가 나올 때 게임이 멈추고 소리가 걸리다가 응답 없음 또는 바탕화면으로 튕긴다고 적었다. Archangel은 버전 1.0.4(2026_11_delivery_day1)에서 평소 60프레임을 유지하고 스크립트 Necron 이벤트에서만 튕기며, Player.log 끝에 `d3d11: failed to create buffer`(`0x887A0005`)가 반복된다고 했다. 그래픽을 낮추고 파일을 검증하고 Smart App Control을 꺼도 소용없었고, Hardûn도 같다고 답했다. 다른 토론에서 Commander(GTX 1080 Ti)는 Necrons 상대의 4에서 5웨이브 근처에서만 튕긴다고 했고, Titan of helldriver issues는 AdMech 전은 끝까지 진행됐지만 Necrons, Last Stand의 Necron 웨이브, Chronomancer에서는 튕겼으며 오크 캠페인 약 60%에서는 없었다고 했다. TMiR은 10 시리즈 카드에서 10번 중 8번, 기술 완료 후 약 5초 안에 튕겼다고 했다. 댓글의 Seren은 DXVK 2.4.1의 `d3d11.dll`과 `dxgi.dll`을 게임 폴더에 넣으니 자신의 Necron 멈춤은 사라졌다고 썼고, Commander는 그 답글을 해결책으로 표시했지만 그 방법인지 V-Sync를 끈 것인지 모르겠다고 했다. 공식 최소 GPU는 GTX 1660이며 10 시리즈는 공개된 최소 사양에 없다. PLAION 플레이어 지원의 Hotfix Update 1.0.6은 Necrons와 함께 또는 맞붙어 싸울 때 날 수 있는 크래시를 고쳤다고 적지만, 그래픽 카드 모델명도 10 시리즈도 적지 않았다. 이 사이트는 실기 확인을 하지 않았고, 그 글을 10 시리즈 수정으로 다루지 않으며, 제3자 DLL도 공식 수정으로 다루지 않는다. 2026-12-12, 같은 글의 nattie는 자신의 PC가 GTX 1060 3GB, Intel Core i5-14600KF, 메모리 32GB이고, 클라이언트 문자열이 1.0.7+7087.119646.2026-12-10T12-45-40(2026_12_delivery_patch1), DX11이라고 적었다. nattie는 Hotfix 1.0.6과 Patch 1 뒤에도 Necron 유닛이나 효과가 나오면 멈추고 바탕 화면으로 크래시되며, 처음 본 것은 1.0.5라고 했다. 동시에 Windows는 NVIDIA 드라이버 재설정(nvlddmkm event 153)을 기록하고, Player.log는 Necron_Scarabs_Random과 Disintegration_Unit_Base를 생성한 뒤 같은 `d3d11: failed to create buffer`(`0x887A0005`)로 끝난다고 했다. nattie는 14번의 크래시가 모두 Necron 캠페인이라고 했다. 같은 날 djentleman은 GTX 1060 6GB, i7-8700K, 메모리 32GB에서 Necron 유닛이 있는 캠페인 임무가 크래시된다고 적었지만, 이 버전 문자열을 다시 적지는 않았다. 이 1.0.7은 플레이어 자신이 적은 것이다. 공식 Patch 1에는 버전 번호가 없고, 10 시리즈나 이 오류 코드도 없다. 1.0.7을 공식 버전 이름으로 쓰지 않으며, 글 안의 DLL 복사 절차도 해결책으로 쓰지 않는다.
 
 출처: https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
