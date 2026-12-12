@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: system-reqs
 title: 系統需求
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 # 系統需求
@@ -49,7 +49,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 來源：https://steamcommunity.com/app/2272360/discussions/0/573808248245775141/
 
-**【第三方／尚未確認】** 另有多名使用 GTX 1080 Ti 或 10 系顯卡的玩家回報，Necrons 單位或特效出現時，遊戲會凍結、音效卡住，然後無回應或崩潰到桌面。Archangel 在版本 1.0.4（2026_11_delivery_day1）寫到平常可維持 60 幀，只在腳本 Necron 事件崩潰，Player.log 末段重複 `d3d11: failed to create buffer`（`0x887A0005`）；降低畫質、驗證檔案、關閉 Smart App Control 都沒有用，Hardûn 回覆同樣情況。另一討論裡，Commander（GTX 1080 Ti）稱只在對上 Necrons、約第 4 至 5 波崩潰；Titan of helldriver issues 稱對 AdMech 能打完，對 Necrons、Last Stand 的 Necron 波次或 Chronomancer 則崩潰，獸人戰役約六成沒有這問題；TMiR 稱用 10 系卡時，10 次有 8 次在做完一項科技後約 5 秒內崩潰。留言者 Seren 寫把 DXVK 2.4.1 的 `d3d11.dll` 與 `dxgi.dll` 放進遊戲目錄後，自己的 Necron 凍結消失；Commander 把該則標成解答，但寫到不確定是這個做法還是關閉 V-Sync 才停下來。官方最低 GPU 是 GTX 1660，10 系不在公開最低需求內。PLAION 玩家支援的 Hotfix Update 1.0.6 寫，已修正與 Necrons 並肩或對戰時可能崩潰的問題，但沒有寫顯示卡型號，也沒有寫 10 系。本站未實機覆核，不把這則當成 10 系已修復，亦不把第三方 DLL 當成官方修法。
+**【第三方／尚未確認】** 另有多名使用 GTX 1080 Ti 或 10 系顯卡的玩家回報，Necrons 單位或特效出現時，遊戲會凍結、音效卡住，然後無回應或崩潰到桌面。Archangel 在版本 1.0.4（2026_11_delivery_day1）寫到平常可維持 60 幀，只在腳本 Necron 事件崩潰，Player.log 末段重複 `d3d11: failed to create buffer`（`0x887A0005`）；降低畫質、驗證檔案、關閉 Smart App Control 都沒有用，Hardûn 回覆同樣情況。另一討論裡，Commander（GTX 1080 Ti）稱只在對上 Necrons、約第 4 至 5 波崩潰；Titan of helldriver issues 稱對 AdMech 能打完，對 Necrons、Last Stand 的 Necron 波次或 Chronomancer 則崩潰，獸人戰役約六成沒有這問題；TMiR 稱用 10 系卡時，10 次有 8 次在做完一項科技後約 5 秒內崩潰。留言者 Seren 寫把 DXVK 2.4.1 的 `d3d11.dll` 與 `dxgi.dll` 放進遊戲目錄後，自己的 Necron 凍結消失；Commander 把該則標成解答，但寫到不確定是這個做法還是關閉 V-Sync 才停下來。官方最低 GPU 是 GTX 1660，10 系不在公開最低需求內。PLAION 玩家支援的 Hotfix Update 1.0.6 寫，已修正與 Necrons 並肩或對戰時可能崩潰的問題，但沒有寫顯示卡型號，也沒有寫 10 系。本站未實機覆核，不把這則當成 10 系已修復，亦不把第三方 DLL 當成官方修法。2026-12-12，同一帖的 nattie 寫，自己是 GTX 1060 3GB、Intel Core i5-14600KF、32GB，客戶端字串寫成 1.0.7+7087.119646.2026-12-10T12-45-40（2026_12_delivery_patch1）、DX11。nattie 稱 Hotfix 1.0.6 同 Patch 1 之後，Necron 單位或特效出現時仍然凍結並崩潰到桌面，第一次見到是 1.0.5；同時 Windows 記錄 NVIDIA 驅動重設（nvlddmkm event 153），Player.log 在生成 Necron_Scarabs_Random 同 Disintegration_Unit_Base 之後，以同一個 `d3d11: failed to create buffer`（`0x887A0005`）結束，並稱 14 次崩潰都在 Necron 戰役。同日 djentleman 寫自己是 GTX 1060 6GB、i7-8700K、32GB，有 Necron 單位的戰役任務會崩潰，但沒有重寫這串版本字。這串 1.0.7 是玩家自己寫的。官方 Patch 1 沒有版本號，也沒有寫 10 系或這個錯誤碼。不把 1.0.7 當成官方版本名，亦不把帖內複製 DLL 的步驟當成解法。
 
 來源：https://steamcommunity.com/app/2272360/discussions/0/573808248245972084/
 https://steamcommunity.com/app/2272360/discussions/0/573808248245855766/
