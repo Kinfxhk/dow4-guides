@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: campaign
 title: 戰役
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 # 戰役
@@ -115,8 +115,10 @@ https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_devel
 
 ## 社群回報戰役中途存檔未能回到存檔點（第三方／尚未確認）
 
-**【第三方／尚未確認】** 截至 Hotfix 1.0.6 的官方更新說明沒有寫這項。Reddit 討論串裡，insaneruffles 稱任務中途手動存檔後重新載入，會回到該關最開始；flacman 稱 Ork 戰役接近完成時做的手動存檔載入後損毀，只能重打；Efficient-Writer2014 稱自己最後一次手動存檔同樣回到關卡開頭，但 F5 快速存檔在自己這邊可以用。Steam 討論區 Widar1988 稱載入約 13 分鐘前的自動存檔沒有成功，關卡被重開，幾乎失去 1 小時進度。留言者 i-dot 只寫讀檔壞了；LOTSL 稱存檔似乎都只停在關卡開頭。F5 是否可用只是一位玩家的說法，本站未實機覆核，也不把它寫成解法。
+**【第三方／尚未確認】** 截至 Hotfix 1.0.6 的官方更新說明沒有寫這項。Reddit 討論串裡，insaneruffles 稱任務中途手動存檔後重新載入，會回到該關最開始；flacman 稱 Ork 戰役接近完成時做的手動存檔載入後損毀，只能重打；Efficient-Writer2014 稱自己最後一次手動存檔同樣回到關卡開頭，但 F5 快速存檔在自己這邊可以用。Steam 討論區 Widar1988 稱載入約 13 分鐘前的自動存檔沒有成功，關卡被重開，幾乎失去 1 小時進度。留言者 i-dot 只寫讀檔壞了；LOTSL 稱存檔似乎都只停在關卡開頭。F5 是否可用只是一位玩家的說法，本站未實機覆核，也不把它寫成解法。Patch 1（香港時間 2026-12-11 00:26:48）沒有寫戰役存檔損毀。該則唯一的 save 一句是配對偏好會在對局之間保留。2026-12-13 14:16（香港時間），Steam 玩家 Hellrazer 稱，因為要離開，在任務中途存了兩次，兩次都收到存檔檔案損毀的訊息，要重開遊戲。留言者 maxz 稱今天同昨天也遇到同樣的事，沒有重寫損毀訊息。這與「讀檔回到關卡開頭」不是同一句。不標成已修復。
 
 來源：https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
 https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://steamcommunity.com/app/2272360/discussions/0/574935109713605539/

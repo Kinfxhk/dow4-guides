@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "at": "2026-12-13T16:00:00+08:00",
+      "category": "story",
+      "slug": "campaign",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "戰役中途存檔一節補上 Patch 1：沒有寫存檔損毀，唯一的 save 一句是配對偏好會保留。Hellrazer 稱 2026-12-13 任務中途兩次存檔都收到損毀訊息。maxz 沒有重寫這句。不標成已修復。",
+        "zh-Hans": "战役中途存档一节补上 Patch 1：没有写存档损毁，唯一的 save 一句是配对偏好会保留。Hellrazer 称 2026-12-13 任务中途两次存档都收到损毁信息。maxz 没有重写这句。不标成已修复。",
+        "en": "The mid-mission save section now notes Patch 1. It does not mention a corrupted campaign save. Its only save line is that matchmaking preferences are kept. Hellrazer says both mid-mission saves on 2026-12-13 reported a corrupted file. maxz does not restate that sentence. Not marked fixed.",
+        "ja": "任務途中のセーブの節に Patch 1 を追記した。キャンペーンのセーブ破損は書いていない。save はマッチング設定が残る一文だけ。Hellrazer は 2026-12-13、任務途中の 2 回のセーブがどちらも破損メッセージだったと書いている。maxz はその文を書き直していない。修正済みにはしない。",
+        "ko": "임무 중 저장 절에 Patch 1을 보탰다. 캠페인 세이브 손상은 적지 않았다. save는 매치메이킹 설정이 남는 한 줄뿐이다. Hellrazer는 2026-12-13 임무 중 저장 두 번 모두 손상 메시지가 나왔다고 했다. maxz는 그 문장을 다시 적지 않았다. 수정됐다고 표시하지 않는다."
+      }
+    },
+    {
+      "at": "2026-12-13T16:00:00+08:00",
+      "category": "reference",
+      "slug": "not-yet-confirmed",
+      "scope": "page",
+      "note": {
+        "zh-Hant": "待核實清單新增九則：Gray Lake 佔領點走錯、Intel GPU 的 Painter 光暈、Last Stand 第 9 波的 Unity Unknown hard error、3v3 隊友 AI 不動、Kataphron 的噴火器仍像 Phosphor 遠射、部分單位不能還原武器、Gorgutz 近戰撤退被動畫纏住、讀取畫面崩潰，以及單位資料停在 Pylon 或砲塔。都不寫成已確認解法。",
+        "zh-Hans": "待核实清单新增九则：Gray Lake 占领点走错、Intel GPU 的 Painter 光晕、Last Stand 第 9 波的 Unity Unknown hard error、3v3 队友 AI 不动、Kataphron 的喷火器仍像 Phosphor 远射、部分单位不能还原武器、Gorgutz 近战撤退被动画缠住、读取画面崩溃，以及单位资料停在 Pylon 或炮塔。都不写成已确认解法。",
+        "en": "Added nine unconfirmed inbox items: Gray Lake capture points sending units to the wrong place, Painter bloom on an Intel GPU, a Unity Unknown hard error at Last Stand wave 9, a 3v3 teammate AI that does not move, a Kataphron flamer that still shoots like a Phosphor at range, some units that cannot revert a weapon, Gorgutz stuck in a melee animation when retreating, loading-screen crashes, and unit info stuck on a pylon or turret. None is written as a confirmed fix.",
+        "ja": "未確認リストに 9 件を追加した。Gray Lake のキャプチャ地点でユニットが誤った場所へ動く件、Intel GPU の Painter ブルーム、Last Stand 第 9 ウェーブの Unity Unknown hard error、3v3 の味方 AI が動かない件、Kataphron の火炎放射が遠距離では Phosphor のように撃つ件、一部ユニットが武器を戻せない件、Gorgutz の近接撤退がアニメに絡まる件、ロード画面のクラッシュ、それにユニット情報が Pylon かタレットの説明で止まる件。いずれも確定対処にはしない。",
+        "ko": "미확인 목록에 아홉 건을 추가했다. Gray Lake 점령 지점이 유닛을 잘못된 곳으로 보내는 건, Intel GPU의 Painter 블룸, Last Stand 9웨이브의 Unity Unknown hard error, 3v3 아군 AI가 움직이지 않는 건, Kataphron 화염방사가 먼 곳에서는 Phosphor처럼 쏘는 건, 일부 유닛이 무기를 되돌리지 못하는 건, Gorgutz의 근접 후퇴가 애니메이션에 얽히는 건, 로딩 화면 크래시, 그리고 유닛 정보가 Pylon이나 포탑 설명에 고정되는 건. 어느 것도 확정 해결책으로 쓰지 않는다."
+      }
+    },
+    {
       "at": "2026-12-13T09:01:00+08:00",
       "category": "reference",
       "slug": "reviews",

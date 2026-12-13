@@ -2,7 +2,7 @@
 locale: ko
 slug: campaign
 title: 캠페인
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 # 캠페인
@@ -113,8 +113,10 @@ https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_devel
 
 ## 임무 중 저장이 저장 지점으로 돌아가지 않는다는 커뮤니티 제보 (제3자／미확인)
 
-**【제3자／미확인】** Hotfix 1.0.6까지의 공식 업데이트 설명에는 이 항목이 없다. Reddit에서 insaneruffles는 임무 중간에 수동 저장한 뒤 불러오면 그 임무의 맨 처음으로 돌아간다고 했다. flacman은 Ork 캠페인에서 거의 끝날 때 만든 수동 저장이 손상되어 불러올 수 없어 다시 해야 했다고 했다. Efficient-Writer2014는 자신의 마지막 수동 저장도 임무 처음으로 돌아갔지만, 자신의 환경에서는 F5 빠른 저장이 됐다고 했다. Steam 토론에서 Widar1988은 약 13분 전 자동 저장을 불러와도 되지 않고 임무가 처음부터 다시 시작되어 거의 1시간을 잃었다고 했다. 댓글의 i-dot은 불러오기가 고장 났다고만 적었고, LOTSL은 저장이 임무 시작만 남기는 것처럼 보인다고 했다. F5가 된다는 말은 한 플레이어의 주장이며, 이 사이트는 실기에서 확인하지 않았고 해결책으로 쓰지 않는다.
+**【제3자／미확인】** Hotfix 1.0.6까지의 공식 업데이트 설명에는 이 항목이 없다. Reddit에서 insaneruffles는 임무 중간에 수동 저장한 뒤 불러오면 그 임무의 맨 처음으로 돌아간다고 했다. flacman은 Ork 캠페인에서 거의 끝날 때 만든 수동 저장이 손상되어 불러올 수 없어 다시 해야 했다고 했다. Efficient-Writer2014는 자신의 마지막 수동 저장도 임무 처음으로 돌아갔지만, 자신의 환경에서는 F5 빠른 저장이 됐다고 했다. Steam 토론에서 Widar1988은 약 13분 전 자동 저장을 불러와도 되지 않고 임무가 처음부터 다시 시작되어 거의 1시간을 잃었다고 했다. 댓글의 i-dot은 불러오기가 고장 났다고만 적었고, LOTSL은 저장이 임무 시작만 남기는 것처럼 보인다고 했다. F5가 된다는 말은 한 플레이어의 주장이며, 이 사이트는 실기에서 확인하지 않았고 해결책으로 쓰지 않는다. Patch 1(홍콩 시간 2026-12-11 00:26:48)은 캠페인 세이브 손상을 적지 않았다. save라는 말이 나오는 문장은, 매치메이킹 설정이 경기 사이에 저장된다는 한 줄뿐이다. 2026-12-13 14:16(홍콩 시간), Steam 플레이어 Hellrazer는 자리를 비우려고 임무 도중에 두 번 저장했는데, 두 번 모두 세이브 파일이 손상됐다는 메시지가 나와 게임을 다시 시작해야 했다고 했다. maxz는 오늘과 어제도 같은 일이 있었다고 했지만, 손상 메시지는 다시 적지 않았다. 불러오면 임무 처음으로 돌아간다는 문장과는 같지 않다. 수정됐다고 표시하지 않는다.
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
 https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://steamcommunity.com/app/2272360/discussions/0/574935109713605539/
