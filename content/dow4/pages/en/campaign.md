@@ -2,7 +2,7 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 # Campaign
@@ -113,8 +113,10 @@ Source: https://www.reddit.com/r/dawnofwar/comments/1yas16q/actual_game_breaking
 
 ## Mid-mission saves not restoring the save point (Third-party / Unconfirmed)
 
-**[Third-party / Unconfirmed]** Official notes through Hotfix 1.0.6 do not mention this. On Reddit, insaneruffles says a manual save made mid-mission reloads at the very start of the mission. flacman says a manual save near the end of an Ork campaign mission loaded as corrupted and had to be replayed. Efficient-Writer2014 says their last manual save also returned to the mission start, while F5 quick save worked for them. On Steam, Widar1988 says loading an autosave about 13 minutes old failed and restarted the mission, losing almost an hour. Commenter i-dot only wrote that loads are broken. LOTSL says saves seem to keep only the mission start. The F5 report is one player's claim. This site has not checked it in-game and does not list it as a fix.
+**[Third-party / Unconfirmed]** Official notes through Hotfix 1.0.6 do not mention this. On Reddit, insaneruffles says a manual save made mid-mission reloads at the very start of the mission. flacman says a manual save near the end of an Ork campaign mission loaded as corrupted and had to be replayed. Efficient-Writer2014 says their last manual save also returned to the mission start, while F5 quick save worked for them. On Steam, Widar1988 says loading an autosave about 13 minutes old failed and restarted the mission, losing almost an hour. Commenter i-dot only wrote that loads are broken. LOTSL says saves seem to keep only the mission start. The F5 report is one player's claim. This site has not checked it in-game and does not list it as a fix. Patch 1 (2026-12-11 00:26:48, Hong Kong time) does not mention a corrupted campaign save. The only save line in that note is that matchmaking preferences are saved between matches. On 2026-12-13 14:16 (Hong Kong time), Steam player Hellrazer says they saved twice during a mission because they had to leave. Both times the message said the save file was corrupted, and they had to restart the game. Commenter maxz says the same thing happened today and yesterday, and does not restate the corrupted-file message. That is not the same sentence as a save that reloads at the mission start. It is not marked fixed.
 
 Source: https://www.reddit.com/r/dawnofwar/comments/1ye6dw5/manual_saves_not_working/
 https://steamcommunity.com/app/2272360/discussions/0/573808570136613254/
 https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfix-update-1-0-6
+https://store.steampowered.com/news/app/2272360/view/1851729137115266
+https://steamcommunity.com/app/2272360/discussions/0/574935109713605539/

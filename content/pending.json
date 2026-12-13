@@ -2,6 +2,205 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-13T16:00:00+08:00",
+      "author": "Henry_the_last",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 Henry_the_last 稱，由昨天起，讀取畫面在所有模式都經常崩潰，唯一例外是太空陸戰隊對 Orks 的 1v1 PvE。作者寫已驗證檔案、重裝遊戲、重設，都沒有幫助，並問要不要等補丁。今次打開的頁面摘錄沒有時間戳，也沒有留言正文。不把驗證或重裝寫成解法。與對局中崩潰、10 系對 Necrons、Unity Unknown hard error 不是同一句。",
+        "zh-Hans": "Reddit 玩家 Henry_the_last 称，由昨天起，读取画面在所有模式都经常崩溃，唯一例外是星际战士对 Orks 的 1v1 PvE。作者写已验证文件、重装游戏、重设，都没有帮助，并问要不要等补丁。今次打开的页面摘录没有时间戳，也没有留言正文。不把验证或重装写成解法。与对局中崩溃、10 系对 Necrons、Unity Unknown hard error 不是同一句。",
+        "en": "Reddit player Henry_the_last says that since yesterday the loading screen crashes often in every mode, with the only exception a 1v1 PvE match of Space Marines versus Orks. The author says verifying files, reinstalling the game, and resetting everything did not help, and asks whether to wait for a patch. The page extract opened this run had no timestamp and no comment text. Verifying or reinstalling is not written as a fix. Not the same sentence as an in-match crash, a 10-series crash against Necrons, or the Unity Unknown hard error.",
+        "ja": "Reddit の Henry_the_last は、昨日からロード画面が全モードで頻繁にクラッシュし、唯一の例外は Space Marines 対 Orks の 1v1 PvE だと書いている。ファイル検証、再インストール、リセットを試しても効かず、パッチを待つべきかと尋ねている。今回開いたページの抜粋に時刻もコメント本文もなかった。検証や再インストールは対処にしない。試合中のクラッシュ、10 シリーズの対 Necrons、Unity の Unknown hard error とは同じ文ではない。",
+        "ko": "Reddit 플레이어 Henry_the_last는 어제부터 로딩 화면이 모든 모드에서 자주 크래시되며, 유일한 예외는 Space Marines 대 Orks의 1v1 PvE라고 했다. 작성자는 파일 검사, 재설치, 재설정을 해도 도움이 안 됐고, 패치를 기다려야 하는지 물었다. 이번에 연 페이지 발췌에는 시각도 댓글 본문도 없었다. 검사나 재설치를 해결책으로 쓰지 않는다. 경기 중 크래시, 10 시리즈의 Necrons 상대, Unity Unknown hard error와는 같은 문장이 아니다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yjdydn/need_help_with_crashes_in_dow4/"
+      ],
+      "why": {
+        "zh-Hant": "打開的摘錄只有原帖正文，沒有時間戳，也沒有留言。不寫成系統需求頁已確認避坑。",
+        "zh-Hans": "打开的摘录只有原帖正文，没有时间戳，也没有留言。不写成系统需求页已确认避坑。",
+        "en": "The opened extract has only the original post. It has no timestamp and no comments. Not written as a confirmed system-requirements fix.",
+        "ja": "開いた抜粋は原投稿だけで、時刻もコメントもない。動作環境頁の確定対処にはしない。",
+        "ko": "연 발췌는 원글뿐이고 시각도 댓글도 없다. 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T16:00:00+08:00",
+      "author": "fjolsson",
+      "claim": {
+        "zh-Hant": "Reddit 玩家 fjolsson 稱，Ork 與機械修會戰役都打完，沒有這個問題。開始 Necron 戰役後，單位與技能資料一直停在 Pylon 或砲塔的說明。作者又用全部派系打了一場遭遇戰，太空陸戰隊也一樣，因此看不到升級資料。作者猜可能與最新補丁有關，並問有沒有解法。今次打開的頁面摘錄沒有時間戳，也沒有留言正文。與既有的「較後太空陸戰隊任務裡，工具提示被建築工具提示蓋掉，離開再進入才重設」不是同一句，該帖的離開再進入步驟也不在這則。不合併，不寫成戰役頁已確認避坑。",
+        "zh-Hans": "Reddit 玩家 fjolsson 称，Ork 与机械修会战役都打完，没有这个问题。开始 Necron 战役后，单位与技能资料一直停在 Pylon 或炮塔的说明。作者又用全部阵营打了一场遭遇战，星际战士也一样，因此看不到升级资料。作者猜可能与最新补丁有关，并问有没有解法。今次打开的页面摘录没有时间戳，也没有留言正文。与既有的「较后星际战士任务里，工具提示被建筑工具提示盖掉，离开再进入才重设」不是同一句，该帖的离开再进入步骤也不在这则。不合并，不写成战役页已确认避坑。",
+        "en": "Reddit player fjolsson says the Ork and Adeptus Mechanicus campaigns were finished without this problem. After starting the Necron campaign, unit and ability information stays stuck on the pylon or the turret. The author also played a skirmish with every faction and saw the same thing on Space Marines, so upgrade information could not be read. The author guesses it may be the latest patch and asks for a workaround. The page extract opened this run had no timestamp and no comment text. Not the same sentence as the existing report that, in later Space Marine missions, tooltips are overwritten by building tooltips and reset by leaving and re-entering. That leave-and-re-enter step is not in this post. Not merged, and not written as a confirmed campaign fix.",
+        "ja": "Reddit の fjolsson は、Ork と Adeptus Mechanicus のキャンペーンは問題なく終えたと書いている。Necron キャンペーンを始めると、ユニットとアビリティの情報が Pylon かタレットの説明のまま止まる。全勢力でスカーミッシュも試し、Space Marines でも同じで、アップグレード情報が見えないとしている。最新パッチが関係するかもしれないと推測し、対処を尋ねている。今回開いたページの抜粋に時刻もコメント本文もなかった。既存の、後半の Space Marine 任務でツールチップが建物のツールチップに上書きされ、出て入り直すと戻る、という文とは同じではなく、その手順もこの投稿にはない。まとめず、キャンペーン頁の確定対処にもしない。",
+        "ko": "Reddit 플레이어 fjolsson은 Ork와 Adeptus Mechanicus 캠페인은 문제 없이 끝냈다고 했다. Necron 캠페인을 시작한 뒤 유닛과 스킬 정보가 Pylon이나 포탑 설명에 고정된다고 했다. 모든 진영으로 교전도 해봤고 Space Marines에서도 같아서 업그레이드 정보를 볼 수 없다고 했다. 최신 패치와 관련됐을 수 있다고 추측하며 해결책을 물었다. 이번에 연 페이지 발췌에는 시각도 댓글 본문도 없었다. 기존의 후반 Space Marine 임무에서 도구 설명이 건물 도구 설명으로 덮이고 나갔다가 다시 들어오면 되돌아온다는 문장과는 같지 않고, 그 절차도 이 글에는 없다. 합치지 않으며, 캠페인 페이지의 확정 대책으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://www.reddit.com/r/dawnofwar/comments/1yjnem6/game_braking_ui_bug/"
+      ],
+      "why": {
+        "zh-Hant": "打開的摘錄只有原帖。與 Waikiki 的後期任務工具提示不是同一句。不寫成戰役頁已確認避坑。",
+        "zh-Hans": "打开的摘录只有原帖。与 Waikiki 的后期任务工具提示不是同一句。不写成战役页已确认避坑。",
+        "en": "The opened extract is only the original post. It is not the same sentence as Waikiki's later-mission tooltips. Not written as a confirmed campaign fix.",
+        "ja": "開いた抜粋は原投稿だけ。Waikiki の後半任務のツールチップとは同じ文ではない。キャンペーン頁の確定対処にはしない。",
+        "ko": "연 발췌는 원글뿐이다. Waikiki의 후반 임무 도구 설명과 같은 문장이 아니다. 캠페인 페이지의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T15:13:48+08:00",
+      "author": "홍차 / HighLanderPony",
+      "claim": {
+        "zh-Hant": "Steam 玩家 홍차（香港時間 2026-12-13 15:13）稱，Gray Lake 地圖 5 點鐘方向山丘上的佔領點，點下去單位會一直走到錯誤位置。低窪或凹陷處的其他佔領點也一樣，點擊後單位不會按預期移動。作者另外希望能開關佔領區邊界的顯示，這句是功能請求，不是已試過的解法。留言者 HighLanderPony 只寫開發者要處理的問題很多、這項優先度大概較低，沒有複測走位。不寫成操作頁已確認錯誤。",
+        "zh-Hans": "Steam 玩家 홍차（香港时间 2026-12-13 15:13）称，Gray Lake 地图 5 点钟方向山丘上的占领点，点下去单位会一直走到错误位置。低洼或凹陷处的其他占领点也一样，点击后单位不会按预期移动。作者另外希望能开关占领区边界的显示，这句是功能请求，不是已试过的解法。留言者 HighLanderPony 只写开发者要处理的问题很多、这项优先度大概较低，没有复测走位。不写成操作页已确认错误。",
+        "en": "Steam player 홍차 (2026-12-13 15:13 Hong Kong time) says that on Gray Lake, clicking the capture point on the hill at the 5 o'clock position makes units keep moving to the wrong place. The same happens with other capture points in low ground or depressions: clicking them does not move units as intended. The author also asks for a toggle that shows capture-zone boundaries. That sentence is a feature request, not a workaround they tried. Commenter HighLanderPony only says the developers have many fires to put out and that this is probably lower priority. The movement was not retested. Not written as a confirmed controls bug.",
+        "ja": "Steam の 홍차（香港時間 2026-12-13 15:13）は、Gray Lake の 5 時方向の丘にあるキャプチャ地点をクリックすると、ユニットが誤った場所へ動き続けると書いている。低地や窪地の他のキャプチャ地点も同様で、クリックしても意図どおり動かない。作者はキャプチャ範囲の境界表示を切り替える機能も希望している。これは試した対処ではなく機能要望。HighLanderPony は、開発者が抱える問題が多く、この件の優先度は低そうだと書くだけで、移動は再検証していない。操作頁の確定不具合にはしない。",
+        "ko": "Steam 플레이어 홍차(홍콩 시간 2026-12-13 15:13)는 Gray Lake의 5시 방향 언덕 점령 지점을 클릭하면 유닛이 잘못된 곳으로 계속 이동한다고 했다. 저지대나 움푹한 곳의 다른 점령 지점도 같아서, 클릭해도 의도대로 움직이지 않는다고 했다. 작성자는 점령 구역 경계 표시를 켜고 끄는 기능도 원했다. 그 문장은 시험한 우회법이 아니라 기능 요청이다. HighLanderPony는 개발자가 처리해야 할 일이 많고 이 건의 우선순위는 낮을 것이라고만 했고, 이동은 재확인하지 않았다. 조작 페이지의 확정 오류로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713608421/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家。留言沒有複測佔領點點擊後走錯。不寫成操作頁已確認錯誤，亦不把顯示邊界寫成解法。",
+        "zh-Hans": "单一玩家。留言没有复测占领点点击后走错。不写成操作页已确认错误，亦不把显示边界写成解法。",
+        "en": "One player. The comment does not retest units moving to the wrong place after a capture-point click. Not written as a confirmed controls bug, and a boundary toggle is not written as a fix.",
+        "ja": "単一プレイヤー。コメントは、キャプチャ地点のクリックで誤った場所へ動く点を再検証していない。操作頁の確定不具合にはせず、境界表示も対処にはしない。",
+        "ko": "단일 플레이어다. 댓글은 점령 지점을 클릭한 뒤 잘못된 곳으로 이동하는 점을 재확인하지 않았다. 조작 페이지의 확정 오류로 쓰지 않으며, 경계 표시도 해결책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T14:41:29+08:00",
+      "author": "Excel Spreadcheeks / Bender",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Excel Spreadcheeks（香港時間 2026-12-13 14:41）稱，3v3 遭遇戰、全部 Insane AI 時，一名隊友 AI 開局生成後完全不動，敵方 AI 正常操作並輾過自己。該帖沒有留言。另一帖 Bender（香港時間 2026-12-13 11:49）寫 3v3 裡敵方 AI 資源多到不像話，自己的 AI 什麼都不做。留言者 GreyPixel 談的是自己對中等難度 AI、爭一個點打很久、敵方收入極高，沒有寫隊友 AI 開局不動。SUPERBEAST 寫和朋友打 2v3 Hard 時，隊友 AI 會佔資源而且表現差，不值得帶 AI 隊友，沒有重寫「生成後完全不動」。兩帖不是同一句。不寫成遭遇戰頁已確認規則。",
+        "zh-Hans": "Steam 玩家 Excel Spreadcheeks（香港时间 2026-12-13 14:41）称，3v3 遭遇战、全部 Insane AI 时，一名队友 AI 开局生成后完全不动，敌方 AI 正常操作并碾过自己。该帖没有留言。另一帖 Bender（香港时间 2026-12-13 11:49）写 3v3 里敌方 AI 资源多到不像话，自己的 AI 什么都不做。留言者 GreyPixel 谈的是自己对中等难度 AI、争一个点打很久、敌方收入极高，没有写队友 AI 开局不动。SUPERBEAST 写和朋友打 2v3 Hard 时，队友 AI 会占资源而且表现差，不值得带 AI 队友，没有重写「生成后完全不动」。两帖不是同一句。不写成遭遇战页已确认规则。",
+        "en": "Steam player Excel Spreadcheeks (2026-12-13 14:41 Hong Kong time) says that in a 3v3 skirmish with every AI on Insane, one teammate AI spawns and then does nothing, while the enemy AI plays normally and rolls over them. That thread has no comments. In another thread, Bender (2026-12-13 11:49 Hong Kong time) says that in 3v3 the enemy AI gets an absurd amount of resources and their own AI does nothing. Commenter GreyPixel talks about fighting a medium AI for a long time over one point and about extreme enemy income, and does not say a teammate AI stands still at the start. SUPERBEAST says that in a 2v3 on Hard with a friend, a teammate AI takes resources and plays poorly, so it is not worth having an AI teammate, and does not restate that it spawns and then does nothing. The two threads are not the same sentence. Not written as a confirmed skirmish rule.",
+        "ja": "Steam の Excel Spreadcheeks（香港時間 2026-12-13 14:41）は、3v3 スカーミッシュで AI を全部 Insane にすると、味方 AI の 1 体が出現したあとまったく動かず、敵 AI は通常どおり動いて押し切られたと書いている。そのスレにコメントはない。別スレの Bender（香港時間 2026-12-13 11:49）は、3v3 で敵 AI の資源が極端に多く、自分の AI は何もしないと書いている。GreyPixel は中難度 AI と 1 地点を長く争い、敵の収入が極端に高いという話で、味方 AI が開始時に動かないとは書いていない。SUPERBEAST は友人との 2v3 Hard で、味方 AI は資源を取り成績も悪いので AI 味方は割に合わないと書き、出現したあとまったく動かないとは書き直していない。2 スレは同じ文ではない。スカーミッシュ頁の確定仕様にはしない。",
+        "ko": "Steam 플레이어 Excel Spreadcheeks(홍콩 시간 2026-12-13 14:41)는 3v3 교전에서 AI를 전부 Insane으로 두면, 아군 AI 한 명이 생성 뒤 전혀 움직이지 않고 적 AI는 정상적으로 움직여 자신을 밀어냈다고 했다. 그 글에 댓글은 없다. 다른 글의 Bender(홍콩 시간 2026-12-13 11:49)는 3v3에서 적 AI 자원이 터무니없이 많고 자신의 AI는 아무것도 하지 않는다고 했다. GreyPixel은 중간 난이도 AI와 한 지점을 오래 다투고 적 수입이 극단적으로 높다는 이야기이며, 아군 AI가 시작부터 안 움직인다고 적지 않았다. SUPERBEAST는 친구와 2v3 Hard에서 아군 AI가 자원을 차지하고 성적이 나빠 AI 팀원은 가치가 없다고 했고, 생성 뒤 전혀 움직이지 않는다는 문장을 다시 적지 않았다. 두 글은 같은 문장이 아니다. 교전 페이지의 확정 규칙으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713606818/",
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713598116/"
+      ],
+      "why": {
+        "zh-Hant": "兩帖都指向隊友 AI 不動或沒用，但難度、人數同敵方資源不是同一句。GreyPixel 與 SUPERBEAST 沒有複測 Insane 3v3 生成後完全不動。不寫成遭遇戰頁已確認規則。",
+        "zh-Hans": "两帖都指向队友 AI 不动或没用，但难度、人数同敌方资源不是同一句。GreyPixel 与 SUPERBEAST 没有复测 Insane 3v3 生成后完全不动。不写成遭遇战页已确认规则。",
+        "en": "Both threads point to a teammate AI that does nothing or plays poorly, but the difficulty, player count, and enemy resources are not the same sentence. GreyPixel and SUPERBEAST do not retest an Insane 3v3 ally that spawns and then does nothing. Not written as a confirmed skirmish rule.",
+        "ja": "2 スレとも味方 AI が動かない、または役に立たない点を指すが、難度、人数、敵の資源は同じ文ではない。GreyPixel と SUPERBEAST は、Insane の 3v3 で出現後まったく動かない点を再検証していない。スカーミッシュ頁の確定仕様にはしない。",
+        "ko": "두 글 모두 아군 AI가 움직이지 않거나 쓸모없다는 점을 가리키지만, 난이도, 인원, 적 자원은 같은 문장이 아니다. GreyPixel과 SUPERBEAST는 Insane 3v3에서 생성 뒤 전혀 움직이지 않는 점을 재확인하지 않았다. 교전 페이지의 확정 규칙으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T14:28:41+08:00",
+      "author": "tarek.mohamed.kamel",
+      "claim": {
+        "zh-Hant": "Steam 玩家 tarek.mohamed.kamel（香港時間 2026-12-13 14:28）稱，Painter 的背景光暈太強，看不到單位。GPU 是 Intel。作者知道低於最低需求，並稱最新更新裝好之後，問題仍在。該帖沒有留言，也沒有寫出一套已成功的步驟。不寫成系統需求頁已確認避坑。",
+        "zh-Hans": "Steam 玩家 tarek.mohamed.kamel（香港时间 2026-12-13 14:28）称，Painter 的背景光晕太强，看不到单位。GPU 是 Intel。作者知道低于最低需求，并称已下载最新更新，问题仍在。该帖没有留言，也没有写出一套已成功的步骤。不写成系统需求页已确认避坑。",
+        "en": "Steam player tarek.mohamed.kamel (2026-12-13 14:28 Hong Kong time) says the Painter background bloom is so strong that the unit cannot be seen. The GPU is Intel. The author knows it is below the minimum requirement, says the latest update was downloaded, and that the problem remains. The thread has no comments and no steps that worked. Not written as a confirmed system-requirements fix.",
+        "ja": "Steam の tarek.mohamed.kamel（香港時間 2026-12-13 14:28）は、Painter の背景ブルームが強すぎてユニットが見えないと書いている。GPU は Intel。作者は最低要件を下回ると分かったうえで、最新更新を入れても問題は残ると書いている。スレにコメントはなく、成功した手順もない。動作環境頁の確定対処にはしない。",
+        "ko": "Steam 플레이어 tarek.mohamed.kamel(홍콩 시간 2026-12-13 14:28)는 Painter 배경 블룸이 너무 강해 유닛이 안 보인다고 했다. GPU는 Intel이다. 작성자는 최소 사양 아래라는 것을 알고 있으며, 최신 업데이트를 받아도 문제가 남았다고 했다. 글에 댓글도 성공한 절차도 없다. 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713606149/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、低於最低需求、沒有留言複測。不寫成系統需求頁已確認避坑。",
+        "zh-Hans": "单一玩家、低于最低需求、没有留言复测。不写成系统需求页已确认避坑。",
+        "en": "One player, below the minimum requirement, no retest in the comments. Not written as a confirmed system-requirements fix.",
+        "ja": "単一プレイヤーで、最低要件未満、コメントの再検証もない。動作環境頁の確定対処にはしない。",
+        "ko": "단일 플레이어이고 최소 사양 아래이며 댓글 재확인이 없다. 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T14:23:08+08:00",
+      "author": "EXONIX",
+      "claim": {
+        "zh-Hant": "Steam 玩家 EXONIX（香港時間 2026-12-13 14:23）稱，Last Stand 第 9 波開始時出現 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error，戰役也有同樣崩潰。作者其後自己寫，關掉 Steam overlay 結果一樣，崩潰後鍵盤輸入被切斷。戰役大約 20 分鐘後有時也一樣，但不是每次，所以打完了 Ork 故事並開始機械修會。沒有第二名玩家複測這句錯誤文字。不把關掉 overlay 寫成解法。與 10 系對 Necrons、序章硬崩潰、第 5 至第 7 波無錯誤視窗，不是同一句。",
+        "zh-Hans": "Steam 玩家 EXONIX（香港时间 2026-12-13 14:23）称，Last Stand 第 9 波开始时出现 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error，战役也有同样崩溃。作者其后自己写，关掉 Steam overlay 结果一样，崩溃后键盘输入被切断。战役大约 20 分钟后有时也一样，但不是每次，所以打完了 Ork 故事并开始机械修会。没有第二名玩家复测这句错误文字。不把关掉 overlay 写成解法。与 10 系对 Necrons、序章硬崩溃、第 5 至第 7 波无错误窗口，不是同一句。",
+        "en": "Steam player EXONIX (2026-12-13 14:23 Hong Kong time) says Last Stand showed Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error at the start of wave 9, and that the campaign has the same crash. The author later writes that turning the Steam overlay off had the same result, and that keyboard input was cut off after the crash. In the campaign it sometimes happens after about 20 minutes, but not every time, so they finished the Ork story and started Adeptus Mechanicus. No second player retested this error text. Turning the overlay off is not written as a fix. Not the same sentence as 10-series crashes against Necrons, prologue hard crashes, or a no-error close on waves 5 to 7.",
+        "ja": "Steam の EXONIX（香港時間 2026-12-13 14:23）は、Last Stand の第 9 ウェーブ開始時に Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error が出て、キャンペーンでも同じクラッシュがあると書いている。作者はその後、Steam overlay を切っても結果は同じで、クラッシュ後にキーボード入力が切れたと自分で書いている。キャンペーンでは約 20 分後に同じことが起きることがあるが毎回ではなく、Ork の物語はクリアして Adeptus Mechanicus を始めたとしている。このエラー文を再検証した 2 人目はいない。overlay を切ることは対処にしない。10 シリーズの対 Necrons、序章のハードクラッシュ、第 5 から第 7 ウェーブのエラーなし終了とは同じ文ではない。",
+        "ko": "Steam 플레이어 EXONIX(홍콩 시간 2026-12-13 14:23)는 Last Stand 9웨이브가 시작될 때 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error가 나왔고, 캠페인에서도 같은 크래시가 있다고 했다. 작성자는 이후 Steam 오버레이를 꺼도 결과가 같았고, 크래시 뒤 키보드 입력이 끊겼다고 스스로 적었다. 캠페인에서는 약 20분 뒤에 같은 일이 생기기도 하지만 매번은 아니라서 Ork 스토리를 끝내고 Adeptus Mechanicus를 시작했다고 했다. 이 오류 문장을 재확인한 두 번째 플레이어는 없다. 오버레이를 끄는 절차는 해결책으로 쓰지 않는다. 10 시리즈의 Necrons 상대, 프롤로그 하드 크래시, 5웨이브에서 7웨이브의 무오류 종료와는 같은 문장이 아니다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713605845/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家的錯誤文字。關掉 overlay 是作者自己試過而且沒有幫助。不寫成系統需求頁或背水一戰頁已確認解法。",
+        "zh-Hans": "单一玩家的错误文字。关掉 overlay 是作者自己试过而且没有帮助。不写成系统需求页或背水一战页已确认解法。",
+        "en": "One player's error text. Turning the overlay off is the author's own try, and it did not help. Not written as a confirmed system-requirements or Last Stand fix.",
+        "ja": "単一プレイヤーのエラー文。overlay を切ったのは作者自身の試行で、効いていない。動作環境頁や Last Stand 頁の確定対処にはしない。",
+        "ko": "단일 플레이어의 오류 문장이다. 오버레이를 끈 것은 작성자 자신의 시도이고 도움이 되지 않았다. 시스템 요구 사항이나 Last Stand 페이지의 확정 해결책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T11:57:29+08:00",
+      "author": "Flashbang0147",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Flashbang0147（香港時間 2026-12-13 11:57）稱，把 Kataphron Destroyers 升級成 Cognis Flamers 之後，副手的 Phosphor Blasters 在畫面上換成噴火器，但功能像兩種武器合併：近距離噴火，遠距離仍像 Phosphor 射擊。該帖沒有留言。不寫成派系頁已確認問題，亦不補傷害或射程數字。",
+        "zh-Hans": "Steam 玩家 Flashbang0147（香港时间 2026-12-13 11:57）称，把 Kataphron Destroyers 升级成 Cognis Flamers 之后，副手的 Phosphor Blasters 在画面上换成喷火器，但功能像两种武器合并：近距离喷火，远距离仍像 Phosphor 射击。该帖没有留言。不写成阵营页已确认问题，亦不补伤害或射程数字。",
+        "en": "Steam player Flashbang0147 (2026-12-13 11:57 Hong Kong time) says that after upgrading Kataphron Destroyers to Cognis Flamers, the off-hand Phosphor Blasters are visually replaced by flamers, but they function as if the two weapons were merged: fire up close, and Phosphor-like shots at range. The thread has no comments. Not written as a confirmed factions-page issue, and no damage or range numbers are added.",
+        "ja": "Steam の Flashbang0147（香港時間 2026-12-13 11:57）は、Kataphron Destroyers を Cognis Flamers に強化すると、オフハンドの Phosphor Blasters は見た目では火炎放射に替わるが、二つの武器が合体したように動くと書いている。近距離では火を吹き、遠距離では Phosphor のように撃つ。スレにコメントはない。勢力頁の確定問題にはせず、ダメージや射程の数値も補わない。",
+        "ko": "Steam 플레이어 Flashbang0147(홍콩 시간 2026-12-13 11:57)는 Kataphron Destroyers를 Cognis Flamers로 업그레이드하면, 보조의 Phosphor Blasters가 화면에서는 화염방사기로 바뀌지만 두 무기가 합쳐진 것처럼 작동한다고 했다. 가까운 곳에서는 불을 뿜고, 먼 곳에서는 Phosphor처럼 쏜다. 글에 댓글은 없다. 진영 페이지의 확정 문제로 쓰지 않으며, 피해나 사거리 수치도 넣지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713598496/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言。不寫成派系頁已確認武器錯誤，亦不補數字。",
+        "zh-Hans": "单一玩家、没有留言。不写成阵营页已确认武器错误，亦不补数字。",
+        "en": "One player, no comments. Not written as a confirmed weapon bug on the factions page, and no numbers are added.",
+        "ja": "単一プレイヤーでコメントがない。勢力頁の確定した武器不具合にはせず、数値も補わない。",
+        "ko": "단일 플레이어이고 댓글이 없다. 진영 페이지의 확정 무기 오류로 쓰지 않으며 수치도 넣지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T11:48:37+08:00",
+      "author": "Flashbang0147 / tomasoltis",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Flashbang0147（香港時間 2026-12-13 11:48）稱，Kataphron Destroyer 買了 Cognis Flamer 之後，不能換回預設的 Phosphor Blaster。留言者 tomasoltis 寫，Intercessors 換成 stalker 步槍或 SMG 之後也不能回到預設武器，但其他單位可以降級。作者同意，重點是有些單位能還原、有些不能。不確定是設計還是錯誤。本站未實機核對。不寫成派系頁已確認規則。",
+        "zh-Hans": "Steam 玩家 Flashbang0147（香港时间 2026-12-13 11:48）称，Kataphron Destroyer 买了 Cognis Flamer 之后，不能换回预设的 Phosphor Blaster。留言者 tomasoltis 写，Intercessors 换成 stalker 步枪或 SMG 之后也不能回到预设武器，但其他单位可以降级。作者同意，重点是有些单位能还原、有些不能。不确定是设计还是错误。本站未实机核对。不写成阵营页已确认规则。",
+        "en": "Steam player Flashbang0147 (2026-12-13 11:48 Hong Kong time) says that after buying a Cognis Flamer for a Kataphron Destroyer, it cannot be changed back to the default Phosphor Blaster. Commenter tomasoltis says Intercessors also cannot return to the default weapon after switching to stalker rifles or SMGs, while other units can downgrade. The author agrees. The point is that some units can revert and some cannot. It is not clear whether this is design or a bug. This site has not checked it in-game. Not written as a confirmed factions-page rule.",
+        "ja": "Steam の Flashbang0147（香港時間 2026-12-13 11:48）は、Kataphron Destroyer に Cognis Flamer を買うと、既定の Phosphor Blaster に戻せないと書いている。tomasoltis は、Intercessors も stalker ライフルや SMG に替えたあと既定武器に戻れないが、他のユニットはダウングレードできると書いている。作者は同意し、戻せるユニットと戻せないユニットがある点が要点だとしている。仕様か不具合かは不明。本サイトは実機未確認。勢力頁の確定仕様にはしない。",
+        "ko": "Steam 플레이어 Flashbang0147(홍콩 시간 2026-12-13 11:48)는 Kataphron Destroyer에 Cognis Flamer를 사면 기본 Phosphor Blaster로 되돌릴 수 없다고 했다. tomasoltis는 Intercessors도 stalker 소총이나 SMG로 바꾼 뒤 기본 무기로 돌아갈 수 없지만, 다른 유닛은 다운그레이드할 수 있다고 했다. 작성자는 동의하며, 되돌릴 수 있는 유닛과 없는 유닛이 있다는 점이 요지라고 했다. 설계인지 오류인지는 알 수 없다. 이 사이트는 실기에서 확인하지 않았다. 진영 페이지의 확정 규칙으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713598064/"
+      ],
+      "why": {
+        "zh-Hant": "同一帖兩人說部分單位不能還原武器，但沒有列出哪些單位可以。不確定是設計。不寫成派系頁已確認規則。",
+        "zh-Hans": "同一帖两人说部分单位不能还原武器，但没有列出哪些单位可以。不确定是设计。不写成阵营页已确认规则。",
+        "en": "Two people in one thread say some units cannot revert a weapon, but they do not list which units can. It may be design. Not written as a confirmed factions-page rule.",
+        "ja": "同一スレの 2 人が、一部ユニットは武器を戻せないと書くが、戻せるユニットの一覧はない。仕様かもしれない。勢力頁の確定仕様にはしない。",
+        "ko": "같은 글의 두 사람이 일부 유닛은 무기를 되돌릴 수 없다고 했지만, 되돌릴 수 있는 유닛 목록은 없다. 설계일 수 있다. 진영 페이지의 확정 규칙으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-13T09:58:40+08:00",
+      "author": "Flashbang0147 / LuviTheAvali / Eightball",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Flashbang0147（香港時間 2026-12-13 09:58）稱，Gorgutz 正在近戰時下令撤退，會被近戰動畫纏住，動畫同步優先於撤退，所以退不開。作者把名字寫成 Gotguts。LuviTheAvali 只寫整個同步和近戰系統很差。Eightball 寫大型角色即使開始撤退，也會被其他單位卡住、退不遠，近戰裡撤退幾乎等於送死。兩則留言沒有複測「動畫同步優先於 Gorgutz 撤退」這一句。與既有的「Gorgutz 忽略近戰戰鬥偏好、收尾動畫是技能」不是同一句。不合併，不寫成派系頁已確認問題。",
+        "zh-Hans": "Steam 玩家 Flashbang0147（香港时间 2026-12-13 09:58）称，Gorgutz 正在近战时下令撤退，会被近战动画缠住，动画同步优先于撤退，所以退不开。作者把名字写成 Gotguts。LuviTheAvali 只写整个同步和近战系统很差。Eightball 写大型角色即使开始撤退，也会被其他单位卡住、退不远，近战里撤退几乎等于送死。两则留言没有复测「动画同步优先于 Gorgutz 撤退」这一句。与既有的「Gorgutz 忽略近战战斗偏好、收尾动画是技能」不是同一句。不合并，不写成阵营页已确认问题。",
+        "en": "Steam player Flashbang0147 (2026-12-13 09:58 Hong Kong time) says that if Gorgutz is told to retreat while in melee, he gets tangled in the melee animation, and animation sync is prioritised over the retreat, so he cannot fall back. The author spells the name Gotguts. LuviTheAvali only says the whole sync and melee system is bad. Eightball says that even when bigger characters start to flee, they get hung up on other units and go nowhere, so retreating in melee is basically a death sentence. Neither comment retests the sentence that animation sync is prioritised over Gorgutz's retreat. Not the same sentence as the existing report that Gorgutz ignores the melee combat preference and that the finishing animation is an ability. Not merged, and not written as a confirmed factions-page issue.",
+        "ja": "Steam の Flashbang0147（香港時間 2026-12-13 09:58）は、Gorgutz が近接中に撤退を命じられると近接アニメに絡まり、アニメ同期が撤退より優先されるため戻れないと書いている。作者は名前を Gotguts と書いている。LuviTheAvali は同期と近接のシステム全体が悪いとだけ書く。Eightball は、大型キャラクターが撤退を始めても他ユニットに引っかかりほとんど進まず、近接中の撤退はほぼ死を意味すると書いている。2 人とも、アニメ同期が Gorgutz の撤退より優先される、という文は再検証していない。既存の、Gorgutz が近接戦闘の優先を無視し終わりのアニメはスキル、という文とは同じではない。まとめず、勢力頁の確定問題にもしない。",
+        "ko": "Steam 플레이어 Flashbang0147(홍콩 시간 2026-12-13 09:58)는 Gorgutz가 근접 중에 후퇴 명령을 받으면 근접 애니메이션에 얽히고, 애니메이션 동기화가 후퇴보다 우선되어 빠지지 못한다고 했다. 작성자는 이름을 Gotguts로 적었다. LuviTheAvali는 동기화와 근접 시스템 전체가 나쁘다고만 했다. Eightball은 큰 캐릭터가 후퇴를 시작해도 다른 유닛에 걸려 거의 못 움직이고, 근접 중 후퇴는 거의 죽는 것이라고 했다. 두 댓글 모두 애니메이션 동기화가 Gorgutz의 후퇴보다 우선된다는 문장을 재확인하지 않았다. 기존의 Gorgutz가 근접 전투 선호를 무시하고 마무리 애니메이션은 스킬이라는 문장과는 같지 않다. 합치지 않으며, 진영 페이지의 확정 문제로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713592184/"
+      ],
+      "why": {
+        "zh-Hant": "留言同意近戰撤退有問題，但沒有複測 Gorgutz 的動畫同步優先於撤退。與忽略近戰偏好不是同一句。不寫成派系頁已確認問題。",
+        "zh-Hans": "留言同意近战撤退有问题，但没有复测 Gorgutz 的动画同步优先于撤退。与忽略近战偏好不是同一句。不写成阵营页已确认问题。",
+        "en": "The comments agree that retreating from melee is a problem, but they do not retest animation sync taking priority over Gorgutz's retreat. Not the same sentence as ignoring the melee preference. Not written as a confirmed factions-page issue.",
+        "ja": "コメントは近接からの撤退に問題があることには同意するが、アニメ同期が Gorgutz の撤退より優先される点は再検証していない。近接優先の無視とは同じ文ではない。勢力頁の確定問題にはしない。",
+        "ko": "댓글은 근접에서 후퇴하는 데 문제가 있다는 데는 동의하지만, 애니메이션 동기화가 Gorgutz의 후퇴보다 우선되는 점은 재확인하지 않았다. 근접 선호 무시와는 같은 문장이 아니다. 진영 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-12T16:00:00+08:00",
       "author": "RoyalUnai / Thairish / Lion Jonson",
       "claim": {
