@@ -1,6 +1,19 @@
 {
   "entries": [
   {
+    "at": "2026-12-14T16:00:00+08:00",
+    "category": "reference",
+    "slug": "not-yet-confirmed",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "待核實清單新增十則：Necron Warrior 造價不隨電力升級改變、Last Stand 20 級 Lion 的生成位置、戰役 5 個存檔被自動存檔覆寫、切換姿態熱鍵沒有音效、總部斜坡上的 Necron 單位可被瞄準但不受傷、讀取畫面關掉螢幕、機械修會戰役裡 Necron 光束崩潰、Maximum WAAAGH! 的說明與 15 次、Knights of the Cog 的難度，以及 There Is Only War 的 Steam 說明與第三方層級。都不寫成已確認解法。EXONIX 的 Unity 錯誤字串其後有兩則留言說自己也崩潰，但沒有重寫該字串或第 9 波。",
+      "zh-Hans": "待核实清单新增十则：Necron Warrior 造价不随电力升级改变、Last Stand 20 级 Lion 的生成位置、战役 5 个存档被自动存档覆盖、切换姿态热键没有音效、总部斜坡上的 Necron 单位可被瞄准但不受伤、读取画面关掉显示器、机械修会战役里 Necron 光束崩溃、Maximum WAAAGH! 的说明与 15 次、Knights of the Cog 的难度，以及 There Is Only War 的 Steam 说明与第三方层级。都不写成已确认解法。EXONIX 的 Unity 错误字符串其后有两则留言说自己也崩溃，但没有重写该字符串或第 9 波。",
+      "en": "Added ten unconfirmed inbox items: a Necron Warrior cost that does not change with power upgrades, a level 20 Last Stand Lion spawn, five campaign saves overwritten by autosaves, a change-stance hotkey with no sound, Necron units on the HQ ramp that can be targeted but take no damage, loading screens that disable monitors, a Necron beam crash in the Adeptus Mechanicus campaign, a Maximum WAAAGH! description versus 15 times, the difficulty of Knights of the Cog, and the Steam text for There Is Only War versus third-party tiers. None is written as a confirmed fix. Two later comments on EXONIX's Unity error say they also crash, but they do not restate that string or wave 9.",
+      "ja": "未確認リストに 10 件を追加した。電力アップグレードで変わらない Necron Warrior のコスト、Last Stand レベル 20 の Lion の出現位置、オートセーブに上書きされるキャンペーンのセーブ 5 個、音の鳴らない姿勢切替ホットキー、HQ の坂で狙えるがダメージを受けない Necron、ロード画面でモニタが切れる件、Adeptus Mechanicus キャンペーンで Necron のビームがクラッシュを起こす件、Maximum WAAAGH! の説明と 15 回、Knights of the Cog の難度、There Is Only War の Steam 文と第三者の段階。いずれも確定対処にはしない。EXONIX の Unity エラー文には、その後 2 人が自分もクラッシュすると書いたが、その文も第 9 ウェーブも書き直していない。",
+      "ko": "미확인 목록에 열 건을 추가했다. 전력 업그레이드와 상관없이 같은 Necron Warrior 비용, Last Stand 20레벨 Lion의 생성 위치, 자동 저장에 덮이는 캠페인 저장 5개, 소리가 없는 태세 전환 단축키, 본부 경사로에서 조준은 되지만 피해를 받지 않는 Necron, 로딩 화면이 모니터를 끄는 건, Adeptus Mechanicus 캠페인에서 Necron 광선에 크래시되는 건, Maximum WAAAGH! 설명과 15회, Knights of the Cog 난이도, There Is Only War의 Steam 문장과 제3자 단계. 어느 것도 확정 해결책으로 쓰지 않는다. EXONIX의 Unity 오류 문장에는 이후 두 사람이 자신에게도 크래시가 있다고 했지만, 그 문장과 9웨이브는 다시 적지 않았다."
+    }
+  },
+  {
     "at": "2026-12-14T10:00:00+08:00",
     "category": "modes",
     "slug": "army-painter",
