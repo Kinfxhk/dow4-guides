@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-11
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
 페인터（Army Painter）는 네 진영 유닛에 색을 입히는 곳입니다. 배색을 먼저 시험하려면 무료 체험판을 쓰고, 작품을 정식판으로 가져가면 됩니다.
+
+## 캠페인 밖
+
+**【공식】** Space Marines 심층. 출시 때 인기 Space Marine Chapter용으로 손수 만든 Painter 프리셋을 넣고, 같은 도구로 자기 도안을 만들어 공유할 수 있습니다. 그 커스텀 배색과 프리셋으로 좋아하는 Chapter를 캠페인을 뺀 모든 영역에 낼 수 있습니다. 캠페인 밖은 1v1／2v2／3v3 멀티, Skirmish, Last Stand입니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 도색 도구
 
@@ -56,12 +62,6 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 **【제3자／미확인】** Steam 토론장에서 Last Stand 캐릭터 색을 에디터에서 바꿀 수 없다는 질문이 올라왔다. 댓글 작성자 W0Z는 설정을 직접 확인한 뒤, Settings, Game, Multiplayer에서 Enable Show User Schemes를 켜고, Basic 또는 Advanced Painter에서 챕터 이름 옆 체크를 누르라고 적었다. 마우스 오버 문구는 Set As Active Scheme이며, 캠페인을 제외한 모든 모드에서 그 진영에 이 도색을 쓴다는 설명이다. 다른 댓글(Pozar)도 원하는 도색의 체크를 누르라고 했다. 공식 핫픽스는 사용자 도색이 보이지 않던 문제만 적었고, 이 설정 경로는 업데이트 설명에 없다. 이 사이트는 실기 미확인이다.
 
 출처: https://steamcommunity.com/app/2272360/discussions/0/573808570136572103/
-
-## 캠페인 밖
-
-**【공식】** Space Marines 심층. 출시 때 인기 Space Marine Chapter용으로 손수 만든 Painter 프리셋을 넣고, 같은 도구로 자기 도안을 만들어 공유할 수 있습니다. 그 커스텀 배색과 프리셋으로 좋아하는 Chapter를 캠페인을 뺀 모든 영역에 낼 수 있습니다. 캠페인 밖은 1v1／2v2／3v3 멀티, Skirmish, Last Stand입니다.
-
-출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 개발자 AMA 보완（공식 발언, 제3자 전사）
 

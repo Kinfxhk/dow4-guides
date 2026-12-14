@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: army-painter
 title: Army Painter
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-11
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是非官方粉丝攻略，声明见 [非官方粉丝攻略声明](disclaimer.md)。
 
 涂装工具（Army Painter）用来给四个阵营上色。想先试配色，可玩免费展示版，再把作品带进正式版。
+
+## 能用在哪些模式
+
+**【官方】** Space Marines 深访写，上市会带热门战团的手工 Painter 预设。玩家用同一套工具做自己的方案，也能分享。带着预设或自制涂装，可以在 Dawn of War IV 的各个地方上场自己喜欢的 Space Marines 战团，只有战役除外。1v1、2v2、3v3 多人、Skirmish 和 Last Stand 属于战役以外，可以用。战役不能用。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 涂装工具
 
@@ -20,12 +26,6 @@ updated: 2026-12-11
 - 选项包括颜色、材质、图案、decals 和风化。
 - Warhammer Community：可由大量预设开始，或逐件涂护甲和装备，包括 wargear。
 - 官方概览预告文同样提到对护甲、颜色、decals 和 wargear 的控制。
-
-## 能用在哪些模式
-
-**【官方】** Space Marines 深访写，上市会带热门战团的手工 Painter 预设。玩家用同一套工具做自己的方案，也能分享。带着预设或自制涂装，可以在 Dawn of War IV 的各个地方上场自己喜欢的 Space Marines 战团，只有战役除外。1v1、2v2、3v3 多人、Skirmish 和 Last Stand 属于战役以外，可以用。战役不能用。
-
-来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 展示版与分享
 

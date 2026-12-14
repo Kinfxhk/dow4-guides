@@ -1287,9 +1287,10 @@ def section_kind(title: str) -> str:
         return "beginner"
     if re.search(r"進階|进阶|advanced|hardcore|上級|深入|고급|하드코어", title, re.I):
         return "advanced"
-    if not is_official_multiplayer_blog(title) and (
-        "AMA" in title or any(word in title for word in ("開發者", "开发者", "開発者", "개발자"))
-    ):
+    # The Discord-transcription badge is only for a heading that says AMA.
+    # 開發者專訪 / 開発者インタビュー / 개발자 인터뷰 are media interviews, not that transcription.
+    # Official multiplayer blog headings that contain AMA stay official.
+    if not is_official_multiplayer_blog(title) and "AMA" in title:
         return "ama"
     has_un = has_un_word(title)
     has_third = has_third_word(title)
@@ -5352,6 +5353,71 @@ def self_check(pages: dict, archive: dict) -> None:
     assert section_kind("官方多人 AMA 網誌") == "official"
     assert section_kind("Developer AMA addendum") == "ama"
     assert section_kind("開發者 AMA 補充") == "ama"
+    assert section_kind("開發者專訪") == "plain"
+    assert section_kind("开发者专访") == "plain"
+    assert section_kind("開発者インタビュー") == "plain"
+    assert section_kind("개발자 인터뷰") == "plain"
+    assert section_kind("Key developer interviews") == "plain"
+    interview_titles = {
+        "zh-Hant": "開發者專訪",
+        "zh-Hans": "开发者专访",
+        "en": "Key developer interviews",
+        "ja": "開発者インタビュー",
+        "ko": "개발자 인터뷰",
+    }
+    ama_titles = {
+        "zh-Hant": "開發者 AMA 補充（官方陳述，第三方轉寫）",
+        "zh-Hans": "开发者 AMA 补充（官方陈述，第三方转写）",
+        "en": "Developer AMA addendum (official statements, third-party transcription)",
+        "ja": "開発者 AMA 補足（公式発言、第三者の書き起こし）",
+        "ko": "개발자 AMA 보완（공식 발언, 제3자 전사）",
+    }
+    blog_titles = {
+        "zh-Hant": "官方多人 AMA 網誌",
+        "zh-Hans": "官方多人 AMA 博客",
+        "en": "Official multiplayer AMA blog",
+        "ja": "公式サイトのマルチプレイ AMA",
+        "ko": "공식 멀티플레이 AMA",
+    }
+
+    def section_class_for_h2(html: str, title: str) -> str:
+        match = re.search(
+            r'<section class="block block-([^"]+)" id="[^"]*">'
+            r'(?:<p class="kicker">.*?</p>)?'
+            rf"<h2[^>]*>{re.escape(title)}</h2>",
+            html,
+        )
+        assert match, title
+        return match.group(1)
+
+    painter_order = ("where", "tools", "demo", "launch", "idle", "ama", "presets")
+
+    def painter_slot(title: str) -> str | None:
+        if "AMA" in title:
+            return "ama"
+        if re.search(r"哪裡可以用|能用在哪些|Where schemes|使えるモード|캠페인 밖", title):
+            return "where"
+        if re.search(r"塗裝工具|涂装工具|Painter tools|塗装ツール|도색 도구", title):
+            return "tools"
+        if re.search(r"展示版|Demo, save|体験版|체험판", title):
+            return "demo"
+        if re.search(r"上市更新|Launch changelog|発売時の更新|출시 변경", title):
+            return "launch"
+        if re.search(r"閒置動畫|待机动画|Idle animations|待機アニメーション|대기 애니메이션", title):
+            return "idle"
+        if re.search(r"29|Presets|プリセット|프리셋", title):
+            return "presets"
+        return None
+
+    for loc in LOCALES:
+        diaries = (DIST / loc / "dev-diaries" / "index.html").read_text(encoding="utf-8")
+        assert section_class_for_h2(diaries, interview_titles[loc]) == "plain", loc
+        assert section_class_for_h2(diaries, blog_titles[loc]) == "official", loc
+        painter = (DIST / loc / "army-painter" / "index.html").read_text(encoding="utf-8")
+        assert section_class_for_h2(painter, ama_titles[loc]) == "ama", loc
+        titles = re.findall(r"<h2[^>]*>([^<]+)</h2>", painter)
+        slots = [slot for title in titles if (slot := painter_slot(title))]
+        assert tuple(slots) == painter_order, (loc, slots)
     assert "badge-pair" in badge_from_plain("공식 대 이 AMA")
     assert "badge-pair" in badge_from_plain("公式対第三者")
     assert "badge-pair" not in badge_from_plain("第三方（wiki，預覽版 tooltip）")
