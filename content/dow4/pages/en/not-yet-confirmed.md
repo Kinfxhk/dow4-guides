@@ -2,7 +2,7 @@
 locale: en
 slug: not-yet-confirmed
 title: Not yet confirmed
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # Not yet confirmed
@@ -42,7 +42,7 @@ Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
 Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 - Complete unit, wargear and multiplayer balance tables, and a full map list.
-- A confirmed easter-egg list.
+- A confirmed easter-egg list. Player reports, including ones not checked in-game, are on [Easter eggs and callbacks](easter-eggs.md) so readers can look for them. That page is not a confirmed list.
 
 ## Release and scores
 

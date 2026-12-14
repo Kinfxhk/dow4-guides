@@ -66,7 +66,7 @@ from tech_pages import (
 )
 
 PLAY = ["gameplay-basics", "controls", "competitive", *PVP_FACTION_SLUGS, "skirmish-multiplayer"]
-STORY = ["characters-story", "campaign"]
+STORY = ["characters-story", "campaign", "easter-eggs"]
 FACTIONS = ["factions", "commanders-equipment", "units-codex", TECH_OVERVIEW_SLUG, *TECH_FACTION_SLUGS]
 MODES = ["last-stand", "army-painter"]
 REF = ["achievements-database", "official-updates", "dev-diaries", "developer-ama", "reviews", "not-yet-confirmed", "badge-legend", "disclaimer"]
@@ -82,6 +82,7 @@ SUBLINKS = {
     "controls",
     "factions",
     "campaign",
+    "easter-eggs",
     "dev-diaries",
     "characters-story",
     "last-stand",

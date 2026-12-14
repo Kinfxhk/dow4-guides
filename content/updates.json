@@ -1,6 +1,19 @@
 {
   "entries": [
   {
+    "at": "2026-12-14T16:48:00+08:00",
+    "category": "story",
+    "slug": "easter-eggs",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "新增彩蛋與前作回帶頁，按序章、獸人、機械修會、太空死靈、太空陸戰隊、世界地圖、未寫明章節排列。未核實的玩家回報也放上，方便自己查，不標成已確認彩蛋。獸人、機械修會、太空死靈三章暫時沒有綁定單一任務的回報。",
+      "zh-Hans": "新增彩蛋与前作回带页，按序章、兽人、机械修会、太空死灵、星际战士、世界地图、未写明章节排列。未核实的玩家回报也放上，方便自己查，不标成已确认彩蛋。兽人、机械修会、太空死灵三章暂时没有绑定单一任务的回报。",
+      "en": "Added an easter-egg and callback page, grouped as prologue, Orks, Adeptus Mechanicus, Necrons, Space Marines, world map, and voice lines with no chapter. Unverified player reports are included so readers can look for them. None is marked as a confirmed easter egg. Orks, Adeptus Mechanicus, and Necrons have no report tied to a single mission yet.",
+      "ja": "イースターエッグと前作の小ネタの頁を追加した。序章、オーク、アデプトゥス・メカニクス、ネクロン、スペースマリーン、ワールドマップ、章が書かれていない音声の順。未確認のプレイヤー報告も載せ、自分で探せるようにした。確認済みのイースターエッグにはしない。オーク、アデプトゥス・メカニクス、ネクロンには、一つの任務に結び付いた報告がまだない。",
+      "ko": "이스터에그와 전작 오마주 페이지를 추가했다. 프롤로그, 오크, 아뎁투스 메카니쿠스, 네크론, 스페이스 마린, 월드맵, 장이 적히지 않은 음성 순이다. 확인하지 않은 플레이어 제보도 올려 직접 찾을 수 있게 했다. 확인된 이스터에그로는 표시하지 않는다. 오크, 아뎁투스 메카니쿠스, 네크론에는 한 임무에 묶인 제보가 아직 없다."
+    }
+  },
+  {
     "at": "2026-12-14T16:00:00+08:00",
     "category": "reference",
     "slug": "not-yet-confirmed",
