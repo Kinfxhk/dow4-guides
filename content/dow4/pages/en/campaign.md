@@ -2,14 +2,14 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Campaign
 
 > Labels: **Official** / **Third-party** / **Unconfirmed**. See [Source labels](badge-legend.md). This site is an [unofficial fan guide](disclaimer.md).
 
-No mission-by-mission walkthrough, and no endings. The four campaigns are four views of the same war on Kronus. Character notes are on [Characters and story](characters-story.md).
+No mission-by-mission walkthrough, and no endings. The four campaigns are four views of the same war on Kronus. Character notes are on [Characters and story](characters-story.md). Player-reported callbacks, including ones not yet checked in-game, are on [Easter eggs and callbacks](easter-eggs.md).
 
 ## Officially confirmed
 

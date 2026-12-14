@@ -30,7 +30,7 @@
 
 **第三方（具名預覽／評測／社區；可引用但要標第三方，不要升成官方）：** 開發者建議順序 Orks → AdMech → Necrons → SM（PC Games）、「遊戲建議由 Orks 開始」（GamesRadar+，評測所見，未用官方頁或本代理人遊戲內截圖核對）、兩關 Astra Militarum 序章、40+ 分鐘過場、任務類型短名（Annihilation、Maelstrom 等，以評測為準，且 Maelstrom 評測「先佔」與官方「收集並摧毀」並列）、Skip Mission、暫停不能下令、自動技能、B 鍵建造、PC Gamer 93、GamesRadar+ 定性評與 OpenCritic 所列 4.5／5、PC Games 定性評與技術批評、效能觀察、allthings.how 熱鍵表、game.wiki／dow4.wiki 任務表與 Last Stand 整理、Potentia-Delta-9 連字號拼法與 Rad-Bombardment。
 
-**尚未確認（網站要有明確狀態，不要當成官方攻略）：** 完整官方任務表與每線關數／總時數、最優路線、Last Stand 五位真名與經在遊戲內核對的波次／地圖、Manufactorum／Hive City 例子（未在已打開官方正文找到）、Aftermath 第五派系名稱、Prologue 歸來人物、Crusade 是否已在早解鎖／12 月 3 日基礎版內（較新官方列入 Year One 免費更新；較舊官方專文寫規則並用過時上市日）、官方完整熱鍵說明書、完整單位克制表與開局 build order、彩蛋清單、全球精確解鎖鐘點、桌面 lore 時間線與本作成遊「200 年／數十年」是否一致（未另開 GW 正本核對）。Nulpherus-1、Lieutenant Dansk、Commander Cassius 仍只見於第三方。
+**尚未確認（網站要有明確狀態，不要當成官方攻略）：** 完整官方任務表與每線關數／總時數、最優路線、Last Stand 五位真名與經在遊戲內核對的波次／地圖、Manufactorum／Hive City 例子（未在已打開官方正文找到）、Aftermath 第五派系名稱、Prologue 歸來人物、Crusade 是否已在早解鎖／12 月 3 日基礎版內（較新官方列入 Year One 免費更新；較舊官方專文寫規則並用過時上市日）、官方完整熱鍵說明書、完整單位克制表與開局 build order、已確認彩蛋清單（玩家回報已按章節放在 `easter-eggs`，未核實也可查，不是已確認清單）、全球精確解鎖鐘點、桌面 lore 時間線與本作成遊「200 年／數十年」是否一致（未另開 GW 正本核對）。Nulpherus-1、Lieutenant Dansk、Commander Cassius 仍只見於第三方。
 
 **官方陳述、第三方轉寫（S50–S51，2025 年末 Discord AMA）：** 兩場官方 Discord AMA，由 `--Karma` 轉寫到 r/dawnofwar，本包從 PullPush 投稿正文讀取（不用帖下留言；官方 reddit.com API 從此電腦為 403／429）。含 Lion／Guilliman、約 50／70 關、合作同一軍隊、經濟／護甲／潛行／獸性、2–4 名 MP 指揮官等。發言屬官方，載體屬第三方。較後官方頁若用字不同，必須並列。
 

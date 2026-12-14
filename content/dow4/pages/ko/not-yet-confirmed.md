@@ -2,7 +2,7 @@
 locale: ko
 slug: not-yet-confirmed
 title: 아직 확인되지 않은 항목
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # 아직 확인되지 않은 항목
@@ -42,7 +42,7 @@ updated: 2026-12-01
 출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 - 완전한 유닛 표, wargear 표, 멀티 밸런스 표, 맵 목록.
-- 확인된 이스터에그 목록.
+- 확인된 이스터에그 목록. 플레이어 제보（게임에서 아직 확인하지 않은 것도 포함）는 [이스터에그와 전작 오마주](easter-eggs.md) 에 두었습니다. 직접 찾아볼 수 있지만, 확인된 목록은 아닙니다.
 
 ## 출시와 점수
 

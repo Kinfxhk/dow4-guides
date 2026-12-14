@@ -2,14 +2,14 @@
 locale: zh-Hans
 slug: campaign
 title: 战役
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 战役
 
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是 [非官方粉丝攻略声明](disclaimer.md)。
 
-本页没有逐关攻略，也不写结局。四条战役是同一场 Kronus 战争的四个视角，人物关系见 [人物与剧情关系](characters-story.md)。
+本页没有逐关攻略，也不写结局。四条战役是同一场 Kronus 战争的四个视角，人物关系见 [人物与剧情关系](characters-story.md)。玩家回报的前作彩蛋（未核实也可以查）见 [彩蛋与前作回带](easter-eggs.md)。
 
 ## 官方已确认
 

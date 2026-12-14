@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: not-yet-confirmed
 title: 尚未确认
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # 尚未确认
@@ -42,7 +42,7 @@ updated: 2026-12-01
 来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 - 完整单位表、wargear 表、多人平衡表和地图清单。
-- 已确认的彩蛋清单。
+- 已确认的彩蛋清单。玩家回报、尚未核实的线索另见 [彩蛋与前作回带](easter-eggs.md)，方便自己进游戏查，不是已确认清单。
 
 ## 发售与评分
 

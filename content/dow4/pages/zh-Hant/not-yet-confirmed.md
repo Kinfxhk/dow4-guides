@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: not-yet-confirmed
 title: 尚未確認
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # 尚未確認
@@ -42,7 +42,7 @@ updated: 2026-12-01
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 - 完整 wargear 裝備數值表與 12 月 3 日正式版天梯平衡表（對戰 64 單位與戰役限定角色見 [單位圖鑑](units-codex.md)，封測對位見 [競技與平衡](competitive.md)）。
-- 已確認的彩蛋清單。
+- 已確認的彩蛋清單。玩家回報、尚未核實的線索另見 [彩蛋與前作回帶](easter-eggs.md)，方便自己進遊戲查，不是已確認清單。
 
 ## 發售與評分
 
