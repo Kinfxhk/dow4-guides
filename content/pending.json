@@ -2,6 +2,228 @@
   "items": [
     {
       "bucket": "verify",
+      "at": "2026-12-14T12:14:02+08:00",
+      "author": "Dota.exe / Mr. Do Everything",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Dota.exe（香港時間 2026-12-14 12:14）稱，Necron Warrior 的造價不隨電力升級改變：沒有佔領電力點、以及建成 1、2、3 個電力升級時，造價都是 12。作者問是不是該把電力點留給隊友，以及這是不是設計。留言者 Mr. Do Everything（香港時間 2026-12-14 13:27）只說某一張人人都玩的 3v3 地圖感覺有問題，其他地圖沒有，沒有重寫造價 12。不寫成遭遇戰頁已確認經濟規則。",
+        "zh-Hans": "Steam 玩家 Dota.exe（香港时间 2026-12-14 12:14）称，Necron Warrior 的造价不随电力升级改变：没有占领电力点、以及建成 1、2、3 个电力升级时，造价都是 12。作者问是不是该把电力点留给队友，以及这是不是设计。留言者 Mr. Do Everything（香港时间 2026-12-14 13:27）只说某一张人人都玩的 3v3 地图感觉有问题，其他地图没有，没有重写造价 12。不写成遭遇战页已确认经济规则。",
+        "en": "Steam player Dota.exe (2026-12-14 12:14 Hong Kong time) says the Necron Warrior cost does not change with power upgrades: with no power point captured, and with 1, 2, or 3 power upgrades built, the cost is 12. The author asks whether power points should be left to teammates, and whether this is intended. Commenter Mr. Do Everything (2026-12-14 13:27 Hong Kong time) only says one 3v3 map that everyone plays feels broken, and that other maps do not. The cost of 12 is not restated. Not written as a confirmed skirmish economy rule.",
+        "ja": "Steam の Dota.exe（香港時間 2026-12-14 12:14）は、Necron Warrior のコストが電力アップグレードで変わらないと書いている。電力地点を占領していないときも、電力アップグレードを 1、2、3 個建てたときも、コストは 12。電力地点を味方に残すべきか、仕様なのかと尋ねている。Mr. Do Everything（香港時間 2026-12-14 13:27）は、みんなが遊ぶ 3v3 マップの 1 枚だけおかしく感じ、他のマップでは問題がないと書くだけで、コスト 12 は書き直していない。スカーミッシュ頁の確定した経済仕様にはしない。",
+        "ko": "Steam 플레이어 Dota.exe(홍콩 시간 2026-12-14 12:14)는 Necron Warrior 비용이 전력 업그레이드와 상관없이 같다고 했다. 전력 지점을 점령하지 않았을 때도, 전력 업그레이드를 1, 2, 3개 지었을 때도 비용은 12다. 전력 지점을 팀원에게 남겨야 하는지, 설계인지 물었다. Mr. Do Everything(홍콩 시간 2026-12-14 13:27)는 모두가 하는 3v3 맵 한 장만 이상하고 다른 맵은 문제가 없다고만 했고, 비용 12는 다시 적지 않았다. 교전 페이지의 확정 경제 규칙으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713697127/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家的造價。留言沒有複測 12。不寫成遭遇戰頁已確認規則。",
+        "zh-Hans": "单一玩家的造价。留言没有复测 12。不写成遭遇战页已确认规则。",
+        "en": "One player's cost. The comment does not retest 12. Not written as a confirmed skirmish rule.",
+        "ja": "単一プレイヤーのコスト。コメントは 12 を再検証していない。スカーミッシュ頁の確定仕様にはしない。",
+        "ko": "단일 플레이어의 비용이다. 댓글은 12를 재확인하지 않았다. 교전 페이지의 확정 규칙으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T11:15:19+08:00",
+      "author": "Faptor / Kustomautos",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Faptor（香港時間 2026-12-14 11:15）問，Last Stand 20 級的 Lion 生成位置是不是永遠同一處。留言者 Kustomautos（香港時間 2026-12-14 11:25）寫，永遠在右下。Faptor 只道謝，沒有重寫右下。帖裡沒有說明 Lion 是什麼單位。不寫成背水一戰頁已確認生成點。",
+        "zh-Hans": "Steam 玩家 Faptor（香港时间 2026-12-14 11:15）问，Last Stand 20 级的 Lion 生成位置是不是永远同一处。留言者 Kustomautos（香港时间 2026-12-14 11:25）写，永远在右下。Faptor 只道谢，没有重写右下。帖里没有说明 Lion 是什么单位。不写成背水一战页已确认生成点。",
+        "en": "Steam player Faptor (2026-12-14 11:15 Hong Kong time) asks whether the level 20 Lion in Last Stand always spawns in the same spot. Commenter Kustomautos (2026-12-14 11:25 Hong Kong time) says it is always at the bottom right. Faptor only says thanks and does not restate the bottom right. The thread does not say what unit Lion is. Not written as a confirmed Last Stand spawn.",
+        "ja": "Steam の Faptor（香港時間 2026-12-14 11:15）は、Last Stand のレベル 20 の Lion はいつも同じ場所に出るかと尋ねている。Kustomautos（香港時間 2026-12-14 11:25）は、いつも右下だと書いている。Faptor は礼を言うだけで、右下は書き直していない。スレは Lion がどのユニットか書いていない。Last Stand 頁の確定出現地点にはしない。",
+        "ko": "Steam 플레이어 Faptor(홍콩 시간 2026-12-14 11:15)는 Last Stand 20레벨 Lion이 항상 같은 자리에 나오는지 물었다. Kustomautos(홍콩 시간 2026-12-14 11:25)는 항상 오른쪽 아래라고 했다. Faptor는 고맙다고만 했고 오른쪽 아래를 다시 적지 않았다. 글은 Lion이 어떤 유닛인지 적지 않았다. Last Stand 페이지의 확정 생성 지점으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713694369/"
+      ],
+      "why": {
+        "zh-Hant": "一個問句加一句位置。道謝不是複測。不寫成背水一戰頁已確認生成點。",
+        "zh-Hans": "一个问句加一句位置。道谢不是复测。不写成背水一战页已确认生成点。",
+        "en": "One question and one location. Thanks is not a retest. Not written as a confirmed Last Stand spawn.",
+        "ja": "質問 1 つと位置 1 文。礼は再検証ではない。Last Stand 頁の確定出現地点にはしない。",
+        "ko": "질문 하나와 위치 한 줄이다. 감사는 재확인이 아니다. Last Stand 페이지의 확정 생성 지점으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T10:04:14+08:00",
+      "author": "Kustomautos",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Kustomautos（香港時間 2026-12-14 10:04）稱，戰役看起來只能有 5 個存檔，而且都會被自動存檔覆寫，因此不能同時保留自己的戰役和與朋友的合作戰役，每次都要從頭再來。該帖沒有留言。這句不是存檔檔案損毀，也不是讀檔回到關卡開頭。不寫成戰役頁已確認存檔規則。",
+        "zh-Hans": "Steam 玩家 Kustomautos（香港时间 2026-12-14 10:04）称，战役看起来只能有 5 个存档，而且都会被自动存档覆盖，因此不能同时保留自己的战役和与朋友的合作战役，每次都要从头再来。该帖没有留言。这句不是存档文件损毁，也不是读档回到关卡开头。不写成战役页已确认存档规则。",
+        "en": "Steam player Kustomautos (2026-12-14 10:04 Hong Kong time) says the campaign appears to allow only 5 saves, and that all of them are overwritten by autosaves, so a solo campaign and a co-op campaign with a friend cannot both be kept, and each has to be started again from the beginning. The thread has no comments. This is not a corrupted save file, and it is not a load that returns to the start of the mission. Not written as a confirmed campaign save rule.",
+        "ja": "Steam の Kustomautos（香港時間 2026-12-14 10:04）は、キャンペーンのセーブは 5 個までで、どれもオートセーブに上書きされるため、自分のキャンペーンと友人との協力キャンペーンを同時に残せない、そのたびに最初からだと書いている。スレにコメントはない。セーブファイルの破損ではなく、ロードで任務の最初に戻る文でもない。キャンペーン頁の確定したセーブ仕様にはしない。",
+        "ko": "Steam 플레이어 Kustomautos(홍콩 시간 2026-12-14 10:04)는 캠페인 저장이 5개뿐이고 모두 자동 저장에 덮여서, 자신의 캠페인과 친구와의 협동 캠페인을 함께 남길 수 없고 매번 처음부터 다시 해야 한다고 했다. 글에 댓글은 없다. 세이브 파일 손상도 아니고, 불러오기가 임무 처음으로 돌아가는 문장도 아니다. 캠페인 페이지의 확정 저장 규칙으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713690821/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言。與存檔損毀、讀檔回到開頭不是同一句。不寫成戰役頁已確認規則。",
+        "zh-Hans": "单一玩家、没有留言。与存档损毁、读档回到开头不是同一句。不写成战役页已确认规则。",
+        "en": "One player, no comments. Not the same sentence as a corrupted save or a load that returns to the start. Not written as a confirmed campaign rule.",
+        "ja": "単一プレイヤーでコメントがない。セーブ破損や、ロードで最初に戻る文とは同じではない。キャンペーン頁の確定仕様にはしない。",
+        "ko": "단일 플레이어이고 댓글이 없다. 세이브 손상이나 불러오기가 처음으로 돌아가는 문장과는 같지 않다. 캠페인 페이지의 확정 규칙으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T09:01:32+08:00",
+      "author": "Flashbang0147",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Flashbang0147（香港時間 2026-12-14 09:01）稱，用滑鼠按畫面的切換姿態按鈕會有音效，用熱鍵就沒有音效。該帖沒有留言。不寫成操作頁已確認熱鍵錯誤。",
+        "zh-Hans": "Steam 玩家 Flashbang0147（香港时间 2026-12-14 09:01）称，用鼠标按画面的切换姿态按钮会有音效，用热键就没有音效。该帖没有留言。不写成操作页已确认热键错误。",
+        "en": "Steam player Flashbang0147 (2026-12-14 09:01 Hong Kong time) says that clicking the change-stance button on the HUD with the mouse plays a sound, and that the hotkey plays no sound. The thread has no comments. Not written as a confirmed controls hotkey bug.",
+        "ja": "Steam の Flashbang0147（香港時間 2026-12-14 09:01）は、HUD の姿勢切替ボタンをマウスで押すと音が鳴るが、ホットキーでは音が鳴らないと書いている。スレにコメントはない。操作頁の確定したホットキー不具合にはしない。",
+        "ko": "Steam 플레이어 Flashbang0147(홍콩 시간 2026-12-14 09:01)는 HUD의 태세 전환 버튼을 마우스로 누르면 소리가 나고, 단축키로는 소리가 나지 않는다고 했다. 글에 댓글은 없다. 조작 페이지의 확정 단축키 오류로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713687409/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言。不寫成操作頁已確認熱鍵錯誤。",
+        "zh-Hans": "单一玩家、没有留言。不写成操作页已确认热键错误。",
+        "en": "One player, no comments. Not written as a confirmed controls hotkey bug.",
+        "ja": "単一プレイヤーでコメントがない。操作頁の確定したホットキー不具合にはしない。",
+        "ko": "단일 플레이어이고 댓글이 없다. 조작 페이지의 확정 단축키 오류로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T08:56:43+08:00",
+      "author": "eXo",
+      "claim": {
+        "zh-Hant": "Steam 玩家 eXo（香港時間 2026-12-14 08:56）稱，由總部生成的 Necron Warriors 在斜坡上完全降下之前可以被瞄準，但不受傷，並希望這段時間改成能受傷，或不能被瞄準。同一人在另一帖（香港時間 2026-12-14 08:51）寫，由總部斜坡降下的 Immortals 可以被瞄準，但不受傷。兩句單位名稱不同，都是同一作者。沒有第二名玩家複測。不寫成派系頁已確認問題，亦不把另一帖裡對某名玩家的作弊懷疑寫進來。",
+        "zh-Hans": "Steam 玩家 eXo（香港时间 2026-12-14 08:56）称，由总部生成的 Necron Warriors 在斜坡上完全降下之前可以被瞄准，但不受伤，并希望这段时间改成能受伤，或不能被瞄准。同一人在另一帖（香港时间 2026-12-14 08:51）写，由总部斜坡降下的 Immortals 可以被瞄准，但不受伤。两句单位名称不同，都是同一作者。没有第二名玩家复测。不写成阵营页已确认问题，亦不把另一帖里对某名玩家的作弊怀疑写进来。",
+        "en": "Steam player eXo (2026-12-14 08:56 Hong Kong time) says Necron Warriors spawned from the HQ can be targeted but take no damage until they have fully descended the ramp, and asks that they either take damage during that time or not be targetable. In another thread, the same person (2026-12-14 08:51 Hong Kong time) says Immortals descending the HQ ramp can be targeted but take no damage. The unit names differ, and both sentences are the same author. No second player retested them. Not written as a confirmed factions-page issue, and a cheating suspicion about a named player in the other thread is not copied here.",
+        "ja": "Steam の eXo（香港時間 2026-12-14 08:56）は、HQ から出た Necron Warriors は坂を降り切るまで狙えるがダメージを受けない、その間はダメージを受けるか、狙えなくしてほしいと書いている。同じ人が別スレ（香港時間 2026-12-14 08:51）で、HQ の坂を降りる Immortals は狙えるがダメージを受けないと書いている。ユニット名は違い、どちらも同一作者。2 人目の再検証はない。勢力頁の確定問題にはせず、別スレの名指しのチート疑いはここへ写さない。",
+        "ko": "Steam 플레이어 eXo(홍콩 시간 2026-12-14 08:56)는 본부에서 나온 Necron Warriors가 경사로를 다 내려오기 전에는 조준할 수 있지만 피해를 받지 않으며, 그 동안은 피해를 받게 하거나 조준할 수 없게 해 달라고 했다. 같은 사람이 다른 글(홍콩 시간 2026-12-14 08:51)에서, 본부 경사로를 내려오는 Immortals는 조준할 수 있지만 피해를 받지 않는다고 했다. 유닛 이름은 다르고 둘 다 같은 작성자다. 두 번째 플레이어의 재확인은 없다. 진영 페이지의 확정 문제로 쓰지 않으며, 다른 글의 특정 플레이어 치트 의혹은 여기 옮기지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713687119/",
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713684239/"
+      ],
+      "why": {
+        "zh-Hant": "同一作者、兩個單位名。沒有第二名玩家複測。不寫成派系頁已確認問題。",
+        "zh-Hans": "同一作者、两个单位名。没有第二名玩家复测。不写成阵营页已确认问题。",
+        "en": "Same author, two unit names. No second player retested it. Not written as a confirmed factions-page issue.",
+        "ja": "同一作者で、ユニット名が二つ。2 人目の再検証はない。勢力頁の確定問題にはしない。",
+        "ko": "같은 작성자이고 유닛 이름이 둘이다. 두 번째 플레이어의 재확인은 없다. 진영 페이지의 확정 문제로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T08:44:11+08:00",
+      "author": "The Peanut Butter Thief",
+      "claim": {
+        "zh-Hant": "Steam 玩家 The Peanut Butter Thief（香港時間 2026-12-14 08:44）稱，讀取畫面有時會關掉螢幕，像是螢幕被切斷，作者找到的唯一辦法是硬重開。該帖沒有留言。與讀取畫面在各模式崩潰、唯一例外是太空陸戰隊對 Orks 的 1v1 PvE，不是同一句。不把硬重開寫成解法。",
+        "zh-Hans": "Steam 玩家 The Peanut Butter Thief（香港时间 2026-12-14 08:44）称，读取画面有时会关掉显示器，像是显示器被切断，作者找到的唯一办法是硬重启。该帖没有留言。与读取画面在各模式崩溃、唯一例外是星际战士对 Orks 的 1v1 PvE，不是同一句。不把硬重启写成解法。",
+        "en": "Steam player The Peanut Butter Thief (2026-12-14 08:44 Hong Kong time) says that during loading screens the game sometimes disables the monitors, as if they were disconnected, and that the only way they found is a hard restart. The thread has no comments. Not the same sentence as loading-screen crashes in every mode except a 1v1 PvE of Space Marines versus Orks. A hard restart is not written as a fix.",
+        "ja": "Steam の The Peanut Butter Thief（香港時間 2026-12-14 08:44）は、ロード画面でゲームがモニタを切ることがあり、切断されたようになり、見つかった唯一の方法は強制再起動だと書いている。スレにコメントはない。全モードのロード画面クラッシュで、唯一の例外が Space Marines 対 Orks の 1v1 PvE、という文とは同じではない。強制再起動は対処にしない。",
+        "ko": "Steam 플레이어 The Peanut Butter Thief(홍콩 시간 2026-12-14 08:44)는 로딩 화면에서 게임이 모니터를 끄기도 하고, 연결이 끊긴 것 같으며, 찾은 유일한 방법은 강제 재시작이라고 했다. 글에 댓글은 없다. 모든 모드의 로딩 화면 크래시이고 유일한 예외가 Space Marines 대 Orks의 1v1 PvE라는 문장과는 같지 않다. 강제 재시작은 해결책으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713686411/"
+      ],
+      "why": {
+        "zh-Hant": "單一玩家、沒有留言。與 Henry_the_last 的讀取畫面崩潰不是同一句。不寫成系統需求頁已確認解法。",
+        "zh-Hans": "单一玩家、没有留言。与 Henry_the_last 的读取画面崩溃不是同一句。不写成系统需求页已确认解法。",
+        "en": "One player, no comments. Not the same sentence as Henry_the_last's loading-screen crashes. Not written as a confirmed system-requirements fix.",
+        "ja": "単一プレイヤーでコメントがない。Henry_the_last のロード画面クラッシュとは同じ文ではない。動作環境頁の確定対処にはしない。",
+        "ko": "단일 플레이어이고 댓글이 없다. Henry_the_last의 로딩 화면 크래시와 같은 문장이 아니다. 시스템 요구 사항의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T07:29:28+08:00",
+      "author": "CrzyA09 / Sir Biggus Dickus",
+      "claim": {
+        "zh-Hant": "Steam 玩家 CrzyA09（香港時間 2026-12-14 07:29）稱，打完 Ork 戰役後進入機械修會，每次遇到 Necron 並被它的光束射中，遊戲就崩潰。作者寫調低設定沒有幫助。留言者 Sir Biggus Dickus（香港時間 2026-12-14 15:49）只寫同樣的情況也發生在自己身上，沒有重寫光束、機械修會或錯誤碼。不把調低設定寫成解法。與 GTX 1060 在 Necron 單位或特效出現時崩潰、Unity Unknown hard error，不是同一句。",
+        "zh-Hans": "Steam 玩家 CrzyA09（香港时间 2026-12-14 07:29）称，打完 Ork 战役后进入机械修会，每次遇到 Necron 并被它的光束射中，游戏就崩溃。作者写调低设置没有帮助。留言者 Sir Biggus Dickus（香港时间 2026-12-14 15:49）只写同样的情况也发生在自己身上，没有重写光束、机械修会或错误码。不把调低设置写成解法。与 GTX 1060 在 Necron 单位或特效出现时崩溃、Unity Unknown hard error，不是同一句。",
+        "en": "Steam player CrzyA09 (2026-12-14 07:29 Hong Kong time) says that after finishing the Ork campaign and moving to Adeptus Mechanicus, the game crashes every time a Necron is met and shoots its beam. The author says lowering the settings did not help. Commenter Sir Biggus Dickus (2026-12-14 15:49 Hong Kong time) only says this exact situation also happens to them, and does not restate the beam, Adeptus Mechanicus, or an error code. Lowering the settings is not written as a fix. Not the same sentence as a GTX 1060 crash when Necron units or VFX appear, or the Unity Unknown hard error.",
+        "ja": "Steam の CrzyA09（香港時間 2026-12-14 07:29）は、Ork キャンペーンを終えて Adeptus Mechanicus に進むと、Necron に会ってビームを撃たれるたびにゲームがクラッシュすると書いている。設定を下げても効かなかったと書いている。Sir Biggus Dickus（香港時間 2026-12-14 15:49）は、まったく同じ状況が自分にも起きると書くだけで、ビーム、Adeptus Mechanicus、エラーコードは書き直していない。設定を下げることは対処にしない。GTX 1060 が Necron のユニットや演出でクラッシュする文、Unity の Unknown hard error とは同じではない。",
+        "ko": "Steam 플레이어 CrzyA09(홍콩 시간 2026-12-14 07:29)는 Ork 캠페인을 끝내고 Adeptus Mechanicus로 넘어간 뒤, Necron을 만나 광선을 맞을 때마다 게임이 크래시된다고 했다. 설정을 낮춰도 도움이 안 됐다고 했다. Sir Biggus Dickus(홍콩 시간 2026-12-14 15:49)는 똑같은 상황이 자신에게도 일어난다고만 했고, 광선, Adeptus Mechanicus, 오류 코드는 다시 적지 않았다. 설정을 낮추는 절차는 해결책으로 쓰지 않는다. GTX 1060이 Necron 유닛이나 효과에서 크래시되는 문장, Unity Unknown hard error와는 같은 문장이 아니다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713681465/"
+      ],
+      "why": {
+        "zh-Hant": "留言沒有重寫光束崩潰。不寫成系統需求頁或戰役頁已確認解法。",
+        "zh-Hans": "留言没有重写光束崩溃。不写成系统需求页或战役页已确认解法。",
+        "en": "The comment does not restate the beam crash. Not written as a confirmed system-requirements or campaign fix.",
+        "ja": "コメントはビームでのクラッシュを書き直していない。動作環境頁やキャンペーン頁の確定対処にはしない。",
+        "ko": "댓글은 광선 크래시를 다시 적지 않았다. 시스템 요구 사항이나 캠페인 페이지의 확정 대책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T07:17:31+08:00",
+      "author": "Irritado_ / Iska",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Irritado_（香港時間 2026-12-14 07:17）稱，有些成就明明做完目標卻沒有算進去，沒有寫出是哪一個。留言者 Iska（香港時間 2026-12-14 07:53）寫，Maximum WAAAGH! 的說明只寫 1 次，但要完成徽章的 15 次完整 WAAAGH!，並猜所有成就都綁最高級徽章，有些會在打開徽章選單時隨機跳出。Apoca 只問是哪一個，並說有些錯字、有些要再贏一場才算。Jeffer'son Airship 只寫部分戰役進度成就會隨機跳出或完全不跳，沒有點名。沒有人複測 15 次。本站成就頁的 Steam 名稱是 Da Biggest Waaagh!，說明是 Achieve maximum Waaagh!，與 Maximum WAAAGH! 不是同一句，不合併。不把 15 寫成已確認數字。",
+        "zh-Hans": "Steam 玩家 Irritado_（香港时间 2026-12-14 07:17）称，有些成就明明做完目标却没有算进去，没有写出是哪一个。留言者 Iska（香港时间 2026-12-14 07:53）写，Maximum WAAAGH! 的说明只写 1 次，但要完成徽章的 15 次完整 WAAAGH!，并猜所有成就都绑最高级徽章，有些会在打开徽章菜单时随机跳出。Apoca 只问是哪一个，并说有些错字、有些要再赢一场才算。Jeffer'son Airship 只写部分战役进度成就会随机跳出或完全不跳，没有点名。没有人复测 15 次。本站成就页的 Steam 名称是 Da Biggest Waaagh!，说明是 Achieve maximum Waaagh!，与 Maximum WAAAGH! 不是同一句，不合并。不把 15 写成已确认数字。",
+        "en": "Steam player Irritado_ (2026-12-14 07:17 Hong Kong time) says some achievements do not give credit even after the objective is met, and does not name which ones. Commenter Iska (2026-12-14 07:53 Hong Kong time) says the Maximum WAAAGH! description says only 1 time, but the badge requires 15 full WAAAGH!, guesses that every achievement is tied to the maximum-rank badge, and says some pop at random when the badge menu is opened. Apoca only asks which ones, and says some descriptions are misspelled and some give credit after the next win. Jeffer'son Airship only says some campaign-progress achievements fire at random or not at all, and names none. Nobody retested 15. This site's achievement page lists the Steam name Da Biggest Waaagh! with the description Achieve maximum Waaagh!, which is not the same sentence as Maximum WAAAGH!. Not merged. 15 is not written as a confirmed number.",
+        "ja": "Steam の Irritado_（香港時間 2026-12-14 07:17）は、目標を満たしても実績にならないものがあると書き、どれとは書いていない。Iska（香港時間 2026-12-14 07:53）は、Maximum WAAAGH! の説明は 1 回だが、バッジは完全な WAAAGH! を 15 回必要とすると書き、すべての実績が最高ランクのバッジに紐づくと推測し、バッジ画面を開くと一部がランダムに解除されると書いている。Apoca はどれかと尋ね、誤字があるものと、次の勝利で計上されるものがあるとだけ書く。Jeffer'son Airship は、一部のキャンペーン進行実績がランダムに出るか、まったく出ないと書き、名前は挙げない。15 回を再検証した人はいない。本サイトの実績頁の Steam 名は Da Biggest Waaagh!、説明は Achieve maximum Waaagh! で、Maximum WAAAGH! とは同じ文ではない。まとめない。15 は確定の数値にしない。",
+        "ko": "Steam 플레이어 Irritado_(홍콩 시간 2026-12-14 07:17)는 목표를 채웠는데도 반영되지 않는 과제가 있다고 했고, 어느 것인지 적지 않았다. Iska(홍콩 시간 2026-12-14 07:53)는 Maximum WAAAGH! 설명이 1회뿐인데 배지는 완전한 WAAAGH! 15회가 필요하다고 했고, 모든 과제가 최고 등급 배지에 묶인 것 같다고 추측하며, 일부는 배지 메뉴를 열면 무작위로 뜬다고 했다. Apoca는 어느 것인지 묻고, 설명이 틀린 것과 다음 승리 뒤에 인정되는 것이 있다고만 했다. Jeffer'son Airship은 일부 캠페인 진행 과제가 무작위로 뜨거나 전혀 안 뜬다고만 했고 이름은 대지 않았다. 15회를 재확인한 사람은 없다. 이 사이트 과제 페이지의 Steam 이름은 Da Biggest Waaagh!이고 설명은 Achieve maximum Waaagh!라서 Maximum WAAAGH!와 같은 문장이 아니다. 합치지 않는다. 15를 확정 수치로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713680587/"
+      ],
+      "why": {
+        "zh-Hant": "15 次只有 Iska 一句。與本站 Steam 成就名不是同一句。不寫成成就頁已確認數字。",
+        "zh-Hans": "15 次只有 Iska 一句。与本站 Steam 成就名不是同一句。不写成成就页已确认数字。",
+        "en": "15 is only Iska's sentence. It is not the same sentence as the Steam achievement name on this site. Not written as a confirmed achievements-page number.",
+        "ja": "15 回は Iska の一文だけ。本サイトの Steam 実績名とは同じ文ではない。実績頁の確定数値にはしない。",
+        "ko": "15회는 Iska의 한 문장뿐이다. 이 사이트의 Steam 과제 이름과 같은 문장이 아니다. 과제 페이지의 확정 수치로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T07:09:21+08:00",
+      "author": "Radoras / MadArtillery",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Radoras（香港時間 2026-12-14 07:09）稱，機械修會戰役的 Knights of the Cog 是唯一不得不跳過的任務，要救的騎士家族守不住，自己跟過社區提示之後仍然過不了。留言者 MadArtillery（香港時間 2026-12-14 13:36）寫，這任務在 Insane 上簡直不可能：一支增援一定在趕到之前就死掉，任一騎士倒下波次就會淹沒全場，支線目標也不可能，而且任務好像要靠跳過過場來省時間。Radoras 沒有寫 Insane，也沒有寫增援趕不到。兩句不是同一句。不把跳過過場寫成解法。",
+        "zh-Hans": "Steam 玩家 Radoras（香港时间 2026-12-14 07:09）称，机械修会战役的 Knights of the Cog 是唯一不得不跳过的任务，要救的骑士家族守不住，自己跟过社区提示之后仍然过不了。留言者 MadArtillery（香港时间 2026-12-14 13:36）写，这任务在 Insane 上简直不可能：一支增援一定在赶到之前就死掉，任一骑士倒下波次就会淹没全场，支线目标也不可能，而且任务好像要靠跳过过场来省时间。Radoras 没有写 Insane，也没有写增援赶不到。两句不是同一句。不把跳过过场写成解法。",
+        "en": "Steam player Radoras (2026-12-14 07:09 Hong Kong time) says Knights of the Cog in the Adeptus Mechanicus campaign is the only mission they had to skip. The knight house they had to save could not hold, and following community tips still did not get them through. Commenter MadArtillery (2026-12-14 13:36 Hong Kong time) says the mission is literally impossible on Insane: one reinforcement force always dies before it can be reached, any single knight dying lets the waves wash over everything, the side objectives are also impossible, and the mission seems to require skipping cutscenes to save time. Radoras does not say Insane, and does not say a reinforcement dies before it can be reached. The two sentences are not the same. Skipping cutscenes is not written as a fix.",
+        "ja": "Steam の Radoras（香港時間 2026-12-14 07:09）は、Adeptus Mechanicus キャンペーンの Knights of the Cog だけは飛ばさざるを得ず、救うはずのナイト家が持ちこたえない、コミュニティの手順を追っても突破できなかったと書いている。MadArtillery（香港時間 2026-12-14 13:36）は、Insane では文字どおり不可能で、増援の 1 隊は到達前に必ず死に、ナイトが 1 体でも倒れると波がすべてを押し流し、サイド目標も不可能で、カットシーンを飛ばして時間を稼ぐ必要があるように見えると書いている。Radoras は Insane とも、増援が到達前に死ぬとも書いていない。2 文は同じではない。カットシーンを飛ばすことは対処にしない。",
+        "ko": "Steam 플레이어 Radoras(홍콩 시간 2026-12-14 07:09)는 Adeptus Mechanicus 캠페인의 Knights of the Cog만 건너뛸 수밖에 없었고, 구해야 할 기사 가문이 버티지 못했으며, 커뮤니티 팁을 따라도 통과하지 못했다고 했다. MadArtillery(홍콩 시간 2026-12-14 13:36)는 Insane에서는 글자 그대로 불가능하고, 증원 한 무리는 도착하기 전에 반드시 죽으며, 기사 하나라도 쓰러지면 웨이브가 전부를 덮고, 부가 목표도 불가능하며, 시간을 아끼려면 컷신을 건너뛰어야 하는 임무처럼 보인다고 했다. Radoras는 Insane도, 증원이 도착 전에 죽는다는 말도 적지 않았다. 두 문장은 같지 않다. 컷신을 건너뛰는 절차는 해결책으로 쓰지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713679949/"
+      ],
+      "why": {
+        "zh-Hant": "兩人都不滿難度，但 Insane 與增援趕不到不是同一句。不把跳過過場寫成解法。",
+        "zh-Hans": "两人都不满难度，但 Insane 与增援赶不到不是同一句。不把跳过过场写成解法。",
+        "en": "Both dislike the difficulty, but Insane and a reinforcement that dies before it can be reached are not the same sentence. Skipping cutscenes is not written as a fix.",
+        "ja": "2 人とも難度に不満だが、Insane と到達前に死ぬ増援は同じ文ではない。カットシーンを飛ばすことは対処にしない。",
+        "ko": "둘 다 난이도에 불만이지만, Insane과 도착 전에 죽는 증원은 같은 문장이 아니다. 컷신을 건너뛰는 절차는 해결책으로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
+      "at": "2026-12-14T02:48:39+08:00",
+      "author": "Kriegsmarine / WikiTactics",
+      "claim": {
+        "zh-Hant": "Steam 玩家 Kriegsmarine（香港時間 2026-12-14 02:48）稱，There Is Only War 在殲滅模式贏了 5 到 6 場遭遇戰，再加 1 場 3v3 多人，仍然不跳出。Jeffer'son Airship（香港時間 2026-12-14 03:06）只寫成就整體很不穩，沒有重寫這一個成就。WikiTactics（香港時間 2026-12-14 07:03）寫，Steam 原文是 Win a Skirmish or Multiplayer match，但這是四個遊戲內層級的最後一層，10、25、50、150 勝，150 勝才解鎖。今次打開的 WikiTactics 成就頁寫，最後一層在 150 勝解鎖，第 1 層是 10 勝，Steam 說明是贏一場遭遇戰或多人；打開的摘錄沒有同時印出 25 和 50。Kriegsmarine 其後同意，並說這解釋了 0.1%。沒有人打滿 150 勝來複測。本站成就頁的 Steam 說明仍是 Win a Skirmish or Multiplayer match。不把 150 寫成官方數字，亦不改這句 Steam 說明。",
+        "zh-Hans": "Steam 玩家 Kriegsmarine（香港时间 2026-12-14 02:48）称，There Is Only War 在歼灭模式赢了 5 到 6 场遭遇战，再加 1 场 3v3 多人，仍然不跳出。Jeffer'son Airship（香港时间 2026-12-14 03:06）只写成就整体很不稳，没有重写这一个成就。WikiTactics（香港时间 2026-12-14 07:03）写，Steam 原文是 Win a Skirmish or Multiplayer match，但这是四个游戏内层级的最后一层，10、25、50、150 胜，150 胜才解锁。今次打开的 WikiTactics 成就页写，最后一层在 150 胜解锁，第 1 层是 10 胜，Steam 说明是赢一场遭遇战或多人；打开的摘录没有同时印出 25 和 50。Kriegsmarine 其后同意，并说这解释了 0.1%。没有人打满 150 胜来复测。本站成就页的 Steam 说明仍是 Win a Skirmish or Multiplayer match。不把 150 写成官方数字，亦不改这句 Steam 说明。",
+        "en": "Steam player Kriegsmarine (2026-12-14 02:48 Hong Kong time) says There Is Only War still did not pop after 5 or 6 annihilation skirmish wins plus one 3v3 multiplayer win. Jeffer'son Airship (2026-12-14 03:06 Hong Kong time) only says achievements are extremely buggy in general, and does not restate this achievement. WikiTactics (2026-12-14 07:03 Hong Kong time) says the Steam text is Win a Skirmish or Multiplayer match, but that this is the last of four in-game tiers, 10, 25, 50 and 150 wins, and that it unlocks at 150. The WikiTactics achievements page opened this run says the final tier unlocks at 150 wins, tier 1 is 10 wins, and the Steam text is to win a Skirmish or Multiplayer match. The opened extract did not also print 25 and 50. Kriegsmarine later agrees and says that explains the 0.1%. Nobody retested it by winning 150 matches. This site's achievement page still quotes the Steam text Win a Skirmish or Multiplayer match. 150 is not written as an official number, and that Steam sentence is not changed.",
+        "ja": "Steam の Kriegsmarine（香港時間 2026-12-14 02:48）は、There Is Only War が殲滅モードのスカーミッシュ 5 から 6 勝と 3v3 マルチ 1 勝のあとでも解除されないと書いている。Jeffer'son Airship（香港時間 2026-12-14 03:06）は、実績全体がとても不安定だと書くだけで、この実績は書き直していない。WikiTactics（香港時間 2026-12-14 07:03）は、Steam 原文は Win a Skirmish or Multiplayer match だが、ゲーム内 4 段階の最後で、10、25、50、150 勝、150 勝で解除されると書いている。今回開いた WikiTactics の実績頁は、最終段階が 150 勝で解除、第 1 段階は 10 勝、Steam の説明はスカーミッシュかマルチに 1 勝、と書いている。開いた抜粋には 25 と 50 が一緒には出ていない。Kriegsmarine はその後同意し、0.1% の説明になるとしている。150 勝で再検証した人はいない。本サイトの実績頁の Steam 説明は Win a Skirmish or Multiplayer match のまま。150 は公式の数値にせず、その Steam の文も変えない。",
+        "ko": "Steam 플레이어 Kriegsmarine(홍콩 시간 2026-12-14 02:48)는 There Is Only War가 섬멸 교전 5~6승과 3v3 멀티 1승 뒤에도 뜨지 않는다고 했다. Jeffer'son Airship(홍콩 시간 2026-12-14 03:06)는 과제 전체가 매우 불안정하다고만 했고 이 과제를 다시 적지 않았다. WikiTactics(홍콩 시간 2026-12-14 07:03)는 Steam 원문은 Win a Skirmish or Multiplayer match이지만, 게임 안 네 단계의 마지막이고 10, 25, 50, 150승이며 150승에 해제된다고 했다. 이번에 연 WikiTactics 과제 페이지는 마지막 단계가 150승에 해제되고 1단계가 10승이며 Steam 설명은 교전이나 멀티 1승이라고 적었다. 연 발췌에는 25와 50이 함께 찍히지 않았다. Kriegsmarine은 이후 동의하며 0.1%가 설명된다고 했다. 150승으로 재확인한 사람은 없다. 이 사이트 과제 페이지의 Steam 설명은 Win a Skirmish or Multiplayer match 그대로다. 150을 공식 수치로 쓰지 않으며 그 Steam 문장도 바꾸지 않는다."
+      },
+      "urls": [
+        "https://steamcommunity.com/app/2272360/discussions/0/574935109713658709/",
+        "https://dawnofwar4.wikitactics.com/achievements/#there-is-only-war"
+      ],
+      "why": {
+        "zh-Hant": "150 來自 WikiTactics 的留言，玩家沒有打滿 150 勝。不改本站的 Steam 說明，亦不寫成已確認數字。",
+        "zh-Hans": "150 来自 WikiTactics 的留言，玩家没有打满 150 胜。不改本站的 Steam 说明，亦不写成已确认数字。",
+        "en": "150 comes from WikiTactics' comment. The player did not win 150 matches. The Steam sentence on this site is not changed, and 150 is not written as a confirmed number.",
+        "ja": "150 は WikiTactics のコメント。プレイヤーは 150 勝していない。本サイトの Steam の文は変えず、150 も確定の数値にしない。",
+        "ko": "150은 WikiTactics의 댓글이다. 플레이어는 150승을 하지 않았다. 이 사이트의 Steam 문장은 바꾸지 않으며 150도 확정 수치로 쓰지 않는다."
+      }
+    },
+    {
+      "bucket": "verify",
       "at": "2026-12-13T16:00:00+08:00",
       "author": "Henry_the_last",
       "claim": {
@@ -116,21 +338,21 @@
       "at": "2026-12-13T14:23:08+08:00",
       "author": "EXONIX",
       "claim": {
-        "zh-Hant": "Steam 玩家 EXONIX（香港時間 2026-12-13 14:23）稱，Last Stand 第 9 波開始時出現 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error，戰役也有同樣崩潰。作者其後自己寫，關掉 Steam overlay 結果一樣，崩潰後鍵盤輸入被切斷。戰役大約 20 分鐘後有時也一樣，但不是每次，所以打完了 Ork 故事並開始機械修會。沒有第二名玩家複測這句錯誤文字。不把關掉 overlay 寫成解法。與 10 系對 Necrons、序章硬崩潰、第 5 至第 7 波無錯誤視窗，不是同一句。",
-        "zh-Hans": "Steam 玩家 EXONIX（香港时间 2026-12-13 14:23）称，Last Stand 第 9 波开始时出现 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error，战役也有同样崩溃。作者其后自己写，关掉 Steam overlay 结果一样，崩溃后键盘输入被切断。战役大约 20 分钟后有时也一样，但不是每次，所以打完了 Ork 故事并开始机械修会。没有第二名玩家复测这句错误文字。不把关掉 overlay 写成解法。与 10 系对 Necrons、序章硬崩溃、第 5 至第 7 波无错误窗口，不是同一句。",
-        "en": "Steam player EXONIX (2026-12-13 14:23 Hong Kong time) says Last Stand showed Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error at the start of wave 9, and that the campaign has the same crash. The author later writes that turning the Steam overlay off had the same result, and that keyboard input was cut off after the crash. In the campaign it sometimes happens after about 20 minutes, but not every time, so they finished the Ork story and started Adeptus Mechanicus. No second player retested this error text. Turning the overlay off is not written as a fix. Not the same sentence as 10-series crashes against Necrons, prologue hard crashes, or a no-error close on waves 5 to 7.",
-        "ja": "Steam の EXONIX（香港時間 2026-12-13 14:23）は、Last Stand の第 9 ウェーブ開始時に Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error が出て、キャンペーンでも同じクラッシュがあると書いている。作者はその後、Steam overlay を切っても結果は同じで、クラッシュ後にキーボード入力が切れたと自分で書いている。キャンペーンでは約 20 分後に同じことが起きることがあるが毎回ではなく、Ork の物語はクリアして Adeptus Mechanicus を始めたとしている。このエラー文を再検証した 2 人目はいない。overlay を切ることは対処にしない。10 シリーズの対 Necrons、序章のハードクラッシュ、第 5 から第 7 ウェーブのエラーなし終了とは同じ文ではない。",
-        "ko": "Steam 플레이어 EXONIX(홍콩 시간 2026-12-13 14:23)는 Last Stand 9웨이브가 시작될 때 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error가 나왔고, 캠페인에서도 같은 크래시가 있다고 했다. 작성자는 이후 Steam 오버레이를 꺼도 결과가 같았고, 크래시 뒤 키보드 입력이 끊겼다고 스스로 적었다. 캠페인에서는 약 20분 뒤에 같은 일이 생기기도 하지만 매번은 아니라서 Ork 스토리를 끝내고 Adeptus Mechanicus를 시작했다고 했다. 이 오류 문장을 재확인한 두 번째 플레이어는 없다. 오버레이를 끄는 절차는 해결책으로 쓰지 않는다. 10 시리즈의 Necrons 상대, 프롤로그 하드 크래시, 5웨이브에서 7웨이브의 무오류 종료와는 같은 문장이 아니다."
+        "zh-Hant": "Steam 玩家 EXONIX（香港時間 2026-12-13 14:23）稱，Last Stand 第 9 波開始時出現 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error，戰役也有同樣崩潰。作者其後自己寫，關掉 Steam overlay 結果一樣，崩潰後鍵盤輸入被切斷。戰役大約 20 分鐘後有時也一樣，但不是每次，所以打完了 Ork 故事並開始機械修會。Oblivion（香港時間 2026-12-14 00:07；顯示名帶符號，本頁不照抄）寫，更新之後每一場背水一戰都出現 Unity 崩潰，戰役會永久凍結，之前 60 小時沒有崩潰。Greenwitch（香港時間 2026-12-14 04:03）寫自己也一樣，試過很多步驟之後對局仍然隨機崩潰，並說最近某次更新之前是正常的，但不確定是哪一次。兩人沒有重寫錯誤字串，也沒有重寫第 9 波。不把他們試過的步驟寫成解法。不把關掉 overlay 寫成解法。與 10 系對 Necrons、序章硬崩潰、第 5 至第 7 波無錯誤視窗，不是同一句。",
+        "zh-Hans": "Steam 玩家 EXONIX（香港时间 2026-12-13 14:23）称，Last Stand 第 9 波开始时出现 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error，战役也有同样崩溃。作者其后自己写，关掉 Steam overlay 结果一样，崩溃后键盘输入被切断。战役大约 20 分钟后有时也一样，但不是每次，所以打完了 Ork 故事并开始机械修会。Oblivion（香港时间 2026-12-14 00:07；显示名带符号，本页不照抄）写，更新之后每一场背水一战都出现 Unity 崩溃，战役会永久冻结，之前 60 小时没有崩溃。Greenwitch（香港时间 2026-12-14 04:03）写自己也一样，试过很多步骤之后对局仍然随机崩溃，并说最近某次更新之前是正常的，但不确定是哪一次。两人没有重写错误字符串，也没有重写第 9 波。不把他们试过的步骤写成解法。不把关掉 overlay 写成解法。与 10 系对 Necrons、序章硬崩溃、第 5 至第 7 波无错误窗口，不是同一句。",
+        "en": "Steam player EXONIX (2026-12-13 14:23 Hong Kong time) says Last Stand showed Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error at the start of wave 9, and that the campaign has the same crash. The author later writes that turning the Steam overlay off had the same result, and that keyboard input was cut off after the crash. In the campaign it sometimes happens after about 20 minutes, but not every time, so they finished the Ork story and started Adeptus Mechanicus. Oblivion (2026-12-14 00:07 Hong Kong time; the display name adds symbols this page does not copy) says that after the update every Last Stand gets a Unity crash and story mode freezes forever, after 60 hours with no crashes. Greenwitch (2026-12-14 04:03 Hong Kong time) says the same, that many tries still left random crashes during gameplay, and that it used to run fine before a recent update, without saying which one. Neither restates the error string or wave 9. Their tried steps are not written as a fix. Turning the overlay off is not written as a fix. Not the same sentence as 10-series crashes against Necrons, prologue hard crashes, or a no-error close on waves 5 to 7.",
+        "ja": "Steam の EXONIX（香港時間 2026-12-13 14:23）は、Last Stand の第 9 ウェーブ開始時に Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error が出て、キャンペーンでも同じクラッシュがあると書いている。作者はその後、Steam overlay を切っても結果は同じで、クラッシュ後にキーボード入力が切れたと自分で書いている。キャンペーンでは約 20 分後に同じことが起きることがあるが毎回ではなく、Ork の物語はクリアして Adeptus Mechanicus を始めたとしている。Oblivion（香港時間 2026-12-14 00:07。表示名には記号があり、この頁は写さない）は、更新のあと Last Stand の毎回で Unity がクラッシュし、ストーリーが永久に固まり、それまで 60 時間はクラッシュがなかったと書いている。Greenwitch（香港時間 2026-12-14 04:03）は自分も同じで、多くの手順を試したあとも試合中にランダムでクラッシュし、最近のどれかの更新までは普通だったがどれかは分からないと書いている。2 人ともエラー文も第 9 ウェーブも書き直していない。試した手順は対処にしない。overlay を切ることは対処にしない。10 シリーズの対 Necrons、序章のハードクラッシュ、第 5 から第 7 ウェーブのエラーなし終了とは同じ文ではない。",
+        "ko": "Steam 플레이어 EXONIX(홍콩 시간 2026-12-13 14:23)는 Last Stand 9웨이브가 시작될 때 Unity 6000.3.23f1_09d2ecc7fb28: Unknown hard error가 나왔고, 캠페인에서도 같은 크래시가 있다고 했다. 작성자는 이후 Steam 오버레이를 꺼도 결과가 같았고, 크래시 뒤 키보드 입력이 끊겼다고 스스로 적었다. 캠페인에서는 약 20분 뒤에 같은 일이 생기기도 하지만 매번은 아니라서 Ork 스토리를 끝내고 Adeptus Mechanicus를 시작했다고 했다. Oblivion(홍콩 시간 2026-12-14 00:07. 표시 이름에 기호가 있어 이 페이지는 옮기지 않는다)는 업데이트 뒤 Last Stand마다 Unity 크래시가 나고 스토리가 영원히 멈추며, 그 전 60시간은 크래시가 없었다고 했다. Greenwitch(홍콩 시간 2026-12-14 04:03)는 자신도 같고, 여러 절차를 시도한 뒤에도 경기 중에 무작위로 크래시되며, 최근 어떤 업데이트 전까지는 정상이었지만 어느 것인지는 모르겠다고 했다. 둘 다 오류 문장과 9웨이브를 다시 적지 않았다. 시도한 절차는 해결책으로 쓰지 않는다. 오버레이를 끄는 절차는 해결책으로 쓰지 않는다. 10 시리즈의 Necrons 상대, 프롤로그 하드 크래시, 5웨이브에서 7웨이브의 무오류 종료와는 같은 문장이 아니다."
       },
       "urls": [
         "https://steamcommunity.com/app/2272360/discussions/0/574935109713605845/"
       ],
       "why": {
-        "zh-Hant": "單一玩家的錯誤文字。關掉 overlay 是作者自己試過而且沒有幫助。不寫成系統需求頁或背水一戰頁已確認解法。",
-        "zh-Hans": "单一玩家的错误文字。关掉 overlay 是作者自己试过而且没有帮助。不写成系统需求页或背水一战页已确认解法。",
-        "en": "One player's error text. Turning the overlay off is the author's own try, and it did not help. Not written as a confirmed system-requirements or Last Stand fix.",
-        "ja": "単一プレイヤーのエラー文。overlay を切ったのは作者自身の試行で、効いていない。動作環境頁や Last Stand 頁の確定対処にはしない。",
-        "ko": "단일 플레이어의 오류 문장이다. 오버레이를 끈 것은 작성자 자신의 시도이고 도움이 되지 않았다. 시스템 요구 사항이나 Last Stand 페이지의 확정 해결책으로 쓰지 않는다."
+        "zh-Hant": "錯誤字串仍只有原帖。後來兩則留言說自己也有 Unity 崩潰，但沒有重寫這句錯誤文字，也沒有重寫第 9 波。不把試過的步驟寫成解法。",
+        "zh-Hans": "错误字符串仍只有原帖。后来两则留言说自己也有 Unity 崩溃，但没有重写这句错误文字，也没有重写第 9 波。不把试过的步骤写成解法。",
+        "en": "The error string is still only in the original post. Two later comments say they also get Unity crashes, but they do not restate this error text or wave 9. Tried steps are not written as a fix.",
+        "ja": "エラー文は原投稿だけ。後の 2 コメントは自分も Unity がクラッシュすると書くが、このエラー文も第 9 ウェーブも書き直していない。試した手順は対処にしない。",
+        "ko": "오류 문장은 원글에만 있다. 나중 댓글 둘은 자신에게도 Unity 크래시가 있다고 했지만, 이 오류 문장과 9웨이브는 다시 적지 않았다. 시도한 절차는 해결책으로 쓰지 않는다."
       }
     },
     {
