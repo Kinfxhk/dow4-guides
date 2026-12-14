@@ -1,6 +1,32 @@
 {
   "entries": [
   {
+    "at": "2026-12-14T10:00:00+08:00",
+    "category": "modes",
+    "slug": "army-painter",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "簡體、日文、韓文塗裝頁前幾段次序改到同繁體、英文一樣：先寫能用在哪些模式，再寫工具、展示版、上市更新、閒置動畫。句子沒有改。",
+      "zh-Hans": "简体、日文、韩文涂装页前几段次序改到同繁体、英文一样：先写能用在哪些模式，再写工具、展示版、上市更新、待机动画。句子没有改。",
+      "en": "The Simplified Chinese, Japanese, and Korean Army Painter pages now use the same opening order as Traditional Chinese and English: where schemes apply, then tools, the demo, the launch changelog, and idle animations. The sentences are unchanged.",
+      "ja": "簡体字、日本語、韓国語のペインター頁は、繁体字と英語と同じ順にした。使えるモード、ツール、体験版、発売時の更新、待機アニメーション。文は変えていない。",
+      "ko": "간체, 일본어, 한국어 도색 페이지의 앞부분 순서를 번체·영어와 같게 맞췄다. 쓸 수 있는 모드, 도구, 체험판, 출시 변경, 대기 애니메이션. 문장은 바꾸지 않았다."
+    }
+  },
+  {
+    "at": "2026-12-14T10:00:00+08:00",
+    "category": "reference",
+    "slug": "dev-diaries",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "開發者專訪標題不再掛 Discord AMA 轉寫徽章。標題裡有 AMA 的補充節維持原樣。官方多人網誌仍然不是轉寫。",
+      "zh-Hans": "开发者专访标题不再挂 Discord AMA 转写徽章。标题里有 AMA 的补充节维持原样。官方多人博客仍然不是转写。",
+      "en": "Developer-interview headings no longer wear the Discord AMA transcription badge. Addenda whose titles say AMA are unchanged. The official multiplayer blog is still not that transcription.",
+      "ja": "開発者インタビューの見出しには、Discord AMA の書き起こしバッジを付けない。見出しに AMA とある補足は元のまま。公式のマルチプレイ記事も書き起こしではない。",
+      "ko": "개발자 인터뷰 제목에는 Discord AMA 전사 배지를 달지 않는다. 제목에 AMA가 있는 보완 절은 그대로다. 공식 멀티플레이 글도 전사가 아니다."
+    }
+  },
+  {
     "at": "2026-12-14T09:01:00+08:00",
     "category": "reference",
     "slug": "reviews",

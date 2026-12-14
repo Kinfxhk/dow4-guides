@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-11
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
 ペインター（Army Painter）は、4勢力のユニットに色を付ける場所です。配色を試すなら無料体験版から始め、作品を製品版へ持ち込めます。
+
+## 使えるモード
+
+**【公式】** カスタム配色とプリセットは、キャンペーン以外で使えます。Space Marines の勢力深掘りは、人気 Chapter の手作りプリセットを発売時に入れ、同じツールで自作デザインを作って共有できる、と書いています。その配色で好きな Space Marine Chapter を出せるのは、Dawn of War IV のキャンペーンを除くすべての領域です。深掘りは、その文ではモード名を列挙していません。キャンペーン以外として公開されているのは、1v1／2v2／3v3 のマルチ、Skirmish、Last Stand です。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 塗装ツール
 
@@ -30,12 +36,6 @@ https://store.steampowered.com/app/5596210/?l=english
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/painter-demo-available-now
-
-## 使えるモード
-
-**【公式】** カスタム配色とプリセットは、キャンペーン以外で使えます。Space Marines の勢力深掘りは、人気 Chapter の手作りプリセットを発売時に入れ、同じツールで自作デザインを作って共有できる、と書いています。その配色で好きな Space Marine Chapter を出せるのは、Dawn of War IV のキャンペーンを除くすべての領域です。深掘りは、その文ではモード名を列挙していません。キャンペーン以外として公開されているのは、1v1／2v2／3v3 のマルチ、Skirmish、Last Stand です。
-
-出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-marines
 
 ## 発売時の更新履歴
 
