@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 DIST = ROOT / "dist"
 SRC = ROOT / "src"
+from atlas import board, label, metrics
+
 BASE = "/dow4-guides"
 ORIGIN = "https://kinfxhk.github.io/dow4-guides"
 LOCALES = ["zh-Hant", "zh-Hans", "en", "ja", "ko"]
@@ -2480,10 +2482,12 @@ def shell(
   </div>
   </div>
 </header>
+{board(locale,page_url,current) if not home else ""}
 <main id="content">
 {body}
 </main>
 </div>
+{metrics(locale)}
 {glossary_tag(locale)}
 <script src="{BASE}/assets/site.js" defer></script>
 </body>
@@ -4200,6 +4204,7 @@ def build() -> None:
     DIST.mkdir()
     (DIST / "assets").mkdir()
     shutil.copy(SRC / "site.css", DIST / "assets" / "site.css")
+    shutil.copy(SRC / "orbit.webp", DIST / "assets" / "orbit.webp")
     shutil.copy(SRC / "site.js", DIST / "assets" / "site.js")
     shutil.copy(SRC / "favicon.svg", DIST / "assets" / "favicon.svg")
     if (SRC / "painter").exists():
@@ -4288,9 +4293,11 @@ def build() -> None:
         home_body = (
             top
             + f'<div class="wrap home-wrap"><header class="hero">'
-            + f'<p class="eyebrow">{esc(ui["wordmark"])}</p>'
+            + f'<p class="eyebrow">K R T S &nbsp; / &nbsp; {label(locale,0)}</p>'
             + f'<h1>{esc(bits["title"])}</h1>'
             + f'<div class="lede prose">{bits["intro"]}</div></header>'
+            + board(locale, page_url)
+            + f'<h2 class="atlas-tools">{label(locale,19)}</h2>'
             + quick_grid(locale)
             + official_panel(locale)
             + menu
@@ -4346,7 +4353,9 @@ def build() -> None:
                 f"<h1>{esc(page['title'])}</h1>"
                 + (f'<p class="updated">{esc(ui["updated"])} {esc(page["updated"])}</p>' if page["updated"] else "")
                 + toc_html(page_h2s, locale)
+                + (f'<details class="spoiler-gate"><summary>{label(locale,21)}</summary>' if slug == 'easter-eggs' else '')
                 + f'<div class="prose">{page["html"]}</div>'
+                + ('</details>' if slug == 'easter-eggs' else '')
                 + inbox_html
                 + painter_html
                 + article_end(locale, slug, "dow4", pages, archive, sources_note)

@@ -25,7 +25,9 @@ jobs:
       - name: Install builder
         run: pip install -r requirements.txt
       - name: Build site
-        run: python scripts/build.py
+        env:
+          CF_WEB_ANALYTICS_TOKEN: ${{ vars.CF_WEB_ANALYTICS_TOKEN || 'df751b7c40d54faba13d94e03aab56c0' }}
+        run: python scripts/build.py && python scripts/check_atlas.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
