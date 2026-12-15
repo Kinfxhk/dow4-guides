@@ -2,7 +2,7 @@
 locale: en
 slug: not-yet-confirmed
 title: Not yet confirmed
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Not yet confirmed
@@ -29,13 +29,13 @@ Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
 **[Unconfirmed]**
 
 - Whether Crusade Mode is already in the 30 November 2026 early unlock, or in the 3 December base game. Newer official copy places it in Year One free updates. See the table below.
-- Official real names for the five launch Commanders in [Last Stand](last-stand.md). A wave, map and build guide is not in an official version yet.
+- Official real names for the five launch Commanders in [Last Stand](last-stand.md). The manual says 20 waves, and that one wave can have multiple phases, but it has no wave-by-wave table. Map names and a build guide still have no itemised official list.
 
 ## Controls, units, and maps
 
 **[Unconfirmed]**
 
-- An official full hotkey manual or chart.
+- An official full default hotkey chart. The 15 December 2026 Commander’s Field Manual is not that chart: its Controls text layer has no full key list, and the camera pan and rotate keys are keycap art that this pass did not read as text. The in-game Standard layout remains on [Controls and hotkeys](controls.md).
 
 **[Official]** The launch changelog already adds production (buildings, units), upgrade, research, and Stratagem hotkeys, plus Tab unit selection. A full official keybind table is still not public. Camera-location hotkeys and select-all-army, raised in beta discussion, are not itemised in that post.
 
@@ -60,15 +60,20 @@ Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-re
 |---|---|---|
 | Story timing | Story post: about 200 years later | PLAION: decades later |
 | Crusade | Newer official page: Year One free updates | Earlier article: in at launch |
-| Last Stand companions | Official: up to 4 per Commander | game.wiki: trailer loadout shows 3 slots |
+| Last Stand companions | Earlier official: up to 4 per Commander | game.wiki: trailer loadout shows 3 slots |
+| Last Stand companions (manual) | Earlier official: up to 4 | 15 December 2026 manual: a Strikeforce of 2 to 3, and also up to 3 more |
+| Story timing (manual) | Story post about 200 years; PLAION decades | Manual: centuries after Dark Crusade, with no year count |
+| Advanced resource word | Patch notes: Power | Manual UI text: Energy |
 
-Story timing, whether Crusade ships at launch, and whether Last Stand companions are 4 or the trailer’s 3 slots, do not match across published pages.
+Story timing, whether Crusade ships at launch, Last Stand companion counts, and whether the advanced resource is called Power or Energy, do not match across published pages. This site does not collapse them into one number or one word.
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Still open in the late-2025 AMAs
 

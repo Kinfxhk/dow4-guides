@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: campaign
 title: 战役
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 战役
@@ -20,12 +20,15 @@ updated: 2026-12-14
 - Lion El'Jonson 是官方所称「任何电子游戏中首位可玩的 Warhammer 40,000 Primarch」。角色小，但是关键，不是每关可玩。
 - 2026 年 10 月官方说明的预览版范围：Astra Militarum／Space Marine 序章、完整 Ork 与 Adeptus Mechanicus 战役、分支合共 30+ 任务，以及 Skirmish 1v1。这是预览范围，不是上市任务总表。
 - **【官方】** Steam 上市更新日志：战役任务一旦在世界地图上可用，就会在「Play Mission」解锁。
+- **【官方】** Commander’s Field Manual（新闻卡片 12/15/2026，没有钟点）：总任务多于 70，一般一轮约 50。四条战役都非线性，有玩家选择与可选任务。序章是短教学，先 Astra Militarum，再 Blood Ravens。错过的任务在 Campaigns 下的 Play Mission。合作可打四条战役与个别任务。两人共用单位、建筑与资源。同伴选中的单位，要等对方取消选择。进度两边都存。单人存档可拉同伴继续，合作存档也可改一人继续。手册没有写序章的关数。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 第三方（具名预览／评测）
 
@@ -88,13 +91,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 推荐顺序
 
-**【第三方】** PC Games（2026-10-21 预览）写开发者建议 Orks → Adeptus Mechanicus → Necrons → Space Marines，并写可以按任意顺序。
+**【官方】** Commander’s Field Manual（新闻卡片 12/15/2026，没有钟点）写可以按任何顺序玩，并建议时间顺序为 Orks、Adeptus Mechanicus、Necrons、然后 Space Marines。这不是强制顺序。
+
+**【第三方】** PC Games（2026-10-21 预览）早前写开发者建议同一顺序，并写可以按任意顺序。
 
 **【第三方】** GamesRadar+（2026-11-30 评测）写游戏建议由 Orks 开始。
 
-两则都是第三方，不是官方必选顺序。预览里的任务类型和过场长度，见上面「第三方（具名预览／评测）」。
+预览里的任务类型和过场长度，见上面「第三方（具名预览／评测）」。手册没有写每条战役的准确关数或总时数。
 
 **【尚未确认】** 最优路线，以及每条战役的官方准确关数与总时数。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 开发者 AMA：关数、选择、合作
 

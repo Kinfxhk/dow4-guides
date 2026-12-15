@@ -2,7 +2,7 @@
 locale: ko
 slug: not-yet-confirmed
 title: 아직 확인되지 않은 항목
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 아직 확인되지 않은 항목
@@ -29,13 +29,13 @@ updated: 2026-12-14
 **【미확인】**
 
 - Crusade Mode가 2026-11-30 조기 해금, 또는 12월 3일 본편에 이미 들어 있는지. 더 새로운 공식 안내는 Year One 무료 업데이트로 둡니다. 아래 표를 보세요.
-- [라스트 스탠드（Last Stand）](last-stand.md) 출시 커맨더 5명의 공식 실명. 웨이브, 맵, 빌드 공식 안내도 아직 없습니다.
+- [라스트 스탠드（Last Stand）](last-stand.md) 출시 커맨더 5명의 공식 실명. 매뉴얼은 20웨이브라고 하고, 한 웨이브가 여러 단계일 수 있다고 하지만, 웨이브별 표는 없습니다. 맵 이름과 빌드 안내의 항목별 공식 표는 아직 없습니다.
 
 ## 조작, 유닛, 맵
 
 **【미확인】**
 
-- 공식 전체 단축키 표.
+- 공식 전체 기본 단축키 표. 2026-12-15 Commander’s Field Manual은 그 표가 아닙니다. Controls 텍스트 층에 전체 키 목록은 없고, 카메라 이동과 회전은 키캡 그림이라 이번에는 문자로 읽지 못했습니다. 게임 안 표준 배열은 [조작과 단축키](controls.md).
 
 **【공식】** 출시 변경 기록은 이미 생산（건물, 유닛）, 업그레이드, 연구, Stratagem 단축키와 Tab 유닛 선택을 넣었습니다. 완전한 공식 대조표는 아직 공개되지 않았습니다. 베타에서 나온 카메라 위치 단축키와 전군 선택은, 그 기록이 항목별로 맞추지 않습니다.
 
@@ -60,15 +60,20 @@ updated: 2026-12-14
 |---|---|---|
 | 이야기 시점 | 이야기 글: 약 200년 후 | PLAION: 수십 년 후 |
 | Crusade | 더 새로운 공식 페이지: Year One 무료 업데이트 | 이른 글: 출시 때 포함 |
-| Last Stand companion | 공식: 커맨더마다 최대 4 | game.wiki: 예고편 편성 화면은 3칸 |
+| Last Stand companion | 이전 공식: 커맨더마다 최대 4 | game.wiki: 예고편 편성 화면은 3칸 |
+| Last Stand companion（매뉴얼） | 이전 공식: 최대 4 | 2026-12-15 매뉴얼: Strikeforce 2에서 3, 그리고 최대 3을 더 |
+| 이야기 시점（매뉴얼） | 이야기 글은 약 200년, PLAION은 수십 년 | 매뉴얼: Dark Crusade 이후 수 세기（centuries）. 연수는 없음 |
+| 상위 자원 낱말 | 패치 노트: Power | 매뉴얼 UI 설명: Energy |
 
-이야기 시점, Crusade가 출시 때 들어 있는지, Last Stand companion이 4기인지 예고 화면의 3칸인지. 공개 문장은 지금 서로 다릅니다.
+이야기 시점, Crusade가 출시 때 들어 있는지, Last Stand companion 수, 상위 자원을 Power라고 하는지 Energy라고 하는지. 공개 문장은 지금 서로 다릅니다. 하나의 숫자나 하나의 낱말로 바꾸지 않습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 2025년 말 AMA에서 아직 정해지지 않았던 일
 

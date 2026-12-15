@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Skirmish and multiplayer
@@ -15,7 +15,7 @@ Skirmish is the custom and practice mode: pick the map, factions, difficulty and
 
 **[Official]**
 
-- Campaign, Last Stand, Skirmish and multiplayer all support co-op. That is a general statement. A complete rulebook is not public.
+- Campaign, Last Stand, Skirmish and multiplayer all support co-op. The Commander’s Field Manual, with a news card dated 12/15/2026 and no clock, now publishes official rules for these modes. It is not a patch and has no version number. The latest 30 Steam community announcements opened this pass have no matching post.
 - Online play uses 30 multiplayer maps.
 - Warhammer Community: Skirmish has dozens of customisable settings, **four game types**, and up to five AI opponents.
 
@@ -24,6 +24,8 @@ How to start: practise capturing resource points against AI in Skirmish (see [Ho
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Early-play hotfix
 
@@ -33,7 +35,7 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
 
 ## Game types
 
-Warhammer Community says Skirmish has four game types, and does not name all four together. The official multiplayer AMA names three Quick Match modes. Battlefield reports use those names. The short name Defense, and the review descriptions below, come from GamesRadar+ (30 November 2026). The AMA does not mention Defense.
+Warhammer Community said Skirmish has four game types and did not name all four together. The Commander’s Field Manual (news card 12/15/2026, no clock) names them together: Annihilation, Domination, Defence, and Maelstrom. The official spelling is Defence. GamesRadar+ (30 November 2026) spells it Defense.
 
 **[Official]** Quick Match, from the multiplayer AMA. The default is Annihilation. You can queue for any or all of these:
 
@@ -41,7 +43,13 @@ Warhammer Community says Skirmish has four game types, and does not name all fou
 - Domination: capture and hold more Strategic Positions than the opponent, to gain Victory Points.
 - Maelstrom: secure objectives that appear across the map, to gain Victory Points.
 
+These three are the Quick Match queue. The manual’s four Skirmish types are a separate list. The fourth short name there is Defence, not the review’s Defense.
+
+**[Official]** On the manual’s Skirmish pages, Annihilation is the default, has the most maps, and the goal is to destroy the enemy HQ. The PDF spells available as avaliable. Domination is holding Strategic Positions; the first side to a set number of victory points wins. Defence is holding a position through a series of attacks. Maelstrom places special objects at random; collect the ones you own and destroy the ones that belong to the enemy, and the first side to a set number wins. There are 30 Skirmish maps at launch, with more planned free after launch. Team layouts include 1v1, 2v2, 3v3, and combinations such as 1v1v1v1 or 1v1v2v2. Custom settings can raise or lower starting resources, income, or damage, or unlock every unit, upgrade, and research at the start. The multiplayer pages add a cap of 6 players, with examples including 1v1, 2v2, and 2v2v2, plus 30 multiplayer maps at launch and more planned free after launch. Ranked matches use a fixed ruleset. The manual’s Maelstrom sentence is not the same as the AMA’s “secure objectives for Victory Points” or the battlefield report’s “collect and destroy.”
+
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 **[Third-party]**
 
@@ -54,6 +62,8 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-
 **Official vs Third-party:** the official Maelstrom report says teams must collect and destroy objectives as they appear. The AMA says secure objectives that appear, for Victory Points. GamesRadar+ stresses taking those objectives before the opponent. The three descriptions do not emphasise the same action. The review's Annihilation line is "destroy the enemy HQ." The AMA says destroy every enemy headquarters, and protect your own.
 
 Source: https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Official battlefield reports
 

@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: not-yet-confirmed
 title: 尚未確認
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 尚未確認
@@ -29,13 +29,13 @@ updated: 2026-12-14
 **【尚未確認】**
 
 - Crusade Mode 有沒有已在 2026-11-30 早解鎖，或 12 月 3 日基礎版裡。較新的官方頁把它放進 Year One 免費更新。見下方對照。
-- [Last Stand（背水一戰）](last-stand.md) 五位上市指揮官的官方真名。波次、地圖與 build 指南也還沒有官方版。
+- [Last Stand（背水一戰）](last-stand.md) 五位上市指揮官的官方真名。手冊寫 20 波，單一波次可以有多個階段，但沒有逐波表。地圖名與 build 指南仍沒有逐項官方表。
 
 ## 操作、單位與地圖
 
 **【尚未確認】**
 
-- 官方 PDF 版完整熱鍵手冊（遊戲內標準預設熱鍵已整理於 [操作與熱鍵](controls.md)）。
+- 官方完整預設熱鍵表。2026-12-15 的 Commander’s Field Manual 不是這份表：Controls 文字層沒有完整按鍵，鏡頭平移與旋轉是鍵帽圖，這次沒有讀成文字。遊戲內標準預設仍見 [操作與熱鍵](controls.md)。
 
 **【官方】** 上市更新說明已加入生產（建築、單位）、升級、研究與 Stratagem 熱鍵，以及 Tab 選擇單位。完整對照表仍未公開。Beta 裡談過的鏡頭位置熱鍵、全軍選擇，該說明沒有逐項對應。
 
@@ -60,15 +60,20 @@ updated: 2026-12-14
 |---|---|---|
 | 故事時間 | 故事文：約 200 年後 | PLAION：數十年後 |
 | Crusade | 較新官方頁：Year One 免費更新 | 較早專文：上市時已有 |
-| Last Stand 同伴單位 | 官方：每個指揮官最多 4 個 | game.wiki：預告片配裝畫面見 3 欄 |
+| Last Stand 同伴單位 | 較早官方：每個指揮官最多 4 個 | game.wiki：預告片配裝畫面見 3 欄 |
+| Last Stand 同伴（手冊） | 較早官方：最多 4 個 | 2026-12-15 手冊：Strikeforce 2 至 3 名，並寫最多再帶 3 名 |
+| 故事時間（手冊） | 故事文約 200 年；PLAION 數十年 | 手冊：Dark Crusade 之後數個世紀（centuries），沒有寫年數 |
+| 進階資源用字 | 補丁說明：Power | 手冊介面說明：Energy |
 
-故事時間、Crusade 是否隨上市附上、Last Stand 同伴單位是 4 還是預告畫面的 3 欄，公開文字目前對不上。
+故事時間、Crusade 是否隨上市附上、Last Stand 同伴人數，以及進階資源叫 Power 還是 Energy，公開文字目前對不上。不改成同一個數字或同一個詞。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 2025 年末 AMA 當時還沒定的事
 

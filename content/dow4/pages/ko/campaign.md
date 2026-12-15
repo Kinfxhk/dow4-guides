@@ -2,7 +2,7 @@
 locale: ko
 slug: campaign
 title: 캠페인
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 캠페인
@@ -20,12 +20,15 @@ updated: 2026-12-14
 - 공식은 Lion El'Jonson을 「어떤 비디오 게임에서든 처음으로 조작할 수 있는 Warhammer 40,000 Primarch」라고 합니다. 역할은 작지만 중요하며, 모든 임무에서 조작할 수 있는 것은 아닙니다.
 - 2026년 10월 공식 설명이 밝힌 프리뷰 범위는 Astra Militarum／Space Marine 프롤로그, Ork와 Adeptus Mechanicus 캠페인 전체, 분기를 합쳐 30+ 임무, Skirmish 1v1입니다. 프리뷰 범위이며, 출시 임무 총표가 아닙니다.
 - **【공식】** Steam 출시 변경 로그: 캠페인 임무는 월드맵에서 쓸 수 있게 되면 「Play Mission」에서도 잠금이 풀립니다.
+- **【공식】** Commander’s Field Manual（뉴스 카드 12/15/2026, 시각 없음）: 임무는 70개를 넘고, 보통 한 주회는 약 50개입니다. 네 캠페인 모두 비선형이고, 선택과 선택 임무가 있습니다. 프롤로그는 짧은 튜토리얼이며 먼저 Astra Militarum, 다음 Blood Ravens입니다. 놓친 임무는 Campaigns 아래 Play Mission입니다. 협동으로 네 캠페인과 개별 임무를 할 수 있습니다. 둘이 유닛, 건물, 자원을 공유합니다. 동료가 선택한 유닛은 선택이 풀릴 때까지 고를 수 없습니다. 진행은 둘 다 저장됩니다. 싱글 세이브는 동료와 이어서 할 수 있고, 협동 세이브는 혼자 이어서 할 수 있습니다. 매뉴얼은 프롤로그 임무 수를 적지 않습니다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 제3자（기자 명의 프리뷰／리뷰）
 
@@ -86,13 +89,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 권장 순서
 
-**【제3자】** PC Games（2026-10-21 프리뷰）는 개발자가 Orks → Adeptus Mechanicus → Necrons → Space Marines를 권하고, 어떤 순서든 가능하다고 적습니다.
+**【공식】** Commander’s Field Manual（뉴스 카드 12/15/2026, 시각 없음）은 아무 순서나 가능하다고 하고, 시간 순서로 Orks, Adeptus Mechanicus, Necrons, 그다음 Space Marines를 권합니다. 필수 순서는 아닙니다.
+
+**【제3자】** PC Games（2026-10-21 프리뷰）는 그보다 앞서 개발자가 같은 순서를 권하고, 어떤 순서든 가능하다고 적었습니다.
 
 **【제3자】** GamesRadar+（2026-11-30 리뷰）는 게임이 Orks부터 시작하라고 권한다고 적습니다.
 
-둘 다 제3자이며, 공식 필수 순서가 아닙니다. 임무 유형과 컷신 길이는 위의 「제3자（기자 명의 프리뷰／리뷰）」에 있습니다.
+임무 유형과 컷신 길이는 위의 「제3자（기자 명의 프리뷰／리뷰）」에 있습니다. 매뉴얼은 각 캠페인의 정확한 임무 수나 총 플레이 시간을 적지 않습니다.
 
 **【미확인】** 최적 경로, 각 캠페인의 공식 정확한 임무 수와 총 플레이 시간.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 개발자 AMA: 임무 수, 선택, 협동
 

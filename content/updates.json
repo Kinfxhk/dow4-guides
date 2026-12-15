@@ -1,6 +1,71 @@
 {
   "entries": [
   {
+    "at": "2026-12-16T00:17:00+08:00",
+    "category": "reference",
+    "slug": "official-updates",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "加入 Deep Silver 2026-12-15 Commander’s Field Manual。新聞卡片沒有鐘點。不是補丁。Steam 最新 30 則沒有同題。",
+      "zh-Hans": "加入 Deep Silver 2026-12-15 Commander’s Field Manual。新闻卡片没有钟点。不是补丁。Steam 最新 30 则没有同题。",
+      "en": "Added the Deep Silver Commander’s Field Manual dated 2026-12-15. The news card has no clock. Not a patch. No match in the latest 30 Steam posts.",
+      "ja": "Deep Silver の 2026-12-15 Commander’s Field Manual を加えた。ニュースカードに時刻はない。パッチではない。Steam の最新 30 件に同題はない。",
+      "ko": "Deep Silver 2026-12-15 Commander’s Field Manual을 넣었다. 뉴스 카드에 시각은 없다. 패치가 아니다. Steam 최신 30건에 같은 제목은 없다."
+    }
+  },
+  {
+    "at": "2026-12-16T00:17:00+08:00",
+    "category": "modes",
+    "slug": "skirmish-multiplayer",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "手冊已公開。Skirmish 四模式短名同頁寫出，官方拼法是 Defence。不再寫完整規則手冊尚未公開。",
+      "zh-Hans": "手册已公开。Skirmish 四模式短名同页写出，官方拼法是 Defence。不再写完整规则手册尚未公开。",
+      "en": "The manual is public. It names the four Skirmish modes together. The official spelling is Defence. The page no longer says a complete rulebook is unpublished.",
+      "ja": "手冊は公開済み。Skirmish の四モードの短い名前をまとめて記載。公式の綴りは Defence。完全なルールブック未公開とは書かない。",
+      "ko": "매뉴얼은 공개되었다. Skirmish 네 모드의 짧은 이름을 함께 적는다. 공식 철자는 Defence. 완전한 규칙서가 비공개라는 문장은 뺐다."
+    }
+  },
+  {
+    "at": "2026-12-16T00:17:00+08:00",
+    "category": "story",
+    "slug": "campaign",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "手冊建議時間順序 Orks、Adeptus Mechanicus、Necrons、Space Marines，但不是強制。合作共用單位、建築與資源。一般一輪約 50 關。",
+      "zh-Hans": "手册建议时间顺序 Orks、Adeptus Mechanicus、Necrons、Space Marines，但不是强制。合作共用单位、建筑与资源。一般一轮约 50 关。",
+      "en": "The manual recommends Orks, Adeptus Mechanicus, Necrons, then Space Marines, and does not make that order mandatory. Co-op shares units, buildings, and resources. A typical run is about 50 missions.",
+      "ja": "手冊は Orks、Adeptus Mechanicus、Necrons、Space Marines の時系列を勧めるが、必須ではない。協力はユニット、建物、資源を共有。通常の一周は約 50。",
+      "ko": "매뉴얼은 Orks, Adeptus Mechanicus, Necrons, Space Marines 시간 순서를 권하지만 필수는 아니다. 협동은 유닛, 건물, 자원을 공유한다. 보통 한 주회는 약 50개."
+    }
+  },
+  {
+    "at": "2026-12-16T00:17:00+08:00",
+    "category": "modes",
+    "slug": "last-stand",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "手冊寫 20 波，單一波次可有多個階段；Companion 寫 2 至 3，並寫最多再帶三名。與較早「最多 4」並列，不合併。",
+      "zh-Hans": "手册写 20 波，单一波次可有多个阶段；Companion 写 2 至 3，并写最多再带三名。与较早「最多 4」并列，不合并。",
+      "en": "The manual says 20 waves, and that one wave can have multiple phases. It says 2 to 3 Companions and also up to three more. That stays beside the earlier cap of 4.",
+      "ja": "手冊は 20 波、一つの波が複数段階になり得ると書く。Companion は 2 から 3、さらに最大三人。早い「最大 4」と並べ、一つにしない。",
+      "ko": "매뉴얼은 20웨이브, 한 웨이브가 여러 단계일 수 있다고 한다. Companion은 2에서 3, 그리고 최대 셋. 이전 「최대 4」와 나란히 두고 합치지 않는다."
+    }
+  },
+  {
+    "at": "2026-12-16T00:17:00+08:00",
+    "category": "reference",
+    "slug": "not-yet-confirmed",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "這份 PDF 不是完整熱鍵表。同伴人數、世紀與年數、Power 與 Energy 仍並列，不改成同一說法。",
+      "zh-Hans": "这份 PDF 不是完整热键表。同伴人数、世纪与年数、Power 与 Energy 仍并列，不改成同一说法。",
+      "en": "This PDF is not a full hotkey chart. Companion counts, centuries versus a year count, and Power versus Energy stay side by side.",
+      "ja": "この PDF は完全なホットキー表ではない。companion の数、世紀と年数、Power と Energy は並べたまま。",
+      "ko": "이 PDF는 전체 단축키 표가 아니다. companion 수, 세기와 연수, Power와 Energy는 나란히 둔다."
+    }
+  },
+  {
     "at": "2026-12-15T09:04:00+08:00",
     "category": "reference",
     "slug": "reviews",

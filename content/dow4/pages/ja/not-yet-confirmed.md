@@ -2,7 +2,7 @@
 locale: ja
 slug: not-yet-confirmed
 title: 未確認事項
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # 未確認事項
@@ -29,13 +29,13 @@ updated: 2026-12-14
 **【未確認】**
 
 - Crusade Mode が 2026-11-30 の早期解除、または12月3日の本編にすでに入っているか。新しい公式案内は Year One の無料アップデートとしています。下の表を見てください。
-- [Last Stand](last-stand.md) の発売時5人の公式実名。波、マップ、ビルドの公式案内もまだありません。
+- [Last Stand](last-stand.md) の発売時5人の公式実名。手冊は20波と書き、一つの波が複数段階になり得るとも書くが、波ごとの表はない。マップ名とビルドの項目別公式表は、まだない。
 
 ## 操作、ユニット、マップ
 
 **【未確認】**
 
-- 公式の完全なホットキー表。
+- 公式の完全な既定ホットキー表。2026-12-15 の Commander’s Field Manual はその表ではない。Controls のテキスト層に完全なキー一覧はなく、カメラのパンと回転はキーキャップの図で、今回は文字として読めなかった。ゲーム内の標準配列は [操作とホットキー](controls.md)。
 
 **【公式】** 発売時の更新履歴は、生産（建物、ユニット）、アップグレード、研究、Stratagem のホットキーと、Tab によるユニット選択をすでに加えています。完全な公式対照表は、まだ公開されていません。ベータで挙がったカメラ位置のホットキーと全軍選択は、その更新履歴が項目ごとに対応していません。
 
@@ -60,15 +60,20 @@ updated: 2026-12-14
 |---|---|---|
 | 物語の時間 | 物語記事：約200年後 | PLAION：数十年後 |
 | Crusade | 新しい公式ページ：Year One の無料更新 | 早い記事：発売時から |
-| Last Stand の companion | 公式：指揮官ごとに最大4 | game.wiki：予告の編成画面は3枠 |
+| Last Stand の companion | 早い公式：指揮官ごとに最大4 | game.wiki：予告の編成画面は3枠 |
+| Last Stand の companion（手冊） | 早い公式：最大4 | 2026-12-15 の手冊：Strikeforce は2から3、さらに最大3 |
+| 物語の時間（手冊） | 物語記事は約200年、PLAION は数十年 | 手冊：Dark Crusade の数世紀後（centuries）。年数はない |
+| 上位資源の語 | パッチノート：Power | 手冊の UI 説明：Energy |
 
-物語の時間、Crusade が発売時に入るか、Last Stand の companion が4体か予告画面の3枠か。公開文はいま食い違っています。
+物語の時間、Crusade が発売時に入るか、Last Stand の companion の数、上位資源を Power と呼ぶか Energy と呼ぶか。公開文はいま食い違っています。一つの数字や一つの語にはしません。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/crafting-an-epic-dawn-of-war-iv-story-fit-for-the-warhammer-40-000-universe
 https://presse.plaion.com/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 2025年末の AMA では未決だったこと
 

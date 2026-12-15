@@ -2,7 +2,7 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Campaign
@@ -20,12 +20,15 @@ No mission-by-mission walkthrough, and no endings. The four campaigns are four v
 - Official text calls Lion El'Jonson the first playable Warhammer 40,000 Primarch in any video game. The role is small but pivotal, and he is not playable in every mission.
 - In October 2026 the publisher described a preview build: the Astra Militarum / Space Marine prologue, the full Ork and Adeptus Mechanicus campaigns, 30+ missions across branches, and 1v1 Skirmish. That is the preview, not a launch mission list.
 - **[Official]** The Steam launch changelog: a campaign mission unlocks in "Play Mission" once it is available on the Worldmap.
+- **[Official]** Commander’s Field Manual (news card 12/15/2026, no clock): more than 70 missions, and a typical playthrough is around 50. All four campaigns are non-linear, with player choices and optional missions. The prologue is a short tutorial, first as Astra Militarum, then as Blood Ravens. Missed missions use Play Mission under Campaigns. Co-op can play all four campaigns and individual missions. The two players share units, buildings, and resources. A unit your partner has selected stays theirs until they deselect it. Progress is saved for both. A single-player save can continue with a partner, and a co-op save can continue alone. The manual does not give a prologue mission count.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Third-party (named previews / reviews)
 
@@ -86,13 +89,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### Recommended order
 
-**[Third-party]** PC Games (21 October 2026 preview) says the developers recommended Orks, then Adeptus Mechanicus, then Necrons, then Space Marines, and that any order is allowed.
+**[Official]** The Commander’s Field Manual (news card 12/15/2026, no clock) says any order is allowed, and recommends the chronological order Orks, then Adeptus Mechanicus, then Necrons, then Space Marines. That order is not mandatory.
+
+**[Third-party]** PC Games (21 October 2026 preview) had already reported the same developer recommendation, and that any order is allowed.
 
 **[Third-party]** GamesRadar+ (30 November 2026 review) says the game recommends starting with the Orks.
 
-Both are third-party. Neither is an official required order. Mission types and cutscene length from the previews are in the section above.
+Mission types and cutscene length from the previews are in the section above. The manual does not give an exact mission count or total playtime per campaign.
 
 **[Unconfirmed]** An optimal route, and official exact mission counts or total playtime per campaign.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Developer AMA: mission count, choices, co-op
 

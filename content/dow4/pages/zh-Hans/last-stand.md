@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: last-stand
 title: Last Stand（背水一战）
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Last Stand（背水一战）
@@ -28,20 +28,24 @@ Steam 繁中短介译作“背水一戰 (Last Stand)”。简中为“背水一�
 
 **【第三方】** game.wiki 用职称列出 Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss。
 
-**官方对第三方：** 官方写每位指挥官最多 4 个 companion units。game.wiki 则说预告片的配装画面只见 3 个单位栏。公开数字和预告画面不一致，进游戏后以实际配装栏为准。
+**官方对官方、官方对第三方：** 较早官方稿写每位指挥官最多 4 个 companion units。Commander’s Field Manual（新闻卡片 12/15/2026，没有钟点）写 Strikeforce 为 2 至 3 名 Companion，并写最多再带三名 Companion。game.wiki 则说预告片的配装画面只见 3 个单位栏。公开文字不一致，不改成同一个数字。进游戏后以实际配装栏为准。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 波次与计分
 
-**【官方】** 一场 20 波。分数看三件事：清波速度、指挥官保持站立的时间、战略地点的控制。地点会提供治疗受损小队的物资。
+**【官方】** 一场 20 波。分数看三件事：清波速度、指挥官保持站立的时间、战略地点的控制。地点会提供治疗受损小队的物资。手册同样写 20 波，并写单一波次可以分成多个阶段。手册没有逐波表。
 
-**【第三方】** 波次表、配装栏和地图名 Crucible of Blood 是 game.wiki 的整理，不是官方手册。
+**【第三方】** 波次表、配装栏和地图名 Crucible of Blood 仍是 game.wiki 的整理。手册没有逐波表、配装栏图或这个地图名。
 
 来源：https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Day 1 Patch
 

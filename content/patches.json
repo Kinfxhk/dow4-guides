@@ -1,6 +1,65 @@
 {
   "entries": [
     {
+      "at": "2026-12-15T00:00:00+08:00",
+      "at_precision": "date",
+      "kind": "announcement",
+      "title": "Commander’s Field Manual",
+      "url": "https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual",
+      "highlights": {
+        "zh-Hant": [
+          "Deep Silver 新聞頁「Commander’s Field Manual」的列表卡片日期是 12/15/2026，沒有鐘點。正文稱這是給系列老手與新手的官方指南，範圍是玩法與操作基礎、戰役、Skirmish、Last Stand、多人、自訂與進度，以及四個可玩派系：Space Marines、Orks、Necrons、Adeptus Mechanicus。頁內互動閱讀器指向一份 PDF。不是補丁，沒有版本號。",
+          "已打開該 PDF，共 102 頁。檔案元資料 CreationDate 為 D:20261214131627Z，ModDate 為 D:20261215102658Z。這是 PDF 檔案時間，不是新聞頁公布的鐘點。本列只用卡片日期。00:00 不是官方鐘點。",
+          "這次打開的 Steam 社區公告最新 30 則沒有同題。不寫成 Steam 公告，沒有 gid。",
+          "手冊把 Skirmish 四種模式寫在一起：Annihilation（預設，地圖最多；原文把 available 拼成 avaliable）、Domination、Defence、Maelstrom。官方拼法是 Defence，不是 GamesRadar+ 的 Defense。另寫上市時 30 張 Skirmish 地圖，並計劃上市後免費再加。多人頁寫最多 6 人，例子包括 1v1、2v2、2v2v2；上市 30 張多人地圖，上市後計劃免費再加。排名對戰的規則是固定的。自訂對戰可以調高或調低起始資源、收入或傷害，也可以一開始解鎖全部單位、升級與研究。",
+          "戰役頁寫可以任何順序遊玩，建議的時間順序是 Orks、Adeptus Mechanicus、Necrons、然後 Space Marines。序章是短教學，先玩 Astra Militarum，再玩 Blood Ravens。四條戰役都非線性，有玩家選擇與可選任務。總任務多於 70，一般一輪約 50。錯過的任務用 Campaigns 底下的 Play Mission。合作時兩人共用單位、建築與資源；同伴已選的單位，要等對方取消選擇才能再選。進度兩邊都會存。單人存檔可以拉同伴繼續，合作存檔也可以改由一人繼續。",
+          "Last Stand 頁寫每場 20 波，單一波次可以分成多個階段；上市有五位指揮官。又寫 Strikeforce 為 2 至 3 名 Companion，以及最多再帶三名 Companion。較早官方稿寫每位指揮官最多 4 名 companion。幾種說法並列，不改成同一個數字。手冊把進階資源寫成 Energy，補丁說明寫 Power。兩種官方用字並列，不合併。研究在手冊裡寫成免費，成本只有時間。",
+          "Controls 頁描述攻擊框、把技能設成自動、近戰脫離要用 Retreat，以及補強按鈕的點法。文字層沒有完整預設熱鍵表。鏡頭平移與旋轉的按鍵是鍵帽圖，這次沒有讀成文字。不把這份 PDF 當成已公開的完整熱鍵表。派系章沒有抄進攻略。",
+          "https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf"
+        ],
+        "zh-Hans": [
+          "Deep Silver 新闻页「Commander’s Field Manual」的列表卡片日期是 12/15/2026，没有钟点。正文称这是给系列老手与新手的官方指南，范围是玩法与操作基础、战役、Skirmish、Last Stand、多人、自定义与进度，以及四个可玩派系：Space Marines、Orks、Necrons、Adeptus Mechanicus。页内互动阅读器指向一份 PDF。不是补丁，没有版本号。",
+          "已打开该 PDF，共 102 页。文件元数据 CreationDate 为 D:20261214131627Z，ModDate 为 D:20261215102658Z。这是 PDF 文件时间，不是新闻页公布的钟点。本列只用卡片日期。00:00 不是官方钟点。",
+          "这次打开的 Steam 社区公告最新 30 则没有同题。不写成 Steam 公告，没有 gid。",
+          "手册把 Skirmish 四种模式写在一起：Annihilation（默认，地图最多；原文把 available 拼成 avaliable）、Domination、Defence、Maelstrom。官方拼法是 Defence，不是 GamesRadar+ 的 Defense。另写上市时 30 张 Skirmish 地图，并计划上市后免费再加。多人页写最多 6 人，例子包括 1v1、2v2、2v2v2；上市 30 张多人地图，上市后计划免费再加。排名对战的规则是固定的。自定义对战可以调高或调低起始资源、收入或伤害，也可以一开始解锁全部单位、升级与研究。",
+          "战役页写可以任何顺序游玩，建议的时间顺序是 Orks、Adeptus Mechanicus、Necrons、然后 Space Marines。序章是短教学，先玩 Astra Militarum，再玩 Blood Ravens。四条战役都非线性，有玩家选择与可选任务。总任务多于 70，一般一轮约 50。错过的任务用 Campaigns 底下的 Play Mission。合作时两人共用单位、建筑与资源；同伴已选的单位，要等对方取消选择才能再选。进度两边都会存。单人存档可以拉同伴继续，合作存档也可以改由一人继续。",
+          "Last Stand 页写每场 20 波，单一波次可以分成多个阶段；上市有五位指挥官。又写 Strikeforce 为 2 至 3 名 Companion，以及最多再带三名 Companion。较早官方稿写每位指挥官最多 4 名 companion。几种说法并列，不改成同一个数字。手册把进阶资源写成 Energy，补丁说明写 Power。两种官方用字并列，不合并。研究在手册里写成免费，成本只有时间。",
+          "Controls 页描述攻击框、把技能设成自动、近战脱离要用 Retreat，以及增援按钮的点法。文字层没有完整默认热键表。镜头平移与旋转的按键是键帽图，这次没有读成文字。不把这份 PDF 当成已公开的完整热键表。派系章没有抄进攻略。",
+          "https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf"
+        ],
+        "en": [
+          "The Deep Silver news card for Commander’s Field Manual is dated 12/15/2026, with no clock. The article calls it the official guide for series veterans and new players. It covers gameplay and control basics, campaign, Skirmish, Last Stand, multiplayer, customisation and progression, and the four playable factions: Space Marines, Orks, Necrons, and Adeptus Mechanicus. The interactive reader points at a PDF. Not a patch. No version number.",
+          "The PDF is 102 pages. File metadata CreationDate is D:20261214131627Z and ModDate is D:20261215102658Z. Those are PDF file times, not a clock printed on the news page. This row uses the card date only. 00:00 is not an official clock.",
+          "The latest 30 Steam community announcements opened this pass have no matching post. This is not written as a Steam announcement, and there is no gid.",
+          "The manual names the four Skirmish modes together: Annihilation (the default, and the most maps; the PDF spells available as avaliable), Domination, Defence, and Maelstrom. The official spelling is Defence, not GamesRadar+ Defense. It also says 30 Skirmish maps at launch, with more planned free after launch. The multiplayer pages say up to 6 players, with examples including 1v1, 2v2, and 2v2v2; 30 multiplayer maps at launch, with more planned free after launch. Ranked matches use a fixed ruleset. Custom matches can raise or lower starting resources, income, or damage, or unlock every unit, upgrade, and research at the start.",
+          "The campaign pages say any order is allowed, and recommend the chronological order Orks, Adeptus Mechanicus, Necrons, then Space Marines. The prologue is a short tutorial, first as Astra Militarum, then as Blood Ravens. All four campaigns are non-linear, with player choices and optional missions. There are more than 70 missions; a typical playthrough is around 50. Missed missions use Play Mission under Campaigns. In co-op the two players share units, buildings, and resources. A unit your partner has selected cannot be selected until they deselect it. Progress is saved for both players. A single-player save can be continued with a partner, and a co-op save can be continued alone.",
+          "The Last Stand pages say 20 waves, and that one wave can have multiple phases, with five Commanders at launch. They also say a Strikeforce of 2 to 3 Companions, and up to three additional Companions. Earlier official copy says up to 4 companions per Commander. The wordings stay side by side. The manual calls the advanced resource Energy. Patch notes say Power. Both official words stay. The manual says research is free and costs only time.",
+          "The Controls pages describe the attack rectangle, setting abilities to Auto, leaving melee with Retreat, and how the reinforce button is clicked. The text layer has no full default hotkey table. Camera pan and rotate keys are keycap art and were not read as text this pass. This PDF is not treated as a published full hotkey chart. Faction chapters were not copied into the guide.",
+          "https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf"
+        ],
+        "ja": [
+          "Deep Silver のニュースカード「Commander’s Field Manual」の日付は 12/15/2026 で、時刻はない。本文は、シリーズの経験者と初心者向けの公式ガイドだとしている。範囲は、プレイと操作の基本、キャンペーン、Skirmish、Last Stand、マルチ、カスタムと進行、そして操作できる四勢力 Space Marines、Orks、Necrons、Adeptus Mechanicus。頁内のリーダーは PDF を指す。パッチではなく、バージョン番号もない。",
+          "その PDF は 102 頁。ファイルのメタデータ CreationDate は D:20261214131627Z、ModDate は D:20261215102658Z。これは PDF のファイル時刻であり、ニュース頁に印字された時刻ではない。この行はカードの日付だけを使う。00:00 は公式の時刻ではない。",
+          "今回開いた Steam コミュニティ告知の最新 30 件に同題はない。Steam 告知としては書かず、gid もない。",
+          "手冊は Skirmish の四モードをまとめて書いている。Annihilation（既定。マップが最も多い。原文は available を avaliable と綴る）、Domination、Defence、Maelstrom。公式の綴りは Defence であり、GamesRadar+ の Defense ではない。発売時の Skirmish マップは 30、発売後に無料で追加する計画とも書く。マルチは最大 6 人で、例は 1v1、2v2、2v2v2。発売時のマルチマップは 30、発売後に無料で追加する計画。ランクマッチのルールは固定。カスタムは開始資源、収入、ダメージを上下でき、開始時に全部のユニット、アップグレード、研究を解放することもできる。",
+          "キャンペーンはどの順でもよく、推奨する時系列は Orks、Adeptus Mechanicus、Necrons、そして Space Marines。プロローグは短い教程で、先に Astra Militarum、次に Blood Ravens。四キャンペーンはどれも非線形で、選択と任意ミッションがある。ミッションは 70 を超え、通常の一周は約 50。逃したミッションは Campaigns の Play Mission。協力では二人でユニット、建物、資源を共有する。相手が選択中のユニットは、選択が解かれるまで選べない。進行は両者に保存される。シングルのセーブは仲間と続けられ、協力のセーブは一人でも続けられる。",
+          "Last Stand は 1 プレイ 20 ウェーブで、一つのウェーブが複数段階になり得る。発売時の指揮官は五人。Strikeforce は Companion 2 から 3、さらに最大三人の Companion とも書く。早い公式文は指揮官ごとに companion 最大 4。言い方は並べ、一つの数字にはしない。手冊は上位資源を Energy と書き、パッチノートは Power と書く。両方残す。研究は無料で、コストは時間だけ、と手冊は書く。",
+          "Controls は、攻撃矩形、スキルの Auto、近接を離れる Retreat、補強ボタンの押し方を説明する。テキスト層に既定ホットキーの完全な表はない。カメラのパンと回転のキーはキーキャップの図で、今回は文字として読めなかった。この PDF を公開済みの完全なホットキー表にはしない。勢力の章は攻略に写していない。",
+          "https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf"
+        ],
+        "ko": [
+          "Deep Silver 뉴스 카드 「Commander’s Field Manual」의 날짜는 12/15/2026이고 시각은 없다. 본문은 시리즈 경험자와 입문자를 위한 공식 안내라고 한다. 범위는 플레이와 조작의 기초, 캠페인, Skirmish, Last Stand, 멀티, 커스터마이즈와 진행, 그리고 조작할 수 있는 네 진영 Space Marines, Orks, Necrons, Adeptus Mechanicus다. 페이지 안 리더는 PDF를 가리킨다. 패치가 아니고 버전 번호도 없다.",
+          "그 PDF는 102쪽이다. 파일 메타데이터 CreationDate는 D:20261214131627Z, ModDate는 D:20261215102658Z다. 이것은 PDF 파일 시각이지, 뉴스 페이지에 찍힌 시각이 아니다. 이 줄은 카드 날짜만 쓴다. 00:00은 공식 시각이 아니다.",
+          "이번에 연 Steam 커뮤니티 공지 최신 30건에 같은 제목은 없다. Steam 공지로 쓰지 않으며 gid도 없다.",
+          "매뉴얼은 Skirmish 네 모드를 함께 적는다. Annihilation（기본, 맵이 가장 많음. 원문은 available을 avaliable로 적음）, Domination, Defence, Maelstrom. 공식 철자는 Defence이고 GamesRadar+의 Defense가 아니다. 출시 시 Skirmish 맵 30장, 출시 후 무료 추가 계획도 적는다. 멀티는 최대 6인이고 예는 1v1, 2v2, 2v2v2다. 출시 시 멀티 맵 30장, 출시 후 무료 추가 계획. 랭크 경기의 규칙은 고정이다. 커스텀은 시작 자원, 수입, 피해를 올리거나 내릴 수 있고, 시작부터 모든 유닛, 업그레이드, 연구를 열 수도 있다.",
+          "캠페인은 아무 순서나 가능하고, 권하는 시간 순서는 Orks, Adeptus Mechanicus, Necrons, 그다음 Space Marines다. 프롤로그는 짧은 튜토리얼이며 먼저 Astra Militarum, 다음 Blood Ravens다. 네 캠페인 모두 비선형이고 선택과 선택 임무가 있다. 임무는 70개를 넘고, 보통 한 주회는 약 50개다. 놓친 임무는 Campaigns 아래 Play Mission. 협동에서는 둘이 유닛, 건물, 자원을 공유한다. 동료가 선택한 유닛은 선택이 풀릴 때까지 고를 수 없다. 진행은 둘 다 저장된다. 싱글 세이브는 동료와 이어서 할 수 있고, 협동 세이브는 혼자 이어서 할 수 있다.",
+          "Last Stand는 한 판 20웨이브이고, 한 웨이브가 여러 단계일 수 있다. 출시 커맨더는 다섯이다. Strikeforce는 Companion 2에서 3, 그리고 최대 세 Companion을 더 데려간다고도 적는다. 이전 공식 문장은 커맨더마다 companion 최대 4다. 문장은 나란히 두고 하나의 숫자로 바꾸지 않는다. 매뉴얼은 상위 자원을 Energy로, 패치 노트는 Power로 적는다. 둘 다 남긴다. 연구는 무료이고 비용은 시간뿐이라고 매뉴얼은 적는다.",
+          "Controls는 공격 사각형, 스킬 Auto, 근접에서 빠지는 Retreat, 증원 버튼을 누르는 법을 설명한다. 텍스트 층에 기본 단축키 전체 표는 없다. 카메라 이동과 회전 키는 키캡 그림이라 이번에는 문자로 읽지 못했다. 이 PDF를 공개된 전체 단축키 표로 보지 않는다. 진영 장은 공략에 옮기지 않았다.",
+          "https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf"
+        ]
+      }
+    },
+    {
       "at": "2026-12-11T00:26:48+08:00",
       "kind": "patch",
       "title": "Warhammer 40,000: Dawn of War IV – Patch 1",
