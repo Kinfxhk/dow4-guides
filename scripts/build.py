@@ -4340,6 +4340,18 @@ def build() -> None:
             page_plain = page["plain"]
             sources_note = page.get("sources_note", "")
             search_html = page.get("html") or ""
+            guide = ""
+            if slug == "campaign":
+                from chronicle import chronicle
+                ledger = new_source_ledger(max_src_number(sources_note))
+                guide = re.sub(r'<a href="(https://[^"]+)"[^>]*>(.*?)</a>',
+                               lambda m: m[2] + ledger_cite(ledger, m[1]), chronicle(locale))
+                sources_note = extend_sources_note(sources_note, ledger["sources"], locale)
+                public = guide.partition("<details")[0]
+                title = plain_text(public.split("</h2>", 1)[0]).strip()
+                page_h2s.insert(0, ("chronicle-title", title))
+                search_html = public + search_html
+                page_plain = plain_text(public) + " " + page_plain
             if slug == "not-yet-confirmed":
                 inbox_html, sources_note = render_inbox(locale, sources_note)
                 if inbox_html:
@@ -4360,6 +4372,7 @@ def build() -> None:
                 f"<h1>{esc(page['title'])}</h1>"
                 + (f'<p class="updated">{esc(ui["updated"])} {esc(page["updated"])}</p>' if page["updated"] else "")
                 + toc_html(page_h2s, locale)
+                + (f'<div class="prose">{guide}</div>' if guide else "")
                 + (f'<details class="spoiler-gate"><summary>{label(locale,21)}</summary>' if slug == 'easter-eggs' else '')
                 + f'<div class="prose">{page["html"]}</div>'
                 + ('</details>' if slug == 'easter-eggs' else '')
