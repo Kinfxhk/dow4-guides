@@ -3978,7 +3978,13 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
     updates_stamp = official_updates_stamp()
     for locale in LOCALES:
         updates_html, updates_note = render_official_updates(locale)
+        from fieldnotes import fieldnotes, TEXT as duel_text
         comp_html, comp_note = render_competitive(locale)
+        ledger = new_source_ledger(max([int(n) for n in re.findall(r'id="src-(\d+)"', comp_note)], default=0))
+        duels = re.sub(r'<a href="(https://[^"]+)">([^<]+)</a>',
+                       lambda m: m[2] + ledger_cite(ledger, m[1]), fieldnotes(locale))
+        comp_html = duels + comp_html
+        comp_note = extend_sources_note(comp_note, ledger["sources"], locale)
         pages[locale]["official-updates"] = {
             "title": OFFICIAL_COPY[locale]["page"],
             "updated": updates_stamp,
@@ -3993,6 +3999,7 @@ def attach_status_pages(pages: dict, archive: dict | None = None) -> None:
             "updated": "2026-12-01",
             "html": comp_html,
             "h2s": [
+                ("pvp-decisions", duel_text[locale][0]),
                 ("pvp-macro", g["h_macro"]),
                 ("pvp-openings", g["h_openings"]),
                 ("pvp-matchups", g["h_matchups"]),
