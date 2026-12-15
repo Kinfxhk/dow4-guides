@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: skirmish-multiplayer
 title: Skirmish 與多人
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Skirmish 與多人
@@ -15,7 +15,7 @@ Skirmish 的官方繁中譯名是「小規模衝突」。用來選地圖、派�
 
 **【官方】**
 
-- 戰役、Last Stand、Skirmish 與多人都支援合作。這是概括說法，完整規則手冊尚未公開。
+- 戰役、Last Stand、Skirmish 與多人都支援合作。2026-12-15 的 Commander’s Field Manual 已公開這些模式的官方說明。新聞卡片是 12/15/2026，沒有鐘點。不是補丁，沒有版本號。這次打開的 Steam 社區公告最新 30 則沒有同題。
 - 網上對戰有 30 張多人地圖。
 - Warhammer Community：Skirmish 有大量自訂、**四種遊戲類型**、最多五個 AI 對手。
 
@@ -24,10 +24,12 @@ Skirmish 的官方繁中譯名是「小規模衝突」。用來選地圖、派�
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 遊戲類型
 
-官方說 Skirmish 有四種遊戲類型，公開正文沒有一次列出四個短名。官方戰報已經用上 Annihilation、Team Domination、Maelstrom。Defense 這個短名，以及四種的打法說明，來自 GamesRadar+（2026-11-30）。
+Warhammer Community 早前說 Skirmish 有四種遊戲類型，該文沒有一次列出四個短名。Commander’s Field Manual（新聞卡片 12/15/2026，沒有鐘點）把四個短名寫在一起：Annihilation、Domination、Defence、Maelstrom。官方拼法是 Defence。GamesRadar+（2026-11-30）寫的是 Defense。
 
 **【官方】** 多人 AMA 網誌，Elliott：Quick Match 預設是 Annihilation。配對可以選下面一種，或全部都選：
 
@@ -35,7 +37,9 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 - Domination：佔領並守住比對手更多的 Strategic Positions，以取得 Victory Points。
 - Maelstrom：確保地圖上動態出現的目標，以取得 Victory Points。
 
-這三個是 Quick Match 的可選模式，不是 Skirmish「四種遊戲類型」的完整名單。第四種仍沒有官方短名。Defense 仍只見於第三方評測。
+這三個是 Quick Match 的可選模式。手冊裡的 Skirmish 四種是另一份名單，第四種短名是 Defence，不是評測的 Defense。
+
+**【官方】** 手冊的 Skirmish 頁：Annihilation 是預設，地圖最多，目標是摧毀敵方 HQ（原文把 available 拼成 avaliable）。Domination 是佔領 Strategic Positions，先達到一定 Victory Points 的一方勝。Defence 是守住一個位置，撐過一連串攻擊。Maelstrom 是特殊物件在隨機位置出現；屬於自己的要收集，屬於敵人的要摧毀，先達到一定數量的一方勝。上市 30 張 Skirmish 地圖，並計劃上市後免費再加。人數可以是 1v1、2v2、3v3，也可以是 1v1v1v1 或 1v1v2v2 這類組合。自訂可以調高或調低起始資源、收入或傷害，也可以一開始解鎖全部單位、升級與研究。多人頁另寫最多 6 人，例子包括 1v1、2v2、2v2v2；上市 30 張多人地圖，上市後計劃免費再加。排名對戰的規則是固定的。手冊的 Maelstrom 用字，和 AMA 的「確保目標以取得 Victory Points」、戰報的「收集並摧毀」，不是同一句。
 
 **【第三方】**
 
@@ -49,6 +53,8 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
 https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 官方戰報
 

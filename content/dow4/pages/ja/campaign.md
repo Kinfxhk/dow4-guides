@@ -2,7 +2,7 @@
 locale: ja
 slug: campaign
 title: キャンペーン
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # キャンペーン
@@ -20,12 +20,15 @@ updated: 2026-12-14
 - 公式は Lion El'Jonson を「あらゆるビデオゲームで初めて操作できる Warhammer 40,000 の Primarch」としています。役割は小さいが重要で、すべてのミッションで操作できるわけではありません。
 - 2026年10月の公式説明にあるプレビュー版の範囲は、Astra Militarum／Space Marine のプロローグ、Ork と Adeptus Mechanicus のキャンペーン全編、分岐を合わせて 30+ ミッション、Skirmish の 1v1 です。これはプレビューの範囲であり、発売時の全任務表ではありません。
 - **【公式】** Steam の発売時更新ログ：キャンペーンミッションは、ワールドマップで使えるようになると「Play Mission」でも解除される。
+- **【公式】** Commander’s Field Manual（ニュースカード 12/15/2026、時刻なし）：ミッションは 70 を超え、通常の一周は約 50。四キャンペーンはどれも非線形で、選択と任意ミッションがある。プロローグは短い教程で、先に Astra Militarum、次に Blood Ravens。逃したミッションは Campaigns の Play Mission。協力では四キャンペーンと個別ミッションを遊べる。二人でユニット、建物、資源を共有する。相手が選択中のユニットは、選択が解けるまで選べない。進行は両者に保存される。シングルのセーブは仲間と続けられ、協力のセーブは一人でも続けられる。手冊はプロローグのミッション数を書いていない。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/meet-the-new-faces-from-our-epic-story-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previews-closed-beta
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 第三者（記名プレビュー／レビュー）
 
@@ -86,13 +89,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/faction-deep-dive-space-mar
 
 ### 推奨順
 
-**【第三者】** PC Games（2026-10-21 プレビュー）は、開発者が Orks → Adeptus Mechanicus → Necrons → Space Marines を勧め、どの順でも遊べると書きます。
+**【公式】** Commander’s Field Manual（ニュースカード 12/15/2026、時刻なし）は、どの順でも遊べるとし、時系列として Orks、Adeptus Mechanicus、Necrons、そして Space Marines を勧める。必須順ではない。
+
+**【第三者】** PC Games（2026-10-21 プレビュー）は、それより前に開発者が同じ順を勧め、どの順でも遊べると書いていた。
 
 **【第三者】** GamesRadar+（2026-11-30 レビュー）は、ゲームが Orks から始めるよう勧めると書きます。
 
-どちらも第三者であり、公式の必須順ではありません。任務タイプとカットシーンの長さは、上の「第三者（記名プレビュー／レビュー）」にあります。
+任務タイプとカットシーンの長さは、上の「第三者（記名プレビュー／レビュー）」にあります。手冊は各キャンペーンの正確なミッション数も総プレイ時間も書いていません。
 
 **【未確認】** 最適ルート、各キャンペーンの公式な正確なミッション数と総プレイ時間。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 開発者 AMA：ミッション数、選択、協力
 

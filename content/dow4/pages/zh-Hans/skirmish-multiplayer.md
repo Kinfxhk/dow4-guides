@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: skirmish-multiplayer
 title: Skirmish 与多人
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Skirmish 与多人
@@ -15,7 +15,7 @@ Skirmish 的官方简中译名是“小规模冲突”。用来选地图、阵�
 
 **【官方】**
 
-- 战役、Last Stand、Skirmish 和多人都支持合作。这是概括说法，完整规则手册尚未公开。
+- 战役、Last Stand、Skirmish 和多人都支持合作。2026-12-15 的 Commander’s Field Manual 已公开这些模式的官方说明。新闻卡片是 12/15/2026，没有钟点。不是补丁，没有版本号。这次打开的 Steam 社区公告最新 30 则没有同题。
 - 网上对战有 30 张多人地图。
 - Warhammer Community：Skirmish 有大量自定义、**四种游戏类型**、最多五个 AI 对手。
 
@@ -24,10 +24,12 @@ Skirmish 的官方简中译名是“小规模冲突”。用来选地图、阵�
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 游戏类型
 
-Warhammer Community 写 Skirmish 有四种游戏类型。官方多人 AMA 博客给 Quick Match 列了三种，并写了胜负条件，见下文。Defense 这个短名，以及把它算进四种的打法，来自 GamesRadar+（2026-11-30）。AMA 没有写第四种。
+Warhammer Community 早前写 Skirmish 有四种游戏类型，该文没有一次列出四个短名。Commander’s Field Manual（新闻卡片 12/15/2026，没有钟点）把四个短名写在一起：Annihilation、Domination、Defence、Maelstrom。官方拼法是 Defence。GamesRadar+（2026-11-30）写的是 Defense。AMA 没有写第四种。
 
 **【第三方】**
 
@@ -74,7 +76,12 @@ Warhammer Community 写 Skirmish 有四种游戏类型。官方多人 AMA 博客
 - Domination：占领并守住比对手更多的 Strategic Positions，取得 Victory Points。
 - Maelstrom：夺取地图上动态出现的目标，取得 Victory Points。
 
-这是 Quick Match 的三种可匹配模式。Skirmish 的四种游戏类型，第四个短名仍只有评测写过。
+这是 Quick Match 的三种可匹配模式。手册里的 Skirmish 四种是另一份名单，第四个短名是 Defence，不是评测的 Defense。
+
+**【官方】** 手册的 Skirmish 页：Annihilation 是默认，地图最多，目标是摧毁敌方 HQ（原文把 available 拼成 avaliable）。Domination 是占领 Strategic Positions，先达到一定 Victory Points 的一方胜。Defence 是守住一个位置，撑过一连串攻击。Maelstrom 是特殊物件在随机位置出现；属于自己的要收集，属于敌人的要摧毁，先达到一定数量的一方胜。上市 30 张 Skirmish 地图，并计划上市后免费再加。人数可以是 1v1、2v2、3v3，也可以是 1v1v1v1 或 1v1v2v2 这类组合。自定义可以调高或调低起始资源、收入或伤害，也可以一开始解锁全部单位、升级与研究。多人页另写最多 6 人，例子包括 1v1、2v2、2v2v2；上市 30 张多人地图，上市后计划免费再加。排名对战的规则是固定的。手册的 Maelstrom 用字，和 AMA 的「夺取目标以取得 Victory Points」、战报的「收集并摧毁」，不是同一句。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ### 平衡
 

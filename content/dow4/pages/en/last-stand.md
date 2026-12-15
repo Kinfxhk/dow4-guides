@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Last Stand
@@ -28,20 +28,24 @@ How to start: learn one Commander's loadout, then group with two teammates. A co
 
 **[Third-party]** game.wiki lists them under the titles Captain, Chaplain, Chronomancer, Technoarcheologist and Warboss.
 
-**Official vs Third-party:** official pages say up to four companion units per Commander. game.wiki says a trailer loadout screen shows three unit slots. The published number and the trailer screen do not match. Use the in-game loadout.
+**Official vs official, and vs third-party:** earlier official pages say up to four companion units per Commander. The Commander’s Field Manual (news card 12/15/2026, no clock) says a Strikeforce of 2 to 3 Companions, and also up to three additional Companions. game.wiki says a trailer loadout screen shows three unit slots. The published wordings do not match. This site does not collapse them into one number. Use the in-game loadout.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Waves and scoring
 
-**[Official]** A run is 20 waves. Score comes from clear speed, how long Commanders stay standing, and control of strategic locations. Those locations supply healing items for damaged squads.
+**[Official]** A run is 20 waves. Score comes from clear speed, how long Commanders stay standing, and control of strategic locations. Those locations supply healing items for damaged squads. The manual also says 20 waves, and that one wave can have multiple phases. It does not publish a wave-by-wave table.
 
-**[Third-party]** Wave tables, loadout slots and the map name Crucible of Blood are compiled on game.wiki, not in an official manual.
+**[Third-party]** Wave tables, loadout slots and the map name Crucible of Blood are still a game.wiki compilation. The manual does not publish a wave-by-wave table, a loadout-slot diagram, or that map name.
 
 Source: https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Day 1 Patch
 

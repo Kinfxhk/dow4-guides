@@ -2,7 +2,7 @@
 locale: ko
 slug: last-stand
 title: 라스트 스탠드（Last Stand）
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # 라스트 스탠드（Last Stand）
@@ -28,20 +28,24 @@ Steam 번체 소개는 이 모드를 「背水一戰 (Last Stand)」로 번역�
 
 **【제3자】** game.wiki는 Captain, Chaplain, Chronomancer, Technoarcheologist, Warboss라는 직함으로 적습니다.
 
-**공식 대 제3자:** 공식은 커맨더마다 companion units 최대 4기라고 적습니다. game.wiki는 예고편 편성 화면에 유닛 칸이 3개 보인다고 적습니다. 공개 숫자와 예고 화면이 다릅니다. 실제 칸 수는 게임 안 편성 화면을 보세요.
+**공식 대 공식, 공식 대 제3자:** 이전 공식 문장은 커맨더마다 companion units 최대 4기라고 적습니다. Commander’s Field Manual（뉴스 카드 12/15/2026, 시각 없음）은 Strikeforce를 Companion 2에서 3이라고 하고, 최대 세 Companion을 더 데려간다고도 적습니다. game.wiki는 예고편 편성 화면에 유닛 칸이 3개 보인다고 적습니다. 공개 문장은 서로 다릅니다. 하나의 숫자로 바꾸지 않습니다. 실제 칸 수는 게임 안 편성 화면을 보세요.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 웨이브와 점수
 
-**【공식】** 한 판은 20웨이브입니다. 점수는 웨이브 처리 속도, 커맨더가 서 있는 시간, 전략 지점 장악으로 정해집니다. 지점은 피해 입은 분대를 치유하는 보급을 줍니다.
+**【공식】** 한 판은 20웨이브입니다. 점수는 웨이브 처리 속도, 커맨더가 서 있는 시간, 전략 지점 장악으로 정해집니다. 지점은 피해 입은 분대를 치유하는 보급을 줍니다. 매뉴얼도 20웨이브라고 하고, 한 웨이브가 여러 단계일 수 있다고 합니다. 웨이브별 표는 없습니다.
 
-**【제3자】** 웨이브 표, 편성 칸, 맵 이름 Crucible of Blood는 game.wiki의 정리이며 공식 설명서가 아닙니다.
+**【제3자】** 웨이브 표, 편성 칸, 맵 이름 Crucible of Blood는 여전히 game.wiki의 정리입니다. 매뉴얼에는 웨이브별 표, 편성 칸 그림, 이 맵 이름이 없습니다.
 
 출처: https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Day 1 Patch
 

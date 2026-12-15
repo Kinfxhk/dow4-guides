@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Last Stand
@@ -28,20 +28,24 @@ Steam 繁体字の紹介は本モードを「背水一戰 (Last Stand)」と訳�
 
 **【第三者】** game.wiki は Captain、Chaplain、Chronomancer、Technoarcheologist、Warboss という職称で列挙しています。
 
-**公式対第三者：** 公式は各指揮官が companion units を最大4体と書きます。game.wiki は予告編の編成画面にユニット枠が3つ見えると記します。公開の数字と予告の画面が食い違うので、実際の枠数はゲーム内の編成画面で見てください。
+**公式対公式、公式対第三者：** 早い公式文は各指揮官が companion units を最大4体と書きます。Commander’s Field Manual（ニュースカード 12/15/2026、時刻なし）は Strikeforce を Companion 2 から 3 とし、さらに最大三人の Companion とも書きます。game.wiki は予告編の編成画面にユニット枠が3つ見えると記します。公開の文言は食い違うので、一つの数字にはしません。実際の枠数はゲーム内の編成画面で見てください。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-stand
 https://press.kochmedia.com/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
 https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 波と得点
 
-**【公式】** 1プレイは20波です。得点は、波の処理速度、指揮官が立ち続けた時間、戦略地点の確保で決まります。地点は、損傷した分隊を癒やす補給を出します。
+**【公式】** 1プレイは20波です。得点は、波の処理速度、指揮官が立ち続けた時間、戦略地点の確保で決まります。地点は、損傷した分隊を癒やす補給を出します。手冊も20波と書き、一つの波が複数段階になり得るとも書きます。波ごとの表はありません。
 
-**【第三者】** 波の表、編成枠、地図名 Crucible of Blood は game.wiki の整理であり、公式マニュアルではありません。
+**【第三者】** 波の表、編成枠、地図名 Crucible of Blood は、いまも game.wiki の整理です。手冊に波ごとの表、編成枠の図、この地図名はありません。
 
 出典：https://game.wiki/dawn-of-war-4/last-stand
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## Day 1 Patch
 

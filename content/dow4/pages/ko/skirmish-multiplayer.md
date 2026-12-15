@@ -2,7 +2,7 @@
 locale: ko
 slug: skirmish-multiplayer
 title: 스커미시와 멀티플레이
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # 스커미시와 멀티플레이
@@ -15,7 +15,7 @@ Skirmish는 맵, 진영, 난이도 등을 골라 연습하거나 사용자 설�
 
 **【공식】**
 
-- 캠페인, Last Stand, Skirmish, 멀티가 모두 협동을 지원합니다. 일반적인 설명이며, 완전한 규칙서는 공개되지 않았습니다.
+- 캠페인, Last Stand, Skirmish, 멀티가 모두 협동을 지원합니다. 2026-12-15 Commander’s Field Manual이 이 모드들의 공식 설명을 공개했습니다. 뉴스 카드는 12/15/2026이고 시각은 없습니다. 패치가 아니고 버전 번호도 없습니다. 이번에 연 Steam 커뮤니티 공지 최신 30건에 같은 제목은 없습니다.
 - 온라인 대전은 멀티 맵 30장입니다.
 - Warhammer Community: Skirmish에는 많은 설정, **네 가지 게임 유형**, 최대 다섯 AI가 있습니다.
 
@@ -24,6 +24,8 @@ Skirmish는 맵, 진영, 난이도 등을 골라 연습하거나 사용자 설�
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 첫 핫픽스: 로비, 서버, 버전
 
@@ -33,9 +35,14 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 ## 게임 유형
 
-**【공식】** Warhammer Community는 Skirmish에 네 가지 게임 유형이 있다고 하지만, 짧은 이름 넷을 한자리에 적지는 않았습니다. 공식 전장 보고는 Annihilation, Team Domination, Maelstrom을 씁니다. 공식 멀티 AMA는 Quick Match에서 고를 수 있는 이름을 Annihilation, Domination, Maelstrom 세 가지로 적고, 기본은 Annihilation이라고 합니다. 정의는 아래 공식 멀티플레이 AMA에 있습니다.
+**【공식】** Warhammer Community는 Skirmish에 네 가지 게임 유형이 있다고 했지만, 그 글은 짧은 이름 넷을 한자리에 적지 않았습니다. Commander’s Field Manual（뉴스 카드 12/15/2026, 시각 없음）은 짧은 이름 넷을 함께 적습니다. Annihilation, Domination, Defence, Maelstrom. 공식 철자는 Defence입니다. GamesRadar+（2026-11-30）는 Defense라고 적었습니다.
 
-Defense라는 짧은 이름과 아래 네 가지 플레이 설명은 GamesRadar+（2026-11-30）의 것입니다.
+Defense라는 짧은 이름과 아래 네 가지 플레이 설명은 GamesRadar+（2026-11-30）의 것입니다. 매뉴얼의 공식 철자는 Defence입니다.
+
+**【공식】** 매뉴얼의 Skirmish 쪽: Annihilation은 기본이고 맵이 가장 많으며, 목표는 적 HQ를 부수는 것입니다. 원문은 available을 avaliable로 적습니다. Domination은 Strategic Positions를 잡고, 일정 Victory Points에 먼저 닿는 쪽이 이깁니다. Defence는 한 위치를 지키고 연속된 공격을 버티는 것입니다. Maelstrom은 특수 물체가 무작위 위치에 나타나며, 자신의 것은 모으고 적의 것은 부수어, 일정 수에 먼저 닿는 쪽이 이깁니다. 출시 시 Skirmish 맵은 30장이고, 출시 후 무료 추가를 계획합니다. 인원은 1v1, 2v2, 3v3뿐 아니라 1v1v1v1이나 1v1v2v2 같은 조합도 됩니다. 커스텀은 시작 자원, 수입, 피해를 올리거나 내릴 수 있고, 시작부터 모든 유닛, 업그레이드, 연구를 열 수도 있습니다. 멀티 쪽은 최대 6인, 예는 1v1, 2v2, 2v2v2입니다. 출시 시 멀티 맵은 30장이고, 출시 후 무료 추가를 계획합니다. 랭크 경기의 규칙은 고정입니다. 매뉴얼의 Maelstrom 문장은 AMA의 「목표를 확보해 Victory Points를 얻는다」, 전장 보고의 「모으고 파괴한다」와 같은 문장이 아닙니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 **【제3자】**
 

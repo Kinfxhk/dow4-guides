@@ -2,7 +2,7 @@
 locale: ja
 slug: skirmish-multiplayer
 title: Skirmish とマルチプレイ
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 
 # Skirmish とマルチプレイ
@@ -15,7 +15,7 @@ Skirmish は、マップ、勢力、難易度などを選んで練習やカス�
 
 **【公式】**
 
-- キャンペーン、Last Stand、Skirmish、マルチはいずれも協力に対応します。概括的な説明で、完全なルールブックは公開されていません。
+- キャンペーン、Last Stand、Skirmish、マルチはいずれも協力に対応します。2026-12-15 の Commander’s Field Manual が、これらのモードの公式説明を公開した。ニュースカードは 12/15/2026 で、時刻はない。パッチではなく、バージョン番号もない。今回開いた Steam コミュニティ告知の最新 30 件に同題はない。
 - オンライン対戦はマルチ用マップ 30 枚です。
 - Warhammer Community：Skirmish には多数の設定、**4つのゲームタイプ**、最大5体の AI がいます。
 
@@ -24,6 +24,8 @@ Skirmish は、マップ、勢力、難易度などを選んで練習やカス�
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/what-we-re-building-with-warhammer-40-000-dawn-of-war-iv
 https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000-dawn-of-war-iv-game-overview-trailer-revealed/
+https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 
 ## 参加前の更新
 
@@ -41,7 +43,14 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 
 Quick Match では、この3つのどれか、または全部を、マッチメイキングの対象に選べます。初期設定は Annihilation です。
 
-**【第三者】** Defense という短い名前は、GamesRadar+（2026-11-30）のものです。確認した公式本文には、まだ出ていません。
+**【公式】** Commander’s Field Manual（ニュースカード 12/15/2026、時刻なし）は、Skirmish の四つの短い名前をまとめて書いている。Annihilation、Domination、Defence、Maelstrom。公式の綴りは Defence。GamesRadar+（2026-11-30）の短い名前は Defense で、確認した当時の公式本文にはまだ出ていなかった。
+
+**【公式】** 手冊の Skirmish 頁では、Annihilation が既定でマップが最も多く、目標は敵 HQ の破壊。原文は available を avaliable と綴る。Domination は Strategic Positions を押さえ、一定の Victory Points に先に達した側が勝つ。Defence は一つの位置を守り、連続する攻撃を凌ぐ。Maelstrom は特別なオブジェクトが無作為な位置に出る。自分のものは集め、敵のものは壊し、一定数に先に達した側が勝つ。発売時の Skirmish マップは 30 で、発売後に無料で追加する計画がある。人数は 1v1、2v2、3v3 のほか、1v1v1v1 や 1v1v2v2 のような組み合わせもできる。カスタムでは開始資源、収入、ダメージを上下でき、開始時に全部のユニット、アップグレード、研究を解放することもできる。マルチ頁は最大 6 人、例は 1v1、2v2、2v2v2。発売時のマルチマップは 30 で、発売後に無料で追加する計画がある。ランクマッチのルールは固定。手冊の Maelstrom の文は、AMA の「目標を確保して Victory Points を得る」、戦況報告の「集めて破壊する」とは同じ文ではない。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
+https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+
+**【第三者】** Defense という短い名前は、GamesRadar+（2026-11-30）のものです。手冊の公式綴りは Defence です。
 
 - Defense：拠点を波から守る。
 - レビューは Maelstrom を目玉とし、地図名 Lost Plateau にも触れます。
