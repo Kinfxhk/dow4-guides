@@ -2,7 +2,7 @@
 locale: ko
 slug: factions
 title: 진영
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # 진영
@@ -143,7 +143,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 - Tomb Citadel은 업그레이드 가능한 지휘와 생산의 핵심입니다.
 - 많은 건물은 Power Matrix 위에만 지을 수 있고, 건물이 Matrix를 넓힙니다. 클수록 Dominion이 늘어납니다.
 - 중후반에는 전위로 느린 이동을 보완합니다. Canoptek Spyders는 맵 어디에나 Tomb Pylons를 놓을 수 있습니다. 새 Matrix 조각이며, Tomb Citadel에서 들어오는 유닛의 전송 지점이기도 합니다.
-- Stratagem Translocation Science는 최대 다섯 유닛을 보이는 위치로 보냅니다. Patch 1（2026-12-11, 아래 절）은 아군 Power Matrix 안으로만 보내는 제한을 더한다. 이 이전 심층 문장은 남긴다.
+- Stratagem Translocation Science는 최대 다섯 유닛을 보이는 위치로 보냅니다. Patch 1（2026-12-11, 아래 절）은 아군 Power Matrix 안으로만 보내는 제한을 더한다. 이 이전 심층 문장은 남긴다. Patch 2（2026-12-18, 아래 절）는 이 제한을 풀지 않는다.
 - Monolith의 Eternity Gate는 예비대 출구가 될 수 있습니다.
 - Scarabs는 싸고 비교적 빨라, 원거리 유닛을 근접으로 묶을 수 있습니다. Deathmarks는 커맨더와 정예를 저격합니다.
 
@@ -191,6 +191,18 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2: 2025-12-11（홍콩 시간）
 
 이후 공식 심층의 표현이 다르면, AMA 페이지가 두 문장을 날짜와 함께 나란히 둡니다.
+
+## Patch 2（2026-12-18）
+
+**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목은 없다. 이 사이트는 실기 확인을 하지 않았다. 밸런스 초점은 Orks와 Walker다. 적히지 않은 Walker는 넣지 않는다.
+
+Orks. 새 수치는 없다. Beast Snagga Boyz는 Thump Guns가 차량과 건물에 의도보다 높은 피해를 주던 문제를 고치고, HP와 Armour를 낮추고, 베테랑에 필요한 경험을 늘렸다. Squighog Riders, Stormboyz, Mega Nobz, Deff Dread, Gorkanaut는 강화 방향이다. HP와 피해, 일부는 Requisition 감소 또는 Invulnerable Save 추가. Squighog 근접 강화는 건물을 빼는 대상이다. Wurrboy와 Beast Snagga Hut는 Requisition과 Power 비용이 올랐다. Gorgutz / Warboss의 Shokk Rifle은 툴팁에 맞췄다. 전체 피해는 크게 줄고, 차량과 괴물에는 늘고, 건물에는 줄었다. 같은 영웅의 Kustom Mega-Blasta는 전체 피해와 차량·건물 피해가 늘었다.
+
+Space Marines. Redemptor Dreadnought는 혼합이다. HP, 근접, 두 원거리, Heavy Flamer 사거리를 올리고 Invulnerable Save와, 처치나 새 베테랑에서 얻는 Armour of Contempt를 넣지만 Power 비용은 오른다. Heavy Onslaught Gatling 변형이 공격 명령에 너무 가까이 가던 문제도 고쳤다. Invictor Warsuit는 HP, 근접, Twin Ironhail Autocannon을 올리고 같은 조건의 Armour of Contempt를 넣는다. Cyrus / Captain은 Instigator Bolt Rifle 사거리를 줄이고 Combi-Plasma 재사용 대기를 늘린다. Necrons. Canoptek Wraiths는 Invulnerable Save가 줄었다. Deathmarks는 원거리 피해가 줄고 명중이 늘었다. Adeptus Mechanicus. Kataphron Destroyers는 Flamer 사거리가 늘었다. 맵 수입 목록은 [스커미시와 멀티플레이](skirmish-multiplayer.md) 에 있다.
+
+위의 핵심 메커니즘은 Patch 1 제한을 남긴다. Translocation Science는 아군 Power Matrix 안으로만 보낸다. Patch 2는 이 제한을 풀지 않는다. Last Stand는 따로, Necron 순간이동이 Power Matrix 안으로 잘못 제한되었다고 적는다. 그것은 그 모드의 수정이고, 이 스트라타젬 이름은 없다. Last Stand Wargear는 [라스트 스탠드（Last Stand）](last-stand.md) 에 있다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

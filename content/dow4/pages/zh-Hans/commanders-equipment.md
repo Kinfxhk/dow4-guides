@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: commanders-equipment
 title: 指挥官与装备
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # 指挥官与装备
@@ -94,6 +94,12 @@ Jan：战役要符合 lore；多人、Skirmish 与 Last Stand 则不必。他举
 
 来源：https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社区公告于 2026-12-18 00:14:27（香港时间）发布 Patch 2。标题没有版本号。这次 Deep Silver 新闻第 1 页没有同题。本站未实机复核。Last Stand：英雄死亡后，下列 Wargear 效果没有正确生效，已修正，没有数字。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。公告没有为 Captain 写阵营。这六项不是 Patch 1 那份伤害加成清单。同页亦见 [Last Stand（背水一战）](last-stand.md)。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

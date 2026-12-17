@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Last Stand
@@ -53,6 +53,19 @@ https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-comman
 
 出典：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 2（2026-12-18）
+
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題のカードはなく、/news/patch-2 は 404。本サイトは実機未確認。
+
+Last Stand の見出しの下に二種類の修正がある。新しい数値はない。
+
+- Necron のテレポートが Power Matrix 内に誤って制限されていた。修正済み。この文は Translocation Science とは書かず、Patch 1 のそのストラタジェムの転送先制限は書き換えない。
+- ヒーロー死亡後、次の Wargear が正しく適用されていなかった。修正済み。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。Captain に勢力名はない。
+
+同じ六件は [指揮官と装備](commanders-equipment.md) にもある。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

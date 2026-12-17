@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: factions
 title: 阵营
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # 阵营
@@ -143,7 +143,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 - Tomb Citadel 是可升级的指挥／生产核心。
 - 多数建筑只能建在 Power Matrix 上。建筑也会扩张 Matrix。Matrix 愈大，Dominion 愈多。
 - 中后期用位移补速度。Canoptek Spyders 可在地图任何位置建 Tomb Pylons：新的一片 Matrix，也是从 Tomb Citadel 进场的单位的传送目标。
-- Stratagem Translocation Science：把最多五个单位传到可见位置。Patch 1（2026-12-11，见下方专节）加上限制：只能传到友方 Power Matrix 内。这句旧深访保留。
+- Stratagem Translocation Science：把最多五个单位传到可见位置。Patch 1（2026-12-11，见下方专节）加上限制：只能传到友方 Power Matrix 内。这句旧深访保留。Patch 2（2026-12-18，见下方专节）没有取消这项限制。
 - Monolith 的 Eternity Gate 可作预备队出口。
 - Scarabs 便宜、较快，可近战缠住远程。Deathmarks 狙击指挥官与精英。
 
@@ -191,6 +191,18 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港时间）
 
 较后的官方深访若用字不同，AMA 页会把两种说法并排，并标日期。
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社区公告于 2026-12-18 00:14:27（香港时间）发布 Patch 2。标题没有版本号。这次 Deep Silver 新闻第 1 页没有同题。本站未实机复核。平衡重点是 Orks 与 Walker 单位。没有写到的 Walker 不补。
+
+Orks，没有新数字。Beast Snagga Boyz：修正 Thump Guns 对载具与建筑伤害高于原意，降低 HP 与 Armour，提高精锐所需经验。Squighog Riders、Stormboyz、Mega Nobz、Deff Dread、Gorkanaut 是加强方向：HP、伤害，部分再加降低 Requisition 或新增 Invulnerable Save；Squighog 的近战加强不含建筑。Wurrboy 与 Beast Snagga Hut 提高 Requisition 与 Power 成本。Gorgutz / Warboss 的 Shokk Rifle 按提示调整，总伤害大幅降低，对载具与怪物提高，对建筑降低。同一英雄的 Kustom Mega-Blasta 提高总伤害，以及对载具与建筑的伤害。
+
+Space Marines。Redemptor Dreadnought 是混合：HP、近战与两种远程伤害、Heavy Flamer 射程提高，并新增 Invulnerable Save 与击杀或升级精锐才获得的 Armour of Contempt，但 Power 成本提高；另修正 Heavy Onslaught Gatling 版本攻击时走得太近。Invictor Warsuit 提高 HP、近战与 Twin Ironhail Autocannon，并以同样条件新增 Armour of Contempt。Cyrus / Captain 缩短 Instigator Bolt Rifle 射程，加长 Combi-Plasma 冷却。Necrons。Canoptek Wraiths 降低 Invulnerable Save。Deathmarks 降低远程伤害并提高命中。Adeptus Mechanicus。Kataphron Destroyers 加长 Flamer 射程。地图收入的名单在 [Skirmish 与多人](skirmish-multiplayer.md)。
+
+上方核心机制仍保留 Patch 1：Translocation Science 只能传到友方 Power Matrix 内。Patch 2 没有取消这项限制。Last Stand 另写 Necron 传送被错误限制在 Power Matrix，那是该模式的修正，没有写这个战略的名字。Last Stand 的 Wargear 在 [Last Stand（背水一战）](last-stand.md)。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

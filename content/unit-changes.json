@@ -1,6 +1,246 @@
 {
   "rows": [
     {
+      "unit": "Beast Snagga Boyz",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 2: fixed Thump Guns dealing more damage than intended against vehicles and structures. Reduced HP. Reduced Armour. Increased the experience required to reach veterancy. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Squighog Riders",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased HP. Increased melee damage against all targets except structures. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Stormboyz",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: reduced Requisition cost. Increased HP. Increased melee damage. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Mega Nobz",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased HP. Added an Invulnerable Save. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Deff Dread",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased HP. Increased melee damage. Reduced Requisition cost. Increased Big Shoota damage. Increased Kustom Mega-Blasta damage. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Gorkanaut",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased HP. Increased melee damage. Increased Mega Shoota ranged damage. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Wurrboy",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 2: increased Requisition and Power costs. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Gorgutz / Warboss — Shokk Rifle",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "mixed",
+      "summary": "Patch 2: adjusted the Shokk Rifle toward its tooltip. Significantly reduced overall damage. Increased damage against vehicles and monsters. Reduced damage against structures. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Gorgutz / Warboss — Kustom Mega-Blasta",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased overall damage. Increased damage against vehicles and structures. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Beast Snagga Hut",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 2: increased Requisition and Power costs. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Redemptor Dreadnought",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "mixed",
+      "summary": "Patch 2: increased HP, melee damage, Macro Plasma Incinerator ranged damage, Heavy Onslaught Gatling ranged damage, and Heavy Flamer range. Increased Power cost. Added an Invulnerable Save. Added Armour of Contempt, gained when killing an enemy unit or reaching a new veterancy level. Fixed the Heavy Onslaught Gatling variant moving too close on an attack order. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Invictor Warsuit",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased HP, melee damage, and Twin Ironhail Autocannon ranged damage. Added Armour of Contempt, gained when killing an enemy unit or reaching a new veterancy level. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Cyrus / Captain",
+      "faction": "Space Marines",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 2: reduced Instigator Bolt Rifle range. Increased Combi-Plasma ability cooldown. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Canoptek Wraiths",
+      "faction": "Necrons",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "nerf",
+      "summary": "Patch 2: reduced Invulnerable Save. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Deathmarks",
+      "faction": "Necrons",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "mixed",
+      "summary": "Patch 2: reduced ranged damage. Increased accuracy. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Necron Dominion",
+      "faction": "Necrons",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "mixed",
+      "summary": "Patch 2: fixed Dominion income that was lower than intended on Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, and Shattered Edifice (4 players), and on Scarred Land and Labyrinth of Steel (6 players). Slightly reduced income on Shattered Edifice (4 players) to align it with similar maps. The note ends that sentence with an asterisk and does not explain it. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Kataphron Destroyers",
+      "faction": "Adeptus Mechanicus",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "buff",
+      "summary": "Patch 2: increased Flamer range. No new number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Maelstrom",
+      "faction": "All Factions",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "mixed",
+      "summary": "Patch 2: reduced the Victory Points required to win, so objective control is a more viable alternative to destroying the enemy base. Late-game objectives leave more time between the announcement and when they appear. Skirmish objective announcement timing was improved. No new Victory Point number.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Necron teleportation shaders",
+      "faction": "Necrons",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2: fixed shaders that could crash the game on certain graphics cards. No card model and no error code. Not the same text as the unconfirmed 10-series d3d11 buffer reports.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Ability cooldowns",
+      "faction": "All Factions",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2: fixed several issues that could make ability cooldowns last longer than intended. No ability names and no durations.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Hero or C’tan Shard recruit cap",
+      "faction": "All Factions",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2: fixed recruiting more than one Hero or C’tan Shard. No further names.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Dakka! Dakka! Dakka!",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2: fixed the Ork Stratagem not applying its effects as described. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Ork AI Mekguns",
+      "faction": "Orks",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2: fixed the Ork AI not recruiting Mekguns. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Last Stand Necron teleportation",
+      "faction": "Necrons",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed Necron teleportation that was incorrectly restricted to the Power Matrix. The note does not name Translocation Science and does not rewrite the Patch 1 stratagem rule. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Threat Cogitation-Targeters",
+      "faction": "Technoarcheologist (Last Stand)",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Blessed Phosphor Blaster",
+      "faction": "Technoarcheologist (Last Stand)",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Armour of Brutal Kunnin'",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Follow Me Ladz!",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Super-Kustom Mega-Blasta",
+      "faction": "Warboss (Last Stand)",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. Distinct from the Ork hero weapon buff on Gorgutz / Warboss. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
+      "unit": "Master-crafted Combi-Plasma",
+      "faction": "Captain (Last Stand; faction not named)",
+      "patch_at": "2026-12-18T00:14:27+08:00",
+      "verdict": "unchanged",
+      "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. The note does not name a faction for Captain. No new numbers.",
+      "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+    },
+    {
       "unit": "Sicarian Ruststalkers",
       "faction": "Adeptus Mechanicus",
       "patch_at": "2026-12-11T00:26:48+08:00",

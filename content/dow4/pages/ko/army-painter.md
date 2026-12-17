@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-14
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
 페인터（Army Painter）는 네 진영 유닛에 색을 입히는 곳입니다. 배색을 먼저 시험하려면 무료 체험판을 쓰고, 작품을 정식판으로 가져가면 됩니다.
+
+## Patch 2（2026-12-18）
+
+**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목은 없다. 이 사이트는 실기 확인을 하지 않았다. Painter에 Space Marine 데칼이 100개를 넘어 추가됐다. 공지는 이른 크리스마스 선물이라고 하고, 곧 공개될 애니메이션 Astartes II의 챕터에서 영감을 받은 도색을 만들 수 있다고 한다. Retributors, Blood Angels, Scythes of the Emperor, Sons of Medusa, Mortifactors. 다른 여러 챕터용도 넣었고, 예는 Carcharodons, Raptors, Flesh Tearers, Black Dragons, Iron Snakes다. 두 번째 목록은 전체가 아니다. 이 데칼을 캠페인에서 쓸 수 있는지는 적지 않았다. 이전 심층 글은 캠페인이 플레이어 도색을 쓰지 않는다고 여전히 적고, 이 공지는 그 문장을 바꾸지 않는다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## 캠페인 밖
 
