@@ -97,9 +97,10 @@ https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_develop
 
 ## Patch 2（2026-12-18）
 
-**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題。本站未實機覆核。Last Stand：英雄死亡後，下列 Wargear 效果沒有正確生效，已修正，沒有數字。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。公告沒有為 Captain 寫派系。這六項不是 Patch 1 那份傷害加成清單。同頁亦見 [Last Stand（背水一戰）](last-stand.md)。
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。Deep Silver 美國英文新聞第 1 頁現有 Patch 2，卡片日期印 12/17/2026，沒有鐘點。文件標題是 Dawn of War IV (US) - Patch 2。正文沒有版本號。本站未實機覆核。Last Stand：英雄死亡後，下列 Wargear 效果沒有正確生效，已修正，沒有數字。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。公告沒有為 Captain 寫派系。這六項不是 Patch 1 那份傷害加成清單。同頁亦見 [Last Stand（背水一戰）](last-stand.md)。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

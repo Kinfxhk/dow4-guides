@@ -13,9 +13,10 @@ updated: 2026-12-18
 
 ## Patch 2（2026-12-18）
 
-**【官方】** Steam 社区公告于 2026-12-18 00:14:27（香港时间）发布 Patch 2。标题没有版本号。这次 Deep Silver 新闻第 1 页没有同题。本站未实机复核。Painter 新增超过 100 个 Space Marine 贴花。公告称之为提早的圣诞礼物，并写可以做出受即将上映的 Astartes II 章节启发的涂装：Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。另写为一批其他战团加了贴花，包括 Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes。第二份名单没有写成完整清单。没有写这些贴花能否用于战役。较早深访仍写战役不用玩家涂装，本则没有改那句。
+**【官方】** Steam 社区公告于 2026-12-18 00:14:27（香港时间）发布 Patch 2。标题没有版本号。Deep Silver 美国英文新闻第 1 页现有 Patch 2，卡片日期印 12/17/2026，没有钟点。文件标题是 Dawn of War IV (US) - Patch 2。正文没有版本号。本站未实机复核。Painter 新增超过 100 个 Space Marine 贴花。公告称之为提早的圣诞礼物，并写可以做出受即将上映的 Astartes II 章节启发的涂装：Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。另写为一批其他战团加了贴花，包括 Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes。第二份名单没有写成完整清单。没有写这些贴花能否用于战役。较早深访仍写战役不用玩家涂装，本则没有改那句。
 
 来源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## 能用在哪些模式
 

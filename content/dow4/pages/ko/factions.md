@@ -194,7 +194,7 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 
 ## Patch 2（2026-12-18）
 
-**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목은 없다. 이 사이트는 실기 확인을 하지 않았다. 밸런스 초점은 Orks와 Walker다. 적히지 않은 Walker는 넣지 않는다.
+**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. Deep Silver 미국 영어 뉴스 1페이지에 Patch 2가 있다. 카드 날짜는 12/17/2026이고 시각은 없다. 문서 제목은 Dawn of War IV (US) - Patch 2다. 본문에 버전 번호는 없다. 이 사이트는 실기 확인을 하지 않았다. 밸런스 초점은 Orks와 Walker다. 적히지 않은 Walker는 넣지 않는다.
 
 Orks. 새 수치는 없다. Beast Snagga Boyz는 Thump Guns가 차량과 건물에 의도보다 높은 피해를 주던 문제를 고치고, HP와 Armour를 낮추고, 베테랑에 필요한 경험을 늘렸다. Squighog Riders, Stormboyz, Mega Nobz, Deff Dread, Gorkanaut는 강화 방향이다. HP와 피해, 일부는 Requisition 감소 또는 Invulnerable Save 추가. Squighog 근접 강화는 건물을 빼는 대상이다. Wurrboy와 Beast Snagga Hut는 Requisition과 Power 비용이 올랐다. Gorgutz / Warboss의 Shokk Rifle은 툴팁에 맞췄다. 전체 피해는 크게 줄고, 차량과 괴물에는 늘고, 건물에는 줄었다. 같은 영웅의 Kustom Mega-Blasta는 전체 피해와 차량·건물 피해가 늘었다.
 
@@ -203,6 +203,7 @@ Space Marines. Redemptor Dreadnought는 혼합이다. HP, 근접, 두 원거리,
 위의 핵심 메커니즘은 Patch 1 제한을 남긴다. Translocation Science는 아군 Power Matrix 안으로만 보낸다. Patch 2는 이 제한을 풀지 않는다. Last Stand는 따로, Necron 순간이동이 Power Matrix 안으로 잘못 제한되었다고 적는다. 그것은 그 모드의 수정이고, 이 스트라타젬 이름은 없다. Last Stand Wargear는 [라스트 스탠드（Last Stand）](last-stand.md) 에 있다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

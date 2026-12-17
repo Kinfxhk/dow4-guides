@@ -61,6 +61,7 @@ https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfi
 
 ## Patch 2（2026-12-18）
 
-**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목은 없다. 이 사이트는 실기 확인을 하지 않았다. 안정성 문장은 하나다. 일부 그래픽 카드에서 크래시를 일으킬 수 있던 Necron 순간이동 셰이더를 고쳤다. 카드 모델명도 오류 코드도 없고, d3d11: failed to create buffer 나 0x887A0005 도 적지 않았다. 위의 10 시리즈와 GTX 1060 제보는 수정됐다고 표시하지 않는다.
+**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. Deep Silver 미국 영어 뉴스 1페이지에 Patch 2가 있다. 카드 날짜는 12/17/2026이고 시각은 없다. 문서 제목은 Dawn of War IV (US) - Patch 2다. 본문에 버전 번호는 없다. 이 사이트는 실기 확인을 하지 않았다. 안정성 문장은 하나다. 일부 그래픽 카드에서 크래시를 일으킬 수 있던 Necron 순간이동 셰이더를 고쳤다. 카드 모델명도 오류 코드도 없고, d3d11: failed to create buffer 나 0x887A0005 도 적지 않았다. 위의 10 시리즈와 GTX 1060 제보는 수정됐다고 표시하지 않는다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2

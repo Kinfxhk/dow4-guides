@@ -56,7 +56,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## Patch 2（2026-12-18）
 
-**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題卡片，/news/patch-2 回 404。本站未實機覆核。
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。Deep Silver 美國英文新聞第 1 頁現有 Patch 2，卡片日期印 12/17/2026，沒有鐘點。文件標題是 Dawn of War IV (US) - Patch 2。正文沒有版本號。本站未實機覆核。
 
 Last Stand 標題下有兩類修正，沒有新數字。
 
@@ -66,6 +66,7 @@ Last Stand 標題下有兩類修正，沒有新數字。
 裝備頁亦記這六項：[指揮官與裝備](commanders-equipment.md)。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

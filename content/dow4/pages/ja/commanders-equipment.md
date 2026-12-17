@@ -97,9 +97,10 @@ https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_develop
 
 ## Patch 2（2026-12-18）
 
-**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題はない。本サイトは実機未確認。Last Stand：ヒーロー死亡後、次の Wargear が正しく適用されていなかった。修正済み。数値はない。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。Captain に勢力名はない。この六件は Patch 1 のダメージボーナス一覧ではない。同じ内容は [Last Stand](last-stand.md) にもある。
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。Deep Silver の米国英語ニュース 1 頁に Patch 2 がある。カードの日付は 12/17/2026 で、時刻はない。文書タイトルは Dawn of War IV (US) - Patch 2。本文にバージョン番号はない。本サイトは実機未確認。Last Stand：ヒーロー死亡後、次の Wargear が正しく適用されていなかった。修正済み。数値はない。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。Captain に勢力名はない。この六件は Patch 1 のダメージボーナス一覧ではない。同じ内容は [Last Stand](last-stand.md) にもある。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

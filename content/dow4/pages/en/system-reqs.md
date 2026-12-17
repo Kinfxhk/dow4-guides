@@ -61,6 +61,7 @@ Source: https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/
 
 ## Patch 2 (2026-12-18)
 
-**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. The stability line only says it fixed Necron teleportation shaders that could crash the game on certain graphics cards. It names no card, no error code, and it does not use the words d3d11: failed to create buffer or 0x887A0005. The 10-series and GTX 1060 reports above are not marked fixed.
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. This site has not checked it in-game. The stability line only says it fixed Necron teleportation shaders that could crash the game on certain graphics cards. It names no card, no error code, and it does not use the words d3d11: failed to create buffer or 0x887A0005. The 10-series and GTX 1060 reports above are not marked fixed.
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2

@@ -194,7 +194,7 @@ Where a later official deep dive uses different wording, the AMA page puts the t
 
 ## Patch 2 (2026-12-18)
 
-**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. The balance focus is Orks and Walker units. Walkers the note does not name are not added here.
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. This site has not checked it in-game. The balance focus is Orks and Walker units. Walkers the note does not name are not added here.
 
 Orks. No new numbers. Beast Snagga Boyz: Thump Guns fixed for dealing more damage than intended against vehicles and structures; less HP; less Armour; more experience to reach veterancy. Squighog Riders, Stormboyz, Mega Nobz, Deff Dread, and Gorkanaut move the other way: more HP and damage, and for some a lower Requisition cost or a new Invulnerable Save. Squighog melee damage is increased against every target except structures. Wurrboy and Beast Snagga Hut cost more Requisition and Power. Gorgutz / Warboss, Shokk Rifle, was adjusted toward the tooltip: much less overall damage, more against vehicles and monsters, less against structures. That hero's Kustom Mega-Blasta does more overall damage and more against vehicles and structures.
 
@@ -203,6 +203,7 @@ Space Marines. Redemptor Dreadnought is mixed: more HP, melee, two ranged weapon
 The core-mechanic line above still keeps the Patch 1 limit: Translocation Science can teleport only inside a friendly Power Matrix. Patch 2 does not lift it. Last Stand separately says Necron teleportation was incorrectly restricted to the Power Matrix. That fix is for that mode, and it does not name this stratagem. Last Stand Wargear is on [Last Stand](last-stand.md).
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1 (2026-12-11)
 

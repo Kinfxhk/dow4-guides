@@ -13,9 +13,10 @@ The Army Painter is where you colour units from all four factions. Try schemes i
 
 ## Patch 2 (2026-12-18)
 
-**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. The Painter adds over 100 Space Marine decals. The note calls them an early Christmas present and says players can make designs inspired by chapters in the upcoming animation Astartes II: Retributors, Blood Angels, Scythes of the Emperor, Sons of Medusa, and Mortifactors. It also adds decals for a host of additional Chapters, including Carcharodons, Raptors, Flesh Tearers, Black Dragons, and Iron Snakes. That second list is not written as complete. The note does not say whether these decals can be used in the campaign. The older deep dive still says the campaign does not use player schemes, and this note does not change that sentence.
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. This site has not checked it in-game. The Painter adds over 100 Space Marine decals. The note calls them an early Christmas present and says players can make designs inspired by chapters in the upcoming animation Astartes II: Retributors, Blood Angels, Scythes of the Emperor, Sons of Medusa, and Mortifactors. It also adds decals for a host of additional Chapters, including Carcharodons, Raptors, Flesh Tearers, Black Dragons, and Iron Snakes. That second list is not written as complete. The note does not say whether these decals can be used in the campaign. The older deep dive still says the campaign does not use player schemes, and this note does not change that sentence.
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Where schemes apply
 

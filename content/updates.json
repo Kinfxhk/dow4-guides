@@ -1,16 +1,29 @@
 {
   "entries": [
   {
+    "at": "2026-12-18T02:17:00+08:00",
+    "category": "reference",
+    "slug": "official-updates",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Deep Silver 美國英文新聞第 1 頁現有 Patch 2。卡片日期印 12/17/2026，沒有鐘點。文件標題是 Dawn of War IV (US) - Patch 2。正文沒有版本號。Steam 句末星號在 Deep Silver 同一句沒有。Warhammer Community 列表仍然沒有 Patch 2 網址。",
+      "zh-Hans": "Deep Silver 美国英文新闻第 1 页现有 Patch 2。卡片日期印 12/17/2026，没有钟点。文件标题是 Dawn of War IV (US) - Patch 2。正文没有版本号。Steam 句末星号在 Deep Silver 同一句没有。Warhammer Community 列表仍然没有 Patch 2 网址。",
+      "en": "Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. The Steam asterisk is absent from the same Deep Silver sentence. The watched Warhammer Community list still has no Patch 2 URL.",
+      "ja": "Deep Silver の米国英語ニュース 1 頁に Patch 2 がある。カードの日付は 12/17/2026 で、時刻はない。文書タイトルは Dawn of War IV (US) - Patch 2。本文にバージョン番号はない。Steam の文末の星は Deep Silver の同じ文にない。監視した Warhammer Community の一覧には、なお Patch 2 の URL がない。",
+      "ko": "Deep Silver 미국 영어 뉴스 1페이지에 Patch 2가 있다. 카드 날짜는 12/17/2026이고 시각은 없다. 문서 제목은 Dawn of War IV (US) - Patch 2다. 본문에 버전 번호는 없다. Steam 문장 끝의 별표는 Deep Silver의 같은 문장에 없다. 감시한 Warhammer Community 목록에는 여전히 Patch 2 URL이 없다."
+    }
+  },
+  {
     "at": "2026-12-18T00:17:00+08:00",
     "category": "reference",
     "slug": "official-updates",
     "scope": "page",
     "note": {
-      "zh-Hant": "加入 Steam Patch 2（2026-12-18 00:14:27，香港時間）。沒有版本號。Deep Silver 第 1 頁沒有同題。",
-      "zh-Hans": "加入 Steam Patch 2（2026-12-18 00:14:27，香港时间）。没有版本号。Deep Silver 第 1 页没有同题。",
-      "en": "Added Steam Patch 2 (2026-12-18 00:14:27, Hong Kong time). No version number. Deep Silver page 1 has no matching card.",
-      "ja": "Steam の Patch 2（2026-12-18 00:14:27、香港時間）を加えた。バージョン番号はない。Deep Silver 1 頁に同題はない。",
-      "ko": "Steam Patch 2（2026-12-18 00:14:27, 홍콩 시간）를 넣었다. 버전 번호는 없다. Deep Silver 1페이지에 같은 제목은 없다."
+      "zh-Hant": "加入 Steam Patch 2（2026-12-18 00:14:27，香港時間）。沒有版本號。當時 Deep Silver 第 1 頁沒有同題。",
+      "zh-Hans": "加入 Steam Patch 2（2026-12-18 00:14:27，香港时间）。没有版本号。当时 Deep Silver 第 1 页没有同题。",
+      "en": "Added Steam Patch 2 (2026-12-18 00:14:27, Hong Kong time). No version number. At that pass, Deep Silver page 1 had no matching card.",
+      "ja": "Steam の Patch 2（2026-12-18 00:14:27、香港時間）を加えた。バージョン番号はない。その時点の Deep Silver 1 頁に同題はなかった。",
+      "ko": "Steam Patch 2（2026-12-18 00:14:27, 홍콩 시간）를 넣었다. 버전 번호는 없다. 그때 Deep Silver 1페이지에 같은 제목은 없었다."
     }
   },
   {
