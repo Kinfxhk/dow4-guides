@@ -2,7 +2,7 @@
 locale: en
 slug: army-painter
 title: Army Painter
-updated: 2026-12-06
+updated: 2026-12-18
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-06
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
 The Army Painter is where you colour units from all four factions. Try schemes in the free demo, then bring them into the full game. Custom and preset schemes are for every mode except the campaign.
+
+## Patch 2 (2026-12-18)
+
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. The Painter adds over 100 Space Marine decals. The note calls them an early Christmas present and says players can make designs inspired by chapters in the upcoming animation Astartes II: Retributors, Blood Angels, Scythes of the Emperor, Sons of Medusa, and Mortifactors. It also adds decals for a host of additional Chapters, including Carcharodons, Raptors, Flesh Tearers, Black Dragons, and Iron Snakes. That second list is not written as complete. The note does not say whether these decals can be used in the campaign. The older deep dive still says the campaign does not use player schemes, and this note does not change that sentence.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Where schemes apply
 

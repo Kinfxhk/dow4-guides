@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-14
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
 ペインター（Army Painter）は、4勢力のユニットに色を付ける場所です。配色を試すなら無料体験版から始め、作品を製品版へ持ち込めます。
+
+## Patch 2（2026-12-18）
+
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題はない。本サイトは実機未確認。Painter に Space Marine のデカールが 100 を超えて追加された。告知は早いクリスマスの贈り物と呼び、公開予定のアニメ Astartes II のチャプターに着想したデザインを作れると書く。Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。ほかの多くのチャプター向けも加え、例は Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes。二つ目は完全な一覧ではない。これらのデカールをキャンペーンで使えるとは書いていない。早い深掘りはキャンペーンがプレイヤースキームを使わないとまだ書き、この告知はその文を変えない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## 使えるモード
 

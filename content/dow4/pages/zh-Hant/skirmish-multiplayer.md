@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: skirmish-multiplayer
 title: Skirmish 與多人
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Skirmish 與多人
@@ -133,6 +133,20 @@ Elliott 個人偏好 Necrons。Jan 當時多半偏 AdMech：基地建設像城�
 
 來源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題，/news/patch-2 回 404。本站未實機覆核。平衡沒有新數字。具名單位的方向在 [派系](factions.md)，逐行表在 [競技 PVP 與單位變化](competitive.md)。
+
+Maelstrom：降低獲勝所需 Victory Points，讓控點比拆掉敵方基地更可行。後期目標在公布與出現之間留更多時間。Skirmish 的目標公布時機也調了。沒有新的分數。
+
+Necron Dominion 收入在下列地圖低於原意，已修正：Ruin’s Promise、Silent Desolation、Factory Assault、Machine District、Hivehold、Bad Zones、Cold Haven、Shattered Edifice（皆為 4 人），以及 Scarred Land、Labyrinth of Steel（皆為 6 人）。Shattered Edifice（4 人）另被略為下調，以對齊相近地圖。該句結尾有一個星號，公告沒有解釋。沒有新的收入數字。
+
+修正加入大廳時 Join 按鈕可能消失。設定裡新增可選的對局計時，沒有寫成預設已開啟。另修正若干技能冷卻可能長過原意、可招募多於一名 Hero 或 C’tan Shard、Ork 戰略 Dakka! Dakka! Dakka! 未按說明生效，以及 Ork AI 不招募 Mekguns。沒有技能名稱、持續時間或錯誤代碼。
+
+Last Stand 修正了 Necron 傳送被錯誤限制在 Power Matrix 內。那句在 Last Stand 標題下，沒有寫 Translocation Science，也不改寫本頁 Patch 1 對該戰略的目的地限制。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

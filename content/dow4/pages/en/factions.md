@@ -2,7 +2,7 @@
 locale: en
 slug: factions
 title: Factions
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Factions
@@ -143,7 +143,7 @@ They traded mortal bodies for mechanical supremacy and are waking from a slumber
 - The Tomb Citadel is an upgradable command and production core.
 - Most buildings can be placed only on the Power Matrix, and buildings also expand it. A larger Matrix means more Dominion.
 - Later, translocation offsets the slow movement. Canoptek Spyders can place Tomb Pylons anywhere: a new patch of Matrix, and a teleport destination for units arriving from the Tomb Citadel.
-- The stratagem Translocation Science sends up to five units to a visible location. Patch 1 (2026-12-11, section below) adds a limit: only to a location inside a friendly Power Matrix. This older deep-dive line is kept.
+- The stratagem Translocation Science sends up to five units to a visible location. Patch 1 (2026-12-11, section below) adds a limit: only to a location inside a friendly Power Matrix. This older deep-dive line is kept. Patch 2 (2026-12-18, section below) does not lift this limit.
 - The Monolith's Eternity Gate can serve as a reserves exit.
 - Scarabs are cheap and fairly fast, and can tie up ranged units. Deathmarks snipe commanders and elites.
 
@@ -191,6 +191,18 @@ Economy, Waaagh! thresholds and cooldowns, the Necron domain, Armour versus Armo
 - AMA 2: 2025-12-11 (Hong Kong time)
 
 Where a later official deep dive uses different wording, the AMA page puts the two lines side by side, with dates.
+
+## Patch 2 (2026-12-18)
+
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. The balance focus is Orks and Walker units. Walkers the note does not name are not added here.
+
+Orks. No new numbers. Beast Snagga Boyz: Thump Guns fixed for dealing more damage than intended against vehicles and structures; less HP; less Armour; more experience to reach veterancy. Squighog Riders, Stormboyz, Mega Nobz, Deff Dread, and Gorkanaut move the other way: more HP and damage, and for some a lower Requisition cost or a new Invulnerable Save. Squighog melee damage is increased against every target except structures. Wurrboy and Beast Snagga Hut cost more Requisition and Power. Gorgutz / Warboss, Shokk Rifle, was adjusted toward the tooltip: much less overall damage, more against vehicles and monsters, less against structures. That hero's Kustom Mega-Blasta does more overall damage and more against vehicles and structures.
+
+Space Marines. Redemptor Dreadnought is mixed: more HP, melee, two ranged weapons, and Heavy Flamer range, plus an Invulnerable Save and Armour of Contempt gained on a kill or a new veterancy level, but a higher Power cost. The Heavy Onslaught Gatling variant no longer moves too close on an attack order. Invictor Warsuit gains HP, melee damage, Twin Ironhail Autocannon damage, and Armour of Contempt on the same condition. Cyrus / Captain: shorter Instigator Bolt Rifle range and a longer Combi-Plasma cooldown. Necrons. Canoptek Wraiths: a smaller Invulnerable Save. Deathmarks: less ranged damage and higher accuracy. Adeptus Mechanicus. Kataphron Destroyers: a longer Flamer range. The Dominion map list is on [Skirmish and multiplayer](skirmish-multiplayer.md).
+
+The core-mechanic line above still keeps the Patch 1 limit: Translocation Science can teleport only inside a friendly Power Matrix. Patch 2 does not lift it. Last Stand separately says Necron teleportation was incorrectly restricted to the Power Matrix. That fix is for that mode, and it does not name this stratagem. Last Stand Wargear is on [Last Stand](last-stand.md).
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1 (2026-12-11)
 

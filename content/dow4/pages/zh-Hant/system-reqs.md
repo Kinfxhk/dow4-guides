@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: system-reqs
 title: 系統需求
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 # 系統需求
@@ -58,3 +58,9 @@ https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfi
 **【第三方／尚未確認】** 2026-12-10，Steam 玩家 H.R.A.W. 稱自己用 GTX 1070、Intel Core i5-6500、16GB 記憶體。沒有 Necrons 的對局，例如太空陸戰隊對獸人，可以穩定打完；戰役、遭遇戰或多人一旦 Necrons 在場，就會凍結或崩潰。作者把觸發收窄到自己所寫的 Canoptek-Fertigung、Animationsgalerie、Konvergenz der Herrschaft、Energie-Tegel，以及 Kanoptech-Spinne、Nekromant、Necron-Krieger、Skarabäen，並稱刻意避開後對局可以更久，甚至不崩潰。作者寫 Hotfix 1.0.5 同 12 月 8 日的 Steam 更新都沒有完全止住。把解析度降到最低、改視窗模式仍然會在那些觸發上崩潰。留言者 KodeMonkey 只指出這部電腦的處理器同顯示卡低於公開最低需求（GTX 1660）。作者其後回覆，其他派系的 3v3 可以打完，簡單的 1v1、Necrons 對太空陸戰隊卻可能幾分鐘內崩潰，甚至人還在基地、大規模戰鬥未開始也會。本站未實機覆核。不把避開那些建築或單位寫成解法，亦不把 1.0.6 標成 10 系已修復。
 
 來源：https://steamcommunity.com/app/2272360/discussions/0/574934781721168548/
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題。本站未實機覆核。穩定項只寫：修正 Necron 傳送著色器在某些顯示卡上可能令遊戲崩潰。沒有卡型號，沒有錯誤代碼，也沒有寫 d3d11: failed to create buffer 或 0x887A0005。上方 10 系與 GTX 1060 的回報不標成已修復。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472

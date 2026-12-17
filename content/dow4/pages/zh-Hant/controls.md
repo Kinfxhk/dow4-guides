@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: controls
 title: 操作與熱鍵
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # 操作與熱鍵
@@ -70,6 +70,23 @@ updated: 2026-12-11
 **【官方】** Steam 的 Launch Changelog（2026-12-01，香港時間）確認新增生產（建築、單位）、升級、研究與 Stratagem 熱鍵，並可用 Tab 鍵選擇單位。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社區公告時間是 2026-12-18 00:14:27（香港時間）。標題是 Patch 2，沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題。本站未實機覆核。下列是新增的設定選項，公告沒有寫成預設已開啟，也沒有改熱鍵、游標鎖定或控制組。
+
+- 單位被物體擋住時，可開關剪影。
+- 可調平移時的鏡頭加速度。
+- 點小地圖可瞬間移到該處，而不是平移過去。
+- 可鎖定小地圖旋轉。
+- 可關掉小地圖訊號音效。
+- Shouts/Radio、Guttural、Dialogue 可各自調音量。
+- 可選主選單播放哪個派系的音樂。
+- 視窗失焦時可靜音。
+
+設定裡另有可選的對局計時。那句在 [Skirmish 與多人](skirmish-multiplayer.md)。以上不是本頁下方社群回報的同一句。公告沒有寫雙螢幕、自訂標準熱鍵仍鎖在某幾個鍵，或數字鍵編隊疊加而非取代。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

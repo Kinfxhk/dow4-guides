@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Skirmish and multiplayer
@@ -134,6 +134,20 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 2 (2026-12-18)
+
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card, and /news/patch-2 returned 404. This site has not checked it in-game. Balance notes give no new numbers. Named unit directions are on [Factions](factions.md). The row-by-row table is on [Competitive PvP & Unit Changes](competitive.md).
+
+Maelstrom: the Victory Points required to win were reduced, so objective control is a more viable alternative to destroying the enemy base. Late-game objectives leave more time between the announcement and when they appear. Skirmish objective announcement timing was also changed. No new Victory Point number.
+
+Necron Dominion income was lower than intended, and is fixed, on Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, and Shattered Edifice (all 4 players), and on Scarred Land and Labyrinth of Steel (both 6 players). Income on Shattered Edifice (4 players) was also slightly reduced to align it with similar maps. That sentence ends with an asterisk the note does not explain. No new income numbers.
+
+The Join button could disappear when joining a lobby. That is fixed. Settings adds an optional match timer, and the note does not say it is already on. Also fixed: ability cooldowns that could last longer than intended; recruiting more than one Hero or C’tan Shard; the Ork Stratagem Dakka! Dakka! Dakka! not applying as described; Ork AI not recruiting Mekguns. No ability names, durations, or error codes.
+
+Last Stand fixes Necron teleportation that was incorrectly restricted to the Power Matrix. That sentence sits under Last Stand, does not name Translocation Science, and does not rewrite the Patch 1 destination limit on this page.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1 (2026-12-11)
 

@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Last Stand
@@ -53,6 +53,19 @@ https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-comman
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 2 (2026-12-18)
+
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card, and /news/patch-2 returned 404. This site has not checked it in-game.
+
+Under the Last Stand heading, the note fixes two kinds of issue. No new numbers.
+
+- Necron teleportation was incorrectly restricted to locations within the Power Matrix. That sentence does not name Translocation Science. It does not rewrite the Patch 1 rule that the stratagem can teleport only inside a friendly Power Matrix.
+- After a Hero died, these Wargear effects were not applied correctly: Technoarcheologist Threat Cogitation-Targeters and Blessed Phosphor Blaster; Warboss Armour of Brutal Kunnin', Follow Me Ladz!, and Super-Kustom Mega-Blasta; Captain Master-crafted Combi-Plasma. The note does not name a faction for Captain.
+
+The same six items are on [Commanders and equipment](commanders-equipment.md).
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1 (2026-12-11)
 

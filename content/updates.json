@@ -1,6 +1,110 @@
 {
   "entries": [
   {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "reference",
+    "slug": "official-updates",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "加入 Steam Patch 2（2026-12-18 00:14:27，香港時間）。沒有版本號。Deep Silver 第 1 頁沒有同題。",
+      "zh-Hans": "加入 Steam Patch 2（2026-12-18 00:14:27，香港时间）。没有版本号。Deep Silver 第 1 页没有同题。",
+      "en": "Added Steam Patch 2 (2026-12-18 00:14:27, Hong Kong time). No version number. Deep Silver page 1 has no matching card.",
+      "ja": "Steam の Patch 2（2026-12-18 00:14:27、香港時間）を加えた。バージョン番号はない。Deep Silver 1 頁に同題はない。",
+      "ko": "Steam Patch 2（2026-12-18 00:14:27, 홍콩 시간）를 넣었다. 버전 번호는 없다. Deep Silver 1페이지에 같은 제목은 없다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "modes",
+    "slug": "skirmish-multiplayer",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2：Maelstrom 獲勝所需勝利點下降，沒有新數字。Necron Dominion 若干地圖收入修正。Join 按鈕與可選計時。不改寫 Translocation Science。",
+      "zh-Hans": "Patch 2：Maelstrom 获胜所需胜利点下降，没有新数字。Necron Dominion 若干地图收入修正。Join 按钮与可选计时。不改写 Translocation Science。",
+      "en": "Patch 2: Maelstrom needs fewer Victory Points, with no new number. Necron Dominion income fixes on named maps. Join button and optional timer. Translocation Science is not rewritten.",
+      "ja": "Patch 2：Maelstrom の必要 Victory Points を減らした。新しい数値はない。指名された地図の Necron Dominion 収入を修正。Join と任意タイマー。Translocation Science は書き換えない。",
+      "ko": "Patch 2: Maelstrom 필요 Victory Points를 줄였다. 새 숫자는 없다. 적힌 맵의 Necron Dominion 수입을 고쳤다. Join과 선택 타이머. Translocation Science는 바꾸지 않는다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "modes",
+    "slug": "last-stand",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2：Last Stand 的 Necron 傳送限制是錯誤，已修正。不改寫遭遇戰的 Translocation Science。英雄死亡後六項 Wargear 已修正。",
+      "zh-Hans": "Patch 2：Last Stand 的 Necron 传送限制是错误，已修正。不改写遭遇战的 Translocation Science。英雄死亡后六项 Wargear 已修正。",
+      "en": "Patch 2: the Last Stand Necron teleport limit was incorrect and is fixed. Skirmish Translocation Science is not rewritten. Six Wargear effects after a Hero death are fixed.",
+      "ja": "Patch 2：Last Stand の Necron 転送制限は誤りで、修正された。スカーミッシュの Translocation Science は書き換えない。ヒーロー死亡後の Wargear 六件を修正。",
+      "ko": "Patch 2: Last Stand의 Necron 순간이동 제한은 잘못된 것이었고 고쳤다. 교전 Translocation Science는 바꾸지 않는다. 영웅 사망 뒤 Wargear 여섯 항목을 고쳤다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "reference",
+    "slug": "controls",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2 新增鏡頭、小地圖、剪影與音量選項。不是熱鍵重綁，也沒有寫成預設已開啟。",
+      "zh-Hans": "Patch 2 新增镜头、小地图、剪影与音量选项。不是热键重绑，也没有写成预设已开启。",
+      "en": "Patch 2 adds camera, minimap, silhouette, and volume options. Not a hotkey rebind, and not described as already on.",
+      "ja": "Patch 2 はカメラ、ミニマップ、シルエット、音量のオプションを追加。ホットキーの再割り当てではなく、既定オンとも書いていない。",
+      "ko": "Patch 2는 카메라, 미니맵, 실루엣, 음량 옵션을 추가한다. 단축키 재지정이 아니고, 기본으로 켜져 있다고 적지 않았다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "reference",
+    "slug": "army-painter",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2 為 Painter 加入超過 100 個 Space Marine 貼花，並列出 Astartes II 與其他戰團例子。第二份名單不是完整清單。",
+      "zh-Hans": "Patch 2 为 Painter 加入超过 100 个 Space Marine 贴花，并列出 Astartes II 与其他战团例子。第二份名单不是完整清单。",
+      "en": "Patch 2 adds over 100 Space Marine Painter decals and names Astartes II chapters plus other examples. The second list is not complete.",
+      "ja": "Patch 2 は Painter に Space Marine のデカールを 100 超追加。Astartes II と他チャプターの例を挙げる。二つ目は完全な一覧ではない。",
+      "ko": "Patch 2는 Painter에 Space Marine 데칼 100개 초과를 넣고, Astartes II와 다른 챕터 예를 든다. 두 번째 목록은 전체가 아니다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "reference",
+    "slug": "factions",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2 記錄 Orks、Walker 與其他具名單位的方向，沒有新數字。Translocation Science 的 Patch 1 限制仍在。",
+      "zh-Hans": "Patch 2 记录 Orks、Walker 与其他具名单位的方向，没有新数字。Translocation Science 的 Patch 1 限制仍在。",
+      "en": "Patch 2 records directions for named Ork, Walker, and other units. No new numbers. The Patch 1 Translocation Science limit stays.",
+      "ja": "Patch 2 は指名された Ork、Walker、その他ユニットの方向を記す。新しい数値はない。Patch 1 の Translocation Science 制限は残る。",
+      "ko": "Patch 2는 적힌 Ork, Walker, 그 밖 유닛의 방향을 적는다. 새 수치는 없다. Patch 1의 Translocation Science 제한은 남는다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "reference",
+    "slug": "system-reqs",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2 修正某些顯示卡上的 Necron 傳送著色器崩潰，沒有卡型號或錯誤代碼。10 系 d3d11 緩衝區回報不標成已修復。",
+      "zh-Hans": "Patch 2 修正某些显卡上的 Necron 传送着色器崩溃，没有卡型号或错误代码。10 系 d3d11 缓冲区回报不标成已修复。",
+      "en": "Patch 2 fixes a Necron teleportation-shader crash on certain graphics cards, with no model or error code. The 10-series d3d11 buffer reports stay unfixed.",
+      "ja": "Patch 2 は一部グラフィックカードの Necron 転送シェーダーのクラッシュを修正。型番もエラーコードもない。10 シリーズの d3d11 バッファ報告は未修正のまま。",
+      "ko": "Patch 2는 일부 그래픽 카드의 Necron 순간이동 셰이더 크래시를 고친다. 모델명도 오류 코드도 없다. 10 시리즈 d3d11 버퍼 제보는 수정됐다고 하지 않는다."
+    }
+  },
+  {
+    "at": "2026-12-18T00:17:00+08:00",
+    "category": "reference",
+    "slug": "commanders-equipment",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Patch 2：英雄死亡後六項 Last Stand Wargear 未正確生效，已修正。沒有數字，Captain 沒有派系名。",
+      "zh-Hans": "Patch 2：英雄死亡后六项 Last Stand Wargear 未正确生效，已修正。没有数字，Captain 没有阵营名。",
+      "en": "Patch 2: six Last Stand Wargear effects failed after a Hero death and are fixed. No numbers. Captain has no faction name.",
+      "ja": "Patch 2：ヒーロー死亡後に Last Stand の Wargear 六件が正しく効かず、修正。数値はない。Captain に勢力名はない。",
+      "ko": "Patch 2: 영웅 사망 뒤 Last Stand Wargear 여섯 항목이 제대로 적용되지 않았고, 고쳤다. 숫자는 없다. Captain의 진영명은 없다."
+    }
+  },
+  {
     "at": "2026-12-16T00:17:00+08:00",
     "category": "reference",
     "slug": "official-updates",

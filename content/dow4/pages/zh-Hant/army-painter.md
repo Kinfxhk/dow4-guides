@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: army-painter
 title: Army Painter
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Army Painter
@@ -10,6 +10,12 @@ updated: 2026-12-11
 > 標籤：**官方**／**第三方**／**尚未確認**。定義見 [資料標籤](badge-legend.md)。本站是非官方粉絲攻略，聲明見 [非官方粉絲攻略聲明](disclaimer.md)。
 
 塗裝工具（Army Painter）用來給四個派系上色。想先試配色，可玩免費展示版，再把作品帶進正式版。
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題。本站未實機覆核。Painter 新增超過 100 個 Space Marine 貼花。公告稱之為提早的聖誕禮物，並寫可以做出受即將上映的 Astartes II 章節啟發的塗裝：Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。另寫為一批其他戰團加了貼花，包括 Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes。第二份名單沒有寫成完整清單。沒有寫這些貼花能否用於戰役。較早深訪仍寫戰役不用玩家塗裝，本則沒有改那句。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## 哪裡可以用
 

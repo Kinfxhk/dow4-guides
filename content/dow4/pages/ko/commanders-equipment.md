@@ -2,7 +2,7 @@
 locale: ko
 slug: commanders-equipment
 title: 커맨더와 장비
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # 커맨더와 장비
@@ -94,6 +94,12 @@ Jan: 캠페인은 lore에 맞아야 합니다. 멀티, 스커미시, Last Stand�
 
 출처: https://www.reddit.com/r/dawnofwar/comments/1nvgm3z/dawn_of_war_iv_ama_the_developers_answer_your/
 https://www.reddit.com/r/dawnofwar/comments/1pjfbqq/dawn_of_war_4_second_developer_ama/
+
+## Patch 2（2026-12-18）
+
+**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목은 없다. 이 사이트는 실기 확인을 하지 않았다. Last Stand: 영웅이 죽은 뒤 다음 Wargear가 제대로 적용되지 않았고, 고쳤다. 숫자는 없다. Technoarcheologist: Threat Cogitation-Targeters, Blessed Phosphor Blaster. Warboss: Armour of Brutal Kunnin', Follow Me Ladz!, Super-Kustom Mega-Blasta. Captain: Master-crafted Combi-Plasma. Captain의 진영명은 없다. 이 여섯 항목은 Patch 1 피해 보너스 목록이 아니다. 같은 내용은 [라스트 스탠드（Last Stand）](last-stand.md) 에도 있다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

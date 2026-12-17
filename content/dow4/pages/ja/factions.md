@@ -2,7 +2,7 @@
 locale: ja
 slug: factions
 title: 勢力
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # 勢力
@@ -143,7 +143,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-warhammer-40-00
 - Tomb Citadel は、アップグレード可能な指揮と生産の中核です。
 - 多くの建物は Power Matrix 上にしか置けず、建物は Matrix を広げます。大きいほど Dominion が増えます。
 - 中終盤は転位で遅さを補います。Canoptek Spyders は地図のどこにでも Tomb Pylons を置けます。新しい Matrix であり、Tomb Citadel から来るユニットの転送先でもあります。
-- Stratagem Translocation Science は、最大5ユニットを見える位置へ送ります。Patch 1（2026-12-11、下の節）は、友軍 Power Matrix 内に限る制限を加える。この以前の深掘りは残す。
+- Stratagem Translocation Science は、最大5ユニットを見える位置へ送ります。Patch 1（2026-12-11、下の節）は、友軍 Power Matrix 内に限る制限を加える。この以前の深掘りは残す。Patch 2（2026-12-18、下の節）はこの制限を外さない。
 - Monolith の Eternity Gate は、予備隊の出口になり得ます。
 - Scarabs は安く、比較的速く、遠隔を近接で縛れます。Deathmarks は指揮官と精鋭を狙います。
 
@@ -191,6 +191,18 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 - AMA 2：2025-12-11（香港時間）
 
 後の公式深掘りで表現が違うときは、AMA のページが二つの言い方を日付つきで並べます。
+
+## Patch 2（2026-12-18）
+
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題はない。本サイトは実機未確認。バランスの焦点は Orks と Walker。書いていない Walker は足さない。
+
+Orks。新しい数値はない。Beast Snagga Boyz は、Thump Guns が車両と建造物に意図より高いダメージを与えていた問題を修正し、HP と Armour を下げ、ベテランに必要な経験を上げた。Squighog Riders、Stormboyz、Mega Nobz、Deff Dread、Gorkanaut は強化方向。HP とダメージ、一部は Requisition 低下か Invulnerable Save の追加。Squighog の近接強化は建造物を含まない。Wurrboy と Beast Snagga Hut は Requisition と Power のコストが上がった。Gorgutz / Warboss の Shokk Rifle はツールチップに合わせ、総ダメージを大きく下げ、車両とモンスターには上げ、建造物には下げた。同じ英雄の Kustom Mega-Blasta は総ダメージと、車両・建造物へのダメージを上げた。
+
+Space Marines。Redemptor Dreadnought は混合。HP、近接、二種の遠距離、Heavy Flamer の射程を上げ、Invulnerable Save と、撃破か新しいベテランで得る Armour of Contempt を追加するが、Power コストは上がる。Heavy Onslaught Gatling 型が攻撃命令で近づきすぎる問題も修正。Invictor Warsuit は HP、近接、Twin Ironhail Autocannon を上げ、同じ条件で Armour of Contempt を追加。Cyrus / Captain は Instigator Bolt Rifle の射程を短縮し、Combi-Plasma のクールダウンを延長。Necrons。Canoptek Wraiths は Invulnerable Save を低下。Deathmarks は遠距離ダメージを下げ、命中を上げた。Adeptus Mechanicus。Kataphron Destroyers は Flamer の射程を延長。地図の収入一覧は [Skirmish とマルチプレイ](skirmish-multiplayer.md)。
+
+上の中核メカニクスは Patch 1 の制限を残す。Translocation Science は友軍 Power Matrix 内にしか転送できない。Patch 2 はこの制限を外さない。Last Stand は別に、Necron のテレポートが Power Matrix 内へ誤って制限されていたと書く。それはそのモードの修正で、このストラタジェムの名前はない。Last Stand の Wargear は [Last Stand](last-stand.md)。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 

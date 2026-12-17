@@ -2,7 +2,7 @@
 locale: en
 slug: controls
 title: Controls and hotkeys
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Controls and hotkeys
@@ -70,6 +70,23 @@ updated: 2026-12-11
 **[Official]** The Steam Launch Changelog (2026-12-01, Hong Kong time) confirms new hotkeys for production (buildings and units), upgrades, research, and Stratagems, plus unit cycling with `Tab`.
 
 Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Patch 2 (2026-12-18)
+
+**[Official]** The Steam community announcement is timed 2026-12-18 00:14:27 (Hong Kong time). The title is Patch 2. No version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. These are new Settings options. The note does not say they are already on, and it does not rebind hotkeys, cursor lock, or control groups.
+
+- Toggle unit silhouettes when objects hide units.
+- Adjust camera acceleration while panning.
+- Move the camera instantly to a chosen minimap location, instead of panning.
+- Lock minimap rotation.
+- Disable minimap ping sounds.
+- Separate volume for Shouts/Radio, Guttural, and Dialogue.
+- Choose which faction's music theme plays in the main menu.
+- Mute game audio when the window is not in focus.
+
+Settings also has an optional in-game match timer. That line is on [Skirmish and multiplayer](skirmish-multiplayer.md). These lines are not the community notes lower on this page. The note does not mention a second monitor, Standard remap keys, or number-key groups appending instead of replacing.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1 (2026-12-11)
 

@@ -1,6 +1,267 @@
 {
   "entries": [
     {
+      "at": "2026-12-18T00:14:27+08:00",
+      "kind": "patch",
+      "title": "Warhammer 40,000: Dawn of War IV – Patch 2",
+      "gid": "1852363463730472",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1852363463730472",
+      "changes": [
+        {
+          "unit": "Beast Snagga Boyz",
+          "faction": "Orks",
+          "verdict": "nerf",
+          "summary": "Patch 2: fixed Thump Guns dealing more damage than intended against vehicles and structures. Reduced HP. Reduced Armour. Increased the experience required to reach veterancy. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Squighog Riders",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 2: increased HP. Increased melee damage against all targets except structures. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Stormboyz",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 2: reduced Requisition cost. Increased HP. Increased melee damage. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Mega Nobz",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 2: increased HP. Added an Invulnerable Save. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Deff Dread",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 2: increased HP. Increased melee damage. Reduced Requisition cost. Increased Big Shoota damage. Increased Kustom Mega-Blasta damage. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Gorkanaut",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 2: increased HP. Increased melee damage. Increased Mega Shoota ranged damage. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Wurrboy",
+          "faction": "Orks",
+          "verdict": "nerf",
+          "summary": "Patch 2: increased Requisition and Power costs. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Gorgutz / Warboss — Shokk Rifle",
+          "faction": "Orks",
+          "verdict": "mixed",
+          "summary": "Patch 2: adjusted the Shokk Rifle toward its tooltip. Significantly reduced overall damage. Increased damage against vehicles and monsters. Reduced damage against structures. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Gorgutz / Warboss — Kustom Mega-Blasta",
+          "faction": "Orks",
+          "verdict": "buff",
+          "summary": "Patch 2: increased overall damage. Increased damage against vehicles and structures. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Beast Snagga Hut",
+          "faction": "Orks",
+          "verdict": "nerf",
+          "summary": "Patch 2: increased Requisition and Power costs. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Redemptor Dreadnought",
+          "faction": "Space Marines",
+          "verdict": "mixed",
+          "summary": "Patch 2: increased HP, melee damage, Macro Plasma Incinerator ranged damage, Heavy Onslaught Gatling ranged damage, and Heavy Flamer range. Increased Power cost. Added an Invulnerable Save. Added Armour of Contempt, gained when killing an enemy unit or reaching a new veterancy level. Fixed the Heavy Onslaught Gatling variant moving too close on an attack order. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Invictor Warsuit",
+          "faction": "Space Marines",
+          "verdict": "buff",
+          "summary": "Patch 2: increased HP, melee damage, and Twin Ironhail Autocannon ranged damage. Added Armour of Contempt, gained when killing an enemy unit or reaching a new veterancy level. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Cyrus / Captain",
+          "faction": "Space Marines",
+          "verdict": "nerf",
+          "summary": "Patch 2: reduced Instigator Bolt Rifle range. Increased Combi-Plasma ability cooldown. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Canoptek Wraiths",
+          "faction": "Necrons",
+          "verdict": "nerf",
+          "summary": "Patch 2: reduced Invulnerable Save. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Deathmarks",
+          "faction": "Necrons",
+          "verdict": "mixed",
+          "summary": "Patch 2: reduced ranged damage. Increased accuracy. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Necron Dominion",
+          "faction": "Necrons",
+          "verdict": "mixed",
+          "summary": "Patch 2: fixed Dominion income that was lower than intended on Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, and Shattered Edifice (4 players), and on Scarred Land and Labyrinth of Steel (6 players). Slightly reduced income on Shattered Edifice (4 players) to align it with similar maps. The note ends that sentence with an asterisk and does not explain it. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Kataphron Destroyers",
+          "faction": "Adeptus Mechanicus",
+          "verdict": "buff",
+          "summary": "Patch 2: increased Flamer range. No new number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Maelstrom",
+          "faction": "All Factions",
+          "verdict": "mixed",
+          "summary": "Patch 2: reduced the Victory Points required to win, so objective control is a more viable alternative to destroying the enemy base. Late-game objectives leave more time between the announcement and when they appear. Skirmish objective announcement timing was improved. No new Victory Point number.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Necron teleportation shaders",
+          "faction": "Necrons",
+          "verdict": "unchanged",
+          "summary": "Patch 2: fixed shaders that could crash the game on certain graphics cards. No card model and no error code. Not the same text as the unconfirmed 10-series d3d11 buffer reports.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Ability cooldowns",
+          "faction": "All Factions",
+          "verdict": "unchanged",
+          "summary": "Patch 2: fixed several issues that could make ability cooldowns last longer than intended. No ability names and no durations.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Hero or C’tan Shard recruit cap",
+          "faction": "All Factions",
+          "verdict": "unchanged",
+          "summary": "Patch 2: fixed recruiting more than one Hero or C’tan Shard. No further names.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Dakka! Dakka! Dakka!",
+          "faction": "Orks",
+          "verdict": "unchanged",
+          "summary": "Patch 2: fixed the Ork Stratagem not applying its effects as described. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Ork AI Mekguns",
+          "faction": "Orks",
+          "verdict": "unchanged",
+          "summary": "Patch 2: fixed the Ork AI not recruiting Mekguns. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Last Stand Necron teleportation",
+          "faction": "Necrons",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed Necron teleportation that was incorrectly restricted to the Power Matrix. The note does not name Translocation Science and does not rewrite the Patch 1 stratagem rule. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Threat Cogitation-Targeters",
+          "faction": "Technoarcheologist (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Blessed Phosphor Blaster",
+          "faction": "Technoarcheologist (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Armour of Brutal Kunnin'",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Follow Me Ladz!",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Super-Kustom Mega-Blasta",
+          "faction": "Warboss (Last Stand)",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. Distinct from the Ork hero weapon buff on Gorgutz / Warboss. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        },
+        {
+          "unit": "Master-crafted Combi-Plasma",
+          "faction": "Captain (Last Stand; faction not named)",
+          "verdict": "unchanged",
+          "summary": "Patch 2 Last Stand: fixed a Wargear effect that was not applied correctly after the Hero died. The note does not name a faction for Captain. No new numbers.",
+          "source": "https://store.steampowered.com/news/app/2272360/view/1852363463730472"
+        }
+      ],
+      "highlights": {
+        "zh-Hant": [
+          "Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題卡片，/news/patch-2 回 404。今次監看的 Warhammer Community 列表沒有新增 Patch 2 網址。本站未實機覆核。",
+          "Painter 新增超過 100 個 Space Marine 貼花。公告稱之為提早的聖誕禮物，並寫可以做出受即將上映的 Astartes II 章節啟發的塗裝：Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。另寫為一批其他戰團加了貼花，包括 Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes。第二份名單沒有寫成完整清單。",
+          "平衡重點是 Orks 與 Walker 單位，沒有新數字。Beast Snagga Boyz：修正 Thump Guns 對載具與建築傷害高於原意；降低 HP；降低 Armour；提高達到精銳等級所需經驗。Squighog Riders：提高 HP；提高對建築以外所有目標的近戰傷害。Stormboyz：降低 Requisition 成本；提高 HP；提高近戰傷害。Mega Nobz：提高 HP；新增 Invulnerable Save。Deff Dread：提高 HP、近戰傷害、Big Shoota 與 Kustom Mega-Blasta 傷害，並降低 Requisition 成本。Gorkanaut：提高 HP、近戰傷害與 Mega Shoota 遠程傷害。Wurrboy 與 Beast Snagga Hut：提高 Requisition 與 Power 成本。Gorgutz / Warboss 的 Shokk Rifle 按提示調整：總傷害大幅降低，對載具與怪物提高，對建築降低。同一英雄的 Kustom Mega-Blasta：提高總傷害，以及對載具與建築的傷害。",
+          "Space Marines。Redemptor Dreadnought：提高 HP、近戰傷害、Macro Plasma Incinerator 與 Heavy Onslaught Gatling 的遠程傷害、Heavy Flamer 射程；提高 Power 成本；新增 Invulnerable Save；新增 Armour of Contempt，擊殺敵方單位或達到新精銳等級時獲得；修正 Heavy Onslaught Gatling 版本接到攻擊指令時走得太近。Invictor Warsuit：提高 HP、近戰傷害與 Twin Ironhail Autocannon 遠程傷害；同樣條件下新增 Armour of Contempt。Cyrus / Captain：縮短 Instigator Bolt Rifle 射程；加長 Combi-Plasma 技能冷卻。Necrons。Canoptek Wraiths：降低 Invulnerable Save。Deathmarks：降低遠程傷害，提高命中。Adeptus Mechanicus。Kataphron Destroyers：加長 Flamer 射程。以上都沒有新數字。",
+          "Necron Dominion 收入在下列地圖低於原意，已修正：Ruin’s Promise、Silent Desolation、Factory Assault、Machine District、Hivehold、Bad Zones、Cold Haven、Shattered Edifice（皆為 4 人），以及 Scarred Land、Labyrinth of Steel（皆為 6 人）。Shattered Edifice（4 人）的收入另被略為下調，以對齊相近地圖。該句結尾有一個星號，公告沒有解釋。沒有新的收入數字。",
+          "穩定：修正 Necron 傳送著色器在某些顯示卡上可能令遊戲崩潰。沒有寫卡型號，也沒有錯誤代碼。這不是未確認的 10 系 d3d11: failed to create buffer（0x887A0005）那句，那些回報不標成已修復。玩法：修正若干技能冷卻可能長過原意；修正可招募多於一名 Hero 或 C’tan Shard；修正 Ork 戰略 Dakka! Dakka! Dakka! 未按說明生效；修正 Ork AI 不招募 Mekguns。設定是新增選項，沒有寫成預設已開啟：單位被物體擋住時的剪影開關、平移時的鏡頭加速度、小地圖改為瞬間移鏡而非平移、鎖定小地圖旋轉、關掉小地圖訊號音效、Shouts/Radio、Guttural、Dialogue 各自的音量、主選單播放哪個派系的音樂、視窗失焦時靜音。多人：設定裡可選的對局計時；修正加入大廳時 Join 按鈕可能消失。Maelstrom：降低獲勝所需 Victory Points，讓控點比拆掉敵方基地更可行；後期目標在公布與出現之間留更多時間；Skirmish 的目標公布時機也調了。沒有新的分數。Last Stand：修正 Necron 傳送被錯誤限制在 Power Matrix 內。這句在 Last Stand 標題下，沒有寫 Translocation Science，也不改寫 Patch 1 對該戰略的目的地限制。英雄死亡後，下列 Wargear 效果沒有正確生效，已修正，沒有數字：Technoarcheologist 的 Threat Cogitation-Targeters、Blessed Phosphor Blaster；Warboss 的 Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta；Captain 的 Master-crafted Combi-Plasma。文末說很快會再談開發優先順序、即將推出的功能，以及 2027 的內容。沒有寫出那些功能的名字。"
+        ],
+        "zh-Hans": [
+          "Steam 社区公告于 2026-12-18 00:14:27（香港时间）发布 Patch 2。标题没有版本号。这次 Deep Silver 新闻第 1 页没有同题卡片，/news/patch-2 返回 404。这次监看的 Warhammer Community 列表没有新增 Patch 2 网址。本站未实机复核。",
+          "Painter 新增超过 100 个 Space Marine 贴花。公告称之为提早的圣诞礼物，并写可以做出受即将上映的 Astartes II 章节启发的涂装：Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。另写为一批其他战团加了贴花，包括 Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes。第二份名单没有写成完整清单。",
+          "平衡重点是 Orks 与 Walker 单位，没有新数字。Beast Snagga Boyz：修正 Thump Guns 对载具与建筑伤害高于原意；降低 HP；降低 Armour；提高达到精锐等级所需经验。Squighog Riders：提高 HP；提高对建筑以外所有目标的近战伤害。Stormboyz：降低 Requisition 成本；提高 HP；提高近战伤害。Mega Nobz：提高 HP；新增 Invulnerable Save。Deff Dread：提高 HP、近战伤害、Big Shoota 与 Kustom Mega-Blasta 伤害，并降低 Requisition 成本。Gorkanaut：提高 HP、近战伤害与 Mega Shoota 远程伤害。Wurrboy 与 Beast Snagga Hut：提高 Requisition 与 Power 成本。Gorgutz / Warboss 的 Shokk Rifle 按提示调整：总伤害大幅降低，对载具与怪物提高，对建筑降低。同一英雄的 Kustom Mega-Blasta：提高总伤害，以及对载具与建筑的伤害。",
+          "Space Marines。Redemptor Dreadnought：提高 HP、近战伤害、Macro Plasma Incinerator 与 Heavy Onslaught Gatling 的远程伤害、Heavy Flamer 射程；提高 Power 成本；新增 Invulnerable Save；新增 Armour of Contempt，击杀敌方单位或达到新精锐等级时获得；修正 Heavy Onslaught Gatling 版本接到攻击指令时走得太近。Invictor Warsuit：提高 HP、近战伤害与 Twin Ironhail Autocannon 远程伤害；同样条件下新增 Armour of Contempt。Cyrus / Captain：缩短 Instigator Bolt Rifle 射程；加长 Combi-Plasma 技能冷却。Necrons。Canoptek Wraiths：降低 Invulnerable Save。Deathmarks：降低远程伤害，提高命中。Adeptus Mechanicus。Kataphron Destroyers：加长 Flamer 射程。以上都没有新数字。",
+          "Necron Dominion 收入在下列地图低于原意，已修正：Ruin’s Promise、Silent Desolation、Factory Assault、Machine District、Hivehold、Bad Zones、Cold Haven、Shattered Edifice（皆为 4 人），以及 Scarred Land、Labyrinth of Steel（皆为 6 人）。Shattered Edifice（4 人）的收入另被略为下调，以对齐相近地图。该句结尾有一个星号，公告没有解释。没有新的收入数字。",
+          "稳定：修正 Necron 传送着色器在某些显卡上可能令游戏崩溃。没有写卡型号，也没有错误代码。这不是未确认的 10 系 d3d11: failed to create buffer（0x887A0005）那句，那些回报不标成已修复。玩法：修正若干技能冷却可能长过原意；修正可招募多于一名 Hero 或 C’tan Shard；修正 Ork 战略 Dakka! Dakka! Dakka! 未按说明生效；修正 Ork AI 不招募 Mekguns。设置是新增选项，没有写成预设已开启：单位被物体挡住时的剪影开关、平移时的镜头加速度、小地图改为瞬间移镜而非平移、锁定小地图旋转、关掉小地图信号音效、Shouts/Radio、Guttural、Dialogue 各自的音量、主菜单播放哪个阵营的音乐、窗口失焦时静音。多人：设置里可选的对局计时；修正加入大厅时 Join 按钮可能消失。Maelstrom：降低获胜所需 Victory Points，让控点比拆掉敌方基地更可行；后期目标在公布与出现之间留更多时间；Skirmish 的目标公布时机也调了。没有新的分数。Last Stand：修正 Necron 传送被错误限制在 Power Matrix 内。这句在 Last Stand 标题下，没有写 Translocation Science，也不改写 Patch 1 对该战略的目的地限制。英雄死亡后，下列 Wargear 效果没有正确生效，已修正，没有数字：Technoarcheologist 的 Threat Cogitation-Targeters、Blessed Phosphor Blaster；Warboss 的 Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta；Captain 的 Master-crafted Combi-Plasma。文末说很快会再谈开发优先顺序、即将推出的功能，以及 2027 的内容。没有写出那些功能的名字。"
+        ],
+        "en": [
+          "The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card, and /news/patch-2 returned 404. The watched Warhammer Community list added no Patch 2 URL. This site has not checked the note in-game.",
+          "Painter: over 100 new Space Marine decals. The note calls them an early Christmas present and says players can make army designs inspired by chapters in the upcoming animation Astartes II: Retributors, Blood Angels, Scythes of the Emperor, Sons of Medusa, and Mortifactors. It also adds decals for a host of additional Chapters, including Carcharodons, Raptors, Flesh Tearers, Black Dragons, and Iron Snakes. That second list is not written as complete.",
+          "Balance focus is Orks and Walker units. No new numbers. Beast Snagga Boyz: Thump Guns fixed for dealing more damage than intended against vehicles and structures; HP reduced; Armour reduced; more experience required for veterancy. Squighog Riders: more HP; more melee damage against all targets except structures. Stormboyz: lower Requisition cost; more HP; more melee damage. Mega Nobz: more HP; an Invulnerable Save was added. Deff Dread: more HP; more melee damage; lower Requisition cost; more Big Shoota damage; more Kustom Mega-Blasta damage. Gorkanaut: more HP; more melee damage; more Mega Shoota ranged damage. Wurrboy and Beast Snagga Hut: higher Requisition and Power costs. Gorgutz / Warboss, Shokk Rifle, adjusted toward the tooltip: overall damage significantly reduced, more against vehicles and monsters, less against structures. That hero's Kustom Mega-Blasta: more overall damage, and more against vehicles and structures.",
+          "Space Marines. Redemptor Dreadnought: more HP, melee damage, Macro Plasma Incinerator ranged damage, Heavy Onslaught Gatling ranged damage, and Heavy Flamer range; higher Power cost; an Invulnerable Save; Armour of Contempt, gained when killing an enemy unit or reaching a new veterancy level; the Heavy Onslaught Gatling variant no longer moves too close on an attack order. Invictor Warsuit: more HP, melee damage, and Twin Ironhail Autocannon ranged damage; Armour of Contempt on the same condition. Cyrus / Captain: shorter Instigator Bolt Rifle range; longer Combi-Plasma ability cooldown. Necrons. Canoptek Wraiths: Invulnerable Save reduced. Deathmarks: less ranged damage and higher accuracy. Adeptus Mechanicus. Kataphron Destroyers: longer Flamer range. No new numbers on any of these.",
+          "Necron Dominion income was lower than intended, and is fixed, on Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, and Shattered Edifice (all 4 players), and on Scarred Land and Labyrinth of Steel (both 6 players). Income on Shattered Edifice (4 players) was also slightly reduced to align it with similar maps. That sentence ends with an asterisk the note does not explain. No new income numbers.",
+          "Stability: fixed Necron teleportation shaders that could crash the game on certain graphics cards. No card model and no error code. This is not the unconfirmed 10-series text d3d11: failed to create buffer (0x887A0005), and those reports are not marked fixed. Gameplay: fixed ability cooldowns that could last longer than intended; recruiting more than one Hero or C’tan Shard; the Ork Stratagem Dakka! Dakka! Dakka! not applying as described; Ork AI not recruiting Mekguns. New settings options, not described as already on: unit silhouettes when objects hide units; camera acceleration while panning; an instant minimap camera move instead of a pan; lock minimap rotation; disable minimap ping sounds; separate volume for Shouts/Radio, Guttural, and Dialogue; which faction theme plays in the main menu; mute when the window is unfocused. Multiplayer: an optional match timer in Settings; the Join button could disappear when joining a lobby, now fixed. Maelstrom: fewer Victory Points required to win, so objective control is a more viable alternative to destroying the enemy base; late-game objectives leave more time between the announcement and when they appear; Skirmish objective announcements were retimed. No new Victory Point number. Last Stand: Necron teleportation was incorrectly restricted to the Power Matrix, and that is fixed. The sentence sits under Last Stand, does not name Translocation Science, and does not rewrite the Patch 1 stratagem rule. After a Hero died, these Wargear effects were not applied correctly and are fixed, with no numbers: Technoarcheologist Threat Cogitation-Targeters and Blessed Phosphor Blaster; Warboss Armour of Brutal Kunnin', Follow Me Ladz!, and Super-Kustom Mega-Blasta; Captain Master-crafted Combi-Plasma. The note says more on development priorities, upcoming features, and 2027 will be shared soon. It does not name those features."
+        ],
+        "ja": [
+          "Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題のカードはなく、/news/patch-2 は 404。今回監視した Warhammer Community の一覧に Patch 2 の URL は増えていない。本サイトは実機未確認。",
+          "Painter に Space Marine のデカールが 100 を超えて追加された。告知は早いクリスマスの贈り物と呼び、公開予定のアニメ Astartes II のチャプターに着想した部隊デザインを作れると書く。Retributors、Blood Angels、Scythes of the Emperor、Sons of Medusa、Mortifactors。ほかの多くのチャプター向けデカールも加え、例として Carcharodons、Raptors、Flesh Tearers、Black Dragons、Iron Snakes を挙げる。二つ目の一覧は完全なリストとしては書いていない。",
+          "バランスの焦点は Orks と Walker ユニット。新しい数値はない。Beast Snagga Boyz：Thump Guns が車両と建造物に意図より高いダメージを与えていた問題を修正。HP 低下、Armour 低下、ベテラン到達に必要な経験が増加。Squighog Riders：HP 増加。建造物以外の全対象への近接ダメージ増加。Stormboyz：Requisition コスト低下、HP 増加、近接ダメージ増加。Mega Nobz：HP 増加、Invulnerable Save を追加。Deff Dread：HP、近接、Big Shoota、Kustom Mega-Blasta のダメージを上げ、Requisition コストを下げた。Gorkanaut：HP、近接、Mega Shoota の遠距離ダメージを上げた。Wurrboy と Beast Snagga Hut：Requisition と Power のコストを上げた。Gorgutz / Warboss の Shokk Rifle はツールチップに合わせた。総ダメージを大きく下げ、車両とモンスターには上げ、建造物には下げた。同じ英雄の Kustom Mega-Blasta は総ダメージと、車両・建造物へのダメージを上げた。",
+          "Space Marines。Redemptor Dreadnought：HP、近接、Macro Plasma Incinerator と Heavy Onslaught Gatling の遠距離、Heavy Flamer の射程を上げ、Power コストを上げ、Invulnerable Save を追加。Armour of Contempt は敵ユニット撃破か新しいベテラン到達で得る。Heavy Onslaught Gatling 型が攻撃命令で近づきすぎる問題を修正。Invictor Warsuit：HP、近接、Twin Ironhail Autocannon の遠距離を上げ、同じ条件で Armour of Contempt を追加。Cyrus / Captain：Instigator Bolt Rifle の射程を短縮し、Combi-Plasma のクールダウンを延長。Necrons。Canoptek Wraiths は Invulnerable Save を低下。Deathmarks は遠距離ダメージを下げ、命中を上げた。Adeptus Mechanicus。Kataphron Destroyers は Flamer の射程を延長。いずれも新しい数値はない。",
+          "Necron Dominion の収入が意図より低かった地図を修正。Ruin’s Promise、Silent Desolation、Factory Assault、Machine District、Hivehold、Bad Zones、Cold Haven、Shattered Edifice（いずれも 4 人）、Scarred Land と Labyrinth of Steel（いずれも 6 人）。Shattered Edifice（4 人）の収入は、似た地図に揃えるため少し下げた。その文末に注釈の星があり、告知は説明していない。新しい収入の数値はない。",
+          "安定性：一部グラフィックカードでクラッシュし得た Necron のテレポート用シェーダーを修正。型番もエラーコードもない。未確認の 10 シリーズの d3d11: failed to create buffer（0x887A0005）とは同じ文ではない。そちらの報告は修正済みにしない。ゲームプレイ：意図より長くなり得たアビリティのクールダウン、Hero または C’tan Shard を複数雇えた問題、Ork のストラタジェム Dakka! Dakka! Dakka! が説明どおり効かない問題、Ork AI が Mekguns を雇わない問題を修正。設定は追加オプションで、既定でオンとは書いていない。遮蔽時のユニットシルエット、パン時のカメラ加速度、ミニマップでパンではなく瞬間移動、ミニマップ回転のロック、ミニマップのピン音を切る、Shouts/Radio と Guttural と Dialogue の個別音量、メインメニューの勢力テーマ、ウィンドウが非フォーカスのとき無音。マルチ：設定の任意マッチタイマー。ロビー参加時に Join ボタンが消える問題を修正。Maelstrom：勝利に必要な Victory Points を減らし、敵拠点破壊以外に目標支配でも勝ちやすくした。終盤は告知から出現までの時間を長くした。Skirmish の目標告知タイミングも調整。新しい点数はない。Last Stand：Necron のテレポートが Power Matrix 内に誤って制限されていた問題を修正。この文は Last Stand の見出しの下にあり、Translocation Science とは書かず、Patch 1 のそのストラタジェムの転送先制限は書き換えない。ヒーロー死亡後に正しく適用されていなかった Wargear を修正。数値はない。Technoarcheologist の Threat Cogitation-Targeters と Blessed Phosphor Blaster。Warboss の Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain の Master-crafted Combi-Plasma。開発優先度、今後の機能、2027 年の内容は近いうちに共有するとある。機能の名前はない。"
+        ],
+        "ko": [
+          "Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목 카드는 없고, /news/patch-2 는 404다. 이번에 감시한 Warhammer Community 목록에 Patch 2 URL은 늘지 않았다. 이 사이트는 실기 확인을 하지 않았다.",
+          "Painter에 Space Marine 데칼이 100개를 넘어 추가됐다. 공지는 이른 크리스마스 선물이라고 하고, 곧 공개될 애니메이션 Astartes II의 챕터에서 영감을 받은 군대 도색을 만들 수 있다고 한다. Retributors, Blood Angels, Scythes of the Emperor, Sons of Medusa, Mortifactors. 다른 여러 챕터용 데칼도 넣었고, 예로 Carcharodons, Raptors, Flesh Tearers, Black Dragons, Iron Snakes를 든다. 두 번째 목록은 전체 목록으로 적히지 않았다.",
+          "밸런스 초점은 Orks와 Walker 유닛이다. 새 수치는 없다. Beast Snagga Boyz: Thump Guns가 차량과 건물에 의도보다 높은 피해를 주던 문제를 고쳤다. HP 감소, Armour 감소, 베테랑에 필요한 경험 증가. Squighog Riders: HP 증가, 건물을 뺀 모든 대상에 대한 근접 피해 증가. Stormboyz: Requisition 비용 감소, HP 증가, 근접 피해 증가. Mega Nobz: HP 증가, Invulnerable Save 추가. Deff Dread: HP, 근접, Big Shoota, Kustom Mega-Blasta 피해 증가, Requisition 비용 감소. Gorkanaut: HP, 근접, Mega Shoota 원거리 피해 증가. Wurrboy와 Beast Snagga Hut: Requisition과 Power 비용 증가. Gorgutz / Warboss의 Shokk Rifle은 툴팁에 맞췄다. 전체 피해는 크게 줄고, 차량과 괴물에는 늘고, 건물에는 줄었다. 같은 영웅의 Kustom Mega-Blasta는 전체 피해와 차량·건물 피해가 늘었다.",
+          "Space Marines. Redemptor Dreadnought: HP, 근접, Macro Plasma Incinerator와 Heavy Onslaught Gatling 원거리, Heavy Flamer 사거리 증가, Power 비용 증가, Invulnerable Save 추가. Armour of Contempt는 적 유닛을 처치하거나 새 베테랑에 도달하면 얻는다. Heavy Onslaught Gatling 변형이 공격 명령에 너무 가까이 가던 문제를 고쳤다. Invictor Warsuit: HP, 근접, Twin Ironhail Autocannon 원거리 증가, 같은 조건의 Armour of Contempt. Cyrus / Captain: Instigator Bolt Rifle 사거리 감소, Combi-Plasma 재사용 대기시간 증가. Necrons. Canoptek Wraiths는 Invulnerable Save 감소. Deathmarks는 원거리 피해 감소, 명중 증가. Adeptus Mechanicus. Kataphron Destroyers는 Flamer 사거리 증가. 모두 새 수치는 없다.",
+          "Necron Dominion 수입이 의도보다 낮던 맵을 고쳤다. Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, Shattered Edifice（모두 4인）, Scarred Land와 Labyrinth of Steel（모두 6인）. Shattered Edifice（4인） 수입은 비슷한 맵에 맞추려고 조금 낮췄다. 그 문장 끝에 별표가 있고, 공지는 설명하지 않는다. 새 수입 수치는 없다.",
+          "안정성: 일부 그래픽 카드에서 크래시를 일으킬 수 있던 Necron 순간이동 셰이더를 고쳤다. 카드 모델명도 오류 코드도 없다. 미확인 10 시리즈의 d3d11: failed to create buffer（0x887A0005）와 같은 문장이 아니다. 그 제보는 수정됐다고 표시하지 않는다. 플레이: 의도보다 길어질 수 있던 스킬 재사용 대기, Hero 또는 C’tan Shard를 둘 이상 고용하던 문제, Ork 스트라타젬 Dakka! Dakka! Dakka!가 설명대로 적용되지 않던 문제, Ork AI가 Mekguns를 고용하지 않던 문제를 고쳤다. 설정은 추가 옵션이며 기본으로 켜져 있다고 적지 않았다. 가릴 때 유닛 실루엣, 패닝 시 카메라 가속, 미니맵에서 패닝 대신 즉시 이동, 미니맵 회전 잠금, 미니맵 핑 소리 끄기, Shouts/Radio·Guttural·Dialogue 개별 음량, 메인 메뉴 진영 테마, 창이 포커스를 잃으면 음소거. 멀티: 설정의 선택 경기 타이머. 로비에 들어갈 때 Join 버튼이 사라질 수 있던 문제를 고쳤다. Maelstrom: 승리에 필요한 Victory Points를 줄여, 적 기지를 부수는 대신 목표 점유로도 이기기 쉽게 했다. 후반에는 공지와 등장 사이 시간을 늘렸다. Skirmish 목표 공지 시점도 조정했다. 새 점수는 없다. Last Stand: Necron 순간이동이 Power Matrix 안으로 잘못 제한되던 문제를 고쳤다. 이 문장은 Last Stand 제목 아래이고, Translocation Science를 적지 않으며, Patch 1의 그 스트라타젬 목적지 제한을 바꾸지 않는다. 영웅이 죽은 뒤 제대로 적용되지 않던 Wargear를 고쳤다. 수치는 없다. Technoarcheologist의 Threat Cogitation-Targeters, Blessed Phosphor Blaster. Warboss의 Armour of Brutal Kunnin', Follow Me Ladz!, Super-Kustom Mega-Blasta. Captain의 Master-crafted Combi-Plasma. 개발 우선순위, 다가올 기능, 2027년 내용은 곧 공유한다고 했다. 기능 이름은 없다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-15T00:00:00+08:00",
       "at_precision": "date",
       "kind": "announcement",

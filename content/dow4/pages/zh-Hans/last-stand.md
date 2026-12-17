@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: last-stand
 title: Last Stand（背水一战）
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 # Last Stand（背水一战）
@@ -53,6 +53,19 @@ https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-comman
 
 来源：https://store.steampowered.com/news/app/2272360/view/1851095567573026
 https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
+
+## Patch 2（2026-12-18）
+
+**【官方】** Steam 社区公告于 2026-12-18 00:14:27（香港时间）发布 Patch 2。标题没有版本号。这次 Deep Silver 新闻第 1 页没有同题卡片，/news/patch-2 返回 404。本站未实机复核。
+
+Last Stand 标题下有两类修正，没有新数字。
+
+- Necron 传送被错误限制在 Power Matrix 内，已修正。这句没有写 Translocation Science，也不改写 Patch 1 对该战略的目的地限制。
+- 英雄死亡后，下列 Wargear 效果没有正确生效，已修正。Technoarcheologist：Threat Cogitation-Targeters、Blessed Phosphor Blaster。Warboss：Armour of Brutal Kunnin'、Follow Me Ladz!、Super-Kustom Mega-Blasta。Captain：Master-crafted Combi-Plasma。公告没有为 Captain 写阵营。
+
+装备页亦记这六项：[指挥官与装备](commanders-equipment.md)。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
 
 ## Patch 1（2026-12-11）
 
