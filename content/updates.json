@@ -41,7 +41,7 @@
   },
   {
     "at": "2026-12-18T00:17:00+08:00",
-    "category": "reference",
+    "category": "play",
     "slug": "controls",
     "scope": "page",
     "note": {
@@ -54,7 +54,7 @@
   },
   {
     "at": "2026-12-18T00:17:00+08:00",
-    "category": "reference",
+    "category": "modes",
     "slug": "army-painter",
     "scope": "page",
     "note": {
@@ -67,7 +67,7 @@
   },
   {
     "at": "2026-12-18T00:17:00+08:00",
-    "category": "reference",
+    "category": "factions",
     "slug": "factions",
     "scope": "page",
     "note": {
@@ -93,7 +93,7 @@
   },
   {
     "at": "2026-12-18T00:17:00+08:00",
-    "category": "reference",
+    "category": "factions",
     "slug": "commanders-equipment",
     "scope": "page",
     "note": {
