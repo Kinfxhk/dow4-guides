@@ -73,7 +73,7 @@ Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
 ## Patch 2 (2026-12-18)
 
-**[Official]** The Steam community announcement is timed 2026-12-18 00:14:27 (Hong Kong time). The title is Patch 2. No version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. These are new Settings options. The note does not say they are already on, and it does not rebind hotkeys, cursor lock, or control groups.
+**[Official]** The Steam community announcement is timed 2026-12-18 00:14:27 (Hong Kong time). The title is Patch 2. No version number. Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. This site has not checked it in-game. These are new Settings options. The note does not say they are already on, and it does not rebind hotkeys, cursor lock, or control groups.
 
 - Toggle unit silhouettes when objects hide units.
 - Adjust camera acceleration while panning.
@@ -87,6 +87,7 @@ Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 Settings also has an optional in-game match timer. That line is on [Skirmish and multiplayer](skirmish-multiplayer.md). These lines are not the community notes lower on this page. The note does not mention a second monitor, Standard remap keys, or number-key groups appending instead of replacing.
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1 (2026-12-11)
 

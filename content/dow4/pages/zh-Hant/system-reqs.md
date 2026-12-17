@@ -61,6 +61,7 @@ https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfi
 
 ## Patch 2（2026-12-18）
 
-**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題。本站未實機覆核。穩定項只寫：修正 Necron 傳送著色器在某些顯示卡上可能令遊戲崩潰。沒有卡型號，沒有錯誤代碼，也沒有寫 d3d11: failed to create buffer 或 0x887A0005。上方 10 系與 GTX 1060 的回報不標成已修復。
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。Deep Silver 美國英文新聞第 1 頁現有 Patch 2，卡片日期印 12/17/2026，沒有鐘點。文件標題是 Dawn of War IV (US) - Patch 2。正文沒有版本號。本站未實機覆核。穩定項只寫：修正 Necron 傳送著色器在某些顯示卡上可能令遊戲崩潰。沒有卡型號，沒有錯誤代碼，也沒有寫 d3d11: failed to create buffer 或 0x887A0005。上方 10 系與 GTX 1060 的回報不標成已修復。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2

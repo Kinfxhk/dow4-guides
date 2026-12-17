@@ -61,6 +61,7 @@ https://playersupport.plaion.com/en/support/solutions/articles/10000027194-hotfi
 
 ## Patch 2（2026-12-18）
 
-**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題はない。本サイトは実機未確認。安定性の文は一つだけ。一部グラフィックカードでクラッシュし得た Necron のテレポート用シェーダーを修正した。型番もエラーコードもなく、d3d11: failed to create buffer も 0x887A0005 も書いていない。上の 10 シリーズと GTX 1060 の報告は修正済みにしない。
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。Deep Silver の米国英語ニュース 1 頁に Patch 2 がある。カードの日付は 12/17/2026 で、時刻はない。文書タイトルは Dawn of War IV (US) - Patch 2。本文にバージョン番号はない。本サイトは実機未確認。安定性の文は一つだけ。一部グラフィックカードでクラッシュし得た Necron のテレポート用シェーダーを修正した。型番もエラーコードもなく、d3d11: failed to create buffer も 0x887A0005 も書いていない。上の 10 シリーズと GTX 1060 の報告は修正済みにしない。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2

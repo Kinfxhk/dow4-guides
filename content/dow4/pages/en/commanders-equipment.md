@@ -72,9 +72,10 @@ https://dow4.wiki/guides/campaign-guide/
 
 ## Patch 2 (2026-12-18)
 
-**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card. This site has not checked it in-game. Last Stand: after a Hero died, these Wargear effects were not applied correctly and are fixed. No numbers. Technoarcheologist: Threat Cogitation-Targeters and Blessed Phosphor Blaster. Warboss: Armour of Brutal Kunnin', Follow Me Ladz!, and Super-Kustom Mega-Blasta. Captain: Master-crafted Combi-Plasma. The note does not name a faction for Captain. These six items are not the Patch 1 damage-bonus list. See also [Last Stand](last-stand.md).
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. This site has not checked it in-game. Last Stand: after a Hero died, these Wargear effects were not applied correctly and are fixed. No numbers. Technoarcheologist: Threat Cogitation-Targeters and Blessed Phosphor Blaster. Warboss: Armour of Brutal Kunnin', Follow Me Ladz!, and Super-Kustom Mega-Blasta. Captain: Master-crafted Combi-Plasma. The note does not name a faction for Captain. These six items are not the Patch 1 damage-bonus list. See also [Last Stand](last-stand.md).
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1 (2026-12-11)
 

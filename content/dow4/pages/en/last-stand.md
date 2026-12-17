@@ -56,7 +56,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## Patch 2 (2026-12-18)
 
-**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver news page 1 on this pass has no matching card, and /news/patch-2 returned 404. This site has not checked it in-game.
+**[Official]** The Steam community announcement at 2026-12-18 00:14:27 (Hong Kong time) publishes Patch 2. The title prints no version number. Deep Silver's US English news page 1 now lists Patch 2. The card prints 12/17/2026 and no clock. The document title is Dawn of War IV (US) - Patch 2. The body prints no version number. This site has not checked it in-game.
 
 Under the Last Stand heading, the note fixes two kinds of issue. No new numbers.
 
@@ -66,6 +66,7 @@ Under the Last Stand heading, the note fixes two kinds of issue. No new numbers.
 The same six items are on [Commanders and equipment](commanders-equipment.md).
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1 (2026-12-11)
 

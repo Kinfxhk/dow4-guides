@@ -194,7 +194,7 @@ https://www.ign.com/articles/the-big-warhammer-40000-dawn-of-war-iv-interview-ye
 
 ## Patch 2（2026-12-18）
 
-**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。今次 Deep Silver 新聞第 1 頁沒有同題。本站未實機覆核。平衡重點是 Orks 與 Walker 單位。沒有寫到的 Walker 不補。
+**【官方】** Steam 社區公告於 2026-12-18 00:14:27（香港時間）發布 Patch 2。標題沒有版本號。Deep Silver 美國英文新聞第 1 頁現有 Patch 2，卡片日期印 12/17/2026，沒有鐘點。文件標題是 Dawn of War IV (US) - Patch 2。正文沒有版本號。本站未實機覆核。平衡重點是 Orks 與 Walker 單位。沒有寫到的 Walker 不補。
 
 Orks，沒有新數字。Beast Snagga Boyz：修正 Thump Guns 對載具與建築傷害高於原意，降低 HP 與 Armour，提高精銳所需經驗。Squighog Riders、Stormboyz、Mega Nobz、Deff Dread、Gorkanaut 是加強方向：HP、傷害，部分再加降低 Requisition 或新增 Invulnerable Save；Squighog 的近戰加強不含建築。Wurrboy 與 Beast Snagga Hut 提高 Requisition 與 Power 成本。Gorgutz / Warboss 的 Shokk Rifle 按提示調整，總傷害大幅降低，對載具與怪物提高，對建築降低。同一英雄的 Kustom Mega-Blasta 提高總傷害，以及對載具與建築的傷害。
 
@@ -203,6 +203,7 @@ Space Marines。Redemptor Dreadnought 是混合：HP、近戰與兩種遠程傷�
 上方核心機制仍保留 Patch 1：Translocation Science 只能傳到友方 Power Matrix 內。Patch 2 沒有取消這項限制。Last Stand 另寫 Necron 傳送被錯誤限制在 Power Matrix，那是該模式的修正，沒有寫這個戰略的名字。Last Stand 的 Wargear 在 [Last Stand（背水一戰）](last-stand.md)。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

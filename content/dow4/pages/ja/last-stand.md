@@ -56,7 +56,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## Patch 2（2026-12-18）
 
-**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題のカードはなく、/news/patch-2 は 404。本サイトは実機未確認。
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。Deep Silver の米国英語ニュース 1 頁に Patch 2 がある。カードの日付は 12/17/2026 で、時刻はない。文書タイトルは Dawn of War IV (US) - Patch 2。本文にバージョン番号はない。本サイトは実機未確認。
 
 Last Stand の見出しの下に二種類の修正がある。新しい数値はない。
 
@@ -66,6 +66,7 @@ Last Stand の見出しの下に二種類の修正がある。新しい数値は
 同じ六件は [指揮官と装備](commanders-equipment.md) にもある。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

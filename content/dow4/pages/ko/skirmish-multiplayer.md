@@ -141,17 +141,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## Patch 2（2026-12-18）
 
-**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. 이번 Deep Silver 뉴스 1페이지에 같은 제목은 없고, /news/patch-2 는 404다. 이 사이트는 실기 확인을 하지 않았다. 밸런스에 새 수치는 없다. 적힌 유닛의 방향은 [진영](factions.md), 줄별 표는 [경쟁 PvP와 유닛 변경](competitive.md) 에 있다.
+**【공식】** Steam 커뮤니티 공지가 2026-12-18 00:14:27（홍콩 시간）에 Patch 2를 올렸다. 제목에 버전 번호는 없다. Deep Silver 미국 영어 뉴스 1페이지에 Patch 2가 있다. 카드 날짜는 12/17/2026이고 시각은 없다. 문서 제목은 Dawn of War IV (US) - Patch 2다. 본문에 버전 번호는 없다. 이 사이트는 실기 확인을 하지 않았다. 밸런스에 새 수치는 없다. 적힌 유닛의 방향은 [진영](factions.md), 줄별 표는 [경쟁 PvP와 유닛 변경](competitive.md) 에 있다.
 
 Maelstrom: 승리에 필요한 Victory Points를 줄여, 적 기지를 부수는 대신 목표 점유로도 이기기 쉽게 했다. 후반에는 공지와 등장 사이 시간을 늘렸다. Skirmish 목표 공지 시점도 조정했다. 새 점수는 없다.
 
-Necron Dominion 수입이 의도보다 낮던 맵을 고쳤다. Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, Shattered Edifice（모두 4인）, Scarred Land와 Labyrinth of Steel（모두 6인）. Shattered Edifice（4인）는 비슷한 맵에 맞추려고 조금 낮췄다. 문장 끝의 별표는 설명이 없다. 새 수입 수치는 없다.
+Necron Dominion 수입이 의도보다 낮던 맵을 고쳤다. Ruin’s Promise, Silent Desolation, Factory Assault, Machine District, Hivehold, Bad Zones, Cold Haven, Shattered Edifice（모두 4인）, Scarred Land와 Labyrinth of Steel（모두 6인）. Shattered Edifice（4인）는 비슷한 맵에 맞추려고 조금 낮췄다. Steam 공지는 그 문장 끝을 별표로 끝내고 설명하지 않는다. Deep Silver의 같은 문장에는 이 별표가 없다. 새 수입 수치는 없다.
 
 로비에 들어갈 때 Join 버튼이 사라질 수 있던 문제를 고쳤다. 설정에 선택 경기 타이머를 넣었다. 기본으로 켜져 있다고 적지 않았다. 의도보다 길어질 수 있던 스킬 재사용 대기, Hero 또는 C’tan Shard를 둘 이상 고용하던 문제, Ork 스트라타젬 Dakka! Dakka! Dakka!가 설명대로 적용되지 않던 문제, Ork AI가 Mekguns를 고용하지 않던 문제도 고쳤다. 스킬 이름, 시간, 오류 코드는 없다.
 
 Last Stand는 Necron 순간이동이 Power Matrix 안으로 잘못 제한되던 문제를 고쳤다. 그 문장은 Last Stand 제목 아래이고, Translocation Science를 적지 않으며, 이 페이지의 Patch 1 목적지 제한을 바꾸지 않는다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 

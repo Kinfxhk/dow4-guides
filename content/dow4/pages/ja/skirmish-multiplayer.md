@@ -149,17 +149,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/day-1-patch
 
 ## Patch 2（2026-12-18）
 
-**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。今回の Deep Silver ニュース 1 頁に同題はなく、/news/patch-2 は 404。本サイトは実機未確認。バランスに新しい数値はない。指名されたユニットの方向は [勢力](factions.md)、行ごとの表は [競技 PvP とユニット変更](competitive.md)。
+**【公式】** Steam のコミュニティ告知が 2026-12-18 00:14:27（香港時間）に Patch 2 を公開した。題にバージョン番号はない。Deep Silver の米国英語ニュース 1 頁に Patch 2 がある。カードの日付は 12/17/2026 で、時刻はない。文書タイトルは Dawn of War IV (US) - Patch 2。本文にバージョン番号はない。本サイトは実機未確認。バランスに新しい数値はない。指名されたユニットの方向は [勢力](factions.md)、行ごとの表は [競技 PvP とユニット変更](competitive.md)。
 
 Maelstrom：勝利に必要な Victory Points を減らし、敵拠点を壊す以外に目標支配でも勝ちやすくした。終盤は告知から出現までの時間を長くした。Skirmish の目標告知タイミングも調整した。新しい点数はない。
 
-Necron Dominion の収入が意図より低かった地図を修正。Ruin’s Promise、Silent Desolation、Factory Assault、Machine District、Hivehold、Bad Zones、Cold Haven、Shattered Edifice（いずれも 4 人）、Scarred Land と Labyrinth of Steel（いずれも 6 人）。Shattered Edifice（4 人）は似た地図に揃えるため少し下げた。文末の星は説明がない。新しい収入の数値はない。
+Necron Dominion の収入が意図より低かった地図を修正。Ruin’s Promise、Silent Desolation、Factory Assault、Machine District、Hivehold、Bad Zones、Cold Haven、Shattered Edifice（いずれも 4 人）、Scarred Land と Labyrinth of Steel（いずれも 6 人）。Shattered Edifice（4 人）は似た地図に揃えるため少し下げた。Steam の告知はその文末に星があり、説明していない。Deep Silver の同じ文にこの星はない。新しい収入の数値はない。
 
 ロビー参加時に Join ボタンが消え得た問題を修正。設定に任意のマッチタイマーを追加。既定でオンとは書いていない。意図より長くなり得たアビリティのクールダウン、Hero または C’tan Shard を複数雇えた問題、Ork のストラタジェム Dakka! Dakka! Dakka! が説明どおり効かない問題、Ork AI が Mekguns を雇わない問題も修正。アビリティ名、時間、エラーコードはない。
 
 Last Stand は、Necron のテレポートが Power Matrix 内に誤って制限されていた問題を修正した。その文は Last Stand の見出しの下にあり、Translocation Science とは書かず、この頁の Patch 1 の転送先制限は書き換えない。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1852363463730472
+https://www.deepsilver.com/games/dawn-of-war-iv/news/patch-2
 
 ## Patch 1（2026-12-11）
 
