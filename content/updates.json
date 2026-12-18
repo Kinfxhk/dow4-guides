@@ -1,6 +1,71 @@
 {
   "entries": [
   {
+    "at": "2026-12-19T00:17:00+08:00",
+    "category": "reference",
+    "slug": "official-updates",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "加入 Steam 開發更新（2026-12-19 00:13:36，香港時間）。不是補丁，沒有版本號。圖分持續改進、開發中、考慮中。Deep Silver 第 1 頁沒有同題。Warhammer Community 列表沒有同址。",
+      "zh-Hans": "加入 Steam 开发更新（2026-12-19 00:13:36，香港时间）。不是补丁，没有版本号。图分持续改进、开发中、考虑中。Deep Silver 第 1 页没有同题。Warhammer Community 列表没有同址。",
+      "en": "Added the Steam development update (2026-12-19 00:13:36, Hong Kong time). Not a patch, and no version number. The image splits ongoing improvements, in development, and under consideration. Deep Silver page 1 has no matching card. The watched Warhammer Community list has no matching URL.",
+      "ja": "Steam の開発アップデート（2026-12-19 00:13:36、香港時間）を加えた。パッチではなく、バージョン番号もない。図は継続改善、開発中、検討中に分かれる。Deep Silver の 1 頁に同題はなく、監視した Warhammer Community の一覧に同じ URL もない。",
+      "ko": "Steam 개발 업데이트（2026-12-19 00:13:36, 홍콩 시간）를 넣었다. 패치가 아니고 버전 번호도 없다. 그림은 지속 개선, 개발 중, 검토 중으로 나뉜다. Deep Silver 1페이지에 같은 제목은 없고, 감시한 Warhammer Community 목록에 같은 URL도 없다."
+    }
+  },
+  {
+    "at": "2026-12-19T00:17:00+08:00",
+    "category": "reference",
+    "slug": "release-editions",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Crusade Mode 寫成 2027 年開頭數月的大型免費更新，並說未來數週會再展示。不改 Commander Edition 預告的春夏窗口。這則不是那份新年路線圖。",
+      "zh-Hans": "Crusade Mode 写成 2027 年开头数月的大型免费更新，并说未来数周会再展示。不改 Commander Edition 预告的春夏窗口。这则不是那份新年路线图。",
+      "en": "Crusade Mode is placed in the opening months of 2027 as a substantial free update, with a closer look in the coming weeks. The Commander Edition trailer's spring and summer windows are not changed. This post is not the New Year roadmap.",
+      "ja": "Crusade Mode は 2027 年序盤の数か月の大規模な無料アップデートで、今後数週間にさらに見せる。Commander Edition 予告の春と夏の窓は変えない。この告知は新年のロードマップではない。",
+      "ko": "Crusade Mode는 2027년 초반 몇 달의 큰 무료 업데이트로 적고, 앞으로 몇 주 안에 더 보여 준다고 한다. Commander Edition 예고의 봄·여름 구간은 바꾸지 않는다. 이 공지는 새해 로드맵이 아니다."
+    }
+  },
+  {
+    "at": "2026-12-19T00:17:00+08:00",
+    "category": "play",
+    "slug": "controls",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "圖上考慮中：Tactical Pause、Expanded Hotkey Customisation。不是熱鍵重綁，也沒有寫成已實裝。Input Lag 是持續改進標籤，不是已修復。",
+      "zh-Hans": "图上考虑中：Tactical Pause、Expanded Hotkey Customisation。不是热键重绑，也没有写成已实装。Input Lag 是持续改进标签，不是已修复。",
+      "en": "Under consideration on the image: Tactical Pause and Expanded Hotkey Customisation. Not a hotkey rebind, and not described as shipping. Input Lag is an ongoing-improvement label, not a statement that it is fixed.",
+      "ja": "図の検討中：Tactical Pause と Expanded Hotkey Customisation。ホットキーの再割り当てではなく、入ったとも書いていない。Input Lag は継続改善のラベルで、修正済みではない。",
+      "ko": "그림의 검토 중: Tactical Pause, Expanded Hotkey Customisation. 단축키 재지정이 아니고, 들어왔다고 적지 않았다. Input Lag는 지속 개선 라벨이지 고쳤다는 문장이 아니다."
+    }
+  },
+  {
+    "at": "2026-12-19T00:17:00+08:00",
+    "category": "modes",
+    "slug": "last-stand",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "圖上考慮中：Last Stand Single Player Option。不把它寫成訪談裡的單人與雙人。2027 年免費內容含 Last Stand 與 Crusade 的新可玩 Commander，沒有名字或日子。",
+      "zh-Hans": "图上考虑中：Last Stand Single Player Option。不把它写成访谈里的单人与双人。2027 年免费内容含 Last Stand 与 Crusade 的新可玩 Commander，没有名字或日子。",
+      "en": "Under consideration on the image: Last Stand Single Player Option. Not the same sentence as the interview about solo and duo. Free content in 2027 names new playable Commanders for Last Stand and Crusade, with no names and no day.",
+      "ja": "図の検討中：Last Stand Single Player Option。インタビューのソロと2人と同じ文にはしない。2027 年の無料コンテンツは Last Stand と Crusade の新しい操作できる Commander を挙げ、名前も日もない。",
+      "ko": "그림의 검토 중: Last Stand Single Player Option. 인터뷰의 솔로·2인과 같은 문장으로 쓰지 않는다. 2027년 무료 콘텐츠는 Last Stand와 Crusade의 새 플레이 가능 Commander를 적고, 이름도 날짜도 없다."
+    }
+  },
+  {
+    "at": "2026-12-19T00:17:00+08:00",
+    "category": "reference",
+    "slug": "not-yet-confirmed",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "Spectator Mode 與 Replays 在圖上屬開發中。正文說 2027 年開頭數月會引入，並用 such as。AMA 的用字是 observer，不併成同一個詞。",
+      "zh-Hans": "Spectator Mode 与 Replays 在图上属开发中。正文说 2027 年开头数月会引入，并用 such as。AMA 的用字是 observer，不并成同一个词。",
+      "en": "Spectator Mode and Replays are in the image column In Development. The prose says the opening months of 2027 will introduce them, and uses such as. The AMA word was observer. The two words are not merged.",
+      "ja": "Spectator Mode と Replays は図の開発中。本文は 2027 年序盤の数か月に導入すると書き、such as を使う。AMA の語は observer。同じ語にはしない。",
+      "ko": "Spectator Mode와 Replays는 그림의 개발 중이다. 본문은 2027년 초반 몇 달에 도입한다고 하고 such as를 쓴다. AMA의 말은 observer다. 같은 낱말로 합치지 않는다."
+    }
+  },
+  {
     "at": "2026-12-18T02:17:00+08:00",
     "category": "reference",
     "slug": "official-updates",

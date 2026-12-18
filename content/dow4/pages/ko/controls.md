@@ -2,7 +2,7 @@
 locale: ko
 slug: controls
 title: 조작과 단축키
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 조작과 단축키
@@ -70,6 +70,17 @@ updated: 2026-12-18
 **【공식】** Steam Launch Changelog（2026-12-01, 홍콩 시간）는 생산（건물, 유닛）, 업그레이드, 연구, Stratagem 단축키 추가와 `Tab` 키를 이용한 유닛 순환 선택을 확인합니다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 개발 업데이트（2026-12-19）
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-19 00:13:36（홍콩 시간）이다. 제목은 Dawn of War IV – Development Update다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+그 공지의 그림 제목은 DEVELOPMENT PRIORITIES다. UNDER CONSIDERATION 칸만 Tactical Pause와 Expanded Hotkey Customisation을 적는다. 그림의 철자는 Customisation이다. 본문은 이 두 이름을 부르지 않는다. 단축키 재지정도, 새 기본값도 아니고, 들어왔다고도 적지 않는다. 표준 표는 이미 Pause를 `Pause/Break`로 적는다. 이 공지는 Tactical Pause가 그 키라고 하지 않는다.
+
+같은 그림의 ONGOING IMPROVEMENTS에는 Input Lag가 있다. 본문이 적는 것은 전장 반응이고, 성능 최적화와 로딩 시간은 여러 업데이트에 걸쳐 계속한다고 한다. 입력 지연을 고쳤다는 문장이 아니다. 그림의 IN DEVELOPMENT는 Multiplayer Pings, Spectator Mode, Replays다. 본문은 2027년 초반 몇 달의 업데이트가 이 세 가지 등의 기능과 새 맵을 넣는다고 적는다. 현재 빌드에 이미 있다고도, 조작 프리셋 변경이라고도 적지 않는다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## Patch 2（2026-12-18）
 

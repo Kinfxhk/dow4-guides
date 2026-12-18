@@ -2,7 +2,7 @@
 locale: ja
 slug: last-stand
 title: Last Stand
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Last Stand
@@ -23,6 +23,7 @@ Steam 繁体字の紹介は本モードを「背水一戰 (Last Stand)」と訳�
 
 - 各指揮官は companion units を最大4体連れていけます。
 - PLAION（2026-11-05）：1プレイで最大30レベル。発売時は4勢力を代表し、Blood Ravens と Dark Angels を含む5人。追加は無料アップデートで入ります。
+- 2026-12-19 の Steam 開発アップデートは、2027 年の無料コンテンツに Last Stand と Crusade の新しい操作できる Commander を含むと書く。名前も人数も、年の中の日もない。
 - 経験値で wargear、能力、ユニットが解放されます。基礎値を上げるだけではなく、編成の選択肢を増やす進行です。
 - 公開の公式ページは、この5人の実名対応を載せていません。
 
@@ -36,6 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 波と得点
 
@@ -102,6 +104,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 **【第三者】** ベータ後のインタビューで、クリエイティブディレクターの Jan Theysen は、KING Art が将来のアップデートでソロと2人の Last Stand を加えることを検討している、と述べました。AI の味方も一つの可能性です。時期は約束されていません。
 
 出典：https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
+**【公式】** 2026-12-19 の Steam 開発アップデートの図は、UNDER CONSIDERATION だけに Last Stand Single Player Option と書く。本文はその句を使っていない。上のインタビューにあるソロと2人、および AI の味方とは同じ文ではない。この告知は、一人用の Last Stand が既にあるとは書かず、日も書いていない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## 開発者 AMA 補足（公式発言、第三者の書き起こし）
 

@@ -2,7 +2,7 @@
 locale: en
 slug: release-editions
 title: Release and editions
-updated: 2026-12-04
+updated: 2026-12-19
 ---
 
 # Release and editions
@@ -99,10 +99,19 @@ Newer official materials list the following as Year One **free updates**:
 
 An earlier Crusade article describes the rules in more detail, but it still used the September dates and said Crusade would be available at launch. Use that article for the rules, and the newer Year One wording for timing.
 
-**[Unconfirmed]** Whether Crusade Mode is already in the 30 November early unlock, or in the 3 December standard edition.
+**[Unconfirmed]** Whether a playable Crusade Mode is already in the 30 November early unlock, or in the 3 December standard edition. The 2026-12-19 Steam development update describes an introduction in the opening months of 2027. An earlier article still says Crusade would be available at launch. Both wordings stay.
 
 Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
+
+**[Official]** Steam community announcement timed 2026-12-19 00:13:36 (Hong Kong time). The title is Dawn of War IV – Development Update. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+Crusade Mode is called a major highlight of the opening months of 2027 and a substantial free content update. The post says the mode will be shown in more detail in the coming weeks. It does not reprint the rules, and it does not give a day inside those months. The same prose says those opening months will also introduce community-requested features such as Multiplayer Pings, Spectator Mode and Replays, alongside new maps. The words such as mean the list is not written as complete. The image in the post puts those three under In Development, not under Under Consideration.
+
+Through the rest of 2027 it names more free content: new playable Commanders for Last Stand and Crusade, additional Map Packs, and the Mission Editor. No day inside the year. The Year 1 Expansion is named again as the Blood Ravens Story Prologue and the AFTERMATH Campaign Expansion. No new story facts, and no names for the legendary commander or the new faction. An updated Year 1 content roadmap will be shared in the New Year. This post is not that roadmap, and it does not change the Spring 2027 or Summer 2027 windows above.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## Languages
 

@@ -2,7 +2,7 @@
 locale: en
 slug: controls
 title: Controls and hotkeys
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Controls and hotkeys
@@ -70,6 +70,17 @@ updated: 2026-12-18
 **[Official]** The Steam Launch Changelog (2026-12-01, Hong Kong time) confirms new hotkeys for production (buildings and units), upgrades, research, and Stratagems, plus unit cycling with `Tab`.
 
 Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## Development Update (2026-12-19)
+
+**[Official]** Steam community announcement timed 2026-12-19 00:13:36 (Hong Kong time). The title is Dawn of War IV – Development Update. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+The image in that post is titled DEVELOPMENT PRIORITIES. UNDER CONSIDERATION, and only that column: Tactical Pause, Expanded Hotkey Customisation. The prose does not name those two. This is not a hotkey rebind, not a new default, and not described as shipping. The Standard table already lists Pause as `Pause/Break`. This post does not say Tactical Pause is that key.
+
+ONGOING IMPROVEMENTS on the same image include Input Lag. The prose says battlefield responsiveness, and says performance optimisation and loading times need work across multiple updates. Those are not a statement that input lag is fixed. IN DEVELOPMENT on the image: Multiplayer Pings, Spectator Mode, Replays. The prose says updates in the opening months of 2027 will introduce features such as those three, alongside new maps. Not described as already in the current build, and not a control-preset change.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## Patch 2 (2026-12-18)
 

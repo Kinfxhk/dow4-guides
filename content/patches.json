@@ -1,6 +1,60 @@
 {
   "entries": [
     {
+      "at": "2026-12-19T00:13:36+08:00",
+      "kind": "announcement",
+      "title": "Dawn of War IV – Development Update",
+      "gid": "1852363463737887",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1852363463737887",
+      "highlights": {
+        "zh-Hant": [
+          "Steam 社區公告時間是 2026-12-19 00:13:36（香港時間）。作者行是 Dawn of War IV。標題是 Dawn of War IV – Development Update。沒有版本號。不是補丁，也沒有新的單位、價格或技能數字。平衡清單仍看 Patch 2。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題卡片。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。",
+          "正文寫持續關注的方向：進一步的效能優化、穩定性、戰場反應、單位行為、玩法平衡，以及線上對戰的公平。又寫效能優化與載入時間尤其要跨多個更新繼續做。同一則裡的圖標題是 DEVELOPMENT PRIORITIES。ONGOING IMPROVEMENTS 一欄用骷髏標記，不是勾號，文字是 Game Performance、Game Stability、Ability & Stratagem Polishing、Unit Behaviour Polishing、Input Lag、Loading Times、Cheat Prevention、Balancing。正文沒有用 Input Lag、Cheat Prevention、Ability & Stratagem Polishing 這三個標籤。圖上也沒有正文的 battlefield responsiveness 或 fair play。兩份名單並列，不併成同一句。",
+          "圖上 IN DEVELOPMENT 一欄是 Multiplayer Pings、Spectator Mode、Replays。正文寫 2027 年開頭數月會有一連串更新，引入社群要求的功能，例如這三項，以及新地圖。such as 表示這句沒有把清單寫成完整。沒有寫出那幾個月裡的日子。沒有寫成現有版本已經有。",
+          "圖上只有 UNDER CONSIDERATION 一欄寫了 Tactical Pause、Expanded Hotkey Customisation、Last Stand Single Player Option。圖上拼法是 Customisation。正文沒有點這三項的名字。沒有寫成開發中，也沒有寫成已經推出。",
+          "Crusade Mode 被寫成 2027 年開頭數月的重點，以及一份大型免費內容更新，是另一種遊玩方式。公告說未來數週會再展示這個模式。這則沒有重印 Crusade 規則。同年其餘時間的免費內容寫了：Last Stand 與 Crusade 的新可玩 Commander、更多 Map Packs、Mission Editor。這三項沒有年內的日子。Year 1 Expansion 再次點名 Blood Ravens Story Prologue 與 AFTERMATH Campaign Expansion。公告說目前只給了一瞥，2027 年還有更多可公布。沒有寫出 Prologue 那位傳奇指揮官或英雄的名字，也沒有寫出 Aftermath 的派系名字。新年會再分享一份更新過的 Year 1 內容路線圖。這則本身不是那份路線圖，也沒有改寫 Commander Edition 預告上的 2027 年春與 2027 年夏窗口。",
+          "同一則也說 Patch 2 已經推出：進一步的玩法平衡，重點是 Orks 與 Walker 單位，加上玩法與穩定性修正，以及生活品質改進。Painter 有超過 100 個新的 Space Marine 貼花，包括 Warhammer+ 動畫 Astartes II 裡出現的戰團。這則沒有重複那些戰團名字。名字仍只記在 Patch 2。沒有新數字。",
+          "https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png"
+        ],
+        "zh-Hans": [
+          "Steam 社区公告时间是 2026-12-19 00:13:36（香港时间）。作者行是 Dawn of War IV。标题是 Dawn of War IV – Development Update。没有版本号。不是补丁，也没有新的单位、价格或技能数字。平衡清单仍看 Patch 2。这次打开的 Deep Silver 美国英文新闻第 1 页没有同题卡片。这次监看的 Warhammer Community 列表没有同址。本站未实机复核。",
+          "正文写持续关注的方向：进一步的性能优化、稳定性、战场响应、单位行为、玩法平衡，以及在线对战的公平。又写性能优化与加载时间尤其要跨多个更新继续做。同一则里的图标题是 DEVELOPMENT PRIORITIES。ONGOING IMPROVEMENTS 一栏用骷髅标记，不是勾号，文字是 Game Performance、Game Stability、Ability & Stratagem Polishing、Unit Behaviour Polishing、Input Lag、Loading Times、Cheat Prevention、Balancing。正文没有用 Input Lag、Cheat Prevention、Ability & Stratagem Polishing 这三个标签。图上也没有正文的 battlefield responsiveness 或 fair play。两份名单并列，不并成同一句。",
+          "图上 IN DEVELOPMENT 一栏是 Multiplayer Pings、Spectator Mode、Replays。正文写 2027 年开头数月会有一连串更新，引入社区要求的功能，例如这三项，以及新地图。such as 表示这句没有把清单写成完整。没有写出那几个月里的日子。没有写成现有版本已经有。",
+          "图上只有 UNDER CONSIDERATION 一栏写了 Tactical Pause、Expanded Hotkey Customisation、Last Stand Single Player Option。图上拼法是 Customisation。正文没有点这三项的名字。没有写成开发中，也没有写成已经推出。",
+          "Crusade Mode 被写成 2027 年开头数月的重点，以及一份大型免费内容更新，是另一种游玩方式。公告说未来数周会再展示这个模式。这则没有重印 Crusade 规则。同年其余时间的免费内容写了：Last Stand 与 Crusade 的新可玩 Commander、更多 Map Packs、Mission Editor。这三项没有年内的日子。Year 1 Expansion 再次点名 Blood Ravens Story Prologue 与 AFTERMATH Campaign Expansion。公告说目前只给了一瞥，2027 年还有更多可公布。没有写出 Prologue 那位传奇指挥官或英雄的名字，也没有写出 Aftermath 的阵营名字。新年会再分享一份更新过的 Year 1 内容路线图。这则本身不是那份路线图，也没有改写 Commander Edition 预告上的 2027 年春与 2027 年夏窗口。",
+          "同一则也说 Patch 2 已经推出：进一步的玩法平衡，重点是 Orks 与 Walker 单位，加上玩法与稳定性修正，以及生活质量改进。Painter 有超过 100 个新的 Space Marine 贴花，包括 Warhammer+ 动画 Astartes II 里出现的战团。这则没有重复那些战团名字。名字仍只记在 Patch 2。没有新数字。",
+          "https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png"
+        ],
+        "en": [
+          "The Steam community announcement is timed 2026-12-19 00:13:36 (Hong Kong time). The author line is Dawn of War IV. The title is Dawn of War IV – Development Update. No version number. Not a patch, and it prints no new unit, price, or ability numbers. The balance list stays on the Patch 2 note. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.",
+          "The prose names an ongoing focus: further performance optimisation, stability improvements, battlefield responsiveness, unit behaviour, gameplay balancing, and fair play in online matches. It says performance optimisation and loading times in particular will need ongoing work across multiple updates. The image in the same post is titled DEVELOPMENT PRIORITIES. Its ONGOING IMPROVEMENTS column uses skull markers, not checkmarks, and reads: Game Performance, Game Stability, Ability & Stratagem Polishing, Unit Behaviour Polishing, Input Lag, Loading Times, Cheat Prevention, Balancing. The prose does not use the labels Input Lag, Cheat Prevention, or Ability & Stratagem Polishing. The image does not use the prose phrases battlefield responsiveness or fair play. The two lists stay side by side.",
+          "The image column IN DEVELOPMENT reads: Multiplayer Pings, Spectator Mode, Replays. The prose says a series of updates through the opening months of 2027 will introduce community-requested features such as those three, alongside new maps. The words such as mean that sentence does not call the list complete. No day inside those months. Not described as already in the current build.",
+          "The image column UNDER CONSIDERATION, and only that column, reads: Tactical Pause, Expanded Hotkey Customisation, Last Stand Single Player Option. The spelling on the image is Customisation. The prose does not name these three. They are not written as in development, and not written as shipping.",
+          "Crusade Mode is called a major highlight of the opening months of 2027 and a substantial free content update, a whole new way to experience the game. The post says the mode will be shown in more detail in the coming weeks. It does not reprint Crusade rules. Through the rest of the year it names more free content: new playable Commanders for Last Stand and Crusade, additional Map Packs, and the Mission Editor. No day inside the year for those three. The Year 1 Expansion is named again as the Blood Ravens Story Prologue and the AFTERMATH Campaign Expansion. The post says only a glimpse has been given and that more will be revealed in 2027. It does not name the Prologue's legendary commander or hero, and it does not name Aftermath's faction. An updated Year 1 content roadmap will be shared in the New Year. This post is not that roadmap. It does not change the Spring 2027 and Summer 2027 windows on the Commander Edition trailer.",
+          "The same post says Patch 2 is out: further gameplay balancing, with a particular focus on the Orks and Walker units, plus gameplay and stability fixes and quality-of-life improvements. Painter: over 100 new Space Marine decals, including chapters featured in the Warhammer+ animated series Astartes II. This post does not repeat the chapter names. Those names stay on the Patch 2 note. No new numbers.",
+          "https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png"
+        ],
+        "ja": [
+          "Steam コミュニティ告知の時刻は 2026-12-19 00:13:36（香港時間）。著者行は Dawn of War IV。題は Dawn of War IV – Development Update。バージョン番号はない。パッチではなく、新しいユニット、価格、スキルの数値もない。バランスの一覧は Patch 2 に残す。今回開いた Deep Silver の米国英語ニュース 1 頁に同題のカードはない。今回監視した Warhammer Community の一覧に同じ URL はない。本サイトは実機未確認。",
+          "本文が続ける焦点として挙げるのは、さらなる性能最適化、安定性、戦場の反応、ユニットの挙動、ゲームプレイのバランス、オンライン対戦の公正さ。性能最適化と読み込み時間は、特に複数のアップデートにまたがる作業だとも書く。同じ告知の図の題は DEVELOPMENT PRIORITIES。ONGOING IMPROVEMENTS の欄はチェックではなく骸骨の印で、文字は Game Performance、Game Stability、Ability & Stratagem Polishing、Unit Behaviour Polishing、Input Lag、Loading Times、Cheat Prevention、Balancing。本文は Input Lag、Cheat Prevention、Ability & Stratagem Polishing というラベルを使っていない。図も本文の battlefield responsiveness や fair play とは書いていない。二つの一覧は並べ、一つの文にはしない。",
+          "図の IN DEVELOPMENT は Multiplayer Pings、Spectator Mode、Replays。本文は、2027 年の序盤の数か月に一連のアップデートがあり、コミュニティが求めた機能としてこの三つなどを導入し、新しいマップも加えると書く。such as があるので、この文は一覧を完全なものとは書いていない。その数か月の中の日はなく、現行ビルドに既にあるとも書いていない。",
+          "図で UNDER CONSIDERATION の欄だけが Tactical Pause、Expanded Hotkey Customisation、Last Stand Single Player Option と書く。図の綴りは Customisation。本文はこの三つを名指ししていない。開発中とも、既に入ったとも書いていない。",
+          "Crusade Mode は、2027 年序盤の数か月の大きな見どころであり、大規模な無料コンテンツアップデートで、ゲームの新しい遊び方だと書く。告知は、今後数週間でこのモードをさらに見せるとも書く。この告知は Crusade のルールを再掲していない。同じ年の残りの無料コンテンツとして、Last Stand と Crusade の新しい操作できる Commander、追加の Map Packs、Mission Editor を挙げる。この三つに年の中の日はない。Year 1 Expansion は再び Blood Ravens Story Prologue と AFTERMATH Campaign Expansion と名指しされる。告知は、これまで見せたのは一端で、2027 年にさらに明かすことがあると書く。Prologue の伝説的な指揮官または英雄の名はなく、Aftermath の勢力名もない。新年に、更新した Year 1 の内容ロードマップを共有する。この告知自体はそのロードマップではなく、Commander Edition 予告の 2027 年春と 2027 年夏の窓も変えていない。",
+          "同じ告知は Patch 2 が公開済みとも書く。さらなるゲームプレイのバランスで、焦点は Orks と Walker ユニット。ゲームプレイと安定性の修正、生活の質の改善も含む。Painter には Space Marine の新しいデカールが 100 を超え、Warhammer+ のアニメ Astartes II に出るチャプターも含む。この告知はチャプター名を繰り返さない。名前は Patch 2 に残す。新しい数値はない。",
+          "https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png"
+        ],
+        "ko": [
+          "Steam 커뮤니티 공지 시각은 2026-12-19 00:13:36（홍콩 시간）이다. 작성자 줄은 Dawn of War IV다. 제목은 Dawn of War IV – Development Update다. 버전 번호는 없다. 패치가 아니고, 새 유닛·가격·스킬 숫자도 없다. 밸런스 목록은 Patch 2에 둔다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목 카드는 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.",
+          "본문이 이어 간다고 적은 초점은 추가 성능 최적화, 안정성, 전장 반응, 유닛 행동, 플레이 밸런스, 그리고 온라인 대전의 공정함이다. 성능 최적화와 로딩 시간은 특히 여러 업데이트에 걸쳐 계속한다고 적는다. 같은 공지의 그림 제목은 DEVELOPMENT PRIORITIES다. ONGOING IMPROVEMENTS 칸은 체크가 아니라 해골 표시이고, 글자는 Game Performance, Game Stability, Ability & Stratagem Polishing, Unit Behaviour Polishing, Input Lag, Loading Times, Cheat Prevention, Balancing이다. 본문은 Input Lag, Cheat Prevention, Ability & Stratagem Polishing라는 라벨을 쓰지 않는다. 그림도 본문의 battlefield responsiveness나 fair play라는 말을 쓰지 않는다. 두 목록은 나란히 두고 한 문장으로 합치지 않는다.",
+          "그림의 IN DEVELOPMENT는 Multiplayer Pings, Spectator Mode, Replays다. 본문은 2027년 초반 몇 달 동안 일련의 업데이트가 커뮤니티가 요청한 기능으로 이 세 가지 등을 넣고, 새 맵도 함께 둔다고 적는다. such as가 있으므로 이 문장은 목록을 전체로 적지 않는다. 그 몇 달 안의 날짜는 없고, 현재 빌드에 이미 있다고도 적지 않는다.",
+          "그림에서 UNDER CONSIDERATION 칸만 Tactical Pause, Expanded Hotkey Customisation, Last Stand Single Player Option을 적는다. 그림의 철자는 Customisation이다. 본문은 이 세 이름의 항목을 부르지 않는다. 개발 중이라고도, 이미 들어왔다고도 적지 않는다.",
+          "Crusade Mode는 2027년 초반 몇 달의 큰 강조점이고, 큰 무료 콘텐츠 업데이트이며, 게임을 경험하는 또 다른 방법이라고 적는다. 공지는 앞으로 몇 주 안에 이 모드를 더 보여 준다고 한다. 이 공지는 Crusade 규칙을 다시 싣지 않는다. 같은 해 나머지 무료 콘텐츠로 Last Stand와 Crusade의 새 플레이 가능 Commander, 추가 Map Packs, Mission Editor를 적는다. 이 세 항목에 해 안의 날짜는 없다. Year 1 Expansion은 다시 Blood Ravens Story Prologue와 AFTERMATH Campaign Expansion으로 불린다. 공지는 지금까지는 일부만 보여 주었고 2027년에 더 공개할 것이 있다고 적는다. Prologue의 전설적 커맨더 또는 영웅 이름은 없고, Aftermath의 진영 이름도 없다. 새해에 갱신된 Year 1 콘텐츠 로드맵을 공유한다. 이 공지 자체가 그 로드맵은 아니며, Commander Edition 예고의 2027년 봄과 2027년 여름 구간도 바꾸지 않는다.",
+          "같은 공지는 Patch 2가 나왔다고도 적는다. 추가 플레이 밸런스이고, 초점은 Orks와 Walker 유닛이다. 플레이와 안정성 수정, 편의 개선도 포함한다. Painter에는 Space Marine 새 데칼이 100개를 넘고, Warhammer+ 애니메이션 Astartes II에 나오는 챕터도 포함한다. 이 공지는 챕터 이름을 반복하지 않는다. 이름은 Patch 2에 둔다. 새 숫자는 없다.",
+          "https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png"
+        ]
+      }
+    },
+    {
       "at": "2026-12-18T00:14:27+08:00",
       "kind": "patch",
       "title": "Warhammer 40,000: Dawn of War IV – Patch 2",

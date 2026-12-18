@@ -2,7 +2,7 @@
 locale: en
 slug: last-stand
 title: Last Stand
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Last Stand
@@ -23,6 +23,7 @@ How to start: learn one Commander's loadout, then group with two teammates. A co
 
 - Each Commander can bring up to four companion units.
 - PLAION (5 November 2026): a Commander can reach level 30 in one session. Five Commanders ship at launch, covering all four factions and including both Blood Ravens and Dark Angels. More arrive in free updates.
+- The 2026-12-19 Steam development update says free content through 2027 includes new playable Commanders for Last Stand and Crusade. No names, no count, and no day inside the year.
 - Experience unlocks wargear, abilities and units. Progression adds loadout options, not only base stats.
 - Published official pages do not give a named roster for those five.
 
@@ -36,6 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## Waves and scoring
 
@@ -102,6 +104,11 @@ Sources: https://steamcommunity.com/app/2272360/discussions/0/573808570136572103
 **[Third-party]** In a post-beta interview, Creative Director Jan Theysen said KING Art is considering adding solo and duo Last Stand play in a future update, possibly with AI teammates. No timeline is promised.
 
 Source: https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
+**[Official]** The 2026-12-19 Steam development update image puts Last Stand Single Player Option under Under Consideration only. The prose does not use that phrase. It is not the same sentence as the interview above, which also mentions duo play and possible AI teammates. This post does not say a single-player Last Stand exists, and it does not give a date.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## Developer AMA addendum (official statements, third-party transcription)
 
