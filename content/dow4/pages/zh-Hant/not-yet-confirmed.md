@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: not-yet-confirmed
 title: 尚未確認
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 # 尚未確認
@@ -28,7 +28,7 @@ updated: 2026-12-16
 
 **【尚未確認】**
 
-- Crusade Mode 有沒有已在 2026-11-30 早解鎖，或 12 月 3 日基礎版裡。較新的官方頁把它放進 Year One 免費更新。見下方對照。
+- Crusade Mode 有沒有已在 2026-11-30 早解鎖，或 12 月 3 日基礎版裡，而且可以玩。2026-12-19 的 Steam 開發更新把引入寫成 2027 年開頭數月的重點，並稱為大型免費內容更新。沒有說現有版本已經有。較新的 Year One 頁仍把它放在免費更新，較早專文仍寫上市時已有。見下方對照。
 - [Last Stand（背水一戰）](last-stand.md) 五位上市指揮官的官方真名。手冊寫 20 波，單一波次可以有多個階段，但沒有逐波表。地圖名與 build 指南仍沒有逐項官方表。
 
 ## 操作、單位與地圖
@@ -60,6 +60,7 @@ updated: 2026-12-16
 |---|---|---|
 | 故事時間 | 故事文：約 200 年後 | PLAION：數十年後 |
 | Crusade | 較新官方頁：Year One 免費更新 | 較早專文：上市時已有 |
+| Crusade（2026-12-19） | Steam 開發更新：2027 年開頭數月引入，大型免費更新，未來數週再展示 | 較早專文：上市時已有。較後 Year One 頁：免費更新，沒有月份 |
 | Last Stand 同伴單位 | 較早官方：每個指揮官最多 4 個 | game.wiki：預告片配裝畫面見 3 欄 |
 | Last Stand 同伴（手冊） | 較早官方：最多 4 個 | 2026-12-15 手冊：Strikeforce 2 至 3 名，並寫最多再帶 3 名 |
 | 故事時間（手冊） | 故事文約 200 年；PLAION 數十年 | 手冊：Dark Crusade 之後數個世紀（centuries），沒有寫年數 |
@@ -74,6 +75,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-sta
 https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 2025 年末 AMA 當時還沒定的事
 
@@ -87,3 +89,8 @@ https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-comman
 - 模組與地圖編輯：當時只說敬請期待，沒有宣布 Mission Editor。後來的官方 Year One 計劃列出了 Mission Editor。
 - 專職潛行偵測單位：當時沒有計劃。
 - 可建造運輸單位：當時沒有計劃。後來的官方頁描述了 Drop Pod、Thunderhawk Relay 這類獨特調動。
+- 2026-12-19 的 Steam 開發更新把 Spectator Mode 與 Replays 放在圖上的 In Development。正文說 2027 年開頭數月的更新會引入社群要求的功能，例如 Multiplayer Pings、Spectator Mode、Replays，以及新地圖。AMA 的用字是 observer，不是 Spectator。這則沒有說現有版本已有，也沒有寫出那幾個月裡的日子。
+- 同一張圖只有 Under Consideration 寫了 Tactical Pause、Expanded Hotkey Customisation、Last Stand Single Player Option。正文沒有點這三個名字。沒有寫成開發中。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png

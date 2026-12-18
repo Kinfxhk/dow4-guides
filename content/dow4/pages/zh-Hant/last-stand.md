@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: last-stand
 title: Last Stand（背水一戰）
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Last Stand（背水一戰）
@@ -23,6 +23,7 @@ Steam 繁中短介譯作「背水一戰 (Last Stand)」。簡中為「背水一�
 
 - 每位指揮官最多帶 4 個 companion units。
 - PLAION（2026-11-05）：單場最多升到 30 級。上市有 5 位指揮官，代表四個派系，並包括 Blood Ravens 與 Dark Angels。更多以免費更新加入。
+- 2026-12-19 的 Steam 開發更新寫，2027 年的免費內容包括 Last Stand 與 Crusade 的新可玩 Commander。沒有名字、沒有人數，也沒有年內的日子。
 - 經驗用來解鎖 wargear、能力與單位，重點是多一些配裝選擇，不是只加基礎數值。
 - 公開的官方頁沒有列出這 5 位的真名對照。
 
@@ -36,6 +37,7 @@ https://www.warhammer-community.com/en-gb/articles/0ruvpa79/huge-warhammer-40000
 https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 波次與計分
 
@@ -102,6 +104,11 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update-105
 **【第三方】** Beta 之後的訪談裡，創意總監 Jan Theysen 說，KING Art 正在考慮於日後更新加入單人與雙人 Last Stand，其中一種可能是 AI 隊友。沒有承諾時程。
 
 來源：https://thenerdstash.com/dawn-of-war-iv-director-talks-campaign-storytelling-co-op-and-potential-solo-last-stand/
+
+**【官方】** 2026-12-19 的 Steam 開發更新，圖上只有 UNDER CONSIDERATION 寫了 Last Stand Single Player Option。正文沒有用這句。它和上面訪談裡的單人與雙人、以及可能的 AI 隊友，不是同一句。這則沒有說單人 Last Stand 已經存在，也沒有給日子。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## 開發者 AMA 補充（官方陳述，第三方轉寫）
 

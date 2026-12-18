@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: controls
 title: 操作與熱鍵
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 操作與熱鍵
@@ -70,6 +70,17 @@ updated: 2026-12-18
 **【官方】** Steam 的 Launch Changelog（2026-12-01，香港時間）確認新增生產（建築、單位）、升級、研究與 Stratagem 熱鍵，並可用 Tab 鍵選擇單位。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 開發更新（2026-12-19）
+
+**【官方】** Steam 社區公告時間是 2026-12-19 00:13:36（香港時間）。標題是 Dawn of War IV – Development Update。不是補丁，沒有版本號。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。
+
+該則的圖標題是 DEVELOPMENT PRIORITIES。只有 UNDER CONSIDERATION 一欄寫了 Tactical Pause、Expanded Hotkey Customisation。圖上拼法是 Customisation。正文沒有點這兩個名字。不是熱鍵重綁，不是新的預設，也沒有寫成已經推出。標準表已經把 Pause 寫成 `Pause/Break`。這則沒有說 Tactical Pause 就是那個鍵。
+
+同一張圖的 ONGOING IMPROVEMENTS 包含 Input Lag。正文寫的是戰場反應，並說效能優化與載入時間要跨多個更新繼續做。這些都不是「輸入延遲已經修好」。圖上 IN DEVELOPMENT 是 Multiplayer Pings、Spectator Mode、Replays。正文說 2027 年開頭數月的更新會引入例如這三項的功能，以及新地圖。沒有寫成現有版本已有，也不是控制預設的改動。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## Patch 2（2026-12-18）
 

@@ -2,7 +2,7 @@
 locale: ja
 slug: controls
 title: 操作とホットキー
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # 操作とホットキー
@@ -70,6 +70,17 @@ updated: 2026-12-18
 **【公式】** Steam の Launch Changelog（2026-12-01、香港時間）は、生産（建物・ユニット）、アップグレード、研究、Stratagem のホットキー追加と、`Tab` キーによるユニット循環選択を確認しています。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1850460852999539
+
+## 開発アップデート（2026-12-19）
+
+**【公式】** Steam コミュニティ告知の時刻は 2026-12-19 00:13:36（香港時間）。題は Dawn of War IV – Development Update。パッチではなく、バージョン番号もない。今回開いた Deep Silver の米国英語ニュース 1 頁に同題はない。今回監視した Warhammer Community の一覧に同じ URL はない。本サイトは実機未確認。
+
+その告知の図の題は DEVELOPMENT PRIORITIES。UNDER CONSIDERATION の欄だけが Tactical Pause と Expanded Hotkey Customisation と書く。図の綴りは Customisation。本文はこの二つを名指ししていない。ホットキーの再割り当てでも、新しい既定でもなく、入ったとも書いていない。標準の表はすでに Pause を `Pause/Break` と書いている。この告知は、Tactical Pause がそのキーだとは書いていない。
+
+同じ図の ONGOING IMPROVEMENTS には Input Lag がある。本文が書くのは戦場の反応で、性能最適化と読み込み時間は複数のアップデートにまたがるとも書く。入力遅延が直った、という文ではない。図の IN DEVELOPMENT は Multiplayer Pings、Spectator Mode、Replays。本文は、2027 年序盤の数か月のアップデートが、この三つなどの機能と新しいマップを導入すると書く。現行ビルドに既にあるとも、操作プリセットの変更とも書いていない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## Patch 2（2026-12-18）
 

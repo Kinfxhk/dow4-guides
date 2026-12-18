@@ -2,7 +2,7 @@
 locale: ja
 slug: not-yet-confirmed
 title: 未確認事項
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 # 未確認事項
@@ -28,7 +28,7 @@ updated: 2026-12-16
 
 **【未確認】**
 
-- Crusade Mode が 2026-11-30 の早期解除、または12月3日の本編にすでに入っているか。新しい公式案内は Year One の無料アップデートとしています。下の表を見てください。
+- Crusade Mode が 2026-11-30 の早期解除、または12月3日の本編にすでに入っていて遊べるか。2026-12-19 の Steam 開発アップデートは、導入を 2027 年序盤の数か月の大きな見どころとし、大規模な無料コンテンツアップデートと呼ぶ。現行ビルドに既にあるとは書いていない。新しい Year One の頁は無料アップデートのままで、早い記事は発売時からとまだ書く。下の表を見てください。
 - [Last Stand](last-stand.md) の発売時5人の公式実名。手冊は20波と書き、一つの波が複数段階になり得るとも書くが、波ごとの表はない。マップ名とビルドの項目別公式表は、まだない。
 
 ## 操作、ユニット、マップ
@@ -60,6 +60,7 @@ updated: 2026-12-16
 |---|---|---|
 | 物語の時間 | 物語記事：約200年後 | PLAION：数十年後 |
 | Crusade | 新しい公式ページ：Year One の無料更新 | 早い記事：発売時から |
+| Crusade（2026-12-19） | Steam 開発アップデート：2027 年序盤の数か月に導入。大規模な無料アップデート。今後数週間にさらに見せる | 早い記事：発売時から。後の Year One：無料アップデートで、月はなし |
 | Last Stand の companion | 早い公式：指揮官ごとに最大4 | game.wiki：予告の編成画面は3枠 |
 | Last Stand の companion（手冊） | 早い公式：最大4 | 2026-12-15 の手冊：Strikeforce は2から3、さらに最大3 |
 | 物語の時間（手冊） | 物語記事は約200年、PLAION は数十年 | 手冊：Dark Crusade の数世紀後（centuries）。年数はない |
@@ -74,6 +75,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-sta
 https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 2025年末の AMA では未決だったこと
 
@@ -87,3 +89,8 @@ https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-comman
 - Mod とマップ編集：当時は “stay tuned”。AMA は Mission Editor を発表していない。後の公式 Year One 計画には載っている。
 - 専用ステルス探知ユニット：当時計画なし。
 - 建造可能な輸送ユニット：当時計画なし。後の公式ページは Drop Pod や Thunderhawk Relay のような独自の移動を述べている。
+- 2026-12-19 の Steam 開発アップデートは、図の In Development に Spectator Mode と Replays を置く。本文は、2027 年序盤の数か月のアップデートが、コミュニティの求めた機能として Multiplayer Pings、Spectator Mode、Replays などを導入し、新しいマップも加えると書く。AMA の語は observer で、Spectator ではない。現行ビルドに既にあるとは書かず、その数か月の中の日もない。
+- 同じ図は Under Consideration だけに Tactical Pause、Expanded Hotkey Customisation、Last Stand Single Player Option と書く。本文はこの三つを名指ししていない。開発中とは書いていない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png

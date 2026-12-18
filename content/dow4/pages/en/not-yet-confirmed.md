@@ -2,7 +2,7 @@
 locale: en
 slug: not-yet-confirmed
 title: Not yet confirmed
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 # Not yet confirmed
@@ -28,7 +28,7 @@ Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
 **[Unconfirmed]**
 
-- Whether Crusade Mode is already in the 30 November 2026 early unlock, or in the 3 December base game. Newer official copy places it in Year One free updates. See the table below.
+- Whether a playable Crusade Mode is already in the 30 November 2026 early unlock, or in the 3 December base game. The 2026-12-19 Steam development update says the introduction is a major highlight of the opening months of 2027, and calls it a substantial free content update. It does not say the mode is already in the current build. Newer Year One pages still place it in free updates, and an earlier article still says it would be available at launch. See the table below.
 - Official real names for the five launch Commanders in [Last Stand](last-stand.md). The manual says 20 waves, and that one wave can have multiple phases, but it has no wave-by-wave table. Map names and a build guide still have no itemised official list.
 
 ## Controls, units, and maps
@@ -60,6 +60,7 @@ Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-re
 |---|---|---|
 | Story timing | Story post: about 200 years later | PLAION: decades later |
 | Crusade | Newer official page: Year One free updates | Earlier article: in at launch |
+| Crusade (2026-12-19) | Steam development update: introduction in the opening months of 2027, a substantial free update, with a closer look in the coming weeks | Earlier article: available at launch. Later Year One pages: free updates, no month |
 | Last Stand companions | Earlier official: up to 4 per Commander | game.wiki: trailer loadout shows 3 slots |
 | Last Stand companions (manual) | Earlier official: up to 4 | 15 December 2026 manual: a Strikeforce of 2 to 3, and also up to 3 more |
 | Story timing (manual) | Story post about 200 years; PLAION decades | Manual: centuries after Dark Crusade, with no year count |
@@ -74,6 +75,7 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/battlefield-report-last-sta
 https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## Still open in the late-2025 AMAs
 
@@ -87,3 +89,8 @@ These were plans or unsettled points at that AMA, not a list of what shipped. Se
 - Modding and mapping: “stay tuned” at the time. The AMA did not announce a Mission Editor. Later official Year One plans list one.
 - Dedicated stealth detectors: not planned then.
 - Buildable transport units: not planned then. Later official pages describe unique movement such as Drop Pods and the Thunderhawk Relay.
+- On 2026-12-19 the Steam development update puts Spectator Mode and Replays in the image column In Development. The prose says updates in the opening months of 2027 will introduce community-requested features such as Multiplayer Pings, Spectator Mode and Replays, alongside new maps. The AMA word was observer, not Spectator. This post does not say they are in the current build, and it does not give a day inside those months.
+- The same image puts Tactical Pause, Expanded Hotkey Customisation, and Last Stand Single Player Option under Under Consideration only. The prose does not name these three. They are not written as in development.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png

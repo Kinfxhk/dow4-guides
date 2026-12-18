@@ -2,7 +2,7 @@
 locale: ko
 slug: release-editions
 title: 출시와 에디션
-updated: 2026-12-04
+updated: 2026-12-19
 ---
 
 # 출시와 에디션
@@ -93,10 +93,19 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-wa
 
 더 이른 Crusade 기사는 규칙을 자세히 설명하지만, 글 끝은 9월 일정을 쓰고 출시 때 Crusade가 있다고 합니다. 규칙은 그 기사, 시기는 새 Year One 문구를 봅니다.
 
-**【미확인】** 11월 30일 조기 해금판과 12월 3일 일반판에 Crusade Mode가 이미 들어 있는지.
+**【미확인】** 11월 30일 조기 해금판과 12월 3일 일반판에 플레이할 수 있는 Crusade Mode가 이미 들어 있는지. 2026-12-19 Steam 개발 업데이트는 도입을 2027년 초반 몇 달로 적는다. 이른 기사는 출시 때 있다고 여전히 적는다. 두 문장은 남긴다.
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-19 00:13:36（홍콩 시간）이다. 제목은 Dawn of War IV – Development Update다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+Crusade Mode는 2027년 초반 몇 달의 큰 강조점이고, 큰 무료 콘텐츠 업데이트라고 적는다. 공지는 앞으로 몇 주 안에 이 모드를 더 보여 준다고 한다. 규칙은 다시 싣지 않고, 그 몇 달 안의 날짜도 없다. 같은 본문은 그 시기의 업데이트가 커뮤니티가 요청한 기능으로 Multiplayer Pings, Spectator Mode, Replays 등을 넣고, 새 맵도 함께 둔다고 적는다. such as가 있으므로 목록을 전체로 적지 않는다. 같은 공지의 그림은 이 세 가지를 In Development에 두고, Under Consideration에는 두지 않는다.
+
+2027년의 나머지 무료 콘텐츠로 Last Stand와 Crusade의 새 플레이 가능 Commander, 추가 Map Packs, Mission Editor를 적는다. 해 안의 날짜는 없다. Year 1 Expansion은 다시 Blood Ravens Story Prologue와 AFTERMATH Campaign Expansion으로 불린다. 새 이야기 사실은 없고, 전설적 커맨더나 새 진영의 이름도 없다. 새해에 갱신된 Year 1 콘텐츠 로드맵을 공유한다. 이 공지 자체가 그 로드맵은 아니며, 위의 2027년 봄과 2027년 여름 구간도 바꾸지 않는다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## 언어
 

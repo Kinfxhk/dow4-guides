@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: release-editions
 title: 發行與版本
-updated: 2026-12-04
+updated: 2026-12-19
 ---
 
 # 發行與版本
@@ -100,10 +100,19 @@ https://www.warhammer-community.com/en-gb/articles/r9tlba19/warhammer-40000-dawn
 
 較早一篇 Crusade 專文把規則寫得較細，但文末仍用 9 月檔期，並寫上市時已有 Crusade。查規則用該文；查何時推出，用較新的 Year One 表述。上面那則 DLC 計劃文把免費窗口寫成 2026 年秋至 2027 年春，但該文的上市日已過時。
 
-**【尚未確認】** 11 月 30 日早解鎖版，以及 12 月 3 日標準版，是否已經內建 Crusade Mode。
+**【尚未確認】** 11 月 30 日早解鎖版，以及 12 月 3 日標準版，是否已經內建可玩的 Crusade Mode。2026-12-19 的 Steam 開發更新把引入寫在 2027 年開頭數月。較早專文仍寫上市時已有。兩種說法都留著。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/official-game-overview-trailer
 https://www.deepsilver.com/games/dawn-of-war-iv/news/crusade-mode-returns-in-warhammer-40-000-dawn-of-iv
+
+**【官方】** Steam 社區公告時間是 2026-12-19 00:13:36（香港時間）。標題是 Dawn of War IV – Development Update。不是補丁，沒有版本號。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。
+
+Crusade Mode 被寫成 2027 年開頭數月的重點，以及一份大型免費內容更新。公告說未來數週會再展示這個模式。沒有重印規則，也沒有寫出那幾個月裡的日子。同一段正文說，那些月份還會引入社群要求的功能，例如 Multiplayer Pings、Spectator Mode、Replays，以及新地圖。such as 表示這句沒有把清單寫成完整。同一則的圖把這三項放在 In Development，不是 Under Consideration。
+
+2027 年其餘時間的免費內容寫了：Last Stand 與 Crusade 的新可玩 Commander、更多 Map Packs、Mission Editor。沒有年內的日子。Year 1 Expansion 再次點名 Blood Ravens Story Prologue 與 AFTERMATH Campaign Expansion。沒有新的故事事實，也沒有傳奇指揮官或新派系的名字。新年會再分享一份更新過的 Year 1 內容路線圖。這則不是那份路線圖，也沒有改寫上面的 2027 年春與 2027 年夏窗口。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
 
 ## 語言
 
