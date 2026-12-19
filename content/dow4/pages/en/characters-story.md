@@ -2,7 +2,7 @@
 locale: en
 slug: characters-story
 title: Characters and story
-updated: 2026-12-03
+updated: 2026-12-19
 ---
 
 # Characters and story
@@ -95,6 +95,22 @@ Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/introducing-the-cas
 ## Advanced: this game's story, not the wider wiki
 
 The dates and motives above are the game's official story wording from the cited KING Art / Deep Silver pages. A fan wiki is not official lore.
+
+### Story expansions that are not out yet
+
+The launch opening is above. The notes below are paid Year 1 story expansions. They are not the ending of the campaign that is out now, and they do not say who wins Kronus.
+
+**[Official]** Deep Silver's Commander Edition trailer prints the seasons in the body. The Blood Ravens Story Prologue returns to Aurelia, the Blood Ravens' lost homeworld, in Spring 2027. A Blood Ravens strike force searches for something vital to the Chapter's future and uncovers the events that set the war for Kronus in motion. Aftermath arrives in Summer 2027. As the battle for Kronus comes to an end, a new faction enters and opens a new chapter of war. Both expansions add new campaigns and more content across other modes. That passage names neither the hero nor the new faction.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**[Official]** The earlier release-date, pre-order, and DLC article still prints a 17 September launch. That date has changed. Current dates are on [Release and editions](release-editions.md). Do not treat the dates inside that article as current. It places the Prologue before the main campaign. When the main story begins, bruised Blood Ravens head to Kronus, hoping to refill their ranks from their old Recruiting World. The same article says the Prologue is a different, new Blood Ravens strike force going to Aurelia to rebuild the bloodied Chapter. "Something vital to the Chapter's future" and "rebuilding their bloodied Chapter" are two official wordings. They stay side by side. Aftermath is set to deepen the campaign and introduce an entirely new faction. The name stays unpublished. The article only says that after the main campaign, there is room to speculate who might benefit most from Kronus's new order. It does not name anyone.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
+
+**[Official]** The Steam community post is timestamped 2026-12-19 00:13:36 (Hong Kong time). The title is Dawn of War IV – Development Update. It is not a patch, and it has no version number. The Year 1 Expansion again names the Blood Ravens Story Prologue and the AFTERMATH Campaign Expansion. It says only a glimpse has been given so far, with more to reveal in 2027. An updated Year 1 content roadmap will be shared in the New Year. This post is not that roadmap. It adds no new story names, and it does not rewrite the Spring 2027 and Summer 2027 windows above.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## Developer AMA: the Lion, Guilliman, and Angelos
 

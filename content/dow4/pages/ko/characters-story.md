@@ -2,7 +2,7 @@
 locale: ko
 slug: characters-story
 title: 인물과 이야기
-updated: 2026-12-03
+updated: 2026-12-19
 ---
 
 # 인물과 이야기
@@ -93,6 +93,22 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-rave
 ## 고급: 이 게임의 이야기이며, 바깥 위키가 아닙니다
 
 위의 시기와 동기는 인용한 KING Art／Deep Silver 페이지에 있는 이 게임의 공식 스토리 문장입니다. 팬 위키는 공식 lore가 아닙니다.
+
+### 아직 나오지 않은 이야기 확장
+
+출시 캠페인의 개막은 위와 같습니다. 아래는 Year 1의 유료 스토리 확장입니다. 지금 나오는 캠페인의 결말이 아니고, Kronus의 승자도 적지 않습니다.
+
+**【공식】** Deep Silver의 Commander Edition 예고는 본문에 계절을 적습니다. Blood Ravens Story Prologue는 2027년 봄, Blood Ravens의 잃어버린 모성 Aurelia로 돌아갑니다. Blood Ravens 타격대가 챕터의 미래에 꼭 필요한 것을 찾고, Kronus 전쟁이 어떻게 시작됐는지 밝힙니다. Aftermath는 2027년 여름입니다. Kronus의 전투가 끝에 다가가면 새 진영이 들어와 전쟁의 새 장을 엽니다. 두 확장 모두 새 캠페인과, 다른 모드의 추가 내용을 포함합니다. 이 문장은 영웅과 새 진영의 이름을 쓰지 않습니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【공식】** 더 이른 「출시일, 예약, DLC」 글은 출시를 아직 9월 17일로 적습니다. 그 날짜는 바뀌었습니다. 현재 일정은 [출시와 에디션](release-editions.md)입니다. 그 글 안의 일정은 현재로 보지 않습니다. Prologue는 본편보다 앞입니다. 본편이 시작할 때, 다친 Blood Ravens는 Kronus로 가서 옛 Recruiting World에서 인원을 보태려 합니다. 같은 글은 Prologue에서 다른 새 Blood Ravens 타격대가 Aurelia로 가 다친 챕터를 다시 세운다고 적습니다. 「꼭 필요한 것을 찾는다」와 「다친 챕터를 다시 세운다」는 두 공식 글의 다른 문장입니다. 한 문장으로 합치지 않습니다. Aftermath는 캠페인을 더 깊게 하고, 완전히 새로운 진영을 넣습니다. 이름은 공개하지 않습니다. 공식은 본편을 끝낸 뒤, 누가 Kronus의 새 질서에서 가장 이득을 볼지 추측할 여지가 있다고만 적습니다. 이름은 없습니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-19 00:13:36（홍콩 시간）입니다. 제목은 Dawn of War IV – Development Update입니다. 패치가 아니고 버전 번호도 없습니다. Year 1 Expansion은 다시 Blood Ravens Story Prologue와 AFTERMATH Campaign Expansion을 지목하고, 지금까지는 일부만 보여 줬으며 2027년에 더 밝힐 것이 있다고 적습니다. 새해에 갱신된 Year 1 콘텐츠 로드맵을 공유합니다. 이 공지는 그 로드맵이 아닙니다. 새 이야기 이름도 없고, 위의 2027년 봄과 여름도 다시 쓰지 않습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 개발자 AMA: Lion, Guilliman, Angelos
 

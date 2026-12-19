@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: characters-story
 title: 人物与剧情关系
-updated: 2026-12-03
+updated: 2026-12-19
 ---
 
 # 人物与剧情关系
@@ -91,6 +91,22 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-rave
 ## 进阶：这部游戏的故事，不是局外设定
 
 上面的时间与动机出自已引用的 KING Art／Deep Silver 页，是这部游戏的官方故事用字。粉丝 wiki 不是官方 lore。
+
+### 尚未上市的故事延伸
+
+上市战役的开场见上文。下面是 Year 1 的付费故事延伸，不是现有战役的结局，也没有写出谁赢了 Kronus。
+
+**【官方】** Deep Silver 的 Commander Edition 预告把档期写在正文里。Blood Ravens Story Prologue 于 2027 年春季回到 Aurelia，即 Blood Ravens 失落的母星。一支 Blood Ravens 突击队搜寻对战团未来至关重要的东西，并揭开 Kronus 战争怎么开始。Aftermath 于 2027 年夏季推出。Kronus 的战斗结束时，一个新派系加入，打开新的战争章节。两个资料片都有新战役，以及其他模式的附加内容。这段没有写出英雄或新派系的名字。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【官方】** 较早的「发行日、预购与 DLC 计划」文仍把上市写成 9 月 17 日。该日期已改，见 [发行与版本](release-editions.md)，不把文内档期当成现况。它把 Prologue 放在主线之前。主线开始时，负伤的 Blood Ravens 前往 Kronus，希望在旧的 Recruiting World 补充人手。同一则写，Prologue 是另一支新的 Blood Ravens 突击队前往 Aurelia，设法重建受创的战团。「搜寻至关重要的东西」与「重建受创战团」是两则官方文的不同用字，并列，不并成一句。Aftermath 会把战役再写深，并引入一个全新派系。名字不公开。官方只说，打完主线之后，可以推测谁最能从 Kronus 的新秩序得利。这句没有点名。
+
+来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
+
+**【官方】** Steam 社区公告时间是 2026-12-19 00:13:36（香港时间）。标题是 Dawn of War IV – Development Update。不是补丁，没有版本号。Year 1 Expansion 再次点名 Blood Ravens Story Prologue 与 AFTERMATH Campaign Expansion，并说目前只给了一瞥，2027 年还有更多要公开。新年会再分享一份更新过的 Year 1 内容路线图。这则不是那份路线图，没有新的故事名字，也没有改写上面的 2027 年春与夏。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 开发者 AMA：Lion、Guilliman、Angelos
 

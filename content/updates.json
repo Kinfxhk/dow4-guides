@@ -1,6 +1,19 @@
 {
   "entries": [
   {
+    "at": "2026-12-19T16:17:00+08:00",
+    "category": "story",
+    "slug": "characters-story",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "人物頁補上 Year 1 付費故事延伸。Commander Edition 預告寫 2027 春 Aurelia、2027 夏 Aftermath。較早 DLC 文的 9 月 17 日不當現況。兩種 Prologue 用字並列。12 月 19 日 Steam 開發更新只再點名，沒有新名字，也不改春夏窗口。不是結局。",
+      "zh-Hans": "人物页补上 Year 1 付费故事延伸。Commander Edition 预告写 2027 春 Aurelia、2027 夏 Aftermath。较早 DLC 文的 9 月 17 日不当现况。两种 Prologue 用字并列。12 月 19 日 Steam 开发更新只再点名，没有新名字，也不改春夏窗口。不是结局。",
+      "en": "The characters page now records the paid Year 1 story expansions. The Commander Edition trailer prints Spring 2027 on Aurelia and Summer 2027 for Aftermath. The earlier DLC article's 17 September date is not treated as current. The two Prologue wordings stay side by side. The 19 December Steam development update only names them again, adds no new names, and does not move the spring and summer windows. Not an ending.",
+      "ja": "人物ページに Year 1 の有料ストーリー拡張を補った。Commander Edition 予告は 2027 年春の Aurelia と 2027 年夏の Aftermath。早い DLC 記事の 9月17日は現状にしない。Prologue の二つの文言は並列。12月19日の Steam 開発アップデートは名指しの繰り返しだけで、新しい名前はなく、春と夏も動かさない。結末ではない。",
+      "ko": "인물 페이지에 Year 1 유료 스토리 확장을 보탰다. Commander Edition 예고는 2027년 봄 Aurelia, 2027년 여름 Aftermath다. 이른 DLC 글의 9월 17일은 현재로 보지 않는다. Prologue의 두 문장은 나란히 둔다. 12월 19일 Steam 개발 업데이트는 이름만 다시 적고, 새 이름은 없으며, 봄·여름도 옮기지 않는다. 결말이 아니다."
+    }
+  },
+  {
     "at": "2026-12-19T00:17:00+08:00",
     "category": "reference",
     "slug": "official-updates",
