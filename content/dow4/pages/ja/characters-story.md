@@ -2,7 +2,7 @@
 locale: ja
 slug: characters-story
 title: 登場人物と物語
-updated: 2026-12-03
+updated: 2026-12-19
 ---
 
 # 登場人物と物語
@@ -99,6 +99,22 @@ Nulpherus-1 は、上の Adeptus Mechanicus CGI が開幕で名を出してい�
 ## 上級：このゲームの物語であり、外部 wiki ではない
 
 上の時期と動機は、引用した KING Art／Deep Silver のページにある、このゲームの公式ストーリーの文言です。ファン wiki は公式 lore ではありません。
+
+### 未発売の物語の延長
+
+発売時キャンペーンの開幕は上のとおりです。以下は Year 1 の有料ストーリー拡張です。今遊べるキャンペーンの結末ではなく、Kronus の勝者も書いていません。
+
+**【公式】** Deep Silver の Commander Edition 予告は、本文に日程を書いています。Blood Ravens Story Prologue は 2027年春、Blood Ravens の失われた母星 Aurelia に戻ります。Blood Ravens の打撃部隊が、戦団の未来に不可欠な何かを探し、Kronus の戦争がどう始まったかを明かします。Aftermath は 2027年夏です。Kronus の戦いが終わりに近づくと、新しい勢力が入り、戦争の新しい章を開きます。二つの拡張はいずれも新しいキャンペーンと、複数のモードにわたる追加内容を含みます。英雄と新しい勢力の名前はこの文にありません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【公式】** より早い「発売日、予約、DLC」の記事は、発売をまだ 9月17日と書いています。その日付は変わっています。現行の日程は [発売とエディション](release-editions.md) です。記事内の日程は現状にしません。Prologue は本編の前です。本編が始まるとき、傷ついた Blood Ravens は Kronus へ向かい、古い Recruiting World で人員を補うことを望んでいます。同じ記事は、Prologue では別の新しい Blood Ravens 打撃部隊が Aurelia へ向かい、傷ついた戦団を再建しようと書きます。「不可欠な何かを探す」と「傷ついた戦団を再建する」は、二つの公式文の別の文言です。一つにまとめません。Aftermath はキャンペーンをさらに深め、まったく新しい勢力を入れます。名前は公開しません。公式は、本編を終えたあと、誰が Kronus の新しい秩序から最も得をするかを推測できる、とだけ書いています。名前はありません。
+
+出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-dawn-of-war-iv-s-release-date-pre-order-dlc-plans-confirmed
+
+**【公式】** Steam コミュニティ告知の時刻は 2026-12-19 00:13:36（香港時間）です。タイトルは Dawn of War IV – Development Update。パッチではなく、バージョン番号もありません。Year 1 Expansion は再び Blood Ravens Story Prologue と AFTERMATH Campaign Expansion を名指しし、これまでは一端を見せただけで、2027 年にまだ明かすことがあると書きます。新年には更新された Year 1 の内容ロードマップを共有します。この告知はそのロードマップではなく、新しい物語の名前もなく、上の 2027 年春と夏も書き換えていません。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 開発者 AMA：Lion、Guilliman、Angelos
 
