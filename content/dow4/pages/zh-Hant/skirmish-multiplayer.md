@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: skirmish-multiplayer
 title: Skirmish 與多人
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Skirmish 與多人
@@ -126,6 +126,33 @@ Elliott：戰役以外，Commander 是通用的派系單位。開局前跟派系
 Elliott 個人偏好 Necrons。Jan 當時多半偏 AdMech：基地建設像城市建造，而且各階段都有突出單位。Painter 在這篇只說之後再談，沒有新規則。見 [Army Painter](army-painter.md)。
 
 來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+
+## KING Art 訊息（2026-12-23）
+
+**【官方】** Steam 社區公告時間是 2026-12-23 00:00:29（香港時間）。標題是 A Message from the KING Art Team。這次打開的公告頁，標題掛在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新聞 API 的作者欄是 Strongly Ron。這次打開的公告 HTML 沒有印出這個名字。不是補丁，沒有版本號。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。
+
+自上市起，公告說玩家在 Kronus 打了超過 2200 萬場戰鬥，並用 Painter 超過 270 萬次。這兩句不是同時在線人數。
+
+公告裡的表，斜體說明原文是 Multiplayer data from launch to the release of Patch 2。正文說 Space Marines 是多人最常選的派系，佔超過四成選擇，而 Necrons 的整體勝率最高。表上印的是：
+
+| 派系 | 選用率 | 勝率 |
+|---|---|---|
+| Space Marines | 41.5% | 50.5% |
+| Necrons | 21.9% | 55.5% |
+| Orks | 19.3% | 44.5% |
+| Adeptus Mechanicus | 17.3% | 48.0% |
+
+沒有印出其他選用率或勝率。公告沒有寫這些選用率加總為 100，也沒有把任何一個勝率稱為最低。
+
+整體派系勝率不是全部。公告也在看派系與 Commander 的對陣，以及戰鬥長短和玩家技術帶來的差異。Space Marines 的勝率在較短與較長的戰鬥裡相對穩定。Necrons 在中等長度的戰鬥特別強。Adeptus Mechanicus 傾向在較長的戰鬥更強。Orks 的勝率隨戰鬥變長而下降。有些派系在較高競技水平特別強，公告沒有點名。同一派系裡，個別 Commander 的勝率有相當差異。沒有點名，也沒有印出那些勝率。沒有新的單位、價格或技能數字。公告說這些觀察加上回饋，正在影響調整，包括「our latest patch」裡的調整。這句沒有寫出補丁名字。
+
+關於作弊，公告說他們仍在做辨識並處理線上對戰作弊的措施。現在會在內部儲存對戰重播，以便調查可疑作弊。確認之後，也會追溯封禁。這個內部儲存，不是同一則後文要給玩家的 Replays 功能。
+
+2027 年開頭的數週，公告說他們打算引入 Multiplayer Pings、Replays 與 Spectator Mode，以及第一個免費 Map Pack，並加上進一步的修正與改進。打算引入不是「現有版本已經有」。那幾週裡沒有寫日子。12 月 19 日的開發更新仍寫，2027 年開頭數月的更新會引入例如 Multiplayer Pings、Spectator Mode 與 Replays，以及新地圖。兩句並列。次序也不一樣：這則寫的是 Replays 與 Spectator Mode，並點名第一個免費 Map Pack，而不是新地圖。
+
+同一則說，不少玩家希望補丁說明包含實際數值。他們會在新年重新看這個做法，因為單個數值不一定能說明單位或武器在戰場上的全部表現。這則沒有補上那些數字，也沒有寫成下一則說明會印出每一個數值。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Day 1 Patch
 

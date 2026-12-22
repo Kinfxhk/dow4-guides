@@ -2,7 +2,7 @@
 locale: ja
 slug: controls
 title: 操作とホットキー
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 操作とホットキー
@@ -81,6 +81,16 @@ updated: 2026-12-19
 
 出典：https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art からのメッセージ（2026-12-23）
+
+**【公式】** Steam コミュニティ告知の時刻は 2026-12-23 00:00:29（香港時間）。題は A Message from the KING Art Team。今回開いた告知ページの題は Warhammer 40,000: Dawn of War IV の下にある。本文の結びは Your KING Art Team。Steam ニュース API の著者欄は Strongly Ron。今回開いた告知 HTML にはこの名前がない。パッチではなく、バージョン番号もない。今回開いた Deep Silver の米国英語ニュース 1 頁に同題はない。今回監視した Warhammer Community の一覧に同じ URL はない。本サイトは実機未確認。
+
+年の序盤の数週間に、Multiplayer Pings、Replays & Spectator Mode、そして最初の無料 Map Pack の導入を目指し、さらなる修正と改善も合わせると書く。ホットキーの再割り当てではなく、新しい既定でもなく、現行ビルドに既にあるとも書いていない。その数週間の中の日はない。上の 12月19日の節は、なお、2027 年序盤の数か月のアップデートが Multiplayer Pings、Spectator Mode、Replays などを導入し、新しいマップも加えると書く。二つの文は並べる。この告知の順序は Replays & Spectator Mode で、名指しするのは最初の無料 Map Pack であり、新しいマップではない。
+
+同じ告知は、試合のリプレイをいま内部で保存し、疑わしいチートを調べられるようにしたとも書く。確認されたチートには遡って BAN も出す。この内部保存は、上の文のプレイヤー向け Replays 機能ではない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2（2026-12-18）
 

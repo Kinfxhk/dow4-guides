@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: army-painter
 title: Army Painter
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Army Painter
@@ -10,6 +10,14 @@ updated: 2026-12-18
 > 标签：**官方**／**第三方**／**尚未确认**。定义见 [资料标签](badge-legend.md)。本站是非官方粉丝攻略，声明见 [非官方粉丝攻略声明](disclaimer.md)。
 
 涂装工具（Army Painter）用来给四个阵营上色。想先试配色，可玩免费展示版，再把作品带进正式版。
+
+## KING Art 消息（2026-12-23）
+
+**【官方】** Steam 社区公告时间是 2026-12-23 00:00:29（香港时间）。标题是 A Message from the KING Art Team。这次打开的公告页，标题挂在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新闻 API 的作者栏是 Strongly Ron。这次打开的公告 HTML 没有印出这个名字。不是补丁，没有版本号。这次打开的 Deep Silver 美国英文新闻第 1 页没有同题。这次监看的 Warhammer Community 列表没有同址。本站未实机复核。
+
+自上市起，公告说 Painter 已被使用超过 270 万次，让玩家把自己的军队做成自己的样子。这是使用次数。不是新贴花，也没有改哪些模式接受玩家涂装。下面 Patch 2 的贴花名单是另一则。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2（2026-12-18）
 

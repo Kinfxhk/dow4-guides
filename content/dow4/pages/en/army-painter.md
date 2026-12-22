@@ -2,7 +2,7 @@
 locale: en
 slug: army-painter
 title: Army Painter
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Army Painter
@@ -10,6 +10,14 @@ updated: 2026-12-18
 > Labels: **Official** / **Third-party** / **Unconfirmed**. Definitions are on [Source labels](badge-legend.md). This site is an unofficial fan guide. See [Unofficial fan-guide disclaimer](disclaimer.md).
 
 The Army Painter is where you colour units from all four factions. Try schemes in the free demo, then bring them into the full game. Custom and preset schemes are for every mode except the campaign.
+
+## KING Art message (2026-12-23)
+
+**[Official]** Steam community announcement timed 2026-12-23 00:00:29 (Hong Kong time). The title is A Message from the KING Art Team. The opened announcement page is titled under Warhammer 40,000: Dawn of War IV. The post signs off Your KING Art Team. The Steam news API author field is Strongly Ron. That name is not printed in the announcement HTML opened this pass. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+Since launch, the post says the Painter has been used more than 2.7 million times, so players could make their armies their own. That is a use count. It is not a new decal, and it does not change which modes accept player schemes. The Patch 2 decal list below is a different note.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2 (2026-12-18)
 

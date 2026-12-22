@@ -2,7 +2,7 @@
 locale: ja
 slug: skirmish-multiplayer
 title: Skirmish とマルチプレイ
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Skirmish とマルチプレイ
@@ -139,6 +139,33 @@ Elliott のプレイアブル勢力の好みは Necrons です。仕組みが変
 同じブログの末尾で、二人は Army Painter の選択肢が非常に多い、と述べ、詳細は近く出す、としています。体験版以降の仕様は [Army Painter](army-painter.md)。
 
 出典：https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+
+## KING Art からのメッセージ（2026-12-23）
+
+**【公式】** Steam コミュニティ告知の時刻は 2026-12-23 00:00:29（香港時間）。題は A Message from the KING Art Team。今回開いた告知ページの題は Warhammer 40,000: Dawn of War IV の下にある。本文の結びは Your KING Art Team。Steam ニュース API の著者欄は Strongly Ron。今回開いた告知 HTML にはこの名前がない。パッチではなく、バージョン番号もない。今回開いた Deep Silver の米国英語ニュース 1 頁に同題はない。今回監視した Warhammer Community の一覧に同じ URL はない。本サイトは実機未確認。
+
+発売以降、告知は、プレイヤーが Kronus で 2200 万を超える戦闘を行い、Painter を 270 万回超使ったと書く。この二文は同時接続数ではない。
+
+告知の表の斜体の説明は、原文のまま Multiplayer data from launch to the release of Patch 2。本文は、Space Marines がマルチで最も選ばれる勢力で、選択の 4 割を超え、Necrons の総合勝率が最も高いと書く。表に印字されているのは次のとおり。
+
+| 勢力 | 選択率 | 勝率 |
+|---|---|---|
+| Space Marines | 41.5% | 50.5% |
+| Necrons | 21.9% | 55.5% |
+| Orks | 19.3% | 44.5% |
+| Adeptus Mechanicus | 17.3% | 48.0% |
+
+ほかの選択率や勝率は印字されていない。告知は、選択率の合計が 100 だとは書かず、どの勝率も最低とは呼ばない。
+
+勢力全体の勝率が話の全部ではない。告知は、勢力と Commander の組み合わせ、戦闘の長さ、プレイヤーの技量による差も見ていると書く。Space Marines の勝率は、短い戦闘と長い戦闘で比較的安定している。Necrons は中くらいの長さの戦闘で特に強い。Adeptus Mechanicus は長い戦闘でより強く出る傾向がある。Orks の勝率は、戦闘が長くなると下がる。一部の勢力は、より高い競技水準で特に強い。告知はその勢力を名指ししない。同じ勢力の中でも、個々の Commander の勝率にはかなりの差がある。名前はなく、その勝率の数字もない。新しいユニット、価格、スキルの数値はない。告知は、これらの観察とフィードバックが調整を形作り、その中には "our latest patch" で入った調整も含まれると書く。この文はパッチの名を書いていない。
+
+チートについて、告知は、オンライン対戦のチートを見つけ、対処する作業を続けていると書く。いまは試合のリプレイを内部で保存し、疑わしいチートを調べられるようにしている。チートが確認された場合は、遡って BAN も出す。この内部保存は、同じ告知の後の文がプレイヤー向けに挙げる Replays 機能ではない。
+
+年の序盤の数週間に、Multiplayer Pings、Replays & Spectator Mode、そして最初の無料 Map Pack を導入することを目指し、さらなる修正と改善も合わせると書く。目指す、は現行ビルドに既にあるという意味ではない。その数週間の中の日はない。12月19日の開発アップデートは、なお、2027 年序盤の数か月のアップデートが Multiplayer Pings、Spectator Mode、Replays などを導入し、新しいマップも加えると書く。二つの文は並べる。順序も同じではない。この告知は Replays & Spectator Mode と書き、新しいマップではなく最初の無料 Map Pack を名指しする。
+
+同じ告知は、パッチノートに実際の数値を載せてほしいという声が多いとも書く。個々の数値だけでは、ユニットや武器が戦場でどう働くかの全部は分からない、という理由もある。新年にこのやり方を見直す。この告知はそれらの数字を足さず、次のノートがすべての数値を印字するとも書いていない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Day 1 Patch
 

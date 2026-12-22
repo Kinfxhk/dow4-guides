@@ -2,7 +2,7 @@
 locale: ko
 slug: skirmish-multiplayer
 title: 스커미시와 멀티플레이
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # 스커미시와 멀티플레이
@@ -131,6 +131,33 @@ Veterancy는 진영마다 다릅니다. 능력치가 오르기도 하고, 유닛
 - Painter: 당시 답은 곧 더 알리겠다는 것이었습니다. Elliott는 출시 때 보여줄 기능에 기대가 크다고 했고, Jan은 선택지가 더 많은 페인터는 아마 없을 것이라고 했습니다. 이후 공개된 체험판은 [Army Painter](army-painter.md).
 
 출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+
+## KING Art 메시지（2026-12-23）
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-23 00:00:29（홍콩 시간）이다. 제목은 A Message from the KING Art Team이다. 이번에 연 공지 페이지의 제목은 Warhammer 40,000: Dawn of War IV 아래에 있다. 본문 서명은 Your KING Art Team이다. Steam 뉴스 API의 작성자 칸은 Strongly Ron이다. 이번에 연 공지 HTML에는 이 이름이 없다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+출시 이후, 공지는 플레이어가 Kronus에서 2,200만 회가 넘는 전투를 했고 Painter를 270만 회가 넘게 썼다고 적는다. 이 두 문장은 동시 접속자 수가 아니다.
+
+공지 표의 이탤릭 설명 원문은 Multiplayer data from launch to the release of Patch 2이다. 본문은 Space Marines가 멀티에서 가장 많이 선택된 진영이고 선택의 40%를 넘으며, Necrons의 전체 승률이 가장 높다고 적는다. 표에 찍힌 숫자는 다음과 같다.
+
+| 진영 | 선택 비율 | 승률 |
+|---|---|---|
+| Space Marines | 41.5% | 50.5% |
+| Necrons | 21.9% | 55.5% |
+| Orks | 19.3% | 44.5% |
+| Adeptus Mechanicus | 17.3% | 48.0% |
+
+다른 선택 비율이나 승률은 찍혀 있지 않다. 공지는 선택 비율의 합이 100이라고 적지 않고, 어느 승률도 최저라고 부르지 않는다.
+
+진영 전체 승률이 이야기의 전부는 아니다. 공지는 진영과 Commander의 상대, 전투 길이, 플레이어 실력에 따른 차이도 보고 있다고 적는다. Space Marines의 승률은 짧은 전투와 긴 전투에서 비교적 비슷했다. Necrons는 중간 길이 전투에서 특히 강했다. Adeptus Mechanicus는 긴 전투에서 더 강한 편이었다. Orks의 승률은 전투가 길어질수록 내려갔다. 일부 진영은 더 높은 경쟁 수준에서 특히 강하다. 공지는 그 진영의 이름을 적지 않는다. 같은 진영 안에서도 개별 Commander의 승률 차이가 상당하다고 적는다. 이름은 없고, 그 승률 숫자도 없다. 새 유닛·가격·스킬 숫자는 없다. 공지는 이 관찰과 피드백이 조정을 만들고 있으며, 그 안에는 "our latest patch"에 들어간 조정도 포함된다고 적는다. 이 문장은 패치 이름을 쓰지 않는다.
+
+치트에 대해, 공지는 온라인 대전의 치트를 찾고 다루는 작업을 계속한다고 적는다. 지금은 경기 리플레이를 내부에 저장해 의심되는 치트를 조사한다. 치트가 확인되면 소급 제재도 한다. 이 내부 저장은, 같은 공지 뒷문장이 플레이어에게 주겠다고 적은 Replays 기능이 아니다.
+
+올해 초반 몇 주 안에 Multiplayer Pings, Replays & Spectator Mode, 그리고 첫 무료 Map Pack을 넣는 것을 목표로 하고, 추가 수정과 개선도 함께 둔다고 적는다. 목표로 한다는 말은 현재 빌드에 이미 있다는 뜻이 아니다. 그 몇 주 안의 날짜는 없다. 12월 19일 개발 업데이트는 여전히, 2027년 초반 몇 달의 업데이트가 Multiplayer Pings, Spectator Mode, Replays 등을 넣고 새 맵도 함께 둔다고 적는다. 두 문장은 나란히 둔다. 순서도 같지 않다. 이 공지는 Replays & Spectator Mode라고 쓰고, 새 맵이 아니라 첫 무료 Map Pack을 지목한다.
+
+같은 공지는, 많은 플레이어가 패치 노트에 실제 수치를 넣어 달라고 한다고 적는다. 개별 값이 유닛이나 무기가 전장에서 어떻게 작동하는지의 전부를 말하지는 않는다는 이유도 든다. 새해에 이 방식을 다시 본다. 이 공지는 그 숫자를 더하지 않고, 다음 노트가 모든 값을 찍는다고도 적지 않는다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Day 1 Patch
 

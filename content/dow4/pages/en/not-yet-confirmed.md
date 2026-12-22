@@ -2,7 +2,7 @@
 locale: en
 slug: not-yet-confirmed
 title: Not yet confirmed
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # Not yet confirmed
@@ -41,6 +41,10 @@ Source: https://store.steampowered.com/news/app/2272360/view/1849827110442186
 
 Source: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
+**[Official]** The 23 December 2026 Steam message says many players want patch notes to include actual stats and numerical values. The team will revisit that approach in the New Year. Individual values do not always tell the full story of how a unit or weapon performs, which is the reason the post gives. This message does not publish the new format, and it does not add numbers to Patch 2 or to earlier notes.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463751917
+
 - Complete unit, wargear and multiplayer balance tables, and a full map list.
 - A confirmed easter-egg list. Player reports, including ones not checked in-game, are on [Easter eggs and callbacks](easter-eggs.md) so readers can look for them. That page is not a confirmed list.
 
@@ -65,6 +69,7 @@ Source: https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/critic-re
 | Last Stand companions (manual) | Earlier official: up to 4 | 15 December 2026 manual: a Strikeforce of 2 to 3, and also up to 3 more |
 | Story timing (manual) | Story post about 200 years; PLAION decades | Manual: centuries after Dark Crusade, with no year count |
 | Advanced resource word | Patch notes: Power | Manual UI text: Energy |
+| 2027 feature timing (2026-12-23) | 19 December development update: the opening months of 2027 will introduce features such as Multiplayer Pings, Spectator Mode and Replays, alongside new maps | 23 December message: in the opening weeks, aiming to introduce Multiplayer Pings, Replays & Spectator Mode and the first free Map Pack. Not written as already in the current build. No day inside those weeks |
 
 Story timing, whether Crusade ships at launch, Last Stand companion counts, and whether the advanced resource is called Power or Energy, do not match across published pages. This site does not collapse them into one number or one word.
 
@@ -76,6 +81,7 @@ https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Still open in the late-2025 AMAs
 

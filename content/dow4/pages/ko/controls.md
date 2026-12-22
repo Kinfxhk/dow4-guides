@@ -2,7 +2,7 @@
 locale: ko
 slug: controls
 title: 조작과 단축키
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 조작과 단축키
@@ -81,6 +81,16 @@ updated: 2026-12-19
 
 출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art 메시지（2026-12-23）
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-23 00:00:29（홍콩 시간）이다. 제목은 A Message from the KING Art Team이다. 이번에 연 공지 페이지의 제목은 Warhammer 40,000: Dawn of War IV 아래에 있다. 본문 서명은 Your KING Art Team이다. Steam 뉴스 API의 작성자 칸은 Strongly Ron이다. 이번에 연 공지 HTML에는 이 이름이 없다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+올해 초반 몇 주 안에 Multiplayer Pings, Replays & Spectator Mode, 그리고 첫 무료 Map Pack을 넣는 것을 목표로 하고, 추가 수정과 개선도 함께 둔다고 적는다. 단축키 재지정이 아니고, 새 기본값도 아니며, 현재 빌드에 이미 있다고 적지 않는다. 그 몇 주 안의 날짜는 없다. 위의 12월 19일 절은 여전히, 2027년 초반 몇 달의 업데이트가 Multiplayer Pings, Spectator Mode, Replays 등을 넣고 새 맵도 함께 둔다고 적는다. 두 문장은 나란히 둔다. 이 공지의 순서는 Replays & Spectator Mode이고, 지목하는 것은 새 맵이 아니라 첫 무료 Map Pack이다.
+
+같은 공지는 경기 리플레이를 지금 내부에 저장해 의심되는 치트를 조사한다고 적는다. 확인되면 소급 제재도 한다. 이 내부 저장은 윗문장의 플레이어용 Replays 기능이 아니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2（2026-12-18）
 

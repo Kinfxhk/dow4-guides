@@ -2,7 +2,7 @@
 locale: ja
 slug: army-painter
 title: Army Painter
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Army Painter
@@ -10,6 +10,14 @@ updated: 2026-12-18
 > ラベル：**公式**／**第三者**／**未確認**。定義は [資料ラベル](badge-legend.md)。本サイトは非公式ファンガイドです。免責は [非公式ファンガイドに関する免責](disclaimer.md)。
 
 ペインター（Army Painter）は、4勢力のユニットに色を付ける場所です。配色を試すなら無料体験版から始め、作品を製品版へ持ち込めます。
+
+## KING Art からのメッセージ（2026-12-23）
+
+**【公式】** Steam コミュニティ告知の時刻は 2026-12-23 00:00:29（香港時間）。題は A Message from the KING Art Team。今回開いた告知ページの題は Warhammer 40,000: Dawn of War IV の下にある。本文の結びは Your KING Art Team。Steam ニュース API の著者欄は Strongly Ron。今回開いた告知 HTML にはこの名前がない。パッチではなく、バージョン番号もない。今回開いた Deep Silver の米国英語ニュース 1 頁に同題はない。今回監視した Warhammer Community の一覧に同じ URL はない。本サイトは実機未確認。
+
+発売以降、Painter は 270 万回を超えて使われ、プレイヤーが自分の軍を自分のものにした、と告知は書く。これは使用回数である。新しいデカールではなく、どのモードがプレイヤーの配色を受けるかも変えない。下の Patch 2 のデカール一覧は別の告知である。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2（2026-12-18）
 

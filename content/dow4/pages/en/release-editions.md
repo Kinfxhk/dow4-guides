@@ -2,7 +2,7 @@
 locale: en
 slug: release-editions
 title: Release and editions
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # Release and editions
@@ -112,6 +112,20 @@ Through the rest of 2027 it names more free content: new playable Commanders for
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art message (2026-12-23)
+
+**[Official]** Steam community announcement timed 2026-12-23 00:00:29 (Hong Kong time). The title is A Message from the KING Art Team. The opened announcement page is titled under Warhammer 40,000: Dawn of War IV. The post signs off Your KING Art Team. The Steam news API author field is Strongly Ron. That name is not printed in the announcement HTML opened this pass. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+Since launch, the post says players have played over 22 million battles across Kronus. That sentence is not a concurrent-player count. The Painter use count is on [Army Painter](army-painter.md).
+
+With Games Workshop and Deep Silver, the post says they are exploring where the game could go beyond the current Year 1 Expansion. It says it is still a little too early to share specifics. A later sentence says there are many factions, stories, modes, and worlds they would love to bring. It names none of them. That sentence is not a release list, and it does not change the Spring 2027 or Summer 2027 windows above.
+
+In the opening weeks of the year, they are aiming to introduce Multiplayer Pings, Replays & Spectator Mode, and the first free Map Pack, alongside further fixes and improvements. Not described as already in the current build. No day inside those weeks. The 19 December note above still places features such as Multiplayer Pings, Spectator Mode and Replays, alongside new maps, in the opening months of 2027. The two sentences stay side by side. This post does not retitle Crusade Mode, and it does not move that mode.
+
+An updated Year 1 content roadmap, including more details on release timings, will be shared in the New Year. This post is not that roadmap. The post also says they are heading off for a Christmas break. It prints no return date.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Languages
 

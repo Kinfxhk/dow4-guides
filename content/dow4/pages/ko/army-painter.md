@@ -2,7 +2,7 @@
 locale: ko
 slug: army-painter
 title: Army Painter
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Army Painter
@@ -10,6 +10,14 @@ updated: 2026-12-18
 > 라벨: **공식**／**제3자**／**미확인**. 정의는 [자료 라벨](badge-legend.md). 이 사이트는 비공식 팬 가이드입니다. 고지는 [비공식 팬 가이드 고지](disclaimer.md).
 
 페인터（Army Painter）는 네 진영 유닛에 색을 입히는 곳입니다. 배색을 먼저 시험하려면 무료 체험판을 쓰고, 작품을 정식판으로 가져가면 됩니다.
+
+## KING Art 메시지（2026-12-23）
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-23 00:00:29（홍콩 시간）이다. 제목은 A Message from the KING Art Team이다. 이번에 연 공지 페이지의 제목은 Warhammer 40,000: Dawn of War IV 아래에 있다. 본문 서명은 Your KING Art Team이다. Steam 뉴스 API의 작성자 칸은 Strongly Ron이다. 이번에 연 공지 HTML에는 이 이름이 없다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+출시 이후, 공지는 Painter가 270만 회가 넘게 쓰여 플레이어가 자기 군대를 자기 것으로 만들었다고 적는다. 이것은 사용 횟수다. 새 데칼이 아니고, 어떤 모드가 플레이어 도색을 받는지도 바꾸지 않는다. 아래 Patch 2 데칼 목록은 다른 공지다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2（2026-12-18）
 

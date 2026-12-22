@@ -2,7 +2,7 @@
 locale: ko
 slug: release-editions
 title: 출시와 에디션
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 출시와 에디션
@@ -106,6 +106,20 @@ Crusade Mode는 2027년 초반 몇 달의 큰 강조점이고, 큰 무료 콘텐
 
 출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art 메시지（2026-12-23）
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-23 00:00:29（홍콩 시간）이다. 제목은 A Message from the KING Art Team이다. 이번에 연 공지 페이지의 제목은 Warhammer 40,000: Dawn of War IV 아래에 있다. 본문 서명은 Your KING Art Team이다. Steam 뉴스 API의 작성자 칸은 Strongly Ron이다. 이번에 연 공지 HTML에는 이 이름이 없다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+출시 이후, 공지는 플레이어가 Kronus에서 2,200만 회가 넘는 전투를 했다고 적는다. 이 문장은 동시 접속자 수가 아니다. Painter 사용 횟수는 [Army Painter](army-painter.md)에 둔다.
+
+Games Workshop, Deep Silver과 함께, 현재 Year 1 Expansion 이후로 게임을 어디까지 가져갈 수 있는지 살펴보고 있다고 적는다. 구체적인 내용을 나누기에는 아직 조금 이르다고도 적는다. 뒷문장은 살리고 싶은 진영, 이야기, 모드, 세계가 많다고 적는다. 이름은 하나도 없다. 이것은 공개된 목록이 아니고, 위의 2027년 봄과 2027년 여름도 바꾸지 않는다.
+
+올해 초반 몇 주 안에 Multiplayer Pings, Replays & Spectator Mode, 그리고 첫 무료 Map Pack을 넣는 것을 목표로 하고, 추가 수정과 개선도 함께 둔다. 현재 빌드에 이미 있다고 적지 않는다. 그 몇 주 안의 날짜는 없다. 위의 12월 19일 설명은 여전히 Multiplayer Pings, Spectator Mode, Replays 등과 새 맵을 2027년 초반 몇 달에 둔다. 두 문장은 나란히 둔다. 이 공지는 Crusade Mode의 이름을 바꾸지 않고, 그 모드를 옮기지도 않는다.
+
+새해에, 출시 시점을 더 담은 갱신 Year 1 콘텐츠 로드맵을 공유한다. 이 공지 자체가 그 로드맵은 아니다. 공지는 크리스마스 휴가로 들어간다고도 적는다. 돌아오는 날짜는 없다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 언어
 

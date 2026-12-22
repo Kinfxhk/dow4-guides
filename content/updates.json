@@ -1,6 +1,97 @@
 {
   "entries": [
   {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "reference",
+    "slug": "official-updates",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "加入 Steam 訊息 A Message from the KING Art Team（2026-12-23 00:00:29，香港時間）。不是補丁，沒有版本號。多人選用率與勝率只記該則的表。Deep Silver 第 1 頁沒有同題。Warhammer Community 列表沒有同址。",
+      "zh-Hans": "加入 Steam 消息 A Message from the KING Art Team（2026-12-23 00:00:29，香港时间）。不是补丁，没有版本号。多人选用率与胜率只记该则的表。Deep Silver 第 1 页没有同题。Warhammer Community 列表没有同址。",
+      "en": "Added the Steam message A Message from the KING Art Team (2026-12-23 00:00:29, Hong Kong time). Not a patch, and no version number. Multiplayer pick and win rates stay the table in that post. Deep Silver page 1 has no matching card. The watched Warhammer Community list has no matching URL.",
+      "ja": "Steam の告知 A Message from the KING Art Team（2026-12-23 00:00:29、香港時間）を加えた。パッチではなく、バージョン番号もない。マルチの選択率と勝率はその告知の表だけを記す。Deep Silver の 1 頁に同題はなく、監視した Warhammer Community の一覧に同じ URL もない。",
+      "ko": "Steam 메시지 A Message from the KING Art Team（2026-12-23 00:00:29, 홍콩 시간）를 넣었다. 패치가 아니고 버전 번호도 없다. 멀티 선택 비율과 승률은 그 공지의 표만 적는다. Deep Silver 1페이지에 같은 제목은 없고, 감시한 Warhammer Community 목록에 같은 URL도 없다."
+    }
+  },
+  {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "modes",
+    "slug": "skirmish-multiplayer",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "多人表的範圍是上市到 Patch 2 推出。Space Marines 選用 41.5%、勝率 50.5%；Necrons 21.9%、55.5%；Orks 19.3%、44.5%；Adeptus Mechanicus 17.3%、48.0%。內部重播儲存不是玩家 Replays。",
+      "zh-Hans": "多人表的范围是上市到 Patch 2 推出。Space Marines 选用 41.5%、胜率 50.5%；Necrons 21.9%、55.5%；Orks 19.3%、44.5%；Adeptus Mechanicus 17.3%、48.0%。内部回放保存不是玩家 Replays。",
+      "en": "The multiplayer table covers launch through the release of Patch 2. Space Marines pick 41.5% and win 50.5%; Necrons 21.9% and 55.5%; Orks 19.3% and 44.5%; Adeptus Mechanicus 17.3% and 48.0%. Internal replay saving is not the player Replays feature.",
+      "ja": "マルチの表は発売から Patch 2 の公開まで。Space Marines の選択 41.5%、勝率 50.5%。Necrons 21.9%、55.5%。Orks 19.3%、44.5%。Adeptus Mechanicus 17.3%、48.0%。内部のリプレイ保存はプレイヤー向け Replays ではない。",
+      "ko": "멀티 표의 범위는 출시부터 Patch 2 공개까지다. Space Marines 선택 41.5%, 승률 50.5%. Necrons 21.9%, 55.5%. Orks 19.3%, 44.5%. Adeptus Mechanicus 17.3%, 48.0%. 내부 리플레이 저장은 플레이어용 Replays가 아니다."
+    }
+  },
+  {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "play",
+    "slug": "controls",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "開頭數週打算引入 Multiplayer Pings、Replays 與 Spectator Mode，以及第一個免費 Map Pack。不是熱鍵重綁，也沒有寫成已實裝。內部重播儲存另計。",
+      "zh-Hans": "开头数周打算引入 Multiplayer Pings、Replays 与 Spectator Mode，以及第一个免费 Map Pack。不是热键重绑，也没有写成已实装。内部回放保存另计。",
+      "en": "Opening weeks: aiming to introduce Multiplayer Pings, Replays & Spectator Mode, and the first free Map Pack. Not a hotkey rebind, and not described as already in. Internal replay saving is a separate sentence.",
+      "ja": "序盤の数週間は Multiplayer Pings、Replays & Spectator Mode、最初の無料 Map Pack の導入を目指す。ホットキーの再割り当てではなく、入ったとも書いていない。内部のリプレイ保存は別の文。",
+      "ko": "초반 몇 주는 Multiplayer Pings, Replays & Spectator Mode, 첫 무료 Map Pack 도입을 목표로 한다. 단축키 재지정이 아니고, 이미 들어왔다고 적지 않는다. 내부 리플레이 저장은 별도 문장이다."
+    }
+  },
+  {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "reference",
+    "slug": "release-editions",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "開頭數週的打算，與 12 月 19 日的開頭數月並列，不併成一句。第一個免費 Map Pack 不是新年路線圖。Year 1 之後的具體內容仍說太早。不改春夏窗口。",
+      "zh-Hans": "开头数周的打算，与 12 月 19 日的开头数月并列，不并成一句。第一个免费 Map Pack 不是新年路线图。Year 1 之后的具体内容仍说太早。不改春夏窗口。",
+      "en": "The opening-weeks aim stays beside the 19 December opening-months sentence. The first free Map Pack is not the New Year roadmap. Specifics beyond Year 1 are still called too early. Spring and summer windows stay.",
+      "ja": "序盤の数週間の目標は、12月19日の序盤の数か月と並べ、一つの文にしない。最初の無料 Map Pack は新年のロードマップではない。Year 1 の先の具体は、まだ早いのまま。春と夏の窓は動かさない。",
+      "ko": "초반 몇 주의 목표는 12월 19일의 초반 몇 달과 나란히 두고 한 문장으로 합치지 않는다. 첫 무료 Map Pack은 새해 로드맵이 아니다. Year 1 이후의 구체 내용은 아직 이르다고 둔다. 봄·여름 구간은 그대로다."
+    }
+  },
+  {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "story",
+    "slug": "characters-story",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "現有 Year 1 Expansion 之後還可以怎麼走，公告說現在分享具體內容太早。沒有新的故事名字，也不改 2027 年春與夏。",
+      "zh-Hans": "现有 Year 1 Expansion 之后还可以怎么走，公告说现在分享具体内容太早。没有新的故事名字，也不改 2027 年春与夏。",
+      "en": "Beyond the current Year 1 Expansion, the post says it is too early to share specifics. No new story names, and the Spring 2027 and Summer 2027 windows stay.",
+      "ja": "現在の Year 1 Expansion の先は、具体を共有するにはまだ早いと書く。新しい物語の名前はなく、2027 年春と夏も動かさない。",
+      "ko": "현재 Year 1 Expansion 이후는 구체적인 내용을 나누기에는 아직 이르다고 적는다. 새 이야기 이름은 없고, 2027년 봄과 여름도 그대로다."
+    }
+  },
+  {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "modes",
+    "slug": "army-painter",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "自上市起，Painter 使用超過 270 萬次。不是新貼花，也不改戰役是否使用玩家塗裝。",
+      "zh-Hans": "自上市起，Painter 使用超过 270 万次。不是新贴花，也不改战役是否使用玩家涂装。",
+      "en": "Since launch, the Painter has been used more than 2.7 million times. Not a new decal, and not a change to whether the campaign uses player schemes.",
+      "ja": "発売以降、Painter は 270 万回を超えて使われた。新しいデカールではなく、キャンペーンがプレイヤーの配色を使うかも変えない。",
+      "ko": "출시 이후 Painter는 270만 회가 넘게 쓰였다. 새 데칼이 아니고, 캠페인이 플레이어 도색을 쓰는지도 바꾸지 않는다."
+    }
+  },
+  {
+    "at": "2026-12-23T00:18:00+08:00",
+    "category": "reference",
+    "slug": "not-yet-confirmed",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "補丁說明要不要印出實際數值，這則只說新年會重新看做法，沒有公布格式。開頭數週與開頭數月的兩句並列，不併成一個檔期。",
+      "zh-Hans": "补丁说明要不要印出实际数值，这则只说新年会重新看做法，没有公布格式。开头数周与开头数月的两句并列，不并成一个档期。",
+      "en": "Whether patch notes will print actual numbers: this post only says the approach will be revisited in the New Year. No format is published. The opening-weeks sentence and the opening-months sentence stay side by side.",
+      "ja": "パッチノートに実際の数値を載せるかは、この告知が新年にやり方を見直すと書くだけ。形式は公開されていない。序盤の数週間と序盤の数か月は並べ、一つの日程にしない。",
+      "ko": "패치 노트에 실제 수치를 찍을지는, 이 공지가 새해에 방식을 다시 본다고만 적는다. 형식은 공개되지 않았다. 초반 몇 주와 초반 몇 달은 나란히 두고 하나의 일정으로 합치지 않는다."
+    }
+  },
+  {
     "at": "2026-12-19T16:17:00+08:00",
     "category": "story",
     "slug": "characters-story",
