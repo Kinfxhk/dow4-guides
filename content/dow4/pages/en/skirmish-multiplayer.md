@@ -2,7 +2,7 @@
 locale: en
 slug: skirmish-multiplayer
 title: Skirmish and multiplayer
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Skirmish and multiplayer
@@ -127,6 +127,33 @@ Buildings and their upgrades unlock units, research, and sometimes more building
 Elliott's playable favourite was Necrons. Jan's, at the time of the post, was Adeptus Mechanicus: the base-building, and units he rated in every phase of a match. The Army Painter lines in this blog were a preview, not the later rules. See [Army Painter](army-painter.md).
 
 Source: https://www.deepsilver.com/games/dawn-of-war-iv/news/ama-developer-blog-multiplayer
+
+## KING Art message (2026-12-23)
+
+**[Official]** Steam community announcement timed 2026-12-23 00:00:29 (Hong Kong time). The title is A Message from the KING Art Team. The opened announcement page is titled under Warhammer 40,000: Dawn of War IV. The post signs off Your KING Art Team. The Steam news API author field is Strongly Ron. That name is not printed in the announcement HTML opened this pass. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+Since launch, the post says players have played over 22 million battles across Kronus, and have used the Painter more than 2.7 million times. Those two sentences are not a concurrent-player count.
+
+The table in the post is captioned, in its own italics: Multiplayer data from launch to the release of Patch 2. The prose says Space Marines are the most popular multiplayer faction, accounting for over 40% of faction selections, and that the Necrons have recorded the highest overall win rate. The table prints:
+
+| Faction | Pick Rate | Win Rate |
+|---|---|---|
+| Space Marines | 41.5% | 50.5% |
+| Necrons | 21.9% | 55.5% |
+| Orks | 19.3% | 44.5% |
+| Adeptus Mechanicus | 17.3% | 48.0% |
+
+No other pick rate or win rate is printed. The post does not say the pick rates add up to 100, and it does not call any win rate the lowest.
+
+Overall faction win rates are not the whole account. The post says it is also looking at faction and Commander matchups, and at how performance varies with battle length and player skill. Space Marine win rates have remained relatively consistent across shorter and longer battles. Necrons have performed particularly strongly in mid-length battles. Adeptus Mechanicus have tended to perform more strongly in longer battles. Ork win rates decline as battles extend. Some factions perform particularly strongly at higher levels of competitive play. The post does not name those factions. It also says win rates differ considerably between individual Commanders in the same faction. It does not name those Commanders, and it does not print those rates. No new unit, price, or ability number. The post says these insights, alongside feedback, are shaping adjustments, including those introduced in its phrase "our latest patch." That sentence does not name the patch.
+
+On cheating, the post says the team is still working on measures to identify and address cheating in online matches. They are now saving match replays internally, which lets them investigate suspected cheating. Where cheating is confirmed, they will also issue bans retrospectively. That internal save is not the player-facing Replays feature named later in the same post.
+
+In the opening weeks of the year, the post says they are aiming to introduce Multiplayer Pings, Replays & Spectator Mode, and the first free Map Pack, alongside further fixes and improvements. Aiming to is not a statement that these are already in the current build. The post gives no day inside those weeks. The 19 December development update still says updates through the opening months of 2027 will introduce features such as Multiplayer Pings, Spectator Mode and Replays, alongside new maps. The two sentences stay side by side. The order is not the same: this post says Replays & Spectator Mode, and it names a first free Map Pack rather than new maps.
+
+The same post says many players want patch notes to include actual stats and numerical values. The team will revisit that approach in the New Year, because individual values do not always tell the full story of how a unit or weapon performs. This message does not add those numbers, and it does not say the next note will print every value.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Day 1 Patch
 

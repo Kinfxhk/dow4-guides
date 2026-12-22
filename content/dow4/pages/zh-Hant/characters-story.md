@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: characters-story
 title: 人物與劇情關係
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 人物與劇情關係
@@ -111,6 +111,12 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-rave
 **【官方】** Steam 社區公告時間是 2026-12-19 00:13:36（香港時間）。標題是 Dawn of War IV – Development Update。不是補丁，沒有版本號。Year 1 Expansion 再次點名 Blood Ravens Story Prologue 與 AFTERMATH Campaign Expansion，並說目前只給了一瞥，2027 年還有更多要公開。新年會再分享一份更新過的 Year 1 內容路線圖。這則不是那份路線圖，沒有新的故事名字，也沒有改寫上面的 2027 年春與夏。
 
 來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+
+**【官方】** Steam 社區公告時間是 2026-12-23 00:00:29（香港時間）。標題是 A Message from the KING Art Team。這次打開的公告頁，標題掛在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新聞 API 的作者欄是 Strongly Ron。這次打開的公告 HTML 沒有印出這個名字。不是補丁，沒有版本號。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。
+
+公告說，他們與 Games Workshop、Deep Silver 一起，正在探索現有 Year 1 Expansion 之後還可以怎麼走，而現在分享具體內容還太早。又說希望帶出很多派系、故事、模式與世界。一個名字都沒有。這句不是 Aftermath 派系的名字，也不是 Prologue 那位英雄的名字。沒有改寫上面的 2027 年春與夏。新年會再分享一份更新過的 Year 1 內容路線圖，包括更具體的推出時間。這則不是那份路線圖。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 開發者 AMA：Lion、Guilliman、Angelos
 

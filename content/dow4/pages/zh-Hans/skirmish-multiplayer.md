@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: skirmish-multiplayer
 title: Skirmish 与多人
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 # Skirmish 与多人
@@ -118,6 +118,33 @@ Elliott：核心之一是阵营要像设定里那样。多人要公平，但对�
 **【官方】** Hotfix Update 改善了多人大厅性能，以及服务器性能和稳定性。进多人或合作前，官方要求所有玩家都装上最新更新。完整热修条目见 [开发者日志与专访](dev-diaries.md)。
 
 来源：https://www.deepsilver.com/games/dawn-of-war-iv/news/hotfix-update
+
+## KING Art 消息（2026-12-23）
+
+**【官方】** Steam 社区公告时间是 2026-12-23 00:00:29（香港时间）。标题是 A Message from the KING Art Team。这次打开的公告页，标题挂在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新闻 API 的作者栏是 Strongly Ron。这次打开的公告 HTML 没有印出这个名字。不是补丁，没有版本号。这次打开的 Deep Silver 美国英文新闻第 1 页没有同题。这次监看的 Warhammer Community 列表没有同址。本站未实机复核。
+
+自上市起，公告说玩家在 Kronus 打了超过 2200 万场战斗，并用 Painter 超过 270 万次。这两句不是同时在线人数。
+
+公告里的表，斜体说明原文是 Multiplayer data from launch to the release of Patch 2。正文说 Space Marines 是多人最常选的阵营，占超过四成选择，而 Necrons 的整体胜率最高。表上印的是：
+
+| 阵营 | 选用率 | 胜率 |
+|---|---|---|
+| Space Marines | 41.5% | 50.5% |
+| Necrons | 21.9% | 55.5% |
+| Orks | 19.3% | 44.5% |
+| Adeptus Mechanicus | 17.3% | 48.0% |
+
+没有印出其他选用率或胜率。公告没有写这些选用率加总为 100，也没有把任何一个胜率称为最低。
+
+整体阵营胜率不是全部。公告也在看阵营与 Commander 的对阵，以及战斗长短和玩家技术带来的差异。Space Marines 的胜率在较短与较长的战斗里相对稳定。Necrons 在中等长度的战斗特别强。Adeptus Mechanicus 倾向在较长的战斗更强。Orks 的胜率随战斗变长而下降。有些阵营在较高竞技水平特别强，公告没有点名。同一阵营里，个别 Commander 的胜率有相当差异。没有点名，也没有印出那些胜率。没有新的单位、价格或技能数字。公告说这些观察加上反馈，正在影响调整，包括「our latest patch」里的调整。这句没有写出补丁名字。
+
+关于作弊，公告说他们仍在做识别并处理在线对战作弊的措施。现在会在内部保存对战回放，以便调查可疑作弊。确认之后，也会追溯封禁。这个内部保存，不是同一则后文要给玩家的 Replays 功能。
+
+2027 年开头的数周，公告说他们打算引入 Multiplayer Pings、Replays 与 Spectator Mode，以及第一个免费 Map Pack，并加上进一步的修正与改进。打算引入不是「现有版本已经有」。那几周里没有写日子。12 月 19 日的开发更新仍写，2027 年开头数月的更新会引入例如 Multiplayer Pings、Spectator Mode 与 Replays，以及新地图。两句并列。次序也不一样：这则写的是 Replays 与 Spectator Mode，并点名第一个免费 Map Pack，而不是新地图。
+
+同一则说，不少玩家希望补丁说明包含实际数值。他们会在新年重新看这个做法，因为单个数值不一定能说明单位或武器在战场上的全部表现。这则没有补上那些数字，也没有写成下一则说明会印出每一个数值。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Day 1 Patch
 

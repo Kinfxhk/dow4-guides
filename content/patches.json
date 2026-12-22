@@ -1,6 +1,65 @@
 {
   "entries": [
     {
+      "at": "2026-12-23T00:00:29+08:00",
+      "kind": "announcement",
+      "title": "A Message from the KING Art Team",
+      "gid": "1852363463751917",
+      "url": "https://store.steampowered.com/news/app/2272360/view/1852363463751917",
+      "highlights": {
+        "zh-Hant": [
+          "Steam 社區公告時間是 2026-12-23 00:00:29（香港時間）。標題是 A Message from the KING Art Team。這次打開的公告頁，標題掛在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新聞 API 的作者欄是 Strongly Ron；這次打開的公告 HTML 沒有印出這個名字。沒有版本號。不是補丁。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。公告說他們要去過聖誕假期，沒有寫回歸日期。",
+          "自上市起，玩家在 Kronus 打了超過 2200 萬場戰鬥，Painter 用了超過 270 萬次。這兩句不是同時在線人數。",
+          "與 Games Workshop、Deep Silver 一起探索現有 Year 1 Expansion 之後還可以怎麼走。公告說現在分享具體內容還太早。後文說希望帶出很多派系、故事、模式與世界，但沒有點名。不是已公布的清單，也不改 2027 年春與夏的窗口。",
+          "多人數據的斜體說明原文是 Multiplayer data from launch to the release of Patch 2。正文說 Space Marines 是多人最常選的派系，超過四成選擇；Necrons 的整體勝率最高。表：Space Marines 選用 41.5%、勝率 50.5%；Necrons 21.9%、55.5%；Orks 19.3%、44.5%；Adeptus Mechanicus 17.3%、48.0%。沒有其他選用率或勝率。公告沒有寫選用率加總，也沒有把任一勝率稱為最低。",
+          "整體派系勝率不是全部。Space Marines 的勝率在較短與較長戰鬥裡相對穩定。Necrons 在中等長度戰鬥特別強。Adeptus Mechanicus 傾向在較長戰鬥更強。Orks 的勝率隨戰鬥變長而下降。有些派系在較高競技水平特別強，沒有點名。同一派系的個別 Commander 勝率有相當差異，沒有點名，也沒有那些數字。這些觀察加上回饋，正在影響調整，包括「our latest patch」；該句沒有寫出補丁名字。沒有新的單位、價格或技能數字。",
+          "作弊：仍在做辨識並處理線上對戰作弊的措施。現在會在內部儲存對戰重播，以便調查可疑作弊；確認後也會追溯封禁。這個內部儲存不是同一則後文要給玩家的 Replays。",
+          "2027 年開頭數週，打算引入 Multiplayer Pings、Replays 與 Spectator Mode，以及第一個免費 Map Pack，並加上進一步修正與改進。不是現有版本已經有。那幾週沒有日子。12 月 19 日開發更新仍寫開頭數月會引入例如那三項，以及新地圖。兩句並列，次序也不相同。新年會再分享更新過的 Year 1 內容路線圖，包括更具體的推出時間。這則不是那份路線圖。",
+          "不少玩家希望補丁說明包含實際數值。他們會在新年重新看這個做法，因為單個數值不一定說明單位或武器的全部表現。這則沒有補上那些數字，也沒有寫成下一則會印出每一個數值。"
+        ],
+        "zh-Hans": [
+          "Steam 社区公告时间是 2026-12-23 00:00:29（香港时间）。标题是 A Message from the KING Art Team。这次打开的公告页，标题挂在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新闻 API 的作者栏是 Strongly Ron；这次打开的公告 HTML 没有印出这个名字。没有版本号。不是补丁。这次打开的 Deep Silver 美国英文新闻第 1 页没有同题。这次监看的 Warhammer Community 列表没有同址。本站未实机复核。公告说他们要去过圣诞假期，没有写回归日期。",
+          "自上市起，玩家在 Kronus 打了超过 2200 万场战斗，Painter 用了超过 270 万次。这两句不是同时在线人数。",
+          "与 Games Workshop、Deep Silver 一起探索现有 Year 1 Expansion 之后还可以怎么走。公告说现在分享具体内容还太早。后文说希望带出很多阵营、故事、模式与世界，但没有点名。不是已公布的清单，也不改 2027 年春与夏的窗口。",
+          "多人数据的斜体说明原文是 Multiplayer data from launch to the release of Patch 2。正文说 Space Marines 是多人最常选的阵营，超过四成选择；Necrons 的整体胜率最高。表：Space Marines 选用 41.5%、胜率 50.5%；Necrons 21.9%、55.5%；Orks 19.3%、44.5%；Adeptus Mechanicus 17.3%、48.0%。没有其他选用率或胜率。公告没有写选用率加总，也没有把任一胜率称为最低。",
+          "整体阵营胜率不是全部。Space Marines 的胜率在较短与较长战斗里相对稳定。Necrons 在中等长度战斗特别强。Adeptus Mechanicus 倾向在较长战斗更强。Orks 的胜率随战斗变长而下降。有些阵营在较高竞技水平特别强，没有点名。同一阵营的个别 Commander 胜率有相当差异，没有点名，也没有那些数字。这些观察加上反馈，正在影响调整，包括「our latest patch」；该句没有写出补丁名字。没有新的单位、价格或技能数字。",
+          "作弊：仍在做识别并处理在线对战作弊的措施。现在会在内部保存对战回放，以便调查可疑作弊；确认后也会追溯封禁。这个内部保存不是同一则后文要给玩家的 Replays。",
+          "2027 年开头数周，打算引入 Multiplayer Pings、Replays 与 Spectator Mode，以及第一个免费 Map Pack，并加上进一步修正与改进。不是现有版本已经有。那几周没有日子。12 月 19 日开发更新仍写开头数月会引入例如那三项，以及新地图。两句并列，次序也不相同。新年会再分享更新过的 Year 1 内容路线图，包括更具体的推出时间。这则不是那份路线图。",
+          "不少玩家希望补丁说明包含实际数值。他们会在新年重新看这个做法，因为单个数值不一定说明单位或武器的全部表现。这则没有补上那些数字，也没有写成下一则会印出每一个数值。"
+        ],
+        "en": [
+          "The Steam community announcement is timed 2026-12-23 00:00:29 (Hong Kong time). The title is A Message from the KING Art Team. The opened announcement page is titled under Warhammer 40,000: Dawn of War IV. The post signs off Your KING Art Team. The Steam news API author field is Strongly Ron; that name is not printed in the announcement HTML opened this pass. No version number. Not a patch. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game. The post says they are heading off for a Christmas break. It prints no return date.",
+          "Since launch, players have played over 22 million battles across Kronus, and have used the Painter more than 2.7 million times. Those two sentences are not a concurrent-player count.",
+          "With Games Workshop and Deep Silver, they are exploring where the game could go beyond the current Year 1 Expansion. The post says it is still a little too early to share specifics. A later sentence says there are many factions, stories, modes, and worlds they would love to bring. It names none. Not a published list, and it does not move the Spring 2027 or Summer 2027 windows.",
+          "The table caption, in the post's italics, is: Multiplayer data from launch to the release of Patch 2. The prose says Space Marines are the most popular multiplayer faction, over 40% of selections, and that Necrons recorded the highest overall win rate. Table: Space Marines pick 41.5%, win 50.5%; Necrons 21.9%, 55.5%; Orks 19.3%, 44.5%; Adeptus Mechanicus 17.3%, 48.0%. No other pick rate or win rate. The post does not say the pick rates sum, and it does not call any win rate the lowest.",
+          "Overall faction win rates are not the whole account. Space Marine win rates stayed relatively consistent across shorter and longer battles. Necrons were particularly strong in mid-length battles. Adeptus Mechanicus tended to be stronger in longer battles. Ork win rates decline as battles extend. Some factions are particularly strong at higher levels of competitive play; none are named. Win rates differ considerably between individual Commanders in the same faction; no names and no those rates. These insights, with feedback, are shaping adjustments, including those in the phrase \"our latest patch.\" That sentence does not name the patch. No new unit, price, or ability numbers.",
+          "Cheating: they are still working on measures to identify and address cheating in online matches. They are now saving match replays internally to investigate suspected cheating, and confirmed cheating will also draw bans retrospectively. That internal save is not the player-facing Replays feature later in the same post.",
+          "In the opening weeks of the year they are aiming to introduce Multiplayer Pings, Replays & Spectator Mode, and the first free Map Pack, alongside further fixes and improvements. Not described as already in the current build. No day inside those weeks. The 19 December development update still says the opening months of 2027 will introduce features such as those three, alongside new maps. The two sentences stay side by side, and the order is not the same. An updated Year 1 content roadmap, including more details on release timings, will be shared in the New Year. This post is not that roadmap.",
+          "Many players want patch notes to include actual stats and numerical values. The team will revisit that approach in the New Year, because individual values do not always tell the full story of how a unit or weapon performs. This message does not add those numbers, and it does not say the next note will print every value."
+        ],
+        "ja": [
+          "Steam コミュニティ告知の時刻は 2026-12-23 00:00:29（香港時間）。題は A Message from the KING Art Team。今回開いた告知ページの題は Warhammer 40,000: Dawn of War IV の下にある。本文の結びは Your KING Art Team。Steam ニュース API の著者欄は Strongly Ron。今回開いた告知 HTML にはこの名前がない。バージョン番号はない。パッチではない。今回開いた Deep Silver の米国英語ニュース 1 頁に同題はなく、監視した Warhammer Community の一覧に同じ URL もない。本サイトは実機未確認。告知はクリスマスの休みに入ると書き、戻る日はない。",
+          "発売以降、Kronus で 2200 万を超える戦闘があり、Painter は 270 万回を超えて使われた。この二文は同時接続数ではない。",
+          "Games Workshop と Deep Silver とともに、現在の Year 1 Expansion の先を探っている。具体的な中身を共有するにはまだ少し早い。後の文は、生かしたい勢力、物語、モード、世界がたくさんあると書く。名前はない。公開済みの一覧ではなく、2027 年春と夏の窓も動かさない。",
+          "表の斜体は原文のまま Multiplayer data from launch to the release of Patch 2。本文は、Space Marines がマルチで最も選ばれ、選択の 4 割を超え、Necrons の総合勝率が最も高いと書く。表：Space Marines の選択 41.5%、勝率 50.5%。Necrons 21.9%、55.5%。Orks 19.3%、44.5%。Adeptus Mechanicus 17.3%、48.0%。ほかの選択率や勝率はない。合計が 100 だとは書かず、どの勝率も最低とは呼ばない。",
+          "勢力全体の勝率が全部ではない。Space Marines の勝率は短い戦闘と長い戦闘で比較的安定。Necrons は中くらいの長さで特に強い。Adeptus Mechanicus は長い戦闘でより強い傾向。Orks の勝率は戦闘が長くなると下がる。一部の勢力は高い競技水準で特に強いが、名指しはない。同じ勢力の個々の Commander の勝率にはかなりの差がある。名前もその数字もない。これらの観察とフィードバックが調整を形作り、\"our latest patch\" の調整も含まれる。その文はパッチ名を書かない。新しいユニット、価格、スキルの数値はない。",
+          "チート：オンライン対戦のチートを見つけ、対処する作業を続けている。試合のリプレイを内部で保存し、疑わしいチートを調べる。確認されれば遡って BAN も出す。この内部保存は、同じ告知の後の文のプレイヤー向け Replays ではない。",
+          "年の序盤の数週間に、Multiplayer Pings、Replays & Spectator Mode、最初の無料 Map Pack の導入を目指し、さらなる修正と改善も合わせる。現行ビルドに既にあるとは書いていない。その数週間の中の日はない。12月19日の開発アップデートは、なお序盤の数か月にその三つなどを導入し、新しいマップも加えると書く。二つの文は並べ、順序も同じではない。新年に、発売時期の詳しい内容を含む更新した Year 1 の内容ロードマップを共有する。この告知自体はそのロードマップではない。",
+          "パッチノートに実際の数値を載せてほしいという声が多い。個々の数値だけでは戦場での働きの全部は分からない、という理由で、新年にこのやり方を見直す。この告知は数字を足さず、次のノートがすべての数値を印字するとも書かない。"
+        ],
+        "ko": [
+          "Steam 커뮤니티 공지 시각은 2026-12-23 00:00:29（홍콩 시간）이다. 제목은 A Message from the KING Art Team이다. 이번에 연 공지 페이지의 제목은 Warhammer 40,000: Dawn of War IV 아래에 있다. 본문 서명은 Your KING Art Team이다. Steam 뉴스 API의 작성자 칸은 Strongly Ron이다. 이번에 연 공지 HTML에는 이 이름이 없다. 버전 번호는 없다. 패치가 아니다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없고, 감시한 Warhammer Community 목록에 같은 URL도 없다. 이 사이트는 실기 확인을 하지 않았다. 공지는 크리스마스 휴가로 들어간다고 적고, 돌아오는 날짜는 없다.",
+          "출시 이후 Kronus에서 2,200만 회가 넘는 전투가 있었고, Painter는 270만 회가 넘게 쓰였다. 이 두 문장은 동시 접속자 수가 아니다.",
+          "Games Workshop, Deep Silver과 함께 현재 Year 1 Expansion 이후를 살펴보고 있다. 구체적인 내용을 나누기에는 아직 조금 이르다. 뒷문장은 살리고 싶은 진영, 이야기, 모드, 세계가 많다고 적는다. 이름은 없다. 공개된 목록이 아니고, 2027년 봄과 여름 구간도 옮기지 않는다.",
+          "표의 이탤릭 원문은 Multiplayer data from launch to the release of Patch 2이다. 본문은 Space Marines가 멀티에서 가장 많이 선택되고 40%를 넘으며, Necrons의 전체 승률이 가장 높다고 적는다. 표: Space Marines 선택 41.5%, 승률 50.5%. Necrons 21.9%, 55.5%. Orks 19.3%, 44.5%. Adeptus Mechanicus 17.3%, 48.0%. 다른 선택 비율이나 승률은 없다. 합이 100이라고 적지 않고, 어느 승률도 최저라고 부르지 않는다.",
+          "진영 전체 승률이 전부는 아니다. Space Marines 승률은 짧은 전투와 긴 전투에서 비교적 비슷했다. Necrons는 중간 길이에서 특히 강했다. Adeptus Mechanicus는 긴 전투에서 더 강한 편이었다. Orks 승률은 전투가 길어질수록 내려갔다. 일부 진영은 더 높은 경쟁 수준에서 특히 강하지만 이름은 없다. 같은 진영의 개별 Commander 승률 차이가 상당하다. 이름도 그 숫자도 없다. 이 관찰과 피드백이 조정을 만들며, \"our latest patch\"의 조정도 포함된다. 그 문장은 패치 이름을 쓰지 않는다. 새 유닛·가격·스킬 숫자는 없다.",
+          "치트: 온라인 대전의 치트를 찾고 다루는 작업을 계속한다. 지금은 경기 리플레이를 내부에 저장해 의심되는 치트를 조사한다. 확인되면 소급 제재도 한다. 이 내부 저장은 같은 공지 뒷문장의 플레이어용 Replays가 아니다.",
+          "올해 초반 몇 주 안에 Multiplayer Pings, Replays & Spectator Mode, 첫 무료 Map Pack 도입을 목표로 하고, 추가 수정과 개선도 함께 둔다. 현재 빌드에 이미 있다고 적지 않는다. 그 몇 주 안의 날짜는 없다. 12월 19일 개발 업데이트는 여전히 초반 몇 달에 그 세 가지 등을 넣고 새 맵도 함께 둔다고 적는다. 두 문장은 나란히 두고 순서도 같지 않다. 새해에, 출시 시점을 더 담은 갱신 Year 1 콘텐츠 로드맵을 공유한다. 이 공지 자체가 그 로드맵은 아니다.",
+          "많은 플레이어가 패치 노트에 실제 수치를 넣어 달라고 한다. 개별 값이 전장에서의 전부를 말해주지는 않는다는 이유로, 새해에 이 방식을 다시 본다. 이 공지는 그 숫자를 더하지 않고, 다음 노트가 모든 값을 찍는다고도 적지 않는다."
+        ]
+      }
+    },
+    {
       "at": "2026-12-19T00:13:36+08:00",
       "kind": "announcement",
       "title": "Dawn of War IV – Development Update",

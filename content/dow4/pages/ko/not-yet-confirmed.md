@@ -2,7 +2,7 @@
 locale: ko
 slug: not-yet-confirmed
 title: 아직 확인되지 않은 항목
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 아직 확인되지 않은 항목
@@ -41,6 +41,10 @@ updated: 2026-12-19
 
 출처: https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
+**【공식】** 2026-12-23 Steam 메시지는, 많은 플레이어가 패치 노트에 실제 수치를 넣어 달라고 한다고 적는다. 새해에 이 방식을 다시 본다. 이유로, 개별 값이 유닛이나 무기가 전장에서 어떻게 작동하는지의 전부를 말해주지는 않는다고 적는다. 이 공지는 새 형식을 공개하지 않고, Patch 2나 그 이전 노트에 숫자를 더하지 않는다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463751917
+
 - 완전한 유닛 표, wargear 표, 멀티 밸런스 표, 맵 목록.
 - 확인된 이스터에그 목록. 플레이어 제보（게임에서 아직 확인하지 않은 것도 포함）는 [이스터에그와 전작 오마주](easter-eggs.md) 에 두었습니다. 직접 찾아볼 수 있지만, 확인된 목록은 아닙니다.
 
@@ -65,6 +69,7 @@ updated: 2026-12-19
 | Last Stand companion（매뉴얼） | 이전 공식: 최대 4 | 2026-12-15 매뉴얼: Strikeforce 2에서 3, 그리고 최대 3을 더 |
 | 이야기 시점（매뉴얼） | 이야기 글은 약 200년, PLAION은 수십 년 | 매뉴얼: Dark Crusade 이후 수 세기（centuries）. 연수는 없음 |
 | 상위 자원 낱말 | 패치 노트: Power | 매뉴얼 UI 설명: Energy |
+| 2027 기능 시기（2026-12-23） | 12월 19일 개발 업데이트: 2027년 초반 몇 달에 Multiplayer Pings, Spectator Mode, Replays 등의 도입과 새 맵 | 12월 23일 메시지: 초반 몇 주에 Multiplayer Pings, Replays & Spectator Mode와 첫 무료 Map Pack 도입을 목표로 한다. 현재 빌드에 이미 있다고 적지 않는다. 그 몇 주 안의 날짜는 없다 |
 
 이야기 시점, Crusade가 출시 때 들어 있는지, Last Stand companion 수, 상위 자원을 Power라고 하는지 Energy라고 하는지. 공개 문장은 지금 서로 다릅니다. 하나의 숫자나 하나의 낱말로 바꾸지 않습니다.
 
@@ -76,6 +81,7 @@ https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 2025년 말 AMA에서 아직 정해지지 않았던 일
 

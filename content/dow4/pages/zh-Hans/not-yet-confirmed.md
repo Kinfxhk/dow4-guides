@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: not-yet-confirmed
 title: 尚未确认
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 尚未确认
@@ -41,6 +41,10 @@ updated: 2026-12-19
 
 来源：https://store.steampowered.com/news/app/2272360/view/1850460852999539
 
+**【官方】** 2026-12-23 的 Steam 消息说，不少玩家希望补丁说明包含实际数值。他们会在新年重新看这个做法。公告给的理由是，单个数值不一定能说明单位或武器在战场上的全部表现。这则没有公布新的格式，也没有把数字补进 Patch 2 或更早的说明。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
+
 - 完整单位表、wargear 表、多人平衡表和地图清单。
 - 已确认的彩蛋清单。玩家回报、尚未核实的线索另见 [彩蛋与前作回带](easter-eggs.md)，方便自己进游戏查，不是已确认清单。
 
@@ -65,6 +69,7 @@ updated: 2026-12-19
 | Last Stand 同伴（手册） | 较早官方：最多 4 个 | 2026-12-15 手册：Strikeforce 2 至 3 名，并写最多再带 3 名 |
 | 故事时间（手册） | 故事文约 200 年；PLAION 数十年 | 手册：Dark Crusade 之后数个世纪（centuries），没有写年数 |
 | 进阶资源用字 | 补丁说明：Power | 手册界面说明：Energy |
+| 2027 功能时间（2026-12-23） | 12 月 19 日开发更新：2027 年开头数月会引入例如 Multiplayer Pings、Spectator Mode 与 Replays，以及新地图 | 12 月 23 日消息：开头数周打算引入 Multiplayer Pings、Replays 与 Spectator Mode，以及第一个免费 Map Pack。没有写成现有版本已有。那几周没有日子 |
 
 故事时间、Crusade 是否随上市附上、Last Stand 同伴人数，以及进阶资源叫 Power 还是 Energy，公开文字目前对不上。不改成同一个数字或同一个词。
 
@@ -76,6 +81,7 @@ https://game.wiki/dawn-of-war-4/last-stand
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
 https://store.steampowered.com/news/app/2272360/view/1852363463737887
+https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 2025 年末 AMA 当时还没定的事
 

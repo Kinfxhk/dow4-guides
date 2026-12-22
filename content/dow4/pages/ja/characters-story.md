@@ -2,7 +2,7 @@
 locale: ja
 slug: characters-story
 title: 登場人物と物語
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 登場人物と物語
@@ -115,6 +115,12 @@ Nulpherus-1 は、上の Adeptus Mechanicus CGI が開幕で名を出してい�
 **【公式】** Steam コミュニティ告知の時刻は 2026-12-19 00:13:36（香港時間）です。タイトルは Dawn of War IV – Development Update。パッチではなく、バージョン番号もありません。Year 1 Expansion は再び Blood Ravens Story Prologue と AFTERMATH Campaign Expansion を名指しし、これまでは一端を見せただけで、2027 年にまだ明かすことがあると書きます。新年には更新された Year 1 の内容ロードマップを共有します。この告知はそのロードマップではなく、新しい物語の名前もなく、上の 2027 年春と夏も書き換えていません。
 
 出典：https://store.steampowered.com/news/app/2272360/view/1852363463737887
+
+**【公式】** Steam コミュニティ告知の時刻は 2026-12-23 00:00:29（香港時間）。題は A Message from the KING Art Team。今回開いた告知ページの題は Warhammer 40,000: Dawn of War IV の下にある。本文の結びは Your KING Art Team。Steam ニュース API の著者欄は Strongly Ron。今回開いた告知 HTML にはこの名前がない。パッチではなく、バージョン番号もない。今回開いた Deep Silver の米国英語ニュース 1 頁に同題はない。今回監視した Warhammer Community の一覧に同じ URL はない。本サイトは実機未確認。
+
+Games Workshop と Deep Silver とともに、現在の Year 1 Expansion の先を探っていて、具体的な中身を共有するにはまだ少し早いと書く。生かしたい勢力、物語、モード、世界がたくさんあるとも書く。名前は一つもない。この文は Aftermath の勢力名ではなく、Prologue の英雄の名でもない。上の 2027 年春と夏も書き換えない。新年に、発売時期の詳しい内容を含む、更新した Year 1 の内容ロードマップを共有する。この告知自体はそのロードマップではない。
+
+出典：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 開発者 AMA：Lion、Guilliman、Angelos
 

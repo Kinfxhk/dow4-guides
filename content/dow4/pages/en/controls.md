@@ -2,7 +2,7 @@
 locale: en
 slug: controls
 title: Controls and hotkeys
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # Controls and hotkeys
@@ -81,6 +81,16 @@ ONGOING IMPROVEMENTS on the same image include Input Lag. The prose says battlef
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art message (2026-12-23)
+
+**[Official]** Steam community announcement timed 2026-12-23 00:00:29 (Hong Kong time). The title is A Message from the KING Art Team. The opened announcement page is titled under Warhammer 40,000: Dawn of War IV. The post signs off Your KING Art Team. The Steam news API author field is Strongly Ron. That name is not printed in the announcement HTML opened this pass. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+In the opening weeks of the year, the post says they are aiming to introduce Multiplayer Pings, Replays & Spectator Mode, and the first free Map Pack, alongside further fixes and improvements. This is not a hotkey rebind, not a new default, and not described as already in the current build. No day inside those weeks. The 19 December section above still says updates in the opening months of 2027 will introduce features such as Multiplayer Pings, Spectator Mode and Replays, alongside new maps. The two sentences stay side by side. This post's order is Replays & Spectator Mode, and it names a first free Map Pack rather than new maps.
+
+The same post says match replays are now saved internally so the team can investigate suspected cheating, and that confirmed cheating will also draw bans retrospectively. That internal save is not the player-facing Replays feature in the sentence above.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2 (2026-12-18)
 

@@ -2,7 +2,7 @@
 locale: en
 slug: characters-story
 title: Characters and story
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # Characters and story
@@ -111,6 +111,12 @@ Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/warhammer-40-000-d
 **[Official]** The Steam community post is timestamped 2026-12-19 00:13:36 (Hong Kong time). The title is Dawn of War IV – Development Update. It is not a patch, and it has no version number. The Year 1 Expansion again names the Blood Ravens Story Prologue and the AFTERMATH Campaign Expansion. It says only a glimpse has been given so far, with more to reveal in 2027. An updated Year 1 content roadmap will be shared in the New Year. This post is not that roadmap. It adds no new story names, and it does not rewrite the Spring 2027 and Summer 2027 windows above.
 
 Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+
+**[Official]** Steam community announcement timed 2026-12-23 00:00:29 (Hong Kong time). The title is A Message from the KING Art Team. The opened announcement page is titled under Warhammer 40,000: Dawn of War IV. The post signs off Your KING Art Team. The Steam news API author field is Strongly Ron. That name is not printed in the announcement HTML opened this pass. Not a patch. No version number. This pass, Deep Silver's US English news page 1 has no matching card. The watched Warhammer Community list has no matching URL. This site has not checked it in-game.
+
+The post says that, with Games Workshop and Deep Silver, they are exploring where the game could go beyond the current Year 1 Expansion, and that it is still a little too early to share specifics. It also says there are many factions, stories, modes, and worlds they would love to bring. It names none of them. That sentence is not the name of the Aftermath faction, and it does not name the Prologue hero. It does not rewrite the Spring 2027 or Summer 2027 windows above. An updated Year 1 content roadmap, including more details on release timings, will be shared in the New Year. This post is not that roadmap.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Developer AMA: the Lion, Guilliman, and Angelos
 

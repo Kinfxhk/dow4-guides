@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: release-editions
 title: 發行與版本
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 發行與版本
@@ -113,6 +113,20 @@ Crusade Mode 被寫成 2027 年開頭數月的重點，以及一份大型免費�
 
 來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art 訊息（2026-12-23）
+
+**【官方】** Steam 社區公告時間是 2026-12-23 00:00:29（香港時間）。標題是 A Message from the KING Art Team。這次打開的公告頁，標題掛在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新聞 API 的作者欄是 Strongly Ron。這次打開的公告 HTML 沒有印出這個名字。不是補丁，沒有版本號。這次打開的 Deep Silver 美國英文新聞第 1 頁沒有同題。這次監看的 Warhammer Community 列表沒有同址。本站未實機覆核。
+
+自上市起，公告說玩家在 Kronus 打了超過 2200 萬場戰鬥。這句不是同時在線人數。Painter 的使用次數見 [Army Painter](army-painter.md)。
+
+公告說，他們與 Games Workshop、Deep Silver 一起，正在探索現有 Year 1 Expansion 之後還可以怎麼走。又說現在分享具體內容還太早。後文說，他們希望帶出很多派系、故事、模式與世界。一個名字都沒有。這句不是已公布的清單，也沒有改寫上面的 2027 年春與 2027 年夏。
+
+2027 年開頭的數週，他們打算引入 Multiplayer Pings、Replays 與 Spectator Mode，以及第一個免費 Map Pack，並加上進一步的修正與改進。沒有寫成現有版本已經有。那幾週裡沒有日子。上面 12 月 19 日的說明仍把例如 Multiplayer Pings、Spectator Mode 與 Replays，以及新地圖，放在 2027 年開頭數月。兩句並列。這則沒有改 Crusade Mode 的名稱，也沒有挪動那個模式。
+
+新年會再分享一份更新過的 Year 1 內容路線圖，包括更具體的推出時間。這則不是那份路線圖。公告也說他們要去過聖誕假期。沒有寫回歸日期。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 語言
 

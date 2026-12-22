@@ -2,7 +2,7 @@
 locale: ko
 slug: characters-story
 title: 인물과 이야기
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 인물과 이야기
@@ -109,6 +109,12 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/brothers-in-arms-blood-rave
 **【공식】** Steam 커뮤니티 공지 시각은 2026-12-19 00:13:36（홍콩 시간）입니다. 제목은 Dawn of War IV – Development Update입니다. 패치가 아니고 버전 번호도 없습니다. Year 1 Expansion은 다시 Blood Ravens Story Prologue와 AFTERMATH Campaign Expansion을 지목하고, 지금까지는 일부만 보여 줬으며 2027년에 더 밝힐 것이 있다고 적습니다. 새해에 갱신된 Year 1 콘텐츠 로드맵을 공유합니다. 이 공지는 그 로드맵이 아닙니다. 새 이야기 이름도 없고, 위의 2027년 봄과 여름도 다시 쓰지 않습니다.
 
 출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-23 00:00:29（홍콩 시간）이다. 제목은 A Message from the KING Art Team이다. 이번에 연 공지 페이지의 제목은 Warhammer 40,000: Dawn of War IV 아래에 있다. 본문 서명은 Your KING Art Team이다. Steam 뉴스 API의 작성자 칸은 Strongly Ron이다. 이번에 연 공지 HTML에는 이 이름이 없다. 패치가 아니고 버전 번호도 없다. 이번에 연 Deep Silver 미국 영어 뉴스 1페이지에 같은 제목은 없다. 이번에 감시한 Warhammer Community 목록에 같은 URL은 없다. 이 사이트는 실기 확인을 하지 않았다.
+
+Games Workshop, Deep Silver과 함께 현재 Year 1 Expansion 이후를 살펴보고 있으며, 구체적인 내용을 나누기에는 아직 조금 이르다고 적는다. 살리고 싶은 진영, 이야기, 모드, 세계가 많다고도 적는다. 이름은 하나도 없다. 이 문장은 Aftermath 진영의 이름이 아니고, Prologue 영웅의 이름도 아니다. 위의 2027년 봄과 여름도 다시 쓰지 않는다. 새해에, 출시 시점을 더 담은 갱신 Year 1 콘텐츠 로드맵을 공유한다. 이 공지 자체가 그 로드맵은 아니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## 개발자 AMA: Lion, Guilliman, Angelos
 

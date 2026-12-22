@@ -2,7 +2,7 @@
 locale: zh-Hans
 slug: controls
 title: 操作与热键
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 # 操作与热键
@@ -81,6 +81,16 @@ updated: 2026-12-19
 
 来源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
 https://clan.steamstatic.com/images/45746738/c7449f83173db5e4a455be1ce42420d7c1b068cd.png
+
+## KING Art 消息（2026-12-23）
+
+**【官方】** Steam 社区公告时间是 2026-12-23 00:00:29（香港时间）。标题是 A Message from the KING Art Team。这次打开的公告页，标题挂在 Warhammer 40,000: Dawn of War IV 之下。正文署名 Your KING Art Team。Steam 新闻 API 的作者栏是 Strongly Ron。这次打开的公告 HTML 没有印出这个名字。不是补丁，没有版本号。这次打开的 Deep Silver 美国英文新闻第 1 页没有同题。这次监看的 Warhammer Community 列表没有同址。本站未实机复核。
+
+2027 年开头的数周，公告说他们打算引入 Multiplayer Pings、Replays 与 Spectator Mode，以及第一个免费 Map Pack，并加上进一步的修正与改进。这不是热键重绑，不是新的默认，也没有写成现有版本已经有。那几周里没有日子。上面 12 月 19 日那一节仍写，2027 年开头数月的更新会引入例如 Multiplayer Pings、Spectator Mode 与 Replays，以及新地图。两句并列。这则的次序是 Replays 与 Spectator Mode，点名的是第一个免费 Map Pack，不是新地图。
+
+同一则说，对战回放现在会在内部保存，以便调查可疑作弊；确认后也会追溯封禁。这个内部保存，不是上一句要给玩家的 Replays 功能。
+
+来源：https://store.steampowered.com/news/app/2272360/view/1852363463751917
 
 ## Patch 2（2026-12-18）
 
