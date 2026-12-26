@@ -1,6 +1,19 @@
 {
   "entries": [
   {
+    "at": "2026-12-26T16:10:00+08:00",
+    "category": "reference",
+    "slug": "not-yet-confirmed",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "待核實清單新增 WikiTactics 的 Patch 2 解包數字（build 27447005）。官方公告仍沒有平衡數字。Heavy Flamer 的 18 與「提高射程」並列，不收入單位變化表。",
+      "zh-Hans": "待核实清单新增 WikiTactics 的 Patch 2 解包数字（build 27447005）。官方公告仍没有平衡数字。Heavy Flamer 的 18 与「提高射程」并列，不收入单位变化表。",
+      "en": "Added WikiTactics Patch 2 file-diff figures (build 27447005) to the inbox. The official note still has no balance numbers. Heavy Flamer range 18 stays beside the increased-range line, and the figures are not entered in the unit-changes table.",
+      "ja": "未確認リストに WikiTactics の Patch 2 ファイル比較（build 27447005）を追加した。公式告知にバランスの数値はまだない。Heavy Flamer の 18 は射程延長と並べ、ユニット変化表には入れない。",
+      "ko": "미확인 목록에 WikiTactics의 Patch 2 파일 비교 수치(build 27447005)를 추가했다. 공식 공지에는 여전히 밸런스 숫자가 없다. Heavy Flamer 18은 사거리 증가와 나란히 두고, 유닛 변화 표에는 넣지 않는다."
+    }
+  },
+  {
     "at": "2026-12-23T00:18:00+08:00",
     "category": "reference",
     "slug": "official-updates",
