@@ -203,7 +203,7 @@ https://www.dawnofwar4db.com/beginners-guide
 
 **[Third-party]** Mission codes, internal names, and biomes catalogued from launch build 6938.118397 without plot spoilers. See [Campaign](campaign.md) for story overview.
 
-<details class="spoil"><summary>Expand 68-Mission Campaign Structure Index (Codes & Biomes)</summary>
+<details class="spoil" markdown="1"><summary>Expand 68-Mission Campaign Structure Index (Codes & Biomes)</summary>
 
 ### C00 — Prologue (2)
 
@@ -315,7 +315,7 @@ https://www.dawnofwar4db.com/beginners-guide
 | **Necrons** | 19 | 11 | 58 | 75 | 27 | 48 |
 | **Adeptus Mechanicus** | 14 | 10 | 36 | 90 | 56 | 76 |
 
-<details class="spoil"><summary>Expand Internal Building, Stratagem & Tech Tree Keys (Advanced Reference)</summary>
+<details class="spoil" markdown="1"><summary>Expand Internal Building, Stratagem & Tech Tree Keys (Advanced Reference)</summary>
 
 ### Space Marines
 - **Buildings**: `droppod`, `hq`, `listeningpost`, `powergenerator`, `powernode`, `prodcution1`, `prodcution2`, `production1`, `production2`, `production3`, `redeployment`, `researchcenter`, `turretlarge`, `turretsmall`
@@ -341,9 +341,9 @@ https://www.dawnofwar4db.com/beginners-guide
 - **Research Tech (56)**: `armorpenetration`, `conquerspeed`, `constructionspeed`, `datasmith_free_1`, `datasmith_free_2`, `datasmith_free_3`, `fortification_price_reduction`, `garrisoned_buff`, `hq_damage_cult`, `hq_damage_skitarii`, `hq_shields`, `hq_visionrange`, `ironstrider_kastelan_unlock`, `listeningpost`, `listeningpost_upgrade1`, `listeningpost_upgrade2`, `melee_power`, `moremodels_electropriest_upgrade2`, `moremodels_kastelan_upgrade1`, `moremodels_kastelan_upgrade2`, `moremodels_sicarian_upgrade1`, `moremodels_sicarian_upgrade2`, `noonetwork_bonus`, `noovision_accuracy`, `noovision_range`, `production1_armor`, `production1_infantry_health`, `production1_ironstrider_buff`, `production1_moremodels_upgrade1`, `production1_moremodels_upgrade2`, `production1_moreunits`, `production1_productionspeed_1`, `production1_sicarian_buff`, `production2_armorpenetration`, `production2_electropriest_buff`, `production2_kataphron_buff`, `production2_moremodels_upgrade1`, `production2_moremodels_upgrade2`, `production3_armor`, `production3_networkbonus`, `production4`, `productionspeed`, `productionspeed_kataphron_1`, `pylon_buff`, `pylon_range`, `pylon_toughness`, `selfrepair_basebuilding`, `selfrepair_shield`, `selfrepair_vehicle`, `shieldlarge`, `shieldsmall`, `tank_damage`, `tbd`, `turretsmall`, `upkeep_decrease`, `veterancy_production2`
 - **Abilities (36)**: `datasmith_attach_character`, `datasmith_protocol_switch`, `datasmith_repair`, `general_hero_reinforcement`, `general_structure_selfrepair`, `general_unit_reinforcement`, `general_unit_reinforcement_slow`, `kastelan_melee_debuff`, `kastelan_protocol_aegis`, `kastelan_protocol_protector`, `knightcastellan_plasmadecimator_supercharged_attack`, `knightcastellan_shieldbreakermissile`, `res_selfrepair_basebuilding`, `res_selfrepair_vehicle`, `shieldlarge_shielding_area`, `shieldsmall_selfrepair`, `sicarian_reduce_incoming_meleedmg`, `skimarshaluniq_attach_buff`, `skimarshaluniq_attach_buff_ap`, `skimarshaluniq_attach_buff_xp`, `skimarshaluniq_attach_character`, `skimarshaluniq_aurabuff`, `skimarshaluniq_hero_reinforcement`, `skimarshaluniq_modelincrease`, `skimarshaluniq_statboost`, `skimarshaluniq_statboost_addcharges`, `skorpius_disruptormissile_attack`, `tchnoarchuniq_attach_buff`, `tchnoarchuniq_attach_character`, `tchnoarchuniq_electricity`, `tchnoarchuniq_infoslaveskull`, `tchnoarchuniq_overload`, `tchnoarchuniq_repairarm`, `tchnoarchuniq_selfrepair`, `tchnoarchuniq_servoclaw`, `tchpriestuniq_attach_character`
 
+</details>
+
 ## Crusade Mode Stratagems & Additional In-Game Challenges
 
 - **Crusade Mode Stratagems (27, 2027 Free Update)**: `ancient_gates`, `annihilation`, `assimilation`, `campaign_honors`, `covert_advance`, `death_march`, `decisive_action`, `defense_priorities`, `effective_acquisition`, `fleet_march`, `fortification_complex`, `give_resource`, `grinding_halt`, `heroic_resilience`, `infamous_victory`, `internal_turmoil`, `logistics_disturbance`, `ominous_presence`, `pincer_tactics`, `renewed_esteem`, `repair_and_recuperance`, `spaceport`, `strategic_feint`, `superior_planning`, `supply_raid`, `tactically_valuable`, `weaken_defenses`
 - **Additional In-Game Badge / Trial Challenges (37)**: `achieve_adm_tchnoarchuniq_infoslaveskull`, `achieve_adm_trial_c02m01`, `achieve_adm_trial_c02m02`, `achieve_adm_trial_c02m05`, `achieve_adm_trial_c02m16`, `achieve_adm_trial_relay`, `achieve_com_count_power`, `achieve_com_count_requisition`, `achieve_com_skmp_win`, `achieve_com_trial_default`, `achieve_nec_count_c03m08`, `achieve_nec_feat_skorpekh_madness`, `achieve_nec_restoration_building`, `achieve_nec_restore_unit`, `achieve_nec_trial_c03m02`, `achieve_nec_trial_kill_turret`, `achieve_ork_count_c01m03`, `achieve_ork_shoota_choppa_or_beastboy_20_models`, `achieve_ork_trial_c01m02`, `achieve_ork_trial_c01m09`, `achieve_ork_trial_c01m14`, `achieve_ork_trial_waaagh_often`, `achieve_skmp_count_victory`, `achieve_skmp_trial_outnumbered`, `achieve_skmp_trial_power`, `achieve_spm_count_c04m05`, `achieve_spm_count_phoboscptuniq_snipershot_models_killed`, `achieve_spm_feat_droppod_kill`, `achieve_spm_trial_c04m06`, `achieve_spm_trial_c04m07`, `achieve_spm_trial_c04m09`, `achieve_spm_trial_turretLarge`, `achieve_tls_count_multiplier`, `achieve_tls_count_noDeath`, `achieve_tls_finish`, `achieve_tls_trial_allPoints`, `achieve_tls_trial_powerMatrix`
-
-</details>

@@ -4933,7 +4933,10 @@ def self_check(pages: dict, archive: dict) -> None:
     assert not dropped, dropped[:6]
     inbox = (DIST / "zh-Hant" / "not-yet-confirmed" / "index.html").read_text(encoding="utf-8")
     assert "待研究" in inbox and "待核實" in inbox and "待整理" in inbox
-    assert "還沒有項目" in inbox
+    pending_items = json.loads((CONTENT / "pending.json").read_text(encoding="utf-8")).get("items") or []
+    empty_buckets = INBOX_UI[DEFAULT]["buckets"].keys() - {item["bucket"] for item in pending_items}
+    assert inbox.count(f'<p class="inbox-empty">{esc(INBOX_UI[DEFAULT]["empty"])}</p>') == len(empty_buckets)
+    newest = max(pending_items, key=lambda item: str(item["at"]), default=None)
     fav = (DIST / "assets" / "favicon.svg").read_text(encoding="utf-8")
     assert "#170304" in fav and "rx=" not in fav
     glossary = json.loads((CONTENT / "glossary.json").read_text(encoding="utf-8"))
@@ -5097,6 +5100,11 @@ def self_check(pages: dict, archive: dict) -> None:
         assert tech_row and tech_tail in tech_row.get("text", ""), (loc, tech_tail)
         assert len(tech_row.get("text", "")) < 20000, loc
         assert not tech_row.get("split"), loc
+        achievements = (DIST / loc / "achievements-database" / "index.html").read_text(encoding="utf-8")
+        folds = re.findall(r'<details class="spoil">(.*?)</details>', achievements, re.S)
+        assert len(folds) == 2 and all("</section>" not in fold for fold in folds), loc
+        assert folds[0].count("<table>") == 5 and "<code>c00m01</code>" in folds[0], loc
+        assert folds[1].count("<ul>") == 4 and "<code>droppod</code>" in folds[1], loc
         ach_hit = next(
             (
                 row for row in loc_idx
@@ -5109,9 +5117,11 @@ def self_check(pages: dict, archive: dict) -> None:
         assert ach_hit.get("cluster"), loc
         assert len(ach_hit.get("text") or "") <= 20000, loc
         assert any(str(row.get("url") or "").endswith("#astra-militarum") for row in loc_idx), loc
-        pending_items = json.loads((CONTENT / "pending.json").read_text(encoding="utf-8")).get("items") or []
-        newest = max(pending_items, key=lambda item: str(item.get("at") or ""))
-        snippet = str((newest.get("claim") or {}).get(loc) or "")[:24]
+        claim = newest["claim"] if newest else INBOX_UI[loc]["empty"]
+        if isinstance(claim, dict):
+            claim = claim.get(loc) or claim.get(DEFAULT)
+        # Inline URLs become numbered citations in the search text.
+        snippet = " ".join(max(URL_FIND.split(str(claim or "")), key=len).split())[:24]
         assert snippet and any(
             snippet in str(row.get("text") or "") and "not-yet-confirmed" in str(row.get("url") or "")
             for row in loc_idx
