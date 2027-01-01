@@ -100,7 +100,7 @@
     toggle.addEventListener("click", function () {
       setDrawer(drawer.hidden);
     });
-    drawer.querySelectorAll("[data-close]").forEach(function (el) {
+    drawer.querySelectorAll("[data-close], a[href*='#']").forEach(function (el) {
       el.addEventListener("click", function () { setDrawer(false); });
     });
     document.addEventListener("keydown", function (e) {
@@ -137,7 +137,8 @@
   var index = null;
   var loading = null;
   var active = -1;
-  var current = [];
+  var timer = 0;
+  var searchVersion = 0;
 
   function load() {
     if (index) return Promise.resolve(index);
@@ -193,14 +194,7 @@
     return s;
   }
 
-  function render(items, q) {
-    results.innerHTML = "";
-    active = -1;
-    current = items;
-    if (!q) {
-      closeResults();
-      return;
-    }
+  function render(items) {
     results.hidden = false;
     input.setAttribute("aria-expanded", "true");
     if (!items.length) {
@@ -232,7 +226,11 @@
   }
 
   function closeResults() {
+    window.clearTimeout(timer);
+    timer = 0;
+    searchVersion++;
     results.hidden = true;
+    results.innerHTML = "";
     input.setAttribute("aria-expanded", "false");
     input.removeAttribute("aria-activedescendant");
     active = -1;
@@ -251,17 +249,14 @@
     }
   }
 
-  var timer = 0;
   input.addEventListener("input", function () {
-    var q = input.value.trim();
-    window.clearTimeout(timer);
+    closeResults();
+    var terms = termsOf(input.value);
+    if (!terms.length) return;
+    var version = searchVersion;
     timer = window.setTimeout(function () {
-      var terms = termsOf(q);
-      if (!terms.length) {
-        render([], "");
-        return;
-      }
       load().then(function (data) {
+        if (version !== searchVersion) return;
         var ranked = data
           .map(function (entry) { return { entry: entry, s: score(entry, terms) }; })
           .filter(function (row) { return row.s > 0; });
@@ -285,9 +280,9 @@
           .sort(function (a, b) { return b.s - a.s; })
           .slice(0, 12)
           .map(function (row) { return row.entry; });
-        render(top, q);
+        render(top);
       }).catch(function () {
-        render([], q);
+        if (version === searchVersion) render([]);
       });
     }, 80);
   });
@@ -298,7 +293,7 @@
       if (!links.length) return;
       e.preventDefault();
       if (e.key === "ArrowDown") active = (active + 1) % links.length;
-      else active = (active - 1 + links.length) % links.length;
+      else active = active <= 0 ? links.length - 1 : active - 1;
       highlight(active);
     } else if (e.key === "Enter") {
       if (active >= 0 && links[active]) {
@@ -311,7 +306,7 @@
   });
 
   document.addEventListener("click", function (e) {
-    if (!results.hidden && e.target !== input && !results.contains(e.target)) {
+    if ((timer || !results.hidden) && e.target !== input && !results.contains(e.target)) {
       closeResults();
     }
   });
@@ -913,9 +908,10 @@
     if (copyBtn) {
       var val = copyBtn.getAttribute("data-copy-text") || "";
       var labelEl = copyBtn.querySelector("[data-copy-label]");
-      var orig = labelEl ? labelEl.textContent : copyBtn.textContent;
       var doneText = copyBtn.getAttribute("data-copied-label") || "Copied";
       function markCopied() {
+        if (copyBtn.classList.contains("is-copied")) return;
+        var orig = labelEl ? labelEl.textContent : copyBtn.textContent;
         copyBtn.classList.add("is-copied");
         if (labelEl) labelEl.textContent = doneText;
         else copyBtn.textContent = doneText;
