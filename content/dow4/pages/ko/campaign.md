@@ -2,7 +2,7 @@
 locale: ko
 slug: campaign
 title: 캠페인
-updated: 2026-12-16
+updated: 2027-01-02
 ---
 
 # 캠페인
@@ -29,6 +29,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+
+### Year 1 캠페인 확장
+
+위의 네 줄은 현재 버전에 있는 캠페인입니다. 아래는 Year 1의 유료 스토리 확장입니다. 지금 나오는 캠페인의 결말이 아니고, Kronus의 승자도 적지 않습니다. 이 페이지는 프롤로그나 그 결말을 다시 풀지 않습니다. 이야기 문장은 [인물과 이야기](characters-story.md).
+
+**【공식】** Deep Silver의 Commander Edition 예고는 본문에 계절을 적습니다. 곧 나올 두 확장은 모두 새 캠페인과, 다른 모드의 추가 내용을 포함합니다. Blood Ravens Story Prologue는 2027년 봄, Blood Ravens의 잃어버린 모성 Aurelia로 돌아갑니다. Aftermath는 2027년 여름입니다. 에디션 내용 줄은 AFTERMATH - Campaign Expansion + New Faction 입니다. 이 문장은 영웅과 새 진영의 이름을 쓰지 않습니다.
+
+출처: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【공식】** Steam 커뮤니티 공지 시각은 2026-12-19 00:13:36（홍콩 시간）입니다. 제목은 Dawn of War IV – Development Update입니다. 패치가 아니고 버전 번호도 없습니다. Year 1 Expansion은 다시 Blood Ravens Story Prologue와 AFTERMATH Campaign Expansion을 지목하고, 지금까지는 일부만 보여 줬으며 2027년에 더 밝힐 것이 있다고 적습니다. 새해에 갱신된 Year 1 콘텐츠 로드맵을 공유합니다. 이 공지는 그 로드맵이 아닙니다. 새 이야기 이름도 없고, 위의 2027년 봄과 여름도 다시 쓰지 않습니다.
+
+출처: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 제3자（기자 명의 프리뷰／리뷰）
 

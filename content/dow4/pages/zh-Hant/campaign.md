@@ -2,7 +2,7 @@
 locale: zh-Hant
 slug: campaign
 title: 戰役
-updated: 2026-12-16
+updated: 2027-01-02
 ---
 
 # 戰役
@@ -29,6 +29,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+
+### Year 1 戰役延伸
+
+上面四條是現有版本裡的戰役。下面是 Year 1 的付費故事延伸，不是現有戰役的結局，也沒有寫出誰贏了 Kronus。本頁不重述序章或那個結局。劇情用字見 [人物與劇情關係](characters-story.md)。
+
+**【官方】** Deep Silver 的 Commander Edition 預告把檔期寫在正文裡。兩個即將推出的資料片都有新戰役，以及其他模式的附加內容。Blood Ravens Story Prologue 於 2027 年春季回到 Aurelia，即 Blood Ravens 失落的母星。Aftermath 於 2027 年夏季推出。版本內容表寫 AFTERMATH - Campaign Expansion + New Faction。這段沒有寫出英雄或新派系的名字。
+
+來源：https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**【官方】** Steam 社區公告時間是 2026-12-19 00:13:36（香港時間）。標題是 Dawn of War IV – Development Update。不是補丁，沒有版本號。Year 1 Expansion 再次點名 Blood Ravens Story Prologue 與 AFTERMATH Campaign Expansion，並說目前只給了一瞥，2027 年還有更多要公開。新年會再分享一份更新過的 Year 1 內容路線圖。這則不是那份路線圖，沒有新的故事名字，也沒有改寫上面的 2027 年春與夏。
+
+來源：https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## 第三方（具名預覽／評測）
 

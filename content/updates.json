@@ -1,6 +1,19 @@
 {
   "entries": [
   {
+    "at": "2027-01-02T16:10:00+08:00",
+    "category": "story",
+    "slug": "campaign",
+    "scope": "page",
+    "note": {
+      "zh-Hant": "戰役頁補上 Year 1 的 Blood Ravens Story Prologue（2027 年春）與 Aftermath（2027 年夏）。不是現有戰役的結局。12 月 19 日開發更新再次點名，沒有新名字，也不改春夏。",
+      "zh-Hans": "战役页补上 Year 1 的 Blood Ravens Story Prologue（2027 年春）与 Aftermath（2027 年夏）。不是现有战役的结局。12 月 19 日开发更新再次点名，没有新名字，也不改春夏。",
+      "en": "The campaign page now names the Year 1 Blood Ravens Story Prologue (Spring 2027) and Aftermath (Summer 2027). Not the ending of the current campaign. The 19 December development update names them again, adds no new names, and does not move the seasons.",
+      "ja": "キャンペーンページに、Year 1 の Blood Ravens Story Prologue（2027年春）と Aftermath（2027年夏）を記した。今遊べるキャンペーンの結末ではない。12月19日の開発アップデートが再び名指しし、新しい名前はなく、春と夏も動かさない。",
+      "ko": "캠페인 페이지에 Year 1의 Blood Ravens Story Prologue(2027년 봄)와 Aftermath(2027년 여름)를 적었다. 지금 나오는 캠페인의 결말이 아니다. 12월 19일 개발 업데이트가 다시 지목하고, 새 이름은 없으며 봄과 여름도 옮기지 않는다."
+    }
+  },
+  {
     "at": "2026-12-26T16:10:00+08:00",
     "category": "reference",
     "slug": "not-yet-confirmed",
