@@ -6,12 +6,13 @@ const { readFileSync } = require("node:fs");
 const { setImmediate: settle } = require("node:timers/promises");
 const { JSDOM } = require("jsdom");
 
-function page(t, slug = "gameplay-basics") {
-  const { window } = new JSDOM(readFileSync(`dist/en/${slug}/index.html`, "utf8"), {
-    runScripts: "outside-only", url: `https://kinfxhk.github.io/dow4-guides/en/${slug}/`
+function page(t, slug = "gameplay-basics", { locale = "en", coarse = false } = {}) {
+  const { window } = new JSDOM(readFileSync(`dist/${locale}/${slug}/index.html`, "utf8"), {
+    runScripts: "outside-only", url: `https://kinfxhk.github.io/dow4-guides/${locale}/${slug}/`
   });
   t.after(() => window.close());
-  window.matchMedia = () => ({ matches: false });
+  window.matchMedia = query => ({ matches: coarse && query.includes("coarse") });
+  window.HTMLElement.prototype.getBoundingClientRect = () => ({ top: 200, left: 100, right: 160, bottom: 220, width: 60, height: 20 });
   window.HTMLElement.prototype.scrollIntoView = () => {};
   const { document } = window;
   const q = document.getElementById("q");
@@ -130,4 +131,71 @@ test("copying a swatch twice restores its hex label", async t => {
   tick();
   assert.deepEqual(copies, [original, original]);
   assert.equal(button.textContent, original);
+});
+
+test("keys used by an input method do not drive the result list", async t => {
+  const { window, input, q, results, tick, finish } = page(t);
+  input("ork");
+  tick();
+  await finish();
+  for (const key of ["ArrowDown", "Enter", "Escape"]) {
+    q.dispatchEvent(new window.KeyboardEvent("keydown", { key, isComposing: true, bubbles: true, cancelable: true }));
+  }
+  assert.equal(q.hasAttribute("aria-activedescendant"), false);
+  assert.equal(results.hidden, false);
+});
+
+test("Enter opens the best match and choosing a result closes the list", async t => {
+  const { window, input, key, results, tick, finish } = page(t);
+  input("ork");
+  tick();
+  await finish();
+  results.querySelector("a").href = "#best";
+  key("Enter");
+  assert.equal(window.location.hash, "#best");
+  assert.equal(results.hidden, true);
+  input("ork");
+  tick();
+  await settle();
+  const link = results.querySelector("a");
+  link.href = "#again";
+  link.click();
+  assert.equal(results.hidden, true);
+});
+
+function glossary(t, coarse) {
+  const p = page(t, "overview", { locale: "zh-Hant", coarse });
+  const term = p.document.querySelector("span.term");
+  const pop = p.document.querySelector(".term-pop");
+  const press = key => p.document.activeElement.dispatchEvent(
+    new p.window.KeyboardEvent("keydown", { key, bubbles: true, cancelable: true }));
+  const tap = el => {
+    el.dispatchEvent(new p.window.Event("pointerdown", { bubbles: true }));
+    el.focus();
+    el.click();
+  };
+  return { ...p, term, pop, press, tap };
+}
+
+test("Enter enters a glossary popover and Escape dismisses it", t => {
+  const { document, term, pop, press } = glossary(t, false);
+  term.focus();
+  assert.equal(pop.hidden, false);
+  press("Enter");
+  assert.equal(pop.hidden, false);
+  assert.ok(pop.contains(document.activeElement));
+  press("Escape");
+  assert.equal(pop.hidden, true);
+  assert.equal(document.activeElement, term);
+});
+
+test("one tap opens a glossary popover and its close button dismisses it", t => {
+  const { term, pop, tap } = glossary(t, true);
+  tap(term);
+  assert.equal(pop.hidden, false);
+  pop.querySelector(".term-close").click();
+  assert.equal(pop.hidden, true);
+  tap(term);
+  tap(term);
+  assert.equal(pop.hidden, true);
 });

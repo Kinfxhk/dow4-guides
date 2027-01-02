@@ -288,6 +288,8 @@
   });
 
   input.addEventListener("keydown", function (e) {
+    // Arrows, Enter and Escape belong to the input method while it is composing.
+    if (e.isComposing || e.keyCode === 229) return;
     var links = results.querySelectorAll("a");
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       if (!links.length) return;
@@ -296,13 +298,23 @@
       else active = active <= 0 ? links.length - 1 : active - 1;
       highlight(active);
     } else if (e.key === "Enter") {
-      if (active >= 0 && links[active]) {
+      // The field advertises a search key, so Enter alone opens the best match.
+      var chosen = links[active >= 0 ? active : 0];
+      if (chosen) {
         e.preventDefault();
-        window.location.href = links[active].href;
+        var href = chosen.href;
+        closeResults();
+        window.location.href = href;
       }
     } else if (e.key === "Escape") {
       closeResults();
     }
+  });
+
+  // A same-page anchor does not reload, so the list has to be dismissed here.
+  results.addEventListener("click", function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (e.target.closest && e.target.closest("a")) closeResults();
   });
 
   document.addEventListener("click", function (e) {
@@ -420,6 +432,13 @@
     if (!popScrollBound) return;
     popScrollBound = false;
     window.removeEventListener("scroll", onPopScroll, true);
+  }
+
+  var quietFocus = false;
+  // Returning focus to a term after dismissal must not reopen its popover.
+  function refocus(el) {
+    quietFocus = true;
+    try { el.focus(); } finally { quietFocus = false; }
   }
 
   function closePop() {
@@ -592,7 +611,7 @@
       btn.textContent = data.close;
       btn.addEventListener("click", function () {
         closePop();
-        term.focus();
+        refocus(term);
       });
       bar.appendChild(btn);
     }
@@ -675,7 +694,13 @@
     if (current === term && !pop.hidden) closePop();
     else openPop(term);
   });
+  var pointerDown = false;
+  content.addEventListener("pointerdown", function () { pointerDown = true; });
+  content.addEventListener("keydown", function () { pointerDown = false; }, true);
   content.addEventListener("focusin", function (e) {
+    if (quietFocus) return;
+    // On touch screens the tap itself toggles, so the focus it causes is ignored.
+    if (coarse && pointerDown) return;
     var term = e.target.closest ? e.target.closest(".term") : null;
     if (term) openPop(term);
   });
@@ -724,8 +749,8 @@
     var term = e.target.closest ? e.target.closest(".term") : null;
     if (term && (e.key === "Enter" || e.key === " ")) {
       e.preventDefault();
-      if (current === term && !pop.hidden) closePop();
-      else openPop(term, true);
+      // Focusing the term already opened the popover; activation moves into it.
+      openPop(term, true);
       return;
     }
     if (!pop.hidden && current && e.key === "Tab" && pop.contains(e.target)) {
@@ -741,14 +766,14 @@
         var back = current;
         closePop();
         if (next) next.focus();
-        else if (back) back.focus();
+        else if (back) refocus(back);
         return;
       }
     }
     if (e.key === "Escape" && !pop.hidden) {
       var back = current;
       closePop();
-      if (back) back.focus();
+      if (back) refocus(back);
     }
   });
   window.addEventListener("resize", place);
