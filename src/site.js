@@ -694,14 +694,19 @@
     if (current === term && !pop.hidden) closePop();
     else openPop(term);
   });
-  var pointerDown = false;
-  content.addEventListener("pointerdown", function () { pointerDown = true; });
-  content.addEventListener("keydown", function () { pointerDown = false; }, true);
+  var pressedTerm = null;
+  function releaseTerm() { pressedTerm = null; }
+  content.addEventListener("pointerdown", function (e) {
+    pressedTerm = e.target.closest ? e.target.closest(".term") : null;
+  });
+  ["click", "pointercancel", "keydown"].forEach(function (type) {
+    document.addEventListener(type, releaseTerm, true);
+  });
   content.addEventListener("focusin", function (e) {
     if (quietFocus) return;
-    // On touch screens the tap itself toggles, so the focus it causes is ignored.
-    if (coarse && pointerDown) return;
     var term = e.target.closest ? e.target.closest(".term") : null;
+    // On touch screens the tap itself toggles, so the focus it causes is ignored.
+    if (coarse && term && term === pressedTerm) return;
     if (term) openPop(term);
   });
   document.addEventListener("focusin", function (e) {

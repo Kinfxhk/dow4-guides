@@ -189,6 +189,14 @@ test("Enter enters a glossary popover and Escape dismisses it", t => {
   assert.equal(document.activeElement, term);
 });
 
+test("focus opens a glossary popover after an earlier tap elsewhere", t => {
+  const { window, term, pop } = glossary(t, true);
+  term.parentElement.dispatchEvent(new window.Event("pointerdown", { bubbles: true }));
+  term.parentElement.click();
+  term.focus();
+  assert.equal(pop.hidden, false);
+});
+
 test("one tap opens a glossary popover and its close button dismisses it", t => {
   const { term, pop, tap } = glossary(t, true);
   tap(term);
