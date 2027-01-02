@@ -2,7 +2,7 @@
 locale: en
 slug: campaign
 title: Campaign
-updated: 2026-12-16
+updated: 2027-01-02
 ---
 
 # Campaign
@@ -29,6 +29,18 @@ https://www.deepsilver.com/games/dawn-of-war-iv/news/game-overview-trailer-previ
 https://store.steampowered.com/news/app/2272360/view/1850460852999539
 https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-s-field-manual
 https://www.deepsilver.com/media/qg5lefkd/warhammer-40-000-dawn-of-war-iv-commander-s-field-manual.pdf
+
+### Year 1 campaign expansions
+
+The four campaigns above are the ones in the current game. The notes below are paid Year 1 story expansions. They are not the ending of the campaign that is out now, and they do not say who wins Kronus. This page does not retell the prologue or that ending. The plot wording is on [Characters and story](characters-story.md).
+
+**[Official]** Deep Silver's Commander Edition trailer prints the seasons in the body. It describes two upcoming expansions featuring new campaigns and additional content across multiple game modes. The Blood Ravens Story Prologue returns to Aurelia, the lost homeworld of the Blood Ravens, in Spring 2027. Aftermath arrives in Summer 2027. The edition-content line reads AFTERMATH - Campaign Expansion + New Faction. That passage names neither the hero nor the new faction.
+
+Sources: https://www.deepsilver.com/games/dawn-of-war-iv/news/commander-edition-trailer
+
+**[Official]** The Steam community post is timestamped 2026-12-19 00:13:36 (Hong Kong time). The title is Dawn of War IV – Development Update. It is not a patch, and it has no version number. The Year 1 Expansion again names the Blood Ravens Story Prologue and the AFTERMATH Campaign Expansion. It says only a glimpse has been given so far, with more to reveal in 2027. An updated Year 1 content roadmap will be shared in the New Year. This post is not that roadmap. It adds no new story names, and it does not rewrite the Spring 2027 and Summer 2027 windows above.
+
+Sources: https://store.steampowered.com/news/app/2272360/view/1852363463737887
 
 ## Third-party (named previews / reviews)
 
